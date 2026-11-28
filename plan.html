@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; font-src 'self'; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://upload.wikimedia.org; style-src 'self'; script-src 'self'; connect-src 'self'; font-src 'self'; base-uri 'self'; form-action 'self'">
   <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0f1b2d">
   <title>Dein Plan – Retova</title>
   <link rel="icon" href="img/icon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/overpass-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -18,6 +19,7 @@
         <span data-brand-name>Retova</span>
       </a>
       <nav>
+        <a href="./#staedte" data-t="navCities">Städte</a>
         <label class="visually-hidden" for="lang" data-t="language">Sprache</label>
         <select id="lang" class="lang"></select>
       </nav>
@@ -26,15 +28,22 @@
 
   <main>
     <section class="plan-head">
-      <div class="wrap">
-        <a class="back" id="back" href="./" data-t="planBack">Neue Suche</a>
-        <h1 id="plan-title"></h1>
-        <p class="sub num" id="plan-sub"></p>
-        <div class="plan-tools">
-          <button class="btn btn-line btn-small" type="button" id="shuffle" data-t="planShuffle">Ganzen Plan neu mischen</button>
-          <button class="btn btn-line btn-small" type="button" id="share" data-t="planShare">Link kopieren</button>
+      <div class="wrap plan-head-grid">
+        <div>
+          <a class="back" id="back" href="./" data-t="planBack">Neue Suche</a>
+          <h1 id="plan-title"></h1>
+          <p class="sub num" id="plan-sub"></p>
+          <div class="plan-tools">
+            <a class="btn btn-line btn-small" id="edit" href="./" data-t="planEdit">Interessen ändern</a>
+            <button class="btn btn-line btn-small" type="button" id="shuffle" data-t="planShuffle">Ganzen Plan neu mischen</button>
+            <button class="btn btn-line btn-small" type="button" id="share" data-t="planShare">Link kopieren</button>
+          </div>
+          <p class="notice" id="notice" hidden></p>
         </div>
-        <p class="notice" id="notice" hidden></p>
+        <figure class="plan-photo" id="plan-photo" hidden>
+          <img id="plan-img" alt="" width="800" height="600">
+          <figcaption class="credit" id="plan-credit"></figcaption>
+        </figure>
       </div>
     </section>
 
@@ -48,10 +57,18 @@
   </main>
 
   <footer class="foot">
-    <div class="wrap">
+    <div class="wrap foot-grid">
+      <div>
+        <a class="brand" href="./"><svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true"><path d="M7 21V12a5 5 0 0 1 5-5h9" fill="none" stroke="#5fb0ff" stroke-width="4" stroke-linecap="round"/><circle cx="7" cy="21" r="4" fill="#0f1b2d" stroke="#fff" stroke-width="2.5"/><circle cx="21" cy="7" r="4" fill="#0f1b2d" stroke="#fff" stroke-width="2.5"/></svg><span data-brand-name>Retova</span></a>
+        <p data-t="footerTagline"></p>
+      </div>
+      <div><h3 data-t="navCities">Städte</h3><ul id="foot-cities"></ul></div>
+      <div><h3 data-t="footerInfo">Info</h3><ul><li><a href="./#so-gehts" data-t="navHow"></a></li><li><a href="./#fragen" data-t="navFaq"></a></li></ul></div>
+      <div><h3 data-t="footerLegal">Rechtliches</h3><ul><li><a href="impressum.html" data-t="footerImprint">Impressum</a></li><li><a href="datenschutz.html" data-t="footerPrivacy">Datenschutz</a></li></ul></div>
+    </div>
+    <div class="wrap foot-base">
       <span data-t="footerHours"></span>
-      <a href="https://www.openstreetmap.org/copyright" rel="noopener" data-t="footerOsm">Ortsdaten © OpenStreetMap-Mitwirkende</a>
-      <span class="right"><a href="impressum.html" data-t="footerImprint">Impressum</a><a href="datenschutz.html" data-t="footerPrivacy">Datenschutz</a></span>
+      <span><a href="https://www.openstreetmap.org/copyright" rel="noopener" data-t="footerOsm"></a>. <span data-t="footerPhotos"></span></span>
     </div>
   </footer>
   <div class="toast" id="toast" role="status"></div>

@@ -6,12 +6,12 @@
     "navHow": "So funktioniert's",
     "language": "Sprache",
     "heroTitle": "Deine Städtereise, Tag für Tag geplant.",
-    "heroText": "Wähle Stadt, Reisedaten und was dich interessiert. Du bekommst eine Route mit Uhrzeiten, Öffnungszeiten und kurzen Wegen.",
+    "heroText": "Wähle Stadt, Reisedaten und was dich interessiert: Museen, schöne Cafés, gutes Essen oder Natur. Du bekommst eine Route mit Uhrzeiten, Öffnungszeiten und kurzen Wegen.",
     "fieldCity": "Wohin?",
     "fieldCityPick": "Stadt wählen",
     "fieldFrom": "Ankunft",
     "fieldTo": "Abreise",
-    "fieldInterests": "Was interessiert dich?",
+    "fieldInterests": "Was möchtest du erleben?",
     "fieldInterestsHint": "Nichts gewählt = die bekanntesten Orte",
     "fieldPace": "Tempo",
     "paceRelaxed": "Entspannt",
@@ -22,7 +22,7 @@
     "errCity": "Bitte eine Stadt wählen.",
     "errDates": "Die Abreise muss am selben Tag oder nach der Ankunft sein.",
     "errMaxDays": "Bitte höchstens {n} Tage wählen.",
-    "demoTitle": "Beispiel: ein Tag in Istanbul",
+    "demoTitle": "Beispiel: ein Tag in {city}",
     "howTitle": "So entsteht dein Plan",
     "how1Title": "Stadt und Daten wählen",
     "how1Text": "Wir rechnen aus, wie viel Zeit du pro Tag hast.",
@@ -81,8 +81,63 @@
       "religion": "Moschee/Kirche",
       "shopping": "Shopping",
       "nightlife": "Abends",
-      "quarter": "Viertel"
-    }
+      "quarter": "Viertel",
+      "cafe": "Café",
+      "restaurant": "Restaurant",
+      "nature": "Natur"
+    },
+    "skip": "Zur Suche springen",
+    "navFaq": "Fragen",
+    "fieldFocus": "Auswahl",
+    "focusMix": "Mischung",
+    "focusOnly": "Nur meine Auswahl",
+    "focusHintNone": "Nichts gewählt: Du bekommst die bekanntesten Orte der Stadt.",
+    "focusHintMix": "Mischung: Deine Interessen kommen zuerst, dazu ein paar bekannte Highlights.",
+    "focusHintOnly": "Nur meine Auswahl: Der Plan enthält ausschließlich Orte zu deinen Interessen.",
+    "factsTitle": "Retova in Zahlen",
+    "factCities": "Städte",
+    "factPlaces": "Sehenswürdigkeiten, Cafés und Restaurants",
+    "factHours": "mit geprüften Öffnungszeiten",
+    "factPhotos": "mit Foto",
+    "citiesText": "Tippe eine Stadt an und du bekommst sofort einen Beispielplan für drei Tage.",
+    "faqTitle": "Häufige Fragen",
+    "faq": [
+      [
+        "Kostet Retova etwas?",
+        "Nein. Retova ist kostenlos und funktioniert ohne Anmeldung. Die Seite finanziert sich über Anzeigen, die immer als „Anzeige“ gekennzeichnet sind."
+      ],
+      [
+        "Woher kommen die Orte und Öffnungszeiten?",
+        "Aus OpenStreetMap und Wikidata, zwei offenen Datenbanken. Wir gleichen die Daten jede Woche ab. Nicht jeder Ort hat dort Öffnungszeiten, und Angaben können sich ändern. Prüfe sie deshalb vor dem Besuch."
+      ],
+      [
+        "Was ist der Unterschied zwischen „Mischung“ und „Nur meine Auswahl“?",
+        "Bei „Mischung“ kommen deine Interessen zuerst, und der Plan wird mit bekannten Highlights ergänzt. Bei „Nur meine Auswahl“ enthält der Plan ausschließlich Orte, die zu deinen Interessen passen, zum Beispiel nur Natur."
+      ],
+      [
+        "Kann ich den Plan ändern?",
+        "Ja. Du kannst einzelne Orte ersetzen oder entfernen, einen Tag neu planen oder den ganzen Plan neu mischen."
+      ],
+      [
+        "Wie teile ich meinen Plan?",
+        "Tippe auf „Link kopieren“. Der Link zeigt genau deinen Plan, auch mit deinen Änderungen."
+      ],
+      [
+        "Wie lange darf meine Reise sein?",
+        "Zwischen einem und sieben Tagen."
+      ]
+    ],
+    "ctaTitle": "Wohin geht deine nächste Reise?",
+    "ctaButton": "Route planen",
+    "footerTagline": "Kostenloser Routenplaner für Städtereisen.",
+    "footerInfo": "Info",
+    "footerLegal": "Rechtliches",
+    "footerPhotos": "Fotos: Wikimedia Commons, Urheber am jeweiligen Foto",
+    "planEdit": "Interessen ändern",
+    "planMapTitle": "Lage der Stationen",
+    "planMapNote": "Vereinfachte Darstellung. Für die Navigation Google Maps öffnen.",
+    "photoBy": "Foto: {by}, {lic}",
+    "planEmptyOnly": "Zu deiner Auswahl gibt es hier nicht genug Orte. Wähle mehr Interessen oder „Mischung“."
   },
   "tr": {
     "metaTitle": "{brand} – şehir gezileri için ücretsiz rota planlayıcı",
@@ -91,12 +146,12 @@
     "navHow": "Nasıl çalışır",
     "language": "Dil",
     "heroTitle": "Şehir gezin, gün gün planlanmış.",
-    "heroText": "Şehri, tarihleri ve ilgi alanlarını seç. Saatleri, açılış saatlerini ve kısa yürüyüşleri içeren bir rota al.",
+    "heroText": "Şehri, tarihleri ve ilgi alanlarını seç: müzeler, güzel kafeler, iyi yemek ya da doğa. Saatleri, açılış saatlerini ve kısa yürüyüşleri içeren bir rota al.",
     "fieldCity": "Nereye?",
     "fieldCityPick": "Şehir seç",
     "fieldFrom": "Varış",
     "fieldTo": "Dönüş",
-    "fieldInterests": "Neler ilgini çekiyor?",
+    "fieldInterests": "Neler yaşamak istiyorsun?",
     "fieldInterestsHint": "Hiçbiri seçilmezse en bilinen yerler",
     "fieldPace": "Tempo",
     "paceRelaxed": "Sakin",
@@ -107,7 +162,7 @@
     "errCity": "Lütfen bir şehir seç.",
     "errDates": "Dönüş, varışla aynı gün veya sonrası olmalı.",
     "errMaxDays": "Lütfen en fazla {n} gün seç.",
-    "demoTitle": "Örnek: İstanbul'da bir gün",
+    "demoTitle": "Örnek: {city} için bir gün",
     "howTitle": "Planın nasıl oluşur",
     "how1Title": "Şehir ve tarih seç",
     "how1Text": "Günde ne kadar vaktin olduğunu hesaplarız.",
@@ -166,8 +221,63 @@
       "religion": "Cami/kilise",
       "shopping": "Alışveriş",
       "nightlife": "Akşam",
-      "quarter": "Semt"
-    }
+      "quarter": "Semt",
+      "cafe": "Kafe",
+      "restaurant": "Restoran",
+      "nature": "Doğa"
+    },
+    "skip": "Aramaya geç",
+    "navFaq": "Sorular",
+    "fieldFocus": "Seçim",
+    "focusMix": "Karışık",
+    "focusOnly": "Sadece seçtiklerim",
+    "focusHintNone": "Hiçbiri seçilmedi: Şehrin en bilinen yerlerini alırsın.",
+    "focusHintMix": "Karışık: Önce ilgi alanların, yanında birkaç ünlü yer.",
+    "focusHintOnly": "Sadece seçtiklerim: Plan yalnızca ilgi alanlarına uyan yerleri içerir.",
+    "factsTitle": "Rakamlarla Retova",
+    "factCities": "şehir",
+    "factPlaces": "gezilecek yer, kafe ve restoran",
+    "factHours": "açılış saatleri kontrol edilmiş",
+    "factPhotos": "fotoğraflı",
+    "citiesText": "Bir şehre dokun, hemen üç günlük örnek plan al.",
+    "faqTitle": "Sık sorulan sorular",
+    "faq": [
+      [
+        "Retova ücretli mi?",
+        "Hayır. Retova ücretsizdir ve üyelik gerektirmez. Site, her zaman “Reklam” olarak işaretlenen reklamlarla finanse edilir."
+      ],
+      [
+        "Yerler ve açılış saatleri nereden geliyor?",
+        "İki açık veri tabanından: OpenStreetMap ve Wikidata. Verileri her hafta güncelliyoruz. Her yerin açılış saati yok ve bilgiler değişebilir, ziyaretten önce kontrol et."
+      ],
+      [
+        "“Karışık” ile “Sadece seçtiklerim” arasındaki fark ne?",
+        "“Karışık”ta önce ilgi alanların gelir, plan ünlü yerlerle tamamlanır. “Sadece seçtiklerim”de plan yalnızca ilgi alanlarına uyan yerleri içerir, örneğin sadece doğa."
+      ],
+      [
+        "Planı değiştirebilir miyim?",
+        "Evet. Tek tek yerleri değiştirebilir veya çıkarabilir, bir günü yeniden planlayabilir ya da tüm planı karıştırabilirsin."
+      ],
+      [
+        "Planımı nasıl paylaşırım?",
+        "“Bağlantıyı kopyala”ya dokun. Bağlantı, değişikliklerinle birlikte tam olarak senin planını gösterir."
+      ],
+      [
+        "Gezim ne kadar sürebilir?",
+        "Bir ile yedi gün arası."
+      ]
+    ],
+    "ctaTitle": "Bir sonraki gezin nereye?",
+    "ctaButton": "Rota oluştur",
+    "footerTagline": "Şehir gezileri için ücretsiz rota planlayıcı.",
+    "footerInfo": "Bilgi",
+    "footerLegal": "Yasal",
+    "footerPhotos": "Fotoğraflar: Wikimedia Commons, sahibi fotoğrafın yanında",
+    "planEdit": "İlgi alanlarını değiştir",
+    "planMapTitle": "Durakların konumu",
+    "planMapNote": "Basitleştirilmiş gösterim. Yol tarifi için Google Haritalar'ı aç.",
+    "photoBy": "Fotoğraf: {by}, {lic}",
+    "planEmptyOnly": "Seçimine uygun yeterli yer yok. Daha fazla ilgi alanı seç veya “Karışık”ı dene."
   },
   "en": {
     "metaTitle": "{brand} – free route planner for city trips",
@@ -176,12 +286,12 @@
     "navHow": "How it works",
     "language": "Language",
     "heroTitle": "Your city trip, planned day by day.",
-    "heroText": "Pick a city, your dates and what you enjoy. You get a route with times, opening hours and short walks.",
+    "heroText": "Pick a city, your dates and what you enjoy: museums, lovely cafés, good food or nature. You get a route with times, opening hours and short walks.",
     "fieldCity": "Where to?",
     "fieldCityPick": "Choose a city",
     "fieldFrom": "Arrival",
     "fieldTo": "Departure",
-    "fieldInterests": "What are you into?",
+    "fieldInterests": "What would you like to do?",
     "fieldInterestsHint": "Nothing picked = the best-known sights",
     "fieldPace": "Pace",
     "paceRelaxed": "Relaxed",
@@ -192,7 +302,7 @@
     "errCity": "Please choose a city.",
     "errDates": "Departure must be on or after the arrival day.",
     "errMaxDays": "Please choose {n} days at most.",
-    "demoTitle": "Example: one day in Istanbul",
+    "demoTitle": "Example: one day in {city}",
     "howTitle": "How your plan comes together",
     "how1Title": "Choose city and dates",
     "how1Text": "We work out how much time you have each day.",
@@ -251,7 +361,62 @@
       "religion": "Mosque/church",
       "shopping": "Shopping",
       "nightlife": "Evening",
-      "quarter": "Neighbourhood"
-    }
+      "quarter": "Neighbourhood",
+      "cafe": "Café",
+      "restaurant": "Restaurant",
+      "nature": "Nature"
+    },
+    "skip": "Skip to search",
+    "navFaq": "Questions",
+    "fieldFocus": "Selection",
+    "focusMix": "Mix",
+    "focusOnly": "Only my picks",
+    "focusHintNone": "Nothing picked: you get the city's best-known sights.",
+    "focusHintMix": "Mix: your interests come first, plus a few well-known highlights.",
+    "focusHintOnly": "Only my picks: the plan contains only places that match your interests.",
+    "factsTitle": "Retova in numbers",
+    "factCities": "cities",
+    "factPlaces": "sights, cafés and restaurants",
+    "factHours": "with checked opening hours",
+    "factPhotos": "with a photo",
+    "citiesText": "Tap a city to get a sample three-day plan right away.",
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      [
+        "Does Retova cost anything?",
+        "No. Retova is free and needs no sign-up. The site is funded by ads, which are always labelled “Ad”."
+      ],
+      [
+        "Where do the places and opening hours come from?",
+        "From OpenStreetMap and Wikidata, two open databases. We sync the data every week. Not every place has opening hours, and details can change, so check before you go."
+      ],
+      [
+        "What is the difference between “Mix” and “Only my picks”?",
+        "With “Mix”, your interests come first and the plan is topped up with well-known highlights. With “Only my picks”, the plan contains only places that match your interests, for example only nature."
+      ],
+      [
+        "Can I change the plan?",
+        "Yes. You can replace or remove single places, replan a day or shuffle the whole plan."
+      ],
+      [
+        "How do I share my plan?",
+        "Tap “Copy link”. The link shows exactly your plan, including your changes."
+      ],
+      [
+        "How long can my trip be?",
+        "Between one and seven days."
+      ]
+    ],
+    "ctaTitle": "Where is your next trip?",
+    "ctaButton": "Plan my route",
+    "footerTagline": "Free route planner for city trips.",
+    "footerInfo": "Info",
+    "footerLegal": "Legal",
+    "footerPhotos": "Photos: Wikimedia Commons, author shown on each photo",
+    "planEdit": "Change interests",
+    "planMapTitle": "Where the stops are",
+    "planMapNote": "Simplified view. Open Google Maps for navigation.",
+    "photoBy": "Photo: {by}, {lic}",
+    "planEmptyOnly": "There aren't enough places for your picks here. Choose more interests or “Mix”."
   }
 }

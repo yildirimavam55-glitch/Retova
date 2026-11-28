@@ -62,13 +62,44 @@
     return set;
   }
 
-  function baseScore(poi, cats, rand, jitter) {
+  const isMeal = (p) => p.cats.includes("restaurant") || p.cats.includes("cafe");
+  // focus "only" = nur Orte, die zu den gewählten Interessen passen; "mix" = Interessen bevorzugt, Rest gemischt
+  function baseScore(poi, cats, rand, jitter, focus) {
     let s = poi.pop || 30;
+    const hits = cats.size ? poi.cats.filter((c) => cats.has(c)).length : 0;
     if (cats.size) {
-      const hits = poi.cats.filter((c) => cats.has(c)).length;
+      if (focus === "only" && !hits) return 0;
       s *= hits ? 1 + 0.35 * hits : 0.45;
     }
+    if (isMeal(poi) && !hits) s *= 0.2; // Cafés/Restaurants nur, wenn gewünscht (oder sehr bekannt)
     return s * (1 + rand() * jitter);
+  }
+  // Höchstens so viele Cafés/Restaurants pro Tag
+  function mealCaps(focus) { return { restaurant: focus === "only" ? 2 : 1, cafe: 2 }; }
+  function fitsCaps(list, p, caps) {
+    for (const c of ["restaurant", "cafe"]) if (p.cats.includes(c) && list.filter((x) => x.cats.includes(c)).length >= caps[c]) return false;
+    return true;
+  }
+  // Restaurant zur Mittagszeit (Ziel 12:30), Café am Nachmittag (Ziel 15:30), zweites Restaurant am Abend.
+  // Probiert jede Einfügestelle mit echten Uhrzeiten und nimmt die, die am nächsten am Ziel liegt.
+  function placeMeals(list, settings, paceKey, iso) {
+    const restaurants = list.filter((p) => p.cats.includes("restaurant"));
+    const cafes = list.filter((p) => p.cats.includes("cafe") && !p.cats.includes("restaurant"));
+    let out = list.filter((p) => !isMeal(p));
+    const insert = (p, target, minStart) => {
+      let best = null, bestD = Infinity;
+      for (let i = 0; i <= out.length; i++) {
+        const cand = out.slice(); cand.splice(i, 0, p);
+        const st = schedule(iso || "2027-01-04", cand, settings, paceKey).items.find((x) => x.id === p.id);
+        const d = Math.abs(st.start - target) + (st.start < minStart ? 600 : 0);
+        if (d < bestD) { bestD = d; best = cand; }
+      }
+      out = best;
+    };
+    if (restaurants[0]) insert(restaurants[0], settings.lunch.after - 30, 11 * 60 + 30);
+    cafes.forEach((c, k) => insert(c, 15 * 60 + 30 + k * 90, 14 * 60));
+    restaurants.slice(1).forEach((r) => out.push(r));
+    return out;
   }
 
   // Offener Weg: nächster Nachbar ab einem Randpunkt, danach 2-opt
@@ -102,7 +133,7 @@
   function schedule(iso, pois, settings, paceKey) {
     const pace = settings.pace[paceKey] || settings.pace.normal;
     const items = [];
-    let t = pace.start, prev = null, dist = 0, lunch = false;
+    let t = pace.start, prev = null, dist = 0, lunch = pois.some((p) => p.cats.includes("restaurant"));
     for (const p of pois) {
       let move = { min: 0, mode: "walk", walk: 0 }, d = 0;
       if (prev) { d = km(prev, p); dist += d; move = travel(d, settings.walk); }
@@ -132,6 +163,7 @@
     let bestClosed = closed(best), list = pois.slice();
     for (let round = 0; round < 2 && bestClosed > 0; round++) {
       for (let i = 0; i < list.length; i++) {
+        if (isMeal(list[i])) continue; // Essen bleibt zur Essenszeit
         for (let j = 0; j < list.length; j++) {
           if (i === j) continue;
           const cand = list.slice(), [m] = cand.splice(i, 1);
@@ -161,8 +193,11 @@
     const cap = dayCap(settings, opts.pace);
     const jitter = opts.seed > 1 ? 0.6 : 0.15;
 
+    const focus = opts.focus === "only" && cats.size ? "only" : "mix";
+    const caps = mealCaps(focus);
     const ranked = city.pois.filter((p) => !exclude.has(p.id))
-      .map((p) => ({ p, s: baseScore(p, cats, rand, jitter) }))
+      .map((p) => ({ p, s: baseScore(p, cats, rand, jitter, focus) }))
+      .filter((r) => r.s > 0)
       .sort((a, b) => b.s - a.s);
 
     // 1. Auswahl: so viele Orte, wie Zeit da ist (mit Puffer für Umwege)
@@ -192,7 +227,7 @@
       buckets = days.map(() => ({ list: [], load: 0 }));
       for (const r of pick) {
         const near = days.map((iso, i) => ({ i, d: centers[i] ? km(centers[i], r.p) : 0 })).sort((a, b) => a.d - b.d);
-        const choice = near.find(({ i, d }) => d <= near[0].d + RADIUS && openThatDay(r.p, days[i]) && buckets[i].load + cost(r.p) <= cap);
+        const choice = near.find(({ i, d }) => d <= near[0].d + RADIUS && openThatDay(r.p, days[i]) && buckets[i].load + cost(r.p) <= cap && fitsCaps(buckets[i].list, r.p, caps));
         if (!choice) continue;
         buckets[choice.i].list.push(r.p);
         buckets[choice.i].load += cost(r.p);
@@ -208,12 +243,32 @@
       ranked.filter((r) => !taken.has(r.p.id) && openThatDay(r.p, days[i]) && km(c, r.p) <= radius)
         .sort((x, y) => y.s / (1 + km(c, y.p)) - x.s / (1 + km(c, x.p)))
         .forEach((r) => {
-          if (b.load + cost(r.p) > cap) return;
+          if (b.load + cost(r.p) > cap || !fitsCaps(b.list, r.p, caps)) return;
           b.list.push(r.p); b.load += cost(r.p); taken.add(r.p.id);
         });
     });
 
-    return days.map((iso, i) => fixHours(iso, eveningLast(order(buckets[i].list)), settings, opts.pace));
+    // 4. Essens-Slots: wer Restaurants/Cafés gewählt hat, bekommt pro Tag eins in der Nähe (ersetzt die Mittagspause)
+    const wants = { restaurant: cats.has("restaurant"), cafe: cats.has("cafe") };
+    buckets.forEach((b, i) => {
+      const c = centers[i];
+      if (!c) return;
+      for (const kind of ["restaurant", "cafe"]) {
+        if (!wants[kind] || b.list.some((p) => p.cats.includes(kind))) continue;
+        const r = ranked.filter((x) => x.p.cats.includes(kind) && !taken.has(x.p.id) && openThatDay(x.p, days[i]) && km(c, x.p) <= RADIUS * 1.5)
+          .sort((x, y) => y.s / (1 + km(c, y.p)) - x.s / (1 + km(c, x.p)))[0];
+        if (!r) continue;
+        b.list.push(r.p); taken.add(r.p.id); b.load += kind === "cafe" ? cost(r.p) : 0;
+        // Zu voll? Schwächste Sehenswürdigkeit weglassen
+        while (b.load > cap + 20) {
+          const weakest = b.list.filter((p) => !isMeal(p)).sort((x, y) => x.pop - y.pop)[0];
+          if (!weakest) break;
+          b.list.splice(b.list.indexOf(weakest), 1); b.load -= cost(weakest); taken.delete(weakest.id);
+        }
+      }
+    });
+
+    return days.map((iso, i) => fixHours(iso, placeMeals(eveningLast(order(buckets[i].list)), settings, opts.pace, iso), settings, opts.pace));
   }
   // Ausgeh-Orte ans Tagesende
   const eveningLast = (list) => list.filter((p) => !p.cats.includes("nightlife")).concat(list.filter((p) => p.cats.includes("nightlife")));
@@ -237,11 +292,15 @@
     const cats = interestCats(opts.interests || [], settings.interests);
     const rand = rng((opts.seed || 1) + used.size * 7 + pos);
     const excluded = new Set(opts.exclude || []);
+    const focus = opts.focus === "only" && cats.size ? "only" : "mix";
+    const kind = ["restaurant", "cafe"].find((c) => old.cats.includes(c));
     let best = null, bestS = -1;
     for (const p of city.pois) {
       if (used.has(p.id) || excluded.has(p.id) || !openThatDay(p, day.date)) continue;
       if (p.visit > old.visit + 45) continue;
-      const s = baseScore(p, cats, rand, 0.3) / (1 + km(old, p) * 0.8);
+      if (kind ? !p.cats.includes(kind) : isMeal(p)) continue; // Restaurant ↔ Restaurant, Sehenswürdigkeit ↔ Sehenswürdigkeit
+      const s = baseScore(p, cats, rand, 0.3, focus) / (1 + km(old, p) * 0.8);
+      if (s <= 0) continue;
       if (s > bestS) { bestS = s; best = p; }
     }
     if (!best) return null;
@@ -265,14 +324,17 @@
     const rand = rng(seed);
     const excluded = new Set(opts.exclude || []);
     const cap = dayCap(settings, opts.pace);
+    const focus = opts.focus === "only" && cats.size ? "only" : "mix";
+    const caps = mealCaps(focus);
     const ranked = city.pois
       .filter((p) => !others.has(p.id) && !excluded.has(p.id) && openThatDay(p, day.date) && km(c, p) <= RADIUS * 2)
-      .map((p) => ({ p, s: (baseScore(p, cats, rand, 0.9) * (current.includes(p.id) ? 0.55 : 1)) / (1 + km(c, p) * 0.35) }))
+      .map((p) => ({ p, s: (baseScore(p, cats, rand, 0.9, focus) * (current.includes(p.id) ? 0.55 : 1)) / (1 + km(c, p) * 0.35) }))
+      .filter((r) => r.s > 0)
       .sort((a, b) => b.s - a.s);
     const list = [];
     let load = 0;
-    for (const r of ranked) { if (load + cost(r.p) <= cap) { list.push(r.p); load += cost(r.p); } }
-    return fixHours(day.date, eveningLast(order(list)), settings, opts.pace);
+    for (const r of ranked) { if (load + cost(r.p) <= cap && fitsCaps(list, r.p, caps)) { list.push(r.p); load += cost(r.p); } }
+    return fixHours(day.date, placeMeals(eveningLast(order(list)), settings, opts.pace, day.date), settings, opts.pace);
   }
 
   function mapsUrl(day) {

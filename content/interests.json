@@ -1,14 +1,14 @@
 {
-  "_hinweis": "Interessen-Chips. 'cats' = Kategorien der Orte (siehe tools/sync-pois.mjs), die dieses Interesse bedient.",
+  "_hinweis": "Interessen-Chips. 'cats' = Kategorien der Orte (siehe tools/sync-pois.mjs), die dieses Interesse bedient. 'icon' = Name in js/app.js ICONS.",
   "interests": [
-    { "id": "history", "cats": ["history", "palace", "monument"], "name": { "de": "Geschichte", "tr": "Tarih", "en": "History" } },
-    { "id": "museums", "cats": ["museum", "art"], "name": { "de": "Museen & Kunst", "tr": "Müze & sanat", "en": "Museums & art" } },
-    { "id": "food", "cats": ["food", "market"], "name": { "de": "Essen & Märkte", "tr": "Yemek & çarşılar", "en": "Food & markets" } },
-    { "id": "views", "cats": ["view"], "name": { "de": "Aussichten", "tr": "Manzara", "en": "Views" } },
-    { "id": "nature", "cats": ["park", "water"], "name": { "de": "Parks & Wasser", "tr": "Park & su", "en": "Parks & water" } },
-    { "id": "religion", "cats": ["religion"], "name": { "de": "Moscheen & Kirchen", "tr": "Camiler & kiliseler", "en": "Mosques & churches" } },
-    { "id": "shopping", "cats": ["shopping", "market"], "name": { "de": "Shopping", "tr": "Alışveriş", "en": "Shopping" } },
-    { "id": "nightlife", "cats": ["nightlife"], "name": { "de": "Abends ausgehen", "tr": "Gece hayatı", "en": "Evenings out" } },
-    { "id": "neighbourhoods", "cats": ["quarter"], "name": { "de": "Viertel entdecken", "tr": "Semt gezisi", "en": "Neighbourhoods" } }
+    { "id": "museums", "icon": "museum", "cats": ["museum", "art"], "name": { "de": "Museen & Kunst", "tr": "Müze & sanat", "en": "Museums & art" } },
+    { "id": "history", "icon": "column", "cats": ["history", "palace", "monument"], "name": { "de": "Geschichte & Wahrzeichen", "tr": "Tarih & simge yapılar", "en": "History & landmarks" } },
+    { "id": "cafes", "icon": "cup", "cats": ["cafe"], "name": { "de": "Schöne Cafés", "tr": "Güzel kafeler", "en": "Lovely cafés" } },
+    { "id": "restaurants", "icon": "fork", "cats": ["restaurant"], "name": { "de": "Gut essen", "tr": "İyi yemek", "en": "Good food" } },
+    { "id": "markets", "icon": "basket", "cats": ["market"], "name": { "de": "Märkte", "tr": "Çarşı & pazar", "en": "Markets" } },
+    { "id": "nature", "icon": "leaf", "cats": ["nature", "park", "water"], "name": { "de": "Natur & Parks", "tr": "Doğa & parklar", "en": "Nature & parks" } },
+    { "id": "views", "icon": "eye", "cats": ["view"], "name": { "de": "Aussichten", "tr": "Manzara", "en": "Viewpoints" } },
+    { "id": "neighbourhoods", "icon": "map", "cats": ["quarter"], "name": { "de": "Viertel entdecken", "tr": "Semt gezisi", "en": "Neighbourhoods" } },
+    { "id": "religion", "icon": "dome", "cats": ["religion"], "name": { "de": "Moscheen & Kirchen", "tr": "Camiler & kiliseler", "en": "Mosques & churches" } }
   ]
 }
