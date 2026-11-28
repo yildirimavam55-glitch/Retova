@@ -34,33 +34,37 @@
 
   <main>
     <section class="hero">
-      <div class="wrap hero-grid">
-        <div class="hero-copy">
-          <p class="hero-badge" data-t="heroBadge">Kostenlos und ohne Anmeldung</p>
-          <h1 data-t="heroTitle">Dein Städtetrip. Fertig geplant.</h1>
-          <p class="lead" data-t="heroText"></p>
+      <div class="wrap">
+        <div class="hero-photo">
+          <img id="hero-img" alt="" width="1920" height="1080" fetchpriority="high" hidden>
+          <div class="hero-shade"></div>
+          <div class="hero-text">
+            <h1 data-t="heroTitle">Dein Städtetrip. Fertig geplant.</h1>
+            <p class="lead" data-t="heroText"></p>
+          </div>
+          <p class="hero-place"><span id="hero-place"></span> <span class="credit" id="hero-credit"></span></p>
+        </div>
 
-          <form class="search" id="planner" novalidate>
-            <div class="search-bar">
-              <div class="sf sf-city">
-                <label for="city" data-t="fieldCity">Wohin?</label>
-                <select id="city" required></select>
-              </div>
-              <div class="sf">
-                <label for="from" data-t="fieldFrom">Ankunft</label>
-                <input id="from" class="num" type="date" required>
-              </div>
-              <div class="sf">
-                <label for="to" data-t="fieldTo">Abreise</label>
-                <input id="to" class="num" type="date" required>
-              </div>
-              <button class="go" type="submit"><span data-t="submit">Plan erstellen</span></button>
+        <form class="search" id="planner" novalidate>
+          <div class="search-bar">
+            <div class="sf sf-city">
+              <label for="city" data-t="fieldCity">Wohin?</label>
+              <select id="city" required></select>
             </div>
-            <p class="error" id="form-error" role="alert"></p>
-
-            <p class="label" id="interests-label" data-t="fieldInterests">Was magst du?</p>
+            <div class="sf">
+              <label for="from" data-t="fieldFrom">Ankunft</label>
+              <input id="from" class="num" type="date" required>
+            </div>
+            <div class="sf">
+              <label for="to" data-t="fieldTo">Abreise</label>
+              <input id="to" class="num" type="date" required>
+            </div>
+            <button class="go" type="submit"><span data-t="submit">Plan erstellen</span></button>
+          </div>
+          <p class="error" id="form-error" role="alert"></p>
+          <div class="search-extra">
+            <p class="label" id="interests-label"><span data-t="fieldInterests">Was magst du?</span> <span class="opt" data-t="optional">optional</span></p>
             <div class="chips" id="interests" role="group" aria-labelledby="interests-label"></div>
-
             <details class="more">
               <summary data-t="moreOptions">Tempo und Auswahl</summary>
               <div class="more-grid">
@@ -80,18 +84,23 @@
                   </div>
                 </div>
               </div>
+              <p class="hint" id="focus-hint"></p>
             </details>
-            <p class="hint" id="focus-hint"></p>
-          </form>
-
-          <ul class="stats" id="stats"></ul>
-        </div>
-
-        <div class="hero-art" aria-hidden="true">
-          <div class="collage">
-            <img class="cl cl-a" id="cl-a" alt="" width="800" height="600" hidden>
-            <img class="cl cl-b" id="cl-b" alt="" width="800" height="600" hidden>
           </div>
+        </form>
+
+        <ul class="trust" id="trust">
+          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><strong data-t="trust1Title">Komplett kostenlos</strong><small data-t="trust1Text"></small></span></li>
+          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg><span><strong data-t="trust2Title">Keine persönlichen Daten</strong><small data-t="trust2Text"></small></span></li>
+          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><strong data-t="trust3Title">Geprüfte Öffnungszeiten</strong><small data-t="trust3Text"></small></span></li>
+          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><span><strong id="trust4"></strong><small data-t="trust4Text"></small></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="preview" id="so-gehts">
+      <div class="wrap preview-grid">
+        <div class="preview-art" aria-hidden="true">
           <div class="phone">
             <div class="phone-screen">
               <div class="app-top">
@@ -104,17 +113,16 @@
           <span class="float f-sun" data-t="floatHours">Öffnungszeiten geprüft</span>
           <span class="float f-mint" id="float-route"></span>
         </div>
-      </div>
-    </section>
-
-    <section class="steps" id="so-gehts">
-      <div class="wrap">
-        <h2 class="sec-title" data-t="howTitle">So einfach geht's</h2>
-        <ol class="step-cards">
-          <li class="s1"><span class="step-n">1</span><h3 data-t="how1Title"></h3><p data-t="how1Text"></p></li>
-          <li class="s2"><span class="step-n">2</span><h3 data-t="how2Title"></h3><p data-t="how2Text"></p></li>
-          <li class="s3"><span class="step-n">3</span><h3 data-t="how3Title"></h3><p data-t="how3Text"></p></li>
-        </ol>
+        <div class="preview-copy">
+          <h2 class="sec-title" data-t="previewTitle">So sieht dein Plan aus</h2>
+          <p class="lead-2" data-t="previewText"></p>
+          <ol class="howto">
+            <li><span class="step-n">1</span><div><h3 data-t="how1Title"></h3><p data-t="how1Text"></p></div></li>
+            <li><span class="step-n s2">2</span><div><h3 data-t="how2Title"></h3><p data-t="how2Text"></p></div></li>
+            <li><span class="step-n s3">3</span><div><h3 data-t="how3Title"></h3><p data-t="how3Text"></p></div></li>
+          </ol>
+          <a class="btn btn-main btn-auto" id="sample-link" href="#planner" data-t="sampleCta">Beispielplan ansehen</a>
+        </div>
       </div>
     </section>
 

@@ -11,6 +11,10 @@ on:
         description: "Städte (Slugs mit Leerzeichen, leer = alle aktiven)"
         required: false
         default: ""
+      only_photos:
+        description: "Nur Stadtfotos aktualisieren (schnell)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -31,7 +35,11 @@ jobs:
           node-version: 22
       - run: npm ci || npm install
       - name: Daten holen
+        if: github.event.inputs.only_photos != 'true'
         run: node tools/sync-pois.mjs ${{ github.event.inputs.cities }}
+      - name: Nur Stadtfotos
+        if: github.event.inputs.only_photos == 'true'
+        run: node tools/city-photos.mjs
       - name: Änderungen speichern
         id: commit
         run: |

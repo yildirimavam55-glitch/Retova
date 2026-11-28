@@ -11,6 +11,7 @@ import path from "node:path";
 import crypto from "node:crypto";
 import OpeningHours from "opening_hours";
 import { buildShowcase } from "./showcase.mjs";
+import { cityPhotos } from "./city-photos.mjs";
 
 const ROOT = path.join(path.dirname(new URL(import.meta.url).pathname), "..");
 const OUT = path.join(ROOT, "content", "cities");
@@ -285,19 +286,10 @@ for (const c of cfg.cities) {
   const r = results.find((x) => x.slug === c.slug);
   if (r) Object.assign(e, { ready: r.ready, count: r.count, withHours: r.withHours, withImg: r.withImg });
 }
-// Titelfotos der Städte
-try {
-  const wdc = await wikidata(cfg.cities.map((c) => c.wikidata).filter(Boolean));
-  const ph = await commons(Object.values(wdc).map((w) => w.image && w.image.replace(/_/g, " ")));
-  for (const c of cfg.cities) {
-    const img = wdc[c.wikidata]?.image && ph[wdc[c.wikidata].image.replace(/_/g, " ")];
-    const e = idx.cities.find((x) => x.slug === c.slug);
-    if (img && e) e.img = img;
-  }
-} catch (e) { console.log("Stadtfotos: " + e.message); }
 idx.updated = new Date().toISOString().slice(0, 10);
 fs.writeFileSync(idxFile, JSON.stringify(idx, null, 2) + "\n");
 
+try { await cityPhotos(); } catch (e) { console.log("Stadtfotos: " + e.message); }
 try { buildShowcase(); } catch (e) { console.log("Showcase: " + e.message); }
 
 console.log("\nBericht:");

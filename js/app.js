@@ -181,12 +181,9 @@
     }
     interestHint();
 
-    // Kennzahlen aus den echten Daten
-    const places = ready.reduce((s, c) => s + (c.count || 0), 0);
-    const photos = ready.reduce((s, c) => s + (c.withImg || 0), 0);
-    const stats = [[nf(ready.length), T("statCities")], [nf(places), T("statPlaces")]];
-    if (photos) stats.push([nf(photos), T("statPhotos")]);
-    $("#stats").innerHTML = stats.map(([v, l]) => `<li><strong class="num">${esc(v)}</strong> ${esc(l)}</li>`).join("");
+    // Vertrauensleiste: echte Zahlen
+    const places = ready.reduce((sum, c) => sum + (c.count || 0), 0);
+    $("#trust4").textContent = T("trust4Title", { n: nf(places), c: nf(ready.length) });
 
     // Wie reist du? – je Interesse ein echtes Foto aus den Daten
     const show = index.showcase || {};
@@ -230,15 +227,24 @@
       renderHome.done = true;
     }
 
-    // Startbild: Handy mit echtem Beispieltag + Foto-Collage
+    // Startbild: großes Stadtfoto (wechselt täglich) + Handy mit echtem Beispieltag
     try {
-      const withImg = ready.filter((c) => c.img);
-      const first = withImg[0] || ready[0];
-      [["#cl-a", withImg[1]], ["#cl-b", withImg[2]]].forEach(([sel, c]) => {
-        const el = $(sel);
-        if (c && c.img) { el.src = c.img.src; el.referrerPolicy = "no-referrer"; el.hidden = false; }
-      });
+      const pool = (site.heroCities || []).map((slug) => ready.find((c) => c.slug === slug && c.img)).filter(Boolean);
+      const dayNo = Math.floor(Date.now() / 864e5);
+      const hero = pool.length ? pool[dayNo % pool.length] : ready.find((c) => c.img);
+      if (hero && hero.img) {
+        const im = $("#hero-img");
+        im.referrerPolicy = "no-referrer";
+        im.src = hero.img.src;
+        im.alt = loc(hero.name);
+        im.hidden = false;
+        $("#hero-place").textContent = hero.img.caption ? `${loc(hero.img.caption)}, ${loc(hero.name)}` : loc(hero.name);
+        $("#hero-credit").innerHTML = credit(hero.img);
+        if (!$("#city").value && !params.get("city")) $("#city").value = hero.slug; // Stadt aus dem Titelbild vorauswählen
+      }
+      const first = hero || ready[0];
       if (first) {
+        $("#sample-link").href = planHref(first.slug);
         demoCity = demoCity && demoCity.slug === first.slug ? demoCity : await get(`content/cities/${first.slug}.json`);
         const iso = isoPlus(14);
         const [day] = Planner.plan(demoCity, { from: iso, to: iso, interests: [], pace: "normal", seed: 1 }, settings);
