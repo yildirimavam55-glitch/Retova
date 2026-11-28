@@ -27,7 +27,8 @@
           "tr": "Ayasofya",
           "en": "Hagia Sophia"
         }
-      }
+      },
+      "featured": true
     },
     {
       "slug": "berlin",
@@ -49,7 +50,8 @@
         "lic": "CC BY-SA 3.0",
         "page": "https://commons.wikimedia.org/wiki/File:Cityscape_Berlin.jpg",
         "file": "Cityscape Berlin.jpg"
-      }
+      },
+      "featured": true
     },
     {
       "slug": "rom",
@@ -71,7 +73,8 @@
         "lic": "CC BY-SA 2.0",
         "page": "https://commons.wikimedia.org/wiki/File:Rome_Skyline_(8012016319).jpg",
         "file": "Rome Skyline (8012016319).jpg"
-      }
+      },
+      "featured": true
     },
     {
       "slug": "paris",
@@ -93,7 +96,8 @@
         "lic": "CC BY-SA 2.0",
         "page": "https://commons.wikimedia.org/wiki/File:La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques,_Paris_ao%C3%BBt_2014_(2).jpg",
         "file": "La Tour Eiffel vue de la Tour Saint-Jacques, Paris août 2014 (2).jpg"
-      }
+      },
+      "featured": true
     },
     {
       "slug": "barcelona",
@@ -115,7 +119,8 @@
         "lic": "CC BY 2.0",
         "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_La_Sagrada_Familia,_Barcelona,_Spain_(51227006134).jpg",
         "file": "Aerial view of La Sagrada Familia, Barcelona, Spain (51227006134).jpg"
-      }
+      },
+      "featured": true
     },
     {
       "slug": "london",
@@ -137,7 +142,8 @@
         "lic": "CC BY-SA 3.0",
         "page": "https://commons.wikimedia.org/wiki/File:London_Skyline_(125508655).jpeg",
         "file": "London Skyline (125508655).jpeg"
-      }
+      },
+      "featured": true
     },
     {
       "slug": "amsterdam",
@@ -159,7 +165,8 @@
         "lic": "Attribution",
         "page": "https://commons.wikimedia.org/wiki/File:Amsterdam_airphoto.jpg",
         "file": "Amsterdam airphoto.jpg"
-      }
+      },
+      "featured": true
     },
     {
       "slug": "wien",
@@ -181,7 +188,8 @@
         "lic": "CC BY-SA 4.0",
         "page": "https://commons.wikimedia.org/wiki/File:Wien_katedra_sw_Szczepana_widok_z_wiezy_6.jpg",
         "file": "Wien katedra sw Szczepana widok z wiezy 6.jpg"
-      }
+      },
+      "featured": true
     },
     {
       "slug": "prag",
@@ -203,7 +211,8 @@
         "lic": "CC BY-SA 4.0",
         "page": "https://commons.wikimedia.org/wiki/File:Pet%C5%99%C3%ADn_Tower_View_IMG_3020.JPG",
         "file": "Petřín Tower View IMG 3020.JPG"
-      }
+      },
+      "featured": true
     },
     {
       "slug": "lissabon",
@@ -230,7 +239,668 @@
           "tr": "Belém Kulesi",
           "en": "Tower of Belém"
         }
-      }
+      },
+      "featured": true
+    },
+    {
+      "slug": "hamburg",
+      "ready": false,
+      "country": "DE",
+      "name": {
+        "de": "Hamburg",
+        "tr": "Hamburg",
+        "en": "Hamburg"
+      },
+      "featured": false
+    },
+    {
+      "slug": "muenchen",
+      "ready": false,
+      "country": "DE",
+      "name": {
+        "de": "München",
+        "tr": "Münih",
+        "en": "Munich"
+      },
+      "featured": false
+    },
+    {
+      "slug": "koeln",
+      "ready": false,
+      "country": "DE",
+      "name": {
+        "de": "Köln",
+        "tr": "Köln",
+        "en": "Cologne"
+      },
+      "featured": false
+    },
+    {
+      "slug": "frankfurt",
+      "ready": false,
+      "country": "DE",
+      "name": {
+        "de": "Frankfurt am Main",
+        "tr": "Frankfurt",
+        "en": "Frankfurt"
+      },
+      "featured": false
+    },
+    {
+      "slug": "dresden",
+      "ready": false,
+      "country": "DE",
+      "name": {
+        "de": "Dresden",
+        "tr": "Dresden",
+        "en": "Dresden"
+      },
+      "featured": false
+    },
+    {
+      "slug": "antalya",
+      "ready": false,
+      "country": "TR",
+      "name": {
+        "de": "Antalya",
+        "tr": "Antalya",
+        "en": "Antalya"
+      },
+      "featured": false
+    },
+    {
+      "slug": "izmir",
+      "ready": false,
+      "country": "TR",
+      "name": {
+        "de": "Izmir",
+        "tr": "İzmir",
+        "en": "Izmir"
+      },
+      "featured": false
+    },
+    {
+      "slug": "edirne",
+      "ready": false,
+      "country": "TR",
+      "name": {
+        "de": "Edirne",
+        "tr": "Edirne",
+        "en": "Edirne"
+      },
+      "featured": false
+    },
+    {
+      "slug": "mailand",
+      "ready": false,
+      "country": "IT",
+      "name": {
+        "de": "Mailand",
+        "tr": "Milano",
+        "en": "Milan"
+      },
+      "featured": false
+    },
+    {
+      "slug": "venedig",
+      "ready": false,
+      "country": "IT",
+      "name": {
+        "de": "Venedig",
+        "tr": "Venedik",
+        "en": "Venice"
+      },
+      "featured": false
+    },
+    {
+      "slug": "florenz",
+      "ready": false,
+      "country": "IT",
+      "name": {
+        "de": "Florenz",
+        "tr": "Floransa",
+        "en": "Florence"
+      },
+      "featured": false
+    },
+    {
+      "slug": "neapel",
+      "ready": false,
+      "country": "IT",
+      "name": {
+        "de": "Neapel",
+        "tr": "Napoli",
+        "en": "Naples"
+      },
+      "featured": false
+    },
+    {
+      "slug": "bologna",
+      "ready": false,
+      "country": "IT",
+      "name": {
+        "de": "Bologna",
+        "tr": "Bologna",
+        "en": "Bologna"
+      },
+      "featured": false
+    },
+    {
+      "slug": "verona",
+      "ready": false,
+      "country": "IT",
+      "name": {
+        "de": "Verona",
+        "tr": "Verona",
+        "en": "Verona"
+      },
+      "featured": false
+    },
+    {
+      "slug": "madrid",
+      "ready": false,
+      "country": "ES",
+      "name": {
+        "de": "Madrid",
+        "tr": "Madrid",
+        "en": "Madrid"
+      },
+      "featured": false
+    },
+    {
+      "slug": "sevilla",
+      "ready": false,
+      "country": "ES",
+      "name": {
+        "de": "Sevilla",
+        "tr": "Sevilla",
+        "en": "Seville"
+      },
+      "featured": false
+    },
+    {
+      "slug": "valencia",
+      "ready": false,
+      "country": "ES",
+      "name": {
+        "de": "Valencia",
+        "tr": "Valensiya",
+        "en": "Valencia"
+      },
+      "featured": false
+    },
+    {
+      "slug": "malaga",
+      "ready": false,
+      "country": "ES",
+      "name": {
+        "de": "Málaga",
+        "tr": "Malaga",
+        "en": "Málaga"
+      },
+      "featured": false
+    },
+    {
+      "slug": "granada",
+      "ready": false,
+      "country": "ES",
+      "name": {
+        "de": "Granada",
+        "tr": "Granada",
+        "en": "Granada"
+      },
+      "featured": false
+    },
+    {
+      "slug": "palma",
+      "ready": false,
+      "country": "ES",
+      "name": {
+        "de": "Palma",
+        "tr": "Palma",
+        "en": "Palma"
+      },
+      "featured": false
+    },
+    {
+      "slug": "nizza",
+      "ready": false,
+      "country": "FR",
+      "name": {
+        "de": "Nizza",
+        "tr": "Nice",
+        "en": "Nice"
+      },
+      "featured": false
+    },
+    {
+      "slug": "lyon",
+      "ready": false,
+      "country": "FR",
+      "name": {
+        "de": "Lyon",
+        "tr": "Lyon",
+        "en": "Lyon"
+      },
+      "featured": false
+    },
+    {
+      "slug": "marseille",
+      "ready": false,
+      "country": "FR",
+      "name": {
+        "de": "Marseille",
+        "tr": "Marsilya",
+        "en": "Marseille"
+      },
+      "featured": false
+    },
+    {
+      "slug": "bordeaux",
+      "ready": false,
+      "country": "FR",
+      "name": {
+        "de": "Bordeaux",
+        "tr": "Bordeaux",
+        "en": "Bordeaux"
+      },
+      "featured": false
+    },
+    {
+      "slug": "strassburg",
+      "ready": false,
+      "country": "FR",
+      "name": {
+        "de": "Straßburg",
+        "tr": "Strazburg",
+        "en": "Strasbourg"
+      },
+      "featured": false
+    },
+    {
+      "slug": "edinburgh",
+      "ready": false,
+      "country": "GB",
+      "name": {
+        "de": "Edinburgh",
+        "tr": "Edinburgh",
+        "en": "Edinburgh"
+      },
+      "featured": false
+    },
+    {
+      "slug": "dublin",
+      "ready": false,
+      "country": "IE",
+      "name": {
+        "de": "Dublin",
+        "tr": "Dublin",
+        "en": "Dublin"
+      },
+      "featured": false
+    },
+    {
+      "slug": "bruessel",
+      "ready": false,
+      "country": "BE",
+      "name": {
+        "de": "Brüssel",
+        "tr": "Brüksel",
+        "en": "Brussels"
+      },
+      "featured": false
+    },
+    {
+      "slug": "bruegge",
+      "ready": false,
+      "country": "BE",
+      "name": {
+        "de": "Brügge",
+        "tr": "Brugge",
+        "en": "Bruges"
+      },
+      "featured": false
+    },
+    {
+      "slug": "rotterdam",
+      "ready": false,
+      "country": "NL",
+      "name": {
+        "de": "Rotterdam",
+        "tr": "Rotterdam",
+        "en": "Rotterdam"
+      },
+      "featured": false
+    },
+    {
+      "slug": "zuerich",
+      "ready": false,
+      "country": "CH",
+      "name": {
+        "de": "Zürich",
+        "tr": "Zürih",
+        "en": "Zurich"
+      },
+      "featured": false
+    },
+    {
+      "slug": "genf",
+      "ready": false,
+      "country": "CH",
+      "name": {
+        "de": "Genf",
+        "tr": "Cenevre",
+        "en": "Geneva"
+      },
+      "featured": false
+    },
+    {
+      "slug": "luzern",
+      "ready": false,
+      "country": "CH",
+      "name": {
+        "de": "Luzern",
+        "tr": "Luzern",
+        "en": "Lucerne"
+      },
+      "featured": false
+    },
+    {
+      "slug": "salzburg",
+      "ready": false,
+      "country": "AT",
+      "name": {
+        "de": "Salzburg",
+        "tr": "Salzburg",
+        "en": "Salzburg"
+      },
+      "featured": false
+    },
+    {
+      "slug": "innsbruck",
+      "ready": false,
+      "country": "AT",
+      "name": {
+        "de": "Innsbruck",
+        "tr": "Innsbruck",
+        "en": "Innsbruck"
+      },
+      "featured": false
+    },
+    {
+      "slug": "budapest",
+      "ready": false,
+      "country": "HU",
+      "name": {
+        "de": "Budapest",
+        "tr": "Budapeşte",
+        "en": "Budapest"
+      },
+      "featured": false
+    },
+    {
+      "slug": "krakau",
+      "ready": false,
+      "country": "PL",
+      "name": {
+        "de": "Krakau",
+        "tr": "Krakov",
+        "en": "Kraków"
+      },
+      "featured": false
+    },
+    {
+      "slug": "warschau",
+      "ready": false,
+      "country": "PL",
+      "name": {
+        "de": "Warschau",
+        "tr": "Varşova",
+        "en": "Warsaw"
+      },
+      "featured": false
+    },
+    {
+      "slug": "danzig",
+      "ready": false,
+      "country": "PL",
+      "name": {
+        "de": "Danzig",
+        "tr": "Gdańsk",
+        "en": "Gdańsk"
+      },
+      "featured": false
+    },
+    {
+      "slug": "bratislava",
+      "ready": false,
+      "country": "SK",
+      "name": {
+        "de": "Bratislava",
+        "tr": "Bratislava",
+        "en": "Bratislava"
+      },
+      "featured": false
+    },
+    {
+      "slug": "ljubljana",
+      "ready": false,
+      "country": "SI",
+      "name": {
+        "de": "Ljubljana",
+        "tr": "Ljubljana",
+        "en": "Ljubljana"
+      },
+      "featured": false
+    },
+    {
+      "slug": "zagreb",
+      "ready": false,
+      "country": "HR",
+      "name": {
+        "de": "Zagreb",
+        "tr": "Zagreb",
+        "en": "Zagreb"
+      },
+      "featured": false
+    },
+    {
+      "slug": "dubrovnik",
+      "ready": false,
+      "country": "HR",
+      "name": {
+        "de": "Dubrovnik",
+        "tr": "Dubrovnik",
+        "en": "Dubrovnik"
+      },
+      "featured": false
+    },
+    {
+      "slug": "split",
+      "ready": false,
+      "country": "HR",
+      "name": {
+        "de": "Split",
+        "tr": "Split",
+        "en": "Split"
+      },
+      "featured": false
+    },
+    {
+      "slug": "belgrad",
+      "ready": false,
+      "country": "RS",
+      "name": {
+        "de": "Belgrad",
+        "tr": "Belgrad",
+        "en": "Belgrade"
+      },
+      "featured": false
+    },
+    {
+      "slug": "sarajevo",
+      "ready": false,
+      "country": "BA",
+      "name": {
+        "de": "Sarajevo",
+        "tr": "Saraybosna",
+        "en": "Sarajevo"
+      },
+      "featured": false
+    },
+    {
+      "slug": "sofia",
+      "ready": false,
+      "country": "BG",
+      "name": {
+        "de": "Sofia",
+        "tr": "Sofya",
+        "en": "Sofia"
+      },
+      "featured": false
+    },
+    {
+      "slug": "bukarest",
+      "ready": false,
+      "country": "RO",
+      "name": {
+        "de": "Bukarest",
+        "tr": "Bükreş",
+        "en": "Bucharest"
+      },
+      "featured": false
+    },
+    {
+      "slug": "athen",
+      "ready": false,
+      "country": "GR",
+      "name": {
+        "de": "Athen",
+        "tr": "Atina",
+        "en": "Athens"
+      },
+      "featured": false
+    },
+    {
+      "slug": "thessaloniki",
+      "ready": false,
+      "country": "GR",
+      "name": {
+        "de": "Thessaloniki",
+        "tr": "Selanik",
+        "en": "Thessaloniki"
+      },
+      "featured": false
+    },
+    {
+      "slug": "porto",
+      "ready": false,
+      "country": "PT",
+      "name": {
+        "de": "Porto",
+        "tr": "Porto",
+        "en": "Porto"
+      },
+      "featured": false
+    },
+    {
+      "slug": "kopenhagen",
+      "ready": false,
+      "country": "DK",
+      "name": {
+        "de": "Kopenhagen",
+        "tr": "Kopenhag",
+        "en": "Copenhagen"
+      },
+      "featured": false
+    },
+    {
+      "slug": "stockholm",
+      "ready": false,
+      "country": "SE",
+      "name": {
+        "de": "Stockholm",
+        "tr": "Stokholm",
+        "en": "Stockholm"
+      },
+      "featured": false
+    },
+    {
+      "slug": "oslo",
+      "ready": false,
+      "country": "NO",
+      "name": {
+        "de": "Oslo",
+        "tr": "Oslo",
+        "en": "Oslo"
+      },
+      "featured": false
+    },
+    {
+      "slug": "helsinki",
+      "ready": false,
+      "country": "FI",
+      "name": {
+        "de": "Helsinki",
+        "tr": "Helsinki",
+        "en": "Helsinki"
+      },
+      "featured": false
+    },
+    {
+      "slug": "reykjavik",
+      "ready": false,
+      "country": "IS",
+      "name": {
+        "de": "Reykjavík",
+        "tr": "Reykjavik",
+        "en": "Reykjavík"
+      },
+      "featured": false
+    },
+    {
+      "slug": "tallinn",
+      "ready": false,
+      "country": "EE",
+      "name": {
+        "de": "Tallinn",
+        "tr": "Tallinn",
+        "en": "Tallinn"
+      },
+      "featured": false
+    },
+    {
+      "slug": "riga",
+      "ready": false,
+      "country": "LV",
+      "name": {
+        "de": "Riga",
+        "tr": "Riga",
+        "en": "Riga"
+      },
+      "featured": false
+    },
+    {
+      "slug": "vilnius",
+      "ready": false,
+      "country": "LT",
+      "name": {
+        "de": "Vilnius",
+        "tr": "Vilnius",
+        "en": "Vilnius"
+      },
+      "featured": false
+    },
+    {
+      "slug": "valletta",
+      "ready": false,
+      "country": "MT",
+      "name": {
+        "de": "Valletta",
+        "tr": "Valletta",
+        "en": "Valletta"
+      },
+      "featured": false
     }
   ]
 }

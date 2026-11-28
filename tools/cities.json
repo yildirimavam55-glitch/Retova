@@ -17,7 +17,8 @@
         "tr": "İstanbul",
         "en": "Istanbul"
       },
-      "wikidata": "Q406"
+      "wikidata": "Q406",
+      "featured": true
     },
     {
       "slug": "berlin",
@@ -35,7 +36,8 @@
         "tr": "Berlin",
         "en": "Berlin"
       },
-      "wikidata": "Q64"
+      "wikidata": "Q64",
+      "featured": true
     },
     {
       "slug": "rom",
@@ -53,7 +55,8 @@
         "tr": "Roma",
         "en": "Rome"
       },
-      "wikidata": "Q220"
+      "wikidata": "Q220",
+      "featured": true
     },
     {
       "slug": "paris",
@@ -71,7 +74,8 @@
         "tr": "Paris",
         "en": "Paris"
       },
-      "wikidata": "Q90"
+      "wikidata": "Q90",
+      "featured": true
     },
     {
       "slug": "barcelona",
@@ -89,7 +93,8 @@
         "tr": "Barselona",
         "en": "Barcelona"
       },
-      "wikidata": "Q1492"
+      "wikidata": "Q1492",
+      "featured": true
     },
     {
       "slug": "london",
@@ -107,7 +112,8 @@
         "tr": "Londra",
         "en": "London"
       },
-      "wikidata": "Q84"
+      "wikidata": "Q84",
+      "featured": true
     },
     {
       "slug": "amsterdam",
@@ -125,7 +131,8 @@
         "tr": "Amsterdam",
         "en": "Amsterdam"
       },
-      "wikidata": "Q727"
+      "wikidata": "Q727",
+      "featured": true
     },
     {
       "slug": "wien",
@@ -143,7 +150,8 @@
         "tr": "Viyana",
         "en": "Vienna"
       },
-      "wikidata": "Q1741"
+      "wikidata": "Q1741",
+      "featured": true
     },
     {
       "slug": "prag",
@@ -161,7 +169,8 @@
         "tr": "Prag",
         "en": "Prague"
       },
-      "wikidata": "Q1085"
+      "wikidata": "Q1085",
+      "featured": true
     },
     {
       "slug": "lissabon",
@@ -179,7 +188,1088 @@
         "tr": "Lizbon",
         "en": "Lisbon"
       },
-      "wikidata": "Q597"
+      "wikidata": "Q597",
+      "featured": true
+    },
+    {
+      "slug": "hamburg",
+      "country": "DE",
+      "tz": "Europe/Berlin",
+      "active": true,
+      "bbox": [
+        53.501,
+        9.91,
+        53.601,
+        10.078
+      ],
+      "name": {
+        "de": "Hamburg",
+        "tr": "Hamburg",
+        "en": "Hamburg"
+      },
+      "wikidata": "Q1055"
+    },
+    {
+      "slug": "muenchen",
+      "country": "DE",
+      "tz": "Europe/Berlin",
+      "active": true,
+      "bbox": [
+        48.087,
+        11.501,
+        48.187,
+        11.65
+      ],
+      "name": {
+        "de": "München",
+        "tr": "Münih",
+        "en": "Munich"
+      },
+      "wikidata": "Q1726"
+    },
+    {
+      "slug": "koeln",
+      "country": "DE",
+      "tz": "Europe/Berlin",
+      "active": true,
+      "bbox": [
+        50.903,
+        6.905,
+        50.972,
+        7.016
+      ],
+      "name": {
+        "de": "Köln",
+        "tr": "Köln",
+        "en": "Cologne"
+      },
+      "wikidata": "Q365"
+    },
+    {
+      "slug": "frankfurt",
+      "country": "DE",
+      "tz": "Europe/Berlin",
+      "active": true,
+      "bbox": [
+        50.076,
+        8.628,
+        50.146,
+        8.737
+      ],
+      "name": {
+        "de": "Frankfurt am Main",
+        "tr": "Frankfurt",
+        "en": "Frankfurt"
+      },
+      "wikidata": "Q1794"
+    },
+    {
+      "slug": "dresden",
+      "country": "DE",
+      "tz": "Europe/Berlin",
+      "active": true,
+      "bbox": [
+        51.015,
+        13.682,
+        51.085,
+        13.793
+      ],
+      "name": {
+        "de": "Dresden",
+        "tr": "Dresden",
+        "en": "Dresden"
+      },
+      "wikidata": "Q1731"
+    },
+    {
+      "slug": "antalya",
+      "country": "TR",
+      "tz": "Europe/Istanbul",
+      "active": true,
+      "bbox": [
+        36.852,
+        30.659,
+        36.921,
+        30.747
+      ],
+      "name": {
+        "de": "Antalya",
+        "tr": "Antalya",
+        "en": "Antalya"
+      },
+      "wikidata": "Q35071"
+    },
+    {
+      "slug": "izmir",
+      "country": "TR",
+      "tz": "Europe/Istanbul",
+      "active": true,
+      "bbox": [
+        38.389,
+        27.098,
+        38.459,
+        27.187
+      ],
+      "name": {
+        "de": "Izmir",
+        "tr": "İzmir",
+        "en": "Izmir"
+      },
+      "wikidata": "Q35997"
+    },
+    {
+      "slug": "edirne",
+      "country": "TR",
+      "tz": "Europe/Istanbul",
+      "active": true,
+      "bbox": [
+        41.655,
+        26.526,
+        41.699,
+        26.585
+      ],
+      "name": {
+        "de": "Edirne",
+        "tr": "Edirne",
+        "en": "Edirne"
+      },
+      "wikidata": "Q131694"
+    },
+    {
+      "slug": "mailand",
+      "country": "IT",
+      "tz": "Europe/Rome",
+      "active": true,
+      "bbox": [
+        45.414,
+        9.119,
+        45.514,
+        9.261
+      ],
+      "name": {
+        "de": "Mailand",
+        "tr": "Milano",
+        "en": "Milan"
+      },
+      "wikidata": "Q490"
+    },
+    {
+      "slug": "venedig",
+      "country": "IT",
+      "tz": "Europe/Rome",
+      "active": true,
+      "bbox": [
+        45.415,
+        12.301,
+        45.459,
+        12.364
+      ],
+      "name": {
+        "de": "Venedig",
+        "tr": "Venedik",
+        "en": "Venice"
+      },
+      "wikidata": "Q641"
+    },
+    {
+      "slug": "florenz",
+      "country": "IT",
+      "tz": "Europe/Rome",
+      "active": true,
+      "bbox": [
+        43.748,
+        11.225,
+        43.792,
+        11.286
+      ],
+      "name": {
+        "de": "Florenz",
+        "tr": "Floransa",
+        "en": "Florence"
+      },
+      "wikidata": "Q2044"
+    },
+    {
+      "slug": "neapel",
+      "country": "IT",
+      "tz": "Europe/Rome",
+      "active": true,
+      "bbox": [
+        40.817,
+        14.222,
+        40.887,
+        14.314
+      ],
+      "name": {
+        "de": "Neapel",
+        "tr": "Napoli",
+        "en": "Naples"
+      },
+      "wikidata": "Q2634"
+    },
+    {
+      "slug": "bologna",
+      "country": "IT",
+      "tz": "Europe/Rome",
+      "active": true,
+      "bbox": [
+        44.473,
+        11.312,
+        44.517,
+        11.373
+      ],
+      "name": {
+        "de": "Bologna",
+        "tr": "Bologna",
+        "en": "Bologna"
+      },
+      "wikidata": "Q1891"
+    },
+    {
+      "slug": "verona",
+      "country": "IT",
+      "tz": "Europe/Rome",
+      "active": true,
+      "bbox": [
+        45.416,
+        10.96,
+        45.46,
+        11.023
+      ],
+      "name": {
+        "de": "Verona",
+        "tr": "Verona",
+        "en": "Verona"
+      },
+      "wikidata": "Q2028"
+    },
+    {
+      "slug": "madrid",
+      "country": "ES",
+      "tz": "Europe/Madrid",
+      "active": true,
+      "bbox": [
+        40.367,
+        -3.769,
+        40.467,
+        -3.638
+      ],
+      "name": {
+        "de": "Madrid",
+        "tr": "Madrid",
+        "en": "Madrid"
+      },
+      "wikidata": "Q2807"
+    },
+    {
+      "slug": "sevilla",
+      "country": "ES",
+      "tz": "Europe/Madrid",
+      "active": true,
+      "bbox": [
+        37.354,
+        -6.029,
+        37.424,
+        -5.94
+      ],
+      "name": {
+        "de": "Sevilla",
+        "tr": "Sevilla",
+        "en": "Seville"
+      },
+      "wikidata": "Q8717"
+    },
+    {
+      "slug": "valencia",
+      "country": "ES",
+      "tz": "Europe/Madrid",
+      "active": true,
+      "bbox": [
+        39.435,
+        -0.422,
+        39.505,
+        -0.331
+      ],
+      "name": {
+        "de": "Valencia",
+        "tr": "Valensiya",
+        "en": "Valencia"
+      },
+      "wikidata": "Q8818"
+    },
+    {
+      "slug": "malaga",
+      "country": "ES",
+      "tz": "Europe/Madrid",
+      "active": true,
+      "bbox": [
+        36.686,
+        -4.465,
+        36.756,
+        -4.378
+      ],
+      "name": {
+        "de": "Málaga",
+        "tr": "Malaga",
+        "en": "Málaga"
+      },
+      "wikidata": "Q8851"
+    },
+    {
+      "slug": "granada",
+      "country": "ES",
+      "tz": "Europe/Madrid",
+      "active": true,
+      "bbox": [
+        37.155,
+        -3.626,
+        37.199,
+        -3.571
+      ],
+      "name": {
+        "de": "Granada",
+        "tr": "Granada",
+        "en": "Granada"
+      },
+      "wikidata": "Q8810"
+    },
+    {
+      "slug": "palma",
+      "country": "ES",
+      "tz": "Europe/Madrid",
+      "active": true,
+      "bbox": [
+        39.535,
+        2.605,
+        39.605,
+        2.696
+      ],
+      "name": {
+        "de": "Palma",
+        "tr": "Palma",
+        "en": "Palma"
+      },
+      "wikidata": "Q8826"
+    },
+    {
+      "slug": "nizza",
+      "country": "FR",
+      "tz": "Europe/Paris",
+      "active": true,
+      "bbox": [
+        43.675,
+        7.214,
+        43.745,
+        7.31
+      ],
+      "name": {
+        "de": "Nizza",
+        "tr": "Nice",
+        "en": "Nice"
+      },
+      "wikidata": "Q33959"
+    },
+    {
+      "slug": "lyon",
+      "country": "FR",
+      "tz": "Europe/Paris",
+      "active": true,
+      "bbox": [
+        45.729,
+        4.786,
+        45.799,
+        4.886
+      ],
+      "name": {
+        "de": "Lyon",
+        "tr": "Lyon",
+        "en": "Lyon"
+      },
+      "wikidata": "Q456"
+    },
+    {
+      "slug": "marseille",
+      "country": "FR",
+      "tz": "Europe/Paris",
+      "active": true,
+      "bbox": [
+        43.262,
+        5.322,
+        43.331,
+        5.418
+      ],
+      "name": {
+        "de": "Marseille",
+        "tr": "Marsilya",
+        "en": "Marseille"
+      },
+      "wikidata": "Q23482"
+    },
+    {
+      "slug": "bordeaux",
+      "country": "FR",
+      "tz": "Europe/Paris",
+      "active": true,
+      "bbox": [
+        44.803,
+        -0.629,
+        44.873,
+        -0.53
+      ],
+      "name": {
+        "de": "Bordeaux",
+        "tr": "Bordeaux",
+        "en": "Bordeaux"
+      },
+      "wikidata": "Q1479"
+    },
+    {
+      "slug": "strassburg",
+      "country": "FR",
+      "tz": "Europe/Paris",
+      "active": true,
+      "bbox": [
+        48.551,
+        7.719,
+        48.595,
+        7.785
+      ],
+      "name": {
+        "de": "Straßburg",
+        "tr": "Strazburg",
+        "en": "Strasbourg"
+      },
+      "wikidata": "Q6602"
+    },
+    {
+      "slug": "edinburgh",
+      "country": "GB",
+      "tz": "Europe/London",
+      "active": true,
+      "bbox": [
+        55.918,
+        -3.251,
+        55.988,
+        -3.126
+      ],
+      "name": {
+        "de": "Edinburgh",
+        "tr": "Edinburgh",
+        "en": "Edinburgh"
+      },
+      "wikidata": "Q23436"
+    },
+    {
+      "slug": "dublin",
+      "country": "IE",
+      "tz": "Europe/Dublin",
+      "active": true,
+      "bbox": [
+        53.315,
+        -6.319,
+        53.385,
+        -6.202
+      ],
+      "name": {
+        "de": "Dublin",
+        "tr": "Dublin",
+        "en": "Dublin"
+      },
+      "wikidata": "Q1761"
+    },
+    {
+      "slug": "bruessel",
+      "country": "BE",
+      "tz": "Europe/Brussels",
+      "active": true,
+      "bbox": [
+        50.815,
+        4.296,
+        50.885,
+        4.407
+      ],
+      "name": {
+        "de": "Brüssel",
+        "tr": "Brüksel",
+        "en": "Brussels"
+      },
+      "wikidata": "Q239"
+    },
+    {
+      "slug": "bruegge",
+      "country": "BE",
+      "tz": "Europe/Brussels",
+      "active": true,
+      "bbox": [
+        51.187,
+        3.19,
+        51.231,
+        3.26
+      ],
+      "name": {
+        "de": "Brügge",
+        "tr": "Brugge",
+        "en": "Bruges"
+      },
+      "wikidata": "Q12994"
+    },
+    {
+      "slug": "rotterdam",
+      "country": "NL",
+      "tz": "Europe/Amsterdam",
+      "active": true,
+      "bbox": [
+        51.889,
+        4.421,
+        51.959,
+        4.534
+      ],
+      "name": {
+        "de": "Rotterdam",
+        "tr": "Rotterdam",
+        "en": "Rotterdam"
+      },
+      "wikidata": "Q34370"
+    },
+    {
+      "slug": "zuerich",
+      "country": "CH",
+      "tz": "Europe/Zurich",
+      "active": true,
+      "bbox": [
+        47.342,
+        8.49,
+        47.412,
+        8.593
+      ],
+      "name": {
+        "de": "Zürich",
+        "tr": "Zürih",
+        "en": "Zurich"
+      },
+      "wikidata": "Q72"
+    },
+    {
+      "slug": "genf",
+      "country": "CH",
+      "tz": "Europe/Zurich",
+      "active": true,
+      "bbox": [
+        46.182,
+        6.111,
+        46.226,
+        6.175
+      ],
+      "name": {
+        "de": "Genf",
+        "tr": "Cenevre",
+        "en": "Geneva"
+      },
+      "wikidata": "Q71"
+    },
+    {
+      "slug": "luzern",
+      "country": "CH",
+      "tz": "Europe/Zurich",
+      "active": true,
+      "bbox": [
+        47.028,
+        8.277,
+        47.072,
+        8.342
+      ],
+      "name": {
+        "de": "Luzern",
+        "tr": "Luzern",
+        "en": "Lucerne"
+      },
+      "wikidata": "Q4191"
+    },
+    {
+      "slug": "salzburg",
+      "country": "AT",
+      "tz": "Europe/Vienna",
+      "active": true,
+      "bbox": [
+        47.788,
+        13.022,
+        47.831,
+        13.088
+      ],
+      "name": {
+        "de": "Salzburg",
+        "tr": "Salzburg",
+        "en": "Salzburg"
+      },
+      "wikidata": "Q34713"
+    },
+    {
+      "slug": "innsbruck",
+      "country": "AT",
+      "tz": "Europe/Vienna",
+      "active": true,
+      "bbox": [
+        47.247,
+        11.372,
+        47.291,
+        11.437
+      ],
+      "name": {
+        "de": "Innsbruck",
+        "tr": "Innsbruck",
+        "en": "Innsbruck"
+      },
+      "wikidata": "Q1735"
+    },
+    {
+      "slug": "budapest",
+      "country": "HU",
+      "tz": "Europe/Budapest",
+      "active": true,
+      "bbox": [
+        47.448,
+        18.966,
+        47.548,
+        19.114
+      ],
+      "name": {
+        "de": "Budapest",
+        "tr": "Budapeşte",
+        "en": "Budapest"
+      },
+      "wikidata": "Q1781"
+    },
+    {
+      "slug": "krakau",
+      "country": "PL",
+      "tz": "Europe/Warsaw",
+      "active": true,
+      "bbox": [
+        50.03,
+        19.89,
+        50.1,
+        20.0
+      ],
+      "name": {
+        "de": "Krakau",
+        "tr": "Krakov",
+        "en": "Kraków"
+      },
+      "wikidata": "Q31487"
+    },
+    {
+      "slug": "warschau",
+      "country": "PL",
+      "tz": "Europe/Warsaw",
+      "active": true,
+      "bbox": [
+        52.18,
+        20.931,
+        52.28,
+        21.094
+      ],
+      "name": {
+        "de": "Warschau",
+        "tr": "Varşova",
+        "en": "Warsaw"
+      },
+      "wikidata": "Q270"
+    },
+    {
+      "slug": "danzig",
+      "country": "PL",
+      "tz": "Europe/Warsaw",
+      "active": true,
+      "bbox": [
+        54.317,
+        18.587,
+        54.387,
+        18.707
+      ],
+      "name": {
+        "de": "Danzig",
+        "tr": "Gdańsk",
+        "en": "Gdańsk"
+      },
+      "wikidata": "Q1792"
+    },
+    {
+      "slug": "bratislava",
+      "country": "SK",
+      "tz": "Europe/Bratislava",
+      "active": true,
+      "bbox": [
+        48.127,
+        17.075,
+        48.171,
+        17.141
+      ],
+      "name": {
+        "de": "Bratislava",
+        "tr": "Bratislava",
+        "en": "Bratislava"
+      },
+      "wikidata": "Q1780"
+    },
+    {
+      "slug": "ljubljana",
+      "country": "SI",
+      "tz": "Europe/Ljubljana",
+      "active": true,
+      "bbox": [
+        46.035,
+        14.474,
+        46.079,
+        14.538
+      ],
+      "name": {
+        "de": "Ljubljana",
+        "tr": "Ljubljana",
+        "en": "Ljubljana"
+      },
+      "wikidata": "Q437"
+    },
+    {
+      "slug": "zagreb",
+      "country": "HR",
+      "tz": "Europe/Zagreb",
+      "active": true,
+      "bbox": [
+        45.78,
+        15.932,
+        45.85,
+        16.032
+      ],
+      "name": {
+        "de": "Zagreb",
+        "tr": "Zagreb",
+        "en": "Zagreb"
+      },
+      "wikidata": "Q1435"
+    },
+    {
+      "slug": "dubrovnik",
+      "country": "HR",
+      "tz": "Europe/Zagreb",
+      "active": true,
+      "bbox": [
+        42.629,
+        18.064,
+        42.673,
+        18.124
+      ],
+      "name": {
+        "de": "Dubrovnik",
+        "tr": "Dubrovnik",
+        "en": "Dubrovnik"
+      },
+      "wikidata": "Q1722"
+    },
+    {
+      "slug": "split",
+      "country": "HR",
+      "tz": "Europe/Zagreb",
+      "active": true,
+      "bbox": [
+        43.486,
+        16.41,
+        43.53,
+        16.471
+      ],
+      "name": {
+        "de": "Split",
+        "tr": "Split",
+        "en": "Split"
+      },
+      "wikidata": "Q1663"
+    },
+    {
+      "slug": "belgrad",
+      "country": "RS",
+      "tz": "Europe/Belgrade",
+      "active": true,
+      "bbox": [
+        44.778,
+        20.412,
+        44.847,
+        20.511
+      ],
+      "name": {
+        "de": "Belgrad",
+        "tr": "Belgrad",
+        "en": "Belgrade"
+      },
+      "wikidata": "Q3711"
+    },
+    {
+      "slug": "sarajevo",
+      "country": "BA",
+      "tz": "Europe/Sarajevo",
+      "active": true,
+      "bbox": [
+        43.834,
+        18.383,
+        43.878,
+        18.444
+      ],
+      "name": {
+        "de": "Sarajevo",
+        "tr": "Saraybosna",
+        "en": "Sarajevo"
+      },
+      "wikidata": "Q11194"
+    },
+    {
+      "slug": "sofia",
+      "country": "BG",
+      "tz": "Europe/Sofia",
+      "active": true,
+      "bbox": [
+        42.663,
+        23.274,
+        42.733,
+        23.37
+      ],
+      "name": {
+        "de": "Sofia",
+        "tr": "Sofya",
+        "en": "Sofia"
+      },
+      "wikidata": "Q472"
+    },
+    {
+      "slug": "bukarest",
+      "country": "RO",
+      "tz": "Europe/Bucharest",
+      "active": true,
+      "bbox": [
+        44.377,
+        26.032,
+        44.477,
+        26.173
+      ],
+      "name": {
+        "de": "Bukarest",
+        "tr": "Bükreş",
+        "en": "Bucharest"
+      },
+      "wikidata": "Q19660"
+    },
+    {
+      "slug": "athen",
+      "country": "GR",
+      "tz": "Europe/Athens",
+      "active": true,
+      "bbox": [
+        37.934,
+        23.664,
+        38.034,
+        23.791
+      ],
+      "name": {
+        "de": "Athen",
+        "tr": "Atina",
+        "en": "Athens"
+      },
+      "wikidata": "Q1524"
+    },
+    {
+      "slug": "thessaloniki",
+      "country": "GR",
+      "tz": "Europe/Athens",
+      "active": true,
+      "bbox": [
+        40.605,
+        22.898,
+        40.675,
+        22.991
+      ],
+      "name": {
+        "de": "Thessaloniki",
+        "tr": "Selanik",
+        "en": "Thessaloniki"
+      },
+      "wikidata": "Q17151"
+    },
+    {
+      "slug": "porto",
+      "country": "PT",
+      "tz": "Europe/Lisbon",
+      "active": true,
+      "bbox": [
+        41.115,
+        -8.657,
+        41.185,
+        -8.565
+      ],
+      "name": {
+        "de": "Porto",
+        "tr": "Porto",
+        "en": "Porto"
+      },
+      "wikidata": "Q36433"
+    },
+    {
+      "slug": "kopenhagen",
+      "country": "DK",
+      "tz": "Europe/Copenhagen",
+      "active": true,
+      "bbox": [
+        55.641,
+        12.506,
+        55.711,
+        12.63
+      ],
+      "name": {
+        "de": "Kopenhagen",
+        "tr": "Kopenhag",
+        "en": "Copenhagen"
+      },
+      "wikidata": "Q1748"
+    },
+    {
+      "slug": "stockholm",
+      "country": "SE",
+      "tz": "Europe/Stockholm",
+      "active": true,
+      "bbox": [
+        59.294,
+        18.0,
+        59.364,
+        18.137
+      ],
+      "name": {
+        "de": "Stockholm",
+        "tr": "Stokholm",
+        "en": "Stockholm"
+      },
+      "wikidata": "Q1754"
+    },
+    {
+      "slug": "oslo",
+      "country": "NO",
+      "tz": "Europe/Oslo",
+      "active": true,
+      "bbox": [
+        59.879,
+        10.682,
+        59.949,
+        10.822
+      ],
+      "name": {
+        "de": "Oslo",
+        "tr": "Oslo",
+        "en": "Oslo"
+      },
+      "wikidata": "Q585"
+    },
+    {
+      "slug": "helsinki",
+      "country": "FI",
+      "tz": "Europe/Helsinki",
+      "active": true,
+      "bbox": [
+        60.135,
+        24.868,
+        60.205,
+        25.009
+      ],
+      "name": {
+        "de": "Helsinki",
+        "tr": "Helsinki",
+        "en": "Helsinki"
+      },
+      "wikidata": "Q1757"
+    },
+    {
+      "slug": "reykjavik",
+      "country": "IS",
+      "tz": "Atlantic/Reykjavik",
+      "active": true,
+      "bbox": [
+        64.125,
+        -21.993,
+        64.169,
+        -21.892
+      ],
+      "name": {
+        "de": "Reykjavík",
+        "tr": "Reykjavik",
+        "en": "Reykjavík"
+      },
+      "wikidata": "Q1764"
+    },
+    {
+      "slug": "tallinn",
+      "country": "EE",
+      "tz": "Europe/Tallinn",
+      "active": true,
+      "bbox": [
+        59.415,
+        24.71,
+        59.459,
+        24.797
+      ],
+      "name": {
+        "de": "Tallinn",
+        "tr": "Tallinn",
+        "en": "Tallinn"
+      },
+      "wikidata": "Q1770"
+    },
+    {
+      "slug": "riga",
+      "country": "LV",
+      "tz": "Europe/Riga",
+      "active": true,
+      "bbox": [
+        56.928,
+        24.065,
+        56.972,
+        24.146
+      ],
+      "name": {
+        "de": "Riga",
+        "tr": "Riga",
+        "en": "Riga"
+      },
+      "wikidata": "Q1773"
+    },
+    {
+      "slug": "vilnius",
+      "country": "LT",
+      "tz": "Europe/Vilnius",
+      "active": true,
+      "bbox": [
+        54.665,
+        25.242,
+        54.709,
+        25.318
+      ],
+      "name": {
+        "de": "Vilnius",
+        "tr": "Vilnius",
+        "en": "Vilnius"
+      },
+      "wikidata": "Q216"
+    },
+    {
+      "slug": "valletta",
+      "country": "MT",
+      "tz": "Europe/Malta",
+      "active": true,
+      "bbox": [
+        35.877,
+        14.487,
+        35.921,
+        14.542
+      ],
+      "name": {
+        "de": "Valletta",
+        "tr": "Valletta",
+        "en": "Valletta"
+      },
+      "wikidata": "Q23800"
     }
   ]
 }

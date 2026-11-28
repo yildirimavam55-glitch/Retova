@@ -282,10 +282,12 @@ const idx = JSON.parse(fs.readFileSync(idxFile, "utf8"));
 for (const c of cfg.cities) {
   let e = idx.cities.find((x) => x.slug === c.slug);
   if (!e) { e = { slug: c.slug }; idx.cities.push(e); }
-  Object.assign(e, { country: c.country, name: c.name });
+  Object.assign(e, { country: c.country, name: c.name, featured: !!c.featured });
+  if (e.ready === undefined) e.ready = false;
   const r = results.find((x) => x.slug === c.slug);
   if (r) Object.assign(e, { ready: r.ready, count: r.count, withHours: r.withHours, withImg: r.withImg });
 }
+idx.cities = cfg.cities.map((c) => idx.cities.find((x) => x.slug === c.slug)).filter(Boolean); // Reihenfolge wie in cities.json
 idx.updated = new Date().toISOString().slice(0, 10);
 fs.writeFileSync(idxFile, JSON.stringify(idx, null, 2) + "\n");
 

@@ -34,13 +34,24 @@ export async function cityPhotos() {
   const idxFile = path.join(ROOT, "content", "cities", "index.json");
   const idx = JSON.parse(fs.readFileSync(idxFile, "utf8"));
   const ids = cfg.cities.map((c) => c.wikidata).filter(Boolean);
-  const q = new URLSearchParams({ action: "wbgetentities", ids: ids.join("|"), props: "claims", format: "json" });
-  const wd = (await json(`https://www.wikidata.org/w/api.php?${q}`)).entities || {};
+  // Wikidata in 50er-Paketen; Labels zur Kontrolle, ob die ID wirklich die Stadt ist
+  const wd = {};
+  for (let i = 0; i < ids.length; i += 50) {
+    const q = new URLSearchParams({ action: "wbgetentities", ids: ids.slice(i, i + 50).join("|"), props: "claims|labels", languages: "de|en|tr", format: "json" });
+    Object.assign(wd, (await json(`https://www.wikidata.org/w/api.php?${q}`)).entities || {});
+    await sleep(800);
+  }
+  const norm = (x) => String(x || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ı/g, "i").replace(/[^a-z]/g, "");
   for (const c of cfg.cities) {
     const e = idx.cities.find((x) => x.slug === c.slug);
     if (!e) continue;
     // Kandidaten: festes Bild aus cities.json → alle P18-Bilder der Stadt → bekanntester Ort mit Querformat-Foto
-    const files = [c.photo, ...(wd[c.wikidata]?.claims?.P18 || []).map((x) => x.mainsnak?.datavalue?.value)].filter(Boolean);
+    const ent = wd[c.wikidata];
+    const labels = Object.values(ent?.labels || {}).map((l) => norm(l.value));
+    const names = Object.values(c.name).map(norm);
+    const sameCity = labels.some((l) => names.some((n) => l.includes(n) || n.includes(l)));
+    if (ent && !sameCity) console.log(`  ${c.slug}: Wikidata ${c.wikidata} passt nicht (${labels.join("/")}), nehme Foto eines Ortes`);
+    const files = [c.photo, ...(sameCity ? ent?.claims?.P18 || [] : []).map((x) => x.mainsnak?.datavalue?.value)].filter(Boolean);
     let img = null;
     for (const f of files) {
       if (!c.photo || f !== c.photo) { if (BAD.test(f)) continue; }

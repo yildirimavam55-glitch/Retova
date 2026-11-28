@@ -33,6 +33,7 @@
   const codes = langs.languages.map((l) => l.code);
   const PAGE = document.body.dataset.page;
   const ready = index.cities.filter((c) => c.ready);
+  const featured = () => { const f = index.cities.filter((c) => c.featured && c.ready); return f.length ? f : ready.slice(0, 11); };
 
   // Sprache: ?lang= → gespeicherte Wahl → Gerät → Standard
   function pickLang() {
@@ -71,6 +72,16 @@
     toast.t = setTimeout(() => el.classList.remove("show"), 2200);
   }
 
+  // Städte nach Ländern gruppieren (Ländernamen vom Browser, in der gewählten Sprache)
+  function byCountry(list) {
+    let dn = null;
+    try { dn = new Intl.DisplayNames([locale()], { type: "region" }); } catch (e) { /* alter Browser */ }
+    const groups = {};
+    list.forEach((c) => (groups[c.country] = groups[c.country] || []).push(c));
+    return Object.entries(groups).map(([cc, cs]) => ({ cc, name: dn ? dn.of(cc) : cc, cities: cs.sort((a, b) => loc(a.name).localeCompare(loc(b.name), locale())) }))
+      .sort((a, b) => a.name.localeCompare(b.name, locale()));
+  }
+
   function planHref(slug, extra) {
     const q = new URLSearchParams(Object.assign({ city: slug, from: isoPlus(14), to: isoPlus(16), pace: "normal", lang: L }, extra || {}));
     return "plan.html?" + q.toString();
@@ -81,7 +92,7 @@
     $$("[data-t]").forEach((el) => { const v = T(el.dataset.t); if (typeof v === "string" && v) el.textContent = v; });
     $$("[data-brand-name]").forEach((el) => (el.textContent = site.brand));
     const fc = $("#foot-cities");
-    if (fc) fc.innerHTML = ready.map((c) => `<li><a href="${planHref(c.slug)}">${esc(loc(c.name))}</a></li>`).join("");
+    if (fc) fc.innerHTML = featured().map((c) => `<li><a href="${planHref(c.slug)}">${esc(loc(c.name))}</a></li>`).join("");
     const sel = $("#lang");
     if (sel && !sel.options.length) {
       langs.languages.forEach((l) => sel.add(new Option(l.name, l.code)));
@@ -158,10 +169,15 @@
     const keepCity = citySel.value || params.get("city") || "";
     citySel.innerHTML = "";
     citySel.add(new Option(T("fieldCityPick"), ""));
-    index.cities.forEach((c) => {
-      const o = new Option(c.ready ? loc(c.name) : `${loc(c.name)} (${T("citiesSoon")})`, c.slug);
-      o.disabled = !c.ready;
-      citySel.add(o);
+    byCountry(index.cities).forEach((g) => {
+      const og = document.createElement("optgroup");
+      og.label = g.name;
+      g.cities.forEach((c) => {
+        const o = new Option(c.ready ? loc(c.name) : `${loc(c.name)} (${T("citiesSoon")})`, c.slug);
+        o.disabled = !c.ready;
+        og.appendChild(o);
+      });
+      citySel.appendChild(og);
     });
     citySel.value = ready.some((c) => c.slug === keepCity) ? keepCity : "";
 
@@ -193,7 +209,8 @@
     }).join("");
 
     // Städte als Fotokarten
-    $("#city-grid").innerHTML = index.cities.map((c, k) => {
+    $("#all-cities").innerHTML = index.cities.length > featured().length ? `<h3>${esc(T("allCitiesTitle", { n: nf(index.cities.length) }))}</h3><div class="country-groups">${byCountry(index.cities).map((g) => `<div class="cg"><h4>${esc(g.name)}</h4><p>${g.cities.map((c) => c.ready ? `<a href="${planHref(c.slug)}">${esc(loc(c.name))}</a>` : `<span>${esc(loc(c.name))}</span>`).join("")}</p></div>`).join("")}</div>` : "";
+    $("#city-grid").innerHTML = featured().slice(0, 9).map((c, k) => {
       const media = c.img ? imgTag(c.img, loc(c.name)) : `<span class="ph" aria-hidden="true"></span>`;
       const inner = `<span class="media">${media}</span><span class="cap"><span class="cname">${esc(loc(c.name))}</span><small>${esc(c.ready ? T("citiesPlaces", { n: nf(c.count || 0) }) : T("citiesSoon"))}</small></span>${c.ready ? `<span class="pill">${esc(T("cityCta"))}</span>` : ""}`;
       return c.ready ? `<li class="${k === 0 ? "big" : ""}"><a class="city-card" href="${planHref(c.slug)}">${inner}</a>${c.img ? `<p class="credit">${credit(c.img)}</p>` : ""}</li>` : `<li><div class="city-card soon">${inner}</div></li>`;
