@@ -5,18 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://upload.wikimedia.org https://thumb.wikimedia.org; style-src 'self'; script-src 'self'; connect-src 'self'; font-src 'self'; base-uri 'self'; form-action 'self'">
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#0f1b2d">
+  <meta name="theme-color" content="#2f54eb">
   <title>Dein Plan – Retova</title>
   <link rel="icon" href="img/icon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/overpass-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body data-page="plan">
   <header class="top">
     <div class="wrap">
-      <a class="brand" href="./">
-        <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true"><path d="M7 21V12a5 5 0 0 1 5-5h9" fill="none" stroke="#0072ce" stroke-width="4" stroke-linecap="round"/><circle cx="7" cy="21" r="4" fill="#fff" stroke="#0f1b2d" stroke-width="2.5"/><circle cx="21" cy="7" r="4" fill="#fff" stroke="#0f1b2d" stroke-width="2.5"/></svg>
-        <span data-brand-name>Retova</span>
+      <a class="brand" href="./" aria-label="Retova">
+        <svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#2f54eb"/><path d="M11 28c0-7 4-9 9-9s9-2 9-9" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/><circle cx="11" cy="28" r="4.2" fill="#ffc542"/><circle cx="29" cy="10" r="4.2" fill="#fff"/></svg>
+        <span class="wordmark" data-brand-name>Retova</span>
       </a>
       <nav>
         <a href="./#staedte" data-t="navCities">Städte</a>
@@ -59,7 +60,7 @@
   <footer class="foot">
     <div class="wrap foot-grid">
       <div>
-        <a class="brand" href="./"><svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true"><path d="M7 21V12a5 5 0 0 1 5-5h9" fill="none" stroke="#5fb0ff" stroke-width="4" stroke-linecap="round"/><circle cx="7" cy="21" r="4" fill="#0f1b2d" stroke="#fff" stroke-width="2.5"/><circle cx="21" cy="7" r="4" fill="#0f1b2d" stroke="#fff" stroke-width="2.5"/></svg><span data-brand-name>Retova</span></a>
+        <a class="brand" href="./" aria-label="Retova"><svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#2f54eb"/><path d="M11 28c0-7 4-9 9-9s9-2 9-9" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/><circle cx="11" cy="28" r="4.2" fill="#ffc542"/><circle cx="29" cy="10" r="4.2" fill="#fff"/></svg><span class="wordmark" data-brand-name>Retova</span></a>
         <p data-t="footerTagline"></p>
       </div>
       <div><h3 data-t="navCities">Städte</h3><ul id="foot-cities"></ul></div>

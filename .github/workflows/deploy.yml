@@ -27,6 +27,8 @@ jobs:
           node-version: 22
       - name: Algorithmus testen
         run: node tools/test-planner.cjs
+      - name: Fotos für „Wie reist du?“ auswählen
+        run: node tools/showcase.mjs
       - name: Nur die öffentlichen Dateien einpacken
         run: |
           mkdir _site

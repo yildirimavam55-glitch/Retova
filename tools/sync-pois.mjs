@@ -10,6 +10,7 @@ import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
 import OpeningHours from "opening_hours";
+import { buildShowcase } from "./showcase.mjs";
 
 const ROOT = path.join(path.dirname(new URL(import.meta.url).pathname), "..");
 const OUT = path.join(ROOT, "content", "cities");
@@ -296,6 +297,8 @@ try {
 } catch (e) { console.log("Stadtfotos: " + e.message); }
 idx.updated = new Date().toISOString().slice(0, 10);
 fs.writeFileSync(idxFile, JSON.stringify(idx, null, 2) + "\n");
+
+try { buildShowcase(); } catch (e) { console.log("Showcase: " + e.message); }
 
 console.log("\nBericht:");
 results.forEach((r) => console.log(`  ${r.slug}: ${r.count} Orte, ${r.withHours} mit Öffnungszeiten, ${r.withImg} mit Foto${r.ready ? "" : " (noch nicht freigeschaltet)"}`));

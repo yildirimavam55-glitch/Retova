@@ -4,12 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://upload.wikimedia.org https://thumb.wikimedia.org; style-src 'self'; script-src 'self'; connect-src 'self'; font-src 'self'; base-uri 'self'; form-action 'self'">
-  <title>Retova – kostenloser Routenplaner für Städtereisen</title>
-  <meta name="description" content="Stadt, Reisedaten und Interessen eingeben und einen Tagesplan mit Uhrzeiten, Öffnungszeiten und kurzen Wegen bekommen. Kostenlos.">
-  <meta property="og:title" content="Retova – deine Städtereise, Tag für Tag geplant">
-  <meta property="og:description" content="Kostenloser Routenplaner mit Uhrzeiten, Öffnungszeiten und kurzen Wegen.">
-  <meta name="theme-color" content="#0f1b2d">
+  <title>Retova – dein Städtetrip, fertig geplant</title>
+  <meta name="description" content="Stadt, Reisedaten und Interessen eingeben: Retova plant jeden Tag mit Uhrzeiten, kurzen Wegen und Öffnungszeiten. Kostenlos.">
+  <meta property="og:title" content="Retova – dein Städtetrip, fertig geplant">
+  <meta property="og:description" content="Kostenloser Tagesplaner für Städtereisen mit Uhrzeiten, Fotos und Öffnungszeiten.">
+  <meta name="theme-color" content="#2f54eb">
   <link rel="icon" href="img/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/overpass-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
 </head>
@@ -17,13 +18,13 @@
   <a class="skip" href="#planner" data-t="skip">Zur Suche springen</a>
   <header class="top">
     <div class="wrap">
-      <a class="brand" href="./">
-        <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true"><path d="M7 21V12a5 5 0 0 1 5-5h9" fill="none" stroke="#0072ce" stroke-width="4" stroke-linecap="round"/><circle cx="7" cy="21" r="4" fill="#fff" stroke="#0f1b2d" stroke-width="2.5"/><circle cx="21" cy="7" r="4" fill="#fff" stroke="#0f1b2d" stroke-width="2.5"/></svg>
-        <span data-brand-name>Retova</span>
+      <a class="brand" href="./" aria-label="Retova">
+        <svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#2f54eb"/><path d="M11 28c0-7 4-9 9-9s9-2 9-9" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/><circle cx="11" cy="28" r="4.2" fill="#ffc542"/><circle cx="29" cy="10" r="4.2" fill="#fff"/></svg>
+        <span class="wordmark" data-brand-name>Retova</span>
       </a>
       <nav>
+        <a href="#reisearten" data-t="navInterests">Reisearten</a>
         <a href="#staedte" data-t="navCities">Städte</a>
-        <a href="#so-gehts" data-t="navHow">So funktioniert's</a>
         <a href="#fragen" data-t="navFaq">Fragen</a>
         <label class="visually-hidden" for="lang" data-t="language">Sprache</label>
         <select id="lang" class="lang"></select>
@@ -33,106 +34,123 @@
 
   <main>
     <section class="hero">
-      <div class="wrap">
+      <div class="wrap hero-grid">
         <div class="hero-copy">
-          <h1 data-t="heroTitle">Deine Städtereise, Tag für Tag geplant.</h1>
+          <p class="hero-badge" data-t="heroBadge">Kostenlos und ohne Anmeldung</p>
+          <h1 data-t="heroTitle">Dein Städtetrip. Fertig geplant.</h1>
           <p class="lead" data-t="heroText"></p>
 
-          <form class="planner" id="planner" novalidate>
-            <div class="field">
-              <label for="city" data-t="fieldCity">Wohin?</label>
-              <select id="city" class="input" required></select>
-            </div>
-            <div class="field row2">
-              <div>
+          <form class="search" id="planner" novalidate>
+            <div class="search-bar">
+              <div class="sf sf-city">
+                <label for="city" data-t="fieldCity">Wohin?</label>
+                <select id="city" required></select>
+              </div>
+              <div class="sf">
                 <label for="from" data-t="fieldFrom">Ankunft</label>
-                <input id="from" class="input num" type="date" required>
+                <input id="from" class="num" type="date" required>
               </div>
-              <div>
+              <div class="sf">
                 <label for="to" data-t="fieldTo">Abreise</label>
-                <input id="to" class="input num" type="date" required>
+                <input id="to" class="num" type="date" required>
               </div>
+              <button class="go" type="submit"><span data-t="submit">Plan erstellen</span></button>
             </div>
-            <div class="field">
-              <span class="label" id="interests-label" data-t="fieldInterests">Was möchtest du erleben?</span>
-              <div class="chips" id="interests" role="group" aria-labelledby="interests-label"></div>
-            </div>
-            <div class="field row2 settings">
-              <div>
-                <span class="label" id="focus-label" data-t="fieldFocus">Auswahl</span>
-                <div class="seg seg2" role="radiogroup" aria-labelledby="focus-label">
-                  <input type="radio" name="focus" id="focus-mix" value="mix" checked><label for="focus-mix" data-t="focusMix">Mischung</label>
-                  <input type="radio" name="focus" id="focus-only" value="only"><label for="focus-only" data-t="focusOnly">Nur meine Auswahl</label>
-                </div>
-              </div>
-              <div>
-                <span class="label" id="pace-label" data-t="fieldPace">Tempo</span>
-                <div class="seg" role="radiogroup" aria-labelledby="pace-label">
-                  <input type="radio" name="pace" id="pace-relaxed" value="relaxed"><label for="pace-relaxed" data-t="paceRelaxed">Entspannt</label>
-                  <input type="radio" name="pace" id="pace-normal" value="normal" checked><label for="pace-normal" data-t="paceNormal">Normal</label>
-                  <input type="radio" name="pace" id="pace-packed" value="packed"><label for="pace-packed" data-t="pacePacked">Viel sehen</label>
-                </div>
-              </div>
-            </div>
-            <p class="hint" id="focus-hint"></p>
-            <button class="btn btn-main" type="submit" data-t="submit">Route planen</button>
             <p class="error" id="form-error" role="alert"></p>
-            <p class="form-note" data-t="free">Kostenlos, ohne Anmeldung.</p>
+
+            <p class="label" id="interests-label" data-t="fieldInterests">Was magst du?</p>
+            <div class="chips" id="interests" role="group" aria-labelledby="interests-label"></div>
+
+            <details class="more">
+              <summary data-t="moreOptions">Tempo und Auswahl</summary>
+              <div class="more-grid">
+                <div>
+                  <span class="label" id="focus-label" data-t="fieldFocus">Auswahl</span>
+                  <div class="seg seg2" role="radiogroup" aria-labelledby="focus-label">
+                    <input type="radio" name="focus" id="focus-mix" value="mix" checked><label for="focus-mix" data-t="focusMix">Mischung</label>
+                    <input type="radio" name="focus" id="focus-only" value="only"><label for="focus-only" data-t="focusOnly">Nur meine Auswahl</label>
+                  </div>
+                </div>
+                <div>
+                  <span class="label" id="pace-label" data-t="fieldPace">Tempo</span>
+                  <div class="seg" role="radiogroup" aria-labelledby="pace-label">
+                    <input type="radio" name="pace" id="pace-relaxed" value="relaxed"><label for="pace-relaxed" data-t="paceRelaxed">Entspannt</label>
+                    <input type="radio" name="pace" id="pace-normal" value="normal" checked><label for="pace-normal" data-t="paceNormal">Normal</label>
+                    <input type="radio" name="pace" id="pace-packed" value="packed"><label for="pace-packed" data-t="pacePacked">Viel sehen</label>
+                  </div>
+                </div>
+              </div>
+            </details>
+            <p class="hint" id="focus-hint"></p>
           </form>
+
+          <ul class="stats" id="stats"></ul>
         </div>
 
-        <div class="hero-visual">
-          <figure class="hero-photo" id="hero-photo" hidden>
-            <img id="hero-img" alt="" width="800" height="600">
-            <figcaption class="credit" id="hero-credit"></figcaption>
-          </figure>
-          <aside class="demo" aria-labelledby="demo-title">
-            <h2 id="demo-title"></h2>
-            <ol class="line draw" id="demo-line"></ol>
-          </aside>
+        <div class="hero-art" aria-hidden="true">
+          <div class="collage">
+            <img class="cl cl-a" id="cl-a" alt="" width="800" height="600" hidden>
+            <img class="cl cl-b" id="cl-b" alt="" width="800" height="600" hidden>
+          </div>
+          <div class="phone">
+            <div class="phone-screen">
+              <div class="app-top">
+                <span class="app-day">1</span>
+                <div><strong id="phone-title"></strong><small id="phone-sub"></small></div>
+              </div>
+              <ol class="app-list" id="phone-list"></ol>
+            </div>
+          </div>
+          <span class="float f-sun" data-t="floatHours">Öffnungszeiten geprüft</span>
+          <span class="float f-mint" id="float-route"></span>
         </div>
       </div>
     </section>
 
-    <section class="facts" aria-labelledby="facts-title">
+    <section class="steps" id="so-gehts">
       <div class="wrap">
-        <h2 class="visually-hidden" id="facts-title" data-t="factsTitle">In Zahlen</h2>
-        <dl id="facts"></dl>
+        <h2 class="sec-title" data-t="howTitle">So einfach geht's</h2>
+        <ol class="step-cards">
+          <li class="s1"><span class="step-n">1</span><h3 data-t="how1Title"></h3><p data-t="how1Text"></p></li>
+          <li class="s2"><span class="step-n">2</span><h3 data-t="how2Title"></h3><p data-t="how2Text"></p></li>
+          <li class="s3"><span class="step-n">3</span><h3 data-t="how3Title"></h3><p data-t="how3Text"></p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="tiles-sec" id="reisearten">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 class="sec-title" data-t="tilesTitle">Wie reist du?</h2>
+          <p data-t="tilesText"></p>
+        </div>
+        <ul class="tiles" id="tiles"></ul>
       </div>
     </section>
 
     <section class="cities" id="staedte">
       <div class="wrap">
         <div class="sec-head">
-          <h2 data-t="citiesTitle">Städte</h2>
+          <h2 class="sec-title" data-t="citiesTitle">Beliebte Städte</h2>
           <p data-t="citiesText"></p>
         </div>
         <ul class="city-grid" id="city-grid"></ul>
       </div>
     </section>
 
-    <section class="how" id="so-gehts">
-      <div class="wrap">
-        <h2 data-t="howTitle">So entsteht dein Plan</h2>
-        <ol>
-          <li><h3 data-t="how1Title"></h3><p data-t="how1Text"></p></li>
-          <li><h3 data-t="how2Title"></h3><p data-t="how2Text"></p></li>
-          <li><h3 data-t="how3Title"></h3><p data-t="how3Text"></p></li>
-        </ol>
-      </div>
-    </section>
-
     <section class="faq" id="fragen">
-      <div class="wrap">
-        <h2 data-t="faqTitle">Häufige Fragen</h2>
+      <div class="wrap faq-grid">
+        <h2 class="sec-title" data-t="faqTitle">Häufige Fragen</h2>
         <div class="faq-list" id="faq-list"></div>
       </div>
     </section>
 
     <section class="cta">
       <div class="wrap">
-        <h2 data-t="ctaTitle">Wohin geht deine nächste Reise?</h2>
-        <a class="btn btn-light" href="#planner" data-t="ctaButton">Route planen</a>
+        <div class="cta-box">
+          <h2 data-t="ctaTitle">Wohin geht deine nächste Reise?</h2>
+          <a class="btn btn-sun" href="#planner" data-t="ctaButton">Plan erstellen</a>
+        </div>
       </div>
     </section>
   </main>
@@ -140,7 +158,7 @@
   <footer class="foot">
     <div class="wrap foot-grid">
       <div>
-        <a class="brand" href="./"><svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true"><path d="M7 21V12a5 5 0 0 1 5-5h9" fill="none" stroke="#5fb0ff" stroke-width="4" stroke-linecap="round"/><circle cx="7" cy="21" r="4" fill="#0f1b2d" stroke="#fff" stroke-width="2.5"/><circle cx="21" cy="7" r="4" fill="#0f1b2d" stroke="#fff" stroke-width="2.5"/></svg><span data-brand-name>Retova</span></a>
+        <a class="brand" href="./" aria-label="Retova"><svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#2f54eb"/><path d="M11 28c0-7 4-9 9-9s9-2 9-9" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/><circle cx="11" cy="28" r="4.2" fill="#ffc542"/><circle cx="29" cy="10" r="4.2" fill="#fff"/></svg><span class="wordmark" data-brand-name>Retova</span></a>
         <p data-t="footerTagline"></p>
       </div>
       <div><h3 data-t="navCities">Städte</h3><ul id="foot-cities"></ul></div>

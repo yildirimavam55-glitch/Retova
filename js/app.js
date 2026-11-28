@@ -173,28 +173,33 @@
 
     const box = $("#interests");
     const chosen = new Set($$("button[aria-pressed=true]", box).map((b) => b.dataset.id).concat(renderHome.done ? [] : (params.get("i") || "").split(",").filter(Boolean)));
-    box.innerHTML = interestData.interests.map((i) => `<button type="button" class="chip" data-id="${i.id}" aria-pressed="${chosen.has(i.id)}">${icon(i.icon)}<span>${esc(loc(i.name))}</span></button>`).join("");
+    box.innerHTML = interestData.interests.map((i, k) => `<button type="button" class="chip k${(k % 4) + 1}" data-id="${i.id}" aria-pressed="${chosen.has(i.id)}">${icon(i.icon)}<span>${esc(loc(i.name))}</span></button>`).join("");
     if (!renderHome.done) {
       const pace = params.get("pace");
-      if (pace && $(`#pace-${pace}`)) $(`#pace-${pace}`).checked = true;
-      if (params.get("f") === "only") $("#focus-only").checked = true;
+      if (pace && $(`#pace-${pace}`)) { $(`#pace-${pace}`).checked = true; $(".more").open = true; }
+      if (params.get("f") === "only") { $("#focus-only").checked = true; $(".more").open = true; }
     }
     interestHint();
 
-    // Zahlen aus den echten Daten
+    // Kennzahlen aus den echten Daten
     const places = ready.reduce((s, c) => s + (c.count || 0), 0);
-    const hours = ready.reduce((s, c) => s + (c.withHours || 0), 0);
     const photos = ready.reduce((s, c) => s + (c.withImg || 0), 0);
-    const facts = [[nf(ready.length), T("factCities")], [nf(places), T("factPlaces")]];
-    if (hours) facts.push([nf(hours), T("factHours")]);
-    if (photos) facts.push([nf(photos), T("factPhotos")]);
-    $("#facts").innerHTML = facts.map(([v, l]) => `<div><dt class="num">${esc(v)}</dt><dd>${esc(l)}</dd></div>`).join("");
+    const stats = [[nf(ready.length), T("statCities")], [nf(places), T("statPlaces")]];
+    if (photos) stats.push([nf(photos), T("statPhotos")]);
+    $("#stats").innerHTML = stats.map(([v, l]) => `<li><strong class="num">${esc(v)}</strong> ${esc(l)}</li>`).join("");
+
+    // Wie reist du? – je Interesse ein echtes Foto aus den Daten
+    const show = index.showcase || {};
+    $("#tiles").innerHTML = interestData.interests.filter((i) => show[i.id]).map((i, k) => {
+      const s = show[i.id], c = index.cities.find((x) => x.slug === s.city);
+      return `<li class="k${(k % 4) + 1}"><a class="tile" href="${planHref(s.city, { i: i.id })}"><span class="media">${imgTag(s.img, loc(s.name))}</span><span class="tile-cap"><span class="tile-ico">${icon(i.icon)}</span><span><strong>${esc(loc(i.name))}</strong><small>${esc(loc(s.name))}, ${esc(T("tileIn", { city: loc(c && c.name) }).replace(/^in /, ""))}</small></span></span></a><p class="credit">${credit(s.img)}</p></li>`;
+    }).join("");
 
     // Städte als Fotokarten
-    $("#city-grid").innerHTML = index.cities.map((c) => {
+    $("#city-grid").innerHTML = index.cities.map((c, k) => {
       const media = c.img ? imgTag(c.img, loc(c.name)) : `<span class="ph" aria-hidden="true"></span>`;
-      const inner = `<span class="media">${media}</span><span class="cap"><span class="cname">${esc(loc(c.name))}</span><small>${esc(c.ready ? T("citiesPlaces", { n: nf(c.count || 0) }) : T("citiesSoon"))}</small></span>`;
-      return c.ready ? `<li><a class="city-card" href="${planHref(c.slug)}">${inner}</a>${c.img ? `<p class="credit">${credit(c.img)}</p>` : ""}</li>` : `<li><div class="city-card soon">${inner}</div></li>`;
+      const inner = `<span class="media">${media}</span><span class="cap"><span class="cname">${esc(loc(c.name))}</span><small>${esc(c.ready ? T("citiesPlaces", { n: nf(c.count || 0) }) : T("citiesSoon"))}</small></span>${c.ready ? `<span class="pill">${esc(T("cityCta"))}</span>` : ""}`;
+      return c.ready ? `<li class="${k === 0 ? "big" : ""}"><a class="city-card" href="${planHref(c.slug)}">${inner}</a>${c.img ? `<p class="credit">${credit(c.img)}</p>` : ""}</li>` : `<li><div class="city-card soon">${inner}</div></li>`;
     }).join("");
 
     $("#faq-list").innerHTML = (T("faq") || []).map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("");
@@ -225,22 +230,23 @@
       renderHome.done = true;
     }
 
-    // Startbild: Foto + Beispieltag der ersten Stadt mit Foto
+    // Startbild: Handy mit echtem Beispieltag + Foto-Collage
     try {
-      const first = ready.find((c) => c.img) || ready[0];
+      const withImg = ready.filter((c) => c.img);
+      const first = withImg[0] || ready[0];
+      [["#cl-a", withImg[1]], ["#cl-b", withImg[2]]].forEach(([sel, c]) => {
+        const el = $(sel);
+        if (c && c.img) { el.src = c.img.src; el.referrerPolicy = "no-referrer"; el.hidden = false; }
+      });
       if (first) {
-        if (first.img) {
-          $("#hero-img").src = first.img.src;
-          $("#hero-img").alt = loc(first.name);
-          $("#hero-credit").innerHTML = credit(first.img);
-          $("#hero-photo").hidden = false;
-        }
         demoCity = demoCity && demoCity.slug === first.slug ? demoCity : await get(`content/cities/${first.slug}.json`);
         const iso = isoPlus(14);
         const [day] = Planner.plan(demoCity, { from: iso, to: iso, interests: [], pace: "normal", seed: 1 }, settings);
-        day.items = day.items.slice(0, 7);
-        $("#demo-title").textContent = T("demoTitle", { city: loc(first.name) });
-        $("#demo-line").outerHTML = lineHtml(day, lineColor(0), false).replace("<ol ", '<ol id="demo-line" ');
+        const stops = day.items.filter((x) => x.type === "stop");
+        $("#phone-title").textContent = loc(first.name);
+        $("#phone-sub").textContent = T("phoneSub", { date: fmtDay(iso), n: stops.length });
+        $("#phone-list").innerHTML = stops.slice(0, 5).map((x) => `<li>${x.poi.img ? imgTag(x.poi.img, "") : '<span class="noimg"></span>'}<div><b class="num">${hm(x.start)}</b><span>${esc(loc(x.poi.name))}</span><small>${esc(T("planVisit", { min: x.poi.visit }))}, ${esc(catName(x.poi.cats[0]))}</small></div></li>`).join("");
+        $("#float-route").textContent = T("floatRoute", { n: stops.length, km: String(day.km).replace(".", L === "en" ? "." : ",") });
       }
     } catch (e) { console.warn(e); }
   }
