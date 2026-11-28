@@ -4,7 +4,7 @@ const P = require("../js/planner.js");
 const R = (f) => JSON.parse(fs.readFileSync(path.join(__dirname, "..", f), "utf8"));
 const site = R("content/site.json");
 site.interests = R("content/interests.json").interests;
-const city = R("content/cities/istanbul.json");
+const city = R("tools/fixtures/istanbul-demo.json") // feste Testdaten, unabhängig vom Daten-Abgleich;
 
 // Testdaten: Topkapı montags geschlossen, Galataturm erst ab 10:00
 const t = JSON.parse(JSON.stringify(city));

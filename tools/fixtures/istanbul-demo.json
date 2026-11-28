@@ -1,0 +1,768 @@
+{
+ "_hinweis": "DEMO-DATEN von Hand angelegt: Koordinaten ungefähr, keine Öffnungszeiten. Der erste Lauf von tools/sync-pois.mjs ersetzt diese Datei.",
+ "slug": "istanbul",
+ "country": "TR",
+ "tz": "Europe/Istanbul",
+ "demo": true,
+ "updated": "2026-11-28",
+ "name": {
+  "de": "Istanbul",
+  "tr": "İstanbul",
+  "en": "Istanbul"
+ },
+ "center": [
+  41.02,
+  28.98
+ ],
+ "pois": [
+  {
+   "id": "demo-ayasofya",
+   "name": {
+    "de": "Hagia Sophia",
+    "tr": "Ayasofya",
+    "en": "Hagia Sophia"
+   },
+   "lat": 41.0086,
+   "lon": 28.9802,
+   "cats": [
+    "religion",
+    "history",
+    "monument"
+   ],
+   "pop": 100,
+   "visit": 60,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Fast 1.500 Jahre alter Kuppelbau, heute wieder Moschee.",
+    "tr": "Yaklaşık 1.500 yıllık kubbeli yapı, bugün yeniden cami.",
+    "en": "A domed landmark almost 1,500 years old, a mosque again today."
+   }
+  },
+  {
+   "id": "demo-sultanahmet",
+   "name": {
+    "de": "Blaue Moschee",
+    "tr": "Sultanahmet Camii",
+    "en": "Blue Mosque"
+   },
+   "lat": 41.0054,
+   "lon": 28.9768,
+   "cats": [
+    "religion",
+    "history"
+   ],
+   "pop": 98,
+   "visit": 40,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Sechs Minarette und blaue Iznik-Fliesen im Inneren.",
+    "tr": "Altı minare ve içeride mavi İznik çinileri.",
+    "en": "Six minarets and blue Iznik tiles inside."
+   }
+  },
+  {
+   "id": "demo-topkapi",
+   "name": {
+    "de": "Topkapı-Palast",
+    "tr": "Topkapı Sarayı",
+    "en": "Topkapı Palace"
+   },
+   "lat": 41.0115,
+   "lon": 28.9834,
+   "cats": [
+    "palace",
+    "history",
+    "museum"
+   ],
+   "pop": 97,
+   "visit": 150,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Jahrhundertelang Sitz der Sultane, mit Blick auf den Bosporus.",
+    "tr": "Yüzyıllarca padişahların sarayı, Boğaz manzaralı.",
+    "en": "Seat of the sultans for centuries, overlooking the Bosphorus."
+   }
+  },
+  {
+   "id": "demo-yerebatan",
+   "name": {
+    "de": "Basilika-Zisterne",
+    "tr": "Yerebatan Sarnıcı",
+    "en": "Basilica Cistern"
+   },
+   "lat": 41.0084,
+   "lon": 28.9779,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 92,
+   "visit": 45,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Unterirdische Zisterne mit Hunderten Säulen.",
+    "tr": "Yüzlerce sütunlu yeraltı sarnıcı.",
+    "en": "An underground cistern with hundreds of columns."
+   }
+  },
+  {
+   "id": "demo-kapalicarsi",
+   "name": {
+    "de": "Großer Basar",
+    "tr": "Kapalıçarşı",
+    "en": "Grand Bazaar"
+   },
+   "lat": 41.0107,
+   "lon": 28.9681,
+   "cats": [
+    "shopping",
+    "market",
+    "history"
+   ],
+   "pop": 95,
+   "visit": 90,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Überdachter Basar mit Tausenden Läden und Gassen.",
+    "tr": "Binlerce dükkan ve sokaktan oluşan kapalı çarşı.",
+    "en": "A covered bazaar with thousands of shops and lanes."
+   }
+  },
+  {
+   "id": "demo-misircarsisi",
+   "name": {
+    "de": "Gewürzbasar",
+    "tr": "Mısır Çarşısı",
+    "en": "Spice Bazaar"
+   },
+   "lat": 41.0166,
+   "lon": 28.9706,
+   "cats": [
+    "food",
+    "market",
+    "shopping"
+   ],
+   "pop": 88,
+   "visit": 45,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Gewürze, Tee, Lokum und Trockenfrüchte direkt am Wasser.",
+    "tr": "Baharat, çay, lokum ve kuru meyve, denize yakın.",
+    "en": "Spices, tea, Turkish delight and dried fruit by the water."
+   }
+  },
+  {
+   "id": "demo-suleymaniye",
+   "name": {
+    "de": "Süleymaniye-Moschee",
+    "tr": "Süleymaniye Camii",
+    "en": "Süleymaniye Mosque"
+   },
+   "lat": 41.0162,
+   "lon": 28.9639,
+   "cats": [
+    "religion",
+    "history",
+    "view"
+   ],
+   "pop": 85,
+   "visit": 45,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Werk des Baumeisters Sinan, Terrasse mit Blick aufs Goldene Horn.",
+    "tr": "Mimar Sinan eseri, Haliç manzaralı teras.",
+    "en": "Built by the architect Sinan, with a terrace over the Golden Horn."
+   }
+  },
+  {
+   "id": "demo-galata",
+   "name": {
+    "de": "Galataturm",
+    "tr": "Galata Kulesi",
+    "en": "Galata Tower"
+   },
+   "lat": 41.0256,
+   "lon": 28.9742,
+   "cats": [
+    "view",
+    "history",
+    "monument"
+   ],
+   "pop": 93,
+   "visit": 45,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Mittelalterlicher Turm mit Rundumblick über die Altstadt.",
+    "tr": "Tarihi yarımadaya panoramik bakan Orta Çağ kulesi.",
+    "en": "A medieval tower with a 360° view over the old city."
+   }
+  },
+  {
+   "id": "demo-istiklal",
+   "name": {
+    "de": "İstiklal-Straße",
+    "tr": "İstiklal Caddesi",
+    "en": "İstiklal Avenue"
+   },
+   "lat": 41.034,
+   "lon": 28.977,
+   "cats": [
+    "shopping",
+    "quarter",
+    "nightlife"
+   ],
+   "pop": 90,
+   "visit": 60,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Fußgängerstraße mit der historischen Straßenbahn.",
+    "tr": "Nostaljik tramvaylı yaya caddesi.",
+    "en": "A pedestrian street with the historic tram."
+   }
+  },
+  {
+   "id": "demo-taksim",
+   "name": {
+    "de": "Taksim-Platz",
+    "tr": "Taksim Meydanı",
+    "en": "Taksim Square"
+   },
+   "lat": 41.0369,
+   "lon": 28.985,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 70,
+   "visit": 20,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Zentraler Platz am Ende der İstiklal.",
+    "tr": "İstiklal'in ucundaki merkez meydan.",
+    "en": "The central square at the end of İstiklal."
+   }
+  },
+  {
+   "id": "demo-dolmabahce",
+   "name": {
+    "de": "Dolmabahçe-Palast",
+    "tr": "Dolmabahçe Sarayı",
+    "en": "Dolmabahçe Palace"
+   },
+   "lat": 41.0391,
+   "lon": 29.0004,
+   "cats": [
+    "palace",
+    "history",
+    "museum"
+   ],
+   "pop": 88,
+   "visit": 120,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Prunkvoller Palast aus dem 19. Jahrhundert am Bosporus.",
+    "tr": "Boğaz kıyısında 19. yüzyıldan görkemli saray.",
+    "en": "An opulent 19th-century palace on the Bosphorus."
+   }
+  },
+  {
+   "id": "demo-ortakoy",
+   "name": {
+    "de": "Ortaköy-Moschee",
+    "tr": "Ortaköy Camii",
+    "en": "Ortaköy Mosque"
+   },
+   "lat": 41.0473,
+   "lon": 29.027,
+   "cats": [
+    "religion",
+    "view",
+    "water"
+   ],
+   "pop": 80,
+   "visit": 40,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Kleine Moschee direkt unter der Bosporus-Brücke.",
+    "tr": "Boğaz Köprüsü'nün hemen altında küçük cami.",
+    "en": "A small mosque right below the Bosphorus Bridge."
+   }
+  },
+  {
+   "id": "demo-bogaz",
+   "name": {
+    "de": "Bosporus-Fähre ab Eminönü",
+    "tr": "Eminönü'nden Boğaz vapuru",
+    "en": "Bosphorus ferry from Eminönü"
+   },
+   "lat": 41.0175,
+   "lon": 28.974,
+   "cats": [
+    "water",
+    "view"
+   ],
+   "pop": 85,
+   "visit": 90,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Mit der Fähre zwischen Europa und Asien pendeln.",
+    "tr": "Vapurla Avrupa ile Asya arasında gezinti.",
+    "en": "Cross between Europe and Asia by ferry."
+   }
+  },
+  {
+   "id": "demo-arkeoloji",
+   "name": {
+    "de": "Archäologische Museen",
+    "tr": "İstanbul Arkeoloji Müzeleri",
+    "en": "Istanbul Archaeology Museums"
+   },
+   "lat": 41.0117,
+   "lon": 28.9814,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 75,
+   "visit": 90,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Funde aus Antike und Orient, gleich neben dem Topkapı.",
+    "tr": "Topkapı'nın yanında antik ve doğu eserleri.",
+    "en": "Ancient and Near Eastern finds, next to Topkapı."
+   }
+  },
+  {
+   "id": "demo-gulhane",
+   "name": {
+    "de": "Gülhane-Park",
+    "tr": "Gülhane Parkı",
+    "en": "Gülhane Park"
+   },
+   "lat": 41.013,
+   "lon": 28.9813,
+   "cats": [
+    "park"
+   ],
+   "pop": 72,
+   "visit": 40,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Grüne Pause unterhalb der Palastmauern.",
+    "tr": "Saray surlarının altında yeşil mola.",
+    "en": "A green break below the palace walls."
+   }
+  },
+  {
+   "id": "demo-karakoy",
+   "name": {
+    "de": "Karaköy",
+    "tr": "Karaköy",
+    "en": "Karaköy"
+   },
+   "lat": 41.023,
+   "lon": 28.977,
+   "cats": [
+    "food",
+    "quarter"
+   ],
+   "pop": 70,
+   "visit": 60,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Cafés, Fischlokale und Baklava am Hafen.",
+    "tr": "Liman kenarında kafeler, balıkçılar ve baklava.",
+    "en": "Cafés, fish restaurants and baklava by the port."
+   }
+  },
+  {
+   "id": "demo-balat",
+   "name": {
+    "de": "Balat",
+    "tr": "Balat",
+    "en": "Balat"
+   },
+   "lat": 41.0294,
+   "lon": 28.9488,
+   "cats": [
+    "quarter",
+    "history"
+   ],
+   "pop": 80,
+   "visit": 90,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Bunte Häuser und steile Gassen am Goldenen Horn.",
+    "tr": "Haliç kıyısında renkli evler ve yokuşlu sokaklar.",
+    "en": "Colourful houses and steep lanes on the Golden Horn."
+   }
+  },
+  {
+   "id": "demo-kariye",
+   "name": {
+    "de": "Chora-Kirche (Kariye)",
+    "tr": "Kariye Camii",
+    "en": "Chora Church (Kariye)"
+   },
+   "lat": 41.0312,
+   "lon": 28.939,
+   "cats": [
+    "religion",
+    "art",
+    "history"
+   ],
+   "pop": 74,
+   "visit": 60,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Berühmt für byzantinische Mosaike.",
+    "tr": "Bizans mozaikleriyle ünlü.",
+    "en": "Famous for its Byzantine mosaics."
+   }
+  },
+  {
+   "id": "demo-pierreloti",
+   "name": {
+    "de": "Pierre-Loti-Hügel",
+    "tr": "Piyer Loti Tepesi",
+    "en": "Pierre Loti Hill"
+   },
+   "lat": 41.0533,
+   "lon": 28.9339,
+   "cats": [
+    "view"
+   ],
+   "pop": 70,
+   "visit": 45,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Tee mit Blick über das Goldene Horn.",
+    "tr": "Haliç manzarasıyla çay keyfi.",
+    "en": "Tea with a view over the Golden Horn."
+   }
+  },
+  {
+   "id": "demo-kadikoy",
+   "name": {
+    "de": "Markt von Kadıköy",
+    "tr": "Kadıköy Çarşısı",
+    "en": "Kadıköy market"
+   },
+   "lat": 40.9905,
+   "lon": 29.0257,
+   "cats": [
+    "food",
+    "market",
+    "quarter"
+   ],
+   "pop": 78,
+   "visit": 90,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Lebhafter Markt auf der asiatischen Seite.",
+    "tr": "Anadolu yakasında hareketli çarşı.",
+    "en": "A lively market on the Asian side."
+   }
+  },
+  {
+   "id": "demo-moda",
+   "name": {
+    "de": "Uferweg Moda",
+    "tr": "Moda Sahili",
+    "en": "Moda seafront"
+   },
+   "lat": 40.98,
+   "lon": 29.025,
+   "cats": [
+    "water",
+    "park",
+    "nightlife"
+   ],
+   "pop": 68,
+   "visit": 60,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Uferpromenade zum Sonnenuntergang.",
+    "tr": "Gün batımı için sahil yürüyüşü.",
+    "en": "A seafront walk for sunset."
+   }
+  },
+  {
+   "id": "demo-kizkulesi",
+   "name": {
+    "de": "Leanderturm",
+    "tr": "Kız Kulesi",
+    "en": "Maiden's Tower"
+   },
+   "lat": 41.0211,
+   "lon": 29.0041,
+   "cats": [
+    "view",
+    "monument",
+    "water"
+   ],
+   "pop": 82,
+   "visit": 60,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Kleiner Turm auf einer Insel vor Üsküdar.",
+    "tr": "Üsküdar açıklarında adacıkta küçük kule.",
+    "en": "A small tower on an islet off Üsküdar."
+   }
+  },
+  {
+   "id": "demo-uskudar",
+   "name": {
+    "de": "Ufer von Üsküdar",
+    "tr": "Üsküdar Sahili",
+    "en": "Üsküdar waterfront"
+   },
+   "lat": 41.026,
+   "lon": 29.015,
+   "cats": [
+    "water",
+    "view",
+    "quarter"
+   ],
+   "pop": 65,
+   "visit": 45,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Blick zurück auf die Altstadt von der asiatischen Seite.",
+    "tr": "Anadolu yakasından tarihi yarımadaya bakış.",
+    "en": "Look back at the old city from the Asian side."
+   }
+  },
+  {
+   "id": "demo-istanbulmodern",
+   "name": {
+    "de": "Istanbul Modern",
+    "tr": "İstanbul Modern",
+    "en": "Istanbul Modern"
+   },
+   "lat": 41.0263,
+   "lon": 28.9832,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 76,
+   "visit": 90,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Museum für moderne und zeitgenössische Kunst am Wasser.",
+    "tr": "Deniz kenarında modern ve çağdaş sanat müzesi.",
+    "en": "Modern and contemporary art by the water."
+   }
+  },
+  {
+   "id": "demo-pera",
+   "name": {
+    "de": "Pera Museum",
+    "tr": "Pera Müzesi",
+    "en": "Pera Museum"
+   },
+   "lat": 41.0318,
+   "lon": 28.975,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 70,
+   "visit": 75,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Orientalistische Malerei und wechselnde Ausstellungen.",
+    "tr": "Oryantalist resimler ve değişen sergiler.",
+    "en": "Orientalist painting and changing exhibitions."
+   }
+  },
+  {
+   "id": "demo-rumelihisari",
+   "name": {
+    "de": "Festung Rumeli Hisarı",
+    "tr": "Rumeli Hisarı",
+    "en": "Rumeli Fortress"
+   },
+   "lat": 41.0846,
+   "lon": 29.0563,
+   "cats": [
+    "history",
+    "view",
+    "monument"
+   ],
+   "pop": 72,
+   "visit": 60,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Festung aus dem 15. Jahrhundert an der engsten Stelle des Bosporus.",
+    "tr": "Boğaz'ın en dar yerinde 15. yüzyıl kalesi.",
+    "en": "A 15th-century fortress at the Bosphorus' narrowest point."
+   }
+  },
+  {
+   "id": "demo-bebek",
+   "name": {
+    "de": "Bebek",
+    "tr": "Bebek",
+    "en": "Bebek"
+   },
+   "lat": 41.077,
+   "lon": 29.043,
+   "cats": [
+    "water",
+    "food",
+    "quarter"
+   ],
+   "pop": 65,
+   "visit": 45,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Uferviertel mit Cafés am Bosporus.",
+    "tr": "Boğaz kıyısında kafeli semt.",
+    "en": "A waterside district with cafés on the Bosphorus."
+   }
+  },
+  {
+   "id": "demo-cihangir",
+   "name": {
+    "de": "Cihangir",
+    "tr": "Cihangir",
+    "en": "Cihangir"
+   },
+   "lat": 41.0315,
+   "lon": 28.983,
+   "cats": [
+    "quarter",
+    "food"
+   ],
+   "pop": 60,
+   "visit": 45,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Ruhiges Viertel mit Cafés und Katzen.",
+    "tr": "Kafeleri ve kedileriyle sakin semt.",
+    "en": "A quiet district of cafés and cats."
+   }
+  },
+  {
+   "id": "demo-nevizade",
+   "name": {
+    "de": "Nevizade-Gasse",
+    "tr": "Nevizade Sokağı",
+    "en": "Nevizade Street"
+   },
+   "lat": 41.036,
+   "lon": 28.976,
+   "cats": [
+    "nightlife",
+    "food"
+   ],
+   "pop": 66,
+   "visit": 90,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Meyhane an Meyhane, abends am lebendigsten.",
+    "tr": "Meyhane meyhane, akşamları en canlı hali.",
+    "en": "Taverns side by side, liveliest in the evening."
+   }
+  },
+  {
+   "id": "demo-hipodrom",
+   "name": {
+    "de": "Hippodrom",
+    "tr": "Sultanahmet Meydanı (Hipodrom)",
+    "en": "Hippodrome"
+   },
+   "lat": 41.0063,
+   "lon": 28.9753,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 70,
+   "visit": 20,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Ehemalige Rennbahn mit ägyptischem Obelisken.",
+    "tr": "Mısır dikilitaşlı eski at yarışı alanı.",
+    "en": "The former racetrack with an Egyptian obelisk."
+   }
+  },
+  {
+   "id": "demo-rustempasa",
+   "name": {
+    "de": "Rüstem-Pascha-Moschee",
+    "tr": "Rüstem Paşa Camii",
+    "en": "Rüstem Pasha Mosque"
+   },
+   "lat": 41.0174,
+   "lon": 28.969,
+   "cats": [
+    "religion",
+    "art"
+   ],
+   "pop": 68,
+   "visit": 30,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Kleine Moschee, innen fast ganz mit Fliesen bedeckt.",
+    "tr": "İçi neredeyse tamamen çiniyle kaplı küçük cami.",
+    "en": "A small mosque almost entirely tiled inside."
+   }
+  },
+  {
+   "id": "demo-eminonu",
+   "name": {
+    "de": "Fischbrot in Eminönü",
+    "tr": "Eminönü'nde balık ekmek",
+    "en": "Fish sandwich in Eminönü"
+   },
+   "lat": 41.0172,
+   "lon": 28.9727,
+   "cats": [
+    "food",
+    "water"
+   ],
+   "pop": 72,
+   "visit": 30,
+   "week": null,
+   "hours": null,
+   "desc": {
+    "de": "Balık ekmek direkt von den Booten am Kai.",
+    "tr": "Rıhtımdaki teknelerden balık ekmek.",
+    "en": "Balık ekmek straight from the boats at the quay."
+   }
+  }
+ ]
+}

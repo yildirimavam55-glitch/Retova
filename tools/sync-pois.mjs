@@ -44,7 +44,7 @@ function overpassQuery([s, w, n, e]) {
     nwr["amenity"="place_of_worship"]["wikidata"]${b};
     nwr["leisure"~"^(park|garden)$"]["wikidata"]${b};
     nwr["amenity"="marketplace"]["name"]${b};
-    nwr["place"~"^(neighbourhood|quarter|suburb)$"]["wikidata"]${b};
+    nwr["place"~"^(neighbourhood|quarter)$"]["wikidata"]${b};
   );out center tags;`;
 }
 
@@ -145,7 +145,7 @@ function pickVaried(sorted) {
     if (out.length >= MAX_POIS) break;
     const n = norm(x.t["name:en"] || x.t.name);
     if (names.has(n)) continue; // gleicher Name = Dublette
-    if (out.some((o) => kmBetween(o, x) < 0.04)) continue; // liegt in einem stärkeren Ort (z. B. Pendel im Panthéon)
+    if (out.some((o) => kmBetween(o, x) < 0.08)) continue; // liegt in einem stärkeren Ort (z. B. Pendel im Panthéon)
     const c = mainCat(x);
     if ((perCat[c] || 0) >= (CAT_MAX[c] || MAX_POIS)) continue;
     perCat[c] = (perCat[c] || 0) + 1;

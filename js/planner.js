@@ -125,6 +125,25 @@
     return { date: iso, items, end: t, km: Math.round(dist * settings.walk.detour * 10) / 10 };
   }
 
+  // Reparatur: Orte, die zur geplanten Zeit geschlossen sind, an eine andere Stelle im Tag schieben
+  function fixHours(iso, pois, settings, paceKey) {
+    let best = schedule(iso, pois, settings, paceKey);
+    const closed = (d) => d.items.filter((x) => x.type === "stop" && x.hours.state === "closed").length;
+    let bestClosed = closed(best), list = pois.slice();
+    for (let round = 0; round < 2 && bestClosed > 0; round++) {
+      for (let i = 0; i < list.length; i++) {
+        for (let j = 0; j < list.length; j++) {
+          if (i === j) continue;
+          const cand = list.slice(), [m] = cand.splice(i, 1);
+          cand.splice(j, 0, m);
+          const d = schedule(iso, cand, settings, paceKey), c = closed(d);
+          if (c < bestClosed || (c === bestClosed && c > 0 && d.km < best.km)) { best = d; bestClosed = c; list = cand; }
+        }
+      }
+    }
+    return best;
+  }
+
   const cost = (p) => p.visit + 12; // Besuch + durchschnittlicher Weg
   function dayCap(settings, paceKey) {
     const pace = settings.pace[paceKey] || settings.pace.normal;
@@ -194,7 +213,7 @@
         });
     });
 
-    return days.map((iso, i) => schedule(iso, eveningLast(order(buckets[i].list)), settings, opts.pace));
+    return days.map((iso, i) => fixHours(iso, eveningLast(order(buckets[i].list)), settings, opts.pace));
   }
   // Ausgeh-Orte ans Tagesende
   const eveningLast = (list) => list.filter((p) => !p.cats.includes("nightlife")).concat(list.filter((p) => p.cats.includes("nightlife")));
@@ -253,7 +272,7 @@
     const list = [];
     let load = 0;
     for (const r of ranked) { if (load + cost(r.p) <= cap) { list.push(r.p); load += cost(r.p); } }
-    return schedule(day.date, eveningLast(order(list)), settings, opts.pace);
+    return fixHours(day.date, eveningLast(order(list)), settings, opts.pace);
   }
 
   function mapsUrl(day) {

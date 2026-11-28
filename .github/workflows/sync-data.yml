@@ -40,6 +40,7 @@ jobs:
           git add content/cities
           if git diff --cached --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; echo "Keine Änderungen."; exit 0; fi
           git commit -m "Daten-Abgleich $(date -u +%F)"
+          git pull --rebase origin main
           git push
           echo "changed=true" >> "$GITHUB_OUTPUT"
       # Pushes mit GITHUB_TOKEN starten keine anderen Workflows → Veröffentlichen von Hand anstoßen
