@@ -227,7 +227,7 @@
       buckets = days.map(() => ({ list: [], load: 0 }));
       for (const r of pick) {
         const near = days.map((iso, i) => ({ i, d: centers[i] ? km(centers[i], r.p) : 0 })).sort((a, b) => a.d - b.d);
-        const choice = near.find(({ i, d }) => d <= near[0].d + RADIUS && openThatDay(r.p, days[i]) && buckets[i].load + cost(r.p) <= cap && fitsCaps(buckets[i].list, r.p, caps));
+        const choice = near.find(({ i, d }) => d <= near[0].d + RADIUS && d <= RADIUS * 1.6 && openThatDay(r.p, days[i]) && buckets[i].load + cost(r.p) <= cap && fitsCaps(buckets[i].list, r.p, caps));
         if (!choice) continue;
         buckets[choice.i].list.push(r.p);
         buckets[choice.i].load += cost(r.p);
@@ -237,7 +237,7 @@
 
     // 3. Auffüllen: Tage mit freier Zeit bekommen weitere Orte aus ihrer Nähe
     const taken = new Set(buckets.flatMap((b) => b.list.map((p) => p.id)));
-    for (const radius of [RADIUS, RADIUS * 2]) buckets.forEach((b, i) => {
+    for (const radius of [RADIUS, RADIUS * 1.5]) buckets.forEach((b, i) => {
       const c = centers[i];
       if (!c || (radius > RADIUS && b.load > cap * 0.7)) return;
       ranked.filter((r) => !taken.has(r.p.id) && openThatDay(r.p, days[i]) && km(c, r.p) <= radius)

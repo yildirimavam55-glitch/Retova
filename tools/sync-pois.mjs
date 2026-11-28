@@ -86,6 +86,7 @@ async function wikidata(ids) {
         sitelinks: Object.keys(links).filter((k) => k.endsWith("wiki") && !k.startsWith("commons")).length,
         enTitle: links.enwiki?.title || null,
         image: e.claims?.P18?.[0]?.mainsnak?.datavalue?.value || null, // Dateiname auf Wikimedia Commons
+        human: (e.claims?.P31 || []).some((c) => c.mainsnak?.datavalue?.value?.id === "Q5"), // Eintrag ist eine Person
       };
     }
     await sleep(1500);
@@ -120,7 +121,7 @@ async function commons(files) {
       const lic = strip(m.LicenseShortName?.value);
       if (!lic) continue; // ohne Lizenzangabe kein Foto
       const name = (norm[pg.title] || pg.title).replace(/^File:/, "");
-      out[name] = { src: ii.thumburl, w: ii.thumbwidth, h: ii.thumbheight, by: strip(m.Artist?.value).slice(0, 80) || "Wikimedia Commons", lic, page: ii.descriptionurl };
+      out[name] = { src: ii.thumburl.split("?")[0], w: ii.thumbwidth, h: ii.thumbheight, by: strip(m.Artist?.value).slice(0, 80) || "Wikimedia Commons", lic, page: ii.descriptionurl };
     }
     await sleep(1000);
   }
@@ -199,6 +200,7 @@ async function syncCity(city) {
     const lat = el.lat ?? el.center?.lat, lon = el.lon ?? el.center?.lon;
     if (!t.name || lat == null) continue;
     if (t.railway || t.public_transport || t.aeroway || t.amenity === "bus_station") continue; // Bahnhöfe, Flughäfen
+    if (["cafe", "restaurant"].includes(t.amenity) && (t.brand || t["brand:wikidata"] || t.operator === t.name)) continue; // Ketten
     const key = t.wikidata || `${t.name}|${lat.toFixed(3)}|${lon.toFixed(3)}`;
     if (seen.has(key)) continue;
     seen.add(key);
@@ -212,11 +214,11 @@ async function syncCity(city) {
   items.forEach((x) => {
     x.w = wd[x.t.wikidata] || null;
     // Zeigt der Wikidata-Eintrag auf etwas anderes (z. B. Grab → Person), Namen und Beliebtheit nicht übernehmen
-    x.wdMatch = !x.w || labelMatches(x.t, x.w.labels);
+    x.wdMatch = !x.w || (!x.w.human && labelMatches(x.t, x.w.labels));
     x.raw = (x.w?.sitelinks || 0) * (x.wdMatch ? 1 : 0.25) + (x.t.tourism === "museum" ? 2 : 0) + (x.t.wikipedia ? 1 : 0);
   });
   // Ohne Wikidata-Eintrag nur Museen und Aussichtspunkte behalten
-  items = items.filter((x) => x.w || ["museum", "viewpoint"].includes(x.t.tourism)).sort((a, b) => b.raw - a.raw);
+  items = items.filter((x) => (x.w || ["museum", "viewpoint"].includes(x.t.tourism)) && (!["cafe", "restaurant"].includes(x.t.amenity) || x.wdMatch)).sort((a, b) => b.raw - a.raw);
   items = pickVaried(items);
   const photos = await commons(items.filter((x) => x.wdMatch).map((x) => x.w?.image).map((f) => f && f.replace(/_/g, " ")));
 
