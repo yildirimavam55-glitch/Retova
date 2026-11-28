@@ -9,30 +9,10 @@
   "en": "Rome"
  },
  "center": [
-  41.8966,
-  12.483
+  41.897,
+  12.4843
  ],
  "pois": [
-  {
-   "id": "n424311883",
-   "name": {
-    "de": "Vatikanstadt",
-    "tr": "Vatikan",
-    "en": "Vatican City"
-   },
-   "lat": 41.90349,
-   "lon": 12.45283,
-   "cats": [
-    "quarter"
-   ],
-   "pop": 100,
-   "visit": 75,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q237"
-  },
   {
    "id": "r1834818",
    "name": {
@@ -46,7 +26,7 @@
     "history",
     "monument"
    ],
-   "pop": 93,
+   "pop": 100,
    "visit": 40,
    "hours": "Mar 29-Sep 30 08:30-19:15; Oct 01-Oct 24 08:30-18:30; Oct 25-Feb 28 08:30-16:30; Jan 01 off; Dec 25 off",
    "week": [
@@ -95,7 +75,15 @@
    ],
    "desc": null,
    "web": "https://colosseo.it/",
-   "wikidata": "Q10285"
+   "wikidata": "Q10285",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/960px-Colosseo_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 560,
+    "by": "FeaturedPics",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
+   }
   },
   {
    "id": "w244159210",
@@ -111,7 +99,7 @@
     "monument",
     "religion"
    ],
-   "pop": 90,
+   "pop": 97,
    "visit": 40,
    "hours": "Mo-Su 07:00-20:00",
    "week": [
@@ -160,7 +148,15 @@
    ],
    "desc": null,
    "web": "https://www.basilicasanpietro.va/it/",
-   "wikidata": "Q12512"
+   "wikidata": "Q12512",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg/960px-Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 418,
+    "by": "Alvesgaspar",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg"
+   }
   },
   {
    "id": "w215289671",
@@ -176,7 +172,7 @@
     "monument",
     "religion"
    ],
-   "pop": 84,
+   "pop": 91,
    "visit": 40,
    "hours": "Mo-Sa 08:00-20:00",
    "week": [
@@ -220,7 +216,15 @@
    ],
    "desc": null,
    "web": "https://m.museivaticani.va/content/museivaticani-mobile/it/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
-   "wikidata": "Q2943"
+   "wikidata": "Q2943",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/Sistina-interno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 800,
+    "h": 1086,
+    "by": "The original uploader was Snowdog at Italian Wikipedia.",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sistina-interno.jpg"
+   }
   },
   {
    "id": "r3374342",
@@ -235,7 +239,7 @@
     "monument",
     "religion"
    ],
-   "pop": 86,
+   "pop": 93,
    "visit": 30,
    "hours": "Mo-Sa 08:30-19:15; Su 09:00-17:45",
    "week": [
@@ -284,7 +288,15 @@
    ],
    "desc": null,
    "web": "https://pantheonroma.org/",
-   "wikidata": "Q99309"
+   "wikidata": "Q99309",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Pantheon_%28Rome%29_-_Right_side_and_front.jpg/960px-Pantheon_%28Rome%29_-_Right_side_and_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 644,
+    "by": "NikonZ7II",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome)_-_Right_side_and_front.jpg"
+   }
   },
   {
    "id": "r1841080",
@@ -299,13 +311,21 @@
     "history",
     "monument"
    ],
-   "pop": 80,
+   "pop": 86,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q180212"
+   "wikidata": "Q180212",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Foro_Romano_Musei_Capitolini_Roma.jpg/960px-Foro_Romano_Musei_Capitolini_Roma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 328,
+    "by": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Foro_Romano_Musei_Capitolini_Roma.jpg"
+   }
   },
   {
    "id": "w112137587",
@@ -319,7 +339,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 77,
+   "pop": 83,
    "visit": 90,
    "hours": "Mo-Sa 09:00-18:00; Su 09:00-14:00",
    "week": [
@@ -368,7 +388,15 @@
    ],
    "desc": null,
    "web": "https://www.museivaticani.va/",
-   "wikidata": "Q182955"
+   "wikidata": "Q182955",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Mura_vaticane_-_ingresso_ai_Musei_00410.JPG/960px-Mura_vaticane_-_ingresso_ai_Musei_00410.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1067,
+    "by": "user:Lalupa",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mura_vaticane_-_ingresso_ai_Musei_00410.JPG"
+   }
   },
   {
    "id": "r13448560",
@@ -382,13 +410,21 @@
    "cats": [
     "monument"
    ],
-   "pop": 82,
+   "pop": 88,
    "visit": 25,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q185382"
+   "wikidata": "Q185382",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Trevi_Fountain_-_Roma.jpg/960px-Trevi_Fountain_-_Roma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 434,
+    "by": "NikonZ7II",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Trevi_Fountain_-_Roma.jpg"
+   }
   },
   {
    "id": "r10044166",
@@ -403,13 +439,21 @@
     "monument",
     "quarter"
    ],
-   "pop": 75,
+   "pop": 81,
    "visit": 75,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q83425"
+   "wikidata": "Q83425",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/St_Peter%27s_Square%2C_Vatican_City_-_April_2007.jpg/960px-St_Peter%27s_Square%2C_Vatican_City_-_April_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 449,
+    "by": "Diliff",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Peter%27s_Square,_Vatican_City_-_April_2007.jpg"
+   }
   },
   {
    "id": "n365475871",
@@ -424,7 +468,7 @@
     "monument",
     "quarter"
    ],
-   "pop": 78,
+   "pop": 84,
    "visit": 75,
    "hours": "Jan 02-Feb 15,Oct 28-Dec 31 08:30-16:30; Jan 16-Mar 15 08:30-17:00; Mar 16-24 08:30-17:30; Mar 25-Aug 31 08:30-19:15; Sep 01-30 08:30-19:00",
    "week": [
@@ -473,7 +517,15 @@
    ],
    "desc": null,
    "web": null,
-   "wikidata": "Q200642"
+   "wikidata": "Q200642",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Palatine_Hill_from_across_the_Circus_Maximus_April_2019.jpg/960px-Palatine_Hill_from_across_the_Circus_Maximus_April_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Lil Herodotus",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palatine_Hill_from_across_the_Circus_Maximus_April_2019.jpg"
+   }
   },
   {
    "id": "r36444",
@@ -488,7 +540,7 @@
     "monument",
     "religion"
    ],
-   "pop": 78,
+   "pop": 84,
    "visit": 30,
    "hours": "Mo-Su 07:00-18:30",
    "week": [
@@ -537,7 +589,15 @@
    ],
    "desc": null,
    "web": "https://www.basilicasangiovanni.va/",
-   "wikidata": "Q84090"
+   "wikidata": "Q84090",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/San_Giovanni_in_Laterano_2021.jpg/960px-San_Giovanni_in_Laterano_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "NikonZ7II",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:San_Giovanni_in_Laterano_2021.jpg"
+   }
   },
   {
    "id": "r49690",
@@ -551,13 +611,21 @@
    "cats": [
     "monument"
    ],
-   "pop": 78,
+   "pop": 84,
    "visit": 25,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q145093"
+   "wikidata": "Q145093",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/2018-03-18_Apostolischer_Palast.jpg/960px-2018-03-18_Apostolischer_Palast.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 450,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2018-03-18_Apostolischer_Palast.jpg"
+   }
   },
   {
    "id": "w8035487",
@@ -573,7 +641,7 @@
     "palace",
     "monument"
    ],
-   "pop": 78,
+   "pop": 84,
    "visit": 120,
    "hours": "Mo-Su 09:00-19:30",
    "week": [
@@ -622,7 +690,15 @@
    ],
    "desc": null,
    "web": null,
-   "wikidata": "Q486382"
+   "wikidata": "Q486382",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Castel_Sant%27Angelo_at_Night.jpg/960px-Castel_Sant%27Angelo_at_Night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 716,
+    "by": "Livioandronico2013",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Castel_Sant%27Angelo_at_Night.jpg"
+   }
   },
   {
    "id": "w131564482",
@@ -637,7 +713,7 @@
     "monument",
     "religion"
    ],
-   "pop": 77,
+   "pop": 83,
    "visit": 30,
    "hours": "Mo-Su 07:00-19:00",
    "week": [
@@ -686,7 +762,15 @@
    ],
    "desc": null,
    "web": "https://www.basilicasantamariamaggiore.va",
-   "wikidata": "Q186282"
+   "wikidata": "Q186282",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Basilica_di_Santa_Maria_Maggiore_-_Roma.jpg/960px-Basilica_di_Santa_Maria_Maggiore_-_Roma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 621,
+    "by": "NikonZ7II",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Basilica_di_Santa_Maria_Maggiore_-_Roma.jpg"
+   }
   },
   {
    "id": "r3376015",
@@ -701,13 +785,50 @@
     "history",
     "monument"
    ],
-   "pop": 76,
+   "pop": 82,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q192784"
+   "wikidata": "Q192784",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Trajan_column_%28Rome%29_September_2015-2.jpg/960px-Trajan_column_%28Rome%29_September_2015-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1135,
+    "by": "Alvesgaspar",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Trajan_column_(Rome)_September_2015-2.jpg"
+   }
+  },
+  {
+   "id": "n13121237513",
+   "name": {
+    "de": "Aventin",
+    "tr": "Aventine Tepesi",
+    "en": "Aventine Hill"
+   },
+   "lat": 41.88369,
+   "lon": 12.47942,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 78,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q194103",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Santa_Sabina_%28Rome%29_-_Esterno.jpg/960px-Santa_Sabina_%28Rome%29_-_Esterno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 641,
+    "by": "Fiat 500e",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Santa_Sabina_(Rome)_-_Esterno.jpg"
+   }
   },
   {
    "id": "r2707110",
@@ -721,7 +842,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 74,
+   "pop": 80,
    "visit": 25,
    "hours": "Tu-We, Fr-Su 09:30-14:30",
    "week": [
@@ -760,7 +881,15 @@
    ],
    "desc": null,
    "web": "https://palazzo.quirinale.it",
-   "wikidata": "Q223079"
+   "wikidata": "Q223079",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Quirinale_palazzo_e_obelisco_con_dioscuri_Roma.jpg/960px-Quirinale_palazzo_e_obelisco_con_dioscuri_Roma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 564,
+    "by": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Quirinale_palazzo_e_obelisco_con_dioscuri_Roma.jpg"
+   }
   },
   {
    "id": "r11384819",
@@ -773,15 +902,24 @@
    "lon": 12.4857,
    "cats": [
     "history",
-    "park"
+    "park",
+    "nature"
    ],
-   "pop": 77,
-   "visit": 45,
+   "pop": 83,
+   "visit": 60,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q207808"
+   "wikidata": "Q207808",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Circus_Maximus_2025.jpg/960px-Circus_Maximus_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 554,
+    "by": "Rione Colonna",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Circus_Maximus_2025.jpg"
+   }
   },
   {
    "id": "w23590989",
@@ -796,13 +934,21 @@
     "history",
     "monument"
    ],
-   "pop": 74,
+   "pop": 80,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q5786"
+   "wikidata": "Q5786",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Arch_of_Constantine_%28Rome%29_-_South_side%2C_from_Via_triumphalis.jpg/960px-Arch_of_Constantine_%28Rome%29_-_South_side%2C_from_Via_triumphalis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 675,
+    "by": "NikonZ7II (Paris Orlando)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arch_of_Constantine_(Rome)_-_South_side,_from_Via_triumphalis.jpg"
+   }
   },
   {
    "id": "n1440405490",
@@ -816,7 +962,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 73,
+   "pop": 78,
    "visit": 90,
    "hours": "Tu-Su 09:00-19:00",
    "week": [
@@ -860,7 +1006,15 @@
    ],
    "desc": null,
    "web": "https://galleriaborghese.beniculturali.it/",
-   "wikidata": "Q841506"
+   "wikidata": "Q841506",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Roma_Museo_Borghese.jpg/960px-Roma_Museo_Borghese.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 450,
+    "by": "Blackcat",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Roma_Museo_Borghese.jpg"
+   }
   },
   {
    "id": "r9909127",
@@ -874,7 +1028,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 72,
+   "pop": 78,
    "visit": 90,
    "hours": "Mo-Su 09:30-19:30; Dec 24,31 09:30-14:00; Jan 01 off; May 01 off; Dec 25 off",
    "week": [
@@ -923,7 +1077,15 @@
    ],
    "desc": null,
    "web": "https://www.museicapitolini.org/",
-   "wikidata": "Q333906"
+   "wikidata": "Q333906",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Palazzo_dei_Conservatori_in_Rome_%282%29.jpg/960px-Palazzo_dei_Conservatori_in_Rome_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 479,
+    "by": "Tournasol7",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_dei_Conservatori_in_Rome_(2).jpg"
+   }
   },
   {
    "id": "w4247138",
@@ -938,13 +1100,50 @@
     "monument",
     "quarter"
    ],
-   "pop": 73,
+   "pop": 79,
    "visit": 75,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q463400"
+   "wikidata": "Q463400",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/18/Paolo_Monti_-_Servizio_fotografico_%28Roma%2C_1966%29_-_BEIC_6329173.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 800,
+    "h": 1255,
+    "by": "Paolo Monti",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Servizio_fotografico_(Roma,_1966)_-_BEIC_6329173.jpg"
+   }
+  },
+  {
+   "id": "n13121237512",
+   "name": {
+    "de": "Caelius",
+    "tr": "Caelian Tepesi",
+    "en": "Caelian Hill"
+   },
+   "lat": 41.8851,
+   "lon": 12.49582,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 73,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q216104",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Caelian_Hill.jpg/960px-Caelian_Hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Roundtheworld",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Caelian_Hill.jpg"
+   }
   },
   {
    "id": "r1754380",
@@ -959,7 +1158,7 @@
     "history",
     "monument"
    ],
-   "pop": 69,
+   "pop": 75,
    "visit": 40,
    "hours": "09:30-19:30",
    "week": [
@@ -1008,7 +1207,15 @@
    ],
    "desc": null,
    "web": "https://www.mercatiditraiano.it/",
-   "wikidata": "Q211295"
+   "wikidata": "Q211295",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/IT-Rom-kaiserforen.jpg/960px-IT-Rom-kaiserforen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 531,
+    "by": "Bgabel",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:IT-Rom-kaiserforen.jpg"
+   }
   },
   {
    "id": "w23913953",
@@ -1023,13 +1230,21 @@
     "history",
     "monument"
    ],
-   "pop": 74,
+   "pop": 80,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q723887"
+   "wikidata": "Q723887",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Arch_Titus%2C_Forum_Romanum%2C_Rome%2C_Italy.jpg/960px-Arch_Titus%2C_Forum_Romanum%2C_Rome%2C_Italy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 742,
+    "by": "Jebulon",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arch_Titus,_Forum_Romanum,_Rome,_Italy.jpg"
+   }
   },
   {
    "id": "r1849830",
@@ -1044,13 +1259,21 @@
     "history",
     "monument"
    ],
-   "pop": 74,
+   "pop": 80,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q506234"
+   "wikidata": "Q506234",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Altar_della_Patria_September_2015-1.jpg/960px-Altar_della_Patria_September_2015-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 462,
+    "by": "Alvesgaspar",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Altar_della_Patria_September_2015-1.jpg"
+   }
   },
   {
    "id": "w25610962",
@@ -1064,7 +1287,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 70,
+   "pop": 76,
    "visit": 30,
    "hours": "Oct-Jun Mo-Fr 07:30-12:30,16:30-19:30; Oct-Jun Sa 07:30-12:30,16:30-20:00; Oct-Jun Su 08:30-13:30,16:30-20:00; Jul-Sep Mo-Fr 07:30-12:00,17:00-19:30; Jul-Sep Sa 07:30-12:00,17:00-20:00; Jul-Sep Su 08:30-12:00,17:00-20:00",
    "week": [
@@ -1141,7 +1364,15 @@
    ],
    "desc": null,
    "web": "https://www.chiesadelgesu.org/",
-   "wikidata": "Q719794"
+   "wikidata": "Q719794",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Jesus_Church.jpg/960px-Jesus_Church.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 898,
+    "by": "Rione Colonna",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jesus_Church.jpg"
+   }
   },
   {
    "id": "w201882369",
@@ -1156,7 +1387,7 @@
     "monument",
     "religion"
    ],
-   "pop": 69,
+   "pop": 75,
    "visit": 30,
    "hours": "08:00-12:30,15:00-18:00; Mar Su[-1]-Oct Su[-1] -1 day 08:00-12:30,15:00-19:00",
    "week": [
@@ -1233,7 +1464,15 @@
    ],
    "desc": null,
    "web": "http://www.lateranensi.org/sanpietroinvincoli/",
-   "wikidata": "Q542070"
+   "wikidata": "Q542070",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/San_Pietro_in_Vincoli_-_Roma%2C_facciata.jpg/960px-San_Pietro_in_Vincoli_-_Roma%2C_facciata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 450,
+    "by": "Luciano Tronati",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:San_Pietro_in_Vincoli_-_Roma,_facciata.jpg"
+   }
   },
   {
    "id": "r13476232",
@@ -1248,7 +1487,7 @@
     "history",
     "monument"
    ],
-   "pop": 72,
+   "pop": 78,
    "visit": 40,
    "hours": "Tu-Su 10:00-19:15",
    "week": [
@@ -1292,7 +1531,15 @@
    ],
    "desc": null,
    "web": "https://www.coopculture.it/heritage.cfm?id=6",
-   "wikidata": "Q502098"
+   "wikidata": "Q502098",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Baths_of_Caracalla%2C_facing_Caldarium.jpg/960px-Baths_of_Caracalla%2C_facing_Caldarium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 479,
+    "by": "Ethan Doyle White",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Baths_of_Caracalla,_facing_Caldarium.jpg"
+   }
   },
   {
    "id": "w134400816",
@@ -1306,13 +1553,21 @@
    "cats": [
     "monument"
    ],
-   "pop": 75,
+   "pop": 81,
    "visit": 25,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q848072"
+   "wikidata": "Q848072",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Scalinata_della_Trinit%C3%A0_dei_Monti.jpg/960px-Scalinata_della_Trinit%C3%A0_dei_Monti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 601,
+    "by": "Hugo DK",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Scalinata_della_Trinit%C3%A0_dei_Monti.jpg"
+   }
   },
   {
    "id": "w201291264",
@@ -1327,33 +1582,21 @@
     "history",
     "monument"
    ],
-   "pop": 70,
+   "pop": 76,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q623612"
-  },
-  {
-   "id": "r1842062",
-   "name": {
-    "de": "Tempel der Vesta",
-    "tr": "Vesta Tapınağı",
-    "en": "Temple of Vesta"
-   },
-   "lat": 41.89169,
-   "lon": 12.4862,
-   "cats": [
-    "history"
-   ],
-   "pop": 68,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q753791"
+   "wikidata": "Q623612",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Ara_Pacis_%28SW%29.jpg/960px-Ara_Pacis_%28SW%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 510,
+    "by": "Rabax63",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ara_Pacis_(SW).jpg"
+   }
   },
   {
    "id": "r2752093",
@@ -1367,34 +1610,21 @@
    "cats": [
     "monument"
    ],
-   "pop": 70,
+   "pop": 75,
    "visit": 25,
    "hours": null,
    "week": null,
    "desc": null,
    "web": "https://www.palazzolateranense.com/",
-   "wikidata": "Q848394"
-  },
-  {
-   "id": "r13474926",
-   "name": {
-    "de": "Spanischer Platz",
-    "tr": "Spagna Meydanı",
-    "en": "Spanish Square"
-   },
-   "lat": 41.90567,
-   "lon": 12.48228,
-   "cats": [
-    "monument",
-    "quarter"
-   ],
-   "pop": 67,
-   "visit": 75,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q15124814"
+   "wikidata": "Q848394",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Western_facade_Palazzo_del_Laterano_2006-09-07.jpg/960px-Western_facade_Palazzo_del_Laterano_2006-09-07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Jastrow",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Western_facade_Palazzo_del_Laterano_2006-09-07.jpg"
+   }
   },
   {
    "id": "w49824161",
@@ -1409,13 +1639,21 @@
     "history",
     "monument"
    ],
-   "pop": 67,
+   "pop": 72,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q162353"
+   "wikidata": "Q162353",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Arch_of_Septimius_Severus.jpg/960px-Arch_of_Septimius_Severus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 690,
+    "by": "Ramon Wijnands",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arch_of_Septimius_Severus.jpg"
+   }
   },
   {
    "id": "w105281826",
@@ -1429,13 +1667,21 @@
    "cats": [
     "history"
    ],
-   "pop": 68,
+   "pop": 74,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q281330"
+   "wikidata": "Q281330",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Servian_Wall.JPG/960px-Servian_Wall.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "No machine-readable author provided. Joris assumed (based on copyright claims).",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Servian_Wall.JPG"
+   }
   },
   {
    "id": "w201735339",
@@ -1450,54 +1696,21 @@
     "history",
     "monument"
    ],
-   "pop": 69,
+   "pop": 74,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q265384"
-  },
-  {
-   "id": "n10774102107",
-   "name": {
-    "de": "Stanzen des Raffael",
-    "tr": "Raffaello Odaları",
-    "en": "Raphael Rooms"
-   },
-   "lat": 41.9033,
-   "lon": 12.45454,
-   "cats": [
-    "museum"
-   ],
-   "pop": 69,
-   "visit": 90,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": "https://www.museivaticani.va/content/museivaticani/es/collezioni/musei/stanze-di-raffaello.html",
-   "wikidata": "Q249449"
-  },
-  {
-   "id": "w131451776",
-   "name": {
-    "de": "Phokas-Säule",
-    "tr": "Fokas Sütunu",
-    "en": "Column of Phoca"
-   },
-   "lat": 41.89245,
-   "lon": 12.48485,
-   "cats": [
-    "history",
-    "monument"
-   ],
-   "pop": 64,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q369075"
+   "wikidata": "Q265384",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Colonna_di_Marco_aurelio_-_Frontale.jpg/960px-Colonna_di_Marco_aurelio_-_Frontale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1806,
+    "by": "WikiRomaWiki",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Colonna_di_Marco_aurelio_-_Frontale.jpg"
+   }
   },
   {
    "id": "w134399943",
@@ -1511,13 +1724,21 @@
    "cats": [
     "monument"
    ],
-   "pop": 67,
+   "pop": 73,
    "visit": 25,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q870476"
+   "wikidata": "Q870476",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Roma_-_Ponte_s._Angelo.jpg/960px-Roma_-_Ponte_s._Angelo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Blackcat",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Roma_-_Ponte_s._Angelo.jpg"
+   }
   },
   {
    "id": "r22289",
@@ -1533,13 +1754,21 @@
     "palace",
     "monument"
    ],
-   "pop": 66,
+   "pop": 72,
    "visit": 120,
    "hours": null,
    "week": null,
    "desc": null,
    "web": "https://www.farnese-rome.it/",
-   "wikidata": "Q848386"
+   "wikidata": "Q848386",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Palais_Farnese.jpg/960px-Palais_Farnese.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Myrabella",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Farnese.jpg"
+   }
   },
   {
    "id": "r422911",
@@ -1554,7 +1783,7 @@
     "monument",
     "religion"
    ],
-   "pop": 66,
+   "pop": 71,
    "visit": 30,
    "hours": "07:00-12:00,16:00-19:00",
    "week": [
@@ -1631,7 +1860,15 @@
    ],
    "desc": null,
    "web": "https://www.basilicasanlorenzofuorilemura.it/",
-   "wikidata": "Q738214"
+   "wikidata": "Q738214",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Basilica_of_Saint_Lawrence_outside_the_Walls.jpg/960px-Basilica_of_Saint_Lawrence_outside_the_Walls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 511,
+    "by": "Livioandronico2013",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Basilica_of_Saint_Lawrence_outside_the_Walls.jpg"
+   }
   },
   {
    "id": "n4754734734",
@@ -1645,13 +1882,50 @@
    "cats": [
     "monument"
    ],
-   "pop": 69,
+   "pop": 74,
    "visit": 25,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q746102"
+   "wikidata": "Q746102",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/040227_tevere16CloacaMaxima.jpg/960px-040227_tevere16CloacaMaxima.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 578,
+    "by": "user:Lalupa",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:040227_tevere16CloacaMaxima.jpg"
+   }
+  },
+  {
+   "id": "n5301393723",
+   "name": {
+    "de": "Vatikanischer Hügel",
+    "tr": "Colle Vaticano",
+    "en": "Vatican Hill"
+   },
+   "lat": 41.90278,
+   "lon": 12.44989,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 73,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1053000",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Vatican_hill.jpg/960px-Vatican_hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 567,
+    "by": "Workshop of Pieter van Aelst / After Raphael",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Vatican_hill.jpg"
+   }
   },
   {
    "id": "n13119048948",
@@ -1665,13 +1939,21 @@
    "cats": [
     "history"
    ],
-   "pop": 70,
+   "pop": 76,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": "https://colosseo.it/area/domus-aurea/",
-   "wikidata": "Q622438"
+   "wikidata": "Q622438",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/EingangDomusAurea.jpg/960px-EingangDomusAurea.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Rabax63",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:EingangDomusAurea.jpg"
+   }
   },
   {
    "id": "w25640152",
@@ -1685,7 +1967,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 66,
+   "pop": 71,
    "visit": 30,
    "hours": "09:00-18:30",
    "week": [
@@ -1734,28 +2016,15 @@
    ],
    "desc": null,
    "web": null,
-   "wikidata": "Q318660"
-  },
-  {
-   "id": "w52332687",
-   "name": {
-    "de": "Vierströmebrunnen",
-    "tr": "Quattro Fiumi Çeşmesi",
-    "en": "Fountain of the Four Rivers"
-   },
-   "lat": 41.89895,
-   "lon": 12.47308,
-   "cats": [
-    "monument",
-    "water"
-   ],
-   "pop": 70,
-   "visit": 45,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q655470"
+   "wikidata": "Q318660",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Santa_Maria_in_Aracoeli_%28Rome%29_-_Facade.jpg/960px-Santa_Maria_in_Aracoeli_%28Rome%29_-_Facade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "ThePhotografer",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Santa_Maria_in_Aracoeli_(Rome)_-_Facade.jpg"
+   }
   },
   {
    "id": "w52457969",
@@ -1769,7 +2038,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 67,
+   "pop": 72,
    "visit": 30,
    "hours": "Mo-Sa 08:00-12:00,16:00-18:00; Su 09:00-12:00,16:00-18:00",
    "week": [
@@ -1846,27 +2115,15 @@
    ],
    "desc": null,
    "web": "https://www.carmelitanicentroitalia.it/dove-siamo/conventi-della-provincia/s-maria-della-vittoria-roma",
-   "wikidata": "Q863593"
-  },
-  {
-   "id": "r1849835",
-   "name": {
-    "de": "Tempel des Saturn",
-    "tr": "Saturno Tapınağı",
-    "en": "Temple of Saturn"
-   },
-   "lat": 41.8924,
-   "lon": 12.48408,
-   "cats": [
-    "history"
-   ],
-   "pop": 67,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q746721"
+   "wikidata": "Q863593",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Santa_Maria_della_Vittoria_in_Rome_-_Front.jpg/960px-Santa_Maria_della_Vittoria_in_Rome_-_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1140,
+    "by": "Architas",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Santa_Maria_della_Vittoria_in_Rome_-_Front.jpg"
+   }
   },
   {
    "id": "n6404538385",
@@ -1880,13 +2137,21 @@
    "cats": [
     "history"
    ],
-   "pop": 70,
+   "pop": 75,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q944814"
+   "wikidata": "Q944814",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Theatre_of_Pompey_3D_cut_out.png/960px-Theatre_of_Pompey_3D_cut_out.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 411,
+    "by": "Lasha Tskhondia - L.VII.C.",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Theatre_of_Pompey_3D_cut_out.png"
+   }
   },
   {
    "id": "w23442671",
@@ -1902,7 +2167,7 @@
     "palace",
     "monument"
    ],
-   "pop": 66,
+   "pop": 71,
    "visit": 120,
    "hours": "Tu-Su 09:30-17:30",
    "week": [
@@ -1946,7 +2211,15 @@
    ],
    "desc": null,
    "web": "https://www.villamedici.it/",
-   "wikidata": "Q1362663"
+   "wikidata": "Q1362663",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Roma_-_Villa_Medici_-_2023-09-10_18-13-14_006.jpeg/960px-Roma_-_Villa_Medici_-_2023-09-10_18-13-14_006.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 538,
+    "by": "Laterbat",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Roma_-_Villa_Medici_-_2023-09-10_18-13-14_006.jpeg"
+   }
   },
   {
    "id": "w25400176",
@@ -1961,7 +2234,7 @@
     "monument",
     "religion"
    ],
-   "pop": 67,
+   "pop": 73,
    "visit": 30,
    "hours": "Mo-Fr 08:00-20:00; Sa,Su,PH 10:30-13:00,14:00-19:30",
    "week": [
@@ -2018,7 +2291,15 @@
    ],
    "desc": null,
    "web": "https://www.santamariasopraminerva.it",
-   "wikidata": "Q823685"
+   "wikidata": "Q823685",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Santa_Maria_sopra_Minerva.jpg/960px-Santa_Maria_sopra_Minerva.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 569,
+    "by": "Merulana",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Santa_Maria_sopra_Minerva.jpg"
+   }
   },
   {
    "id": "w52430153",
@@ -2033,7 +2314,7 @@
     "history",
     "religion"
    ],
-   "pop": 66,
+   "pop": 71,
    "visit": 40,
    "hours": "Mo-Fr 07:30-12:30,16:00-19:00; Sa 07:30-19:00; Su 07:30-13:30,16:30-19:00",
    "week": [
@@ -2106,7 +2387,15 @@
    ],
    "desc": null,
    "web": "https://www.agostiniani.it/comunita-agostiniane-provincia/parrocchia-santa-maria-popolo/",
-   "wikidata": "Q869513"
+   "wikidata": "Q869513",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Church_St_Maria_del_popolo_1.jpg/960px-Church_St_Maria_del_popolo_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 534,
+    "by": "Karelj",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Church_St_Maria_del_popolo_1.jpg"
+   }
   },
   {
    "id": "w86217821",
@@ -2121,13 +2410,21 @@
     "history",
     "monument"
    ],
-   "pop": 66,
+   "pop": 72,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q659138"
+   "wikidata": "Q659138",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Teatro_di_Marcello_intero.jpg/960px-Teatro_di_Marcello_intero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 540,
+    "by": "Fiat 500e",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Teatro_di_Marcello_intero.jpg"
+   }
   },
   {
    "id": "w86249135",
@@ -2141,7 +2438,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 65,
+   "pop": 70,
    "visit": 25,
    "hours": "Mo-Sa 09:00-14:00",
    "week": [
@@ -2185,7 +2482,15 @@
    ],
    "desc": null,
    "web": "https://www.villafarnesina.it/",
-   "wikidata": "Q1126723"
+   "wikidata": "Q1126723",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/%CE%92%CE%AF%CE%BB%CE%B1_%CE%A6%CE%B1%CF%81%CE%BD%CE%B5%CE%B6%CE%AF%CE%BD%CE%B1_2025-10-12_6129.jpg/960px-%CE%92%CE%AF%CE%BB%CE%B1_%CE%A6%CE%B1%CF%81%CE%BD%CE%B5%CE%B6%CE%AF%CE%BD%CE%B1_2025-10-12_6129.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "C messier",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%CE%92%CE%AF%CE%BB%CE%B1_%CE%A6%CE%B1%CF%81%CE%BD%CE%B5%CE%B6%CE%AF%CE%BD%CE%B1_2025-10-12_6129.jpg"
+   }
   },
   {
    "id": "w201374573",
@@ -2200,13 +2505,21 @@
     "monument",
     "religion"
    ],
-   "pop": 66,
+   "pop": 71,
    "visit": 30,
    "hours": null,
    "week": null,
    "desc": null,
    "web": "https://sancarlino.org/",
-   "wikidata": "Q867329"
+   "wikidata": "Q867329",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/San_Carlo_alle_Quattro_Fontane_-_Front.jpg/960px-San_Carlo_alle_Quattro_Fontane_-_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1151,
+    "by": "Architas",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:San_Carlo_alle_Quattro_Fontane_-_Front.jpg"
+   }
   },
   {
    "id": "w224999187",
@@ -2220,7 +2533,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 66,
+   "pop": 71,
    "visit": 25,
    "hours": "24/7",
    "week": [
@@ -2269,7 +2582,15 @@
    ],
    "desc": null,
    "web": null,
-   "wikidata": "Q1127325"
+   "wikidata": "Q1127325",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Ponte_Milvio_HD.jpg/960px-Ponte_Milvio_HD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 532,
+    "by": "Livioandronico2013",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ponte_Milvio_HD.jpg"
+   }
   },
   {
    "id": "w432946457",
@@ -2284,7 +2605,7 @@
     "history",
     "monument"
    ],
-   "pop": 69,
+   "pop": 74,
    "visit": 40,
    "hours": "Mo-Fr 09:00-13:00,14:00-17:00; Sa 09:00-14:00",
    "week": [
@@ -2348,7 +2669,15 @@
    ],
    "desc": null,
    "web": "https://www.coopculture.it/heritage.cfm?id=59#",
-   "wikidata": "Q725404"
+   "wikidata": "Q725404",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Pyramide_Caio_Cestio_-_Rome_%28IT62%29_-_2021-08-29_-_3.jpg/960px-Pyramide_Caio_Cestio_-_Rome_%28IT62%29_-_2021-08-29_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Chabe01",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pyramide_Caio_Cestio_-_Rome_(IT62)_-_2021-08-29_-_3.jpg"
+   }
   },
   {
    "id": "r1842061",
@@ -2362,13 +2691,21 @@
    "cats": [
     "history"
    ],
-   "pop": 64,
+   "pop": 70,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q380530"
+   "wikidata": "Q380530",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/RomaForoRomanoTempioCastori.jpg/960px-RomaForoRomanoTempioCastori.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1270,
+    "by": "No machine-readable author provided. MM assumed (based on copyright claims).",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:RomaForoRomanoTempioCastori.jpg"
+   }
   },
   {
    "id": "r2985896",
@@ -2380,15 +2717,24 @@
    "lat": 41.91289,
    "lon": 12.48466,
    "cats": [
-    "park"
+    "park",
+    "nature"
    ],
-   "pop": 68,
-   "visit": 45,
+   "pop": 73,
+   "visit": 60,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q678313"
+   "wikidata": "Q678313",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Villa_Borghese_-_entrata_2669.JPG/960px-Villa_Borghese_-_entrata_2669.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 578,
+    "by": "user:Lalupa",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Villa_Borghese_-_entrata_2669.JPG"
+   }
   },
   {
    "id": "w52335646",
@@ -2402,7 +2748,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 66,
+   "pop": 71,
    "visit": 30,
    "hours": "Mo-Fr 09:30-12:45,14:30-18:30; Sa 09:30-12:15,14:30-18:30; Su 11:30-12:45,14:30-18:30",
    "week": [
@@ -2479,7 +2825,15 @@
    ],
    "desc": null,
    "web": "https://saintlouis-rome.net/",
-   "wikidata": "Q638283"
+   "wikidata": "Q638283",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/%C3%89glise_San_Luigi_Francesi_-_Rome_%28IT62%29_-_2021-08-28_-_2.jpg/960px-%C3%89glise_San_Luigi_Francesi_-_Rome_%28IT62%29_-_2021-08-28_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 805,
+    "by": "Chabe01",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_San_Luigi_Francesi_-_Rome_(IT62)_-_2021-08-28_-_2.jpg"
+   }
   },
   {
    "id": "w998191514",
@@ -2494,7 +2848,7 @@
     "monument",
     "religion"
    ],
-   "pop": 66,
+   "pop": 71,
    "visit": 30,
    "hours": "07:30-19:00",
    "week": [
@@ -2543,7 +2897,15 @@
    ],
    "desc": null,
    "web": "http://www.santacroceroma.it",
-   "wikidata": "Q685940"
+   "wikidata": "Q685940",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Santa_croce_di_gerusalemme_at_Night.jpg/960px-Santa_croce_di_gerusalemme_at_Night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 688,
+    "by": "Livioandronico2013",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Santa_croce_di_gerusalemme_at_Night.jpg"
+   }
   },
   {
    "id": "r2529081",
@@ -2557,13 +2919,21 @@
    "cats": [
     "quarter"
    ],
-   "pop": 67,
+   "pop": 72,
    "visit": 75,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q914255"
+   "wikidata": "Q914255",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Santa_Maria_in_Trastevere_fountain.jpg/960px-Santa_Maria_in_Trastevere_fountain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 429,
+    "by": "Jensens",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Santa_Maria_in_Trastevere_fountain.jpg"
+   }
   },
   {
    "id": "r8437973",
@@ -2578,13 +2948,21 @@
     "monument",
     "religion"
    ],
-   "pop": 66,
+   "pop": 71,
    "visit": 30,
    "hours": null,
    "week": null,
    "desc": null,
    "web": "https://basilicasantasabina.it/",
-   "wikidata": "Q592244"
+   "wikidata": "Q592244",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Santa_Sabina_%28Rome%29_-_Esterno.jpg/960px-Santa_Sabina_%28Rome%29_-_Esterno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 641,
+    "by": "Fiat 500e",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Santa_Sabina_(Rome)_-_Esterno.jpg"
+   }
   },
   {
    "id": "w23949600",
@@ -2598,13 +2976,21 @@
    "cats": [
     "religion"
    ],
-   "pop": 64,
+   "pop": 69,
    "visit": 30,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q1789776"
+   "wikidata": "Q1789776",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Grande_Mosqu%C3%A9e_de_Rome_02.JPG/960px-Grande_Mosqu%C3%A9e_de_Rome_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 536,
+    "by": "LPLT",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grande_Mosqu%C3%A9e_de_Rome_02.JPG"
+   }
   },
   {
    "id": "w51368975",
@@ -2619,7 +3005,7 @@
     "monument",
     "religion"
    ],
-   "pop": 67,
+   "pop": 72,
    "visit": 30,
    "hours": "Mo-Su 07:30-20:30",
    "week": [
@@ -2668,7 +3054,15 @@
    ],
    "desc": null,
    "web": "https://www.santamariaintrastevere.it/",
-   "wikidata": "Q1137391"
+   "wikidata": "Q1137391",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/01_Santa_Maria_in_Trastevere_Facade.jpg/960px-01_Santa_Maria_in_Trastevere_Facade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 800,
+    "by": "NateBergin",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:01_Santa_Maria_in_Trastevere_Facade.jpg"
+   }
   },
   {
    "id": "w201482365",
@@ -2683,7 +3077,7 @@
     "monument",
     "religion"
    ],
-   "pop": 66,
+   "pop": 71,
    "visit": 30,
    "hours": "Mo-Fr 08:00-13:00,16:00-19:00; Sa-Su 10:00-13:00,16:00-19:00",
    "week": [
@@ -2760,28 +3154,15 @@
    ],
    "desc": null,
    "web": "https://www.santamariadegliangeliroma.com/",
-   "wikidata": "Q569253"
-  },
-  {
-   "id": "w251331418",
-   "name": {
-    "de": "Tempel des Portunus",
-    "tr": "Portuno Tapınağı",
-    "en": "Temple of Portunus"
-   },
-   "lat": 41.88925,
-   "lon": 12.48091,
-   "cats": [
-    "history",
-    "monument"
-   ],
-   "pop": 64,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": "http://archeoroma.beniculturali.it/en/archaeological-site/temple-portunus-forum-boarium",
-   "wikidata": "Q849241"
+   "wikidata": "Q569253",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Basilica_di_Santa_Maria_degli_Angeli_e_dei_Martiri_-_22-11-2019.jpg/960px-Basilica_di_Santa_Maria_degli_Angeli_e_dei_Martiri_-_22-11-2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Gustavo La Pizza",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Basilica_di_Santa_Maria_degli_Angeli_e_dei_Martiri_-_22-11-2019.jpg"
+   }
   },
   {
    "id": "r1841078",
@@ -2795,13 +3176,21 @@
    "cats": [
     "history"
    ],
-   "pop": 67,
+   "pop": 72,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q371921"
+   "wikidata": "Q371921",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Basilica_of_Maxentius2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 800,
+    "h": 533,
+    "by": "Hiro-o",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Basilica_of_Maxentius2.jpg"
+   }
   },
   {
    "id": "r1899638",
@@ -2816,13 +3205,21 @@
     "history",
     "monument"
    ],
-   "pop": 63,
+   "pop": 68,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q770797"
+   "wikidata": "Q770797",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Temple_Mars_Vengeur_-_Rome_%28IT62%29_-_2021-08-30_-_1.jpg/960px-Temple_Mars_Vengeur_-_Rome_%28IT62%29_-_2021-08-30_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Chabe01",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Temple_Mars_Vengeur_-_Rome_(IT62)_-_2021-08-30_-_1.jpg"
+   }
   },
   {
    "id": "w140186882",
@@ -2836,75 +3233,21 @@
    "cats": [
     "monument"
    ],
-   "pop": 66,
+   "pop": 72,
    "visit": 25,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q1123879"
-  },
-  {
-   "id": "w201568922",
-   "name": {
-    "de": "Diokletiansthermen",
-    "tr": "Diocletianus Hamamları",
-    "en": "Baths of Diocletian"
-   },
-   "lat": 41.90368,
-   "lon": 12.49798,
-   "cats": [
-    "history",
-    "monument"
-   ],
-   "pop": 66,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q836108"
-  },
-  {
-   "id": "w54044477",
-   "name": {
-    "de": "Heilige Dreifaltigkeit vom Berge",
-    "tr": "Trinità dei Monti Kilisesi",
-    "en": "Trinità dei Monti"
-   },
-   "lat": 41.90628,
-   "lon": 12.48371,
-   "cats": [
-    "monument",
-    "religion"
-   ],
-   "pop": 64,
-   "visit": 30,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": "https://trinitadeimonti.net/",
-   "wikidata": "Q1229008"
-  },
-  {
-   "id": "w131451819",
-   "name": {
-    "de": "Tempel des Divus Iulius",
-    "tr": "Divo Giulio Tapınağı",
-    "en": "Temple of Divus Iulius"
-   },
-   "lat": 41.89205,
-   "lon": 12.486,
-   "cats": [
-    "history"
-   ],
-   "pop": 66,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q1133288"
+   "wikidata": "Q1123879",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Palazzo_Venezia_%28Rome%29_-_Exterior.jpg/960px-Palazzo_Venezia_%28Rome%29_-_Exterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 567,
+    "by": "ThePhotografer",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Venezia_(Rome)_-_Exterior.jpg"
+   }
   },
   {
    "id": "r1841081",
@@ -2919,33 +3262,21 @@
     "history",
     "monument"
    ],
-   "pop": 62,
+   "pop": 67,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q856968"
-  },
-  {
-   "id": "r13357829",
-   "name": {
-    "de": "Rostra",
-    "tr": "Rostra",
-    "en": "rostra"
-   },
-   "lat": 41.89259,
-   "lon": 12.48464,
-   "cats": [
-    "history"
-   ],
-   "pop": 65,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q426372"
+   "wikidata": "Q856968",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Foro_di_Cesare_a_Roma.jpg/960px-Foro_di_Cesare_a_Roma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 340,
+    "by": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Foro_di_Cesare_a_Roma.jpg"
+   }
   },
   {
    "id": "n2122709063",
@@ -2959,7 +3290,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 63,
+   "pop": 68,
    "visit": 90,
    "hours": "Tu-Su 08:30-19:00; Mo off; Jan 1 off; Dec 25 off",
    "week": [
@@ -3003,7 +3334,15 @@
    ],
    "desc": null,
    "web": "https://www.barberinicorsini.org",
-   "wikidata": "Q2266081"
+   "wikidata": "Q2266081",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/PalaisBarberini-Facade_avant_du_palais.JPG/960px-PalaisBarberini-Facade_avant_du_palais.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Mallowtek",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:PalaisBarberini-Facade_avant_du_palais.JPG"
+   }
   },
   {
    "id": "w23840659",
@@ -3018,7 +3357,7 @@
     "monument",
     "religion"
    ],
-   "pop": 65,
+   "pop": 71,
    "visit": 30,
    "hours": "Mo-Sa 07:30-19:00; Su 11:30-18:00",
    "week": [
@@ -3067,7 +3406,15 @@
    ],
    "desc": null,
    "web": "https://santignazio.gesuiti.it/",
-   "wikidata": "Q1465674"
+   "wikidata": "Q1465674",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Church_of_Sant%27Ignazio_di_Loyola.jpg/960px-Church_of_Sant%27Ignazio_di_Loyola.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 668,
+    "by": "Fiat 500e",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Church_of_Sant%27Ignazio_di_Loyola.jpg"
+   }
   },
   {
    "id": "r1841091",
@@ -3081,13 +3428,21 @@
    "cats": [
     "history"
    ],
-   "pop": 66,
+   "pop": 71,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q430792"
+   "wikidata": "Q430792",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Temple_of_Venus_and_Roma_%2814819291950%29.jpg/960px-Temple_of_Venus_and_Roma_%2814819291950%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "daryl_mitchell from Saskatoon, Saskatchewan, Canada",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Venus_and_Roma_(14819291950).jpg"
+   }
   },
   {
    "id": "r2980622",
@@ -3101,7 +3456,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 61,
+   "pop": 66,
    "visit": 90,
    "hours": "Tu-Su 08:30-19:30; Mo off; Jan 01 off; Dec 25 off",
    "week": [
@@ -3145,28 +3500,15 @@
    ],
    "desc": null,
    "web": "https://lagallerianazionale.com/",
-   "wikidata": "Q1492387"
-  },
-  {
-   "id": "w27350575",
-   "name": {
-    "de": "Forum Boarium",
-    "tr": "Forum Boarium",
-    "en": "Forum Boarium"
-   },
-   "lat": 41.88885,
-   "lon": 12.48089,
-   "cats": [
-    "history",
-    "park"
-   ],
-   "pop": 63,
-   "visit": 45,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q283650"
+   "wikidata": "Q1492387",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Galleria_nazionale_d%27arte_moderna_-_Rome%2C_Italy_-_DSC05142.jpg/960px-Galleria_nazionale_d%27arte_moderna_-_Rome%2C_Italy_-_DSC05142.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 371,
+    "by": "Daderot",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Galleria_nazionale_d%27arte_moderna_-_Rome,_Italy_-_DSC05142.jpg"
+   }
   },
   {
    "id": "w86250354",
@@ -3181,7 +3523,7 @@
     "monument",
     "religion"
    ],
-   "pop": 64,
+   "pop": 69,
    "visit": 30,
    "hours": "Mo-Sa 10:00-12:30,16:30-18:00; Su,PH 11:30-12:30",
    "week": [
@@ -3254,7 +3596,15 @@
    ],
    "desc": null,
    "web": "https://www.benedettinesantacecilia.it/",
-   "wikidata": "Q1479873"
+   "wikidata": "Q1479873",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Santa_cecilia_in_trastevere%2C_esterno_02.jpg/960px-Santa_cecilia_in_trastevere%2C_esterno_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 640,
+    "by": "Sailko",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Santa_cecilia_in_trastevere,_esterno_02.jpg"
+   }
   },
   {
    "id": "w120854225",
@@ -3268,7 +3618,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 63,
+   "pop": 68,
    "visit": 30,
    "hours": "Mo-Su 09:30-17:50",
    "week": [
@@ -3317,7 +3667,15 @@
    ],
    "desc": null,
    "web": "https://cosmedin.org/",
-   "wikidata": "Q609293"
+   "wikidata": "Q609293",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Roma%2C_basilica_di_Santa_Maria_in_Cosmedin_-_Facciata.jpg/960px-Roma%2C_basilica_di_Santa_Maria_in_Cosmedin_-_Facciata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1003,
+    "by": "Felix Koenig",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Roma,_basilica_di_Santa_Maria_in_Cosmedin_-_Facciata.jpg"
+   }
   },
   {
    "id": "r1766532",
@@ -3331,33 +3689,21 @@
    "cats": [
     "history"
    ],
-   "pop": 36,
+   "pop": 67,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q522924"
-  },
-  {
-   "id": "r1841079",
-   "name": {
-    "de": "Curia Iulia",
-    "tr": "Curia Iulia",
-    "en": "Curia Julia"
-   },
-   "lat": 41.89296,
-   "lon": 12.4854,
-   "cats": [
-    "history"
-   ],
-   "pop": 36,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q1144514"
+   "wikidata": "Q522924",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Resti_basilica_Emilia%2Cfori_imperiali.jpg/960px-Resti_basilica_Emilia%2Cfori_imperiali.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Chiaraaa123",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Resti_basilica_Emilia,fori_imperiali.jpg"
+   }
   },
   {
    "id": "r6890532",
@@ -3371,13 +3717,21 @@
    "cats": [
     "monument"
    ],
-   "pop": 36,
+   "pop": 67,
    "visit": 25,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q958299"
+   "wikidata": "Q958299",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Rom%2C_die_Stra%C3%9Fe_Via_del_Corso%2C_mittlerer_Teil.JPG/960px-Rom%2C_die_Stra%C3%9Fe_Via_del_Corso%2C_mittlerer_Teil.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Dguendel",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rom,_die_Stra%C3%9Fe_Via_del_Corso,_mittlerer_Teil.JPG"
+   }
   },
   {
    "id": "r13353039",
@@ -3392,13 +3746,21 @@
     "history",
     "monument"
    ],
-   "pop": 36,
+   "pop": 68,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q478642"
+   "wikidata": "Q478642",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Mercati_di_Traiano_-_Roma.jpg/960px-Mercati_di_Traiano_-_Roma.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 511,
+    "by": "NikonZ7II",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mercati_di_Traiano_-_Roma.jpg"
+   }
   },
   {
    "id": "n706793341",
@@ -3412,7 +3774,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 36,
+   "pop": 69,
    "visit": 90,
    "hours": "Mo-Th 09:00-19:00; Fr-Su 10:00-20:00",
    "week": [
@@ -3461,71 +3823,15 @@
    ],
    "desc": null,
    "web": "https://www.dopart.it/",
-   "wikidata": "Q1203458"
-  },
-  {
-   "id": "w25625603",
-   "name": {
-    "de": "Sant’Andrea della Valle",
-    "tr": "Sant'Andrea della Valle Bazilikası",
-    "en": "Sant'Andrea della Valle"
-   },
-   "lat": 41.896,
-   "lon": 12.47433,
-   "cats": [
-    "monument",
-    "religion"
-   ],
-   "pop": 36,
-   "visit": 30,
-   "hours": "Mo-Fr 08:30-20:00; Sa 11:45-20:00; Su 08:45-20:00",
-   "week": [
-    [
-     [
-      510,
-      1200
-     ]
-    ],
-    [
-     [
-      510,
-      1200
-     ]
-    ],
-    [
-     [
-      510,
-      1200
-     ]
-    ],
-    [
-     [
-      510,
-      1200
-     ]
-    ],
-    [
-     [
-      510,
-      1200
-     ]
-    ],
-    [
-     [
-      705,
-      1200
-     ]
-    ],
-    [
-     [
-      525,
-      1200
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://santandrea.teatinos.org/",
-   "wikidata": "Q1631593"
+   "wikidata": "Q1203458",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Roma-palazzodoriapamphili.jpg/960px-Roma-palazzodoriapamphili.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "antmoose",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Roma-palazzodoriapamphili.jpg"
+   }
   },
   {
    "id": "w67115328",
@@ -3540,13 +3846,21 @@
     "monument",
     "religion"
    ],
-   "pop": 36,
+   "pop": 67,
    "visit": 30,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q1258576"
+   "wikidata": "Q1258576",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/San_Pietro_in_Montorio_-_esterno.jpg/960px-San_Pietro_in_Montorio_-_esterno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1015,
+    "by": "PubblicUsername",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:San_Pietro_in_Montorio_-_esterno.jpg"
+   }
   },
   {
    "id": "w200347639",
@@ -3561,7 +3875,7 @@
     "monument",
     "religion"
    ],
-   "pop": 36,
+   "pop": 72,
    "visit": 30,
    "hours": "Oct-Mar Mo-Fr 06:00-14:00,15:00-18:30; Oct-Mar Sa,Su 07:00-14:00,15:00-18:30; Apr-Sep Mo-Fr 06:00-14:00,15:00-18:30; Apr-Sep Sa,Su 07:00-14:00,15:00-19:00",
    "week": [
@@ -3638,7 +3952,15 @@
    ],
    "desc": null,
    "web": "https://www.scala-santa.com/",
-   "wikidata": "Q1768461"
+   "wikidata": "Q1768461",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Scala_Santa_%28Rome%29_01.jpg/960px-Scala_Santa_%28Rome%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1208,
+    "by": "Antoine Taveneaux",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Scala_Santa_(Rome)_01.jpg"
+   }
   },
   {
    "id": "w201942840",
@@ -3652,34 +3974,21 @@
    "cats": [
     "history"
    ],
-   "pop": 36,
+   "pop": 68,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q599035"
-  },
-  {
-   "id": "w251342364",
-   "name": {
-    "de": "Tempel des Hercules Victor",
-    "tr": "Ercole Vincitore Tapınağı",
-    "en": "Temple of Hercules Victor"
-   },
-   "lat": 41.88874,
-   "lon": 12.48077,
-   "cats": [
-    "history",
-    "monument"
-   ],
-   "pop": 36,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q576929"
+   "wikidata": "Q599035",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Trajansthermen.jpg/960px-Trajansthermen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Rabax63",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Trajansthermen.jpg"
+   }
   },
   {
    "id": "r326080",
@@ -3695,7 +4004,7 @@
     "monument",
     "religion"
    ],
-   "pop": 36,
+   "pop": 69,
    "visit": 40,
    "hours": "Mo-Sa 09:00-12:00,14:00-17:30; Su 12:00-17:30",
    "week": [
@@ -3768,27 +4077,15 @@
    ],
    "desc": null,
    "web": "https://www.basilicasanclemente.com/",
-   "wikidata": "Q385910"
-  },
-  {
-   "id": "r1767601",
-   "name": {
-    "de": "Concordia-Tempel",
-    "tr": "Concordia Tapınağı",
-    "en": "Temple of Concord"
-   },
-   "lat": 41.89294,
-   "lon": 12.4842,
-   "cats": [
-    "history"
-   ],
-   "pop": 36,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q828143"
+   "wikidata": "Q385910",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Basilica_di_San_Clemente_al_Laterano_-_esterno.jpg/960px-Basilica_di_San_Clemente_al_Laterano_-_esterno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 902,
+    "by": "Labicanense",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Clemente_al_Laterano_-_esterno.jpg"
+   }
   },
   {
    "id": "r1841167",
@@ -3802,13 +4099,21 @@
    "cats": [
     "history"
    ],
-   "pop": 36,
+   "pop": 66,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q1456939"
+   "wikidata": "Q1456939",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/2016_Temple_of_Peace_%28Rome%29_02.jpg/960px-2016_Temple_of_Peace_%28Rome%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Jordiferrer",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2016_Temple_of_Peace_(Rome)_02.jpg"
+   }
   },
   {
    "id": "n2140602057",
@@ -3823,13 +4128,21 @@
     "history",
     "monument"
    ],
-   "pop": 35,
+   "pop": 66,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q1338582"
+   "wikidata": "Q1338582",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Porta_Pia_-_internal_side.jpg/960px-Porta_Pia_-_internal_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 737,
+    "by": "Monticiano",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Porta_Pia_-_internal_side.jpg"
+   }
   },
   {
    "id": "w44448525",
@@ -3844,7 +4157,7 @@
     "monument",
     "religion"
    ],
-   "pop": 35,
+   "pop": 38,
    "visit": 30,
    "hours": "Mo-Sa 10:00-12:00,16:00-18:00; Su 10:00-11:00,16:00-18:00",
    "week": [
@@ -3921,90 +4234,15 @@
    ],
    "desc": null,
    "web": "https://santaprassede.wordpress.com",
-   "wikidata": "Q733890"
-  },
-  {
-   "id": "w52333460",
-   "name": {
-    "de": "Sant’Agnese in Agone",
-    "tr": "Sant'Agnese in Agone Kilisesi",
-    "en": "Sant'Agnese in Agone"
-   },
-   "lat": 41.89874,
-   "lon": 12.47258,
-   "cats": [
-    "monument",
-    "religion"
-   ],
-   "pop": 35,
-   "visit": 30,
-   "hours": "Tu-Fr 09:00-13:00, 15:00-19:00; Sa, Su 09:00-13:00, 15:00-20:00",
-   "week": [
-    [],
-    [
-     [
-      540,
-      780
-     ],
-     [
-      900,
-      1140
-     ]
-    ],
-    [
-     [
-      540,
-      780
-     ],
-     [
-      900,
-      1140
-     ]
-    ],
-    [
-     [
-      540,
-      780
-     ],
-     [
-      900,
-      1140
-     ]
-    ],
-    [
-     [
-      540,
-      780
-     ],
-     [
-      900,
-      1140
-     ]
-    ],
-    [
-     [
-      540,
-      780
-     ],
-     [
-      900,
-      1200
-     ]
-    ],
-    [
-     [
-      540,
-      780
-     ],
-     [
-      900,
-      1200
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://www.santagneseinagone.org/",
-   "wikidata": "Q1192577"
+   "wikidata": "Q733890",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Basilica_di_Santa_Prassede_-_esterno.jpg/960px-Basilica_di_Santa_Prassede_-_esterno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1223,
+    "by": "Rione I Monti",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Basilica_di_Santa_Prassede_-_esterno.jpg"
+   }
   },
   {
    "id": "w123530471",
@@ -4019,118 +4257,21 @@
     "history",
     "monument"
    ],
-   "pop": 35,
+   "pop": 38,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q1241207"
-  },
-  {
-   "id": "w131451564",
-   "name": {
-    "de": "Basilica Iulia",
-    "tr": "Giulia Bazilikası",
-    "en": "Basilica Julia"
-   },
-   "lat": 41.89195,
-   "lon": 12.48478,
-   "cats": [
-    "history",
-    "monument"
-   ],
-   "pop": 35,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q616271"
-  },
-  {
-   "id": "w1390965274",
-   "name": {
-    "de": "Aqua Virgo",
-    "tr": "Acquedotto Vergine",
-    "en": "Aqueduct Ruins"
-   },
-   "lat": 41.90261,
-   "lon": 12.48371,
-   "cats": [
-    "history",
-    "monument"
-   ],
-   "pop": 35,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q600139"
-  },
-  {
-   "id": "r1849827",
-   "name": {
-    "de": "Carcer Tullianus",
-    "tr": "Carcere Mamertino",
-    "en": "The Carcer Tullianum"
-   },
-   "lat": 41.89314,
-   "lon": 12.48458,
-   "cats": [
-    "museum"
-   ],
-   "pop": 35,
-   "visit": 90,
-   "hours": "09:00-17:00",
-   "week": [
-    [
-     [
-      540,
-      1020
-     ]
-    ],
-    [
-     [
-      540,
-      1020
-     ]
-    ],
-    [
-     [
-      540,
-      1020
-     ]
-    ],
-    [
-     [
-      540,
-      1020
-     ]
-    ],
-    [
-     [
-      540,
-      1020
-     ]
-    ],
-    [
-     [
-      540,
-      1020
-     ]
-    ],
-    [
-     [
-      540,
-      1020
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": null,
-   "wikidata": "Q1035634"
+   "wikidata": "Q1241207",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/P-Octavia1.JPG/960px-P-Octavia1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Joris1919",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:P-Octavia1.JPG"
+   }
   },
   {
    "id": "r14026944",
@@ -4142,15 +4283,24 @@
    "lat": 41.91118,
    "lon": 12.47933,
    "cats": [
-    "park"
+    "park",
+    "nature"
    ],
-   "pop": 35,
-   "visit": 45,
+   "pop": 38,
+   "visit": 60,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q550215"
+   "wikidata": "Q550215",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Piazza_del_popolo.jpg/960px-Piazza_del_popolo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 542,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Piazza_del_popolo.jpg"
+   }
   },
   {
    "id": "w50884075",
@@ -4164,7 +4314,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 35,
+   "pop": 38,
    "visit": 30,
    "hours": "09:30-18:00",
    "week": [
@@ -4213,7 +4363,15 @@
    ],
    "desc": null,
    "web": null,
-   "wikidata": "Q1514683"
+   "wikidata": "Q1514683",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Ponte-_Chiesa_di_S.Maria_della_Pace.jpg/960px-Ponte-_Chiesa_di_S.Maria_della_Pace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 532,
+    "by": "gaspa",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ponte-_Chiesa_di_S.Maria_della_Pace.jpg"
+   }
   },
   {
    "id": "w798082894",
@@ -4227,7 +4385,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 35,
+   "pop": 38,
    "visit": 30,
    "hours": "Mo-Sa 07:30-12:30,16:00-19:30; Su 08:00-12:45,16:00-19:30",
    "week": [
@@ -4304,98 +4462,15 @@
    ],
    "desc": null,
    "web": "https://www.agostiniani.it/comunita-agostiniane-provincia/basilica-s-agostino-roma/",
-   "wikidata": "Q1424095"
-  },
-  {
-   "id": "r1826131",
-   "name": {
-    "de": "Sankt Cosmas und Damian",
-    "tr": "Santi Cosma e Damiano Bazilikası",
-    "en": "Santi Cosma e Damiano"
-   },
-   "lat": 41.89205,
-   "lon": 12.4875,
-   "cats": [
-    "religion"
-   ],
-   "pop": 35,
-   "visit": 30,
-   "hours": "10:00-13:00,15:00-18:00",
-   "week": [
-    [
-     [
-      600,
-      780
-     ],
-     [
-      900,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      780
-     ],
-     [
-      900,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      780
-     ],
-     [
-      900,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      780
-     ],
-     [
-      900,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      780
-     ],
-     [
-      900,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      780
-     ],
-     [
-      900,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      780
-     ],
-     [
-      900,
-      1080
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://www.cosmadamiano.com/",
-   "wikidata": "Q675513"
+   "wikidata": "Q1424095",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Sant%27Agostino%2C_Rome.jpg/960px-Sant%27Agostino%2C_Rome.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 750,
+    "by": "Wilfredor",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sant%27Agostino,_Rome.jpg"
+   }
   },
   {
    "id": "r1899639",
@@ -4410,13 +4485,21 @@
     "history",
     "monument"
    ],
-   "pop": 35,
+   "pop": 38,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q686911"
+   "wikidata": "Q686911",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/RomaForoNervaColonnacce.jpg/960px-RomaForoNervaColonnacce.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 719,
+    "by": "it:User:MM",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:RomaForoNervaColonnacce.jpg"
+   }
   },
   {
    "id": "r6596512",
@@ -4430,13 +4513,21 @@
    "cats": [
     "history"
    ],
-   "pop": 35,
+   "pop": 38,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q518832"
+   "wikidata": "Q518832",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/BathsAgrippa.JPG/960px-BathsAgrippa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1457,
+    "by": "SkiDragon",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:BathsAgrippa.JPG"
+   }
   },
   {
    "id": "r8748353",
@@ -4451,7 +4542,7 @@
     "museum",
     "art"
    ],
-   "pop": 35,
+   "pop": 38,
    "visit": 90,
    "hours": "Tu-Fr, Su 11:00-19:00; Sa 11:00-22:00; May 1 off; Dec 25 off",
    "week": [
@@ -4495,7 +4586,8 @@
    ],
    "desc": null,
    "web": "https://www.fondazionemaxxi.it",
-   "wikidata": "Q1881229"
+   "wikidata": "Q1881229",
+   "img": null
   },
   {
    "id": "w23921018",
@@ -4509,423 +4601,21 @@
    "cats": [
     "history"
    ],
-   "pop": 34,
+   "pop": 37,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": "https://www.sovraintendenzaroma.it/i_luoghi/roma_antica/monumenti/monte_testaccio",
-   "wikidata": "Q781595"
-  },
-  {
-   "id": "w35306502",
-   "name": {
-    "de": "Santa Costanza",
-    "tr": "Mausoleo di Costanza",
-    "en": "Santa Costanza"
-   },
-   "lat": 41.92261,
-   "lon": 12.51737,
-   "cats": [
-    "monument",
-    "religion"
-   ],
-   "pop": 34,
-   "visit": 30,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q831361"
-  },
-  {
-   "id": "w112820613",
-   "name": {
-    "de": "Sant’Andrea al Quirinale",
-    "tr": "Sant'Andrea al Quirinale Kilisesi",
-    "en": "Sant'Andrea al Quirinale"
-   },
-   "lat": 41.90068,
-   "lon": 12.48935,
-   "cats": [
-    "history",
-    "religion"
-   ],
-   "pop": 34,
-   "visit": 40,
-   "hours": "Tu-Su 09:00-12:00, 15:00-18:00",
-   "week": [
-    [],
-    [
-     [
-      540,
-      720
-     ],
-     [
-      900,
-      1080
-     ]
-    ],
-    [
-     [
-      540,
-      720
-     ],
-     [
-      900,
-      1080
-     ]
-    ],
-    [
-     [
-      540,
-      720
-     ],
-     [
-      900,
-      1080
-     ]
-    ],
-    [
-     [
-      540,
-      720
-     ],
-     [
-      900,
-      1080
-     ]
-    ],
-    [
-     [
-      540,
-      720
-     ],
-     [
-      900,
-      1080
-     ]
-    ],
-    [
-     [
-      540,
-      720
-     ],
-     [
-      900,
-      1080
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://santandrea.gesuiti.it",
-   "wikidata": "Q1354667"
-  },
-  {
-   "id": "w127942183",
-   "name": {
-    "de": "San Giovanni dei Fiorentini",
-    "tr": "San Giovanni Battista dei Fiorentini Bazilikası",
-    "en": "Basilica of San Giovanni dei Fiorentini"
-   },
-   "lat": 41.89946,
-   "lon": 12.46477,
-   "cats": [
-    "religion"
-   ],
-   "pop": 34,
-   "visit": 30,
-   "hours": "Sep-Jun Mo-Sa 08:30-12:00,17:00-19:00; Sep-Jun Su 08:30-13:00,17:30-20:00; Jul-Aug Mo-Sa 08:30-11:30,17:30-19:00; Jul-Aug Su 08:30-13:00,17:30-19:00",
-   "week": [
-    [
-     [
-      510,
-      720
-     ],
-     [
-      1020,
-      1140
-     ]
-    ],
-    [
-     [
-      510,
-      720
-     ],
-     [
-      1020,
-      1140
-     ]
-    ],
-    [
-     [
-      510,
-      720
-     ],
-     [
-      1020,
-      1140
-     ]
-    ],
-    [
-     [
-      510,
-      720
-     ],
-     [
-      1020,
-      1140
-     ]
-    ],
-    [
-     [
-      510,
-      720
-     ],
-     [
-      1020,
-      1140
-     ]
-    ],
-    [
-     [
-      510,
-      720
-     ],
-     [
-      1020,
-      1140
-     ]
-    ],
-    [
-     [
-      510,
-      780
-     ],
-     [
-      1050,
-      1200
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://sangiovannibattistadeifiorentini.it/",
-   "wikidata": "Q1629700"
-  },
-  {
-   "id": "w128740194",
-   "name": {
-    "de": "Sant’Ivo alla Sapienza",
-    "tr": "Sant'Ivo alla Sapienza Kilisesi",
-    "en": "Sant'Ivo alla Sapienza"
-   },
-   "lat": 41.89819,
-   "lon": 12.47485,
-   "cats": [
-    "monument",
-    "religion"
-   ],
-   "pop": 34,
-   "visit": 30,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": "https://www.sivoallasapienza.eu/",
-   "wikidata": "Q1324617"
-  },
-  {
-   "id": "w140031952",
-   "name": {
-    "de": "San Marco",
-    "tr": "San Marco Evangelista al Campidoglio Bazilikası",
-    "en": "Basilica of St. Mark the Evangelist"
-   },
-   "lat": 41.89604,
-   "lon": 12.48155,
-   "cats": [
-    "history",
-    "religion"
-   ],
-   "pop": 34,
-   "visit": 40,
-   "hours": "Sep-Jul Tu-Sa 10:00-13:00,16:00-18:00; Sep-Jul Su 10:00-13:00,16:00-20:00; Aug 16:00-20:00",
-   "week": [
-    [],
-    [
-     [
-      600,
-      780
-     ],
-     [
-      960,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      780
-     ],
-     [
-      960,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      780
-     ],
-     [
-      960,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      780
-     ],
-     [
-      960,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      780
-     ],
-     [
-      960,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      780
-     ],
-     [
-      960,
-      1200
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://www.sanmarcoevangelista.it/",
-   "wikidata": "Q1479910"
-  },
-  {
-   "id": "w203947126",
-   "name": {
-    "de": "San Bernardo alle Terme",
-    "tr": "San Bernardo alle Terme in piazza di San Bernardo Kilisesi",
-    "en": "San Bernardo alle Terme"
-   },
-   "lat": 41.90359,
-   "lon": 12.4945,
-   "cats": [
-    "religion"
-   ],
-   "pop": 34,
-   "visit": 30,
-   "hours": "Mo-Fr 06:00-12:00,16:00-18:15; Sa-Su 09:00-12:30,16:00-18:15",
-   "week": [
-    [
-     [
-      360,
-      720
-     ],
-     [
-      960,
-      1095
-     ]
-    ],
-    [
-     [
-      360,
-      720
-     ],
-     [
-      960,
-      1095
-     ]
-    ],
-    [
-     [
-      360,
-      720
-     ],
-     [
-      960,
-      1095
-     ]
-    ],
-    [
-     [
-      360,
-      720
-     ],
-     [
-      960,
-      1095
-     ]
-    ],
-    [
-     [
-      360,
-      720
-     ],
-     [
-      960,
-      1095
-     ]
-    ],
-    [
-     [
-      540,
-      750
-     ],
-     [
-      960,
-      1095
-     ]
-    ],
-    [
-     [
-      540,
-      750
-     ],
-     [
-      960,
-      1095
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": null,
-   "wikidata": "Q1568136"
-  },
-  {
-   "id": "r1767603",
-   "name": {
-    "de": "Tempel des Vespasian und des Titus",
-    "tr": "Vespasiano Tapınağı",
-    "en": "Temple of Vespasian and Titus"
-   },
-   "lat": 41.89273,
-   "lon": 12.48392,
-   "cats": [
-    "history"
-   ],
-   "pop": 34,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q731284"
+   "wikidata": "Q781595",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Testaccio_monte_dei_cocci_051204-12-13.JPG/960px-Testaccio_monte_dei_cocci_051204-12-13.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 269,
+    "by": "No machine-readable author provided. Lalupa assumed (based on copyright claims).",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Testaccio_monte_dei_cocci_051204-12-13.JPG"
+   }
   },
   {
    "id": "r5451988",
@@ -4939,13 +4629,21 @@
    "cats": [
     "quarter"
    ],
-   "pop": 34,
+   "pop": 37,
    "visit": 75,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q1419959"
+   "wikidata": "Q1419959",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Monti_-_via_Panisperna_1040339.JPG/960px-Monti_-_via_Panisperna_1040339.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Lalupa",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Monti_-_via_Panisperna_1040339.JPG"
+   }
   },
   {
    "id": "n13460785710",
@@ -4959,7 +4657,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 34,
+   "pop": 37,
    "visit": 90,
    "hours": "Tu-Su 09:00-20:00; Mo off; Jan 01 off; Dec 25 off; easter +1 day open",
    "week": [
@@ -5003,7 +4701,15 @@
    ],
    "desc": null,
    "web": "https://www.museoetru.it",
-   "wikidata": "Q15055388"
+   "wikidata": "Q15055388",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Villa_Giulia_modified.jpg/960px-Villa_Giulia_modified.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Villa_Giulia_modified.jpg"
+   }
   },
   {
    "id": "w28273705",
@@ -5018,13 +4724,21 @@
     "history",
     "monument"
    ],
-   "pop": 34,
+   "pop": 37,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q645181"
+   "wikidata": "Q645181",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Obelisk-Lateran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 800,
+    "h": 1098,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Obelisk-Lateran.jpg"
+   }
   },
   {
    "id": "w709011412",
@@ -5038,33 +4752,14 @@
    "cats": [
     "history"
    ],
-   "pop": 34,
+   "pop": 37,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": "https://www.info.roma.it/monumenti_dettaglio.asp?ID_schede=538",
-   "wikidata": "Q1570519"
-  },
-  {
-   "id": "r1765429",
-   "name": {
-    "de": "Regia",
-    "tr": "Regia",
-    "en": "Regia"
-   },
-   "lat": 41.89191,
-   "lon": 12.48643,
-   "cats": [
-    "history"
-   ],
-   "pop": 34,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q786489"
+   "wikidata": "Q1570519",
+   "img": null
   },
   {
    "id": "w52924046",
@@ -5079,7 +4774,7 @@
     "history",
     "monument"
    ],
-   "pop": 34,
+   "pop": 36,
    "visit": 40,
    "hours": "Sa 10:00-14:00; 2022 Mar: Su[-1] 16:00-20:00",
    "week": [
@@ -5098,123 +4793,15 @@
    ],
    "desc": null,
    "web": null,
-   "wikidata": "Q580555"
-  },
-  {
-   "id": "w130807533",
-   "name": {
-    "de": "Santa Maria in Via Lata",
-    "tr": "Santa Maria in Via Lata Bazilikası",
-    "en": "Santa Maria in Via Lata"
-   },
-   "lat": 41.89812,
-   "lon": 12.48131,
-   "cats": [
-    "history",
-    "religion"
-   ],
-   "pop": 34,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": "https://www.cryptavialata.it/",
-   "wikidata": "Q846559"
-  },
-  {
-   "id": "w202880841",
-   "name": {
-    "de": "Santi Quattro Coronati",
-    "tr": "Santi Quattro Coronati Bazilikası",
-    "en": "Santi Quattro Coronati"
-   },
-   "lat": 41.88824,
-   "lon": 12.4981,
-   "cats": [
-    "religion"
-   ],
-   "pop": 34,
-   "visit": 30,
-   "hours": "Mo,We-Sa 06:30-12:45,15:15-19:30; Tu 06:30-12:45,15:15-15:30,17:00-19:30; Su 06:45-12:00,15:30-19:30",
-   "week": [
-    [
-     [
-      390,
-      765
-     ],
-     [
-      915,
-      1170
-     ]
-    ],
-    [
-     [
-      390,
-      765
-     ],
-     [
-      915,
-      930
-     ],
-     [
-      1020,
-      1170
-     ]
-    ],
-    [
-     [
-      390,
-      765
-     ],
-     [
-      915,
-      1170
-     ]
-    ],
-    [
-     [
-      390,
-      765
-     ],
-     [
-      915,
-      1170
-     ]
-    ],
-    [
-     [
-      390,
-      765
-     ],
-     [
-      915,
-      1170
-     ]
-    ],
-    [
-     [
-      390,
-      765
-     ],
-     [
-      915,
-      1170
-     ]
-    ],
-    [
-     [
-      405,
-      720
-     ],
-     [
-      930,
-      1170
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://monacheagostinianesantiquattrocoronati.it/",
-   "wikidata": "Q1536044"
+   "wikidata": "Q580555",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/RomaArcoGianoCostantino2.JPG/960px-RomaArcoGianoCostantino2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 632,
+    "by": "No machine-readable author provided. MM assumed (based on copyright claims).",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:RomaArcoGianoCostantino2.JPG"
+   }
   },
   {
    "id": "w204049099",
@@ -5227,201 +4814,24 @@
    "lon": 12.49693,
    "cats": [
     "history",
-    "park"
+    "park",
+    "nature"
    ],
-   "pop": 34,
-   "visit": 45,
+   "pop": 36,
+   "visit": 60,
    "hours": null,
    "week": null,
    "desc": null,
    "web": "http://www.horti-sallustiani.it",
-   "wikidata": "Q1241278"
-  },
-  {
-   "id": "w205704488",
-   "name": {
-    "de": "Sant’Agnese fuori le mura",
-    "tr": "Sant'Agnese fuori le mura Bazilikası",
-    "en": "Sant'Agnese fuori le mura"
-   },
-   "lat": 41.92293,
-   "lon": 12.51888,
-   "cats": [
-    "monument",
-    "religion"
-   ],
-   "pop": 34,
-   "visit": 30,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q1636696"
-  },
-  {
-   "id": "r1576101",
-   "name": {
-    "de": "Santo Stefano Rotondo",
-    "tr": "Santo Stefano Rotondo al Celio Bazilikası",
-    "en": "Santo Stefano Rotondo"
-   },
-   "lat": 41.88467,
-   "lon": 12.49672,
-   "cats": [
-    "monument",
-    "religion"
-   ],
-   "pop": 34,
-   "visit": 30,
-   "hours": "Mar Su[-1]-Oct Su[-1] -1 day: Tu-Su 10:00-13:00,15:30-18:30; Oct Su[-1]-Mar Su[-1] -1 day: Tu-Su 10:00-13:00,14:00-17:00; Dec 25,Jan 01 off; easter off; 2025 Jan 06-20 off",
-   "week": [
-    [],
-    [
-     [
-      600,
-      780
-     ],
-     [
-      840,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      780
-     ],
-     [
-      840,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      780
-     ],
-     [
-      840,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      780
-     ],
-     [
-      840,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      780
-     ],
-     [
-      840,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      780
-     ],
-     [
-      840,
-      1020
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://www.cgu.it/it/santo-stefano-rotondo/",
-   "wikidata": "Q919456"
-  },
-  {
-   "id": "r1841087",
-   "name": {
-    "de": "Franziska-von-Rom-Kirche",
-    "tr": "Santa Francesca Romana Bazilikası",
-    "en": "Santa Francesca Romana"
-   },
-   "lat": 41.89117,
-   "lon": 12.48879,
-   "cats": [
-    "history",
-    "religion"
-   ],
-   "pop": 34,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q1091640"
-  },
-  {
-   "id": "r2051623",
-   "name": {
-    "de": "Basilica Ulpia",
-    "tr": "Ulpia Bazilikası",
-    "en": "Basilica Ulpia"
-   },
-   "lat": 41.89553,
-   "lon": 12.48458,
-   "cats": [
-    "history",
-    "monument"
-   ],
-   "pop": 34,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q1266234"
-  },
-  {
-   "id": "r2054912",
-   "name": {
-    "de": "Santi Apostoli",
-    "tr": "Santi XII Apostoli Bazilikası",
-    "en": "Santi Apostoli"
-   },
-   "lat": 41.89808,
-   "lon": 12.48347,
-   "cats": [
-    "religion"
-   ],
-   "pop": 34,
-   "visit": 30,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": "https://www.santiapostoli.it/",
-   "wikidata": "Q1515300"
-  },
-  {
-   "id": "r3078796",
-   "name": {
-    "de": "Santi Ambrogio e Carlo",
-    "tr": "Santi Ambrogio e Carlo al Corso Bazilikası",
-    "en": "San Carlo al Corso"
-   },
-   "lat": 41.9053,
-   "lon": 12.47792,
-   "cats": [
-    "religion"
-   ],
-   "pop": 34,
-   "visit": 30,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": "https://www.arciconfraternitasantiambrogioecarlo.it/",
-   "wikidata": "Q1631620"
+   "wikidata": "Q1241278",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Horti_Sallustiani_incisione.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 800,
+    "h": 635,
+    "by": "Wikimedia Commons",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Horti_Sallustiani_incisione.jpg"
+   }
   },
   {
    "id": "r5452746",
@@ -5435,174 +4845,21 @@
    "cats": [
     "quarter"
    ],
-   "pop": 34,
+   "pop": 36,
    "visit": 75,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q2223960"
-  },
-  {
-   "id": "r13357828",
-   "name": {
-    "de": "Umbilicus urbis",
-    "tr": "Umbilicus Urbis Romae",
-    "en": "Umbilicus urbis Romae"
-   },
-   "lat": 41.89272,
-   "lon": 12.48459,
-   "cats": [
-    "history"
-   ],
-   "pop": 34,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q205840"
-  },
-  {
-   "id": "n4891858022",
-   "name": {
-    "de": "Académie de France à Rome",
-    "tr": "Accademia di Francia a Roma",
-    "en": "Villa Medici"
-   },
-   "lat": 41.90827,
-   "lon": 12.48272,
-   "cats": [
-    "art"
-   ],
-   "pop": 33,
-   "visit": 75,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": "https://www.villamedici.it/",
-   "wikidata": "Q337494"
-  },
-  {
-   "id": "n6861495871",
-   "name": {
-    "de": "Porta San Paolo",
-    "tr": "Porta San Paolo",
-    "en": "Porta San Paolo"
-   },
-   "lat": 41.87665,
-   "lon": 12.48143,
-   "cats": [
-    "history",
-    "monument"
-   ],
-   "pop": 33,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q1636207"
-  },
-  {
-   "id": "w23055100",
-   "name": {
-    "de": "Kapitolsplatz",
-    "tr": "Campidoglio Meydanı",
-    "en": "Capitol Square"
-   },
-   "lat": 41.89323,
-   "lon": 12.48297,
-   "cats": [
-    "monument",
-    "quarter"
-   ],
-   "pop": 33,
-   "visit": 75,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q34921"
-  },
-  {
-   "id": "w49591745",
-   "name": {
-    "de": "Basilika von St. Bartholomäus auf der Insel",
-    "tr": "San Bartolomeo all'Isola Bazilikası",
-    "en": "Basilica of St. Bartholomew on the Island"
-   },
-   "lat": 41.89027,
-   "lon": 12.47831,
-   "cats": [
-    "religion"
-   ],
-   "pop": 33,
-   "visit": 30,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q1755418"
-  },
-  {
-   "id": "w112796242",
-   "name": {
-    "de": "Santa Pudenziana",
-    "tr": "Santa Pudenziana Bazilikası",
-    "en": "Basilica of St. Pudentiana"
-   },
-   "lat": 41.89846,
-   "lon": 12.49543,
-   "cats": [
-    "monument",
-    "religion"
-   ],
-   "pop": 33,
-   "visit": 30,
-   "hours": "Mo-Sa 09:00-11:30",
-   "week": [
-    [
-     [
-      540,
-      690
-     ]
-    ],
-    [
-     [
-      540,
-      690
-     ]
-    ],
-    [
-     [
-      540,
-      690
-     ]
-    ],
-    [
-     [
-      540,
-      690
-     ]
-    ],
-    [
-     [
-      540,
-      690
-     ]
-    ],
-    [
-     [
-      540,
-      690
-     ]
-    ],
-    []
-   ],
-   "desc": null,
-   "web": "https://www.stpudenziana.org/",
-   "wikidata": "Q1526417"
+   "wikidata": "Q2223960",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/IMG_0403_-_Sant%27Ivo_alla_sapienza.jpg/960px-IMG_0403_-_Sant%27Ivo_alla_sapienza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "helix84",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:IMG_0403_-_Sant%27Ivo_alla_sapienza.jpg"
+   }
   },
   {
    "id": "w130920782",
@@ -5616,186 +4873,21 @@
    "cats": [
     "monument"
    ],
-   "pop": 33,
+   "pop": 36,
    "visit": 25,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q431062"
-  },
-  {
-   "id": "w135189103",
-   "name": {
-    "de": "San Pancrazio",
-    "tr": "San Pancrazio Bazilikası",
-    "en": "San Pancrazio"
-   },
-   "lat": 41.88494,
-   "lon": 12.45397,
-   "cats": [
-    "monument",
-    "religion"
-   ],
-   "pop": 33,
-   "visit": 30,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q1515307"
-  },
-  {
-   "id": "w139900092",
-   "name": {
-    "de": "San Crisogono",
-    "tr": "San Crisogono Bazilikası",
-    "en": "San Crisogono"
-   },
-   "lat": 41.88911,
-   "lon": 12.47351,
-   "cats": [
-    "religion"
-   ],
-   "pop": 33,
-   "visit": 30,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": "https://parrocchiasancrisogono.com/",
-   "wikidata": "Q1631638"
-  },
-  {
-   "id": "w202339987",
-   "name": {
-    "de": "Sant’Andrea delle Fratte",
-    "tr": "Sant'Andrea delle Fratte Bazilikası",
-    "en": "Sant'Andrea delle Fratte"
-   },
-   "lat": 41.90364,
-   "lon": 12.48385,
-   "cats": [
-    "monument",
-    "religion"
-   ],
-   "pop": 33,
-   "visit": 30,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": "https://www.madonnadelmiracolo.it/",
-   "wikidata": "Q1809794"
-  },
-  {
-   "id": "w204936887",
-   "name": {
-    "de": "Tempietto di Bramante",
-    "tr": "Tempietto di S. Pietro in Montorio",
-    "en": "Tempietto"
-   },
-   "lat": 41.88874,
-   "lon": 12.46639,
-   "cats": [
-    "monument"
-   ],
-   "pop": 33,
-   "visit": 25,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q12960184"
-  },
-  {
-   "id": "w375936632",
-   "name": {
-    "de": "Basilika Hl. Johannes und Paulus",
-    "tr": "Santi Giovanni e Paolo Bazilikası",
-    "en": "Basilica of Saints John and Paul on the Caelian Hill"
-   },
-   "lat": 41.88655,
-   "lon": 12.49209,
-   "cats": [
-    "religion"
-   ],
-   "pop": 33,
-   "visit": 30,
-   "hours": "08:30-12:45,14:00-17:00",
-   "week": [
-    [
-     [
-      510,
-      765
-     ],
-     [
-      840,
-      1020
-     ]
-    ],
-    [
-     [
-      510,
-      765
-     ],
-     [
-      840,
-      1020
-     ]
-    ],
-    [
-     [
-      510,
-      765
-     ],
-     [
-      840,
-      1020
-     ]
-    ],
-    [
-     [
-      510,
-      765
-     ],
-     [
-      840,
-      1020
-     ]
-    ],
-    [
-     [
-      510,
-      765
-     ],
-     [
-      840,
-      1020
-     ]
-    ],
-    [
-     [
-      510,
-      765
-     ],
-     [
-      840,
-      1020
-     ]
-    ],
-    [
-     [
-      510,
-      765
-     ],
-     [
-      840,
-      1020
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://basilicassgiovanniepaolo.it/",
-   "wikidata": "Q1586946"
+   "wikidata": "Q431062",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Tempio_di_Adriano_-_esterno.jpg/960px-Tempio_di_Adriano_-_esterno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 433,
+    "by": "Labicanense",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tempio_di_Adriano_-_esterno.jpg"
+   }
   },
   {
    "id": "w406627457",
@@ -5810,33 +4902,21 @@
     "history",
     "monument"
    ],
-   "pop": 33,
+   "pop": 36,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q1632777"
-  },
-  {
-   "id": "r1283512",
-   "name": {
-    "de": "Palazzo Corsini",
-    "tr": "Corsini Sarayı",
-    "en": "Palazzo Corsini"
-   },
-   "lat": 41.89315,
-   "lon": 12.46669,
-   "cats": [
-    "monument"
-   ],
-   "pop": 33,
-   "visit": 25,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q2517648"
+   "wikidata": "Q1632777",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Porta_Capena%2C_Roma%2C_Italia_Sep_01%2C_2020_11-44-11_AM.jpeg/960px-Porta_Capena%2C_Roma%2C_Italia_Sep_01%2C_2020_11-44-11_AM.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Dieterdreist",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Porta_Capena,_Roma,_Italia_Sep_01,_2020_11-44-11_AM.jpeg"
+   }
   },
   {
    "id": "r1709797",
@@ -5850,53 +4930,21 @@
    "cats": [
     "monument"
    ],
-   "pop": 33,
+   "pop": 36,
    "visit": 25,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q2031943"
-  },
-  {
-   "id": "r1809171",
-   "name": {
-    "de": "Tempel der Venus Genetrix",
-    "tr": "Venere Genitrice Tapınağı",
-    "en": "Temple of Venus Genetrix"
-   },
-   "lat": 41.89414,
-   "lon": 12.48486,
-   "cats": [
-    "history"
-   ],
-   "pop": 33,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q2459870"
-  },
-  {
-   "id": "r1840091",
-   "name": {
-    "de": "Große Synagoge von Rom",
-    "tr": "Tempio Maggiore di Roma",
-    "en": "Great Synagogue of Rome"
-   },
-   "lat": 41.89195,
-   "lon": 12.478,
-   "cats": [
-    "religion"
-   ],
-   "pop": 33,
-   "visit": 30,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": "https://romaebraica.it/",
-   "wikidata": "Q1548485"
+   "wikidata": "Q2031943",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Palazzo_della_Cancelleria-1.jpg/960px-Palazzo_della_Cancelleria-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 450,
+    "by": "Hugo DK",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_della_Cancelleria-1.jpg"
+   }
   },
   {
    "id": "r2529127",
@@ -5910,33 +4958,21 @@
    "cats": [
     "quarter"
    ],
-   "pop": 33,
+   "pop": 36,
    "visit": 75,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q1814200"
-  },
-  {
-   "id": "r5452710",
-   "name": {
-    "de": "Trevi",
-    "tr": "Trevi",
-    "en": "Trevi"
-   },
-   "lat": 41.90067,
-   "lon": 12.48754,
-   "cats": [
-    "quarter"
-   ],
-   "pop": 33,
-   "visit": 75,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q1584104"
+   "wikidata": "Q1814200",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Ponte_-_corso_Vittorio_a_ferragosto_00799.JPG/960px-Ponte_-_corso_Vittorio_a_ferragosto_00799.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Lalupa",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ponte_-_corso_Vittorio_a_ferragosto_00799.JPG"
+   }
   },
   {
    "id": "r5454309",
@@ -5950,33 +4986,50 @@
    "cats": [
     "quarter"
    ],
-   "pop": 33,
+   "pop": 36,
    "visit": 75,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q1368481"
+   "wikidata": "Q1368481",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Esquilino_da_s_M_Maggiore_1240961.JPG/960px-Esquilino_da_s_M_Maggiore_1240961.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Lalupa",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Esquilino_da_s_M_Maggiore_1240961.JPG"
+   }
   },
   {
-   "id": "n1510795500",
+   "id": "n259647197",
    "name": {
-    "de": "Kryptoportikus des Nero",
-    "tr": "Kriptoportik",
-    "en": "cryptoporticus"
+    "de": "Monte Mario",
+    "tr": "Monte Mario",
+    "en": "Monte Mario"
    },
-   "lat": 41.89002,
-   "lon": 12.48717,
+   "lat": 41.9244,
+   "lon": 12.45213,
    "cats": [
-    "history"
+    "park",
+    "nature"
    ],
-   "pop": 33,
-   "visit": 40,
+   "pop": 35,
+   "visit": 60,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q660398"
+   "wikidata": "Q692719",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Roma-monte_mario.jpg/960px-Roma-monte_mario.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Roma-monte_mario.jpg"
+   }
   },
   {
    "id": "n1649776329",
@@ -5990,7 +5043,7 @@
    "cats": [
     "art"
    ],
-   "pop": 33,
+   "pop": 35,
    "visit": 75,
    "hours": "Sa 09:00-13:15",
    "week": [
@@ -6009,7 +5062,15 @@
    ],
    "desc": null,
    "web": "https://www.galleriacolonna.it/",
-   "wikidata": "Q1971299"
+   "wikidata": "Q1971299",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Trevi_-_palazzo_colonna_e_basilica_santi_apostoli_01.JPG/960px-Trevi_-_palazzo_colonna_e_basilica_santi_apostoli_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 681,
+    "by": "user:Lalupa",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Trevi_-_palazzo_colonna_e_basilica_santi_apostoli_01.JPG"
+   }
   },
   {
    "id": "n2296913458",
@@ -6023,7 +5084,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 33,
+   "pop": 35,
    "visit": 90,
    "hours": "Mo-Fr 10:00-19:00, Su 10:00-19:00; Sa 10:00-20:00",
    "week": [
@@ -6072,7 +5133,15 @@
    ],
    "desc": null,
    "web": "https://stadiodomiziano.com/",
-   "wikidata": "Q963671"
+   "wikidata": "Q963671",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Piazza_navona_-_stadio_di_Domiziano_2152-7st.JPG/960px-Piazza_navona_-_stadio_di_Domiziano_2152-7st.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 730,
+    "by": "user:Lalupa",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Piazza_navona_-_stadio_di_Domiziano_2152-7st.JPG"
+   }
   },
   {
    "id": "n13551425998",
@@ -6086,13 +5155,21 @@
    "cats": [
     "quarter"
    ],
-   "pop": 33,
+   "pop": 35,
    "visit": 75,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q1751443"
+   "wikidata": "Q1751443",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Porta_San_Paolo_-_Piramid_Cestius.JPG/960px-Porta_San_Paolo_-_Piramid_Cestius.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "No machine-readable author provided. Joris assumed (based on copyright claims).",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Porta_San_Paolo_-_Piramid_Cestius.JPG"
+   }
   },
   {
    "id": "w23955329",
@@ -6107,13 +5184,21 @@
     "history",
     "monument"
    ],
-   "pop": 33,
+   "pop": 35,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q1541068"
+   "wikidata": "Q1541068",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Largo_di_Torre_Argentina_4.jpg/960px-Largo_di_Torre_Argentina_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Wknight94",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Largo_di_Torre_Argentina_4.jpg"
+   }
   },
   {
    "id": "w27519297",
@@ -6128,147 +5213,1861 @@
     "history",
     "monument"
    ],
+   "pop": 35,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1234193",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/PortSSebastian%28face_externe%29.jpg/960px-PortSSebastian%28face_externe%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 644,
+    "by": "Ardeatino",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:PortSSebastian(face_externe).jpg"
+   }
+  },
+  {
+   "id": "r5452744",
+   "name": {
+    "de": "Parione",
+    "tr": "Parione",
+    "en": "Parione"
+   },
+   "lat": 41.89736,
+   "lon": 12.47096,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 35,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2052302",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Brunostatue.jpg/960px-Brunostatue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 604,
+    "by": "user:Sputnikcccp~commonswiki",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Brunostatue.jpg"
+   }
+  },
+  {
+   "id": "r5454355",
+   "name": {
+    "de": "Prati",
+    "tr": "Prati",
+    "en": "Prati"
+   },
+   "lat": 41.90828,
+   "lon": 12.46464,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 35,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1666696",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Palace_Justice%281%29.jpg/960px-Palace_Justice%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Notafly",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Palace_Justice(1).jpg"
+   }
+  },
+  {
+   "id": "r1894844",
+   "name": {
+    "de": "Ludus Magnus",
+    "tr": "Ludus Magnus",
+    "en": "Ludus Magnus"
+   },
+   "lat": 41.89011,
+   "lon": 12.49495,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 35,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1232473",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Ludus_magnus_Rome_2006.jpg/960px-Ludus_magnus_Rome_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 532,
+    "by": "Jastrow",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Ludus_magnus_Rome_2006.jpg"
+   }
+  },
+  {
+   "id": "r1899644",
+   "name": {
+    "de": "Torre dei Conti",
+    "tr": "Conti Kulesi",
+    "en": "Torre dei Conti"
+   },
+   "lat": 41.89358,
+   "lon": 12.48795,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 35,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q605721",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Torre_de%27_Conti.jpg/960px-Torre_de%27_Conti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1102,
+    "by": "IlMarcheseDelGrillo",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Torre_de%27_Conti.jpg"
+   }
+  },
+  {
+   "id": "r5452758",
+   "name": {
+    "de": "Pigna",
+    "tr": "Pigna",
+    "en": "Pigna"
+   },
+   "lat": 41.8971,
+   "lon": 12.47931,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 35,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1329671",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Pantheon_%28Rome%29_-_Right_side_and_front.jpg/960px-Pantheon_%28Rome%29_-_Right_side_and_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 644,
+    "by": "NikonZ7II",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome)_-_Right_side_and_front.jpg"
+   }
+  },
+  {
+   "id": "r5454237",
+   "name": {
+    "de": "Campitelli",
+    "tr": "Campitelli",
+    "en": "Campitelli"
+   },
+   "lat": 41.89023,
+   "lon": 12.48521,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 35,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1031342",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Piazza_del_Campidoglio_2015.jpg/960px-Piazza_del_Campidoglio_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Kameister",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Piazza_del_Campidoglio_2015.jpg"
+   }
+  },
+  {
+   "id": "r5454294",
+   "name": {
+    "de": "Borgo (Rione)",
+    "tr": "Borgo",
+    "en": "Borgo"
+   },
+   "lat": 41.90233,
+   "lon": 12.46156,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 35,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q893556",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Passetto_di_Borgo_from_Castel_Sant%27Angelo_01.jpg/960px-Passetto_di_Borgo_from_Castel_Sant%27Angelo_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Chris 73",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Passetto_di_Borgo_from_Castel_Sant%27Angelo_01.jpg"
+   }
+  },
+  {
+   "id": "n365322259",
+   "name": {
+    "de": "Porta Latina",
+    "tr": "Porta Latina",
+    "en": "Porta Latina"
+   },
+   "lat": 41.87652,
+   "lon": 12.50249,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 34,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1720229",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Door_Latina_-_external_side.jpg/960px-Door_Latina_-_external_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 909,
+    "by": "Ardeatino",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Door_Latina_-_external_side.jpg"
+   }
+  },
+  {
+   "id": "n3450997579",
+   "name": {
+    "de": "Porta Pinciana",
+    "tr": "Porta Pinciana",
+    "en": "Porta Pinciana"
+   },
+   "lat": 41.90947,
+   "lon": 12.48838,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 34,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q256546",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Porta_Pinciana_29_09_2019.jpg/960px-Porta_Pinciana_29_09_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 687,
+    "by": "Gustavo La Pizza",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Porta_Pinciana_29_09_2019.jpg"
+   }
+  },
+  {
+   "id": "w132581385",
+   "name": {
+    "de": "Palast des Augustus",
+    "tr": "Domus Augusti",
+    "en": "House of Augustus"
+   },
+   "lat": 41.88857,
+   "lon": 12.48533,
+   "cats": [
+    "museum"
+   ],
+   "pop": 34,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1590891",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/53/Augustus-Maskenraum01b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 800,
+    "h": 577,
+    "by": "Unknown authorUnknown author",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Augustus-Maskenraum01b.jpg"
+   }
+  },
+  {
+   "id": "w345548487",
+   "name": {
+    "de": "Porta Tiburtina",
+    "tr": "Porta San Lorenzo",
+    "en": "Porta Tiburtina"
+   },
+   "lat": 41.89747,
+   "lon": 12.51029,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 34,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q186990",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Porta_Tiburtina_front.JPG/960px-Porta_Tiburtina_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1067,
+    "by": "Wikimedia Commons",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Porta_Tiburtina_front.JPG"
+   }
+  },
+  {
+   "id": "r5452709",
+   "name": {
+    "de": "Colonna",
+    "tr": "Colonna",
+    "en": "Colonna"
+   },
+   "lat": 41.90229,
+   "lon": 12.48261,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 34,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1110986",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Colonna_di_Marco_aurelio_-_Frontale.jpg/960px-Colonna_di_Marco_aurelio_-_Frontale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1806,
+    "by": "WikiRomaWiki",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Colonna_di_Marco_aurelio_-_Frontale.jpg"
+   }
+  },
+  {
+   "id": "r5454276",
+   "name": {
+    "de": "Ripa",
+    "tr": "Ripa",
+    "en": "Ripa"
+   },
+   "lat": 41.88509,
+   "lon": 12.48213,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 34,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1319348",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Roma-tempio_di_ercole.jpg/960px-Roma-tempio_di_ercole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Roma-tempio_di_ercole.jpg"
+   }
+  },
+  {
+   "id": "r5454323",
+   "name": {
+    "de": "Ludovisi",
+    "tr": "Ludovisi",
+    "en": "Ludovisi"
+   },
+   "lat": 41.90752,
+   "lon": 12.49205,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 34,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1614425",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Via_Veneto.jpg/960px-Via_Veneto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Mauro Codella",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Via_Veneto.jpg"
+   }
+  },
+  {
+   "id": "r5454327",
+   "name": {
+    "de": "Castro Pretorio",
+    "tr": "Castro Pretorio",
+    "en": "Castro Pretorio"
+   },
+   "lat": 41.90355,
+   "lon": 12.50035,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 34,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1049920",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Fontana_delle_naiadi_di_notte.JPG/960px-Fontana_delle_naiadi_di_notte.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 536,
+    "by": "Pasgabriele",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fontana_delle_naiadi_di_notte.JPG"
+   }
+  },
+  {
+   "id": "n259064789",
+   "name": {
+    "de": "Priscillakatakombe",
+    "tr": "Priscilla Katakombu",
+    "en": "Catacomb of Priscilla"
+   },
+   "lat": 41.92973,
+   "lon": 12.50877,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 34,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.catacombepriscilla.com/",
+   "wikidata": "Q2462868",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Good_shepherd_01_small.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 800,
+    "h": 802,
+    "by": "Unknown authorUnknown author",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Good_shepherd_01_small.jpg"
+   }
+  },
+  {
+   "id": "n3707809177",
+   "name": {
+    "de": "Porta Salaria",
+    "tr": "Porta Salaria",
+    "en": "Porta Salaria"
+   },
+   "lat": 41.9108,
+   "lon": 12.49813,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 34,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1657663",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Porta_Salaria_%28Rome%29_%2877563878%29.jpg/960px-Porta_Salaria_%28Rome%29_%2877563878%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 543,
+    "by": "Giuseppe Vasi",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Porta_Salaria_(Rome)_(77563878).jpg"
+   }
+  },
+  {
+   "id": "w254710670",
+   "name": {
+    "de": "Grab der Scipionen",
+    "tr": "Sepolcro degli Scipioni",
+    "en": "Tomb of the Scipios"
+   },
+   "lat": 41.87596,
+   "lon": 12.50055,
+   "cats": [
+    "history"
+   ],
+   "pop": 34,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1540716",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Sepolcro_degli_Scipioni_001_Entrata.jpg/960px-Sepolcro_degli_Scipioni_001_Entrata.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Pippo-b",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sepolcro_degli_Scipioni_001_Entrata.jpg"
+   }
+  },
+  {
+   "id": "r413459",
+   "name": {
+    "de": "Palazzo Pamphilj",
+    "tr": "Pamphilj Sarayı",
+    "en": "Palazzo Pamphilj"
+   },
+   "lat": 41.89812,
+   "lon": 12.47262,
+   "cats": [
+    "monument"
+   ],
+   "pop": 34,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2047593",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Roma_Palazzo_Pamphilj_ambasciata_Brasile.jpg/960px-Roma_Palazzo_Pamphilj_ambasciata_Brasile.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Blackcat",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Roma_Palazzo_Pamphilj_ambasciata_Brasile.jpg"
+   }
+  },
+  {
+   "id": "r1391821",
+   "name": {
+    "de": "Museo d’Arte Contemporanea di Roma",
+    "tr": "Roma Çağdaş Sanat Müzesi",
+    "en": "Museum of Contemporary Art of Rome"
+   },
+   "lat": 41.91314,
+   "lon": 12.50291,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 34,
+   "visit": 90,
+   "hours": "Tu,We,Th,Fr,Su 12:00-19:00; Sa 10:00-19:00; Mo off",
+   "week": [
+    [],
+    [
+     [
+      720,
+      1140
+     ]
+    ],
+    [
+     [
+      720,
+      1140
+     ]
+    ],
+    [
+     [
+      720,
+      1140
+     ]
+    ],
+    [
+     [
+      720,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      720,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museomacro.it/",
+   "wikidata": "Q2669644",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Macro_Rome2.jpg/960px-Macro_Rome2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "LPLT",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Macro_Rome2.jpg"
+   }
+  },
+  {
+   "id": "r5454324",
+   "name": {
+    "de": "Sallustiano",
+    "tr": "Sallustiano",
+    "en": "Sallustiano"
+   },
+   "lat": 41.90762,
+   "lon": 12.49602,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 34,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q532968",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Via_Venti_Settembre.jpg/960px-Via_Venti_Settembre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 586,
+    "by": "Fiat 500e",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Via_Venti_Settembre.jpg"
+   }
+  },
+  {
+   "id": "r5454335",
+   "name": {
+    "de": "Celio",
+    "tr": "Celio",
+    "en": "Celio"
+   },
+   "lat": 41.88233,
+   "lon": 12.49638,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 34,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1052943",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Rom_%28IT%29%2C_Kolosseum_--_2024_--_0610.jpg/960px-Rom_%28IT%29%2C_Kolosseum_--_2024_--_0610.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Anil Öztas",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rom_(IT),_Kolosseum_--_2024_--_0610.jpg"
+   }
+  },
+  {
+   "id": "n410779713",
+   "name": {
+    "de": "Porta Metronia",
+    "tr": "Porta Metronia",
+    "en": "Porta Metronia"
+   },
+   "lat": 41.88232,
+   "lon": 12.49864,
+   "cats": [
+    "history",
+    "monument"
+   ],
    "pop": 33,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q1234193"
+   "wikidata": "Q1964646",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Porta_Metronia_28_09_2019.jpg/960px-Porta_Metronia_28_09_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Gustavo La Pizza",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Porta_Metronia_28_09_2019.jpg"
+   }
   },
   {
-   "id": "w29181216",
+   "id": "n2020583845",
    "name": {
-    "de": "Neue Kirche",
-    "tr": "Santa Maria in Vallicella Kilisesi",
-    "en": "Santa Maria in Vallicella"
+    "de": "Porta Asinaria",
+    "tr": "Asinaria Kapısı",
+    "en": "Porta Asinaria"
    },
-   "lat": 41.89848,
-   "lon": 12.4692,
+   "lat": 41.88568,
+   "lon": 12.50869,
    "cats": [
-    "monument",
-    "religion"
+    "history",
+    "monument"
    ],
    "pop": 33,
-   "visit": 30,
-   "hours": "Mo-Sa 07:30-12:00, 17:00-19:45; Su 08:00-12:00, 17:00-20:00",
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2104854",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Porta_Asinaria_2948.JPG/960px-Porta_Asinaria_2948.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "user:Lalupa",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Porta_Asinaria_2948.JPG"
+   }
+  },
+  {
+   "id": "n12956773995",
+   "name": {
+    "de": "Porta Nomentana",
+    "tr": "Porta Nomentana",
+    "en": "Porta Nomentana"
+   },
+   "lat": 41.90856,
+   "lon": 12.50213,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 33,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q644765",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Porta_Nomentana.JPG/960px-Porta_Nomentana.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Joris",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Porta_Nomentana.JPG"
+   }
+  },
+  {
+   "id": "r2985897",
+   "name": {
+    "de": "Villa Doria Pamphilj",
+    "tr": "Doria Pamphilj Villası",
+    "en": "Villa Doria Pamphili"
+   },
+   "lat": 41.8853,
+   "lon": 12.44379,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 33,
+   "visit": 60,
+   "hours": "Oct-Feb 07:00-18:00; Apr-Aug 07:00-21:00; Mar 07:00-20:00; Sep 07:00-20:00",
    "week": [
     [
      [
-      450,
-      720
-     ],
-     [
-      1020,
-      1185
+      420,
+      1080
      ]
     ],
     [
      [
-      450,
-      720
-     ],
-     [
-      1020,
-      1185
+      420,
+      1080
      ]
     ],
     [
      [
-      450,
-      720
-     ],
-     [
-      1020,
-      1185
+      420,
+      1080
      ]
     ],
     [
      [
-      450,
-      720
-     ],
-     [
-      1020,
-      1185
+      420,
+      1080
      ]
     ],
     [
      [
-      450,
-      720
-     ],
-     [
-      1020,
-      1185
+      420,
+      1080
      ]
     ],
     [
      [
-      450,
-      720
-     ],
-     [
-      1020,
-      1185
+      420,
+      1080
      ]
     ],
     [
      [
-      480,
-      720
-     ],
-     [
-      1020,
-      1200
+      420,
+      1080
      ]
     ]
    ],
    "desc": null,
-   "web": "https://www.vallicella.org/",
-   "wikidata": "Q2031901"
+   "web": "https://villapamphili.it",
+   "wikidata": "Q774654",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Villa_Doria_Pamphilj_in_Rom.jpg/960px-Villa_Doria_Pamphilj_in_Rom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Villa_Doria_Pamphilj_in_Rom.jpg"
+   }
   },
   {
-   "id": "w123817455",
+   "id": "n1791417716",
    "name": {
-    "de": "Konservatorenpalast",
-    "tr": "Palazzo dei Conservatori",
-    "en": "Palazzo dei Conservatori"
+    "de": "Amphitheater Castrense",
+    "tr": "Castrense Amfitiyatrosu",
+    "en": "Amphitheatre Castrense"
    },
-   "lat": 41.89296,
-   "lon": 12.48265,
+   "lat": 41.88765,
+   "lon": 12.51508,
    "cats": [
+    "history"
+   ],
+   "pop": 32,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q475012",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Esquilino_-_Anfiteatro_Castrense_1000921.JPG/960px-Esquilino_-_Anfiteatro_Castrense_1000921.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Lalupa",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Esquilino_-_Anfiteatro_Castrense_1000921.JPG"
+   }
+  },
+  {
+   "id": "n2018208556",
+   "name": {
+    "de": "Porta Ardeatina",
+    "tr": "Porta Ardeatina",
+    "en": "Porta Ardeatina"
+   },
+   "lat": 41.87324,
+   "lon": 12.4971,
+   "cats": [
+    "history",
     "monument"
    ],
-   "pop": 33,
-   "visit": 25,
+   "pop": 32,
+   "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
-   "web": "http://en.museicapitolini.org/",
-   "wikidata": "Q64103"
+   "web": null,
+   "wikidata": "Q748516",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Porta_Ardeatina_28_09_2019.jpg/960px-Porta_Ardeatina_28_09_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Gustavo La Pizza",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Porta_Ardeatina_28_09_2019.jpg"
+   }
   },
   {
-   "id": "w125915784",
+   "id": "n2141616621",
    "name": {
-    "de": "San Lorenzo in Damaso",
-    "tr": "San Lorenzo in Damaso Bazilikası",
-    "en": "San Lorenzo in Damaso"
+    "de": "Porta Septimiana",
+    "tr": "Porta Settimiana",
+    "en": "Porta Settimiana"
    },
-   "lat": 41.89686,
-   "lon": 12.4718,
+   "lat": 41.89224,
+   "lon": 12.4676,
    "cats": [
-    "religion"
+    "history",
+    "monument"
    ],
-   "pop": 33,
-   "visit": 30,
+   "pop": 32,
+   "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
-   "web": "https://www.sanlorenzoindamaso.it/",
-   "wikidata": "Q1886229"
+   "web": null,
+   "wikidata": "Q1422040",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Porta_Settimiana_-_outside_view.jpg/960px-Porta_Settimiana_-_outside_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 590,
+    "by": "Livioandronico2013",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Porta_Settimiana_-_outside_view.jpg"
+   }
+  },
+  {
+   "id": "n2263021094",
+   "name": {
+    "de": "Domus Augustana",
+    "tr": "Domus Augustana - Peristilio",
+    "en": "Domus Augustana"
+   },
+   "lat": 41.88786,
+   "lon": 12.48657,
+   "cats": [
+    "history"
+   ],
+   "pop": 32,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q908472",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Domus-augustana-map.png/960px-Domus-augustana-map.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 713,
+    "by": "Cassius Ahenobarbus",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Domus-augustana-map.png"
+   }
+  },
+  {
+   "id": "w23583688",
+   "name": {
+    "de": "Villa Ada",
+    "tr": "Ada Villası",
+    "en": "Villa Ada"
+   },
+   "lat": 41.93201,
+   "lon": 12.50181,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 32,
+   "visit": 60,
+   "hours": "Mo-Su 06:30-sunset",
+   "week": [
+    [
+     [
+      390,
+      1080
+     ]
+    ],
+    [
+     [
+      390,
+      1080
+     ]
+    ],
+    [
+     [
+      390,
+      1080
+     ]
+    ],
+    [
+     [
+      390,
+      1080
+     ]
+    ],
+    [
+     [
+      390,
+      1080
+     ]
+    ],
+    [
+     [
+      390,
+      1080
+     ]
+    ],
+    [
+     [
+      390,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2000387",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Villa_Ada_%28Roma%29.JPG/960px-Villa_Ada_%28Roma%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Jcestepario",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Villa_Ada_(Roma).JPG"
+   }
+  },
+  {
+   "id": "w51930840",
+   "name": {
+    "de": "Palazzo delle Esposizioni",
+    "tr": "Palazzo delle Esposizioni",
+    "en": "Palazzo delle Esposizioni"
+   },
+   "lat": 41.89957,
+   "lon": 12.49009,
+   "cats": [
+    "museum"
+   ],
+   "pop": 32,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.palazzoesposizioni.it/",
+   "wikidata": "Q2579612",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Palazzo_delle_Esposizioni_%282034877959%29.jpg/960px-Palazzo_delle_Esposizioni_%282034877959%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Emanuele from Roma",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_delle_Esposizioni_(2034877959).jpg"
+   }
+  },
+  {
+   "id": "n656532697",
+   "name": {
+    "de": "Galleria Spada",
+    "tr": "Spada Galerisi",
+    "en": "Galleria Spada"
+   },
+   "lat": 41.89389,
+   "lon": 12.4722,
+   "cats": [
+    "museum"
+   ],
+   "pop": 32,
+   "visit": 90,
+   "hours": "We-Mo 08:30-19:30; Tu off; May 1 off; Dec 25 off",
+   "week": [
+    [
+     [
+      510,
+      1170
+     ]
+    ],
+    [],
+    [
+     [
+      510,
+      1170
+     ]
+    ],
+    [
+     [
+      510,
+      1170
+     ]
+    ],
+    [
+     [
+      510,
+      1170
+     ]
+    ],
+    [
+     [
+      510,
+      1170
+     ]
+    ],
+    [
+     [
+      510,
+      1170
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://galleriaspada.beniculturali.it/index.php?it/1/home",
+   "wikidata": "Q3757699",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Galleria_spada%2C_sala_3%2C_01.jpg/960px-Galleria_spada%2C_sala_3%2C_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Francesco Bini",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Galleria_spada,_sala_3,_01.jpg"
+   }
+  },
+  {
+   "id": "w23952685",
+   "name": {
+    "de": "Villa Torlonia",
+    "tr": "Torlonia Villası",
+    "en": "Villa Torlonia"
+   },
+   "lat": 41.91379,
+   "lon": 12.51209,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 32,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q474857",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Roma%2C_Villa_Torlonia.jpg/960px-Roma%2C_Villa_Torlonia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 584,
+    "by": "Ricardalovesmonuments",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Roma,_Villa_Torlonia.jpg"
+   }
+  },
+  {
+   "id": "w1192503680",
+   "name": {
+    "de": "Theater Neros",
+    "tr": "Teatro di Nerone",
+    "en": "Theatre of Nero"
+   },
+   "lat": 41.90172,
+   "lon": 12.46101,
+   "cats": [
+    "history"
+   ],
+   "pop": 32,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q120926285",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Palazzo_dei_penitenzieri%2C_cortile_02.JPG/960px-Palazzo_dei_penitenzieri%2C_cortile_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "sailko",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_dei_penitenzieri,_cortile_02.JPG"
+   }
+  },
+  {
+   "id": "r1860921",
+   "name": {
+    "de": "Tempel der Kybele",
+    "tr": "Magna Mater Tapınağı",
+    "en": "Temple of Cybele"
+   },
+   "lat": 41.88949,
+   "lon": 12.48498,
+   "cats": [
+    "history"
+   ],
+   "pop": 32,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q383609",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Controfacciata_di_villa_medici%2C_rilievi_romani_13_victimarii_conducono_un_bue_e_al_Tempio_della_Magna_Mater_sul_Palatino_%28ara_gentis_Iuliae%29_2.jpg/960px-Controfacciata_di_villa_medici%2C_rilievi_romani_13_victimarii_conducono_un_bue_e_al_Tempio_della_Magna_Mater_sul_Palatino_%28ara_gentis_Iuliae%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 634,
+    "by": "Sailko",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Controfacciata_di_villa_medici,_rilievi_romani_13_victimarii_conducono_un_bue_e_al_Tempio_della_Magna_Mater_sul_Palatino_(ara_gentis_Iuliae)_2.jpg"
+   }
+  },
+  {
+   "id": "r13471829",
+   "name": {
+    "de": "Tempel der Minerva Medica",
+    "tr": "Minerva Medica Tapınağı",
+    "en": "Temple of Minerva Medica"
+   },
+   "lat": 41.89401,
+   "lon": 12.51188,
+   "cats": [
+    "history"
+   ],
+   "pop": 31,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1411575",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Esquilino_-_tempio_di_Minerva_medica_-_Horti_liciniani_2059.JPG/960px-Esquilino_-_tempio_di_Minerva_medica_-_Horti_liciniani_2059.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "user:Lalupa",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Esquilino_-_tempio_di_Minerva_medica_-_Horti_liciniani_2059.JPG"
+   }
+  },
+  {
+   "id": "n10074889581",
+   "name": {
+    "de": "Museum Barracco",
+    "tr": "Barracco Müzesi",
+    "en": "Museo di Scultura Antica Giovanni Barracco"
+   },
+   "lat": 41.8968,
+   "lon": 12.47259,
+   "cats": [
+    "museum"
+   ],
+   "pop": 30,
+   "visit": 90,
+   "hours": "Oct-May: Tu-Su 10:00-16:00; Dec 24,31 09:00-14:00; Jun-Sep: Tu-Su 13:00-19:00, Mo off; Mo off; Jan 01 off; May 01 off; Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museobarracco.it/",
+   "wikidata": "Q2729588",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Palazzetto_Le_Roy_Rome.jpg/960px-Palazzetto_Le_Roy_Rome.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 647,
+    "by": "Jensens",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzetto_Le_Roy_Rome.jpg"
+   }
+  },
+  {
+   "id": "n10774102205",
+   "name": {
+    "de": "Galerie der Landkarten",
+    "tr": "Roma Harita Galerisi",
+    "en": "Gallery of Maps"
+   },
+   "lat": 41.90451,
+   "lon": 12.45421,
+   "cats": [
+    "museum"
+   ],
+   "pop": 30,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q634691",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Museos_Vaticanos%2C_Ciudad_del_Vaticano%2C_2022-09-14%2C_DD_56-58_HDR.jpg/960px-Museos_Vaticanos%2C_Ciudad_del_Vaticano%2C_2022-09-14%2C_DD_56-58_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1436,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museos_Vaticanos,_Ciudad_del_Vaticano,_2022-09-14,_DD_56-58_HDR.jpg"
+   }
+  },
+  {
+   "id": "w125375013",
+   "name": {
+    "de": "Tempel der Nymphen",
+    "tr": "Ninfe Tapınağı",
+    "en": "Temple of the Nymphs"
+   },
+   "lat": 41.89511,
+   "lon": 12.47876,
+   "cats": [
+    "history"
+   ],
+   "pop": 30,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2122537",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/ae/RomaTempioNinfe1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 800,
+    "h": 1067,
+    "by": "MM",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:RomaTempioNinfe1.jpg"
+   }
+  },
+  {
+   "id": "w226257804",
+   "name": {
+    "de": "Ponte Neroniano",
+    "tr": "Ponte Neroniano",
+    "en": "Pons Neronianus"
+   },
+   "lat": 41.90084,
+   "lon": 12.46437,
+   "cats": [
+    "history"
+   ],
+   "pop": 30,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1902995",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Remains_of_Neronian_Bridge%2C_Rome%2C_Italy.jpg/960px-Remains_of_Neronian_Bridge%2C_Rome%2C_Italy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "ColdShine",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Remains_of_Neronian_Bridge,_Rome,_Italy.jpg"
+   }
+  },
+  {
+   "id": "r5657594",
+   "name": {
+    "de": "Bioparco di Roma",
+    "tr": "Bioparco",
+    "en": "bioparco"
+   },
+   "lat": 41.91763,
+   "lon": 12.4873,
+   "cats": [
+    "park"
+   ],
+   "pop": 30,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.bioparco.it/",
+   "wikidata": "Q864639",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Ingresso_bioparco_2.JPG/960px-Ingresso_bioparco_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Alinti",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ingresso_bioparco_2.JPG"
+   }
+  },
+  {
+   "id": "r1836975",
+   "name": {
+    "de": "Elagabalium",
+    "tr": "Elagabalium",
+    "en": "Elagabalium"
+   },
+   "lat": 41.88952,
+   "lon": 12.48891,
+   "cats": [
+    "history"
+   ],
+   "pop": 29,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q969344",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Elagabalium_-_pianta.svg/960px-Elagabalium_-_pianta.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1232,
+    "by": "TcfkaPanairjdde",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Elagabalium_-_pianta.svg"
+   }
+  },
+  {
+   "id": "n259555733",
+   "name": {
+    "de": "Katakomben der hl. Agnes",
+    "tr": "Catacombe di Sant'Agnese",
+    "en": "Catacombs of Saint Agnes"
+   },
+   "lat": 41.92277,
+   "lon": 12.51876,
+   "cats": [
+    "history"
+   ],
+   "pop": 28,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3663182",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/CatacombeSAflm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 800,
+    "h": 544,
+    "by": "The original uploader was Folajimi at English Wikipedia.",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:CatacombeSAflm.jpg"
+   }
+  },
+  {
+   "id": "n2408805739",
+   "name": {
+    "de": "Museo storico della Liberazione",
+    "tr": "Museo Storico della Liberazione",
+    "en": "Museum of the Liberation of Rome"
+   },
+   "lat": 41.88872,
+   "lon": 12.50635,
+   "cats": [
+    "museum"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.viatasso.eu/",
+   "wikidata": "Q3868477",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Museo_di_Via_Tasso_-_first_floor_hall.jpg/960px-Museo_di_Via_Tasso_-_first_floor_hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Anthony M. from Rome, Italy",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_di_Via_Tasso_-_first_floor_hall.jpg"
+   }
+  },
+  {
+   "id": "n6718428617",
+   "name": {
+    "de": "Pius-Clemens-Museum",
+    "tr": "Museo Pio Clementino",
+    "en": "Pio-Clementino museum"
+   },
+   "lat": 41.90655,
+   "lon": 12.45458,
+   "cats": [
+    "museum"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.museivaticani.va/content/museivaticani/it/collezioni/musei/museo-pio-clementino.html",
+   "wikidata": "Q1439912",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Museo_Pio-Clementino_cortile_ottagono.JPG/960px-Museo_Pio-Clementino_cortile_ottagono.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Natyss med",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_Pio-Clementino_cortile_ottagono.JPG"
+   }
+  },
+  {
+   "id": "r13475193",
+   "name": {
+    "de": "Eisenbahnmuseum der Metro Rom",
+    "tr": "Porta San Paolo Demiryolu Müzesi",
+    "en": "Porta San Paolo Railway Museum"
+   },
+   "lat": 41.87504,
+   "lon": 12.48117,
+   "cats": [
+    "museum"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": "Mo,We 10:00-14:00, Fr 14:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [],
+    [
+     [
+      840,
+      1020
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "www.astralspa.it",
+   "wikidata": "Q1311837",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Roma%2C_Museo_p.ta_San_Paolo_VL01.JPG/960px-Roma%2C_Museo_p.ta_San_Paolo_VL01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1200,
+    "by": "Van Loon",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Roma,_Museo_p.ta_San_Paolo_VL01.JPG"
+   }
+  },
+  {
+   "id": "n2244843070",
+   "name": {
+    "de": "Casa di Goethe",
+    "tr": "Casa di Goethe",
+    "en": "Casa di Goethe"
+   },
+   "lat": 41.90905,
+   "lon": 12.47717,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q959650",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Casa_di_goethe_fassade.JPG/960px-Casa_di_goethe_fassade.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Tom86",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Casa_di_goethe_fassade.JPG"
+   }
+  },
+  {
+   "id": "n3456447054",
+   "name": {
+    "de": "Museo Boncompagni Ludovisi per le arti decorative",
+    "tr": "Boncompagni Ludovisi Müzesi",
+    "en": "Boncompagni Ludovisi Decorative Art Museum"
+   },
+   "lat": 41.90867,
+   "lon": 12.49515,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Tu-Su 09:00-18:00; Mo off",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://direzionemuseiroma.cultura.gov.it/museo-boncompagni-ludovisi/",
+   "wikidata": "Q3867580",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Sallustiano_-_v_Boncompagni_villino_Boncompagni_Ludovisi_e_Museo_1280048.JPG/960px-Sallustiano_-_v_Boncompagni_villino_Boncompagni_Ludovisi_e_Museo_1280048.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Lalupa",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sallustiano_-_v_Boncompagni_villino_Boncompagni_Ludovisi_e_Museo_1280048.JPG"
+   }
+  },
+  {
+   "id": "n8554558030",
+   "name": {
+    "de": "Ninfeo di Caligola (Horti Lamiani)",
+    "tr": "Ninfeo di Caligola (Horti Lamiani)",
+    "en": "Caligula's Nymphaeum (Horti Lamiani)"
+   },
+   "lat": 41.89354,
+   "lon": 12.50582,
+   "cats": [
+    "history"
+   ],
+   "pop": 27,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1777094",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Horti_di_Roma_antica.jpg/960px-Horti_di_Roma_antica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 658,
+    "by": "B. Brizzi &amp; Verzilli",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Horti_di_Roma_antica.jpg"
+   }
+  },
+  {
+   "id": "r17192321",
+   "name": {
+    "de": "Porticus Aemilia",
+    "tr": "Porticus Aemilia",
+    "en": "Porticus Aemilia"
+   },
+   "lat": 41.87985,
+   "lon": 12.47342,
+   "cats": [
+    "history"
+   ],
+   "pop": 27,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2366205",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Roma_Testaccio_Ruderi_Porticus_Aemilia.jpg/960px-Roma_Testaccio_Ruderi_Porticus_Aemilia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Gobbler",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Roma_Testaccio_Ruderi_Porticus_Aemilia.jpg"
+   }
+  },
+  {
+   "id": "w130039228",
+   "name": {
+    "de": "Centrale Montemartini",
+    "tr": "Centrale Montemartini",
+    "en": "Centrale Montemartini"
+   },
+   "lat": 41.86662,
+   "lon": 12.47803,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": "Tu-Su 09:00-19:00; Dec 24,31 09:00-14:00; Mo off; Jan 01 off; May 01 off; Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.centralemontemartini.org/",
+   "wikidata": "Q1054090",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Le_mus%C3%A9e_de_la_centrale_Montemartini_%28Rome%29_%2834321364485%29.jpg/960px-Le_mus%C3%A9e_de_la_centrale_Montemartini_%28Rome%29_%2834321364485%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 630,
+    "by": "Jean-Pierre Dalbéra from Paris, France",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Le_mus%C3%A9e_de_la_centrale_Montemartini_(Rome)_(34321364485).jpg"
+   }
+  },
+  {
+   "id": "r5660515",
+   "name": {
+    "de": "Emporium",
+    "tr": "Emporium",
+    "en": "Emporium"
+   },
+   "lat": 41.88235,
+   "lon": 12.47467,
+   "cats": [
+    "history"
+   ],
+   "pop": 26,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.turismoroma.it/it/luoghi/emporium-antico-porto-fluviale-di-testaccio",
+   "wikidata": "Q3053354",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Testaccio_-_porticus_Aemilia_1120517.JPG/960px-Testaccio_-_porticus_Aemilia_1120517.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Lalupa",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Testaccio_-_porticus_Aemilia_1120517.JPG"
+   }
   }
  ],
- "fingerprint": "9a154c7c0c8d",
+ "fingerprint": "6a5c31f21bb0",
  "updated": "2026-11-28"
 }

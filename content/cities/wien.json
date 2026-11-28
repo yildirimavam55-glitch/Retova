@@ -9,8 +9,8 @@
   "en": "Vienna"
  },
  "center": [
-  48.2076,
-  16.3695
+  48.2073,
+  16.3692
  ],
  "pois": [
   {
@@ -24,15 +24,24 @@
    "lon": 16.38051,
    "cats": [
     "monument",
-    "park"
+    "park",
+    "nature"
    ],
    "pop": 99,
-   "visit": 45,
+   "visit": 60,
    "hours": null,
    "week": null,
    "desc": null,
    "web": "https://www.belvedere.at/",
-   "wikidata": "Q211818"
+   "wikidata": "Q211818",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Wien_-_Schloss_Belvedere%2C_oberes_%282%29.JPG/960px-Wien_-_Schloss_Belvedere%2C_oberes_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 449,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Schloss_Belvedere,_oberes_(2).JPG"
+   }
   },
   {
    "id": "w212496461",
@@ -96,70 +105,15 @@
    ],
    "desc": null,
    "web": "https://www.stephanskirche.at/",
-   "wikidata": "Q5943"
-  },
-  {
-   "id": "w37675404",
-   "name": {
-    "de": "Schweizertor",
-    "tr": "Hofburg İmparatorluk Sarayı",
-    "en": "Hofburg Palace"
-   },
-   "lat": 48.207,
-   "lon": 16.36556,
-   "cats": [
-    "monument"
-   ],
-   "pop": 99,
-   "visit": 25,
-   "hours": "24/7",
-   "week": [
-    [
-     [
-      0,
-      1440
-     ]
-    ],
-    [
-     [
-      0,
-      1440
-     ]
-    ],
-    [
-     [
-      0,
-      1440
-     ]
-    ],
-    [
-     [
-      0,
-      1440
-     ]
-    ],
-    [
-     [
-      0,
-      1440
-     ]
-    ],
-    [
-     [
-      0,
-      1440
-     ]
-    ],
-    [
-     [
-      0,
-      1440
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://www.geschichtewiki.wien.gv.at/Schweizertor",
-   "wikidata": "Q46242"
+   "wikidata": "Q5943",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Wien_-_Stephansdom_%281%29.JPG/960px-Wien_-_Stephansdom_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1200,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Stephansdom_(1).JPG"
+   }
   },
   {
    "id": "w8097595",
@@ -180,7 +134,15 @@
    "week": null,
    "desc": null,
    "web": "https://www.wiener-staatsoper.at/",
-   "wikidata": "Q209937"
+   "wikidata": "Q209937",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Staatsoper_Wien_DSC_5273w.jpg/960px-Staatsoper_Wien_DSC_5273w.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 459,
+    "by": "P e z i",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Staatsoper_Wien_DSC_5273w.jpg"
+   }
   },
   {
    "id": "r20165",
@@ -239,7 +201,15 @@
    ],
    "desc": null,
    "web": "https://www.khm.at/",
-   "wikidata": "Q95569"
+   "wikidata": "Q95569",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Wien_Kunsthistorisches_Museum.jpg/960px-Wien_Kunsthistorisches_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Andrzej Otrębski",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_Kunsthistorisches_Museum.jpg"
+   }
   },
   {
    "id": "n60438337",
@@ -303,7 +273,15 @@
    ],
    "desc": null,
    "web": "https://www.albertina.at/",
-   "wikidata": "Q371908"
+   "wikidata": "Q371908",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Wien_-_Albertina_%28b%29.JPG/960px-Wien_-_Albertina_%28b%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 585,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Albertina_(b).JPG"
+   }
   },
   {
    "id": "n1334741420",
@@ -361,7 +339,15 @@
    ],
    "desc": null,
    "web": "https://www.onb.ac.at/",
-   "wikidata": "Q304037"
+   "wikidata": "Q304037",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/State_Hall_of_the_Austrian_National_Library_NightFall404_1.jpg/960px-State_Hall_of_the_Austrian_National_Library_NightFall404_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1217,
+    "by": "Richard Hopkins",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:State_Hall_of_the_Austrian_National_Library_NightFall404_1.jpg"
+   }
   },
   {
    "id": "r11187",
@@ -419,7 +405,15 @@
    ],
    "desc": null,
    "web": "https://www.nhm-wien.ac.at/",
-   "wikidata": "Q688704"
+   "wikidata": "Q688704",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Naturhistorisches_Museum_Wien_2.jpg/960px-Naturhistorisches_Museum_Wien_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1067,
+    "by": "Stb1er (Dario Premm)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Naturhistorisches_Museum_Wien_2.jpg"
+   }
   },
   {
    "id": "w8097149",
@@ -483,7 +477,15 @@
    ],
    "desc": null,
    "web": "https://karlskirche.at/",
-   "wikidata": "Q408847"
+   "wikidata": "Q408847",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Wien_-_Karlskirche_%281%29.JPG/960px-Wien_-_Karlskirche_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 506,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Karlskirche_(1).JPG"
+   }
   },
   {
    "id": "r11101",
@@ -503,7 +505,15 @@
    "week": null,
    "desc": null,
    "web": "https://www.wien.gv.at/verwaltung/rathaus",
-   "wikidata": "Q686468"
+   "wikidata": "Q686468",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Wien_Rathaus_hochaufl%C3%B6send.jpg/960px-Wien_Rathaus_hochaufl%C3%B6send.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 483,
+    "by": "Thomas Ledl",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_Rathaus_hochaufl%C3%B6send.jpg"
+   }
   },
   {
    "id": "w134545546",
@@ -523,27 +533,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q493126"
-  },
-  {
-   "id": "n13920728602",
-   "name": {
-    "de": "Alsergrund",
-    "tr": "Alsergrund",
-    "en": "Alsergrund"
-   },
-   "lat": 48.22181,
-   "lon": 16.35931,
-   "cats": [
-    "quarter"
-   ],
-   "pop": 81,
-   "visit": 75,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q257780"
+   "wikidata": "Q493126",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Wien_-_Hundertwasserhaus_%2803%29.JPG/960px-Wien_-_Hundertwasserhaus_%2803%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 931,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Hundertwasserhaus_(03).JPG"
+   }
   },
   {
    "id": "w25577405",
@@ -563,27 +561,15 @@
    "week": null,
    "desc": null,
    "web": "https://www.musikverein.at/",
-   "wikidata": "Q686720"
-  },
-  {
-   "id": "n240068684",
-   "name": {
-    "de": "Meidling",
-    "tr": "Meidling",
-    "en": "Meidling"
-   },
-   "lat": 48.17776,
-   "lon": 16.33075,
-   "cats": [
-    "quarter"
-   ],
-   "pop": 80,
-   "visit": 75,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q697557"
+   "wikidata": "Q686720",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Wien_-_Haus_des_Wiener_Musikvereins_%281%29.JPG/960px-Wien_-_Haus_des_Wiener_Musikvereins_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 552,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Haus_des_Wiener_Musikvereins_(1).JPG"
+   }
   },
   {
    "id": "n250063134",
@@ -646,7 +632,15 @@
    ],
    "desc": null,
    "web": "https://www.kapuzinergruft.com/",
-   "wikidata": "Q662652"
+   "wikidata": "Q662652",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Wien_-_Kapuzinergruft%2C_Maria-Theresia-Gruft_%281%29.JPG/960px-Wien_-_Kapuzinergruft%2C_Maria-Theresia-Gruft_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 712,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Kapuzinergruft,_Maria-Theresia-Gruft_(1).JPG"
+   }
   },
   {
    "id": "w9858714",
@@ -705,7 +699,15 @@
    ],
    "desc": null,
    "web": "https://www.votivkirche.at/",
-   "wikidata": "Q254476"
+   "wikidata": "Q254476",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Wien_-_Votivkirche_%28a%29.JPG/960px-Wien_-_Votivkirche_%28a%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1200,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Votivkirche_(a).JPG"
+   }
   },
   {
    "id": "w183963191",
@@ -718,6 +720,7 @@
    "lon": 16.43741,
    "cats": [
     "park",
+    "nature",
     "quarter"
    ],
    "pop": 82,
@@ -726,27 +729,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q23249"
-  },
-  {
-   "id": "n240034416",
-   "name": {
-    "de": "Währing",
-    "tr": "Waehring",
-    "en": "Währing"
-   },
-   "lat": 48.22621,
-   "lon": 16.34432,
-   "cats": [
-    "quarter"
-   ],
-   "pop": 77,
-   "visit": 75,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q690417"
+   "wikidata": "Q23249",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Wien_-_Donauinsel_mit_den_Donaubr%C3%BCcken.JPG/960px-Wien_-_Donauinsel_mit_den_Donaubr%C3%BCcken.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 450,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Donauinsel_mit_den_Donaubr%C3%BCcken.JPG"
+   }
   },
   {
    "id": "r4465113",
@@ -804,7 +795,15 @@
    ],
    "desc": null,
    "web": "https://www.hgm.at/",
-   "wikidata": "Q700751"
+   "wikidata": "Q700751",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Arsenal_Heeresgeschichtliches_Museum_Mittelbau-DSC_8010w.jpg/960px-Arsenal_Heeresgeschichtliches_Museum_Mittelbau-DSC_8010w.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 519,
+    "by": "P e z i",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Arsenal_Heeresgeschichtliches_Museum_Mittelbau-DSC_8010w.jpg"
+   }
   },
   {
    "id": "n62626088",
@@ -824,7 +823,15 @@
    "week": null,
    "desc": null,
    "web": "https://www.srs.at/",
-   "wikidata": "Q269273"
+   "wikidata": "Q269273",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Spanische_Hofreitschule3%2C_Vienna.jpg/960px-Spanische_Hofreitschule3%2C_Vienna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 673,
+    "by": "sparre",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Spanische_Hofreitschule3,_Vienna.jpg"
+   }
   },
   {
    "id": "w25371168",
@@ -883,27 +890,15 @@
    ],
    "desc": null,
    "web": "https://www.secession.at/",
-   "wikidata": "Q265129"
-  },
-  {
-   "id": "n289084044",
-   "name": {
-    "de": "Hernals",
-    "tr": "Hernals",
-    "en": "Hernals"
-   },
-   "lat": 48.21834,
-   "lon": 16.33118,
-   "cats": [
-    "quarter"
-   ],
-   "pop": 75,
-   "visit": 75,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q262808"
+   "wikidata": "Q265129",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Wien_-_Secessionsgeb%C3%A4ude.JPG/960px-Wien_-_Secessionsgeb%C3%A4ude.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 488,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Secessionsgeb%C3%A4ude.JPG"
+   }
   },
   {
    "id": "w328630899",
@@ -924,7 +919,15 @@
    "week": null,
    "desc": null,
    "web": "https://www.mak.at/",
-   "wikidata": "Q478455"
+   "wikidata": "Q478455",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/M.A.K._Vienna_June_2006_017.jpg/960px-M.A.K._Vienna_June_2006_017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Gryffindor",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:M.A.K._Vienna_June_2006_017.jpg"
+   }
   },
   {
    "id": "w20411606",
@@ -945,27 +948,15 @@
    "week": null,
    "desc": null,
    "web": "https://www.leopoldmuseum.org",
-   "wikidata": "Q59435"
-  },
-  {
-   "id": "w335982323",
-   "name": {
-    "de": "MuseumsQuartier",
-    "tr": "Museumsquartier",
-    "en": "MuseumsQuartier"
-   },
-   "lat": 48.20319,
-   "lon": 16.3586,
-   "cats": [
-    "monument"
-   ],
-   "pop": 75,
-   "visit": 25,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": "https://www.mqw.at/",
-   "wikidata": "Q699943"
+   "wikidata": "Q59435",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Wien_07_Leopold_Museum_a.jpg/960px-Wien_07_Leopold_Museum_a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 549,
+    "by": "Gugerell",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_07_Leopold_Museum_a.jpg"
+   }
   },
   {
    "id": "r5827514",
@@ -985,7 +976,15 @@
    "week": null,
    "desc": null,
    "web": "http://www.gasometer.at",
-   "wikidata": "Q697527"
+   "wikidata": "Q697527",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Simmering_%28Wien%29_-_Gasometer_%282%29.JPG/960px-Simmering_%28Wien%29_-_Gasometer_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Simmering_(Wien)_-_Gasometer_(2).JPG"
+   }
   },
   {
    "id": "w104189007",
@@ -1005,7 +1004,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q253663"
+   "wikidata": "Q253663",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Stadttempel_Vienna_September_2006_010.jpg/960px-Stadttempel_Vienna_September_2006_010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1067,
+    "by": "Gryffindor",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Stadttempel_Vienna_September_2006_010.jpg"
+   }
   },
   {
    "id": "n276645373",
@@ -1026,7 +1033,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q700128"
+   "wikidata": "Q700128",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Wien_-_Neue_Hofburg.JPG/960px-Wien_-_Neue_Hofburg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 352,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Neue_Hofburg.JPG"
+   }
   },
   {
    "id": "n319734659",
@@ -1038,10 +1053,11 @@
    "lat": 48.21037,
    "lon": 16.36539,
    "cats": [
-    "monument"
+    "monument",
+    "cafe"
    ],
    "pop": 82,
-   "visit": 25,
+   "visit": 40,
    "hours": "Mo-Sa 08:00-21:00; PH,Su 10:00-21:00",
    "week": [
     [
@@ -1089,7 +1105,15 @@
    ],
    "desc": null,
    "web": "https://cafecentral.wien",
-   "wikidata": "Q694757"
+   "wikidata": "Q694757",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Palais_Ferstel_Cafe_Central.jpg/960px-Palais_Ferstel_Cafe_Central.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Thomas Ledl",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Ferstel_Cafe_Central.jpg"
+   }
   },
   {
    "id": "r54286",
@@ -1110,7 +1134,15 @@
    "week": null,
    "desc": null,
    "web": "https://www.parlament.gv.at/",
-   "wikidata": "Q702121"
+   "wikidata": "Q702121",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Wien_-_Parlament%2C_Tag_der_offenen_T%C3%BCr_%2814.1.2023%29.JPG/960px-Wien_-_Parlament%2C_Tag_der_offenen_T%C3%BCr_%2814.1.2023%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Parlament,_Tag_der_offenen_T%C3%BCr_(14.1.2023).JPG"
+   }
   },
   {
    "id": "w327119607",
@@ -1168,7 +1200,15 @@
    ],
    "desc": null,
    "web": "https://www.onb.ac.at/museen/esperantomuseum/",
-   "wikidata": "Q686443"
+   "wikidata": "Q686443",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Esperantomuseum.jpg/960px-Esperantomuseum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Makarie",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Esperantomuseum.jpg"
+   }
   },
   {
    "id": "w97979331",
@@ -1188,7 +1228,15 @@
    "week": null,
    "desc": null,
    "web": "https://www.wienerriesenrad.com/",
-   "wikidata": "Q697578"
+   "wikidata": "Q697578",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Giant_Ferris_Wheel_Vienna_from_W_on_2010-09-20.jpg/960px-Giant_Ferris_Wheel_Vienna_from_W_on_2010-09-20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 800,
+    "by": "Robert F. Tobler",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Giant_Ferris_Wheel_Vienna_from_W_on_2010-09-20.jpg"
+   }
   },
   {
    "id": "w107803504",
@@ -1209,7 +1257,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q688614"
+   "wikidata": "Q688614",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Wien_Graben_Pests%C3%A4ule_Ostseite.jpg/960px-Wien_Graben_Pests%C3%A4ule_Ostseite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1041,
+    "by": "Thomas Ledl",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_Graben_Pests%C3%A4ule_Ostseite.jpg"
+   }
   },
   {
    "id": "w9703218",
@@ -1229,7 +1285,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q259553"
+   "wikidata": "Q259553",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Urania_Vienna_June_2006_295.jpg/960px-Urania_Vienna_June_2006_295.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Gryffindor",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Urania_Vienna_June_2006_295.jpg"
+   }
   },
   {
    "id": "n928953625",
@@ -1287,7 +1351,15 @@
    ],
    "desc": null,
    "web": "https://www.freud-museum.at/",
-   "wikidata": "Q694810"
+   "wikidata": "Q694810",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Wien_-_Sigmund_Freud_Museum_%28d%29.JPG/960px-Wien_-_Sigmund_Freud_Museum_%28d%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 534,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Sigmund_Freud_Museum_(d).JPG"
+   }
   },
   {
    "id": "w8097556",
@@ -1346,7 +1418,15 @@
    ],
    "desc": null,
    "web": "https://www.mumok.at/",
-   "wikidata": "Q689951"
+   "wikidata": "Q689951",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Wien_Muzeum_Sztuki_Nowoczesnej.jpg/960px-Wien_Muzeum_Sztuki_Nowoczesnej.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Andrzej Otrębski",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_Muzeum_Sztuki_Nowoczesnej.jpg"
+   }
   },
   {
    "id": "w23329490",
@@ -1367,7 +1447,15 @@
    "week": null,
    "desc": null,
    "web": "http://www.peterskirche.at/st-peter/",
-   "wikidata": "Q693884"
+   "wikidata": "Q693884",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Wien_-_Peterskirche_%281%29.JPG/960px-Wien_-_Peterskirche_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1131,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Peterskirche_(1).JPG"
+   }
   },
   {
    "id": "w107974071",
@@ -1387,7 +1475,15 @@
    "week": null,
    "desc": null,
    "web": "https://www.michaelerkirche.at/",
-   "wikidata": "Q700199"
+   "wikidata": "Q700199",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Michaelerkirche_Vienna_Sept_2007.jpg/960px-Michaelerkirche_Vienna_Sept_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1328,
+    "by": "Gryffindor This panoramic image was created with Autostitch (stitched images may",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Michaelerkirche_Vienna_Sept_2007.jpg"
+   }
   },
   {
    "id": "w169186435",
@@ -1450,90 +1546,15 @@
    ],
    "desc": null,
    "web": "https://www.mozarthausvienna.at/",
-   "wikidata": "Q387667"
-  },
-  {
-   "id": "w30322134",
-   "name": {
-    "de": "Graben",
-    "tr": "Graben",
-    "en": "Graben"
-   },
-   "lat": 48.20851,
-   "lon": 16.37026,
-   "cats": [
-    "monument"
-   ],
-   "pop": 73,
-   "visit": 25,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q699937"
-  },
-  {
-   "id": "n316524224",
-   "name": {
-    "de": "Architekturzentrum Wien",
-    "tr": "Viyana Mimarlık Merkezi",
-    "en": "Architecture Centre Vienna"
-   },
-   "lat": 48.20418,
-   "lon": 16.35762,
-   "cats": [
-    "museum"
-   ],
-   "pop": 62,
-   "visit": 90,
-   "hours": "Th-Tu 10:00-18:00; We 10:00-20:00; Dec 24,Dec 31 10:00-14:00",
-   "week": [
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1200
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://www.azw.at/",
-   "wikidata": "Q635399"
+   "wikidata": "Q387667",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Wien.Mozarthouse02.jpg/960px-Wien.Mozarthouse02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1074,
+    "by": "Georges Jansoone",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien.Mozarthouse02.jpg"
+   }
   },
   {
    "id": "n441696312",
@@ -1591,7 +1612,15 @@
    ],
    "desc": null,
    "web": "https://www.kaiserliche-schatzkammer.at/",
-   "wikidata": "Q317701"
+   "wikidata": "Q317701",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Weltliche_Schatzkammer_Wien_%28190%29.JPG/960px-Weltliche_Schatzkammer_Wien_%28190%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1067,
+    "by": "MyName (Gryffindor)",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Weltliche_Schatzkammer_Wien_(190).JPG"
+   }
   },
   {
    "id": "w29320733",
@@ -1614,7 +1643,15 @@
    "week": null,
    "desc": null,
    "web": "https://www.wien.gv.at/freizeit/einkaufen/maerkte/lebensmittel/naschmarkt/index.html",
-   "wikidata": "Q417645"
+   "wikidata": "Q417645",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Wien_-_Naschmarkt.JPG/960px-Wien_-_Naschmarkt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 330,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Naschmarkt.JPG"
+   }
   },
   {
    "id": "r5541555",
@@ -1636,27 +1673,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q651030"
-  },
-  {
-   "id": "n13975372224",
-   "name": {
-    "de": "Augustinerkirche",
-    "tr": "Augustinerkirche",
-    "en": "Augustinian Church"
-   },
-   "lat": 48.20588,
-   "lon": 16.36761,
-   "cats": [
-    "religion"
-   ],
-   "pop": 72,
-   "visit": 30,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": "http://www.augustinerkirche.at/",
-   "wikidata": "Q693869"
+   "wikidata": "Q651030",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Palais_Schwarzenberg.jpg/960px-Palais_Schwarzenberg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 416,
+    "by": "Werckmeister",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Schwarzenberg.jpg"
+   }
   },
   {
    "id": "w23329567",
@@ -1677,7 +1702,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q873332"
+   "wikidata": "Q873332",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Wien_-_Palais_Augarten_%281%29.JPG/960px-Wien_-_Palais_Augarten_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 437,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Palais_Augarten_(1).JPG"
+   }
   },
   {
    "id": "w79614060",
@@ -1697,7 +1730,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q701837"
+   "wikidata": "Q701837",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Wien_-_Kirche_Maria_am_Gestade.JPG/960px-Wien_-_Kirche_Maria_am_Gestade.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1200,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Kirche_Maria_am_Gestade.JPG"
+   }
   },
   {
    "id": "w110548902",
@@ -1717,7 +1758,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q697572"
+   "wikidata": "Q697572",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Wien_-_Haas-Haus_%283%29.JPG/960px-Wien_-_Haas-Haus_%283%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 566,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Haas-Haus_(3).JPG"
+   }
   },
   {
    "id": "w116761151",
@@ -1737,7 +1786,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q688472"
+   "wikidata": "Q688472",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Wien_-_Universit%C3%A4tskirche_%282%29.JPG/960px-Wien_-_Universit%C3%A4tskirche_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1232,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Universit%C3%A4tskirche_(2).JPG"
+   }
   },
   {
    "id": "w305823756",
@@ -1757,7 +1814,15 @@
    "week": null,
    "desc": null,
    "web": "http://www.minoritenkirche-wien.info",
-   "wikidata": "Q688468"
+   "wikidata": "Q688468",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Wien_-_Minoritenkirche.JPG/960px-Wien_-_Minoritenkirche.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 894,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Minoritenkirche.JPG"
+   }
   },
   {
    "id": "r7771899",
@@ -1815,7 +1880,15 @@
    ],
    "desc": null,
    "web": "https://www.weltmuseumwien.at/",
-   "wikidata": "Q686488"
+   "wikidata": "Q686488",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Weltmuseum%2C_Wien_2.jpg/960px-Weltmuseum%2C_Wien_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 578,
+    "by": "Thomas Ledl",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Weltmuseum,_Wien_2.jpg"
+   }
   },
   {
    "id": "w8044066",
@@ -1828,10 +1901,11 @@
    "lon": 16.3766,
    "cats": [
     "history",
-    "park"
+    "park",
+    "nature"
    ],
    "pop": 69,
-   "visit": 45,
+   "visit": 60,
    "hours": "Nov-Feb 07:00-17:30; Mar 07:00-19:00; Apr,Aug-Sep 06:30-20:00; May-Jul 06:30-21:00; Oct 06:30-19:00",
    "week": [
     [
@@ -1879,7 +1953,15 @@
    ],
    "desc": null,
    "web": null,
-   "wikidata": "Q143265"
+   "wikidata": "Q143265",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Wien_-_Augarten%2C_Eingangsportal.JPG/960px-Wien_-_Augarten%2C_Eingangsportal.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 358,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Augarten,_Eingangsportal.JPG"
+   }
   },
   {
    "id": "w8063768",
@@ -1891,10 +1973,11 @@
    "lat": 48.20805,
    "lon": 16.36173,
    "cats": [
-    "park"
+    "park",
+    "nature"
    ],
    "pop": 67,
-   "visit": 45,
+   "visit": 60,
    "hours": "Mar: 07:00-19:00; Apr-Oct 06:00-22:00; Nov-Feb 07:00-17:30",
    "week": [
     [
@@ -1942,7 +2025,15 @@
    ],
    "desc": null,
    "web": null,
-   "wikidata": "Q875751"
+   "wikidata": "Q875751",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Wien_-_Volksgarten.JPG/960px-Wien_-_Volksgarten.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 456,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Volksgarten.JPG"
+   }
   },
   {
    "id": "w8097153",
@@ -2000,7 +2091,15 @@
    ],
    "desc": null,
    "web": "https://www.wienmuseum.at/wien_museum",
-   "wikidata": "Q505873"
+   "wikidata": "Q505873",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Wien_Museum_Neu.jpg/960px-Wien_Museum_Neu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Christine Koblitz",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_Museum_Neu.jpg"
+   }
   },
   {
    "id": "w96408927",
@@ -2020,27 +2119,15 @@
    "week": null,
    "desc": null,
    "web": "http://www.mariatreu.at/",
-   "wikidata": "Q695388"
-  },
-  {
-   "id": "w107222887",
-   "name": {
-    "de": "Looshaus",
-    "tr": "Looshaus",
-    "en": "Looshaus"
-   },
-   "lat": 48.20846,
-   "lon": 16.36669,
-   "cats": [
-    "monument"
-   ],
-   "pop": 70,
-   "visit": 25,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q694760"
+   "wikidata": "Q695388",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Josefstadt_%28Wien%29_-_Piaristenkirche.JPG/960px-Josefstadt_%28Wien%29_-_Piaristenkirche.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1200,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Josefstadt_(Wien)_-_Piaristenkirche.JPG"
+   }
   },
   {
    "id": "w551031460",
@@ -2052,15 +2139,52 @@
    "lat": 48.204,
    "lon": 16.38087,
    "cats": [
-    "park"
+    "park",
+    "nature"
    ],
    "pop": 68,
-   "visit": 45,
+   "visit": 60,
    "hours": null,
    "week": null,
    "desc": null,
    "web": "https://www.wien.gv.at/umwelt/parks/anlagen/stadtpark.html",
-   "wikidata": "Q688588"
+   "wikidata": "Q688588",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Johann_Strauss_Denkmal_Wien.JPG/960px-Johann_Strauss_Denkmal_Wien.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Johann_Strauss_Denkmal_Wien.JPG"
+   }
+  },
+  {
+   "id": "n319735103",
+   "name": {
+    "de": "Café Hawelka",
+    "tr": "Café Hawelka",
+    "en": "Café Hawelka"
+   },
+   "lat": 48.20796,
+   "lon": 16.36981,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 66,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.hawelka.at/",
+   "wikidata": "Q494438",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Hawelka01.jpg/960px-Hawelka01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Priwo",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Hawelka01.jpg"
+   }
   },
   {
    "id": "w25577419",
@@ -2124,7 +2248,15 @@
    ],
    "desc": null,
    "web": "https://www.k-haus.at/",
-   "wikidata": "Q284902"
+   "wikidata": "Q284902",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/WienKuenstlerhaus.jpg/960px-WienKuenstlerhaus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 512,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:WienKuenstlerhaus.jpg"
+   }
   },
   {
    "id": "w158249818",
@@ -2145,86 +2277,15 @@
    "week": null,
    "desc": null,
    "web": "https://www.palaisliechtenstein.com/",
-   "wikidata": "Q689043"
-  },
-  {
-   "id": "w327119600",
-   "name": {
-    "de": "Globenmuseum",
-    "tr": "Globenmuseum",
-    "en": "Globe Museum"
-   },
-   "lat": 48.20937,
-   "lon": 16.36554,
-   "cats": [
-    "museum"
-   ],
-   "pop": 64,
-   "visit": 90,
-   "hours": "Tu-Su 10:00-18:00; 2026 Nov 01-2027 Jan 04 Th 10:00-21:00",
-   "week": [
-    [],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1260
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://www.onb.ac.at/museen/globenmuseum",
-   "wikidata": "Q666713"
-  },
-  {
-   "id": "r151292",
-   "name": {
-    "de": "Hotel Imperial (Wien)",
-    "tr": "Hotel Imperial",
-    "en": "Hotel Imperial"
-   },
-   "lat": 48.20108,
-   "lon": 16.37306,
-   "cats": [
-    "history",
-    "palace"
-   ],
-   "pop": 68,
-   "visit": 120,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": "https://www.marriott.com/de/hotels/vieil-hotel-imperial-a-luxury-collection-hotel-vienna/overview/",
-   "wikidata": "Q1630919"
+   "wikidata": "Q689043",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Liechtenstein_Palais_Wien3.jpg/960px-Liechtenstein_Palais_Wien3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 601,
+    "by": "Welleschik",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Liechtenstein_Palais_Wien3.jpg"
+   }
   },
   {
    "id": "r2509778",
@@ -2289,27 +2350,86 @@
    ],
    "desc": null,
    "web": "https://www.belvedere.at/",
-   "wikidata": "Q874905"
+   "wikidata": "Q874905",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Winterpalais_Prinz_Eugen.jpg/960px-Winterpalais_Prinz_Eugen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 894,
+    "by": "Thomas Ledl",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Winterpalais_Prinz_Eugen.jpg"
+   }
   },
   {
-   "id": "r11846800",
+   "id": "n339910920",
    "name": {
-    "de": "Ruprechtskirche",
-    "tr": "Ruprechtskirche",
-    "en": "St. Rupert's Church"
+    "de": "Café Landtmann",
+    "tr": "Landtmann",
+    "en": "Café Landtmann"
    },
-   "lat": 48.21199,
-   "lon": 16.3744,
+   "lat": 48.21156,
+   "lon": 16.36145,
    "cats": [
-    "religion"
+    "cafe"
    ],
-   "pop": 68,
-   "visit": 30,
-   "hours": null,
-   "week": null,
+   "pop": 67,
+   "visit": 40,
+   "hours": "Mo-Sa 07:30-20:00; Su 07:30-22:00",
+   "week": [
+    [
+     [
+      450,
+      1200
+     ]
+    ],
+    [
+     [
+      450,
+      1200
+     ]
+    ],
+    [
+     [
+      450,
+      1200
+     ]
+    ],
+    [
+     [
+      450,
+      1200
+     ]
+    ],
+    [
+     [
+      450,
+      1200
+     ]
+    ],
+    [
+     [
+      450,
+      1200
+     ]
+    ],
+    [
+     [
+      450,
+      1320
+     ]
+    ]
+   ],
    "desc": null,
-   "web": "https://www.ruprechtskirche.at/",
-   "wikidata": "Q689008"
+   "web": "https://www.landtmann.at/",
+   "wikidata": "Q264318",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Landtmann_oben.JPG/960px-Landtmann_oben.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Andrea Schaufler (Schaufi)",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Landtmann_oben.JPG"
+   }
   },
   {
    "id": "n10138397168",
@@ -2372,7 +2492,15 @@
    ],
    "desc": null,
    "web": "https://www.hdm.at/",
-   "wikidata": "Q351228"
+   "wikidata": "Q351228",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Haus-Der-Musik-Wien.jpg/960px-Haus-Der-Musik-Wien.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1067,
+    "by": "Clemens PFEIFFER, A-1190 Wien",
+    "lic": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:Haus-Der-Musik-Wien.jpg"
+   }
   },
   {
    "id": "w106609620",
@@ -2392,27 +2520,15 @@
    "week": null,
    "desc": null,
    "web": "http://www.haus-wittgenstein.at",
-   "wikidata": "Q874557"
-  },
-  {
-   "id": "w108670400",
-   "name": {
-    "de": "Kapuzinerkirche",
-    "tr": "Kapuzinerkirche",
-    "en": "Capuchin Church"
-   },
-   "lat": 48.2057,
-   "lon": 16.36998,
-   "cats": [
-    "religion"
-   ],
-   "pop": 70,
-   "visit": 30,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q697944"
+   "wikidata": "Q874557",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/HauswittgenAug93.jpg/960px-HauswittgenAug93.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 556,
+    "by": "Robert Schediwy",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:HauswittgenAug93.jpg"
+   }
   },
   {
    "id": "w109191450",
@@ -2432,27 +2548,15 @@
    "week": null,
    "desc": null,
    "web": "https://www.metropolisvonaustria.at/index.php/de/",
-   "wikidata": "Q877807"
-  },
-  {
-   "id": "w117743036",
-   "name": {
-    "de": "Franziskanerkirche",
-    "tr": "St. Hieronymus",
-    "en": "Franciscan Church"
-   },
-   "lat": 48.20619,
-   "lon": 16.37469,
-   "cats": [
-    "religion"
-   ],
-   "pop": 62,
-   "visit": 30,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q688524"
+   "wikidata": "Q877807",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Wien_-_Griechenkirche_zur_Heiligen_Dreifaltigkeit.JPG/960px-Wien_-_Griechenkirche_zur_Heiligen_Dreifaltigkeit.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1200,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Griechenkirche_zur_Heiligen_Dreifaltigkeit.JPG"
+   }
   },
   {
    "id": "w121542619",
@@ -2473,7 +2577,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q692117"
+   "wikidata": "Q692117",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Wien_-_Palais_Coburg.JPG/960px-Wien_-_Palais_Coburg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Palais_Coburg.JPG"
+   }
   },
   {
    "id": "w277816743",
@@ -2532,7 +2644,15 @@
    ],
    "desc": null,
    "web": "https://kunsthallewien.at/",
-   "wikidata": "Q677548"
+   "wikidata": "Q677548",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Kunsthalle_Vienna_June_2006.jpg/960px-Kunsthalle_Vienna_June_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Gryffindor",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Kunsthalle_Vienna_June_2006.jpg"
+   }
   },
   {
    "id": "r156554",
@@ -2553,7 +2673,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q664155"
+   "wikidata": "Q664155",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Stadtpalais_Todesco_%2840751%29_IMG_1426.jpg/960px-Stadtpalais_Todesco_%2840751%29_IMG_1426.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 590,
+    "by": "Tokfo",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stadtpalais_Todesco_(40751)_IMG_1426.jpg"
+   }
   },
   {
    "id": "r2458835",
@@ -2575,7 +2703,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q670935"
+   "wikidata": "Q670935",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Freyung_4.jpg/960px-Freyung_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Thomas Ledl",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Freyung_4.jpg"
+   }
   },
   {
    "id": "n4185985589",
@@ -2595,28 +2731,15 @@
    "week": null,
    "desc": null,
    "web": "https://www.josephinum.ac.at",
-   "wikidata": "Q1466545"
-  },
-  {
-   "id": "w23901432",
-   "name": {
-    "de": "Palais Mollard-Clary",
-    "tr": "Palais Mollard-Clary",
-    "en": "Palais Mollard-Clary"
-   },
-   "lat": 48.20931,
-   "lon": 16.36541,
-   "cats": [
-    "history",
-    "palace"
-   ],
-   "pop": 59,
-   "visit": 120,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q610784"
+   "wikidata": "Q1466545",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Alsergrund_%28Wien%29_-_Josephinum.JPG/960px-Alsergrund_%28Wien%29_-_Josephinum.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 498,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alsergrund_(Wien)_-_Josephinum.JPG"
+   }
   },
   {
    "id": "w31291958",
@@ -2636,7 +2759,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q1445930"
+   "wikidata": "Q1445930",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Wien_-_Mexikokirche_%282%29.JPG/960px-Wien_-_Mexikokirche_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 566,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Mexikokirche_(2).JPG"
+   }
   },
   {
    "id": "w149297025",
@@ -2656,7 +2787,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q700863"
+   "wikidata": "Q700863",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Wien_-_Malteserkirche.JPG/960px-Wien_-_Malteserkirche.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1201,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Malteserkirche.JPG"
+   }
   },
   {
    "id": "w149732361",
@@ -2668,10 +2807,11 @@
    "lat": 48.19228,
    "lon": 16.38354,
    "cats": [
-    "park"
+    "park",
+    "nature"
    ],
    "pop": 56,
-   "visit": 45,
+   "visit": 60,
    "hours": "Apr-Sep 10:00-18:00; Feb,Mar,Oct 10:00-17:00; Nov-Jan 10:00-16:00; Dec 24-Jan Su[1] off",
    "week": [
     [
@@ -2719,7 +2859,15 @@
    ],
    "desc": null,
    "web": "http://www.botanik.univie.ac.at/hbv/",
-   "wikidata": "Q677602"
+   "wikidata": "Q677602",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Botanischer_Garten_Wien_I.jpg/960px-Botanischer_Garten_Wien_I.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "User:Feldkurat Katz",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Botanischer_Garten_Wien_I.jpg"
+   }
   },
   {
    "id": "r150055",
@@ -2740,7 +2888,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q686580"
+   "wikidata": "Q686580",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Stadtpalais_Liechteinstein_Vienna_Sept._2006_004.jpg/960px-Stadtpalais_Liechteinstein_Vienna_Sept._2006_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Gryffindor",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Stadtpalais_Liechteinstein_Vienna_Sept._2006_004.jpg"
+   }
   },
   {
    "id": "r1527363",
@@ -2762,7 +2918,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q670068"
+   "wikidata": "Q670068",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Palais_Harrach.jpg/960px-Palais_Harrach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 482,
+    "by": "Thomas Ledl",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Harrach.jpg"
+   }
   },
   {
    "id": "n319734181",
@@ -2820,7 +2984,15 @@
    ],
    "desc": null,
    "web": "https://www.jmw.at/",
-   "wikidata": "Q1716827"
+   "wikidata": "Q1716827",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Wien_-_Museum_Judenplatz_%282%29.JPG/960px-Wien_-_Museum_Judenplatz_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 456,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Museum_Judenplatz_(2).JPG"
+   }
   },
   {
    "id": "n4882650724",
@@ -2834,13 +3006,21 @@
    "cats": [
     "monument"
    ],
-   "pop": 33,
+   "pop": 63,
    "visit": 25,
    "hours": null,
    "week": null,
    "desc": null,
    "web": "https://www.geschichtewiki.wien.gv.at/Kohlmarkt",
-   "wikidata": "Q695132"
+   "wikidata": "Q695132",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Kohlmarkt_Viena.jpg/960px-Kohlmarkt_Viena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Cezar Suceveanu",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kohlmarkt_Viena.jpg"
+   }
   },
   {
    "id": "n11509599873",
@@ -2854,7 +3034,7 @@
    "cats": [
     "park"
    ],
-   "pop": 33,
+   "pop": 66,
    "visit": 45,
    "hours": "PH,Mo-Su 09:00-20:00",
    "week": [
@@ -2903,7 +3083,15 @@
    ],
    "desc": null,
    "web": "https://www.haus-des-meeres.at/",
-   "wikidata": "Q460607"
+   "wikidata": "Q460607",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Haus_des_Meeres_2026%2C_Wien_3.jpg/960px-Haus_des_Meeres_2026%2C_Wien_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 797,
+    "by": "Thomas Ledl",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Haus_des_Meeres_2026,_Wien_3.jpg"
+   }
   },
   {
    "id": "w36986127",
@@ -2917,13 +3105,21 @@
    "cats": [
     "religion"
    ],
-   "pop": 33,
+   "pop": 58,
    "visit": 30,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q251468"
+   "wikidata": "Q251468",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Mariahilfer_Kirche.jpg/960px-Mariahilfer_Kirche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1442,
+    "by": "Thomas Ledl",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Mariahilfer_Kirche.jpg"
+   }
   },
   {
    "id": "w93891798",
@@ -2938,13 +3134,21 @@
     "history",
     "monument"
    ],
-   "pop": 33,
+   "pop": 63,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": "https://www.geschichtewiki.wien.gv.at/Maria-Theresien-Denkmal",
-   "wikidata": "Q21234884"
+   "wikidata": "Q21234884",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Wien_-_Maria-Theresien-Denkmal.JPG/960px-Wien_-_Maria-Theresien-Denkmal.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Maria-Theresien-Denkmal.JPG"
+   }
   },
   {
    "id": "w108985519",
@@ -2958,13 +3162,21 @@
    "cats": [
     "religion"
    ],
-   "pop": 33,
+   "pop": 60,
    "visit": 30,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q666683"
+   "wikidata": "Q666683",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Wien_Dominikanerkirche.jpg/960px-Wien_Dominikanerkirche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1080,
+    "by": "Thomas Ledl",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_Dominikanerkirche.jpg"
+   }
   },
   {
    "id": "w165759321",
@@ -2978,7 +3190,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 33,
+   "pop": 58,
    "visit": 90,
    "hours": "Tu-Su 11:00-18:00; Th 11:00-21:00; PH Mo 11:00-18:00",
    "week": [
@@ -3022,7 +3234,15 @@
    ],
    "desc": null,
    "web": "https://www.belvedere.at/besuch/belvedere-21",
-   "wikidata": "Q214022"
+   "wikidata": "Q214022",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Wien_-_Belvedere_21.JPG/960px-Wien_-_Belvedere_21.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 495,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Belvedere_21.JPG"
+   }
   },
   {
    "id": "w324725228",
@@ -3036,7 +3256,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 33,
+   "pop": 62,
    "visit": 90,
    "hours": "Tu-Su 10:00-18:00, Th 10:00-21:00",
    "week": [
@@ -3080,7 +3300,15 @@
    ],
    "desc": null,
    "web": "https://www.khm.at/besuchen/sammlungen/ephesos-museum/",
-   "wikidata": "Q672373"
+   "wikidata": "Q672373",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Neue_Burg_Vienna_June_2006_271.jpg/960px-Neue_Burg_Vienna_June_2006_271.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Gryffindor",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Neue_Burg_Vienna_June_2006_271.jpg"
+   }
   },
   {
    "id": "r57997",
@@ -3095,35 +3323,21 @@
     "history",
     "palace"
    ],
-   "pop": 33,
+   "pop": 57,
    "visit": 120,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q471908"
-  },
-  {
-   "id": "r153359",
-   "name": {
-    "de": "Palais Ferstel",
-    "tr": "Palais Ferstel",
-    "en": "Palais Ferstel"
-   },
-   "lat": 48.21083,
-   "lon": 16.36536,
-   "cats": [
-    "history",
-    "palace",
-    "monument"
-   ],
-   "pop": 33,
-   "visit": 120,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q877068"
+   "wikidata": "Q471908",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Palais_Trautson.jpg/960px-Palais_Trautson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Thomas Ledl",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Trautson.jpg"
+   }
   },
   {
    "id": "r1541444",
@@ -3138,13 +3352,21 @@
     "history",
     "palace"
    ],
-   "pop": 33,
+   "pop": 61,
    "visit": 120,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q459952"
+   "wikidata": "Q459952",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Palais_Pallavicini_Vienna_Sept_2006_001.jpg/960px-Palais_Pallavicini_Vienna_Sept_2006_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Gryffindor",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Pallavicini_Vienna_Sept_2006_001.jpg"
+   }
   },
   {
    "id": "r1601383",
@@ -3159,33 +3381,92 @@
     "history",
     "palace"
    ],
-   "pop": 33,
+   "pop": 57,
    "visit": 120,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q672906"
+   "wikidata": "Q672906",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Palais-strozzi.jpg/960px-Palais-strozzi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "A.Savin",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais-strozzi.jpg"
+   }
   },
   {
-   "id": "n1262234512",
+   "id": "n526684626",
    "name": {
-    "de": "Stock im Eisen",
-    "tr": "Stock im Eisen",
-    "en": "Stock im Eisen"
+    "de": "Café Schwarzenberg",
+    "tr": "Café Schwarzenberg",
+    "en": "Café Schwarzenberg"
    },
-   "lat": 48.20792,
-   "lon": 16.37167,
+   "lat": 48.20185,
+   "lon": 16.37392,
    "cats": [
-    "monument"
+    "cafe"
    ],
-   "pop": 32,
-   "visit": 25,
-   "hours": null,
-   "week": null,
+   "pop": 59,
+   "visit": 40,
+   "hours": "Mo-Fr 07:30-24:00; Sa,Su 08:30-24:00",
+   "week": [
+    [
+     [
+      450,
+      1440
+     ]
+    ],
+    [
+     [
+      450,
+      1440
+     ]
+    ],
+    [
+     [
+      450,
+      1440
+     ]
+    ],
+    [
+     [
+      450,
+      1440
+     ]
+    ],
+    [
+     [
+      450,
+      1440
+     ]
+    ],
+    [
+     [
+      510,
+      1440
+     ]
+    ],
+    [
+     [
+      510,
+      1440
+     ]
+    ]
+   ],
    "desc": null,
-   "web": null,
-   "wikidata": "Q25629422"
+   "web": "http://www.cafe-schwarzenberg.at",
+   "wikidata": "Q262572",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Cafe_Schwarzenberg_Vienna-bef_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 800,
+    "h": 520,
+    "by": "Unknown authorUnknown author",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Cafe_Schwarzenberg_Vienna-bef_1900.jpg"
+   }
   },
   {
    "id": "w29469492",
@@ -3200,13 +3481,21 @@
     "history",
     "religion"
    ],
-   "pop": 32,
+   "pop": 59,
    "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q666817"
+   "wikidata": "Q666817",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Wien_-_Schottenkirche_%281%29.JPG/960px-Wien_-_Schottenkirche_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 551,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Schottenkirche_(1).JPG"
+   }
   },
   {
    "id": "w96257478",
@@ -3221,54 +3510,21 @@
     "history",
     "palace"
    ],
-   "pop": 32,
+   "pop": 60,
    "visit": 120,
    "hours": null,
    "week": null,
    "desc": null,
    "web": "https://www.auersperg.com/",
-   "wikidata": "Q264612"
-  },
-  {
-   "id": "w110548909",
-   "name": {
-    "de": "Palais Equitable",
-    "tr": "Palais Equitable",
-    "en": "Palais Equitable"
-   },
-   "lat": 48.20777,
-   "lon": 16.3714,
-   "cats": [
-    "history",
-    "palace"
-   ],
-   "pop": 32,
-   "visit": 120,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q873416"
-  },
-  {
-   "id": "w116758233",
-   "name": {
-    "de": "Lutherische Stadtkirche",
-    "tr": "Lutherische Stadtkirche",
-    "en": "Lutheran City Church"
-   },
-   "lat": 48.20662,
-   "lon": 16.36833,
-   "cats": [
-    "religion"
-   ],
-   "pop": 32,
-   "visit": 30,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q666637"
+   "wikidata": "Q264612",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Wien_-_Palais_Auersperg_%284%29.JPG/960px-Wien_-_Palais_Auersperg_%284%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 418,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Palais_Auersperg_(4).JPG"
+   }
   },
   {
    "id": "w129241327",
@@ -3288,28 +3544,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q557226"
-  },
-  {
-   "id": "w566224843",
-   "name": {
-    "de": "Mahnmal gegen Krieg und Faschismus",
-    "tr": "Mahnmal gegen Krieg und Faschismus",
-    "en": "Monument against war and fascism"
-   },
-   "lat": 48.2046,
-   "lon": 16.36899,
-   "cats": [
-    "history",
-    "monument"
-   ],
-   "pop": 32,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": "https://www.geschichtewiki.wien.gv.at/Mahnmal_gegen_Krieg_und_Faschismus",
-   "wikidata": "Q1255665"
+   "wikidata": "Q557226",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Ankeruhr%2C_Hoher_Markt%2C_Vienna.jpg/960px-Ankeruhr%2C_Hoher_Markt%2C_Vienna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 800,
+    "by": "Thomas Ledl",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ankeruhr,_Hoher_Markt,_Vienna.jpg"
+   }
   },
   {
    "id": "r1534837",
@@ -3330,7 +3573,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q694043"
+   "wikidata": "Q694043",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Palais_Esterh%C3%A1zy_Wallnerstra%C3%9Fe_4.JPG/960px-Palais_Esterh%C3%A1zy_Wallnerstra%C3%9Fe_4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Erich Schmid",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Esterh%C3%A1zy_Wallnerstra%C3%9Fe_4.JPG"
+   }
   },
   {
    "id": "n2194457945",
@@ -3350,65 +3601,8 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q688625"
-  },
-  {
-   "id": "n5146842774",
-   "name": {
-    "de": "Papyrusmuseum",
-    "tr": "Papyrusmuseum",
-    "en": "Papyrus Collection"
-   },
-   "lat": 48.20531,
-   "lon": 16.36504,
-   "cats": [
-    "museum"
-   ],
-   "pop": 30,
-   "visit": 90,
-   "hours": "Tu-Su 10:00-18:00; 2026 Nov 01-2027 Jan 04 Th 10:00-21:00",
-   "week": [
-    [],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1260
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://www.onb.ac.at/museen/papyrusmuseum/",
-   "wikidata": "Q2051125"
+   "wikidata": "Q688625",
+   "img": null
   },
   {
    "id": "w8063831",
@@ -3420,78 +3614,24 @@
    "lat": 48.20439,
    "lon": 16.36579,
    "cats": [
-    "park"
+    "park",
+    "nature"
    ],
    "pop": 30,
-   "visit": 45,
+   "visit": 60,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q1014945"
-  },
-  {
-   "id": "w9245795",
-   "name": {
-    "de": "Theseustempel",
-    "tr": "Theseustempel",
-    "en": "Theseus Temple"
-   },
-   "lat": 48.20841,
-   "lon": 16.36169,
-   "cats": [
-    "museum"
-   ],
-   "pop": 30,
-   "visit": 90,
-   "hours": "PH,Mo-Su 11:00-18:00",
-   "week": [
-    [
-     [
-      660,
-      1080
-     ]
-    ],
-    [
-     [
-      660,
-      1080
-     ]
-    ],
-    [
-     [
-      660,
-      1080
-     ]
-    ],
-    [
-     [
-      660,
-      1080
-     ]
-    ],
-    [
-     [
-      660,
-      1080
-     ]
-    ],
-    [
-     [
-      660,
-      1080
-     ]
-    ],
-    [
-     [
-      660,
-      1080
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://www.geschichtewiki.wien.gv.at/Theseustempel",
-   "wikidata": "Q1491188"
+   "wikidata": "Q1014945",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Wien_Burggarten_HDR.jpg/960px-Wien_Burggarten_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 537,
+    "by": "Antonio Morales García from Granada, España",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_Burggarten_HDR.jpg"
+   }
   },
   {
    "id": "w26640483",
@@ -3503,15 +3643,24 @@
    "lat": 48.23918,
    "lon": 16.41244,
    "cats": [
-    "park"
+    "park",
+    "nature"
    ],
    "pop": 30,
-   "visit": 45,
+   "visit": 60,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q726700"
+   "wikidata": "Q726700",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Donaupark_Panorama_20120728.jpg/960px-Donaupark_Panorama_20120728.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 352,
+    "by": "BambooBeast",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Donaupark_Panorama_20120728.jpg"
+   }
   },
   {
    "id": "w108721342",
@@ -3532,7 +3681,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q2046973"
+   "wikidata": "Q2046973",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Parkring_8_Ansicht_2.jpg/960px-Parkring_8_Ansicht_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 446,
+    "by": "Thomas Ledl",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Parkring_8_Ansicht_2.jpg"
+   }
   },
   {
    "id": "w252718387",
@@ -3552,7 +3709,15 @@
    "week": null,
    "desc": null,
    "web": "http://www.russischekirche.at/",
-   "wikidata": "Q663602"
+   "wikidata": "Q663602",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Wien_-_russisch-orthodoxe_Kathedrale.JPG/960px-Wien_-_russisch-orthodoxe_Kathedrale.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1200,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_russisch-orthodoxe_Kathedrale.JPG"
+   }
   },
   {
    "id": "w1011047734",
@@ -3572,50 +3737,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q697568"
-  },
-  {
-   "id": "r1360517",
-   "name": {
-    "de": "Stallburg",
-    "tr": "Stallburg",
-    "en": "Stallburg"
-   },
-   "lat": 48.2072,
-   "lon": 16.36764,
-   "cats": [
-    "history",
-    "palace",
-    "monument"
-   ],
-   "pop": 30,
-   "visit": 120,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q774259"
-  },
-  {
-   "id": "r3934518",
-   "name": {
-    "de": "Palais Modena",
-    "tr": "Palais Modena",
-    "en": "Palais Modena"
-   },
-   "lat": 48.20894,
-   "lon": 16.36562,
-   "cats": [
-    "history",
-    "palace"
-   ],
-   "pop": 30,
-   "visit": 120,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q663022"
+   "wikidata": "Q697568",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Arsenal_Wien.jpg/960px-Arsenal_Wien.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "User Deneb on de.wikipedia",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Arsenal_Wien.jpg"
+   }
   },
   {
    "id": "r7735480",
@@ -3628,15 +3758,24 @@
    "lon": 16.35939,
    "cats": [
     "monument",
-    "park"
+    "park",
+    "nature"
    ],
    "pop": 30,
-   "visit": 45,
+   "visit": 60,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q19971400"
+   "wikidata": "Q19971400",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Rathausturm_through_Rathauspark.jpg/960px-Rathausturm_through_Rathauspark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1234,
+    "by": "Herzi Pinki",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Rathausturm_through_Rathauspark.jpg"
+   }
   },
   {
    "id": "n269209046",
@@ -3656,7 +3795,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q701619"
+   "wikidata": "Q701619",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Deutschordenskirche_Singerstra%C3%9Fe_3.jpg/960px-Deutschordenskirche_Singerstra%C3%9Fe_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1083,
+    "by": "Thomas Ledl",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Deutschordenskirche_Singerstra%C3%9Fe_3.jpg"
+   }
   },
   {
    "id": "n412510725",
@@ -3676,7 +3823,15 @@
    "week": null,
    "desc": null,
    "web": "https://www.schoenberg.at/",
-   "wikidata": "Q696262"
+   "wikidata": "Q696262",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Palais_Fanto_1.JPG/960px-Palais_Fanto_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 688,
+    "by": "Thomas Ledl",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Fanto_1.JPG"
+   }
   },
   {
    "id": "n600721260",
@@ -3729,7 +3884,15 @@
    ],
    "desc": null,
    "web": "https://www.gwm.museum/",
-   "wikidata": "Q306628"
+   "wikidata": "Q306628",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Wirtschaftsmuseum_130125_in_A-1050_Wien.jpg/960px-Wirtschaftsmuseum_130125_in_A-1050_Wien.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 417,
+    "by": "Robert Heilinger",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wirtschaftsmuseum_130125_in_A-1050_Wien.jpg"
+   }
   },
   {
    "id": "n666750600",
@@ -3757,7 +3920,15 @@
    ],
    "desc": null,
    "web": "https://www.volkskundemuseum.at/",
-   "wikidata": "Q306678"
+   "wikidata": "Q306678",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/PalaisSchoenborn070909.jpg/960px-PalaisSchoenborn070909.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Extrawurst",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:PalaisSchoenborn070909.jpg"
+   }
   },
   {
    "id": "n1970749517",
@@ -3839,7 +4010,15 @@
    ],
    "desc": null,
    "web": "https://www.wienmuseum.at/schubert_geburtshaus",
-   "wikidata": "Q28653671"
+   "wikidata": "Q28653671",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Alsergrund_%28Wien%29_-_Schuberthaus_%282%29.JPG/960px-Alsergrund_%28Wien%29_-_Schuberthaus_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alsergrund_(Wien)_-_Schuberthaus_(2).JPG"
+   }
   },
   {
    "id": "n2828459965",
@@ -3859,7 +4038,87 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q687026"
+   "wikidata": "Q687026",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/20200112_Himmelpfortgrund.jpg/960px-20200112_Himmelpfortgrund.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Funke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20200112_Himmelpfortgrund.jpg"
+   }
+  },
+  {
+   "id": "n13671865604",
+   "name": {
+    "de": "Café Museum",
+    "tr": "Café Museum",
+    "en": "Café Museum"
+   },
+   "lat": 48.20144,
+   "lon": 16.36767,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 29,
+   "visit": 75,
+   "hours": "Mo-Su 08:00-21:00",
+   "week": [
+    [
+     [
+      480,
+      1260
+     ]
+    ],
+    [
+     [
+      480,
+      1260
+     ]
+    ],
+    [
+     [
+      480,
+      1260
+     ]
+    ],
+    [
+     [
+      480,
+      1260
+     ]
+    ],
+    [
+     [
+      480,
+      1260
+     ]
+    ],
+    [
+     [
+      480,
+      1260
+     ]
+    ],
+    [
+     [
+      480,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.cafemuseum.at/",
+   "wikidata": "Q268795",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Cafe_Museum_Strasse.jpg/960px-Cafe_Museum_Strasse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 506,
+    "by": "Vindobohann",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cafe_Museum_Strasse.jpg"
+   }
   },
   {
    "id": "w26261752",
@@ -3880,7 +4139,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q390534"
+   "wikidata": "Q390534",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Wien_Fillgraderstiege_Frontal.jpg/960px-Wien_Fillgraderstiege_Frontal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 608,
+    "by": "Invisigoth67",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_Fillgraderstiege_Frontal.jpg"
+   }
   },
   {
    "id": "w107885641",
@@ -3900,7 +4167,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q875419"
+   "wikidata": "Q875419",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Wien_Kirche_am_Hof_1.jpg/960px-Wien_Kirche_am_Hof_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 665,
+    "by": "Thomas Ledl",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_Kirche_am_Hof_1.jpg"
+   }
   },
   {
    "id": "w116761153",
@@ -3920,27 +4195,15 @@
    "week": null,
    "desc": null,
    "web": "http://www.rossau.at",
-   "wikidata": "Q2274285"
-  },
-  {
-   "id": "w149297019",
-   "name": {
-    "de": "Annakirche",
-    "tr": "Klosterkirche hl. Anna",
-    "en": "St. Anne's Church, Vienna"
-   },
-   "lat": 48.20446,
-   "lon": 16.37201,
-   "cats": [
-    "religion"
-   ],
-   "pop": 29,
-   "visit": 30,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q564242"
+   "wikidata": "Q2274285",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Wien_09_Servitenkirche_02.jpg/960px-Wien_09_Servitenkirche_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1330,
+    "by": "Gugerell",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_09_Servitenkirche_02.jpg"
+   }
   },
   {
    "id": "w185952652",
@@ -3960,28 +4223,15 @@
    "week": null,
    "desc": null,
    "web": "https://st-barbara-austria.org/",
-   "wikidata": "Q701345"
-  },
-  {
-   "id": "w293340844",
-   "name": {
-    "de": "Palais Erzherzog Albrecht",
-    "tr": "Palais Erzherzog Albrecht",
-    "en": "Palais Erzherzog Albrecht"
-   },
-   "lat": 48.20489,
-   "lon": 16.36788,
-   "cats": [
-    "history",
-    "palace"
-   ],
-   "pop": 29,
-   "visit": 120,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q126393"
+   "wikidata": "Q701345",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Wien_-_Barbarakirche.JPG/960px-Wien_-_Barbarakirche.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1258,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Barbarakirche.JPG"
+   }
   },
   {
    "id": "w389461258",
@@ -4001,27 +4251,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q1958819"
-  },
-  {
-   "id": "w508994840",
-   "name": {
-    "de": "Reformierte Stadtkirche",
-    "tr": "Reformierte Stadtkirche",
-    "en": "Reformed City Church"
-   },
-   "lat": 48.20693,
-   "lon": 16.36872,
-   "cats": [
-    "religion"
-   ],
-   "pop": 29,
-   "visit": 30,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q875758"
+   "wikidata": "Q1958819",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Spittelau_%28Wien%29_-_M%C3%BCllverbrennungsanlage_%282%29.JPG/960px-Spittelau_%28Wien%29_-_M%C3%BCllverbrennungsanlage_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 896,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Spittelau_(Wien)_-_M%C3%BCllverbrennungsanlage_(2).JPG"
+   }
   },
   {
    "id": "r2378283",
@@ -4042,7 +4280,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q2046964"
+   "wikidata": "Q2046964",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Wien_Palais_Erzherzog_Ludwig_Viktor.jpg/960px-Wien_Palais_Erzherzog_Ludwig_Viktor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 637,
+    "by": "Invisigoth67",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_Palais_Erzherzog_Ludwig_Viktor.jpg"
+   }
   },
   {
    "id": "r6528731",
@@ -4063,27 +4309,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q666071"
-  },
-  {
-   "id": "r16128204",
-   "name": {
-    "de": "Weißgerber",
-    "tr": "Weißgerber",
-    "en": "currier"
-   },
-   "lat": 48.20951,
-   "lon": 16.39063,
-   "cats": [
-    "quarter"
-   ],
-   "pop": 29,
-   "visit": 75,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q1326835"
+   "wikidata": "Q666071",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Palais_Sch%C3%B6nborn-Batthy%C3%A1ny_Vienna_Sept_2006_001.jpg/960px-Palais_Sch%C3%B6nborn-Batthy%C3%A1ny_Vienna_Sept_2006_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Gryffindor",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Sch%C3%B6nborn-Batthy%C3%A1ny_Vienna_Sept_2006_001.jpg"
+   }
   },
   {
    "id": "n1275277437",
@@ -4103,7 +4337,8 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q244911"
+   "wikidata": "Q244911",
+   "img": null
   },
   {
    "id": "n1868804009",
@@ -4156,27 +4391,15 @@
    ],
    "desc": null,
    "web": "https://www.muvs.org/",
-   "wikidata": "Q1954684"
-  },
-  {
-   "id": "n1885521413",
-   "name": {
-    "de": "Erdberg",
-    "tr": "Erdberg",
-    "en": "Erdberg"
-   },
-   "lat": 48.19788,
-   "lon": 16.40068,
-   "cats": [
-    "quarter"
-   ],
-   "pop": 27,
-   "visit": 75,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q383665"
+   "wikidata": "Q1954684",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Room_V_1.jpg/960px-Room_V_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "MUVS.org",
+    "lic": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:Room_V_1.jpg"
+   }
   },
   {
    "id": "n3332991286",
@@ -4258,7 +4481,15 @@
    ],
    "desc": null,
    "web": "https://www.wienmuseum.at/de/standorte/beethoven-pasqualatihaus",
-   "wikidata": "Q1434092"
+   "wikidata": "Q1434092",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Beethoven_Pasqualatihaus_Wien1.jpg/960px-Beethoven_Pasqualatihaus_Wien1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Welleschik",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Beethoven_Pasqualatihaus_Wien1.jpg"
+   }
   },
   {
    "id": "n3922338276",
@@ -4278,7 +4509,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q456192"
+   "wikidata": "Q456192",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Bruno-Kreisky-02.jpg/960px-Bruno-Kreisky-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 591,
+    "by": "Priwo",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Bruno-Kreisky-02.jpg"
+   }
   },
   {
    "id": "n10068227431",
@@ -4299,7 +4538,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q337357"
+   "wikidata": "Q337357",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Strudlhofstiege_2010.jpg/960px-Strudlhofstiege_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Lindlein",
+    "lic": "CC BY 3.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Strudlhofstiege_2010.jpg"
+   }
   },
   {
    "id": "n14371302763",
@@ -4352,7 +4599,15 @@
    ],
    "desc": null,
    "web": "https://www.moebelmuseumwien.at/",
-   "wikidata": "Q1623194"
+   "wikidata": "Q1623194",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Hofmobiliendepot_3_stitched.jpg/960px-Hofmobiliendepot_3_stitched.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 862,
+    "by": "Gryffindor",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hofmobiliendepot_3_stitched.jpg"
+   }
   },
   {
    "id": "w28547971",
@@ -4372,7 +4627,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q990425"
+   "wikidata": "Q990425",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Wien_-_Kirche_Maria_vom_Siege_%28a%29.JPG/960px-Wien_-_Kirche_Maria_vom_Siege_%28a%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1049,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Kirche_Maria_vom_Siege_(a).JPG"
+   }
   },
   {
    "id": "w50930766",
@@ -4393,7 +4656,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q2046933"
+   "wikidata": "Q2046933",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Wien_09_Palais_Clam-Gallas_a.jpg/960px-Wien_09_Palais_Clam-Gallas_a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 450,
+    "by": "Gugerell",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_09_Palais_Clam-Gallas_a.jpg"
+   }
   },
   {
    "id": "w141524434",
@@ -4413,7 +4684,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q973191"
+   "wikidata": "Q973191",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Rochuskirche_Wien_DSC_0632w.jpg/960px-Rochuskirche_Wien_DSC_0632w.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 994,
+    "by": "P e z i",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rochuskirche_Wien_DSC_0632w.jpg"
+   }
   },
   {
    "id": "w170511030",
@@ -4434,7 +4713,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q950675"
+   "wikidata": "Q950675",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Palais_Ephrussi_Vienna_June_2006_119.jpg/960px-Palais_Ephrussi_Vienna_June_2006_119.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 649,
+    "by": "Gryffindor",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Ephrussi_Vienna_June_2006_119.jpg"
+   }
   },
   {
    "id": "r1540898",
@@ -4455,7 +4742,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q999439"
+   "wikidata": "Q999439",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Palais_Lobkowitz_Vienna_Oct._2006_006.jpg/960px-Palais_Lobkowitz_Vienna_Oct._2006_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Gryffindor",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Lobkowitz_Vienna_Oct._2006_006.jpg"
+   }
   },
   {
    "id": "r2162378",
@@ -4476,69 +4771,86 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q2047151"
+   "wikidata": "Q2047151",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Palais_rasumofsky2_2002.jpg/960px-Palais_rasumofsky2_2002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Michael Dufek",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_rasumofsky2_2002.jpg"
+   }
   },
   {
-   "id": "r2302029",
+   "id": "n317815743",
    "name": {
-    "de": "Palais Pálffy",
-    "tr": "Palais Pálffy",
-    "en": "Palais Pálffy"
+    "de": "Café Sperl",
+    "tr": "Café Sperl",
+    "en": "Café Sperl"
    },
-   "lat": 48.20629,
-   "lon": 16.36804,
+   "lat": 48.19984,
+   "lon": 16.36117,
    "cats": [
-    "history",
-    "palace"
-   ],
-   "pop": 27,
-   "visit": 120,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": "https://www.palais-palffy.com/",
-   "wikidata": "Q873895"
-  },
-  {
-   "id": "r11951566",
-   "name": {
-    "de": "Palais Lieben-Auspitz",
-    "tr": "Palais Lieben-Auspitz",
-    "en": "Palais Lieben-Auspitz"
-   },
-   "lat": 48.21162,
-   "lon": 16.36162,
-   "cats": [
-    "history",
-    "palace"
-   ],
-   "pop": 27,
-   "visit": 120,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q2047079"
-  },
-  {
-   "id": "n240060973",
-   "name": {
-    "de": "Landstraße",
-    "tr": "Landstraße",
-    "en": "Landstraße"
-   },
-   "lat": 48.20255,
-   "lon": 16.39012,
-   "cats": [
-    "quarter"
+    "cafe"
    ],
    "pop": 25,
-   "visit": 75,
-   "hours": null,
-   "week": null,
+   "visit": 40,
+   "hours": "Mo-Sa 07:00-22:00; Su 10:00-20:00",
+   "week": [
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
    "desc": null,
-   "web": null,
-   "wikidata": "Q877361"
+   "web": "https://www.cafesperl.at",
+   "wikidata": "Q877553",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Caf%C3%A9_Sperl_Wien.jpg/960px-Caf%C3%A9_Sperl_Wien.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Till F. Teenck",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_Sperl_Wien.jpg"
+   }
   },
   {
    "id": "n323060663",
@@ -4591,65 +4903,15 @@
    ],
    "desc": null,
    "web": "http://www.kriminalmuseum.at",
-   "wikidata": "Q2568990"
-  },
-  {
-   "id": "n567066337",
-   "name": {
-    "de": "Theatermuseum",
-    "tr": "Theatermuseum",
-    "en": "Austrian Theatre Museum"
-   },
-   "lat": 48.20562,
-   "lon": 16.36852,
-   "cats": [
-    "museum"
-   ],
-   "pop": 25,
-   "visit": 90,
-   "hours": "Mo, We-Su 10:00-18:00",
-   "week": [
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://www.theatermuseum.at/",
-   "wikidata": "Q306724"
+   "wikidata": "Q2568990",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/AT-_4514_Kriminalmuseum_Gro%C3%9Fe_Sperlgasse_24-05.JPG/960px-AT-_4514_Kriminalmuseum_Gro%C3%9Fe_Sperlgasse_24-05.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1117,
+    "by": "Hubertl (talk)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:AT-_4514_Kriminalmuseum_Gro%C3%9Fe_Sperlgasse_24-05.JPG"
+   }
   },
   {
    "id": "n706357196",
@@ -4669,109 +4931,8 @@
    "week": null,
    "desc": null,
    "web": "https://www.spittelberg.at/",
-   "wikidata": "Q1587233"
-  },
-  {
-   "id": "n1462407103",
-   "name": {
-    "de": "Fälschermuseum Wien",
-    "tr": "Fälschermuseum",
-    "en": "Museum of Art Fakes"
-   },
-   "lat": 48.20774,
-   "lon": 16.39327,
-   "cats": [
-    "museum",
-    "art"
-   ],
-   "pop": 25,
-   "visit": 90,
-   "hours": "Tu-Th 10:00-16:00; Fr-Su 10:00-17:00",
-   "week": [
-    [],
-    [
-     [
-      600,
-      960
-     ]
-    ],
-    [
-     [
-      600,
-      960
-     ]
-    ],
-    [
-     [
-      600,
-      960
-     ]
-    ],
-    [
-     [
-      600,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      1020
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://www.faelschermuseum.com/",
-   "wikidata": "Q1459712"
-  },
-  {
-   "id": "n1961802117",
-   "name": {
-    "de": "Wien Museum. Uhrenmuseum",
-    "tr": "Uhrenmuseum",
-    "en": "Clock Museum"
-   },
-   "lat": 48.21086,
-   "lon": 16.36933,
-   "cats": [
-    "museum"
-   ],
-   "pop": 25,
-   "visit": 90,
-   "hours": "Fr-Su 10:00-17:00; Jan 01, May 01, Dec 24 off",
-   "week": [
-    [],
-    [],
-    [],
-    [],
-    [
-     [
-      600,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      1020
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://www.wienmuseum.at/uhrenmuseum_de",
-   "wikidata": "Q2474178"
+   "wikidata": "Q1587233",
+   "img": null
   },
   {
    "id": "n2304772283",
@@ -4791,7 +4952,8 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q877354"
+   "wikidata": "Q877354",
+   "img": null
   },
   {
    "id": "n2312934835",
@@ -4834,7 +4996,15 @@
    ],
    "desc": null,
    "web": "http://www.remise.wien",
-   "wikidata": "Q1747111"
+   "wikidata": "Q1747111",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Trama_muzeo_de_Vieno.jpg/960px-Trama_muzeo_de_Vieno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Tokfo",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Trama_muzeo_de_Vieno.jpg"
+   }
   },
   {
    "id": "n2828459964",
@@ -4854,7 +5024,15 @@
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q2651458"
+   "wikidata": "Q2651458",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Alservorstadt%2C_Vienna%2C_Austria_-_panoramio_%2811%29.jpg/960px-Alservorstadt%2C_Vienna%2C_Austria_-_panoramio_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 520,
+    "by": "Michel Mougey",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alservorstadt,_Vienna,_Austria_-_panoramio_(11).jpg"
+   }
   },
   {
    "id": "n5717928543",
@@ -4917,31 +5095,1292 @@
    ],
    "desc": null,
    "web": "https://www.madametussauds.com/wien/",
-   "wikidata": "Q28549691"
+   "wikidata": "Q28549691",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Madame_Tussauds_Vienna_%289280581009%29.jpg/960px-Madame_Tussauds_Vienna_%289280581009%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 494,
+    "by": "Taken by Soma Adhicary. দেবর্ষি রায় from Brno, Czech Republic",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Madame_Tussauds_Vienna_(9280581009).jpg"
+   }
   },
   {
-   "id": "n9983513676",
+   "id": "w25371146",
    "name": {
-    "de": "Albertina Modern",
-    "tr": "Albertina Modern",
-    "en": "Albertina Modern"
+    "de": "Schillerplatz",
+    "tr": "Schillerpark",
+    "en": "Schillerplatz"
    },
-   "lat": 48.20065,
+   "lat": 48.2021,
+   "lon": 16.36549,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 25,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2235771",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Wien_01_Schillerplatz_a.jpg/960px-Wien_01_Schillerplatz_a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 467,
+    "by": "Gugerell",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_01_Schillerplatz_a.jpg"
+   }
+  },
+  {
+   "id": "w34293896",
+   "name": {
+    "de": "Palais Sternberg",
+    "tr": "Palais Sternberg",
+    "en": "Palais Sternberg"
+   },
+   "lat": 48.19992,
+   "lon": 16.38794,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 25,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15830511",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Wien_03_Ungargasse_43_Palais_Sternberg_b.jpg/960px-Wien_03_Ungargasse_43_Palais_Sternberg_b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 450,
+    "by": "Gugerell",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_03_Ungargasse_43_Palais_Sternberg_b.jpg"
+   }
+  },
+  {
+   "id": "w47738069",
+   "name": {
+    "de": "Esperantopark und Girardipark",
+    "tr": "Esperantopark",
+    "en": "Esperantopark"
+   },
+   "lat": 48.20059,
+   "lon": 16.36727,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 25,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q877610",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Esperantopark_03.JPG/960px-Esperantopark_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Buchhändler",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Esperantopark_03.JPG"
+   }
+  },
+  {
+   "id": "w49249317",
+   "name": {
+    "de": "Palais Erzherzog Carl Ludwig",
+    "tr": "Palais Erzherzog Carl Ludwig",
+    "en": "Palais Erzherzog Carl Ludwig"
+   },
+   "lat": 48.19561,
+   "lon": 16.36984,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 25,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2046962",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Palais_Erzh_Karl_Ludwig_Favoritenstr_7.JPG/960px-Palais_Erzh_Karl_Ludwig_Favoritenstr_7.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Erich Schmid",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Erzh_Karl_Ludwig_Favoritenstr_7.JPG"
+   }
+  },
+  {
+   "id": "w91728120",
+   "name": {
+    "de": "Palais Epstein",
+    "tr": "Palais Epstein",
+    "en": "Palais Epstein"
+   },
+   "lat": 48.20652,
+   "lon": 16.35952,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 25,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2046959",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Palais_Epstein_Ansicht_3.jpg/960px-Palais_Epstein_Ansicht_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Thomas Ledl",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Epstein_Ansicht_3.jpg"
+   }
+  },
+  {
+   "id": "w122863594",
+   "name": {
+    "de": "Canisiuskirche",
+    "tr": "Canisiuskirche",
+    "en": "St. Canisius's Church, Vienna"
+   },
+   "lat": 48.22853,
+   "lon": 16.35218,
+   "cats": [
+    "religion"
+   ],
+   "pop": 25,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.pfarre-canisius.at/",
+   "wikidata": "Q1033327",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Wien_-_Canisiuskirche.JPG/960px-Wien_-_Canisiuskirche.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 698,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Canisiuskirche.JPG"
+   }
+  },
+  {
+   "id": "w141679061",
+   "name": {
+    "de": "Palais Chotek",
+    "tr": "Palais Chotek",
+    "en": "Palais Chotek"
+   },
+   "lat": 48.21897,
+   "lon": 16.35818,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 25,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1300447",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Palais_Chotek-W%C3%A4hringerstr_28.JPG/960px-Palais_Chotek-W%C3%A4hringerstr_28.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Erich Schmid",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Chotek-W%C3%A4hringerstr_28.JPG"
+   }
+  },
+  {
+   "id": "w142758294",
+   "name": {
+    "de": "Gardekirche",
+    "tr": "Gardekirche",
+    "en": "Gardekirche, Vienna"
+   },
+   "lat": 48.19785,
+   "lon": 16.37907,
+   "cats": [
+    "religion"
+   ],
+   "pop": 25,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1494050",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Gardekirche.jpg/960px-Gardekirche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gardekirche.jpg"
+   }
+  },
+  {
+   "id": "w183922794",
+   "name": {
+    "de": "Palais Wertheim",
+    "tr": "Palais Wertheim",
+    "en": "Palais Wertheim"
+   },
+   "lat": 48.20107,
+   "lon": 16.37389,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 25,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2047211",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Schwarzenbergplatz_17_Ansicht_2.jpg/960px-Schwarzenbergplatz_17_Ansicht_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Thomas Ledl",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Schwarzenbergplatz_17_Ansicht_2.jpg"
+   }
+  },
+  {
+   "id": "w185904535",
+   "name": {
+    "de": "Palais Schey von Koromla",
+    "tr": "Palais Schey von Koromla",
+    "en": "Palais Schey von Koromla"
+   },
+   "lat": 48.20347,
+   "lon": 16.36664,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 25,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2047166",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Palais_Schey_v_Koromla-Goetheg_3.JPG/960px-Palais_Schey_v_Koromla-Goetheg_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Erich Schmid",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Schey_v_Koromla-Goetheg_3.JPG"
+   }
+  },
+  {
+   "id": "w199116911",
+   "name": {
+    "de": "Schweizerhaus",
+    "tr": "Schweizerhaus",
+    "en": "Schweizerhaus"
+   },
+   "lat": 48.21392,
+   "lon": 16.40162,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 25,
+   "visit": 75,
+   "hours": "Mar 15-Oct 31 Mo-Su,PH 11:00-23:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.schweizerhaus.at/",
+   "wikidata": "Q876104",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Wien_02_Schweizerhaus_a.jpg/960px-Wien_02_Schweizerhaus_a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 450,
+    "by": "Gugerell",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_02_Schweizerhaus_a.jpg"
+   }
+  },
+  {
+   "id": "w386940618",
+   "name": {
+    "de": "Hohe Brücke (Wien)",
+    "tr": "Hohe Brücke",
+    "en": "Hohe Brücke, Vienna"
+   },
+   "lat": 48.21275,
+   "lon": 16.36859,
+   "cats": [
+    "monument"
+   ],
+   "pop": 25,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1623446",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Tiefer_Graben_Vienna_Sept._2006_004.jpg/960px-Tiefer_Graben_Vienna_Sept._2006_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1406,
+    "by": "Gryffindor",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Tiefer_Graben_Vienna_Sept._2006_004.jpg"
+   }
+  },
+  {
+   "id": "r1541660",
+   "name": {
+    "de": "Erzbischöfliches Palais",
+    "tr": "Erzbischöfliches Palais",
+    "en": "Episcopal Palace, Vienna"
+   },
+   "lat": 48.20918,
+   "lon": 16.37352,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 25,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1363888",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Wien_Erzbisch%C3%B6fliches_Palais.jpg/960px-Wien_Erzbisch%C3%B6fliches_Palais.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 573,
+    "by": "Invisigoth67",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_Erzbisch%C3%B6fliches_Palais.jpg"
+   }
+  },
+  {
+   "id": "r2499529",
+   "name": {
+    "de": "Palais Dumba",
+    "tr": "Palais Dumba",
+    "en": "Palais Dumba"
+   },
+   "lat": 48.20684,
+   "lon": 16.37945,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 25,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2046954",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Palais_Dumba-Parkring_4.JPG/960px-Palais_Dumba-Parkring_4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Erich Schmid",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Dumba-Parkring_4.JPG"
+   }
+  },
+  {
+   "id": "n409188526",
+   "name": {
+    "de": "Bezirksmuseum Mariahilf",
+    "tr": "Bezirksmuseum Mariahilf",
+    "en": "Bezirksmuseum Mariahilf"
+   },
+   "lat": 48.19377,
+   "lon": 16.35273,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Th 10:00-12:00; Su 11:00-13:00",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      720
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      660,
+      780
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.bezirksmuseum.at/de/bezirksmuseum_6",
+   "wikidata": "Q854300",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Ratzenstadl1.JPG/960px-Ratzenstadl1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Robert Schediwy",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ratzenstadl1.JPG"
+   }
+  },
+  {
+   "id": "n419240555",
+   "name": {
+    "de": "Kaffee Alt Wien",
+    "tr": "Kaffee Alt Wien",
+    "en": "Kaffee Alt Wien"
+   },
+   "lat": 48.20917,
+   "lon": 16.37612,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 22,
+   "visit": 40,
+   "hours": "Mo-Su, PH 09:00-02:00, Dec 24 off",
+   "week": [
+    [
+     [
+      0,
+      120
+     ],
+     [
+      540,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      540,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      540,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      540,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      540,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      540,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      540,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.kaffeealtwien.at/",
+   "wikidata": "Q877123",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Kaffee_Alt_Wien_Frontalansicht.jpg/960px-Kaffee_Alt_Wien_Frontalansicht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 559,
+    "by": "Invisigoth67",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kaffee_Alt_Wien_Frontalansicht.jpg"
+   }
+  },
+  {
+   "id": "n566991892",
+   "name": {
+    "de": "Wiener Planungswerkstatt",
+    "tr": "Wiener Planungswerkstatt",
+    "en": "Wiener Planungswerkstatt"
+   },
+   "lat": 48.21193,
+   "lon": 16.35644,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Mo-We, Fr 09:00-16:00; Th 09:00-19:00",
+   "week": [
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.wien.gv.at/stadtentwicklung/dienststellen/ma18/wiener-planungswerkstatt.html",
+   "wikidata": "Q2569057",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Palais_Obentraut-Friedrich_Schmidt_Platz_8-9.JPG/960px-Palais_Obentraut-Friedrich_Schmidt_Platz_8-9.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Erich Schmid",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Obentraut-Friedrich_Schmidt_Platz_8-9.JPG"
+   }
+  },
+  {
+   "id": "n637822653",
+   "name": {
+    "de": "Café Savoy",
+    "tr": "Café Savoy",
+    "en": "Café Savoy"
+   },
+   "lat": 48.19762,
+   "lon": 16.36011,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 22,
+   "visit": 40,
+   "hours": "Mo-Th 10:00-01:00, Fr 10:00-02:00, Sa 09:00-02:00, Su 10:00-01:00",
+   "week": [
+    [
+     [
+      0,
+      60
+     ],
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      540,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      600,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://cafe-savoy.at/",
+   "wikidata": "Q63095123",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Linke_Wienzeile_36_Cafe_Savoy.JPG/960px-Linke_Wienzeile_36_Cafe_Savoy.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 531,
+    "by": "böhringer friedrich",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Linke_Wienzeile_36_Cafe_Savoy.JPG"
+   }
+  },
+  {
+   "id": "n693497919",
+   "name": {
+    "de": "Bezirksmuseum Rudolfsheim-Fünfhaus",
+    "tr": "Bezirksmuseum Rudolfsheim-Fünfhaus",
+    "en": "Bezirksmuseum Rudolfsheim-Fünfhaus"
+   },
+   "lat": 48.19405,
+   "lon": 16.33392,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Mo 17:00-19:00; Fr 15:30-17:30; PH off; Jul-Aug off; SH off",
+   "week": [
+    [
+     [
+      1020,
+      1140
+     ]
+    ],
+    [],
+    [],
+    [],
+    [
+     [
+      930,
+      1050
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.museum15.at/",
+   "wikidata": "Q854310",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Bezirksamt_XV.JPG/960px-Bezirksamt_XV.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Photographer: Wolfgang GlockArchitects: Gustav Matthies (1844–1901), Alois Schum",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bezirksamt_XV.JPG"
+   }
+  },
+  {
+   "id": "n1952352277",
+   "name": {
+    "de": "Café Prückel",
+    "tr": "Café Prückel",
+    "en": "Café Prückel"
+   },
+   "lat": 48.20761,
+   "lon": 16.38042,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 22,
+   "visit": 40,
+   "hours": "Mo-Su 08:30-22:00",
+   "week": [
+    [
+     [
+      510,
+      1320
+     ]
+    ],
+    [
+     [
+      510,
+      1320
+     ]
+    ],
+    [
+     [
+      510,
+      1320
+     ]
+    ],
+    [
+     [
+      510,
+      1320
+     ]
+    ],
+    [
+     [
+      510,
+      1320
+     ]
+    ],
+    [
+     [
+      510,
+      1320
+     ]
+    ],
+    [
+     [
+      510,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.prueckel.at",
+   "wikidata": "Q269481",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/01/Cafe-prueckel-eingang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 800,
+    "h": 601,
+    "by": "Andreas Poeschek, viennaphoto.at",
+    "lic": "CC BY-SA 2.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Cafe-prueckel-eingang.jpg"
+   }
+  },
+  {
+   "id": "n2017869111",
+   "name": {
+    "de": "Konstantinhügel",
+    "tr": "Konstantinhügel",
+    "en": "Konstantinhügel"
+   },
+   "lat": 48.21051,
+   "lon": 16.40309,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1782818",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/20190331_Prater_Konstantinh%C3%BCgel_01.jpg/960px-20190331_Prater_Konstantinh%C3%BCgel_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 592,
+    "by": "Funke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20190331_Prater_Konstantinh%C3%BCgel_01.jpg"
+   }
+  },
+  {
+   "id": "n2179868435",
+   "name": {
+    "de": "Gumpendorf",
+    "tr": "Gumpendorf",
+    "en": "Gumpendorf"
+   },
+   "lat": 48.1912,
+   "lon": 16.34754,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q877873",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Mariahilf_%C3%84gidikirche.jpg/960px-Mariahilf_%C3%84gidikirche.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1160,
+    "by": "Thomas Ledl",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Mariahilf_%C3%84gidikirche.jpg"
+   }
+  },
+  {
+   "id": "n2323047594",
+   "name": {
+    "de": "Dritte Mann Museum",
+    "tr": "Dritte Mann Museum",
+    "en": "3rd Man Museum"
+   },
+   "lat": 48.19633,
+   "lon": 16.36228,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Sa 14:00-18:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.3mpc.net/",
+   "wikidata": "Q50819670",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Dritte_Mann_Museum_in_Vienna_%282%29.jpg/960px-Dritte_Mann_Museum_in_Vienna_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1067,
+    "by": "Gstrassg",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dritte_Mann_Museum_in_Vienna_(2).jpg"
+   }
+  },
+  {
+   "id": "n3179058124",
+   "name": {
+    "de": "Bezirksmuseum Wieden",
+    "tr": "Bezirksmuseum Wieden",
+    "en": "Wieden District Museum"
+   },
+   "lat": 48.19079,
+   "lon": 16.36587,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Tu 10:00-12:00; Th 18:00-20:00; PH, SH off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      720
+     ]
+    ],
+    [],
+    [
+     [
+      1080,
+      1200
+     ]
+    ],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.bezirksmuseum.at/de/bezirksmuseum_4",
+   "wikidata": "Q108761852",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Bezirksmuseum_Wieden_3.jpg/960px-Bezirksmuseum_Wieden_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 501,
+    "by": "Thomas Ledl",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bezirksmuseum_Wieden_3.jpg"
+   }
+  },
+  {
+   "id": "n3437649721",
+   "name": {
+    "de": "Johann-Strauss-Wohnung",
+    "tr": "Johann-Strauß-Wohnung",
+    "en": "Johann Strauss Wohnung"
+   },
+   "lat": 48.21599,
+   "lon": 16.38738,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "\"Vorübergehen geschlossen; Temporarily Closed\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.wienmuseum.at/johann_strauss_wohnung",
+   "wikidata": "Q28651931",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Austria-02844_-_Johann_Strauss_II_Apartment_%2832088995614%29.jpg/960px-Austria-02844_-_Johann_Strauss_II_Apartment_%2832088995614%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Dennis G. Jarvis",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Austria-02844_-_Johann_Strauss_II_Apartment_(32088995614).jpg"
+   }
+  },
+  {
+   "id": "n4068101974",
+   "name": {
+    "de": "Schmelz",
+    "tr": "Schmelz",
+    "en": "Schmelz"
+   },
+   "lat": 48.2035,
+   "lon": 16.32005,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2245976",
+   "img": null
+  },
+  {
+   "id": "n4830522272",
+   "name": {
+    "de": "Bezirksmuseum Leopoldstadt",
+    "tr": "Bezirksmuseum Leopoldstadt",
+    "en": "Bezirksmuseum Leopoldstadt"
+   },
+   "lat": 48.21651,
+   "lon": 16.37989,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "We 16:00-18:30; Su 10:00-13:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      960,
+      1110
+     ]
+    ],
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      780
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.bezirksmuseum.at/de/bezirksmuseum_2",
+   "wikidata": "Q854297",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Amtshaus_Leopoldstadt_.jpg/960px-Amtshaus_Leopoldstadt_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Ricardalovesmonuments",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Amtshaus_Leopoldstadt_.jpg"
+   }
+  },
+  {
+   "id": "w28538680",
+   "name": {
+    "de": "Breitenfelder Pfarrkirche",
+    "tr": "Breitenfelder Pfarrkirche hl. Franziskus Seraphicus",
+    "en": "Breitenfeld Church"
+   },
+   "lat": 48.21213,
+   "lon": 16.34027,
+   "cats": [
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q906333",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Breitenfeld_%28Wien%29_-_Kirche.JPG/960px-Breitenfeld_%28Wien%29_-_Kirche.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1200,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Breitenfeld_(Wien)_-_Kirche.JPG"
+   }
+  },
+  {
+   "id": "w143604316",
+   "name": {
+    "de": "Stiftskirche",
+    "tr": "Stiftskirche",
+    "en": "Stiftskirche, Vienna"
+   },
+   "lat": 48.20056,
+   "lon": 16.35598,
+   "cats": [
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.bundesheer.at/organisation/beitraege/mil_seelsorge/kath_ms/stiftskirche.shtml",
+   "wikidata": "Q1723658",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Wien_07_Stiftskirche_a.jpg/960px-Wien_07_Stiftskirche_a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1413,
+    "by": "Gugerell",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_07_Stiftskirche_a.jpg"
+   }
+  },
+  {
+   "id": "w182857129",
+   "name": {
+    "de": "Palais Rothschild",
+    "tr": "Palais Rothschild",
+    "en": "Palais Bourgoing-Rothschild"
+   },
+   "lat": 48.19697,
+   "lon": 16.38186,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 22,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2047154",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Rothschild-metternichgasse.jpg/960px-Rothschild-metternichgasse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "A.Savin",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rothschild-metternichgasse.jpg"
+   }
+  },
+  {
+   "id": "w183696725",
+   "name": {
+    "de": "Palais Apponyi",
+    "tr": "Palais Apponyi",
+    "en": "Palais Apponyi"
+   },
+   "lat": 48.18932,
+   "lon": 16.36661,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 22,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2046882",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Palais_Apponyi.JPG/960px-Palais_Apponyi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Erich Schmid",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Apponyi.JPG"
+   }
+  },
+  {
+   "id": "w190447080",
+   "name": {
+    "de": "Brennpunkt",
+    "tr": "Brennpunkt°",
+    "en": "Brennpunkt"
+   },
+   "lat": 48.18306,
+   "lon": 16.33943,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "\"Oktober bis Mai | Mo:Fr 09:00 - 16:00 nach Vereinbarung. Termin eine Woche im Voraus unter office@brennpunkt.wien.gv.at\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://brennpunkt.wien.gv.at/",
+   "wikidata": "Q909475",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/GuentherZ_2010-01-23_0062_Wien12_Malfattigasse_Museum_Heizkultur.jpg/960px-GuentherZ_2010-01-23_0062_Wien12_Malfattigasse_Museum_Heizkultur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 439,
+    "by": "GuentherZ",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:GuentherZ_2010-01-23_0062_Wien12_Malfattigasse_Museum_Heizkultur.jpg"
+   }
+  },
+  {
+   "id": "w342007262",
+   "name": {
+    "de": "Sankt Salvator",
+    "tr": "St. Salvator",
+    "en": "Church of Saint Salvator"
+   },
+   "lat": 48.21188,
    "lon": 16.37161,
+   "cats": [
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q784184",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Salvatorkapelle_v_Salvatorg.JPG/960px-Salvatorkapelle_v_Salvatorg.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1067,
+    "by": "Erich Schmid (talk)",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Salvatorkapelle_v_Salvatorg.JPG"
+   }
+  },
+  {
+   "id": "w345335287",
+   "name": {
+    "de": "Gemäldegalerie der Akademie der bildenden Künste Wien",
+    "tr": "Gemäldegalerie",
+    "en": "Gemäldegalerie der Akademie der bildenden Künste Wien"
+   },
+   "lat": 48.20132,
+   "lon": 16.36505,
    "cats": [
     "museum",
     "art"
    ],
-   "pop": 25,
+   "pop": 22,
    "visit": 90,
-   "hours": "Mo-Su 10:00-18:00",
+   "hours": "Tu-Su 10:00-18:00",
    "week": [
-    [
-     [
-      600,
-      1080
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -4980,154 +6419,223 @@
     ]
    ],
    "desc": null,
-   "web": "https://www.albertina.at/en/albertina-modern/",
-   "wikidata": "Q83423523"
+   "web": "http://www.akademiegalerie.at/",
+   "wikidata": "Q3759396",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/ABK%2C_Vienna_June_2006_592.jpg/960px-ABK%2C_Vienna_June_2006_592.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Gryffindor",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:ABK,_Vienna_June_2006_592.jpg"
+   }
   },
   {
-   "id": "w25371146",
+   "id": "w596097984",
    "name": {
-    "de": "Schillerplatz",
-    "tr": "Schillerpark",
-    "en": "Schillerplatz"
+    "de": "Bezirksmuseum Währing",
+    "tr": "Bezirksmuseum Währing",
+    "en": "Bezirksmuseum Währing"
    },
-   "lat": 48.2021,
-   "lon": 16.36549,
+   "lat": 48.2267,
+   "lon": 16.34279,
    "cats": [
-    "park"
+    "museum"
    ],
-   "pop": 25,
-   "visit": 45,
-   "hours": null,
-   "week": null,
+   "pop": 22,
+   "visit": 90,
+   "hours": "Mo 10:00-12:00; Th 17:00-19:00; Su 10:00-12:00; PH off; SH off",
+   "week": [
+    [
+     [
+      600,
+      720
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      1020,
+      1140
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      600,
+      720
+     ]
+    ]
+   ],
    "desc": null,
-   "web": null,
-   "wikidata": "Q2235771"
+   "web": "https://bezirksmuseum.at/museum/waehring/",
+   "wikidata": "Q854312",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Bezirksmuseum_Wien_W%C3%A4hring.jpg/960px-Bezirksmuseum_Wien_W%C3%A4hring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1204,
+    "by": "Zetaxeta",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bezirksmuseum_Wien_W%C3%A4hring.jpg"
+   }
   },
   {
-   "id": "w34293896",
+   "id": "w603469190",
    "name": {
-    "de": "Palais Sternberg",
-    "tr": "Palais Sternberg",
-    "en": "Palais Sternberg"
+    "de": "Bezirksmuseum Brigittenau",
+    "tr": "Bezirksmuseum Brigittenau",
+    "en": "District Museum Brigittenau"
    },
-   "lat": 48.19992,
-   "lon": 16.38794,
+   "lat": 48.23425,
+   "lon": 16.38302,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Th 17:00-19:00; Su 10:00-12:00; PH,SH off",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      1020,
+      1140
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      600,
+      720
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.bezirksmuseum.at/museum/brigittenau/",
+   "wikidata": "Q854274",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Bezirksmuseum_Brigittenau_bei_Nacht.jpg/960px-Bezirksmuseum_Brigittenau_bei_Nacht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Wolfgang Bauer",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bezirksmuseum_Brigittenau_bei_Nacht.jpg"
+   }
+  },
+  {
+   "id": "r121004",
+   "name": {
+    "de": "Palais Henckel von Donnersmarck",
+    "tr": "Palais Henckel von Donnersmarck",
+    "en": "Palais Henckel von Donnersmarck"
+   },
+   "lat": 48.20453,
+   "lon": 16.37694,
    "cats": [
     "history",
     "palace"
    ],
-   "pop": 25,
+   "pop": 22,
    "visit": 120,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q15830511"
+   "wikidata": "Q1572832",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Palais_Henckel_von_Donnersmarck_001002.jpg/960px-Palais_Henckel_von_Donnersmarck_001002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 720,
+    "by": "Gryffindor stitched by Marku1988 This panoramic image was created with Panorama ",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Henckel_von_Donnersmarck_001002.jpg"
+   }
   },
   {
-   "id": "w47738069",
+   "id": "r6528362",
    "name": {
-    "de": "Esperantopark und Girardipark",
-    "tr": "Esperantopark",
-    "en": "Esperantopark"
+    "de": "Palais Hansen",
+    "tr": "Palais Hansen",
+    "en": "Palais Hansen"
    },
-   "lat": 48.20059,
-   "lon": 16.36727,
-   "cats": [
-    "park"
-   ],
-   "pop": 25,
-   "visit": 45,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q877610"
-  },
-  {
-   "id": "w49249317",
-   "name": {
-    "de": "Palais Erzherzog Carl Ludwig",
-    "tr": "Palais Erzherzog Carl Ludwig",
-    "en": "Palais Erzherzog Carl Ludwig"
-   },
-   "lat": 48.19561,
-   "lon": 16.36984,
+   "lat": 48.21618,
+   "lon": 16.36856,
    "cats": [
     "history",
     "palace"
    ],
-   "pop": 25,
+   "pop": 22,
    "visit": 120,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q2046962"
+   "wikidata": "Q2046991",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Wien_01_Palais_Hansen_a.jpg/960px-Wien_01_Palais_Hansen_a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 450,
+    "by": "Gugerell",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wien_01_Palais_Hansen_a.jpg"
+   }
   },
   {
-   "id": "w91728120",
+   "id": "r8392573",
    "name": {
-    "de": "Palais Epstein",
-    "tr": "Palais Epstein",
-    "en": "Palais Epstein"
+    "de": "Bezirksmuseum Alsergrund",
+    "tr": "Bezirksmuseum Alsergrund",
+    "en": "Alsergrund District Museum"
    },
-   "lat": 48.20652,
-   "lon": 16.35952,
+   "lat": 48.22105,
+   "lon": 16.35475,
    "cats": [
-    "history",
-    "palace"
+    "museum"
    ],
-   "pop": 25,
-   "visit": 120,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q2046959"
-  },
-  {
-   "id": "w122863594",
-   "name": {
-    "de": "Canisiuskirche",
-    "tr": "Canisiuskirche",
-    "en": "St. Canisius's Church, Vienna"
-   },
-   "lat": 48.22853,
-   "lon": 16.35218,
-   "cats": [
-    "religion"
+   "pop": 22,
+   "visit": 90,
+   "hours": "We 11:00-13:00,15:00-17:00, Su 10:00-12:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      660,
+      780
+     ],
+     [
+      900,
+      1020
+     ]
+    ],
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      720
+     ]
+    ]
    ],
-   "pop": 25,
-   "visit": 30,
-   "hours": null,
-   "week": null,
    "desc": null,
-   "web": "https://www.pfarre-canisius.at/",
-   "wikidata": "Q1033327"
-  },
-  {
-   "id": "w141679061",
-   "name": {
-    "de": "Palais Chotek",
-    "tr": "Palais Chotek",
-    "en": "Palais Chotek"
-   },
-   "lat": 48.21897,
-   "lon": 16.35818,
-   "cats": [
-    "history",
-    "palace"
-   ],
-   "pop": 25,
-   "visit": 120,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q1300447"
+   "web": "https://www.alseum.at/",
+   "wikidata": "Q854278",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Alsergrund_Bezirksmuseum.JPG/960px-Alsergrund_Bezirksmuseum.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alsergrund_Bezirksmuseum.JPG"
+   }
   }
  ],
- "fingerprint": "c2f5fd84f2bc",
+ "fingerprint": "6ae69c7237b3",
  "updated": "2026-11-28"
 }

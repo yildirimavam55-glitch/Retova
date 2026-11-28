@@ -1,0 +1,6616 @@
+{
+ "slug": "prag",
+ "country": "CZ",
+ "tz": "Europe/Prague",
+ "demo": false,
+ "name": {
+  "de": "Prag",
+  "tr": "Prag",
+  "en": "Prague"
+ },
+ "center": [
+  50.0851,
+  14.4156
+ ],
+ "pois": [
+  {
+   "id": "w1568419131",
+   "name": {
+    "de": "Prager Burg",
+    "tr": "Prag Kalesi",
+    "en": "Prague Castle"
+   },
+   "lat": 50.09081,
+   "lon": 14.40165,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 100,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.hrad.cz",
+   "wikidata": "Q193369",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Castillo_de_Praga%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_209.jpg/960px-Castillo_de_Praga%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_209.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Castillo_de_Praga,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_209.jpg"
+   }
+  },
+  {
+   "id": "w4053134",
+   "name": {
+    "de": "Karlsbrücke",
+    "tr": "Karl Köprüsü",
+    "en": "Charles Bridge"
+   },
+   "lat": 50.08647,
+   "lon": 14.41137,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 98,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q204871",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Prague_07-2016_View_from_Petrinska_Tower_img2.jpg/960px-Prague_07-2016_View_from_Petrinska_Tower_img2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "A.Savin",
+    "lic": "FAL",
+    "page": "https://commons.wikimedia.org/wiki/File:Prague_07-2016_View_from_Petrinska_Tower_img2.jpg"
+   }
+  },
+  {
+   "id": "n4748580936",
+   "name": {
+    "de": "Astronomische Uhr",
+    "tr": "Astronomik Saat",
+    "en": "Astronomical Clock"
+   },
+   "lat": 50.08698,
+   "lon": 14.42071,
+   "cats": [
+    "monument"
+   ],
+   "pop": 96,
+   "visit": 25,
+   "hours": "Mo 11:00-22:00; Tu-Su 09:00-22:00",
+   "week": [
+    [
+     [
+      660,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q729370",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Prague_Clock_Tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 800,
+    "h": 1067,
+    "by": "James Grimmelmann",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Prague_Clock_Tower.jpg"
+   }
+  },
+  {
+   "id": "r85291",
+   "name": {
+    "de": "Nationalmuseum",
+    "tr": "Národní muzeum",
+    "en": "National Museum"
+   },
+   "lat": 50.07942,
+   "lon": 14.43143,
+   "cats": [
+    "museum"
+   ],
+   "pop": 87,
+   "visit": 90,
+   "hours": "10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.nm.cz",
+   "wikidata": "Q188112",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Museo_Nacional%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_265-267_HDR.jpg/960px-Museo_Nacional%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_265-267_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 437,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_Nacional,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_265-267_HDR.jpg"
+   }
+  },
+  {
+   "id": "n993541537",
+   "name": {
+    "de": "Nationalgalerie Prag - Messepalast",
+    "tr": "Prag Ulusal Galerisi",
+    "en": "National Gallery in Prague - Trade Fair Palace"
+   },
+   "lat": 50.10152,
+   "lon": 14.43233,
+   "cats": [
+    "museum"
+   ],
+   "pop": 83,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.ngprague.cz/",
+   "wikidata": "Q1419555",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Praha_Veletr%C5%BEn%C3%AD_pal%C3%A1c_jih.jpg/960px-Praha_Veletr%C5%BEn%C3%AD_pal%C3%A1c_jih.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 557,
+    "by": "Czech Wikipedia user Packa",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha_Veletr%C5%BEn%C3%AD_pal%C3%A1c_jih.jpg"
+   }
+  },
+  {
+   "id": "r8001448",
+   "name": {
+    "de": "Prager Hochburg",
+    "tr": "Vyšehrad",
+    "en": "Vyšehrad"
+   },
+   "lat": 50.06421,
+   "lon": 14.41977,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 87,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q616334",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Praha_2%2C_Pevnost_Vy%C5%A1ehrad_20170808_014.jpg/960px-Praha_2%2C_Pevnost_Vy%C5%A1ehrad_20170808_014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 534,
+    "by": "Tilman2007",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha_2,_Pevnost_Vy%C5%A1ehrad_20170808_014.jpg"
+   }
+  },
+  {
+   "id": "w379512802",
+   "name": {
+    "de": "Kirche der Jungfrau Maria vor dem Teyn",
+    "tr": "Týn Kilisesi",
+    "en": "Our Lady before Týn"
+   },
+   "lat": 50.08771,
+   "lon": 14.42271,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 85,
+   "visit": 40,
+   "hours": "Mo off; Tu-Sa 10:00-13:00, 15:00-17:00; Su 10:30-12:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      900,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      900,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      900,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      900,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      900,
+      1020
+     ]
+    ],
+    [
+     [
+      630,
+      720
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.tyn.cz/",
+   "wikidata": "Q1453427",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Prague_07-2016_View_from_Old_Town_Hall_Tower_img2.jpg/960px-Prague_07-2016_View_from_Old_Town_Hall_Tower_img2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1200,
+    "by": "A.Savin",
+    "lic": "FAL",
+    "page": "https://commons.wikimedia.org/wiki/File:Prague_07-2016_View_from_Old_Town_Hall_Tower_img2.jpg"
+   }
+  },
+  {
+   "id": "w27376006",
+   "name": {
+    "de": "Altneu-Synagoge",
+    "tr": "Eski Yeni Sinagog",
+    "en": "Old New Synagogue"
+   },
+   "lat": 50.09007,
+   "lon": 14.4186,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 83,
+   "visit": 40,
+   "hours": "Jan 01 11:00-17:00; Jan 02-Mar 31,Oct 19-Dec 31 09:00-17:00; Apr 01-31,Sep 01-Oct 18 09:00-18:00; May 01-Aug 31 09:00-19:00; Aug 03 11:00-19:00; Dec 24 09:00-14:00; Sa off; \"Jewish holidays\" off",
+   "week": null,
+   "desc": null,
+   "web": "https://www.jewishmuseum.cz/",
+   "wikidata": "Q443107",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Old_New_Synagogue_01%28js%29.jpg/960px-Old_New_Synagogue_01%28js%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 573,
+    "by": "Jerzy Strzelecki",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_New_Synagogue_01(js).jpg"
+   }
+  },
+  {
+   "id": "r6268801",
+   "name": {
+    "de": "Kloster Strahov",
+    "tr": "Strahov Manastırı",
+    "en": "Strahov Monastery"
+   },
+   "lat": 50.08626,
+   "lon": 14.38971,
+   "cats": [
+    "monument"
+   ],
+   "pop": 81,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.strahovskyklaster.cz/",
+   "wikidata": "Q969482",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Praha%2C_Hradcany_-_Strahovsky_klaster_%28pohled_z_ulice_Uvoz%29.jpg/960px-Praha%2C_Hradcany_-_Strahovsky_klaster_%28pohled_z_ulice_Uvoz%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Matěj Baťha",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha,_Hradcany_-_Strahovsky_klaster_(pohled_z_ulice_Uvoz).jpg"
+   }
+  },
+  {
+   "id": "n3857510377",
+   "name": {
+    "de": "Laurenziberg",
+    "tr": "Petřín",
+    "en": "Petřín"
+   },
+   "lat": 50.08166,
+   "lon": 14.39493,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 78,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q427604",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Petrin_Praha.jpg/960px-Petrin_Praha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Ludek",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Petrin_Praha.jpg"
+   }
+  },
+  {
+   "id": "w27376003",
+   "name": {
+    "de": "Alter Jüdischer Friedhof",
+    "tr": "Prag Eski Yahudi Mezarlığı",
+    "en": "Old Jewish Cemetery"
+   },
+   "lat": 50.08998,
+   "lon": 14.41728,
+   "cats": [
+    "monument"
+   ],
+   "pop": 80,
+   "visit": 25,
+   "hours": "Jan 01 11:00-16:30; Jan 02-Mar 31,Oct 19-Dec 31 09:00-16:30; Apr 01-30,Sep 01-Oct 18 09:00-18:00; May 01-Aug 31 09:00-19:00; Dec 24 09:00-14:00; JH off",
+   "week": null,
+   "desc": null,
+   "web": "https://www.jewishmuseum.cz/",
+   "wikidata": "Q438026",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Praha_Jewish_Cemetery_2003.jpg/960px-Praha_Jewish_Cemetery_2003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Photo: Andreas Praefcke",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha_Jewish_Cemetery_2003.jpg"
+   }
+  },
+  {
+   "id": "w28517451",
+   "name": {
+    "de": "Spanische Synagoge",
+    "tr": "İspanyol Sinagogu (Prag)",
+    "en": "Spanish Synagogue"
+   },
+   "lat": 50.09037,
+   "lon": 14.42082,
+   "cats": [
+    "museum",
+    "religion"
+   ],
+   "pop": 78,
+   "visit": 90,
+   "hours": "Jan 01 11:00-16:30; Jan 02-Mar 31,Oct 19-Dec 31 09:00-16:30; Apr 01-30,Sep 01-Oct 18 09:00-18:00; May 01-Aug 31 09:00-19:00; Dec 24 09:00-14:00; \"Jewish holidays\" off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.jewishmuseum.cz/",
+   "wikidata": "Q990003",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Sinagoga_Espa%C3%B1ola%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_29.jpg/960px-Sinagoga_Espa%C3%B1ola%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 861,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sinagoga_Espa%C3%B1ola,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_29.jpg"
+   }
+  },
+  {
+   "id": "w457404360",
+   "name": {
+    "de": "Fernsehturm Žižkov",
+    "tr": "Žižkov Televizyon Kulesi",
+    "en": "Žižkov Television Tower"
+   },
+   "lat": 50.08102,
+   "lon": 14.45106,
+   "cats": [
+    "monument"
+   ],
+   "pop": 82,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1413217",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/%C5%BDi%C5%BEkov_tv_tower.jpg/960px-%C5%BDi%C5%BEkov_tv_tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1067,
+    "by": "Norbert Požár (cs:Wikipedista:Bertik)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C5%BDi%C5%BEkov_tv_tower.jpg"
+   }
+  },
+  {
+   "id": "n4172786092",
+   "name": {
+    "de": "Goldenes Gässchen",
+    "tr": "Altın Yol",
+    "en": "Golden Lane"
+   },
+   "lat": 50.09206,
+   "lon": 14.40427,
+   "cats": [
+    "monument"
+   ],
+   "pop": 78,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1535529",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Callej%C3%B3n_del_oro%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_139.jpg/960px-Callej%C3%B3n_del_oro%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-02%2C_DD_139.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Callej%C3%B3n_del_oro,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_139.jpg"
+   }
+  },
+  {
+   "id": "w27124370",
+   "name": {
+    "de": "Pulverturm",
+    "tr": "Prašná brána",
+    "en": "Powder Gate Tower"
+   },
+   "lat": 50.08724,
+   "lon": 14.42776,
+   "cats": [
+    "view",
+    "history",
+    "monument"
+   ],
+   "pop": 81,
+   "visit": 40,
+   "hours": "Nov-Feb 10:00-18:00; Mar,Oct 10:00-20:00; Apr-Sep 10:00-22:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.prague.eu/en/object/places/102/powder-gate-tower-prasna-brana?back=1",
+   "wikidata": "Q1488700",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Prague_07-2016_Powder_Tower_from_Republic_Square.jpg/960px-Prague_07-2016_Powder_Tower_from_Republic_Square.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 800,
+    "by": "A.Savin",
+    "lic": "FAL",
+    "page": "https://commons.wikimedia.org/wiki/File:Prague_07-2016_Powder_Tower_from_Republic_Square.jpg"
+   }
+  },
+  {
+   "id": "r3366616",
+   "name": {
+    "de": "Clementinum",
+    "tr": "Klementinum",
+    "en": "Clementinum"
+   },
+   "lat": 50.08665,
+   "lon": 14.41591,
+   "cats": [
+    "monument"
+   ],
+   "pop": 80,
+   "visit": 25,
+   "hours": "Mar 15-Nov 30: Mo-Su 10:00-18:00; Dec 01-Dec 15: Su-Th 10:00-17:30; Fr,Sa 10:00-18:00; Dec 16-Jan 10: Mo-Su 10:00-18:00; Jan 11-Mar 14: Su-Th 10:00-17:30; Fr,Sa 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.klementinum.com/",
+   "wikidata": "Q1100429",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Klementinum_z_Mari%C3%A1nsk%C3%A9ho_n%C3%A1m_1.jpg/960px-Klementinum_z_Mari%C3%A1nsk%C3%A9ho_n%C3%A1m_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 569,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Klementinum_z_Mari%C3%A1nsk%C3%A9ho_n%C3%A1m_1.jpg"
+   }
+  },
+  {
+   "id": "w7645355",
+   "name": {
+    "de": "Sankt Nikolaus",
+    "tr": "Aziz Nikolaos Kilisesi",
+    "en": "Saint Nicholas"
+   },
+   "lat": 50.08798,
+   "lon": 14.4032,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 79,
+   "visit": 40,
+   "hours": "Mar-Oct 09:00-17:00; Nov-Jan 09:00-16:00; Feb Mo-Th 09:00-16:00; Feb Fr-Su 09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2420392",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Mal%C3%A1_Strana_kostel_sv._Mikul%C3%A1%C5%A1e_z_Pet%C5%99%C3%ADna-3.jpg/960px-Mal%C3%A1_Strana_kostel_sv._Mikul%C3%A1%C5%A1e_z_Pet%C5%99%C3%ADna-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1071,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mal%C3%A1_Strana_kostel_sv._Mikul%C3%A1%C5%A1e_z_Pet%C5%99%C3%ADna-3.jpg"
+   }
+  },
+  {
+   "id": "w27753995",
+   "name": {
+    "de": "Sankt Cyrill und Method",
+    "tr": "Aziz Kiril ve Methodios Katedrali",
+    "en": "Saints Cyril and Methodius"
+   },
+   "lat": 50.07596,
+   "lon": 14.41704,
+   "cats": [
+    "religion"
+   ],
+   "pop": 80,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q956163",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Cyril_a_Metod%C4%9Bj_Resslova_4.jpg/960px-Cyril_a_Metod%C4%9Bj_Resslova_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 503,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cyril_a_Metod%C4%9Bj_Resslova_4.jpg"
+   }
+  },
+  {
+   "id": "w629201841",
+   "name": {
+    "de": "John-Lennon-Mauer",
+    "tr": "Lennon Duvarı",
+    "en": "Lennon Wall"
+   },
+   "lat": 50.08624,
+   "lon": 14.40682,
+   "cats": [
+    "monument"
+   ],
+   "pop": 82,
+   "visit": 25,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1630131",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/JohnLennonWall.jpg/960px-JohnLennonWall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 536,
+    "by": "Adam Zivner",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:JohnLennonWall.jpg"
+   }
+  },
+  {
+   "id": "r73471",
+   "name": {
+    "de": "Palais Waldstein",
+    "tr": "Wallenstein Sarayı",
+    "en": "Wallenstein Palace"
+   },
+   "lat": 50.09002,
+   "lon": 14.40571,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 77,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q569877",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Valdstejnsky_Palace_Lobkowicz_wing.jpg/960px-Valdstejnsky_Palace_Lobkowicz_wing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "V. Groulík. Original uploader was Martinect at cs.wikipedia",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Valdstejnsky_Palace_Lobkowicz_wing.jpg"
+   }
+  },
+  {
+   "id": "n13587100122",
+   "name": {
+    "de": "Církev Ježíše Krista Svatých posledních dnů",
+    "tr": "Církev Ježíše Krista Svatých posledních dnů",
+    "en": "Církev Ježíše Krista Svatých posledních dnů"
+   },
+   "lat": 50.09756,
+   "lon": 14.40807,
+   "cats": [
+    "religion"
+   ],
+   "pop": 95,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://cz.cirkevjezisekrista.org/",
+   "wikidata": "Q42504",
+   "img": null
+  },
+  {
+   "id": "w24376643",
+   "name": {
+    "de": "Sankt Peter und Paul",
+    "tr": "Aziz Peter ve Aziz Paul Bazilikası",
+    "en": "Saint Peter and Saint Paul"
+   },
+   "lat": 50.06442,
+   "lon": 14.41787,
+   "cats": [
+    "religion"
+   ],
+   "pop": 75,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2916171",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Vy%C5%A1ehrad_bazilika_1.jpg/960px-Vy%C5%A1ehrad_bazilika_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 513,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vy%C5%A1ehrad_bazilika_1.jpg"
+   }
+  },
+  {
+   "id": "w7645353",
+   "name": {
+    "de": "Aussichtsturm Petrin",
+    "tr": "Petřínská rozhledna",
+    "en": "Petrin Observation Tower"
+   },
+   "lat": 50.08351,
+   "lon": 14.3951,
+   "cats": [
+    "view"
+   ],
+   "pop": 78,
+   "visit": 25,
+   "hours": "Nov-Mar 10:00-18:00; Apr-Aug 09:00-19:00; Sep-Oct 09:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://praguecitytourism.cz/",
+   "wikidata": "Q12256",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Prague_07-2016_View_from_Lesser_Town_Nicholas_Church_img5.jpg/960px-Prague_07-2016_View_from_Lesser_Town_Nicholas_Church_img5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1422,
+    "by": "A.Savin",
+    "lic": "FAL",
+    "page": "https://commons.wikimedia.org/wiki/File:Prague_07-2016_View_from_Lesser_Town_Nicholas_Church_img5.jpg"
+   }
+  },
+  {
+   "id": "w28518987",
+   "name": {
+    "de": "Maiselsynagoge",
+    "tr": "Maisel Sinagogu",
+    "en": "Maisel Synagogue"
+   },
+   "lat": 50.08882,
+   "lon": 14.41886,
+   "cats": [
+    "religion"
+   ],
+   "pop": 70,
+   "visit": 30,
+   "hours": "Jan 01 11:00-16:30; Jan 02-Mar 31,Oct 19-Dec 31 09:00-16:30; Apr 01-30,Sep 01-Oct 18 09:00-18:00; May 01-Aug 31 09:00-19:00; Dec 24 09:00-14:00; \"Jewish holidays\" off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.jewishmuseum.cz/",
+   "wikidata": "Q517766",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Maiselova_synagoga_3.jpg/960px-Maiselova_synagoga_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 579,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Maiselova_synagoga_3.jpg"
+   }
+  },
+  {
+   "id": "w27854653",
+   "name": {
+    "de": "Sankt Ludmila",
+    "tr": "Azize Ludmila Kilisesi",
+    "en": "Saint Ludmila"
+   },
+   "lat": 50.07548,
+   "lon": 14.43713,
+   "cats": [
+    "religion"
+   ],
+   "pop": 70,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ludmilavinohrady.cz/",
+   "wikidata": "Q632057",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Prague-_N%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru.jpg/960px-Prague-_N%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1102,
+    "by": "Jorge Franganillo",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Prague-_N%C3%A1m%C4%9Bst%C3%AD_M%C3%ADru.jpg"
+   }
+  },
+  {
+   "id": "w30027491",
+   "name": {
+    "de": "Kirche Maria vom Siege",
+    "tr": "Marie Vítězné Kilisesi",
+    "en": "Our Lady Victorious"
+   },
+   "lat": 50.08569,
+   "lon": 14.40348,
+   "cats": [
+    "religion"
+   ],
+   "pop": 72,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.pragjesu.cz/",
+   "wikidata": "Q1503199",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Mal%C3%A1_Strana_kostel_PM_V%C3%ADt%C4%9Bzn%C3%A9_3.jpg/960px-Mal%C3%A1_Strana_kostel_PM_V%C3%ADt%C4%9Bzn%C3%A9_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1076,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mal%C3%A1_Strana_kostel_PM_V%C3%ADt%C4%9Bzn%C3%A9_3.jpg"
+   }
+  },
+  {
+   "id": "w30094075",
+   "name": {
+    "de": "Jerusalemsynagoge",
+    "tr": "Jübile Sinagogu",
+    "en": "Jubilee Synagogue"
+   },
+   "lat": 50.08479,
+   "lon": 14.43217,
+   "cats": [
+    "religion"
+   ],
+   "pop": 69,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q942102",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Jeruzal%C3%A9msk%C3%A1_synagoga_%C4%8Delo_2.jpg/960px-Jeruzal%C3%A9msk%C3%A1_synagoga_%C4%8Delo_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1160,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jeruzal%C3%A9msk%C3%A1_synagoga_%C4%8Delo_2.jpg"
+   }
+  },
+  {
+   "id": "n443297509",
+   "name": {
+    "de": "Franz-Kafka-Museum",
+    "tr": "Kafka Müzesi",
+    "en": "Franz Kafka Museum"
+   },
+   "lat": 50.08798,
+   "lon": 14.41051,
+   "cats": [
+    "museum"
+   ],
+   "pop": 68,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://kafkamuseum.cz/",
+   "wikidata": "Q4306202",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Kafka_Museum_-_panoramio.jpg/960px-Kafka_Museum_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Mister No",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kafka_Museum_-_panoramio.jpg"
+   }
+  },
+  {
+   "id": "w27909528",
+   "name": {
+    "de": "Sankt Maria Schnee",
+    "tr": "Marie Sněžné Kilisesi",
+    "en": "Our Lady of the Snows"
+   },
+   "lat": 50.083,
+   "lon": 14.42363,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 69,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1742720",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Kostel_Panny_Marie_Sn%C4%9B%C5%BEn%C3%A9_z_Franti%C5%A1k%C3%A1nsk%C3%A9_4.JPG/960px-Kostel_Panny_Marie_Sn%C4%9B%C5%BEn%C3%A9_z_Franti%C5%A1k%C3%A1nsk%C3%A9_4.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kostel_Panny_Marie_Sn%C4%9B%C5%BEn%C3%A9_z_Franti%C5%A1k%C3%A1nsk%C3%A9_4.JPG"
+   }
+  },
+  {
+   "id": "w28553161",
+   "name": {
+    "de": "heiligsten Herzens des Herrn",
+    "tr": "Rabbimizin En Kutsal Kalbi Kilisesi",
+    "en": "Most Sacred Heart of Our Lord"
+   },
+   "lat": 50.07802,
+   "lon": 14.45072,
+   "cats": [
+    "religion"
+   ],
+   "pop": 69,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1164329",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Praha_kostel_NSP_bok_1.jpg/960px-Praha_kostel_NSP_bok_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 485,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha_kostel_NSP_bok_1.jpg"
+   }
+  },
+  {
+   "id": "r2403951",
+   "name": {
+    "de": "Palais Czernin",
+    "tr": "Černínský palác",
+    "en": "Czernin Palace"
+   },
+   "lat": 50.08875,
+   "lon": 14.38988,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 67,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2034292",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/2009-04-24_in_Prague_04.jpg/960px-2009-04-24_in_Prague_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Szilas",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2009-04-24_in_Prague_04.jpg"
+   }
+  },
+  {
+   "id": "n331959659",
+   "name": {
+    "de": "U Fleků",
+    "tr": "U Fleků",
+    "en": "U Fleků"
+   },
+   "lat": 50.0789,
+   "lon": 14.41698,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 70,
+   "visit": 75,
+   "hours": "Mo-Su 10:00-23:00",
+   "week": [
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://ufleku.cz/",
+   "wikidata": "Q1581385",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Praha_2005-09-19_U_Fleku-00.jpg/960px-Praha_2005-09-19_U_Fleku-00.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Patrick-Emil Zörner (Paddy)",
+    "lic": "CC BY-SA 2.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha_2005-09-19_U_Fleku-00.jpg"
+   }
+  },
+  {
+   "id": "w179183380",
+   "name": {
+    "de": "Pinkassynagoge",
+    "tr": "Pinkasova synagoga",
+    "en": "Pinkas Synagogue"
+   },
+   "lat": 50.08926,
+   "lon": 14.417,
+   "cats": [
+    "museum",
+    "religion"
+   ],
+   "pop": 67,
+   "visit": 90,
+   "hours": "Jan 01 11:00-16:30; Jan 02-Mar 31,Oct 19-Dec 31 09:00-16:30; Apr 01-30,Sep 01-Oct 18 09:00-18:00; May 01-Aug 31 09:00-19:00; Dec 24 09:00-14:00; \"Jewish holidays\" off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.jewishmuseum.cz/",
+   "wikidata": "Q599211",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Praha_Pinkasova_synagoga_1.jpg/960px-Praha_Pinkasova_synagoga_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 555,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha_Pinkasova_synagoga_1.jpg"
+   }
+  },
+  {
+   "id": "r5389879",
+   "name": {
+    "de": "Nationaldenkmal am Veitsberg",
+    "tr": "Vítkov Tepesi Ulusal Anıtı",
+    "en": "National Monument in Vitkov"
+   },
+   "lat": 50.08853,
+   "lon": 14.45018,
+   "cats": [
+    "museum"
+   ],
+   "pop": 72,
+   "visit": 90,
+   "hours": "We-Su 10:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3333173",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Pam%C3%A1tn%C3%ADk_N%C3%A1rodn%C3%AD_pam%C3%A1tn%C3%ADk_%28%C5%BDi%C5%BEkov%29.JPG/960px-Pam%C3%A1tn%C3%ADk_N%C3%A1rodn%C3%AD_pam%C3%A1tn%C3%ADk_%28%C5%BDi%C5%BEkov%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 496,
+    "by": "Michal Kmínek",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pam%C3%A1tn%C3%ADk_N%C3%A1rodn%C3%AD_pam%C3%A1tn%C3%ADk_(%C5%BDi%C5%BEkov).JPG"
+   }
+  },
+  {
+   "id": "n1201707824",
+   "name": {
+    "de": "Bedřich-Smetana-Museum",
+    "tr": "Muzeum Bedřicha Smetany",
+    "en": "Bedřich Smetana Museum"
+   },
+   "lat": 50.08561,
+   "lon": 14.41292,
+   "cats": [
+    "museum"
+   ],
+   "pop": 61,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.nm.cz/navstivte-nas/objekty/muzeum-bedricha-smetany",
+   "wikidata": "Q813969",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Praha_L%C3%A1vka_MBS_1.jpg/960px-Praha_L%C3%A1vka_MBS_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 596,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha_L%C3%A1vka_MBS_1.jpg"
+   }
+  },
+  {
+   "id": "n2517682988",
+   "name": {
+    "de": "Sex Machines Museum",
+    "tr": "Sex Machines Museum",
+    "en": "Sex Machines Museum"
+   },
+   "lat": 50.08626,
+   "lon": 14.42082,
+   "cats": [
+    "museum"
+   ],
+   "pop": 74,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-23:00",
+   "week": [
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.sexmachinesmuseum.com/",
+   "wikidata": "Q3480881",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Praga_-_panoramio_%28118%29.jpg/960px-Praga_-_panoramio_%28118%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "antigerme",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praga_-_panoramio_(118).jpg"
+   }
+  },
+  {
+   "id": "w4643624",
+   "name": {
+    "de": "Zeltnergasse",
+    "tr": "Celetná",
+    "en": "Celetná"
+   },
+   "lat": 50.08722,
+   "lon": 14.42396,
+   "cats": [
+    "monument"
+   ],
+   "pop": 61,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2452427",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Celetn%C3%A1_ulice.JPG/960px-Celetn%C3%A1_ulice.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1067,
+    "by": "Jan Polák",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Celetn%C3%A1_ulice.JPG"
+   }
+  },
+  {
+   "id": "w365967543",
+   "name": {
+    "de": "Villa Bertram",
+    "tr": "Bertramka",
+    "en": "Bertramka"
+   },
+   "lat": 50.07051,
+   "lon": 14.39509,
+   "cats": [
+    "museum"
+   ],
+   "pop": 61,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.bertramka.eu/",
+   "wikidata": "Q549551",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Bertramka_Mozart_Museum.JPG/960px-Bertramka_Mozart_Museum.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Hikitsurisan I hereby assert that I am the creator of this contribution and it d",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Bertramka_Mozart_Museum.JPG"
+   }
+  },
+  {
+   "id": "n3217484773",
+   "name": {
+    "de": "Antonín-Dvořák-Museum",
+    "tr": "Antonín Dvořák Müzesi",
+    "en": "Antonín Dvořák Museum"
+   },
+   "lat": 50.07369,
+   "lon": 14.42692,
+   "cats": [
+    "museum"
+   ],
+   "pop": 61,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-13:30, 14:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      810
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      810
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      810
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      810
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      810
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      810
+     ],
+     [
+      840,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.nm.cz/",
+   "wikidata": "Q608318",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Vila_Amerika_deska_MAD.jpg/960px-Vila_Amerika_deska_MAD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 530,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vila_Amerika_deska_MAD.jpg"
+   }
+  },
+  {
+   "id": "n4986978223",
+   "name": {
+    "de": "Muzeum komunismu",
+    "tr": "Muzeum komunismu",
+    "en": "Museum of Communism"
+   },
+   "lat": 50.08785,
+   "lon": 14.43001,
+   "cats": [
+    "museum"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": "Mo-Su, PH 09:00-20:00; Dec 24 off",
+   "week": [
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://muzeumkomunismu.cz",
+   "wikidata": "Q2571867",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Praha_Nove_Mesto_V_celnici_4_Muzeum_komunismu.jpg/960px-Praha_Nove_Mesto_V_celnici_4_Muzeum_komunismu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1067,
+    "by": "JiriMatejicek",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha_Nove_Mesto_V_celnici_4_Muzeum_komunismu.jpg"
+   }
+  },
+  {
+   "id": "w28517340",
+   "name": {
+    "de": "Jakobskirche",
+    "tr": "Zebedioğlu Yakup Kilisesi",
+    "en": "Saint James the Greater"
+   },
+   "lat": 50.08832,
+   "lon": 14.42511,
+   "cats": [
+    "religion"
+   ],
+   "pop": 68,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q970834",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Praha_kostel_sv._Jakuba_1.jpg/960px-Praha_kostel_sv._Jakuba_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1087,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha_kostel_sv._Jakuba_1.jpg"
+   }
+  },
+  {
+   "id": "r3372233",
+   "name": {
+    "de": "Königsgarten",
+    "tr": "Královská zahrada",
+    "en": "Royal Garden"
+   },
+   "lat": 50.09305,
+   "lon": 14.40204,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 62,
+   "visit": 60,
+   "hours": "06:00-22:00",
+   "week": [
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.hrad.cz/",
+   "wikidata": "Q2503978",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Kr%C3%A1lovsk%C3%A1_zahrada_Pra%C5%BEsk%C3%A9ho_hradu1.jpg/960px-Kr%C3%A1lovsk%C3%A1_zahrada_Pra%C5%BEsk%C3%A9ho_hradu1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1200,
+    "by": "Prazak",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Kr%C3%A1lovsk%C3%A1_zahrada_Pra%C5%BEsk%C3%A9ho_hradu1.jpg"
+   }
+  },
+  {
+   "id": "w30530331",
+   "name": {
+    "de": "Sankt Martin in der Mauer",
+    "tr": "Duvardaki Martin Kilisesi (Prag)",
+    "en": "Saint Martin in the Wall"
+   },
+   "lat": 50.08304,
+   "lon": 14.41988,
+   "cats": [
+    "religion"
+   ],
+   "pop": 60,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.martinvezdi.eu/",
+   "wikidata": "Q1329223",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Church_of_saint_Martin_in_the_wall_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 800,
+    "h": 600,
+    "by": "Follerjiri",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Church_of_saint_Martin_in_the_wall_2.jpg"
+   }
+  },
+  {
+   "id": "n305282765",
+   "name": {
+    "de": "Café Slavia",
+    "tr": "Kavárna Slavia",
+    "en": "Café Slavia"
+   },
+   "lat": 50.08154,
+   "lon": 14.41324,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 62,
+   "visit": 40,
+   "hours": "Mo-Fr 10:00-23:00; Sa 09:00-23:00; Su 09:00-22:00",
+   "week": [
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      540,
+      1380
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.cafeslavia.cz/",
+   "wikidata": "Q521045",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Pal%C3%A1c_La%C5%BEansk%C3%BDch_celek.JPG/960px-Pal%C3%A1c_La%C5%BEansk%C3%BDch_celek.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 618,
+    "by": "VitVit",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1c_La%C5%BEansk%C3%BDch_celek.JPG"
+   }
+  },
+  {
+   "id": "n3270484912",
+   "name": {
+    "de": "Mucha-Museum",
+    "tr": "Mucha museum",
+    "en": "Mucha Museum"
+   },
+   "lat": 50.08418,
+   "lon": 14.42772,
+   "cats": [
+    "museum"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mucha.cz/",
+   "wikidata": "Q959038",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Mucha_Museum_in_Prague.jpg/960px-Mucha_Museum_in_Prague.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 2289,
+    "by": "Umclidet",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mucha_Museum_in_Prague.jpg"
+   }
+  },
+  {
+   "id": "w30765613",
+   "name": {
+    "de": "Sankt Thomas",
+    "tr": "svatý Tomáš",
+    "en": "Saint Thomas"
+   },
+   "lat": 50.08872,
+   "lon": 14.40563,
+   "cats": [
+    "religion"
+   ],
+   "pop": 60,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3498498",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Prague_-_St_Thomas_Church.jpg/960px-Prague_-_St_Thomas_Church.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Joker Island",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Prague_-_St_Thomas_Church.jpg"
+   }
+  },
+  {
+   "id": "r75838",
+   "name": {
+    "de": "Palais Thun",
+    "tr": "Thunovský palác",
+    "en": "Thun Palace"
+   },
+   "lat": 50.08953,
+   "lon": 14.40427,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 61,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12058930",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Thunovsk%C3%BD_pal%C3%A1c%2C_Sn%C4%9Bmovn%C3%AD_05.JPG/960px-Thunovsk%C3%BD_pal%C3%A1c%2C_Sn%C4%9Bmovn%C3%AD_05.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "VitVit",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Thunovsk%C3%BD_pal%C3%A1c,_Sn%C4%9Bmovn%C3%AD_05.JPG"
+   }
+  },
+  {
+   "id": "r2327644",
+   "name": {
+    "de": "Naturdenkmal Königlicher Wildpark",
+    "tr": "přírodní památka Královská obora",
+    "en": "Stromovka Royal Game Reserve"
+   },
+   "lat": 50.10671,
+   "lon": 14.41852,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 60,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3500538",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Praha%2C_Bubene%C4%8D%2C_pohled_na_jez%C3%ADrko_ve_Stromovce.jpg/960px-Praha%2C_Bubene%C4%8D%2C_pohled_na_jez%C3%ADrko_ve_Stromovce.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "I would appreciate being notified if you use my work outside Wikimedia. More of ",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha,_Bubene%C4%8D,_pohled_na_jez%C3%ADrko_ve_Stromovce.jpg"
+   }
+  },
+  {
+   "id": "r15317893",
+   "name": {
+    "de": "Palais Schwarzenberg",
+    "tr": "Schwarzenberský palác",
+    "en": "Schwarzenberg Palace"
+   },
+   "lat": 50.08903,
+   "lon": 14.39677,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 63,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q898695",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Schwarzenbersk%C3%BD_pal%C3%A1c_1.JPG/960px-Schwarzenbersk%C3%BD_pal%C3%A1c_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 571,
+    "by": "VitVit",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Schwarzenbersk%C3%BD_pal%C3%A1c_1.JPG"
+   }
+  },
+  {
+   "id": "n344975004",
+   "name": {
+    "de": "Náprstek-Museum",
+    "tr": "Náprstek Müzesi",
+    "en": "Náprstek Museum"
+   },
+   "lat": 50.08409,
+   "lon": 14.41597,
+   "cats": [
+    "museum"
+   ],
+   "pop": 56,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.nm.cz/",
+   "wikidata": "Q631349",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Prague_CZ_Old_Town_Betlemske_namesti_U_Halanku.jpg/960px-Prague_CZ_Old_Town_Betlemske_namesti_U_Halanku.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Gabriel Millos from Santa Barbara, USA",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Prague_CZ_Old_Town_Betlemske_namesti_U_Halanku.jpg"
+   }
+  },
+  {
+   "id": "n1083723494",
+   "name": {
+    "de": "Museum Kampa",
+    "tr": "Museum Kampa",
+    "en": "Museum Kampa"
+   },
+   "lat": 50.084,
+   "lon": 14.40849,
+   "cats": [
+    "museum"
+   ],
+   "pop": 60,
+   "visit": 90,
+   "hours": "Mo off; Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museumkampa.cz/",
+   "wikidata": "Q2139553",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Kampa_museum_Prague_3039.JPG/960px-Kampa_museum_Prague_3039.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Hynek Moravec",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Kampa_museum_Prague_3039.JPG"
+   }
+  },
+  {
+   "id": "n2440596144",
+   "name": {
+    "de": "Sommerberg",
+    "tr": "Letná",
+    "en": "Letná"
+   },
+   "lat": 50.09569,
+   "lon": 14.41647,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 62,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1126206",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Praha%2C_Letn%C3%A1%2C_sad.jpg/960px-Praha%2C_Letn%C3%A1%2C_sad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "User:Aktron",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha,_Letn%C3%A1,_sad.jpg"
+   }
+  },
+  {
+   "id": "w28552795",
+   "name": {
+    "de": "Kreuzherrenkirche",
+    "tr": "Aziz Francesco di Assisi Kilisesi",
+    "en": "Saint Francis Seraph"
+   },
+   "lat": 50.08646,
+   "lon": 14.4143,
+   "cats": [
+    "religion"
+   ],
+   "pop": 33,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1165856",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Praha%2C_kostel_sv._Franti%C5%A1ka_%C4%8Delo_3.JPG/960px-Praha%2C_kostel_sv._Franti%C5%A1ka_%C4%8Delo_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1033,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha,_kostel_sv._Franti%C5%A1ka_%C4%8Delo_3.JPG"
+   }
+  },
+  {
+   "id": "w839278891",
+   "name": {
+    "de": "Kleinseitner Brückenturm",
+    "tr": "Malostranská mostecká věž",
+    "en": "Lesser Town Bridge Tower"
+   },
+   "lat": 50.08731,
+   "lon": 14.40685,
+   "cats": [
+    "view"
+   ],
+   "pop": 59,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.muzeumprahy.cz/",
+   "wikidata": "Q1509185",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Roman_Boed_Karl%C5%AFv_most3.jpg/960px-Roman_Boed_Karl%C5%AFv_most3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 534,
+    "by": "Roman Boed from The Netherlands",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Roman_Boed_Karl%C5%AFv_most3.jpg"
+   }
+  },
+  {
+   "id": "w903579699",
+   "name": {
+    "de": "Letná Park",
+    "tr": "Letenské sady",
+    "en": "Letná Park"
+   },
+   "lat": 50.09636,
+   "lon": 14.41514,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 64,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3500624",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Praha%2C_Hole%C5%A1ovice%2C_podzim_na_Letn%C3%A9.jpg/960px-Praha%2C_Hole%C5%A1ovice%2C_podzim_na_Letn%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "I would appreciate being notified if you use my work outside Wikimedia. More of ",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha,_Hole%C5%A1ovice,_podzim_na_Letn%C3%A9.jpg"
+   }
+  },
+  {
+   "id": "r2318358",
+   "name": {
+    "de": "Clam-Gallas Palais",
+    "tr": "Clam-Gallas Sarayı",
+    "en": "Clam-Gallas Palace"
+   },
+   "lat": 50.08652,
+   "lon": 14.41812,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 60,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q946439",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Mari%C3%A1nsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_Clam-Gallas_1a.jpg/960px-Mari%C3%A1nsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_Clam-Gallas_1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 505,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mari%C3%A1nsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_Clam-Gallas_1a.jpg"
+   }
+  },
+  {
+   "id": "n3303681505",
+   "name": {
+    "de": "Poštovní muzeum",
+    "tr": "Poštovní muzeum",
+    "en": "Postal Museum"
+   },
+   "lat": 50.09231,
+   "lon": 14.4286,
+   "cats": [
+    "museum"
+   ],
+   "pop": 54,
+   "visit": 90,
+   "hours": "Tu-Su 09:00-12:00, 13:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      720
+     ],
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      720
+     ],
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      720
+     ],
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      720
+     ],
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      720
+     ],
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      720
+     ],
+     [
+      780,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.postovnimuzeum.cz/",
+   "wikidata": "Q11787128",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Po%C5%A1tovn%C3%AD_muzeum.JPG/960px-Po%C5%A1tovn%C3%AD_muzeum.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 634,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Po%C5%A1tovn%C3%AD_muzeum.JPG"
+   }
+  },
+  {
+   "id": "w27113302",
+   "name": {
+    "de": "Sankt Ignatius",
+    "tr": "Aziz Ignacio de Loyola Kilisesi",
+    "en": "Saint Ignatius"
+   },
+   "lat": 50.07541,
+   "lon": 14.42112,
+   "cats": [
+    "religion"
+   ],
+   "pop": 56,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12030736",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Karlovo_n%C3%A1m%C4%9Bst%C3%AD_sv._Ign%C3%A1c_3.jpg/960px-Karlovo_n%C3%A1m%C4%9Bst%C3%AD_sv._Ign%C3%A1c_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 529,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Karlovo_n%C3%A1m%C4%9Bst%C3%AD_sv._Ign%C3%A1c_3.jpg"
+   }
+  },
+  {
+   "id": "w27581155",
+   "name": {
+    "de": "St. Laurentius",
+    "tr": "svatý Vavřinec",
+    "en": "Saint Lawrence"
+   },
+   "lat": 50.08308,
+   "lon": 14.3961,
+   "cats": [
+    "religion"
+   ],
+   "pop": 55,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q739366",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Prague_07-2016_View_from_Petrinska_Tower_img7.jpg/960px-Prague_07-2016_View_from_Petrinska_Tower_img7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1000,
+    "by": "A.Savin",
+    "lic": "FAL",
+    "page": "https://commons.wikimedia.org/wiki/File:Prague_07-2016_View_from_Petrinska_Tower_img7.jpg"
+   }
+  },
+  {
+   "id": "w1453191266",
+   "name": {
+    "de": "Longinus-Rotunde",
+    "tr": "svatý Longin",
+    "en": "St. Longin's Rotunda"
+   },
+   "lat": 50.07651,
+   "lon": 14.42562,
+   "cats": [
+    "religion"
+   ],
+   "pop": 52,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://trojica.reckokat.cz/trojica/chram/rotunda",
+   "wikidata": "Q455168",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Nov%C3%A9_M%C4%9Bsto_rotunda_sv._Longina_7.jpg/960px-Nov%C3%A9_M%C4%9Bsto_rotunda_sv._Longina_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1068,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nov%C3%A9_M%C4%9Bsto_rotunda_sv._Longina_7.jpg"
+   }
+  },
+  {
+   "id": "w1568419064",
+   "name": {
+    "de": "Heiligkreuzkapelle",
+    "tr": "svatý Kříž",
+    "en": "Holy Cross Chapel"
+   },
+   "lat": 50.09003,
+   "lon": 14.3994,
+   "cats": [
+    "religion"
+   ],
+   "pop": 32,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3487047",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Pra%C5%BEsk%C3%BD_hrad_kaple_sv._K%C5%99%C3%AD%C5%BEe.jpg/960px-Pra%C5%BEsk%C3%BD_hrad_kaple_sv._K%C5%99%C3%AD%C5%BEe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1067,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pra%C5%BEsk%C3%BD_hrad_kaple_sv._K%C5%99%C3%AD%C5%BEe.jpg"
+   }
+  },
+  {
+   "id": "r140575",
+   "name": {
+    "de": "Palais Toskana",
+    "tr": "Toskánský Sarayı",
+    "en": "Toskánský palác"
+   },
+   "lat": 50.08928,
+   "lon": 14.39504,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 32,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q836468",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Hrad%C4%8Dany_Tosk%C3%A1nsk%C3%BD_pal%C3%A1c_2.jpg/960px-Hrad%C4%8Dany_Tosk%C3%A1nsk%C3%BD_pal%C3%A1c_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 501,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hrad%C4%8Dany_Tosk%C3%A1nsk%C3%BD_pal%C3%A1c_2.jpg"
+   }
+  },
+  {
+   "id": "r295831",
+   "name": {
+    "de": "Palais Sternberg",
+    "tr": "Šternberský palác",
+    "en": "Sternberg Palace"
+   },
+   "lat": 50.0905,
+   "lon": 14.39638,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 59,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1291597",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Sternersky_palac_Praha_003.JPG/960px-Sternersky_palac_Praha_003.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1067,
+    "by": "svajcr",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Sternersky_palac_Praha_003.JPG"
+   }
+  },
+  {
+   "id": "r5012264",
+   "name": {
+    "de": "Sankt Gallus",
+    "tr": "Aziz Gallus Kilisesi",
+    "en": "Saint Gall"
+   },
+   "lat": 50.08564,
+   "lon": 14.42237,
+   "cats": [
+    "religion"
+   ],
+   "pop": 32,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1174210",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Sv._Havel.JPG/960px-Sv._Havel.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1168,
+    "by": "VitVit",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sv._Havel.JPG"
+   }
+  },
+  {
+   "id": "w7649966",
+   "name": {
+    "de": "Palais Žofín",
+    "tr": "Zofin Sarayı",
+    "en": "Žofín Palace"
+   },
+   "lat": 50.07902,
+   "lon": 14.41278,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 58,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.zofin.cz",
+   "wikidata": "Q12043620",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Palacio_%C5%BDof%C3%ADn%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-01%2C_DD_05-07_HDR.jpg/960px-Palacio_%C5%BDof%C3%ADn%2C_Praga%2C_Rep%C3%BAblica_Checa%2C_2022-07-01%2C_DD_05-07_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 438,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palacio_%C5%BDof%C3%ADn,_Praga,_Rep%C3%BAblica_Checa,_2022-07-01,_DD_05-07_HDR.jpg"
+   }
+  },
+  {
+   "id": "w8111177",
+   "name": {
+    "de": "Smíchovská synagoga",
+    "tr": "Smíchovská synagoga",
+    "en": "Smíchov Synagogue"
+   },
+   "lat": 50.07174,
+   "lon": 14.40312,
+   "cats": [
+    "religion"
+   ],
+   "pop": 52,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3490873",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Synagoga_na_Smichove2.jpg/960px-Synagoga_na_Smichove2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Original uploader was Petr Vilgus at cs.wikipedia",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Synagoga_na_Smichove2.jpg"
+   }
+  },
+  {
+   "id": "w28517329",
+   "name": {
+    "de": "Ägidiuskirche",
+    "tr": "svatý Jiljí",
+    "en": "Saint Giles"
+   },
+   "lat": 50.08501,
+   "lon": 14.41863,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 58,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3487981",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Praha_kostel_sv_Jilji_z_Uh_trhu.JPG/960px-Praha_kostel_sv_Jilji_z_Uh_trhu.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Gampe",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha_kostel_sv_Jilji_z_Uh_trhu.JPG"
+   }
+  },
+  {
+   "id": "w28518986",
+   "name": {
+    "de": "Kirche St. Johannes von Nepomuk am Felsen",
+    "tr": "Jana na Skalce Kilisesi",
+    "en": "Church of St John Nepomucene of the Rock in Prague"
+   },
+   "lat": 50.07228,
+   "lon": 14.41858,
+   "cats": [
+    "religion"
+   ],
+   "pop": 31,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q455175",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Praha_sv._Jan_na_Skalce_%C4%8Delo_3.jpg/960px-Praha_sv._Jan_na_Skalce_%C4%8Delo_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1200,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha_sv._Jan_na_Skalce_%C4%8Delo_3.jpg"
+   }
+  },
+  {
+   "id": "w30325077",
+   "name": {
+    "de": "Palais Schönborn",
+    "tr": "Schönborn Sarayı",
+    "en": "Schönborn Palace"
+   },
+   "lat": 50.08715,
+   "lon": 14.40116,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 59,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1594444",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Praha_Sch%C3%B6nbornsk%C3%BD_pal%C3%A1c_2.jpg/960px-Praha_Sch%C3%B6nbornsk%C3%BD_pal%C3%A1c_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 538,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha_Sch%C3%B6nbornsk%C3%BD_pal%C3%A1c_2.jpg"
+   }
+  },
+  {
+   "id": "w322816732",
+   "name": {
+    "de": "Sankt Apollinaris",
+    "tr": "Aziz Apollinare Kilisesi",
+    "en": "Saint Apollinaire"
+   },
+   "lat": 50.07084,
+   "lon": 14.42382,
+   "cats": [
+    "religion"
+   ],
+   "pop": 53,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://katalog.apha.cz/web/chramy/37",
+   "wikidata": "Q1779315",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/St_Apollinare_Church_Prague_CZ_752.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 800,
+    "h": 597,
+    "by": "No machine-readable author provided. Miaow Miaow assumed (based on copyright cla",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Apollinare_Church_Prague_CZ_752.jpg"
+   }
+  },
+  {
+   "id": "w1568419031",
+   "name": {
+    "de": "Sandtor",
+    "tr": "Písecká brána",
+    "en": "Písek Gate"
+   },
+   "lat": 50.09525,
+   "lon": 14.40583,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 54,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7264767",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Pisecka_brana_Prague_CZ_047.jpg/960px-Pisecka_brana_Prague_CZ_047.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "User:Miaow Miaow",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Pisecka_brana_Prague_CZ_047.jpg"
+   }
+  },
+  {
+   "id": "n4360610699",
+   "name": {
+    "de": "Museum des öffentlichen Personennahverkehrs Prag",
+    "tr": "Muzeum městské hromadné dopravy v Praze",
+    "en": "Prague Public Transport Museum"
+   },
+   "lat": 50.09395,
+   "lon": 14.38867,
+   "cats": [
+    "museum"
+   ],
+   "pop": 52,
+   "visit": 90,
+   "hours": "Sa-Su, PH 09:00-17:00; Jun-Aug We, Sa-Su, PH 09:00-17:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.dpp.cz/muzeum-mhd/",
+   "wikidata": "Q747287",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/OEPNVMuseumPrag001.jpg/960px-OEPNVMuseumPrag001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "User:Netopyr",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:OEPNVMuseumPrag001.jpg"
+   }
+  },
+  {
+   "id": "w22634016",
+   "name": {
+    "de": "Planetarium",
+    "tr": "Planetárium",
+    "en": "Planetarium"
+   },
+   "lat": 50.10552,
+   "lon": 14.42751,
+   "cats": [
+    "museum"
+   ],
+   "pop": 53,
+   "visit": 90,
+   "hours": "Tu-Su 10:30-20:30",
+   "week": [
+    [],
+    [
+     [
+      630,
+      1230
+     ]
+    ],
+    [
+     [
+      630,
+      1230
+     ]
+    ],
+    [
+     [
+      630,
+      1230
+     ]
+    ],
+    [
+     [
+      630,
+      1230
+     ]
+    ],
+    [
+     [
+      630,
+      1230
+     ]
+    ],
+    [
+     [
+      630,
+      1230
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.planetum.cz/",
+   "wikidata": "Q18198103",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Planetum%2C_Praha_%282025-08-07%29.jpg/960px-Planetum%2C_Praha_%282025-08-07%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Martin Hlauka (Pescan)",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Planetum,_Praha_(2025-08-07).jpg"
+   }
+  },
+  {
+   "id": "r295829",
+   "name": {
+    "de": "Palais Martinitz",
+    "tr": "Martinický Sarayı",
+    "en": "Martinický palác"
+   },
+   "lat": 50.09018,
+   "lon": 14.3951,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 30,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q283935",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Martinick%C3%BD_pal%C3%A1c_02.JPG/960px-Martinick%C3%BD_pal%C3%A1c_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "VitVit",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Martinick%C3%BD_pal%C3%A1c_02.JPG"
+   }
+  },
+  {
+   "id": "n2197547437",
+   "name": {
+    "de": "Muzeum Policie ČR",
+    "tr": "Muzeum Policie ČR",
+    "en": "Czech Police Museum"
+   },
+   "lat": 50.0689,
+   "lon": 14.4281,
+   "cats": [
+    "museum"
+   ],
+   "pop": 49,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.muzeumpolicie.cz/",
+   "wikidata": "Q21534356",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Policejni_motocykly_MPCR_00492.JPG/960px-Policejni_motocykly_MPCR_00492.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Kenyh",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Policejni_motocykly_MPCR_00492.JPG"
+   }
+  },
+  {
+   "id": "n3235823267",
+   "name": {
+    "de": "Prager Burg Bildergalerie",
+    "tr": "Obrazárna Pražského hradu",
+    "en": "Prague Castle Picture Gallery"
+   },
+   "lat": 50.09068,
+   "lon": 14.39854,
+   "cats": [
+    "museum"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.kulturanahrade.cz/",
+   "wikidata": "Q11094328",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Pra%C5%BEsk%C3%BD_hrad%2C_2._n%C3%A1dvo%C5%99%C3%AD_05.jpg/960px-Pra%C5%BEsk%C3%BD_hrad%2C_2._n%C3%A1dvo%C5%99%C3%AD_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1067,
+    "by": "Daniel Baránek",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pra%C5%BEsk%C3%BD_hrad,_2._n%C3%A1dvo%C5%99%C3%AD_05.jpg"
+   }
+  },
+  {
+   "id": "n14101344575",
+   "name": {
+    "de": "Mucha Foundation Art Museum",
+    "tr": "Mucha Foundation Art Museum",
+    "en": "Mucha Museum"
+   },
+   "lat": 50.0848,
+   "lon": 14.42489,
+   "cats": [
+    "museum"
+   ],
+   "pop": 54,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q133407895",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Pal%C3%A1c_Savarin_pr%C5%AF%C4%8Del%C3%AD.jpg/960px-Pal%C3%A1c_Savarin_pr%C5%AF%C4%8Del%C3%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 590,
+    "by": "Crestyl",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1c_Savarin_pr%C5%AF%C4%8Del%C3%AD.jpg"
+   }
+  },
+  {
+   "id": "w9113427",
+   "name": {
+    "de": "Lapidarium des Nationalmuseums",
+    "tr": "Lapidárium Národního muzea",
+    "en": "Lapidary of the National Museum"
+   },
+   "lat": 50.10552,
+   "lon": 14.43147,
+   "cats": [
+    "museum"
+   ],
+   "pop": 53,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.nm.cz/",
+   "wikidata": "Q12032748",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Hole%C5%A1ovice_v%C3%BDstavi%C5%A1t%C4%9B_Lapid%C3%A1rium_1.jpg/960px-Hole%C5%A1ovice_v%C3%BDstavi%C5%A1t%C4%9B_Lapid%C3%A1rium_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 449,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hole%C5%A1ovice_v%C3%BDstavi%C5%A1t%C4%9B_Lapid%C3%A1rium_1.jpg"
+   }
+  },
+  {
+   "id": "w24580556",
+   "name": {
+    "de": "Graben",
+    "tr": "Na příkopě",
+    "en": "Na příkopě"
+   },
+   "lat": 50.08623,
+   "lon": 14.42677,
+   "cats": [
+    "monument"
+   ],
+   "pop": 54,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1841356",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Na_prikope%2C_Prague%2C_June_2016.jpg/960px-Na_prikope%2C_Prague%2C_June_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Mx. Granger",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Na_prikope,_Prague,_June_2016.jpg"
+   }
+  },
+  {
+   "id": "w27895500",
+   "name": {
+    "de": "svatý Prokop",
+    "tr": "Aziz Procopius Kilisesi",
+    "en": "Saint Procopius"
+   },
+   "lat": 50.0841,
+   "lon": 14.45058,
+   "cats": [
+    "religion"
+   ],
+   "pop": 50,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://farnost-zizkov.cz/",
+   "wikidata": "Q1296673",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/%C5%BDi%C5%BEkov_kostel_sv._Prokopa_1.jpg/960px-%C5%BDi%C5%BEkov_kostel_sv._Prokopa_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1153,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C5%BDi%C5%BEkov_kostel_sv._Prokopa_1.jpg"
+   }
+  },
+  {
+   "id": "w28921026",
+   "name": {
+    "de": "České muzeum hudby",
+    "tr": "České muzeum hudby",
+    "en": "Czech Museum of Music"
+   },
+   "lat": 50.08474,
+   "lon": 14.40474,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": "We-Mo 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.nm.cz/ceske-muzeum-hudby/",
+   "wikidata": "Q2700680",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Prague_07-2016_View_from_Lesser_Town_Nicholas_Church_img8.jpg/960px-Prague_07-2016_View_from_Lesser_Town_Nicholas_Church_img8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1000,
+    "by": "A.Savin",
+    "lic": "FAL",
+    "page": "https://commons.wikimedia.org/wiki/File:Prague_07-2016_View_from_Lesser_Town_Nicholas_Church_img8.jpg"
+   }
+  },
+  {
+   "id": "w36943185",
+   "name": {
+    "de": "Faust-Haus",
+    "tr": "Faust Evi (Prag)",
+    "en": "Faust house"
+   },
+   "lat": 50.07314,
+   "lon": 14.41899,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 28,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11996973",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Praha_Nov%C3%A9_M%C4%9Bsto_Faust%C5%AFv_d%C5%AFm_2.jpg/960px-Praha_Nov%C3%A9_M%C4%9Bsto_Faust%C5%AFv_d%C5%AFm_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 531,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha_Nov%C3%A9_M%C4%9Bsto_Faust%C5%AFv_d%C5%AFm_2.jpg"
+   }
+  },
+  {
+   "id": "w41779392",
+   "name": {
+    "de": "Stará čistírna odpadních vod;Stará čistírna odpadních vod v Bubeneči",
+    "tr": "Stará čistírna odpadních vod;Stará čistírna odpadních vod v Bubeneči",
+    "en": "Old Sewage Plant in Bubeneč"
+   },
+   "lat": 50.11011,
+   "lon": 14.40217,
+   "cats": [
+    "museum"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://stara-cistirna.cz/",
+   "wikidata": "Q7458134",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Bubene%C4%8Dsk%C3%A1_%C4%8Dist%C3%ADrna_%2807%29.jpg/960px-Bubene%C4%8Dsk%C3%A1_%C4%8Dist%C3%ADrna_%2807%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "This image is a work by Miloslav Rejha (User:M.Rejha). When reusing, please cred",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bubene%C4%8Dsk%C3%A1_%C4%8Dist%C3%ADrna_(07).jpg"
+   }
+  },
+  {
+   "id": "r68821",
+   "name": {
+    "de": "Palais Liechtenstein",
+    "tr": "Lihtenştayn Sarayı",
+    "en": "Liechtenstein Palace"
+   },
+   "lat": 50.08548,
+   "lon": 14.40885,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 28,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12033470",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Lichten%C5%A1tejnsk%C3%BD_pal%C3%A1c_na_Kamp%C4%9B_%C4%8Delo.JPG/960px-Lichten%C5%A1tejnsk%C3%BD_pal%C3%A1c_na_Kamp%C4%9B_%C4%8Delo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 649,
+    "by": "VitVit",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lichten%C5%A1tejnsk%C3%BD_pal%C3%A1c_na_Kamp%C4%9B_%C4%8Delo.JPG"
+   }
+  },
+  {
+   "id": "r86177",
+   "name": {
+    "de": "Palais Morzin",
+    "tr": "Morzin Sarayı",
+    "en": "Morzin Palace"
+   },
+   "lat": 50.08815,
+   "lon": 14.40093,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 28,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9166380",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Praha%2C_Morzinsk%C3%BD_pal%C3%A1c.jpg/960px-Praha%2C_Morzinsk%C3%BD_pal%C3%A1c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Jan Záruba",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha,_Morzinsk%C3%BD_pal%C3%A1c.jpg"
+   }
+  },
+  {
+   "id": "n296693693",
+   "name": {
+    "de": "Vojenský historický ústav",
+    "tr": "Vojenský historický ústav Praha",
+    "en": "Military History Institute in Prague"
+   },
+   "lat": 50.08766,
+   "lon": 14.44516,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.vhu.cz/",
+   "wikidata": "Q11863304",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e5/VHU4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 800,
+    "h": 519,
+    "by": "FilipVetter",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:VHU4.jpg"
+   }
+  },
+  {
+   "id": "n1302407411",
+   "name": {
+    "de": "Galerie Rudolphinum",
+    "tr": "Galerie Rudolfinum",
+    "en": "Galerie Rudolfinum"
+   },
+   "lat": 50.09016,
+   "lon": 14.41528,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": "Tu-We,Fr-Su 10:00-18:00; Th 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.galerierudolfinum.cz/",
+   "wikidata": "Q3500594",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Crewdson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 800,
+    "h": 600,
+    "by": "Galerie Rudolfinum",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Crewdson.jpg"
+   }
+  },
+  {
+   "id": "n3278327071",
+   "name": {
+    "de": "Galerie Josefa Sudka",
+    "tr": "Galerie Josefa Sudka",
+    "en": "Josef Sudek Gallery"
+   },
+   "lat": 50.08827,
+   "lon": 14.39468,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6280203",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Galerie_Josefa_Sudka%2C_Praha-Hrad%C4%8Dany%2C_%C3%9Avoz_24.jpg/960px-Galerie_Josefa_Sudka%2C_Praha-Hrad%C4%8Dany%2C_%C3%9Avoz_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 585,
+    "by": "Kirgyt12",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Galerie_Josefa_Sudka,_Praha-Hrad%C4%8Dany,_%C3%9Avoz_24.jpg"
+   }
+  },
+  {
+   "id": "w28701169",
+   "name": {
+    "de": "Hanau-Pavillon",
+    "tr": "Hanavský pavilon",
+    "en": "Hanau pavilion"
+   },
+   "lat": 50.09366,
+   "lon": 14.41262,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 26,
+   "visit": 40,
+   "hours": "Mo-Th 11:30-19:00; Fr,Sa 11:00-19:00; Su 11:00-18:00",
+   "week": [
+    [
+     [
+      690,
+      1140
+     ]
+    ],
+    [
+     [
+      690,
+      1140
+     ]
+    ],
+    [
+     [
+      690,
+      1140
+     ]
+    ],
+    [
+     [
+      690,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://hanavsky-pavilon.cz/",
+   "wikidata": "Q187177",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Hanau_pavilion_1.jpg/960px-Hanau_pavilion_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1200,
+    "by": "Matěj Baťha",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Hanau_pavilion_1.jpg"
+   }
+  },
+  {
+   "id": "w30324625",
+   "name": {
+    "de": "Palais Lobkowitz",
+    "tr": "Lobkowitz Sarayı",
+    "en": "Lobkowicz Palace"
+   },
+   "lat": 50.08714,
+   "lon": 14.39808,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 26,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1282847",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/German_Embassy%2C_Prague%2C_back_side_with_garden-6587.jpg/960px-German_Embassy%2C_Prague%2C_back_side_with_garden-6587.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 493,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:German_Embassy,_Prague,_back_side_with_garden-6587.jpg"
+   }
+  },
+  {
+   "id": "r3367882",
+   "name": {
+    "de": "Wallgarten",
+    "tr": "zahrada Na Valech",
+    "en": "Garden on the Ramparts"
+   },
+   "lat": 50.09054,
+   "lon": 14.40282,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 26,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10857133",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Praha%2C_Zahrada_Na_Valech_01.jpg/960px-Praha%2C_Zahrada_Na_Valech_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 532,
+    "by": "Francesco Gasparetti",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha,_Zahrada_Na_Valech_01.jpg"
+   }
+  },
+  {
+   "id": "r6830822",
+   "name": {
+    "de": "Franziskanergarten",
+    "tr": "Františkánská zahrada",
+    "en": "Franciscan Garden"
+   },
+   "lat": 50.08215,
+   "lon": 14.42381,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 26,
+   "visit": 60,
+   "hours": "07:00-22:00",
+   "week": [
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12017758",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Praha%2C_Nov%C3%A9_M%C4%9Bsto%2C_Franti%C5%A1k%C3%A1nsk%C3%A1_zahrada_%26_PM_Sn%C4%9B%C5%BEn%C3%A1_01.jpg/960px-Praha%2C_Nov%C3%A9_M%C4%9Bsto%2C_Franti%C5%A1k%C3%A1nsk%C3%A1_zahrada_%26_PM_Sn%C4%9B%C5%BEn%C3%A1_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Thomas Quine",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha,_Nov%C3%A9_M%C4%9Bsto,_Franti%C5%A1k%C3%A1nsk%C3%A1_zahrada_%26_PM_Sn%C4%9B%C5%BEn%C3%A1_01.jpg"
+   }
+  },
+  {
+   "id": "n292754380",
+   "name": {
+    "de": "Gorlice",
+    "tr": "Gorlice",
+    "en": "Gorlice"
+   },
+   "lat": 50.06524,
+   "lon": 14.42122,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.praha-vysehrad.cz/",
+   "wikidata": "Q12766418",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Praha%2C_Vy%C5%A1ehrad%2C_pevnost%2C_s%C3%A1l_Gorlice.jpg/960px-Praha%2C_Vy%C5%A1ehrad%2C_pevnost%2C_s%C3%A1l_Gorlice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 531,
+    "by": "MONUDET",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha,_Vy%C5%A1ehrad,_pevnost,_s%C3%A1l_Gorlice.jpg"
+   }
+  },
+  {
+   "id": "n475376666",
+   "name": {
+    "de": "Zentrum für zeitgenössische Kunst DOX",
+    "tr": "Centrum současného umění DOX",
+    "en": "DOX - Centre for contemporary art"
+   },
+   "lat": 50.10679,
+   "lon": 14.44755,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Tu-Su 11:00-19:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.dox.cz/",
+   "wikidata": "Q11722838",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/DOX_Centre_for_Contemporary_Art.jpg/960px-DOX_Centre_for_Contemporary_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 500,
+    "by": "Jan Slavík",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DOX_Centre_for_Contemporary_Art.jpg"
+   }
+  },
+  {
+   "id": "w30475391",
+   "name": {
+    "de": "Ateliér Josefa Sudka",
+    "tr": "Ateliér Josefa Sudka",
+    "en": "Josef Sudek Studio"
+   },
+   "lat": 50.08244,
+   "lon": 14.40522,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Tu-Su 12:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.atelierjosefasudka.cz/",
+   "wikidata": "Q10858945",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Atelier_Josefa_Sudka_04.jpg/960px-Atelier_Josefa_Sudka_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 552,
+    "by": "Gampe",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Atelier_Josefa_Sudka_04.jpg"
+   }
+  },
+  {
+   "id": "r67245",
+   "name": {
+    "de": "Tyršův dům",
+    "tr": "Tyršův dům",
+    "en": "Tyršův dům"
+   },
+   "lat": 50.08351,
+   "lon": 14.40556,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 24,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12043597",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Mal%C3%A1_Strana_Michn%C5%AFv_pal%C3%A1c_2.jpg/960px-Mal%C3%A1_Strana_Michn%C5%AFv_pal%C3%A1c_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 471,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mal%C3%A1_Strana_Michn%C5%AFv_pal%C3%A1c_2.jpg"
+   }
+  },
+  {
+   "id": "r69197",
+   "name": {
+    "de": "Palais Vrtba",
+    "tr": "Vrtbovský Sarayı",
+    "en": "Vrtbovský palác"
+   },
+   "lat": 50.08663,
+   "lon": 14.40323,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 24,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2047207",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Karmelitsk%C3%A1%2C_Vrtbovsk%C3%BD_pal%C3%A1c_1.jpg/960px-Karmelitsk%C3%A1%2C_Vrtbovsk%C3%BD_pal%C3%A1c_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 860,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Karmelitsk%C3%A1,_Vrtbovsk%C3%BD_pal%C3%A1c_1.jpg"
+   }
+  },
+  {
+   "id": "r70483",
+   "name": {
+    "de": "Palais Nostitz",
+    "tr": "Nostitz Sarayı",
+    "en": "Nostitz Palace"
+   },
+   "lat": 50.08519,
+   "lon": 14.40585,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 24,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12041087",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Mal%C3%A1_Strana_Nostic%C5%AFv_pal%C3%A1c.jpg/960px-Mal%C3%A1_Strana_Nostic%C5%AFv_pal%C3%A1c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 476,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mal%C3%A1_Strana_Nostic%C5%AFv_pal%C3%A1c.jpg"
+   }
+  },
+  {
+   "id": "r74162",
+   "name": {
+    "de": "Palais Sternberg",
+    "tr": "Šternberský palác",
+    "en": "Šternberský palác"
+   },
+   "lat": 50.08876,
+   "lon": 14.40437,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 24,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10420041",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/%C5%A0ternbersk%C3%BD_pal%C3%A1c_2.JPG/960px-%C5%A0ternbersk%C3%BD_pal%C3%A1c_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 613,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C5%A0ternbersk%C3%BD_pal%C3%A1c_2.JPG"
+   }
+  },
+  {
+   "id": "r10507680",
+   "name": {
+    "de": "Kinský-Garten",
+    "tr": "Kinského zahrada",
+    "en": "Kinsky Garden"
+   },
+   "lat": 50.07847,
+   "lon": 14.39819,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 24,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3510321",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Praha%2C_Sm%C3%ADchov%2C_Kinsk%C3%A9ho_zahrada%2C_podzim.jpg/960px-Praha%2C_Sm%C3%ADchov%2C_Kinsk%C3%A9ho_zahrada%2C_podzim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 603,
+    "by": "I would appreciate being notified if you use my work outside Wikimedia. More of ",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha,_Sm%C3%ADchov,_Kinsk%C3%A9ho_zahrada,_podzim.jpg"
+   }
+  },
+  {
+   "id": "r13532417",
+   "name": {
+    "de": "Botanischer Garten",
+    "tr": "Botanická zahrada Univerzity Karlovy",
+    "en": "Botanic Garden of the Science Faculty, Charles University"
+   },
+   "lat": 50.07133,
+   "lon": 14.42154,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 24,
+   "visit": 60,
+   "hours": "Jan-Mar 10:00-18:00, Apr-Aug 10:00-19:30, Sep-Dec 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11235374",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Charles_University_Botanical_Garden%28greenhause%29.jpg/960px-Charles_University_Botanical_Garden%28greenhause%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Chmee2",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Charles_University_Botanical_Garden(greenhause).jpg"
+   }
+  },
+  {
+   "id": "r14172787",
+   "name": {
+    "de": "Havlíček-Anlagen",
+    "tr": "Havlíčkovy sady",
+    "en": "Havlíčkovy sady"
+   },
+   "lat": 50.06892,
+   "lon": 14.44443,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 24,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12019297",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Vinohrady_Gr%C3%B6bovka_park_1.jpg/960px-Vinohrady_Gr%C3%B6bovka_park_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 507,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vinohrady_Gr%C3%B6bovka_park_1.jpg"
+   }
+  },
+  {
+   "id": "n21634086",
+   "name": {
+    "de": "Florenz",
+    "tr": "Florenc",
+    "en": "Florenc"
+   },
+   "lat": 50.09097,
+   "lon": 14.43876,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q547822",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Ke_%C5%A0tvanici%2C_stanice_metra_Florenc.jpg/960px-Ke_%C5%A0tvanici%2C_stanice_metra_Florenc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Aktron",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ke_%C5%A0tvanici,_stanice_metra_Florenc.jpg"
+   }
+  },
+  {
+   "id": "n3300474761",
+   "name": {
+    "de": "Muzeum miniatur",
+    "tr": "Muzeum miniatur",
+    "en": "Museum of Miniatures"
+   },
+   "lat": 50.08727,
+   "lon": 14.38934,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.muzeumminiatur.cz/",
+   "wikidata": "Q85787150",
+   "img": null
+  },
+  {
+   "id": "n4039234202",
+   "name": {
+    "de": "mittelalterliche Brücke",
+    "tr": "Můstek",
+    "en": "medieval bridge"
+   },
+   "lat": 50.08437,
+   "lon": 14.42309,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 22,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12039461",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Na_m%C5%AFstku%2C_od_Ryt%C3%AD%C5%99sk%C3%A9_k_V%C3%A1clavsk%C3%A9mu_n%C3%A1m%C4%9Bst%C3%AD.jpg/960px-Na_m%C5%AFstku%2C_od_Ryt%C3%AD%C5%99sk%C3%A9_k_V%C3%A1clavsk%C3%A9mu_n%C3%A1m%C4%9Bst%C3%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "ŠJů (cs:ŠJů)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Na_m%C5%AFstku,_od_Ryt%C3%AD%C5%99sk%C3%A9_k_V%C3%A1clavsk%C3%A9mu_n%C3%A1m%C4%9Bst%C3%AD.jpg"
+   }
+  },
+  {
+   "id": "n4441181218",
+   "name": {
+    "de": "Nationalmuseum für Landwirtschaft",
+    "tr": "Národní zemědělské muzeum",
+    "en": "National Museum of Agriculture"
+   },
+   "lat": 50.09707,
+   "lon": 14.42324,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Tu-Su 09:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://nzm.cz/",
+   "wikidata": "Q12041679",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/N%C3%A1rodn%C3%AD_zem%C4%9Bd%C4%9Blsk%C3%A9_muzeum%2C_Praha.JPG/960px-N%C3%A1rodn%C3%AD_zem%C4%9Bd%C4%9Blsk%C3%A9_muzeum%2C_Praha.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Juan de Vojníkov",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:N%C3%A1rodn%C3%AD_zem%C4%9Bd%C4%9Blsk%C3%A9_muzeum,_Praha.JPG"
+   }
+  },
+  {
+   "id": "n7018902318",
+   "name": {
+    "de": "Podskalská celnice na Výtoni",
+    "tr": "Muzeum v podskalské celnici Na Výtoni",
+    "en": "Podskalí Customs House at Výtoň"
+   },
+   "lat": 50.06782,
+   "lon": 14.4155,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Sa-Su 10:00-18:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.muzeumprahy.cz/",
+   "wikidata": "Q12039034",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Praha%2C_V%C3%BDto%C5%88%2C_Celnice_EX.jpg/960px-Praha%2C_V%C3%BDto%C5%88%2C_Celnice_EX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Aktron",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha,_V%C3%BDto%C5%88,_Celnice_EX.jpg"
+   }
+  },
+  {
+   "id": "w24399672",
+   "name": {
+    "de": "Panorama der Schlacht bei Lipany",
+    "tr": "Maroldovo panorama",
+    "en": "Marold panorama of the Battle of Lipany"
+   },
+   "lat": 50.10665,
+   "lon": 14.42752,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Apr-Sep: Th-Su,PH 09:00-12:30,13:00-17:30",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://navystavisti.cz/areal/maroldovo-panorama/",
+   "wikidata": "Q8243754",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Skupina_bratrsk%C3%BDch_vojev%C5%AFdc%C5%AF.jpg/960px-Skupina_bratrsk%C3%BDch_vojev%C5%AFdc%C5%AF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 499,
+    "by": "Luděk Marold",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Skupina_bratrsk%C3%BDch_vojev%C5%AFdc%C5%AF.jpg"
+   }
+  },
+  {
+   "id": "w24984375",
+   "name": {
+    "de": "Alte Schloßstiege",
+    "tr": "Staré zámecké schody",
+    "en": "Old Castle Stairs"
+   },
+   "lat": 50.09203,
+   "lon": 14.40738,
+   "cats": [
+    "monument"
+   ],
+   "pop": 22,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12056224",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Star%C3%A9_z%C3%A1meck%C3%A9_schody_po_oprav%C4%9B_007.JPG/960px-Star%C3%A9_z%C3%A1meck%C3%A9_schody_po_oprav%C4%9B_007.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1067,
+    "by": "Juan de Vojníkov",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Star%C3%A9_z%C3%A1meck%C3%A9_schody_po_oprav%C4%9B_007.JPG"
+   }
+  },
+  {
+   "id": "w28910779",
+   "name": {
+    "de": "Portheimka",
+    "tr": "Portheimka",
+    "en": "Portheimka"
+   },
+   "lat": 50.07366,
+   "lon": 14.40405,
+   "cats": [
+    "monument"
+   ],
+   "pop": 22,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12046427",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Portheimka3.jpg/960px-Portheimka3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1101,
+    "by": "Matěj Baťha",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Portheimka3.jpg"
+   }
+  },
+  {
+   "id": "w31959178",
+   "name": {
+    "de": "Palais Kolowrat",
+    "tr": "Kolovratský Sarayı (Valdštejnská 10)",
+    "en": "Kolovratský palác"
+   },
+   "lat": 50.09075,
+   "lon": 14.4065,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 22,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12029863",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Mal%C3%A1_Strana_Vald%C5%A1tejnsk%C3%A1_Kolovratsk%C3%BD_pal%C3%A1c_7.jpg/960px-Mal%C3%A1_Strana_Vald%C5%A1tejnsk%C3%A1_Kolovratsk%C3%BD_pal%C3%A1c_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 737,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mal%C3%A1_Strana_Vald%C5%A1tejnsk%C3%A1_Kolovratsk%C3%BD_pal%C3%A1c_7.jpg"
+   }
+  },
+  {
+   "id": "w34173177",
+   "name": {
+    "de": "Ateliér Ladislava Šalouna",
+    "tr": "Ateliér Ladislava Šalouna",
+    "en": "Šalounova vila"
+   },
+   "lat": 50.07255,
+   "lon": 14.44947,
+   "cats": [
+    "monument"
+   ],
+   "pop": 22,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10396692",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/%C5%A0alounova_vila_4.jpg/960px-%C5%A0alounova_vila_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 491,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C5%A0alounova_vila_4.jpg"
+   }
+  },
+  {
+   "id": "w49811189",
+   "name": {
+    "de": "Táborská brána",
+    "tr": "Táborská brána",
+    "en": "Táborská brána"
+   },
+   "lat": 50.06171,
+   "lon": 14.42419,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 22,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q65007000",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Praha_2%2C_Pevnost_Vy%C5%A1ehrad_20170808_001.jpg/960px-Praha_2%2C_Pevnost_Vy%C5%A1ehrad_20170808_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1198,
+    "by": "Tilman2007",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha_2,_Pevnost_Vy%C5%A1ehrad_20170808_001.jpg"
+   }
+  },
+  {
+   "id": "w51718887",
+   "name": {
+    "de": "Leopoldstor",
+    "tr": "Leopoldova brána",
+    "en": "The Leopold Gate"
+   },
+   "lat": 50.06319,
+   "lon": 14.42164,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 22,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q65006977",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/008_Leopoldova_Br%C3%A1na_%28porta_de_Leopold%29.jpg/960px-008_Leopoldova_Br%C3%A1na_%28porta_de_Leopold%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1067,
+    "by": "Enfo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:008_Leopoldova_Br%C3%A1na_(porta_de_Leopold).jpg"
+   }
+  },
+  {
+   "id": "w210028549",
+   "name": {
+    "de": "Ledebur-Garten",
+    "tr": "Ledebourská zahrada",
+    "en": "Ledebour garden"
+   },
+   "lat": 50.09085,
+   "lon": 14.40488,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.palacove-zahrady.cz/",
+   "wikidata": "Q3388886",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Ledeburska_zahrada.jpg/960px-Ledeburska_zahrada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Pastorius",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ledeburska_zahrada.jpg"
+   }
+  },
+  {
+   "id": "w318302572",
+   "name": {
+    "de": "Hartiggarten",
+    "tr": "Hartigovská zahrada",
+    "en": "Hartig Garden"
+   },
+   "lat": 50.08962,
+   "lon": 14.4016,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3388885",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Hartigovska_zahr_shora_DSCN8144.JPG/960px-Hartigovska_zahr_shora_DSCN8144.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Sokoljan",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hartigovska_zahr_shora_DSCN8144.JPG"
+   }
+  },
+  {
+   "id": "w426294676",
+   "name": {
+    "de": "Palais Trauttmannsdorff",
+    "tr": "Trauttmansdorff Sarayı (Hradčany)",
+    "en": "Trauttmannsdorfský palác"
+   },
+   "lat": 50.08871,
+   "lon": 14.39346,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 22,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12059580",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Trautmannsdorffsk%C3%BD_%28Tr%C4%8Dk%C5%AFv%29_pal%C3%A1c.JPG/960px-Trautmannsdorffsk%C3%BD_%28Tr%C4%8Dk%C5%AFv%29_pal%C3%A1c.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "VitVit",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Trautmannsdorffsk%C3%BD_(Tr%C4%8Dk%C5%AFv)_pal%C3%A1c.JPG"
+   }
+  },
+  {
+   "id": "r73235",
+   "name": {
+    "de": "Palais Kaiserstein",
+    "tr": "Kaiserštejnský Sarayı",
+    "en": "Kaiserštejnský palác"
+   },
+   "lat": 50.08788,
+   "lon": 14.40503,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 22,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12027690",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Prague%2C_Czech_Republic%2C_April_2016_-_146.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "w": 800,
+    "h": 981,
+    "by": "Another Believer",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Prague,_Czech_Republic,_April_2016_-_146.JPG"
+   }
+  },
+  {
+   "id": "r2432483",
+   "name": {
+    "de": "Bretfeldovský palác",
+    "tr": "Bretfeldovský Sarayı",
+    "en": "Bretfeldovský palác"
+   },
+   "lat": 50.08826,
+   "lon": 14.39817,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 22,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11335864",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Bretfeldovsk%C3%BD_pal%C3%A1c_3.JPG/960px-Bretfeldovsk%C3%BD_pal%C3%A1c_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "VitVit",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bretfeldovsk%C3%BD_pal%C3%A1c_3.JPG"
+   }
+  },
+  {
+   "id": "r3372268",
+   "name": {
+    "de": "Chotek-Park",
+    "tr": "Chotkovy sady",
+    "en": "Chotkovy sady"
+   },
+   "lat": 50.09403,
+   "lon": 14.40742,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q37289798",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Praha%2C_Hrad%C4%8Dany%2C_Chotkovy_sady_04.jpg/960px-Praha%2C_Hrad%C4%8Dany%2C_Chotkovy_sady_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Daniel Baránek",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha,_Hrad%C4%8Dany,_Chotkovy_sady_04.jpg"
+   }
+  },
+  {
+   "id": "r6268802",
+   "name": {
+    "de": "Vrbnovský palác",
+    "tr": "Vrbnovský Sarayı",
+    "en": "Vrbnovský palác"
+   },
+   "lat": 50.08811,
+   "lon": 14.39232,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 22,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11940188",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Praha%2C_Hrad%C4%8Dany%2C_Vrbnovsk%C3%BD_pal%C3%A1c.JPG/960px-Praha%2C_Hrad%C4%8Dany%2C_Vrbnovsk%C3%BD_pal%C3%A1c.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "Sefjo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha,_Hrad%C4%8Dany,_Vrbnovsk%C3%BD_pal%C3%A1c.JPG"
+   }
+  },
+  {
+   "id": "r7455148",
+   "name": {
+    "de": "Rieger-Park",
+    "tr": "Riegrovy sady",
+    "en": "Rieger Gardens"
+   },
+   "lat": 50.08018,
+   "lon": 14.44124,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.prague.eu/en/object/places/508/rieger-gardens-riegrovy-sady",
+   "wikidata": "Q12049439",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Riegrovy_sady3.jpg/960px-Riegrovy_sady3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Chmee2",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Riegrovy_sady3.jpg"
+   }
+  },
+  {
+   "id": "r14239612",
+   "name": {
+    "de": "Laurenziberg-Park",
+    "tr": "Petřínské sady – Seminářská zahrada",
+    "en": "Petřín Gardens – Seminar Garden"
+   },
+   "lat": 50.08393,
+   "lon": 14.39975,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12051372",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Praha%2C_Mal%C3%A1_Strana%2C_Semin%C3%A1%C5%99sk%C3%A1_zahrada%2C_v%C3%BDhled_01.jpg/960px-Praha%2C_Mal%C3%A1_Strana%2C_Semin%C3%A1%C5%99sk%C3%A1_zahrada%2C_v%C3%BDhled_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Daniel Baránek",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha,_Mal%C3%A1_Strana,_Semin%C3%A1%C5%99sk%C3%A1_zahrada,_v%C3%BDhled_01.jpg"
+   }
+  },
+  {
+   "id": "r19469326",
+   "name": {
+    "de": "Waldsteingarten",
+    "tr": "Valdštejnská zahrada",
+    "en": "Waldstein Garden"
+   },
+   "lat": 50.09017,
+   "lon": 14.40757,
+   "cats": [
+    "history",
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": "Mo-Fr 07:30-19:00; Sa-Su 09:00-19:00",
+   "week": [
+    [
+     [
+      450,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10719191",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Mal%C3%A1_Strana_Vald%C5%A1tejnsk%C3%BD_pal%C3%A1c_ze_zahrady_7.jpg/960px-Mal%C3%A1_Strana_Vald%C5%A1tejnsk%C3%BD_pal%C3%A1c_ze_zahrady_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 489,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mal%C3%A1_Strana_Vald%C5%A1tejnsk%C3%BD_pal%C3%A1c_ze_zahrady_7.jpg"
+   }
+  },
+  {
+   "id": "n355003395",
+   "name": {
+    "de": "Galerie VIA ART",
+    "tr": "Galerie VIA ART",
+    "en": "Galerie Via Art"
+   },
+   "lat": 50.07557,
+   "lon": 14.41578,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.galerieviaart.com/",
+   "wikidata": "Q58023522",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Galerie_Via_Art.jpg/960px-Galerie_Via_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 477,
+    "by": "NoJin",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Galerie_Via_Art.jpg"
+   }
+  },
+  {
+   "id": "n355011255",
+   "name": {
+    "de": "Louvre",
+    "tr": "Louvre",
+    "en": "Café Louvre, Prague"
+   },
+   "lat": 50.08207,
+   "lon": 14.41873,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 19,
+   "visit": 75,
+   "hours": "Mo-Fr 08:00-23:30; Sa,Su 09:00-23:30",
+   "week": [
+    [
+     [
+      480,
+      1410
+     ]
+    ],
+    [
+     [
+      480,
+      1410
+     ]
+    ],
+    [
+     [
+      480,
+      1410
+     ]
+    ],
+    [
+     [
+      480,
+      1410
+     ]
+    ],
+    [
+     [
+      480,
+      1410
+     ]
+    ],
+    [
+     [
+      540,
+      1410
+     ]
+    ],
+    [
+     [
+      540,
+      1410
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.cafelouvre.cz/",
+   "wikidata": "Q12879009",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Praha_Caf%C3%A9_Louvre_kav%C3%A1rna.jpg/960px-Praha_Caf%C3%A9_Louvre_kav%C3%A1rna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 555,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha_Caf%C3%A9_Louvre_kav%C3%A1rna.jpg"
+   }
+  },
+  {
+   "id": "n626575494",
+   "name": {
+    "de": "Kavárna klubu Cross",
+    "tr": "Kavárna klubu Cross",
+    "en": "Cross Club Cafe"
+   },
+   "lat": 50.10822,
+   "lon": 14.44325,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 19,
+   "visit": 40,
+   "hours": "Mo-Su 00:00-02:00, 14:00-24:00",
+   "week": [
+    [
+     [
+      0,
+      120
+     ],
+     [
+      840,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      840,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      840,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      840,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      840,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      840,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      840,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.crossclub.cz/",
+   "wikidata": "Q19902165",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Cross_Club_%281%29.jpg/960px-Cross_Club_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 430,
+    "by": "Malyacko",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cross_Club_(1).jpg"
+   }
+  },
+  {
+   "id": "n1268946125",
+   "name": {
+    "de": "Chlupáčovo muzeum historie Země",
+    "tr": "Chlupáč Müzesi",
+    "en": "Chlupáč Museum"
+   },
+   "lat": 50.06875,
+   "lon": 14.42428,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Mo-Fr 08:00-12:00",
+   "week": [
+    [
+     [
+      480,
+      720
+     ]
+    ],
+    [
+     [
+      480,
+      720
+     ]
+    ],
+    [
+     [
+      480,
+      720
+     ]
+    ],
+    [
+     [
+      480,
+      720
+     ]
+    ],
+    [
+     [
+      480,
+      720
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.natur.cuni.cz/geologie/chlupacovo-muzeum",
+   "wikidata": "Q11725524",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Carnotaurus%2C_Chlup%C3%A1%C4%8D_Museum%2C_Prague-2.jpg/960px-Carnotaurus%2C_Chlup%C3%A1%C4%8D_Museum%2C_Prague-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 708,
+    "by": "Carnotaurus, Chlupáč Museum, Prague-2.jpg: Czech Wikipedia user Packa derivative",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Carnotaurus,_Chlup%C3%A1%C4%8D_Museum,_Prague-2.jpg"
+   }
+  },
+  {
+   "id": "n1302296817",
+   "name": {
+    "de": "Galerie Smečky",
+    "tr": "Galerie Smečky",
+    "en": "Galerie Smečky"
+   },
+   "lat": 50.07917,
+   "lon": 14.4273,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Tu-Sa 11:00-18:30",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1110
+     ]
+    ],
+    [
+     [
+      660,
+      1110
+     ]
+    ],
+    [
+     [
+      660,
+      1110
+     ]
+    ],
+    [
+     [
+      660,
+      1110
+     ]
+    ],
+    [
+     [
+      660,
+      1110
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.galeriesmecky.cz/",
+   "wikidata": "Q12018043",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Praha_Nove_Mesto_Ve_Smeckach_24.jpg/960px-Praha_Nove_Mesto_Ve_Smeckach_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "JiriMatejicek",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha_Nove_Mesto_Ve_Smeckach_24.jpg"
+   }
+  },
+  {
+   "id": "n2260242083",
+   "name": {
+    "de": "Galerie Deset - Waldesovo muzeum",
+    "tr": "Galerie Deset - Waldesovo muzeum",
+    "en": "Galerie Deset - Waldesovo muzeum"
+   },
+   "lat": 50.06877,
+   "lon": 14.45797,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "\"ouvert seulement pour des événements ponctuels.\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.galeriedeset.cz/",
+   "wikidata": "Q10838701",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Slovinsk%C3%A1_1%2C_galerie_Deset.jpg/960px-Slovinsk%C3%A1_1%2C_galerie_Deset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "ŠJů (cs:ŠJů)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Slovinsk%C3%A1_1,_galerie_Deset.jpg"
+   }
+  },
+  {
+   "id": "n3394024949",
+   "name": {
+    "de": "La Degustation Bohême Bourgeoise",
+    "tr": "La Degustation Bohême Bourgeoise",
+    "en": "La Degustation"
+   },
+   "lat": 50.09103,
+   "lon": 14.42511,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 19,
+   "visit": 75,
+   "hours": "Mo-Su 18:00-24:00,11:30-15:00",
+   "week": [
+    [
+     [
+      690,
+      900
+     ],
+     [
+      1080,
+      1440
+     ]
+    ],
+    [
+     [
+      690,
+      900
+     ],
+     [
+      1080,
+      1440
+     ]
+    ],
+    [
+     [
+      690,
+      900
+     ],
+     [
+      1080,
+      1440
+     ]
+    ],
+    [
+     [
+      690,
+      900
+     ],
+     [
+      1080,
+      1440
+     ]
+    ],
+    [
+     [
+      690,
+      900
+     ],
+     [
+      1080,
+      1440
+     ]
+    ],
+    [
+     [
+      690,
+      900
+     ],
+     [
+      1080,
+      1440
+     ]
+    ],
+    [
+     [
+      690,
+      900
+     ],
+     [
+      1080,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.ladegustation.cz/",
+   "wikidata": "Q6462192",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/La_Degustation.jpg/960px-La_Degustation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Cloudz679",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:La_Degustation.jpg"
+   }
+  },
+  {
+   "id": "n3572222293",
+   "name": {
+    "de": "Hrdlickas Museum des Menschen",
+    "tr": "Hrdličkovo muzeum člověka",
+    "en": "Hrdlicka Museum of Man"
+   },
+   "lat": 50.07253,
+   "lon": 14.42419,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "We-Fr 10:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://muzeumcloveka.cz/",
+   "wikidata": "Q50601866",
+   "img": null
+  },
+  {
+   "id": "n4676940692",
+   "name": {
+    "de": "Leica Gallery Prague",
+    "tr": "Galerie Leica",
+    "en": "Leica Gallery Prague"
+   },
+   "lat": 50.07936,
+   "lon": 14.42428,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-20:00; Sa-Su 11:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.lgp.cz/",
+   "wikidata": "Q12032899",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Leica_Gallery_Prague.JPG/960px-Leica_Gallery_Prague.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 1201,
+    "by": "Leicagalleryprague",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Leica_Gallery_Prague.JPG"
+   }
+  },
+  {
+   "id": "n4949583954",
+   "name": {
+    "de": "Kryt Folimanka",
+    "tr": "Kryt Folimanka",
+    "en": "Kryt Folimanka"
+   },
+   "lat": 50.06779,
+   "lon": 14.43243,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://krytfolimanka.cz/",
+   "wikidata": "Q68468392",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Praha_Nusle_Kryt_Folimanka_11.jpg/960px-Praha_Nusle_Kryt_Folimanka_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "JiriMatejicek",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha_Nusle_Kryt_Folimanka_11.jpg"
+   }
+  },
+  {
+   "id": "n9356155280",
+   "name": {
+    "de": "Muzeum fantastických iluzí",
+    "tr": "Muzeum fantastických iluzí",
+    "en": "Muzeum fantastických iluzí"
+   },
+   "lat": 50.08125,
+   "lon": 14.4244,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Mo-Su 09:00-21:00",
+   "week": [
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://muzeumfantastickychiluzi.cz/",
+   "wikidata": "Q110270641",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Muzeum_fantastick%C3%BDch_iluz%C3%AD%2C_Nov%C3%A9_M%C4%9Bsto%2C_Praha_7.jpg/960px-Muzeum_fantastick%C3%BDch_iluz%C3%AD%2C_Nov%C3%A9_M%C4%9Bsto%2C_Praha_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 601,
+    "by": "Fry72, Karel Frydrýšek",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Muzeum_fantastick%C3%BDch_iluz%C3%AD,_Nov%C3%A9_M%C4%9Bsto,_Praha_7.jpg"
+   }
+  },
+  {
+   "id": "n13970697417",
+   "name": {
+    "de": "Letenský zámeček",
+    "tr": "Letenský zámeček",
+    "en": "Letenský zámeček"
+   },
+   "lat": 50.09635,
+   "lon": 14.42555,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 19,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.letenskyzamecek.cz",
+   "wikidata": "Q12033109",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Praha%2C_Letensk%C3%BD_z%C3%A1me%C4%8Dek%2C_9.jpeg/960px-Praha%2C_Letensk%C3%BD_z%C3%A1me%C4%8Dek%2C_9.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 800,
+    "by": "Renardo la vulpo",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha,_Letensk%C3%BD_z%C3%A1me%C4%8Dek,_9.jpeg"
+   }
+  },
+  {
+   "id": "w25456828",
+   "name": {
+    "de": "Technisches Nationalmuseum",
+    "tr": "Národní technické muzeum",
+    "en": "National Technical Museum"
+   },
+   "lat": 50.09753,
+   "lon": 14.42482,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Tu-Su 09:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://ntm.cz/",
+   "wikidata": "Q1789383",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Praha%2C_Hole%C5%A1ovice%2C_zem%C4%9Bd%C4%9Blsk%C3%A9_a_technick%C3%A9_muzeum.JPG/960px-Praha%2C_Hole%C5%A1ovice%2C_zem%C4%9Bd%C4%9Blsk%C3%A9_a_technick%C3%A9_muzeum.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "I would appreciate being notified if you use my work outside Wikimedia. More of ",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha,_Hole%C5%A1ovice,_zem%C4%9Bd%C4%9Blsk%C3%A9_a_technick%C3%A9_muzeum.JPG"
+   }
+  },
+  {
+   "id": "w27124436",
+   "name": {
+    "de": "Seebergovský palác",
+    "tr": "Pachta von Rayhofen Sarayı (Celetná 31)",
+    "en": "Palác Pachtů z Rájova"
+   },
+   "lat": 50.08741,
+   "lon": 14.42667,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 19,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12043601",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Praha_Pachtovsk%C3%BD_pal%C3%A1c_Celetn%C3%A1_3.jpg/960px-Praha_Pachtovsk%C3%BD_pal%C3%A1c_Celetn%C3%A1_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 646,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha_Pachtovsk%C3%BD_pal%C3%A1c_Celetn%C3%A1_3.jpg"
+   }
+  },
+  {
+   "id": "w27581161",
+   "name": {
+    "de": "Großer Strahov Garten",
+    "tr": "Velká strahovská zahrada",
+    "en": "Large Strahov Garden"
+   },
+   "lat": 50.08569,
+   "lon": 14.39183,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11878867",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Strahovsk%C3%A1_zahrada%2C_kazatelna.jpg/960px-Strahovsk%C3%A1_zahrada%2C_kazatelna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "ŠJů (cs:ŠJů)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strahovsk%C3%A1_zahrada,_kazatelna.jpg"
+   }
+  },
+  {
+   "id": "w27805822",
+   "name": {
+    "de": "Palais Dietrichstein",
+    "tr": "Dietrichstein Sarayı",
+    "en": "Dietrichstein Palace"
+   },
+   "lat": 50.08117,
+   "lon": 14.41704,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 19,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11812136",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Praha_apo%C5%A1tolsk%C3%A1_nunciatura_4.jpg/960px-Praha_apo%C5%A1tolsk%C3%A1_nunciatura_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 969,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha_apo%C5%A1tolsk%C3%A1_nunciatura_4.jpg"
+   }
+  },
+  {
+   "id": "w29169087",
+   "name": {
+    "de": "Windischgrätzovský palác",
+    "tr": "Windischgrätz Sarayı",
+    "en": "Windischgrätzovský palác"
+   },
+   "lat": 50.08971,
+   "lon": 14.40932,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 19,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10856751",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Windischgr%C3%A4tzovsk%C3%BD_pal%C3%A1c%2C_Letensk%C3%A1.JPG/960px-Windischgr%C3%A4tzovsk%C3%BD_pal%C3%A1c%2C_Letensk%C3%A1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "VitVit",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Windischgr%C3%A4tzovsk%C3%BD_pal%C3%A1c,_Letensk%C3%A1.JPG"
+   }
+  },
+  {
+   "id": "w30790259",
+   "name": {
+    "de": "Turbovský palác",
+    "tr": "Turb Sarayı",
+    "en": "Palác Turbů"
+   },
+   "lat": 50.08601,
+   "lon": 14.40499,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 19,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12043613",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Pal%C3%A1c_Turb%C5%AF%2C_Mal%C3%A1_Strana_03.JPG/960px-Pal%C3%A1c_Turb%C5%AF%2C_Mal%C3%A1_Strana_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 955,
+    "by": "VitVit",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1c_Turb%C5%AF,_Mal%C3%A1_Strana_03.JPG"
+   }
+  },
+  {
+   "id": "w42743057",
+   "name": {
+    "de": "Palais des Albrecht Hložek von Žampach",
+    "tr": "Žampachlı Hložek Sarayı",
+    "en": "Palác Hložků ze Žampachu"
+   },
+   "lat": 50.09056,
+   "lon": 14.39393,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 19,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12043582",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Hrad%C4%8Dany_pal%C3%A1c_Hlo%C5%BEk%C5%AF_2.jpg/960px-Hrad%C4%8Dany_pal%C3%A1c_Hlo%C5%BEk%C5%AF_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 453,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hrad%C4%8Dany_pal%C3%A1c_Hlo%C5%BEk%C5%AF_2.jpg"
+   }
+  },
+  {
+   "id": "w51700613",
+   "name": {
+    "de": "Ziegeltor",
+    "tr": "Cihelná brána",
+    "en": "Brick Gate"
+   },
+   "lat": 50.06528,
+   "lon": 14.41915,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 19,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q65006969",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Vy%C5%A1ehrad_-_panoramio_%283%29.jpg/960px-Vy%C5%A1ehrad_-_panoramio_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Mister No",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vy%C5%A1ehrad_-_panoramio_(3).jpg"
+   }
+  },
+  {
+   "id": "w182828943",
+   "name": {
+    "de": "Šporkův palác",
+    "tr": "Šporkova Sarayı",
+    "en": "Šporkův palác"
+   },
+   "lat": 50.08782,
+   "lon": 14.3972,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 19,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10413936",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/%C5%A0pork%C5%AFv_pal%C3%A1c%2C_Mal%C3%A1_Strana_02.JPG/960px-%C5%A0pork%C5%AFv_pal%C3%A1c%2C_Mal%C3%A1_Strana_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "VitVit",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C5%A0pork%C5%AFv_pal%C3%A1c,_Mal%C3%A1_Strana_02.JPG"
+   }
+  },
+  {
+   "id": "w210028548",
+   "name": {
+    "de": "Kolowrat-Garten",
+    "tr": "Kolovratská zahrada",
+    "en": "Kolovratska Garden"
+   },
+   "lat": 50.09131,
+   "lon": 14.40579,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.palacove-zahrady.cz/",
+   "wikidata": "Q12029859",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Kolovratsk%C3%A1_zahrada_v_zim%C4%9B.jpg/960px-Kolovratsk%C3%A1_zahrada_v_zim%C4%9B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 598,
+    "by": "Matěj Orlický",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kolovratsk%C3%A1_zahrada_v_zim%C4%9B.jpg"
+   }
+  },
+  {
+   "id": "w220077991",
+   "name": {
+    "de": "Vršovický skanzen",
+    "tr": "Vršovický skanzen",
+    "en": "Vršovický skanzen"
+   },
+   "lat": 50.06814,
+   "lon": 14.45266,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.etp.cz/site/skanzen/index.html",
+   "wikidata": "Q11775192",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Vr%C5%A1ovice%2C_Pod_stupni_8_a_10.jpg/960px-Vr%C5%A1ovice%2C_Pod_stupni_8_a_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "ŠJů (cs:ŠJů)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vr%C5%A1ovice,_Pod_stupni_8_a_10.jpg"
+   }
+  },
+  {
+   "id": "w251243579",
+   "name": {
+    "de": "Fíkovna",
+    "tr": "Fíkovna",
+    "en": "Fighouse"
+   },
+   "lat": 50.09319,
+   "lon": 14.40508,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12017952",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Praha%2C_Kr%C3%A1lovsk%C3%A1_zahrada%2C_f%C3%ADkovna.JPG/960px-Praha%2C_Kr%C3%A1lovsk%C3%A1_zahrada%2C_f%C3%ADkovna.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "Juandev",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha,_Kr%C3%A1lovsk%C3%A1_zahrada,_f%C3%ADkovna.JPG"
+   }
+  },
+  {
+   "id": "r60019",
+   "name": {
+    "de": "Palais Kaunitz",
+    "tr": "Kounic Sarayı",
+    "en": "Kounic Palace (Lesser Town)"
+   },
+   "lat": 50.08714,
+   "lon": 14.40543,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 19,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12031195",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Mosteck%C3%A1_Kounic%C5%AFv_pal%C3%A1c_1.jpg/960px-Mosteck%C3%A1_Kounic%C5%AFv_pal%C3%A1c_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 639,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mosteck%C3%A1_Kounic%C5%AFv_pal%C3%A1c_1.jpg"
+   }
+  },
+  {
+   "id": "r66554",
+   "name": {
+    "de": "Harrachovský palác",
+    "tr": "Harrachovský Sarayı",
+    "en": "Harrachovský palác"
+   },
+   "lat": 50.08393,
+   "lon": 14.42903,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 19,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12019245",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Praha_Harrach_2017_1.jpg/960px-Praha_Harrach_2017_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 454,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praha_Harrach_2017_1.jpg"
+   }
+  },
+  {
+   "id": "r2432481",
+   "name": {
+    "de": "palác Pánů z Hradce",
+    "tr": "Hradec Lordları Sarayı",
+    "en": "Palác pánů z Hradce"
+   },
+   "lat": 50.08906,
+   "lon": 14.40045,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 19,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12043618",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/PrahaKolovrat06.jpg/960px-PrahaKolovrat06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 554,
+    "by": "Martin Šanda (Šandík)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:PrahaKolovrat06.jpg"
+   }
+  },
+  {
+   "id": "r14239611",
+   "name": {
+    "de": "Růžový sad",
+    "tr": "Růžový sad",
+    "en": "Rose Garden"
+   },
+   "lat": 50.08154,
+   "lon": 14.39652,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q8502665",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Pet%C5%99%C3%ADn%2C_R%C5%AF%C5%BEov%C3%BD_sad_a_%C5%A0tef%C3%A1nikova_hv%C4%9Bzd%C3%A1rna_%2801%29.jpg/960px-Pet%C5%99%C3%ADn%2C_R%C5%AF%C5%BEov%C3%BD_sad_a_%C5%A0tef%C3%A1nikova_hv%C4%9Bzd%C3%A1rna_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 600,
+    "by": "ŠJů (cs:ŠJů)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pet%C5%99%C3%ADn,_R%C5%AF%C5%BEov%C3%BD_sad_a_%C5%A0tef%C3%A1nikova_hv%C4%9Bzd%C3%A1rna_(01).jpg"
+   }
+  },
+  {
+   "id": "n288743366",
+   "name": {
+    "de": "Masarykova vyhlídka",
+    "tr": "Masarykova vyhlídka",
+    "en": "Masaryk lookout, Praha"
+   },
+   "lat": 50.09159,
+   "lon": 14.39512,
+   "cats": [
+    "view"
+   ],
+   "pop": 15,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q111630477",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Jelen%C3%AD_p%C5%99%C3%ADkop_-_Masarykova_vyhl%C3%ADdka_02.jpg/960px-Jelen%C3%AD_p%C5%99%C3%ADkop_-_Masarykova_vyhl%C3%ADdka_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 360,
+    "by": "Dobroš",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jelen%C3%AD_p%C5%99%C3%ADkop_-_Masarykova_vyhl%C3%ADdka_02.jpg"
+   }
+  },
+  {
+   "id": "n296587523",
+   "name": {
+    "de": "Muzeum Kouzlo starých časů",
+    "tr": "Muzeum Kouzlo starých časů",
+    "en": "Old Times Museum"
+   },
+   "lat": 50.09143,
+   "lon": 14.40889,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://kouzlostarychcasu.com",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n296618507",
+   "name": {
+    "de": "Galerie Troba",
+    "tr": "Galerie Troba",
+    "en": "Galerie Troba"
+   },
+   "lat": 50.08031,
+   "lon": 14.45327,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n359898911",
+   "name": {
+    "de": "Demínka",
+    "tr": "Demínka",
+    "en": "Demínka"
+   },
+   "lat": 50.07716,
+   "lon": 14.43142,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 15,
+   "visit": 75,
+   "hours": "Mo-Fr 11:00-23:00; Sa,Su 12:00-23:00",
+   "week": [
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      720,
+      1380
+     ]
+    ],
+    [
+     [
+      720,
+      1380
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.deminka.com",
+   "wikidata": "Q20755448",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Deminka-11-2018-praha.jpg/960px-Deminka-11-2018-praha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "w": 800,
+    "h": 533,
+    "by": "The photonaut",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Deminka-11-2018-praha.jpg"
+   }
+  },
+  {
+   "id": "n390278818",
+   "name": {
+    "de": "Galerie Vyšehrad",
+    "tr": "Galerie Vyšehrad",
+    "en": "Vyšehrad Gallery"
+   },
+   "lat": 50.06357,
+   "lon": 14.41646,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.praha-vysehrad.cz/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1301735321",
+   "name": {
+    "de": "Galerie České pojišťovny",
+    "tr": "Galerie České pojišťovny",
+    "en": "Galerie České pojišťovny"
+   },
+   "lat": 50.08062,
+   "lon": 14.42041,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.galeriecpoj.cz",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1302140338",
+   "name": {
+    "de": "Galerie Zlatá lilie",
+    "tr": "Galerie Zlatá lilie",
+    "en": "Galerie Zlatá lilie"
+   },
+   "lat": 50.0863,
+   "lon": 14.41953,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-22:00",
+   "week": [
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.galeriezlatalilie.cz",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1302346548",
+   "name": {
+    "de": "Galerie Scarabeus",
+    "tr": "Galerie Scarabeus",
+    "en": "Galerie Scarabeus"
+   },
+   "lat": 50.10094,
+   "lon": 14.41724,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "Mo-Su 11:00-18:00",
+   "week": [
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://galeriescarabeus.cz/",
+   "wikidata": null,
+   "img": null
+  }
+ ],
+ "fingerprint": "3858aaa8e6f8",
+ "updated": "2026-11-28"
+}
