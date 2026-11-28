@@ -13,7 +13,7 @@ import OpeningHours from "opening_hours";
 
 const ROOT = path.join(path.dirname(new URL(import.meta.url).pathname), "..");
 const OUT = path.join(ROOT, "content", "cities");
-const UA = "RotavaCityPlanner/0.1 (data sync; contact via repository)";
+const UA = "RotavaCityPlanner/0.2 (https://github.com/yildirimavam55-glitch/Retova; weekly data sync)";
 const OVERPASS = process.env.OVERPASS_URL || "https://overpass-api.de/api/interpreter";
 const MAX_POIS = 160;
 const LANGS = ["de", "tr", "en"];
@@ -23,12 +23,15 @@ const only = process.argv.slice(2);
 const cities = cfg.cities.filter((c) => (only.length ? only.includes(c.slug) : c.active));
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-async function http(url, opts = {}, tries = 3) {
+// Bei 429/5xx warten (Retry-After beachten) und erneut versuchen
+async function http(url, opts = {}, tries = 6) {
   for (let i = 1; i <= tries; i++) {
-    const res = await fetch(url, { ...opts, headers: { "User-Agent": UA, ...(opts.headers || {}) } });
+    const res = await fetch(url, { ...opts, headers: { "User-Agent": UA, "Api-User-Agent": UA, ...(opts.headers || {}) } });
     if (res.ok) return res.json();
     if (i === tries || ![429, 502, 503, 504].includes(res.status)) throw new Error(`${res.status} ${url.slice(0, 80)}`);
-    await sleep(15000 * i);
+    const wait = Math.min(120, Number(res.headers.get("retry-after")) || 20 * i);
+    console.log(`  ${res.status}, warte ${wait} s (Versuch ${i}/${tries})`);
+    await sleep(wait * 1000);
   }
 }
 
@@ -80,7 +83,7 @@ async function wikidata(ids) {
         enTitle: links.enwiki?.title || null,
       };
     }
-    await sleep(500);
+    await sleep(1500);
   }
   return out;
 }
@@ -215,4 +218,7 @@ fs.writeFileSync(idxFile, JSON.stringify(idx, null, 2) + "\n");
 
 console.log("\nBericht:");
 results.forEach((r) => console.log(`  ${r.slug}: ${r.count} Orte, ${r.withHours} mit Öffnungszeiten${r.ready ? "" : " (noch nicht freigeschaltet)"}`));
-if (results.length < cities.length) process.exitCode = 1;
+// Teilerfolg wird gespeichert; fehlgeschlagene Städte als Warnung melden, beim nächsten Lauf erneut versucht
+const failed = cities.filter((c) => !results.some((r) => r.slug === c.slug)).map((c) => c.slug);
+if (failed.length) console.log(`::warning::Nicht aktualisiert: ${failed.join(", ")} (nächster Lauf versucht es erneut)`);
+if (!results.length) process.exitCode = 1;
