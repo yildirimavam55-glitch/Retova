@@ -1,4 +1,4 @@
-# Rotava – Daten-Abgleich (OpenStreetMap + Wikidata)
+# Retova – Daten-Abgleich (OpenStreetMap + Wikidata)
 # Wöchentlich alle aktiven Städte; von Hand auch einzelne Städte (Feld "Städte").
 name: Daten abgleichen
 
@@ -35,7 +35,7 @@ jobs:
       - name: Änderungen speichern
         id: commit
         run: |
-          git config user.name "rotava-bot"
+          git config user.name "retova-bot"
           git config user.email "actions@users.noreply.github.com"
           git add content/cities
           if git diff --cached --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; echo "Keine Änderungen."; exit 0; fi

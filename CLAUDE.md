@@ -1,6 +1,6 @@
-# Rotava – Projektkontext (kurz)
+# Retova – Projektkontext (kurz)
 
-Kostenloser Routenplaner für Städtereisen (Arbeitsname „Rotava“, nur in `content/site.json` ändern). Zweck: Traffic aufbauen und Besucher über eine gekennzeichnete Anzeige zur eSIM-Plattform führen. Eigene Marke, eigenes Repo, keine technische Verbindung zur eSIM-Plattform außer dem Anzeige-Link. Nutzer schreibt DE/TR.
+Kostenloser Routenplaner für Städtereisen (Arbeitsname „Retova“, nur in `content/site.json` ändern). Zweck: Traffic aufbauen und Besucher über eine gekennzeichnete Anzeige zur eSIM-Plattform führen. Eigene Marke, eigenes Repo, keine technische Verbindung zur eSIM-Plattform außer dem Anzeige-Link. Nutzer schreibt DE/TR.
 
 ## Grundregeln
 - Keine Fremd-CDNs: Schrift (Overpass, OFL) liegt in `fonts/`. CSP in jeder HTML-Seite erlaubt nur `'self'`. Keine `style=`-Attribute und kein Inline-JS (CSP) → Farben über Klassen `.c1`–`.c7`.

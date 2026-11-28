@@ -13,7 +13,7 @@ import OpeningHours from "opening_hours";
 
 const ROOT = path.join(path.dirname(new URL(import.meta.url).pathname), "..");
 const OUT = path.join(ROOT, "content", "cities");
-const UA = "RotavaCityPlanner/0.2 (https://github.com/yildirimavam55-glitch/Retova; weekly data sync)";
+const UA = "RetovaCityPlanner/0.3 (https://github.com/yildirimavam55-glitch/Retova; weekly data sync)";
 const OVERPASS = process.env.OVERPASS_URL || "https://overpass-api.de/api/interpreter";
 const MAX_POIS = 160;
 const LANGS = ["de", "tr", "en"];
@@ -42,7 +42,9 @@ function overpassQuery([s, w, n, e]) {
     nwr["tourism"~"^(attraction|museum|gallery|viewpoint|zoo|aquarium)$"]["name"]${b};
     nwr["historic"~"^(castle|palace|fort|monument|ruins|city_gate|archaeological_site|tower)$"]["name"]${b};
     nwr["amenity"="place_of_worship"]["wikidata"]${b};
-    nwr["leisure"~"^(park|garden)$"]["wikidata"]${b};
+    nwr["leisure"~"^(park|garden|nature_reserve)$"]["wikidata"]${b};
+    nwr["natural"~"^(beach|peak|wood)$"]["name"]["wikidata"]${b};
+    nwr["amenity"~"^(cafe|restaurant)$"]["name"]["wikidata"]${b};
     nwr["amenity"="marketplace"]["name"]${b};
     nwr["place"~"^(neighbourhood|quarter)$"]["wikidata"]${b};
   );out center tags;`;
@@ -58,21 +60,23 @@ function categories(t) {
   if (["castle", "palace"].includes(t.historic) || t.castle_type === "palace") c.add("palace");
   if (["monument", "city_gate", "tower"].includes(t.historic) || t.tourism === "attraction") c.add("monument");
   if (t.amenity === "place_of_worship") c.add("religion");
-  if (["park", "garden"].includes(t.leisure)) c.add("park");
+  if (["park", "garden", "nature_reserve"].includes(t.leisure) || ["beach", "peak", "wood"].includes(t.natural)) { c.add("park"); c.add("nature"); }
+  if (t.amenity === "cafe") c.add("cafe");
+  if (t.amenity === "restaurant") { c.add("restaurant"); c.add("food"); }
   if (t.amenity === "marketplace") { c.add("market"); c.add("food"); }
   if (t.place) c.add("quarter");
   if (t.natural === "water" || t.waterway || /pier|ferry/i.test(t.name || "")) c.add("water");
   return [...c];
 }
 
-const VISIT = { museum: 90, palace: 120, art: 75, religion: 30, market: 45, park: 45, view: 25, quarter: 75, monument: 25, history: 40, water: 45 };
-const visitFor = (cats) => Math.max(...cats.map((c) => VISIT[c] || 30), 20);
+const VISIT = { restaurant: 75, cafe: 40, nature: 60, museum: 90, palace: 120, art: 75, religion: 30, market: 45, park: 45, view: 25, quarter: 75, monument: 25, history: 40, water: 45 };
+const visitFor = (cats) => cats.includes("restaurant") ? 75 : cats.includes("cafe") ? 40 : Math.max(...cats.map((c) => VISIT[c] || 30), 20);
 
 // ---------- 2. Wikidata: Namen + Beliebtheit (Anzahl Wikipedia-Sprachen) ----------
 async function wikidata(ids) {
   const out = {};
   for (let i = 0; i < ids.length; i += 50) {
-    const q = new URLSearchParams({ action: "wbgetentities", ids: ids.slice(i, i + 50).join("|"), props: "labels|sitelinks", languages: LANGS.join("|"), format: "json" });
+    const q = new URLSearchParams({ action: "wbgetentities", ids: ids.slice(i, i + 50).join("|"), props: "labels|sitelinks|claims", languages: LANGS.join("|"), format: "json" });
     const j = await http(`https://www.wikidata.org/w/api.php?${q}`);
     for (const [id, e] of Object.entries(j.entities || {})) {
       if (e.missing !== undefined) continue;
@@ -81,6 +85,7 @@ async function wikidata(ids) {
         labels: Object.fromEntries(LANGS.map((l) => [l, e.labels?.[l]?.value]).filter(([, v]) => v)),
         sitelinks: Object.keys(links).filter((k) => k.endsWith("wiki") && !k.startsWith("commons")).length,
         enTitle: links.enwiki?.title || null,
+        image: e.claims?.P18?.[0]?.mainsnak?.datavalue?.value || null, // Dateiname auf Wikimedia Commons
       };
     }
     await sleep(1500);
@@ -97,6 +102,29 @@ async function pageviews(title) {
     const j = await http(`https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/${encodeURIComponent(title.replace(/ /g, "_"))}/monthly/${f(start)}/${f(end)}`, {}, 1);
     return (j.items || []).reduce((s, x) => s + x.views, 0);
   } catch { return 0; }
+}
+
+// Fotos von Wikimedia Commons: Vorschaubild + Urheber + Lizenz (Pflichtangaben für die Namensnennung)
+const strip = (h) => String(h || "").replace(/<[^>]*>/g, "").replace(/\s+/g, " ").trim();
+async function commons(files) {
+  const out = {};
+  const list = [...new Set(files.filter(Boolean))];
+  for (let i = 0; i < list.length; i += 40) {
+    const q = new URLSearchParams({ action: "query", titles: list.slice(i, i + 40).map((f) => "File:" + f).join("|"), prop: "imageinfo", iiprop: "url|extmetadata", iiurlwidth: "800", iiextmetadatafilter: "Artist|LicenseShortName|LicenseUrl", format: "json", formatversion: "2" });
+    const j = await http(`https://commons.wikimedia.org/w/api.php?${q}`);
+    const norm = Object.fromEntries((j.query?.normalized || []).map((n) => [n.to, n.from]));
+    for (const pg of j.query?.pages || []) {
+      const ii = pg.imageinfo?.[0];
+      if (!ii?.thumburl) continue;
+      const m = ii.extmetadata || {};
+      const lic = strip(m.LicenseShortName?.value);
+      if (!lic) continue; // ohne Lizenzangabe kein Foto
+      const name = (norm[pg.title] || pg.title).replace(/^File:/, "");
+      out[name] = { src: ii.thumburl, w: ii.thumbwidth, h: ii.thumbheight, by: strip(m.Artist?.value).slice(0, 80) || "Wikimedia Commons", lic, page: ii.descriptionurl };
+    }
+    await sleep(1000);
+  }
+  return out;
 }
 
 // ---------- 3. Öffnungszeiten → typische Woche (Mo–So, Minuten ab Mitternacht) ----------
@@ -137,8 +165,8 @@ function labelMatches(t, labels) {
   if (!osm.size || !wd.length) return true;
   return wd.some((w) => osm.has(w) || [...osm].some((o) => o.slice(0, 5) === w.slice(0, 5)));
 }
-const mainCat = (x) => ["quarter", "religion", "park", "museum", "market", "view", "palace", "monument", "history"].find((c) => x.cats.includes(c)) || x.cats[0];
-const CAT_MAX = { quarter: 20, religion: 28, park: 24, monument: 50 }; // Vielfalt: keine Kategorie dominiert
+const mainCat = (x) => ["restaurant", "cafe", "quarter", "religion", "park", "museum", "market", "view", "palace", "monument", "history"].find((c) => x.cats.includes(c)) || x.cats[0];
+const CAT_MAX = { quarter: 20, religion: 28, park: 24, monument: 50, restaurant: 25, cafe: 20 }; // Vielfalt: keine Kategorie dominiert
 function pickVaried(sorted) {
   const out = [], names = new Set(), perCat = {};
   for (const x of sorted) {
@@ -190,6 +218,7 @@ async function syncCity(city) {
   // Ohne Wikidata-Eintrag nur Museen und Aussichtspunkte behalten
   items = items.filter((x) => x.w || ["museum", "viewpoint"].includes(x.t.tourism)).sort((a, b) => b.raw - a.raw);
   items = pickVaried(items);
+  const photos = await commons(items.filter((x) => x.wdMatch).map((x) => x.w?.image).map((f) => f && f.replace(/_/g, " ")));
 
   for (const x of items.slice(0, 80)) {
     if (x.w?.enTitle) { x.views = await pageviews(x.w.enTitle); await sleep(120); }
@@ -219,6 +248,7 @@ async function syncCity(city) {
       desc: o.desc || prevById.get(x.id)?.desc || null,
       web: t.website || t["contact:website"] || null,
       wikidata: t.wikidata || null,
+      img: (x.wdMatch && x.w?.image && photos[x.w.image.replace(/_/g, " ")]) || null,
     };
     p.week = typicalWeek(p.hours, p.lat, p.lon, city.country);
     if (o.hide) return null;
@@ -231,9 +261,9 @@ async function syncCity(city) {
   const fp = crypto.createHash("sha1").update(JSON.stringify(out)).digest("hex").slice(0, 12);
   const changed = prev.fingerprint !== fp;
   if (changed) fs.writeFileSync(file, JSON.stringify({ ...out, fingerprint: fp, updated: new Date().toISOString().slice(0, 10) }, null, 1) + "\n");
-  const withHours = pois.filter((p) => p.week).length;
-  console.log(`${pois.length} Orte, ${withHours} mit Öffnungszeiten, ${changed ? "geändert" : "unverändert"}`);
-  return { slug: city.slug, count: pois.length, withHours, ready: pois.length >= 15 };
+  const withHours = pois.filter((p) => p.week).length, withImg = pois.filter((p) => p.img).length;
+  console.log(`${pois.length} Orte, ${withHours} mit Öffnungszeiten, ${withImg} mit Foto, ${changed ? "geändert" : "unverändert"}`);
+  return { slug: city.slug, count: pois.length, withHours, withImg, ready: pois.length >= 15 };
 }
 
 const results = [];
@@ -250,13 +280,23 @@ for (const c of cfg.cities) {
   if (!e) { e = { slug: c.slug }; idx.cities.push(e); }
   Object.assign(e, { country: c.country, name: c.name });
   const r = results.find((x) => x.slug === c.slug);
-  if (r) Object.assign(e, { ready: r.ready, count: r.count });
+  if (r) Object.assign(e, { ready: r.ready, count: r.count, withHours: r.withHours, withImg: r.withImg });
 }
+// Titelfotos der Städte
+try {
+  const wdc = await wikidata(cfg.cities.map((c) => c.wikidata).filter(Boolean));
+  const ph = await commons(Object.values(wdc).map((w) => w.image && w.image.replace(/_/g, " ")));
+  for (const c of cfg.cities) {
+    const img = wdc[c.wikidata]?.image && ph[wdc[c.wikidata].image.replace(/_/g, " ")];
+    const e = idx.cities.find((x) => x.slug === c.slug);
+    if (img && e) e.img = img;
+  }
+} catch (e) { console.log("Stadtfotos: " + e.message); }
 idx.updated = new Date().toISOString().slice(0, 10);
 fs.writeFileSync(idxFile, JSON.stringify(idx, null, 2) + "\n");
 
 console.log("\nBericht:");
-results.forEach((r) => console.log(`  ${r.slug}: ${r.count} Orte, ${r.withHours} mit Öffnungszeiten${r.ready ? "" : " (noch nicht freigeschaltet)"}`));
+results.forEach((r) => console.log(`  ${r.slug}: ${r.count} Orte, ${r.withHours} mit Öffnungszeiten, ${r.withImg} mit Foto${r.ready ? "" : " (noch nicht freigeschaltet)"}`));
 // Teilerfolg wird gespeichert; fehlgeschlagene Städte als Warnung melden, beim nächsten Lauf erneut versucht
 const failed = cities.filter((c) => !results.some((r) => r.slug === c.slug)).map((c) => c.slug);
 if (failed.length) console.log(`::warning::Nicht aktualisiert: ${failed.join(", ")} (nächster Lauf versucht es erneut)`);

@@ -1,4 +1,4 @@
-/* Rotava – rendert Startseite und Planseite. Inhalte aus content/*.json, Algorithmus in planner.js. */
+/* Retova – rendert Startseite und Planseite. Inhalte aus content/*.json, Algorithmus in planner.js. */
 (async function () {
   "use strict";
   const $ = (s, el = document) => el.querySelector(s);
