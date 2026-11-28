@@ -1,0 +1,5348 @@
+{
+ "slug": "dresden",
+ "country": "DE",
+ "tz": "Europe/Berlin",
+ "demo": false,
+ "name": {
+  "de": "Dresden",
+  "tr": "Dresden",
+  "en": "Dresden"
+ },
+ "center": [
+  51.048,
+  13.7383
+ ],
+ "pois": [
+  {
+   "id": "w23040893",
+   "name": {
+    "de": "Frauenkirche",
+    "tr": "Frauenkirche",
+    "en": "Church of Our Lady"
+   },
+   "lat": 51.05195,
+   "lon": 13.74161,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 100,
+   "visit": 40,
+   "hours": "Mo-Fr 10:00-12:00,13:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      720
+     ],
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      780,
+      1080
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.frauenkirche-dresden.de/",
+   "wikidata": "Q157229",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/100130_150006_Dresden_Frauenkirche_winter_blue_sky-2.jpg/960px-100130_150006_Dresden_Frauenkirche_winter_blue_sky-2.jpg",
+    "w": 800,
+    "h": 1186,
+    "by": "Netopyr",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:100130_150006_Dresden_Frauenkirche_winter_blue_sky-2.jpg"
+   }
+  },
+  {
+   "id": "w242422333",
+   "name": {
+    "de": "Zwinger",
+    "tr": "Zwingergarten",
+    "en": "Zwinger"
+   },
+   "lat": 51.05356,
+   "lon": 13.73257,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 97,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q155107",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Zwinger_Dresden_Innenhof.jpg/960px-Zwinger_Dresden_Innenhof.jpg",
+    "w": 800,
+    "h": 1005,
+    "by": "--Immanuel Giel 11:54, 22 September 2005 (UTC)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zwinger_Dresden_Innenhof.jpg"
+   }
+  },
+  {
+   "id": "w242305584",
+   "name": {
+    "de": "Semperoper",
+    "tr": "Semperoper",
+    "en": "Semperoper"
+   },
+   "lat": 51.05454,
+   "lon": 13.73518,
+   "cats": [
+    "monument"
+   ],
+   "pop": 95,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.semperoper.de/",
+   "wikidata": "Q127097",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Dresden_-_Semperoper_-_2013.jpg/960px-Dresden_-_Semperoper_-_2013.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Avda",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden_-_Semperoper_-_2013.jpg"
+   }
+  },
+  {
+   "id": "n498754143",
+   "name": {
+    "de": "Gemäldegalerie Alte Meister",
+    "tr": "Gemäldegalerie Alte Meister",
+    "en": "Gemäldegalerie Alte Meister"
+   },
+   "lat": 51.05347,
+   "lon": 13.73464,
+   "cats": [
+    "museum"
+   ],
+   "pop": 93,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.skd.museum/de/museen-institutionen/zwinger-mit-semperbau/gemaeldegalerie-alte-meister/index.html",
+   "wikidata": "Q4890",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Dresden-Zwinger-Courtyard.11.JPG/960px-Dresden-Zwinger-Courtyard.11.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Ingersoll",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden-Zwinger-Courtyard.11.JPG"
+   }
+  },
+  {
+   "id": "r5764",
+   "name": {
+    "de": "Residenzschloss Dresden",
+    "tr": "Dresden Kalesi",
+    "en": "Dresden Castle"
+   },
+   "lat": 51.05257,
+   "lon": 13.73694,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 91,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.skd.museum/de/museen-institutionen/residenzschloss/",
+   "wikidata": "Q167314",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/DD-Schloss-gp.jpg/960px-DD-Schloss-gp.jpg",
+    "w": 800,
+    "h": 475,
+    "by": "User:Kolossos",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DD-Schloss-gp.jpg"
+   }
+  },
+  {
+   "id": "r3288098",
+   "name": {
+    "de": "Brühlsche Terrasse",
+    "tr": "Brühlsche Terrasse",
+    "en": "Brühl's Terrace"
+   },
+   "lat": 51.05341,
+   "lon": 13.74129,
+   "cats": [
+    "monument"
+   ],
+   "pop": 77,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.festung-dresden.de/de/bruehlsche_terrasse/",
+   "wikidata": "Q25711",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Dresden_Elbterrasse.jpg/960px-Dresden_Elbterrasse.jpg",
+    "w": 800,
+    "h": 462,
+    "by": "Immanuel Giel",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden_Elbterrasse.jpg"
+   }
+  },
+  {
+   "id": "n1721722077",
+   "name": {
+    "de": "Galerie Neue Meister",
+    "tr": "Galerie Neue Meister",
+    "en": "Galerie Neue Meister"
+   },
+   "lat": 51.05227,
+   "lon": 13.74445,
+   "cats": [
+    "museum"
+   ],
+   "pop": 77,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q472706",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/AlbertinumDresden.jpg/960px-AlbertinumDresden.jpg",
+    "w": 800,
+    "h": 1205,
+    "by": "Flickr user Ben Unleashed!",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:AlbertinumDresden.jpg"
+   }
+  },
+  {
+   "id": "w1087238064",
+   "name": {
+    "de": "Kreuzkirche",
+    "tr": "Kreuzkirche",
+    "en": "Kreuzkirche"
+   },
+   "lat": 51.04873,
+   "lon": 13.73922,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 77,
+   "visit": 40,
+   "hours": "Mo 11:00-18:00; Tu-Fr 11:00-15:00; Sa,Su 11:00-15:00",
+   "week": [
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      900
+     ]
+    ],
+    [
+     [
+      660,
+      900
+     ]
+    ],
+    [
+     [
+      660,
+      900
+     ]
+    ],
+    [
+     [
+      660,
+      900
+     ]
+    ],
+    [
+     [
+      660,
+      900
+     ]
+    ],
+    [
+     [
+      660,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.kreuzkirche-dresden.de/",
+   "wikidata": "Q301607",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Dresden_Kreuzkirche_2008.jpg/960px-Dresden_Kreuzkirche_2008.jpg",
+    "w": 800,
+    "h": 1083,
+    "by": "Jynto (talk)",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden_Kreuzkirche_2008.jpg"
+   }
+  },
+  {
+   "id": "w33719917",
+   "name": {
+    "de": "Yenidze",
+    "tr": "Yenidze",
+    "en": "Yenidze"
+   },
+   "lat": 51.05893,
+   "lon": 13.72668,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 80,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q512953",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Dresden-Jenidze-gp.jpg/960px-Dresden-Jenidze-gp.jpg",
+    "w": 800,
+    "h": 821,
+    "by": "User:Kolossos",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden-Jenidze-gp.jpg"
+   }
+  },
+  {
+   "id": "r8283747",
+   "name": {
+    "de": "Militärhistorisches Museum der Bundeswehr",
+    "tr": "Militärhistorisches Museum der Bundeswehr",
+    "en": "Bundeswehr Military History Museum"
+   },
+   "lat": 51.07855,
+   "lon": 13.76015,
+   "cats": [
+    "museum"
+   ],
+   "pop": 80,
+   "visit": 90,
+   "hours": "10:00-18:00; Mo 10:00-21:00; We off",
+   "week": [
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mhmbw.de/",
+   "wikidata": "Q459416",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Milit%C3%A4rhistorisches_Museum_in_Dresden_7.jpg/960px-Milit%C3%A4rhistorisches_Museum_in_Dresden_7.jpg",
+    "w": 800,
+    "h": 491,
+    "by": "Bundeswehr-Fotos Wir.Dienen.Deutschland.",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milit%C3%A4rhistorisches_Museum_in_Dresden_7.jpg"
+   }
+  },
+  {
+   "id": "w120520646",
+   "name": {
+    "de": "Gläserne Manufaktur",
+    "tr": "Gläserne Manufaktur",
+    "en": "Transparent Factory"
+   },
+   "lat": 51.04454,
+   "lon": 13.756,
+   "cats": [
+    "museum"
+   ],
+   "pop": 76,
+   "visit": 90,
+   "hours": "Mo-Fr 08:30-19:00, Sa,Su,PH 09:00-18:00",
+   "week": [
+    [
+     [
+      510,
+      1140
+     ]
+    ],
+    [
+     [
+      510,
+      1140
+     ]
+    ],
+    [
+     [
+      510,
+      1140
+     ]
+    ],
+    [
+     [
+      510,
+      1140
+     ]
+    ],
+    [
+     [
+      510,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.glaesernemanufaktur.de/",
+   "wikidata": "Q516226",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Glaeserne_manufaktur_dresden.jpg/960px-Glaeserne_manufaktur_dresden.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "DanielFeil",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Glaeserne_manufaktur_dresden.jpg"
+   }
+  },
+  {
+   "id": "w235261037",
+   "name": {
+    "de": "Goldener Reiter",
+    "tr": "Goldener Reiter",
+    "en": "Golden Rider"
+   },
+   "lat": 51.05811,
+   "lon": 13.74131,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 39,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q558537",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/22/00_294_Dresden_-_Reiterstandbild_August_der_Starke.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "W. Bulach",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:00_294_Dresden_-_Reiterstandbild_August_der_Starke.jpg"
+   }
+  },
+  {
+   "id": "r5651",
+   "name": {
+    "de": "Deutsches Hygiene-Museum",
+    "tr": "Deutsches Hygiene-Museum",
+    "en": "German Hygiene Museum"
+   },
+   "lat": 51.0444,
+   "lon": 13.7463,
+   "cats": [
+    "museum"
+   ],
+   "pop": 70,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00; Jan 01 off; Dec 24-25 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.dhmd.de",
+   "wikidata": "Q874373",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Deutsches_Hygienemuseum%2C_mit_Plastik_Ballwerfer_von_Richard_Daniel_Fabricius-9716.jpg/960px-Deutsches_Hygienemuseum%2C_mit_Plastik_Ballwerfer_von_Richard_Daniel_Fabricius-9716.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Deutsches_Hygienemuseum,_mit_Plastik_Ballwerfer_von_Richard_Daniel_Fabricius-9716.jpg"
+   }
+  },
+  {
+   "id": "n1729139565",
+   "name": {
+    "de": "Porzellansammlung",
+    "tr": "Porzellansammlung",
+    "en": "Dresden Porcelain Collection"
+   },
+   "lat": 51.05215,
+   "lon": 13.73446,
+   "cats": [
+    "museum"
+   ],
+   "pop": 67,
+   "visit": 90,
+   "hours": "Tu-Su 11:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.skd.museum/de/museen-institutionen/zwinger-mit-semperbau/porzellansammlung/index.html",
+   "wikidata": "Q473848",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Dresden-Porzellansammlung.JPG/960px-Dresden-Porzellansammlung.JPG",
+    "w": 800,
+    "h": 597,
+    "by": "de:Benutzer:Dr. Meierhofer",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden-Porzellansammlung.JPG"
+   }
+  },
+  {
+   "id": "n1721721621",
+   "name": {
+    "de": "Münzkabinett",
+    "tr": "Münzkabinett",
+    "en": "Münzkabinett"
+   },
+   "lat": 51.053,
+   "lon": 13.73824,
+   "cats": [
+    "museum"
+   ],
+   "pop": 63,
+   "visit": 90,
+   "hours": "We 10:00-17:30",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.skd.museum/de/museen-institutionen/residenzschloss/muenzkabinett/index.html",
+   "wikidata": "Q324263",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/M%C3%BCnzkabinett_Dresden.JPG/960px-M%C3%BCnzkabinett_Dresden.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Museumsfotograf",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnzkabinett_Dresden.JPG"
+   }
+  },
+  {
+   "id": "r6169",
+   "name": {
+    "de": "Japanisches Palais",
+    "tr": "Japanisches Palais",
+    "en": "Japanese Palace"
+   },
+   "lat": 51.05986,
+   "lon": 13.73765,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 67,
+   "visit": 120,
+   "hours": "Tu-Su,PH 09:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q468137",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/20080629015DR_Dresden-Neustadt_Japanische_Palais_Palaisplatz.jpg/960px-20080629015DR_Dresden-Neustadt_Japanische_Palais_Palaisplatz.jpg",
+    "w": 800,
+    "h": 604,
+    "by": "Jörg Blobelt",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20080629015DR_Dresden-Neustadt_Japanische_Palais_Palaisplatz.jpg"
+   }
+  },
+  {
+   "id": "r365345",
+   "name": {
+    "de": "Großer Garten",
+    "tr": "Großer Garten",
+    "en": "Großer Garten"
+   },
+   "lat": 51.03693,
+   "lon": 13.76298,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 67,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.grosser-garten-dresden.de/",
+   "wikidata": "Q446470",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Luftaufnahme_Dresden_2019-10-31_2_%28cropped%29_Gro%C3%9Fer_Garten.jpg/960px-Luftaufnahme_Dresden_2019-10-31_2_%28cropped%29_Gro%C3%9Fer_Garten.jpg",
+    "w": 800,
+    "h": 686,
+    "by": "Z thomas",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Luftaufnahme_Dresden_2019-10-31_2_(cropped)_Gro%C3%9Fer_Garten.jpg"
+   }
+  },
+  {
+   "id": "w20673807",
+   "name": {
+    "de": "Verkehrsmuseum Dresden",
+    "tr": "Verkehrsmuseum",
+    "en": "Transport Museum"
+   },
+   "lat": 51.05211,
+   "lon": 13.73942,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 64,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00; Dec 24 off; Dec 25 off; Dec 31 off; Jan 01 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.verkehrsmuseum-dresden.de/",
+   "wikidata": "Q178619",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Verkehrsmuseum_Dresden_-_Flickr_-_KlausNahr_%283%29.jpg/960px-Verkehrsmuseum_Dresden_-_Flickr_-_KlausNahr_%283%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Klaus Nahr from Germany",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Verkehrsmuseum_Dresden_-_Flickr_-_KlausNahr_(3).jpg"
+   }
+  },
+  {
+   "id": "w24249616",
+   "name": {
+    "de": "Dreikönigskirche",
+    "tr": "Dreikönigskirche",
+    "en": "Dreikönigskirche"
+   },
+   "lat": 51.06091,
+   "lon": 13.7433,
+   "cats": [
+    "religion"
+   ],
+   "pop": 61,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1257935",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Dresden-Dreikoenigskirche.jpg/960px-Dresden-Dreikoenigskirche.jpg",
+    "w": 800,
+    "h": 1254,
+    "by": "User:Kolossos",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden-Dreikoenigskirche.jpg"
+   }
+  },
+  {
+   "id": "w371178363",
+   "name": {
+    "de": "Zoo Dresden",
+    "tr": "Zoo Dresden",
+    "en": "Dresden Zoo"
+   },
+   "lat": 51.037,
+   "lon": 13.75491,
+   "cats": [
+    "park"
+   ],
+   "pop": 62,
+   "visit": 45,
+   "hours": "Mar-Oct: Mo-Su,PH 08:30-18:30; Nov-Feb: Mo-Su,PH 08:30-16:30",
+   "week": [
+    [
+     [
+      510,
+      990
+     ]
+    ],
+    [
+     [
+      510,
+      990
+     ]
+    ],
+    [
+     [
+      510,
+      990
+     ]
+    ],
+    [
+     [
+      510,
+      990
+     ]
+    ],
+    [
+     [
+      510,
+      990
+     ]
+    ],
+    [
+     [
+      510,
+      990
+     ]
+    ],
+    [
+     [
+      510,
+      990
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.zoo-dresden.de/",
+   "wikidata": "Q220024",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/ZOO_Dresden.JPG/960px-ZOO_Dresden.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Wakowlk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ZOO_Dresden.JPG"
+   }
+  },
+  {
+   "id": "r5671",
+   "name": {
+    "de": "Taschenbergpalais",
+    "tr": "Hotel Taschenbergpalais Kempinski",
+    "en": "Taschenbergpalais Dresden"
+   },
+   "lat": 51.0519,
+   "lon": 13.73577,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 65,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.kempinski.com/de/hotel-taschenbergpalais",
+   "wikidata": "Q267390",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Dresden_Taschenbergpalais.jpg/960px-Dresden_Taschenbergpalais.jpg",
+    "w": 800,
+    "h": 335,
+    "by": "User:Mahlum",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden_Taschenbergpalais.jpg"
+   }
+  },
+  {
+   "id": "w14879154",
+   "name": {
+    "de": "Kathedrale Ss. Trinitatis",
+    "tr": "Kathedrale Ss. Trinitatis",
+    "en": "Kathedrale Ss. Trinitatis"
+   },
+   "lat": 51.0535,
+   "lon": 13.73735,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 73,
+   "visit": 30,
+   "hours": "Mo-Th 10:00-17:00; Fr 13:00-17:00; Sa 10:00-17:00; Su 12:00-16:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.bistum-dresden-meissen.de/front_content.php?idcat=1814",
+   "wikidata": "Q666935",
+   "img": null
+  },
+  {
+   "id": "w19072130",
+   "name": {
+    "de": "Panometer Dresden",
+    "tr": "Panometer Dresden",
+    "en": "Dresden Panometer"
+   },
+   "lat": 51.02551,
+   "lon": 13.78841,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 59,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-17:00; PH,Sa,Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.panometer-dresden.de/",
+   "wikidata": "Q1679651",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Dresden-Panometer.jpg/960px-Dresden-Panometer.jpg",
+    "w": 800,
+    "h": 541,
+    "by": "User:Kolossos",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden-Panometer.jpg"
+   }
+  },
+  {
+   "id": "w131765139",
+   "name": {
+    "de": "Neue Synagoge",
+    "tr": "Neue Synagoge Dresden",
+    "en": "New Synagogue (Dresden)"
+   },
+   "lat": 51.05267,
+   "lon": 13.74684,
+   "cats": [
+    "religion"
+   ],
+   "pop": 60,
+   "visit": 30,
+   "hours": "Mo-Fr 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.jg-dresden.org/",
+   "wikidata": "Q670209",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Synagoge_-_Panorama%2C_Dresden.jpg/960px-Synagoge_-_Panorama%2C_Dresden.jpg",
+    "w": 800,
+    "h": 428,
+    "by": "Maros M r a z (Maros)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Synagoge_-_Panorama,_Dresden.jpg"
+   }
+  },
+  {
+   "id": "n529290677",
+   "name": {
+    "de": "Erich-Kästner-Museum",
+    "tr": "Erich-Kästner-Museum",
+    "en": "Erich Kästner Museum"
+   },
+   "lat": 51.06377,
+   "lon": 13.74567,
+   "cats": [
+    "museum"
+   ],
+   "pop": 53,
+   "visit": 90,
+   "hours": "Fr,Su-We 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.kaestnerhaus-literatur.de",
+   "wikidata": "Q1352684",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/EKM_open-13_S%C3%A4ulen_Foto_Ruair%C3%AD_O%27Brien.tif/lossy-page1-500px-EKM_open-13_S%C3%A4ulen_Foto_Ruair%C3%AD_O%27Brien.tif.jpg",
+    "w": 800,
+    "h": 638,
+    "by": "Ruairí O'Brien",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:EKM_open-13_S%C3%A4ulen_Foto_Ruair%C3%AD_O%27Brien.tif"
+   }
+  },
+  {
+   "id": "n6833071642",
+   "name": {
+    "de": "Museum für Sächsische Volkskunst",
+    "tr": "Museum für Sächsische Volkskunst mit Puppentheatersammlung",
+    "en": "Museum of Saxon Folk Art with Puppet Theater Collection"
+   },
+   "lat": 51.05767,
+   "lon": 13.74381,
+   "cats": [
+    "museum"
+   ],
+   "pop": 31,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://volkskunst.skd.museum/",
+   "wikidata": "Q1305061",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Dresden_J%C3%A4gerhof.jpg/960px-Dresden_J%C3%A4gerhof.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "DynaMoToR",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden_J%C3%A4gerhof.jpg"
+   }
+  },
+  {
+   "id": "w24712424",
+   "name": {
+    "de": "Botanischer Garten Dresden",
+    "tr": "Botanischer Garten",
+    "en": "Botanischer Garten der Technischen Universität Dresden"
+   },
+   "lat": 51.04302,
+   "lon": 13.75854,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 52,
+   "visit": 60,
+   "hours": "Apr-Sep: 08:00-18:00; Mar: 10:00-17:00; Oct: 10:00-17:00; Feb: 10:00-16:00; Nov: 10:00-16:00; Dec: 10:00-15:30; Jan: 10:00-15:30",
+   "week": [
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      930
+     ]
+    ],
+    [
+     [
+      600,
+      930
+     ]
+    ],
+    [
+     [
+      600,
+      930
+     ]
+    ],
+    [
+     [
+      600,
+      930
+     ]
+    ],
+    [
+     [
+      600,
+      930
+     ]
+    ],
+    [
+     [
+      600,
+      930
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://tu-dresden.de/die_tu_dresden/zentrale_einrichtungen/bg",
+   "wikidata": "Q321575",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Botanischergartendresden-juli2016_-_26.jpeg/960px-Botanischergartendresden-juli2016_-_26.jpeg",
+    "w": 800,
+    "h": 449,
+    "by": "Z thomas",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Botanischergartendresden-juli2016_-_26.jpeg"
+   }
+  },
+  {
+   "id": "w39529510",
+   "name": {
+    "de": "Kraszewski-Museum",
+    "tr": "Kraszewski-Museum",
+    "en": "Kraszewski Museum"
+   },
+   "lat": 51.07044,
+   "lon": 13.76301,
+   "cats": [
+    "museum"
+   ],
+   "pop": 31,
+   "visit": 90,
+   "hours": "We-Su,PH 12:00-17:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://kraszewski-dresden.de/",
+   "wikidata": "Q835605",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Dresden-Kraszewski1.jpg/960px-Dresden-Kraszewski1.jpg",
+    "w": 800,
+    "h": 547,
+    "by": "User:Kolossos",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden-Kraszewski1.jpg"
+   }
+  },
+  {
+   "id": "r3162398",
+   "name": {
+    "de": "Kügelgenhaus – Museum der Dresdner Romantik",
+    "tr": "Kügelgenhaus",
+    "en": "Kügelgenhaus – Museum der Dresdner Romantik"
+   },
+   "lat": 51.06008,
+   "lon": 13.74268,
+   "cats": [
+    "museum"
+   ],
+   "pop": 31,
+   "visit": 90,
+   "hours": "We-Fr 10:00-17:00; Sa,Su 12:00-17:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museen-dresden.de/index.php?node=kuegelgenhaus",
+   "wikidata": "Q1746253",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Dresden_Kuegelgenhaus.jpg/960px-Dresden_Kuegelgenhaus.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "X-Weinzar",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden_Kuegelgenhaus.jpg"
+   }
+  },
+  {
+   "id": "n13634715449",
+   "name": {
+    "de": "Puppentheatersammlung Dresden",
+    "tr": "Puppentheatersammlung",
+    "en": "Puppentheatersammlung Dresden"
+   },
+   "lat": 51.05285,
+   "lon": 13.72213,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 29,
+   "visit": 90,
+   "hours": "Th,Fr 14:00-18:00; Sa,Su 10:00-18:00",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://puppentheatersammlung.skd.museum/",
+   "wikidata": "Q1754671",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Dresden_J%C3%A4gerhof.jpg/960px-Dresden_J%C3%A4gerhof.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "DynaMoToR",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden_J%C3%A4gerhof.jpg"
+   }
+  },
+  {
+   "id": "w23005734",
+   "name": {
+    "de": "Annenkirche",
+    "tr": "Annenkirche",
+    "en": "Anne’s Church"
+   },
+   "lat": 51.04875,
+   "lon": 13.72745,
+   "cats": [
+    "religion"
+   ],
+   "pop": 52,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.jakobikirchgemeinde-dresden.de",
+   "wikidata": "Q566436",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Dresden-Annenkirche.jpg/960px-Dresden-Annenkirche.jpg",
+    "w": 800,
+    "h": 1239,
+    "by": "User:Kolossos",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden-Annenkirche.jpg"
+   }
+  },
+  {
+   "id": "r3302402",
+   "name": {
+    "de": "Kurländer Palais",
+    "tr": "Kurländer Palais",
+    "en": "Kurländer Palais"
+   },
+   "lat": 51.05124,
+   "lon": 13.74499,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 29,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.kurlaender-palais.com/",
+   "wikidata": "Q1462191",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Dresden_Kurl%C3%A4nder_Palais.jpg/960px-Dresden_Kurl%C3%A4nder_Palais.jpg",
+    "w": 800,
+    "h": 603,
+    "by": "X-Weinzar",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden_Kurl%C3%A4nder_Palais.jpg"
+   }
+  },
+  {
+   "id": "n289987590",
+   "name": {
+    "de": "Stadtmuseum Dresden",
+    "tr": "Stadtmuseum Dresden",
+    "en": "Dresden City Museum"
+   },
+   "lat": 51.0502,
+   "lon": 13.74308,
+   "cats": [
+    "museum"
+   ],
+   "pop": 52,
+   "visit": 90,
+   "hours": "Fr 10:00-18:00; Tu-Th,Sa,Su,PH 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.stmd.de/",
+   "wikidata": "Q2327655",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Dresden_Altes_Landhaus.jpg/960px-Dresden_Altes_Landhaus.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "X-Weinzar",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden_Altes_Landhaus.jpg"
+   }
+  },
+  {
+   "id": "n306681865",
+   "name": {
+    "de": "Pfunds Molkerei",
+    "tr": "Pfunds Molkerei",
+    "en": "Pfunds Molkerei"
+   },
+   "lat": 51.0638,
+   "lon": 13.75982,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 27,
+   "visit": 40,
+   "hours": "Mo-Sa 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.pfunds.de/",
+   "wikidata": "Q2084468",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20070114615DR_Dresden-Neustadt_Pfunds_Molkerei.jpg/960px-20070114615DR_Dresden-Neustadt_Pfunds_Molkerei.jpg",
+    "w": 800,
+    "h": 609,
+    "by": "Jörg Blobelt",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20070114615DR_Dresden-Neustadt_Pfunds_Molkerei.jpg"
+   }
+  },
+  {
+   "id": "n1579929758",
+   "name": {
+    "de": "Gedenkstätte Bautzner Straße Dresden",
+    "tr": "Gedenkstätte Bautzner Straße Dresden",
+    "en": "Gedenkstätte Bautzner Straße Dresden"
+   },
+   "lat": 51.06653,
+   "lon": 13.78341,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.bautzner-strasse-dresden.de",
+   "wikidata": "Q1497520",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Gedenkst%C3%A4tte_Bautzner_Stra%C3%9Fe_Dresden.JPG/960px-Gedenkst%C3%A4tte_Bautzner_Stra%C3%9Fe_Dresden.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Heinz-Josef Lücking",
+    "lic": "CC BY-SA 3.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Gedenkst%C3%A4tte_Bautzner_Stra%C3%9Fe_Dresden.JPG"
+   }
+  },
+  {
+   "id": "w22996092",
+   "name": {
+    "de": "Lukaskirche",
+    "tr": "Lukaskirche",
+    "en": "St. Luke's Church"
+   },
+   "lat": 51.03167,
+   "lon": 13.73414,
+   "cats": [
+    "religion"
+   ],
+   "pop": 47,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.johannes-kreuz-lukas.de/ueber-uns/unsere-gebaeude/lukaskirche",
+   "wikidata": "Q1615061",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Dresden_Lukaskirche_2.jpg/960px-Dresden_Lukaskirche_2.jpg",
+    "w": 800,
+    "h": 595,
+    "by": "X-Weinzar",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden_Lukaskirche_2.jpg"
+   }
+  },
+  {
+   "id": "w24357777",
+   "name": {
+    "de": "Trinitatiskirche",
+    "tr": "Trinitatiskirche",
+    "en": "Trinitatiskirche"
+   },
+   "lat": 51.05268,
+   "lon": 13.77091,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 49,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.johanneskirchgemeinde.de/",
+   "wikidata": "Q1343765",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Trinitatiskirche_Dresden.JPG/960px-Trinitatiskirche_Dresden.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Paulae",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Trinitatiskirche_Dresden.JPG"
+   }
+  },
+  {
+   "id": "w24394064",
+   "name": {
+    "de": "Zionskirche",
+    "tr": "Zionskirche Dresden-Südvorstadt",
+    "en": "Dresden Old Zion Church"
+   },
+   "lat": 51.03246,
+   "lon": 13.72027,
+   "cats": [
+    "religion"
+   ],
+   "pop": 51,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.jakobikirchgemeinde-dresden.de",
+   "wikidata": "Q205395",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/DD-Alte-Zionskirche-1.jpg/960px-DD-Alte-Zionskirche-1.jpg",
+    "w": 800,
+    "h": 1028,
+    "by": "SchiDD",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DD-Alte-Zionskirche-1.jpg"
+   }
+  },
+  {
+   "id": "w108687113",
+   "name": {
+    "de": "Garnisonkirche St. Martin",
+    "tr": "Garnisonkirche St. Martin",
+    "en": "Garnisonkirche St. Martin"
+   },
+   "lat": 51.0746,
+   "lon": 13.75959,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q327868",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Dresden_Garnisonkirche_gp.jpg/960px-Dresden_Garnisonkirche_gp.jpg",
+    "w": 800,
+    "h": 603,
+    "by": "User:Kolossos",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden_Garnisonkirche_gp.jpg"
+   }
+  },
+  {
+   "id": "w243629857",
+   "name": {
+    "de": "Kunsthalle im Lipsius-Bau",
+    "tr": "Kunsthalle im Lipsiusbau",
+    "en": "Kunsthalle Dresden"
+   },
+   "lat": 51.0528,
+   "lon": 13.74344,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://lipsiusbau.skd.museum/",
+   "wikidata": "Q828334",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Dresden_Hochschule_f%C3%BCr_Bildende_Kuenste_1.jpg/960px-Dresden_Hochschule_f%C3%BCr_Bildende_Kuenste_1.jpg",
+    "w": 800,
+    "h": 593,
+    "by": "X-Weinzar",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden_Hochschule_f%C3%BCr_Bildende_Kuenste_1.jpg"
+   }
+  },
+  {
+   "id": "w692275561",
+   "name": {
+    "de": "Palais Brühl-Marcolini",
+    "tr": "Palais Brühl-Marcolini",
+    "en": "Palace Brühl-Marcolini"
+   },
+   "lat": 51.05953,
+   "lon": 13.71879,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 27,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q119192",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Hospital_Dresden_Friedrichstadt17.jpg/960px-Hospital_Dresden_Friedrichstadt17.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Kay Körner from Dresden Seevorstadt in Saxony",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Hospital_Dresden_Friedrichstadt17.jpg"
+   }
+  },
+  {
+   "id": "w42706546",
+   "name": {
+    "de": "Hl. Simeon vom Wunderbaren Berge",
+    "tr": "Hl. Simeon vom Wunderbaren Berge",
+    "en": "Hl. Simeon vom Wunderbaren Berge"
+   },
+   "lat": 51.03349,
+   "lon": 13.73119,
+   "cats": [
+    "religion"
+   ],
+   "pop": 53,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.orthodox-dresden.de/stsimeon/index.php/de/",
+   "wikidata": "Q571593",
+   "img": null
+  },
+  {
+   "id": "n1120097249",
+   "name": {
+    "de": "Museum Hofmühle Dresden",
+    "tr": "Museum Hofmühle",
+    "en": "Hofmühle Museum, Dresden"
+   },
+   "lat": 51.0301,
+   "lon": 13.70225,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Su 14:00-18:00; We 16:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      960,
+      1080
+     ]
+    ],
+    [],
+    [],
+    [],
+    [
+     [
+      840,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://bienertmuehle.com/hier-sind-taetig/museum-und-bienerts-laden/",
+   "wikidata": "Q1635322",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/DD-Bienertm%C3%BChle-1.jpg/960px-DD-Bienertm%C3%BChle-1.jpg",
+    "w": 800,
+    "h": 601,
+    "by": "SchiDD",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DD-Bienertm%C3%BChle-1.jpg"
+   }
+  },
+  {
+   "id": "n2717081902",
+   "name": {
+    "de": "Fernmeldemuseum Dresden",
+    "tr": "Fernmeldemuseum Dresden",
+    "en": "Fernmeldemuseum Dresden"
+   },
+   "lat": 51.05002,
+   "lon": 13.72999,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Sa[1] 10:00-15:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      900
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://fernmeldemuseum-dresden.de/",
+   "wikidata": "Q15809559",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Fernmeldemuseum_Dresden_03.jpg/960px-Fernmeldemuseum_Dresden_03.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "DynaMoToR",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fernmeldemuseum_Dresden_03.jpg"
+   }
+  },
+  {
+   "id": "w23303358",
+   "name": {
+    "de": "Dresdner Parkeisenbahn",
+    "tr": "Dresdner Parkeisenbahn",
+    "en": "Dresden park railway"
+   },
+   "lat": 51.04378,
+   "lon": 13.75329,
+   "cats": [
+    "monument"
+   ],
+   "pop": 51,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.parkeisenbahn-dresden.de",
+   "wikidata": "Q267008",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Parkeisenbahn_Dresden_Dampflokomotive_Moritz_-_Bf_Am_Strassburger_Platz_2008-08-31.jpg/960px-Parkeisenbahn_Dresden_Dampflokomotive_Moritz_-_Bf_Am_Strassburger_Platz_2008-08-31.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Henry Mühlpfordt",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parkeisenbahn_Dresden_Dampflokomotive_Moritz_-_Bf_Am_Strassburger_Platz_2008-08-31.jpg"
+   }
+  },
+  {
+   "id": "w25137244",
+   "name": {
+    "de": "Schloss Übigau",
+    "tr": "Schloss Übigau",
+    "en": "Schloss Übigau"
+   },
+   "lat": 51.06941,
+   "lon": 13.69879,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 24,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2244368",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/20130929030DR_Dresden-%C3%9Cbigau_Elbe_Schlo%C3%9F_%C3%9Cbigau.jpg/960px-20130929030DR_Dresden-%C3%9Cbigau_Elbe_Schlo%C3%9F_%C3%9Cbigau.jpg",
+    "w": 800,
+    "h": 599,
+    "by": "Jörg Blobelt",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20130929030DR_Dresden-%C3%9Cbigau_Elbe_Schlo%C3%9F_%C3%9Cbigau.jpg"
+   }
+  },
+  {
+   "id": "w30976609",
+   "name": {
+    "de": "Schulmuseum Dresden",
+    "tr": "Schulmuseum",
+    "en": "Schulmuseum Dresden"
+   },
+   "lat": 51.05689,
+   "lon": 13.72095,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Th 14:00-18:00 || \"nach Vereinbarung\"",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.schulmuseum-dresden.de",
+   "wikidata": "Q1369362",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/20070528055DR_Dresden-Friedrichstadt_Seminarstra%C3%9Fe_11.jpg/960px-20070528055DR_Dresden-Friedrichstadt_Seminarstra%C3%9Fe_11.jpg",
+    "w": 800,
+    "h": 612,
+    "by": "Jörg Blobelt",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20070528055DR_Dresden-Friedrichstadt_Seminarstra%C3%9Fe_11.jpg"
+   }
+  },
+  {
+   "id": "w195540504",
+   "name": {
+    "de": "Gedenkstätte Sophienkirche Dresden",
+    "tr": "DenkRaum Sophienkirche",
+    "en": "Busmannkapelle Memorial"
+   },
+   "lat": 51.05138,
+   "lon": 13.73487,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 41,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.denkraum-sophienkirche.de/",
+   "wikidata": "Q1497529",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Dresden%2C_Sophienstra%C3%9Fe_2%2C_Denkraum_Sophienkirche%2C_17.6.2.40-060454.jpg/960px-Dresden%2C_Sophienstra%C3%9Fe_2%2C_Denkraum_Sophienkirche%2C_17.6.2.40-060454.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Albrecht Voß",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden,_Sophienstra%C3%9Fe_2,_Denkraum_Sophienkirche,_17.6.2.40-060454.jpg"
+   }
+  },
+  {
+   "id": "r3273049",
+   "name": {
+    "de": "Sächsischer Landtag",
+    "tr": "Sächsischer Landtag - Sakski krajny sejm",
+    "en": "Saxon State Parliament"
+   },
+   "lat": 51.05678,
+   "lon": 13.73314,
+   "cats": [
+    "monument"
+   ],
+   "pop": 51,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.landtag.sachsen.de/",
+   "wikidata": "Q1618988",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/SLT-aussen.JPG/960px-SLT-aussen.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "DCB, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:SLT-aussen.JPG"
+   }
+  },
+  {
+   "id": "n2458246640",
+   "name": {
+    "de": "Gedenkstätte Münchner Platz Dresden",
+    "tr": "Gedenkstätte Münchner Platz Dresden",
+    "en": "Münchner Platz Memorial Dresden"
+   },
+   "lat": 51.02931,
+   "lon": 13.72262,
+   "cats": [
+    "museum"
+   ],
+   "pop": 21,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-16:00; Sa,Su,PH 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.stsg.de/cms/dresden/startseite",
+   "wikidata": "Q1497544",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Gedenkstaette_Muenchner_Platz_Dresden_3.jpg/960px-Gedenkstaette_Muenchner_Platz_Dresden_3.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "X-Weinzar",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Gedenkstaette_Muenchner_Platz_Dresden_3.jpg"
+   }
+  },
+  {
+   "id": "w9858176",
+   "name": {
+    "de": "Rosengarten (Dresden)",
+    "tr": "Rosengarten",
+    "en": "Rosengarten, Dresden"
+   },
+   "lat": 51.05992,
+   "lon": 13.75623,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 21,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2167112",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Dresden_Rosengarten_3.JPG/960px-Dresden_Rosengarten_3.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "X-Weinzar",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden_Rosengarten_3.JPG"
+   }
+  },
+  {
+   "id": "w20675812",
+   "name": {
+    "de": "Palais im Großen Garten",
+    "tr": "Palais im Großen Garten",
+    "en": "Palace of Dresden Grand Garden"
+   },
+   "lat": 51.03785,
+   "lon": 13.76286,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 21,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.palais-grosser-garten.de/",
+   "wikidata": "Q2047292",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Sommerresidenz01.jpg/960px-Sommerresidenz01.jpg",
+    "w": 800,
+    "h": 537,
+    "by": "User:Nikater",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sommerresidenz01.jpg"
+   }
+  },
+  {
+   "id": "w24418310",
+   "name": {
+    "de": "Christuskirche Strehlen",
+    "tr": "Christuskirche",
+    "en": "Christuskirche Strehlen"
+   },
+   "lat": 51.02731,
+   "lon": 13.76526,
+   "cats": [
+    "religion"
+   ],
+   "pop": 21,
+   "visit": 30,
+   "hours": "Apr-Sep: 17:00-18:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.christuskirche-dresden.de",
+   "wikidata": "Q1087301",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Dresden_Christuskirche.JPG/960px-Dresden_Christuskirche.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "X-Weinzar",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden_Christuskirche.JPG"
+   }
+  },
+  {
+   "id": "w31666919",
+   "name": {
+    "de": "Fichteturm",
+    "tr": "Fichteturm",
+    "en": "Fichteturm"
+   },
+   "lat": 51.02247,
+   "lon": 13.71228,
+   "cats": [
+    "view",
+    "history"
+   ],
+   "pop": 21,
+   "visit": 40,
+   "hours": "closed",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q971437",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Dresden-Fichteturm.jpg",
+    "w": 800,
+    "h": 1199,
+    "by": "User:Kolossos",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden-Fichteturm.jpg"
+   }
+  },
+  {
+   "id": "w324339461",
+   "name": {
+    "de": "Martin-Luther-Kirche",
+    "tr": "Martin-Luther-Kirche",
+    "en": "Martin-Luther-Kirche"
+   },
+   "lat": 51.06417,
+   "lon": 13.75698,
+   "cats": [
+    "religion"
+   ],
+   "pop": 21,
+   "visit": 30,
+   "hours": "May-Oct: Tu-Fr 13:00-17:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://kirchspiel-dresden-neustadt.de/martin-luther-kirche.html",
+   "wikidata": "Q1403864",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Dresden-Lutherkirche.jpg/960px-Dresden-Lutherkirche.jpg",
+    "w": 800,
+    "h": 1310,
+    "by": "User:Kolossos",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden-Lutherkirche.jpg"
+   }
+  },
+  {
+   "id": "w447952423",
+   "name": {
+    "de": "Neptunbrunnen",
+    "tr": "Neptunbrunnen",
+    "en": "Neptunbrunnen, Dresden"
+   },
+   "lat": 51.05746,
+   "lon": 13.71652,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 21,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1977828",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Hospital_Dresden_Friedrichstadt1.jpg/960px-Hospital_Dresden_Friedrichstadt1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Kay Körner from Dresden Seevorstadt in Saxony",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Hospital_Dresden_Friedrichstadt1.jpg"
+   }
+  },
+  {
+   "id": "w1558114134",
+   "name": {
+    "de": "Kunsthof Dresden",
+    "tr": "Kunsthofpassage",
+    "en": "Kunsthof Dresden"
+   },
+   "lat": 51.06791,
+   "lon": 13.7539,
+   "cats": [
+    "monument"
+   ],
+   "pop": 21,
+   "visit": 25,
+   "hours": "Mo-Th 06:00-23:00; Fr 06:00-24:00; Sa 08:00-24:00; Su 08:00-23:00",
+   "week": [
+    [
+     [
+      360,
+      1380
+     ]
+    ],
+    [
+     [
+      360,
+      1380
+     ]
+    ],
+    [
+     [
+      360,
+      1380
+     ]
+    ],
+    [
+     [
+      360,
+      1380
+     ]
+    ],
+    [
+     [
+      360,
+      1440
+     ]
+    ],
+    [
+     [
+      480,
+      1440
+     ]
+    ],
+    [
+     [
+      480,
+      1380
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://kunsthof-dresden.de/",
+   "wikidata": "Q1792455",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Dresden-Kunsthof-Fabelwesen.jpg/960px-Dresden-Kunsthof-Fabelwesen.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "User:Kolossos",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden-Kunsthof-Fabelwesen.jpg"
+   }
+  },
+  {
+   "id": "n281169558",
+   "name": {
+    "de": "Waldschlößchen-Brauerei",
+    "tr": "Brauhaus am Waldschlösschen",
+    "en": "Waldschlößchen brewery"
+   },
+   "lat": 51.0679,
+   "lon": 13.77806,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": "Mo-Th,Su 11:30-22:00; Fr-Sa 11:30-23:00",
+   "week": [
+    [
+     [
+      690,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      1380
+     ]
+    ],
+    [
+     [
+      690,
+      1380
+     ]
+    ],
+    [
+     [
+      690,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://waldschloesschen-brauhaus.de/",
+   "wikidata": "Q2541853",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Brauhaus_am_Waldschl%C3%B6sschen.jpg/960px-Brauhaus_am_Waldschl%C3%B6sschen.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Mathemaduenn",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Brauhaus_am_Waldschl%C3%B6sschen.jpg"
+   }
+  },
+  {
+   "id": "n1249591725",
+   "name": {
+    "de": "Conditorei Kreutzkamm",
+    "tr": "Conditorei und Café Kreutzkamm",
+    "en": "Conditorei und Café Kreutzkamm"
+   },
+   "lat": 51.05023,
+   "lon": 13.73679,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": "Mo-Sa 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://kreutzkamm.de/unsere-cafes/cafe-altmarkt-dresden/",
+   "wikidata": "Q130285248",
+   "img": null
+  },
+  {
+   "id": "n1852492216",
+   "name": {
+    "de": "Buchmuseum",
+    "tr": "Buchmuseum",
+    "en": "Buchmuseum"
+   },
+   "lat": 51.02864,
+   "lon": 13.73661,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Mo-Sa 12:00-18:00",
+   "week": [
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.slub-dresden.de/besuchen/ausstellungen-buchmuseum",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2056871882",
+   "name": {
+    "de": "Kustodie",
+    "tr": "Kustodie",
+    "en": "Kustodie"
+   },
+   "lat": 51.02953,
+   "lon": 13.73764,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://tu-dresden.de/kustodie",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2189957381",
+   "name": {
+    "de": "Heidenschanze bei Dresden",
+    "tr": "Heidenschanze",
+    "en": "Heidenschanze"
+   },
+   "lat": 51.02026,
+   "lon": 13.68783,
+   "cats": [
+    "history"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1594201",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Heidenschanze_dresden.jpg/960px-Heidenschanze_dresden.jpg",
+    "w": 800,
+    "h": 524,
+    "by": "Lysippos",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Heidenschanze_dresden.jpg"
+   }
+  },
+  {
+   "id": "n2716961617",
+   "name": {
+    "de": "Dresdner Fußballmuseum",
+    "tr": "Dresdner Fußballmuseum",
+    "en": "Dresdner Fußballmuseum"
+   },
+   "lat": 51.04046,
+   "lon": 13.74872,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "We 15:00+; Mo 10:00+; Fr 17:00+",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2839972782",
+   "name": {
+    "de": "BRN-Museum",
+    "tr": "BRN-Museum",
+    "en": "BRN-Museum"
+   },
+   "lat": 51.06508,
+   "lon": 13.75939,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Su[1] 11:00-17:00; Jul,Aug off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.brn-museum.de/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2839994745",
+   "name": {
+    "de": "Universitätssammlungen Kunst+Technik der TU Dresden",
+    "tr": "Universitätssammlungen Kunst+Technik der TU Dresden",
+    "en": "Universitätssammlungen Kunst+Technik der TU Dresden"
+   },
+   "lat": 51.02786,
+   "lon": 13.72545,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "\"Wenn Universitätsgebäude geöffnet ist\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4599931893",
+   "name": {
+    "de": "Hochplauensches Wasserhaus",
+    "tr": "Hohenplauensches Wasserhaus (Fundamentreste)",
+    "en": "Hochplauensches Wasserhaus"
+   },
+   "lat": 51.02912,
+   "lon": 13.70174,
+   "cats": [
+    "history"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1621995",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/HochplauenWasserhaus.jpg/960px-HochplauenWasserhaus.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "SchiDD",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:HochplauenWasserhaus.jpg"
+   }
+  },
+  {
+   "id": "n5404991023",
+   "name": {
+    "de": "COSMO Wissenschaftsforum",
+    "tr": "COSMO Wissenschaftsforum",
+    "en": "COSMO Science Forum"
+   },
+   "lat": 51.05076,
+   "lon": 13.73767,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Tu-Th 13:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      780,
+      1080
+     ]
+    ],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.cosmo-wissenschaftsforum.de/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n7852199969",
+   "name": {
+    "de": "Ballhaus Watzke",
+    "tr": "Ball- und Brauhaus Watzke",
+    "en": "Ballhaus Watzke"
+   },
+   "lat": 51.07745,
+   "lon": 13.71566,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 40,
+   "visit": 75,
+   "hours": "Mo-Su 11:00-23:00; Fr,Sa 11:00-24:00",
+   "week": [
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.watzke.de",
+   "wikidata": "Q805254",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Ballhaus_Watzke_e.jpg/960px-Ballhaus_Watzke_e.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "DynaMoToR",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ballhaus_Watzke_e.jpg"
+   }
+  },
+  {
+   "id": "n10573886759",
+   "name": {
+    "de": "Hechtviertel",
+    "tr": "Hechtviertel",
+    "en": "Hechtviertel"
+   },
+   "lat": 51.07579,
+   "lon": 13.74791,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1379572",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Dresden_Hechtviertel_Hechtstra%C3%9Fe_a.jpg/960px-Dresden_Hechtviertel_Hechtstra%C3%9Fe_a.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Stefan Kühn",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden_Hechtviertel_Hechtstra%C3%9Fe_a.jpg"
+   }
+  },
+  {
+   "id": "n10575526582",
+   "name": {
+    "de": "GEWOBAG-Siedlung (Dresden)",
+    "tr": "GEWOBAG-Siedlung",
+    "en": "GEWOBAG-Siedlung (Dresden)"
+   },
+   "lat": 51.03748,
+   "lon": 13.78623,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1485249",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/GEWOBAG-Siedlung.jpg/960px-GEWOBAG-Siedlung.jpg",
+    "w": 800,
+    "h": 568,
+    "by": "Paulae",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:GEWOBAG-Siedlung.jpg"
+   }
+  },
+  {
+   "id": "n10587961436",
+   "name": {
+    "de": "Siedlung Strehlen",
+    "tr": "Siedlung Strehlen",
+    "en": "Siedlung Strehlen"
+   },
+   "lat": 51.02073,
+   "lon": 13.7669,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1786747",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Postsiedlung_Strehlen_1.jpg/960px-Postsiedlung_Strehlen_1.jpg",
+    "w": 800,
+    "h": 439,
+    "by": "Paulae",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Postsiedlung_Strehlen_1.jpg"
+   }
+  },
+  {
+   "id": "n12337105198",
+   "name": {
+    "de": "Modellstraßenbahnclub der DVB AG e.V.",
+    "tr": "Modellstraßenbahnclub der DVB AG e.V.",
+    "en": "Modellstraßenbahnclub der DVB AG e.V."
+   },
+   "lat": 51.05895,
+   "lon": 13.69977,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Th 17:00-20:00",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      1020,
+      1200
+     ]
+    ],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.dresdner-modellstrassenbahnclub.de/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12677116602",
+   "name": {
+    "de": "Eisenbahnmuseum Dresden",
+    "tr": "Eisenbahnmuseum Dresden",
+    "en": "Eisenbahnmuseum Dresden"
+   },
+   "lat": 51.03876,
+   "lon": 13.71172,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.igbwdresdenaltstadt.de/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w4383454",
+   "name": {
+    "de": "Alaunplatz",
+    "tr": "Alaunplatz",
+    "en": "Alaunplatz"
+   },
+   "lat": 51.07092,
+   "lon": 13.75646,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2637120",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Alaunplatz_Dresden_2013.jpg/960px-Alaunplatz_Dresden_2013.jpg",
+    "w": 800,
+    "h": 561,
+    "by": "MatthiasDD",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alaunplatz_Dresden_2013.jpg"
+   }
+  },
+  {
+   "id": "w4844540",
+   "name": {
+    "de": "Güntzwiesen",
+    "tr": "Güntzwiesen",
+    "en": "Güntzwiesen"
+   },
+   "lat": 51.04353,
+   "lon": 13.74976,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1555800",
+   "img": null
+  },
+  {
+   "id": "w23691672",
+   "name": {
+    "de": "Oberer Bienertpark",
+    "tr": "Oberer Bienertpark",
+    "en": "Bienertparks"
+   },
+   "lat": 51.02528,
+   "lon": 13.70328,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q90423077",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/DD-Bienertpark-Plauen-03.jpg/960px-DD-Bienertpark-Plauen-03.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "SchiDD",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DD-Bienertpark-Plauen-03.jpg"
+   }
+  },
+  {
+   "id": "w23720994",
+   "name": {
+    "de": "Herz-Jesu-Kirche, Dresden",
+    "tr": "Herz-Jesu-Kirche",
+    "en": "Catholic Sacred Heart Church, Dresden"
+   },
+   "lat": 51.04596,
+   "lon": 13.77543,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.herz-jesu-dd.de/startseite/",
+   "wikidata": "Q1614950",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Herz-Jesu-Kirche_Dresden.JPG/960px-Herz-Jesu-Kirche_Dresden.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Paulae",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Herz-Jesu-Kirche_Dresden.JPG"
+   }
+  },
+  {
+   "id": "w24414957",
+   "name": {
+    "de": "Kirche Jesu Christi der Heiligen der Letzten Tage",
+    "tr": "Kirche Jesu Christi der Heiligen der Letzten Tage",
+    "en": "Kirche Jesu Christi der Heiligen der Letzten Tage"
+   },
+   "lat": 51.03264,
+   "lon": 13.76185,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://local.churchofjesuschrist.org/de/de/sachsen/dresden/tiergartenstrasse-42",
+   "wikidata": "Q1677656",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/20130517160DR_Dresden-Strehlen_Mormonenkirche.jpg/960px-20130517160DR_Dresden-Strehlen_Mormonenkirche.jpg",
+    "w": 800,
+    "h": 670,
+    "by": "Jörg Blobelt",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20130517160DR_Dresden-Strehlen_Mormonenkirche.jpg"
+   }
+  },
+  {
+   "id": "w24524889",
+   "name": {
+    "de": "Auferstehungskirche (Dresden)",
+    "tr": "Auferstehungskirche Dresden-Plauen",
+    "en": "Auferstehungskirche (Dresden)"
+   },
+   "lat": 51.02899,
+   "lon": 13.70459,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": "Mo-Fr 10:00-12:30; Tu 15:00-18:00; We off",
+   "week": [
+    [
+     [
+      600,
+      750
+     ]
+    ],
+    [
+     [
+      900,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      750
+     ]
+    ],
+    [
+     [
+      600,
+      750
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.jakobikirchgemeinde-dresden.de",
+   "wikidata": "Q759614",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Dresden-Plauen-Auferstehung.jpg/960px-Dresden-Plauen-Auferstehung.jpg",
+    "w": 800,
+    "h": 582,
+    "by": "User:Kolossos",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden-Plauen-Auferstehung.jpg"
+   }
+  },
+  {
+   "id": "w26725927",
+   "name": {
+    "de": "Alter Jüdischer Friedhof",
+    "tr": "Alter Jüdischer Friedhof",
+    "en": "Alter Jüdischer Friedhof"
+   },
+   "lat": 51.06447,
+   "lon": 13.75873,
+   "cats": [
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q437982",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Alter_J%C3%BCdischer_Friedhof_Dresden.JPG/960px-Alter_J%C3%BCdischer_Friedhof_Dresden.JPG",
+    "w": 800,
+    "h": 559,
+    "by": "UlrichAAB",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alter_J%C3%BCdischer_Friedhof_Dresden.JPG"
+   }
+  },
+  {
+   "id": "w28911049",
+   "name": {
+    "de": "Hoffnungskirche",
+    "tr": "Hoffnungskirche",
+    "en": "\"Church of Hope\""
+   },
+   "lat": 51.03805,
+   "lon": 13.69439,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://frieden-hoffnung.de/hoffnungskirche",
+   "wikidata": "Q1623058",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Hoffnungskirche%2C_Dresden-L%C3%B6btau.jpg/960px-Hoffnungskirche%2C_Dresden-L%C3%B6btau.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "ubahnverleih",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hoffnungskirche,_Dresden-L%C3%B6btau.jpg"
+   }
+  },
+  {
+   "id": "w30282381",
+   "name": {
+    "de": "Matthäuskirche",
+    "tr": "Matthäus-Kirche",
+    "en": "St. Matthew's church"
+   },
+   "lat": 51.06037,
+   "lon": 13.71602,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.jakobikirchgemeinde-dresden.de",
+   "wikidata": "Q2778354",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Dresden_Matthaeuskirche.jpg/960px-Dresden_Matthaeuskirche.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "X-Weinzar",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden_Matthaeuskirche.jpg"
+   }
+  },
+  {
+   "id": "w37030762",
+   "name": {
+    "de": "Diakonissenhauskirche Dresden",
+    "tr": "Diakonissenhauskirche",
+    "en": "Diakonissenhauskirche Dresden"
+   },
+   "lat": 51.06385,
+   "lon": 13.76242,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q29051452",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Diakonissenhauskirche_Dresden.jpg/960px-Diakonissenhauskirche_Dresden.jpg",
+    "w": 800,
+    "h": 1099,
+    "by": "Paulae",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Diakonissenhauskirche_Dresden.jpg"
+   }
+  },
+  {
+   "id": "w42186635",
+   "name": {
+    "de": "Markuskirche",
+    "tr": "Markuskirche",
+    "en": "Markuskirche"
+   },
+   "lat": 51.07757,
+   "lon": 13.72268,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1563238",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Dresden_Markuskirche_1.jpg/960px-Dresden_Markuskirche_1.jpg",
+    "w": 800,
+    "h": 1169,
+    "by": "X-Weinzar",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden_Markuskirche_1.jpg"
+   }
+  },
+  {
+   "id": "w42335010",
+   "name": {
+    "de": "St.-Petri-Kirche",
+    "tr": "St.-Petri-Kirche",
+    "en": "St. Peter's Church"
+   },
+   "lat": 51.07304,
+   "lon": 13.73644,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2316672",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Dresden_Petrikirche_2.jpg/960px-Dresden_Petrikirche_2.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "X-Weinzar",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden_Petrikirche_2.jpg"
+   }
+  },
+  {
+   "id": "w42750441",
+   "name": {
+    "de": "Nürnberger Ei",
+    "tr": "Nürnberger Ei",
+    "en": "Nürnberger Ei"
+   },
+   "lat": 51.03368,
+   "lon": 13.72303,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2007064",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/N%C3%BCrnberger_EI_Dresden.jpg/960px-N%C3%BCrnberger_EI_Dresden.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Sebastian Terfloth User:Sese_Ingolstadt",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberger_EI_Dresden.jpg"
+   }
+  },
+  {
+   "id": "w120930664",
+   "name": {
+    "de": "Friedenskirche",
+    "tr": "Friedenskirche",
+    "en": "Church of Peace, Löbtau"
+   },
+   "lat": 51.04539,
+   "lon": 13.70017,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1456772",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Friedenskirche_Dresden_vollst.jpg/960px-Friedenskirche_Dresden_vollst.jpg",
+    "w": 800,
+    "h": 1168,
+    "by": "Paulae",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Friedenskirche_Dresden_vollst.jpg"
+   }
+  },
+  {
+   "id": "w150090441",
+   "name": {
+    "de": "Thomaskirche",
+    "tr": "Thomaskirche",
+    "en": "Saint Thomas Church (Gruna, Dresden)"
+   },
+   "lat": 51.03423,
+   "lon": 13.7819,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1753064",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Thomaskirche_Dresden-Gruna.JPG/960px-Thomaskirche_Dresden-Gruna.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Paulae",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Thomaskirche_Dresden-Gruna.JPG"
+   }
+  },
+  {
+   "id": "w178498001",
+   "name": {
+    "de": "Sternplatz",
+    "tr": "Sternplatz",
+    "en": "Sternplatz"
+   },
+   "lat": 51.0466,
+   "lon": 13.72613,
+   "cats": [
+    "park",
+    "nature",
+    "quarter"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q60354943",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Dresden._Sternplatz_2014%2C-011.jpg/960px-Dresden._Sternplatz_2014%2C-011.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Bybbisch94, Christian Gebhardt",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden._Sternplatz_2014,-011.jpg"
+   }
+  },
+  {
+   "id": "w194555877",
+   "name": {
+    "de": "Elbe-Schleppkahn Zille Waldtraut",
+    "tr": "Elbe-Schleppkahn Zille Waldtraut",
+    "en": "Elbe-Schleppkahn Zille Waldtraut"
+   },
+   "lat": 51.06494,
+   "lon": 13.71471,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w231164822",
+   "name": {
+    "de": "Sportpark Ostra",
+    "tr": "Sportpark Ostra",
+    "en": "Sportpark Ostra"
+   },
+   "lat": 51.06206,
+   "lon": 13.72699,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q125448278",
+   "img": null
+  },
+  {
+   "id": "w233513426",
+   "name": {
+    "de": "Staudengarten",
+    "tr": "Staudengarten",
+    "en": "Staudengarten, Dresden"
+   },
+   "lat": 51.05719,
+   "lon": 13.75072,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18617007",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Staudengarten_dresden1.jpg/960px-Staudengarten_dresden1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Z thomas",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Staudengarten_dresden1.jpg"
+   }
+  },
+  {
+   "id": "w1089856646",
+   "name": {
+    "de": "Südpark",
+    "tr": "Südpark",
+    "en": "Südpark, Dresden"
+   },
+   "lat": 51.02223,
+   "lon": 13.72266,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q87722464",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/DD-S%C3%BCdpark-06.jpg/960px-DD-S%C3%BCdpark-06.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "SchiDD",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DD-S%C3%BCdpark-06.jpg"
+   }
+  },
+  {
+   "id": "r10459473",
+   "name": {
+    "de": "Blüherpark",
+    "tr": "Blüherpark",
+    "en": "Blüherpark"
+   },
+   "lat": 51.04335,
+   "lon": 13.7461,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q887189",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Dresden_Bl%C3%BCherpark_Skulptur_Herakles_und_Megara%2C_Thadd%C3%A4us_Ignatius_Wiskotschill%2C_um_1780.jpg/960px-Dresden_Bl%C3%BCherpark_Skulptur_Herakles_und_Megara%2C_Thadd%C3%A4us_Ignatius_Wiskotschill%2C_um_1780.jpg",
+    "w": 800,
+    "h": 451,
+    "by": "NoRud",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden_Bl%C3%BCherpark_Skulptur_Herakles_und_Megara,_Thadd%C3%A4us_Ignatius_Wiskotschill,_um_1780.jpg"
+   }
+  },
+  {
+   "id": "r14433914",
+   "name": {
+    "de": "Waldpark Blasewitz",
+    "tr": "Blasewitzer Waldpark",
+    "en": "Waldpark Blasewitz"
+   },
+   "lat": 51.05606,
+   "lon": 13.79366,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2541772",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/WaldparkTafel.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Blasewitzer1",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:WaldparkTafel.jpg"
+   }
+  },
+  {
+   "id": "r21047937",
+   "name": {
+    "de": "Bürgerwiese",
+    "tr": "Bürgerwiese",
+    "en": "Bürgerwiese"
+   },
+   "lat": 51.04125,
+   "lon": 13.74644,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1021532",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Teich_buergerwiese_mit_fontaene.JPG/960px-Teich_buergerwiese_mit_fontaene.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Z thomas",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Teich_buergerwiese_mit_fontaene.JPG"
+   }
+  },
+  {
+   "id": "r2257196",
+   "name": {
+    "de": "Palais Beichlingen",
+    "tr": "Palais Beichlingen",
+    "en": "Palais Beichlingen"
+   },
+   "lat": 51.05059,
+   "lon": 13.74183,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 14,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2046895",
+   "img": null
+  },
+  {
+   "id": "w23680913",
+   "name": {
+    "de": "Ökumenisches Seelsorgezentrum - Haus 50",
+    "tr": "Ökumenisches Seelsorgezentrum - Haus 50",
+    "en": "Ökumenisches Seelsorgezentrum - Haus 50"
+   },
+   "lat": 51.05554,
+   "lon": 13.77887,
+   "cats": [
+    "religion"
+   ],
+   "pop": 12,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q23562677",
+   "img": null
+  },
+  {
+   "id": "n248204401",
+   "name": {
+    "de": "Mosaikbrunnen",
+    "tr": "Mosaikbrunnen",
+    "en": "Mosaikbrunnen"
+   },
+   "lat": 51.04058,
+   "lon": 13.75397,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 10,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q26836587",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Mosaikbrunnen_Dresden_2016_01.jpg/960px-Mosaikbrunnen_Dresden_2016_01.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Derbrauni",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mosaikbrunnen_Dresden_2016_01.jpg"
+   }
+  },
+  {
+   "id": "w4607675",
+   "name": {
+    "de": "Beutlerpark",
+    "tr": "Beutlerpark",
+    "en": "Beutlerpark"
+   },
+   "lat": 51.03118,
+   "lon": 13.74324,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 10,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q19835432",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Beutlerpark_Dresden.JPG/960px-Beutlerpark_Dresden.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Paulae",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Beutlerpark_Dresden.JPG"
+   }
+  },
+  {
+   "id": "w4779064",
+   "name": {
+    "de": "Friedrich-List-Platz",
+    "tr": "Friedrich-List-Platz",
+    "en": "Friedrich-List-Platz"
+   },
+   "lat": 51.03798,
+   "lon": 13.73391,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 10,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q39562035",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Dresden_Friedrich-List-Platz.jpg/960px-Dresden_Friedrich-List-Platz.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Hgzh",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden_Friedrich-List-Platz.jpg"
+   }
+  },
+  {
+   "id": "w5020720",
+   "name": {
+    "de": "Fichtepark",
+    "tr": "Fichtepark",
+    "en": "Fichtepark"
+   },
+   "lat": 51.0229,
+   "lon": 13.71116,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 10,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16064392",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Fichtepark_Dresden_2009.JPG/960px-Fichtepark_Dresden_2009.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Paulae",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fichtepark_Dresden_2009.JPG"
+   }
+  },
+  {
+   "id": "w23909013",
+   "name": {
+    "de": "Dölzschener Bienertpark",
+    "tr": "Unterer Bienertpark",
+    "en": "Neuer Bienertpark"
+   },
+   "lat": 51.02934,
+   "lon": 13.6993,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 10,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q90595372",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/DD-Bienertpark-D%C3%B6lzschen-12.jpg/960px-DD-Bienertpark-D%C3%B6lzschen-12.jpg",
+    "w": 800,
+    "h": 573,
+    "by": "SchiDD",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DD-Bienertpark-D%C3%B6lzschen-12.jpg"
+   }
+  },
+  {
+   "id": "w24418838",
+   "name": {
+    "de": "Hugo-Bürkner-Park",
+    "tr": "Hugo-Bürkner-Park",
+    "en": "Hugo-Bürkner-Park"
+   },
+   "lat": 51.02182,
+   "lon": 13.765,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 10,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q19280165",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/HugoBuerknerPark2.jpg/960px-HugoBuerknerPark2.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Geo-Loge",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:HugoBuerknerPark2.jpg"
+   }
+  },
+  {
+   "id": "w24558942",
+   "name": {
+    "de": "Bismarcksäule",
+    "tr": "Bismarcksäule",
+    "en": "Bismarcksäule"
+   },
+   "lat": 51.02229,
+   "lon": 13.7353,
+   "cats": [
+    "view",
+    "history",
+    "monument"
+   ],
+   "pop": 10,
+   "visit": 40,
+   "hours": "Mar 1-Jan 31: Th-Su,PH 10:00-18:00",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.bismarckturm-dresden.de/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w24966583",
+   "name": {
+    "de": "Theaterkahn Dresden",
+    "tr": "Theaterkahn Dresden",
+    "en": "Theaterkahn, Dresden"
+   },
+   "lat": 51.05465,
+   "lon": 13.73806,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 10,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q25872592",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Lastkahn_Ida_1.jpg/960px-Lastkahn_Ida_1.jpg",
+    "w": 800,
+    "h": 530,
+    "by": "Carsten Nüssler",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lastkahn_Ida_1.jpg"
+   }
+  },
+  {
+   "id": "w31666752",
+   "name": {
+    "de": "Hoher Stein",
+    "tr": "Hoher Stein",
+    "en": "Hoher Stein"
+   },
+   "lat": 51.02377,
+   "lon": 13.70372,
+   "cats": [
+    "view"
+   ],
+   "pop": 10,
+   "visit": 25,
+   "hours": "Th-Su,PH 10:00-18:00; Mo-We 10:00-18:00 \"Schlüssel bei Familie Rieß Coschützer Straße 45 gegen Pfand von 10€\"",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w35382375",
+   "name": {
+    "de": "Begerburg",
+    "tr": "Begerburg",
+    "en": "Begerburg"
+   },
+   "lat": 51.02331,
+   "lon": 13.68889,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 10,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15054319",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/DD-Klettersteig-04.jpg/960px-DD-Klettersteig-04.jpg",
+    "w": 800,
+    "h": 1065,
+    "by": "SchiDD",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DD-Klettersteig-04.jpg"
+   }
+  },
+  {
+   "id": "w190576215",
+   "name": {
+    "de": "Café Weinberg",
+    "tr": "Café Weinberg",
+    "en": "Café Weinberg"
+   },
+   "lat": 51.01609,
+   "lon": 13.73226,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 10,
+   "visit": 75,
+   "hours": "Fr 11:30-23:00, Sa 11:30-24:00, We,Th 11:30-22:00, Su,PH 11:30-22:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      690,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      1380
+     ]
+    ],
+    [
+     [
+      690,
+      1440
+     ]
+    ],
+    [
+     [
+      690,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.cafeweinberg.de/",
+   "wikidata": "Q17310692",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/KaitzerWeinberg12.jpg/960px-KaitzerWeinberg12.jpg",
+    "w": 800,
+    "h": 605,
+    "by": "SchiDD",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:KaitzerWeinberg12.jpg"
+   }
+  },
+  {
+   "id": "w202065926",
+   "name": {
+    "de": "St. Josef (Dresden)",
+    "tr": "St. Josef",
+    "en": "Josefskirche"
+   },
+   "lat": 51.08375,
+   "lon": 13.72015,
+   "cats": [
+    "religion"
+   ],
+   "pop": 10,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1708437",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Dresden_Josephskirche.jpg/960px-Dresden_Josephskirche.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "X-Weinzar",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden_Josephskirche.jpg"
+   }
+  },
+  {
+   "id": "w233268052",
+   "name": {
+    "de": "Palaisgarten",
+    "tr": "Palaisgarten",
+    "en": "Palaisgarten"
+   },
+   "lat": 51.06001,
+   "lon": 13.7362,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 10,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1422591",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/20121031060DR_Dresden-Innere_Neustadt_Palaisgarten.jpg/960px-20121031060DR_Dresden-Innere_Neustadt_Palaisgarten.jpg",
+    "w": 800,
+    "h": 599,
+    "by": "Jörg Blobelt",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20121031060DR_Dresden-Innere_Neustadt_Palaisgarten.jpg"
+   }
+  },
+  {
+   "id": "w267655649",
+   "name": {
+    "de": "Volkspark Räcknitz",
+    "tr": "Volkspark Räcknitz",
+    "en": "Volkspark Räcknitz"
+   },
+   "lat": 51.02464,
+   "lon": 13.73906,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 10,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q21036943",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Volkspark_R%C3%A4cknitz_08.jpg/960px-Volkspark_R%C3%A4cknitz_08.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Maddl79",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Volkspark_R%C3%A4cknitz_08.jpg"
+   }
+  },
+  {
+   "id": "w725900824",
+   "name": {
+    "de": "Der Herzogin Garten",
+    "tr": "Der Herzogin Garten",
+    "en": "Der Herzogin Garten"
+   },
+   "lat": 51.05412,
+   "lon": 13.72986,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 10,
+   "visit": 60,
+   "hours": "May-Oct: Mo-Su 08:00-19:00; Nov-Apr: Mo-Su 09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1194300",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/DD-Herzogin-Garten-04.jpg/960px-DD-Herzogin-Garten-04.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "SchiDD",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DD-Herzogin-Garten-04.jpg"
+   }
+  },
+  {
+   "id": "n11181500594",
+   "name": {
+    "de": "Jüdische Kultusgemeinde Dresden",
+    "tr": "Jüdische Kultusgemeinde Dresden",
+    "en": "Jüdische Kultusgemeinde Dresden"
+   },
+   "lat": 51.06686,
+   "lon": 13.73768,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://juedische-gemeinde-dresden.de",
+   "wikidata": "Q115807787",
+   "img": null
+  },
+  {
+   "id": "n259092955",
+   "name": {
+    "de": "Forsthausbastion",
+    "tr": "Forsthausbastion",
+    "en": "Forsthausbastion"
+   },
+   "lat": 51.02504,
+   "lon": 13.70186,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n289991323",
+   "name": {
+    "de": "Kursächsische Postmeilensäule Dresden",
+    "tr": "Kursächsische Postmeilensäule",
+    "en": "Polish-Saxon Post Milestone in Dresden"
+   },
+   "lat": 51.05069,
+   "lon": 13.72942,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q49457914",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Dresden_Postmeilensaeule-03.jpg/960px-Dresden_Postmeilensaeule-03.jpg",
+    "w": 800,
+    "h": 1202,
+    "by": "Radler59",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dresden_Postmeilensaeule-03.jpg"
+   }
+  },
+  {
+   "id": "n306443041",
+   "name": {
+    "de": "Alte Deponie Achtbeeteweg",
+    "tr": "Alte Deponie Achtbeeteweg",
+    "en": "Alte Deponie Achtbeeteweg"
+   },
+   "lat": 51.01573,
+   "lon": 13.719,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n320752079",
+   "name": {
+    "de": "Canaletto-Blick",
+    "tr": "Canaletto-Blick",
+    "en": "Canaletto-Blick"
+   },
+   "lat": 51.05733,
+   "lon": 13.73858,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://dresden-canaletto.de/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n416974015",
+   "name": {
+    "de": "Trümmerberg",
+    "tr": "Trümmerberg",
+    "en": "Trümmerberg"
+   },
+   "lat": 51.06397,
+   "lon": 13.71796,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n461001073",
+   "name": {
+    "de": "Koreanische Evangelische Kirchgemeinde Dresden",
+    "tr": "Koreanische Evangelische Kirchgemeinde Dresden",
+    "en": "Dresden Korean Church"
+   },
+   "lat": 51.04622,
+   "lon": 13.79124,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.dresdenchurch.net/",
+   "wikidata": "Q115616918",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/20221029.Bergmannstra%C3%9Fe_19%2C_Dresden.-012.jpg/960px-20221029.Bergmannstra%C3%9Fe_19%2C_Dresden.-012.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Bybbisch94, Christian Gebhardt",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20221029.Bergmannstra%C3%9Fe_19,_Dresden.-012.jpg"
+   }
+  },
+  {
+   "id": "n4125507162",
+   "name": {
+    "de": "Lindenschänke",
+    "tr": "Lindenschänke Dresden",
+    "en": "Lindenschänke Dresden"
+   },
+   "lat": 51.07379,
+   "lon": 13.70116,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Tu-Th 12:00-22:00; Fr-Sa 12:00-23:00; Su 12:00-22:00",
+   "week": [
+    [],
+    [
+     [
+      720,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      1380
+     ]
+    ],
+    [
+     [
+      720,
+      1380
+     ]
+    ],
+    [
+     [
+      720,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.lindenschänke-dresden.de/",
+   "wikidata": "Q116151882",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Lindensch%C3%A4nke5.jpg/960px-Lindensch%C3%A4nke5.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Methodios",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lindensch%C3%A4nke5.jpg"
+   }
+  },
+  {
+   "id": "n6160025299",
+   "name": {
+    "de": "Bastion",
+    "tr": "Bastion",
+    "en": "Bastion"
+   },
+   "lat": 51.03809,
+   "lon": 13.77062,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6925476778",
+   "name": {
+    "de": "Zeitgeist",
+    "tr": "Zeitgeist",
+    "en": "Zeitgeist"
+   },
+   "lat": 51.08144,
+   "lon": 13.73055,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Mo-Th 17:00-22:00, Fr,Sa 17:00-23:00, Th 11:30-13:30, Fr 11:00-14:00,18:00-22:00",
+   "week": [
+    [
+     [
+      1020,
+      1320
+     ]
+    ],
+    [
+     [
+      1020,
+      1320
+     ]
+    ],
+    [
+     [
+      1020,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      810
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    [
+     [
+      660,
+      840
+     ],
+     [
+      1020,
+      1380
+     ]
+    ],
+    [
+     [
+      1020,
+      1380
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q97658207",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/DIE_ART_2013_2.JPG/960px-DIE_ART_2013_2.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "User:Florentyna",
+    "lic": "CC BY-SA 2.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:DIE_ART_2013_2.JPG"
+   }
+  },
+  {
+   "id": "n8990592037",
+   "name": {
+    "de": "Collmberghalde",
+    "tr": "Collmberghalde",
+    "en": "Collmberghalde"
+   },
+   "lat": 51.01749,
+   "lon": 13.68384,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q114496605",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/01189_Dresden%2C_Dresdner_Sprengschule_2023-06-11.jpg/960px-01189_Dresden%2C_Dresdner_Sprengschule_2023-06-11.jpg",
+    "w": 800,
+    "h": 666,
+    "by": "Hangman'sDeath",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:01189_Dresden,_Dresdner_Sprengschule_2023-06-11.jpg"
+   }
+  },
+  {
+   "id": "n10060629019",
+   "name": {
+    "de": "Büste von Gottfried Semper",
+    "tr": "Gottfried Semper, Villa Rosa",
+    "en": "Bust of Gottfried Semper"
+   },
+   "lat": 51.06135,
+   "lon": 13.75906,
+   "cats": [
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q110626968",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Stele-Semper.jpg/960px-Stele-Semper.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "SchiDD",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stele-Semper.jpg"
+   }
+  },
+  {
+   "id": "n12188684109",
+   "name": {
+    "de": "Stadionblick",
+    "tr": "Stadionblick",
+    "en": "Stadionblick"
+   },
+   "lat": 51.06163,
+   "lon": 13.726,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w22997570",
+   "name": {
+    "de": "Johannes-Kirche",
+    "tr": "Johanneskirche",
+    "en": "Johannes-Kirche"
+   },
+   "lat": 51.03286,
+   "lon": 13.73694,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://christengemeinschaft.org/dresden/",
+   "wikidata": "Q113704956",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Christengemeinschaft_Johannes-Kirche_Dresden_2020-04.jpg/960px-Christengemeinschaft_Johannes-Kirche_Dresden_2020-04.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Hgzh",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Christengemeinschaft_Johannes-Kirche_Dresden_2020-04.jpg"
+   }
+  },
+  {
+   "id": "w23130697",
+   "name": {
+    "de": "Milchpavillon",
+    "tr": "Milchpavillon",
+    "en": "Milchpavillon"
+   },
+   "lat": 51.05848,
+   "lon": 13.73677,
+   "cats": [
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q50688028",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Palaisgarten_Dresden_Pavilion_Aug_2019_SJ_Eda_P1140461.jpg/960px-Palaisgarten_Dresden_Pavilion_Aug_2019_SJ_Eda_P1140461.jpg",
+    "w": 800,
+    "h": 588,
+    "by": "S. John, Elsterwerda",
+    "lic": "CC BY-SA 3.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Palaisgarten_Dresden_Pavilion_Aug_2019_SJ_Eda_P1140461.jpg"
+   }
+  },
+  {
+   "id": "w845165407",
+   "name": {
+    "de": "Schalenbrunnen",
+    "tr": "Schalenbrunnen",
+    "en": "Schalenbrunnen"
+   },
+   "lat": 51.04711,
+   "lon": 13.73331,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q110724636",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/20210505.Dippoldiswalder_Platz%2C_Dresden.-013.jpg/960px-20210505.Dippoldiswalder_Platz%2C_Dresden.-013.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Bybbisch94, Christian Gebhardt",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20210505.Dippoldiswalder_Platz,_Dresden.-013.jpg"
+   }
+  },
+  {
+   "id": "w870541417",
+   "name": {
+    "de": "ascii",
+    "tr": "ascii dresden",
+    "en": "ascii"
+   },
+   "lat": 51.0251,
+   "lon": 13.72316,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": "Mo-Th 09:00-17:00 open \"Während der Vorlesungszeit\"; Fr 09:00-15:00 open \"Während der Vorlesungszeit\" || \"It's open when it's open\"",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      900
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://ascii-dresden.de/",
+   "wikidata": "Q15980263",
+   "img": null
+  },
+  {
+   "id": "r3019356",
+   "name": {
+    "de": "Erlwein-Gasometer",
+    "tr": "Erlwein-Gasometer",
+    "en": "Erlwein-Gasometer"
+   },
+   "lat": 51.02566,
+   "lon": 13.78682,
+   "cats": [
+    "history"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1495023",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/20061216005DR_Dresden-Reick_Gasanstalt_gro%C3%9Fer_Gasometer.jpg/960px-20061216005DR_Dresden-Reick_Gasanstalt_gro%C3%9Fer_Gasometer.jpg",
+    "w": 800,
+    "h": 593,
+    "by": "Jörg Blobelt",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20061216005DR_Dresden-Reick_Gasanstalt_gro%C3%9Fer_Gasometer.jpg"
+   }
+  }
+ ],
+ "fingerprint": "7657424d38d4",
+ "updated": "2026-11-28"
+}

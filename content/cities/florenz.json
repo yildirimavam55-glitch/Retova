@@ -1,0 +1,4945 @@
+{
+ "slug": "florenz",
+ "country": "IT",
+ "tz": "Europe/Rome",
+ "demo": false,
+ "name": {
+  "de": "Florenz",
+  "tr": "Floransa",
+  "en": "Florence"
+ },
+ "center": [
+  43.7716,
+  11.2552
+ ],
+ "pois": [
+  {
+   "id": "w477279033",
+   "name": {
+    "de": "Galerien der Uffizien",
+    "tr": "Uffizi Galerisi",
+    "en": "Uffizi Gallery"
+   },
+   "lat": 43.7684,
+   "lon": 11.25547,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 97,
+   "visit": 90,
+   "hours": "Tu-Su 08:15-18:30; Mo off; Jan 1 off; Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      495,
+      1110
+     ]
+    ],
+    [
+     [
+      495,
+      1110
+     ]
+    ],
+    [
+     [
+      495,
+      1110
+     ]
+    ],
+    [
+     [
+      495,
+      1110
+     ]
+    ],
+    [
+     [
+      495,
+      1110
+     ]
+    ],
+    [
+     [
+      495,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.uffizi.it",
+   "wikidata": "Q51252",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Florence%2C_Italy_-_panoramio_%28125%29.jpg/960px-Florence%2C_Italy_-_panoramio_%28125%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Arek N.",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Florence,_Italy_-_panoramio_(125).jpg"
+   }
+  },
+  {
+   "id": "w43768260",
+   "name": {
+    "de": "Kathedrale Santa Maria del Fiore",
+    "tr": "Floransa Katedrali",
+    "en": "Santa Maria del Fiore"
+   },
+   "lat": 43.77312,
+   "lon": 11.25657,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 100,
+   "visit": 30,
+   "hours": "Mo-Sa 10:15-16:45; Su,PH closed",
+   "week": [
+    [
+     [
+      615,
+      1005
+     ]
+    ],
+    [
+     [
+      615,
+      1005
+     ]
+    ],
+    [
+     [
+      615,
+      1005
+     ]
+    ],
+    [
+     [
+      615,
+      1005
+     ]
+    ],
+    [
+     [
+      615,
+      1005
+     ]
+    ],
+    [
+     [
+      615,
+      1005
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://operaduomo.firenze.it/",
+   "wikidata": "Q191739",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Florence_Duomo_from_Michelangelo_hill.jpg/960px-Florence_Duomo_from_Michelangelo_hill.jpg",
+    "w": 800,
+    "h": 580,
+    "by": "Petar Milošević",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Florence_Duomo_from_Michelangelo_hill.jpg"
+   }
+  },
+  {
+   "id": "r5342094",
+   "name": {
+    "de": "Ponte Vecchio",
+    "tr": "Ponte Vecchio",
+    "en": "Ponte Vecchio"
+   },
+   "lat": 43.76802,
+   "lon": 11.25315,
+   "cats": [
+    "monument"
+   ],
+   "pop": 92,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q208633",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Ponte_Vecchio_sobre_el_r%C3%ADo_Arno%2C_Florencia%2C_Italia%2C_2022-09-19%2C_DD_02.jpg/960px-Ponte_Vecchio_sobre_el_r%C3%ADo_Arno%2C_Florencia%2C_Italia%2C_2022-09-19%2C_DD_02.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ponte_Vecchio_sobre_el_r%C3%ADo_Arno,_Florencia,_Italia,_2022-09-19,_DD_02.jpg"
+   }
+  },
+  {
+   "id": "w777563049",
+   "name": {
+    "de": "Santa Croce",
+    "tr": "Santa Croce Bazilikası",
+    "en": "Basilica of the Holy Cross"
+   },
+   "lat": 43.76836,
+   "lon": 11.26289,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 90,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q51177",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/ITA_Firenze_Basilica_di_Santa_Croce_2.jpg/960px-ITA_Firenze_Basilica_di_Santa_Croce_2.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Grueslayer",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ITA_Firenze_Basilica_di_Santa_Croce_2.jpg"
+   }
+  },
+  {
+   "id": "r1461712",
+   "name": {
+    "de": "Palazzo Vecchio",
+    "tr": "Palazzo Vecchio",
+    "en": "Palazzo Vecchio"
+   },
+   "lat": 43.76915,
+   "lon": 11.25669,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 91,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q271928",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Piazza_della_signoria%2C_palazzo_vecchio%2C_veduta_01.jpg/960px-Piazza_della_signoria%2C_palazzo_vecchio%2C_veduta_01.jpg",
+    "w": 800,
+    "h": 862,
+    "by": "Francesco Bini",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Piazza_della_signoria,_palazzo_vecchio,_veduta_01.jpg"
+   }
+  },
+  {
+   "id": "w43837065",
+   "name": {
+    "de": "Bargello",
+    "tr": "Bargello",
+    "en": "Bargello National Museum"
+   },
+   "lat": 43.77039,
+   "lon": 11.25825,
+   "cats": [
+    "museum"
+   ],
+   "pop": 84,
+   "visit": 90,
+   "hours": "Tu-Su 08:15-18:50; Jan 1 off",
+   "week": [
+    [],
+    [
+     [
+      495,
+      1130
+     ]
+    ],
+    [
+     [
+      495,
+      1130
+     ]
+    ],
+    [
+     [
+      495,
+      1130
+     ]
+    ],
+    [
+     [
+      495,
+      1130
+     ]
+    ],
+    [
+     [
+      495,
+      1130
+     ]
+    ],
+    [
+     [
+      495,
+      1130
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://bargellomusei.it/",
+   "wikidata": "Q388448",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Palazzo_del_bargello_visto_da_piazza_san_firenze.JPG/960px-Palazzo_del_bargello_visto_da_piazza_san_firenze.JPG",
+    "w": 800,
+    "h": 1200,
+    "by": "Sailko",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_del_bargello_visto_da_piazza_san_firenze.JPG"
+   }
+  },
+  {
+   "id": "w166821303",
+   "name": {
+    "de": "Baptisterium San Giovanni",
+    "tr": "Aziz Giovanni Baptisteri",
+    "en": "Florence Baptistery of St. John"
+   },
+   "lat": 43.77315,
+   "lon": 11.25503,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 86,
+   "visit": 30,
+   "hours": "Mo-Su 09:00-19:45",
+   "week": [
+    [
+     [
+      540,
+      1185
+     ]
+    ],
+    [
+     [
+      540,
+      1185
+     ]
+    ],
+    [
+     [
+      540,
+      1185
+     ]
+    ],
+    [
+     [
+      540,
+      1185
+     ]
+    ],
+    [
+     [
+      540,
+      1185
+     ]
+    ],
+    [
+     [
+      540,
+      1185
+     ]
+    ],
+    [
+     [
+      540,
+      1185
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q732511",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Firenze_Battistero_di_San_Giovanni_Esterno_04.jpg/960px-Firenze_Battistero_di_San_Giovanni_Esterno_04.jpg",
+    "w": 800,
+    "h": 551,
+    "by": "Zairon",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Firenze_Battistero_di_San_Giovanni_Esterno_04.jpg"
+   }
+  },
+  {
+   "id": "w449369047",
+   "name": {
+    "de": "Santa Maria Novella",
+    "tr": "Santa Maria Novella Bazilikası",
+    "en": "Basilica of Santa Maria Novella"
+   },
+   "lat": 43.77468,
+   "lon": 11.24942,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 86,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.chiesasantamarianovella.it/",
+   "wikidata": "Q51175",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Florencia_-_Firenze_-_Basilica_de_Santa_Maria_Novella_-_Exterior_-_01.jpg/960px-Florencia_-_Firenze_-_Basilica_de_Santa_Maria_Novella_-_Exterior_-_01.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Xosema",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Florencia_-_Firenze_-_Basilica_de_Santa_Maria_Novella_-_Exterior_-_01.jpg"
+   }
+  },
+  {
+   "id": "w599900778",
+   "name": {
+    "de": "Basilika San Lorenzo",
+    "tr": "San Lorenzo Bazilikası",
+    "en": "Basilica of San Lorenzo"
+   },
+   "lat": 43.77496,
+   "lon": 11.25404,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 84,
+   "visit": 30,
+   "hours": "Mo-Sa 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q573881",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Florencia%2C_Italia_-_panoramio_%282%29.jpg/960px-Florencia%2C_Italia_-_panoramio_%282%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Nelson Pérez",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Florencia,_Italia_-_panoramio_(2).jpg"
+   }
+  },
+  {
+   "id": "w24267141",
+   "name": {
+    "de": "Boboli-Garten",
+    "tr": "Boboli Bahçeleri",
+    "en": "Boboli Gardens"
+   },
+   "lat": 43.7633,
+   "lon": 11.24789,
+   "cats": [
+    "history",
+    "park",
+    "nature"
+   ],
+   "pop": 81,
+   "visit": 60,
+   "hours": "Mo-Su 08:15-18:30; Mo[1],Mo[-1] off",
+   "week": [
+    [],
+    [
+     [
+      495,
+      1110
+     ]
+    ],
+    [
+     [
+      495,
+      1110
+     ]
+    ],
+    [
+     [
+      495,
+      1110
+     ]
+    ],
+    [
+     [
+      495,
+      1110
+     ]
+    ],
+    [
+     [
+      495,
+      1110
+     ]
+    ],
+    [
+     [
+      495,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.uffizi.it/en/boboli-garden",
+   "wikidata": "Q888825",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Jard%C3%ADn_de_B%C3%B3boli%2C_Florencia%2C_Italia%2C_2022-09-19%2C_DD_26.jpg/960px-Jard%C3%ADn_de_B%C3%B3boli%2C_Florencia%2C_Italia%2C_2022-09-19%2C_DD_26.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jard%C3%ADn_de_B%C3%B3boli,_Florencia,_Italia,_2022-09-19,_DD_26.jpg"
+   }
+  },
+  {
+   "id": "n560308250",
+   "name": {
+    "de": "Galleria dell'Accademia",
+    "tr": "Galleria dell'Accademia",
+    "en": "Galleria dell'Accademia"
+   },
+   "lat": 43.77692,
+   "lon": 11.25876,
+   "cats": [
+    "museum"
+   ],
+   "pop": 83,
+   "visit": 90,
+   "hours": "Tu-Su 08:15-18:50; Mo off; Jan 01 off; Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      495,
+      1130
+     ]
+    ],
+    [
+     [
+      495,
+      1130
+     ]
+    ],
+    [
+     [
+      495,
+      1130
+     ]
+    ],
+    [
+     [
+      495,
+      1130
+     ]
+    ],
+    [
+     [
+      495,
+      1130
+     ]
+    ],
+    [
+     [
+      495,
+      1130
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.galleriaaccademiafirenze.it",
+   "wikidata": "Q10855544",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Florence_13_09_07_817000.jpeg/960px-Florence_13_09_07_817000.jpeg",
+    "w": 800,
+    "h": 600,
+    "by": "Robot8A",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Florence_13_09_07_817000.jpeg"
+   }
+  },
+  {
+   "id": "n3063152182",
+   "name": {
+    "de": "Palazzo Strozzi",
+    "tr": "Strozzi Sarayı",
+    "en": "Palazzo Strozzi"
+   },
+   "lat": 43.77117,
+   "lon": 11.2517,
+   "cats": [
+    "museum"
+   ],
+   "pop": 77,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q521619",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Palais_Strozzi_-_Florence_%28IT52%29_-_2022-08-31_-_1.jpg/960px-Palais_Strozzi_-_Florence_%28IT52%29_-_2022-08-31_-_1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Chabe01",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Strozzi_-_Florence_(IT52)_-_2022-08-31_-_1.jpg"
+   }
+  },
+  {
+   "id": "w43284457",
+   "name": {
+    "de": "Loggia dei Lanzi",
+    "tr": "Loggia dei Lanzi",
+    "en": "Loggia dei Lanzi"
+   },
+   "lat": 43.7692,
+   "lon": 11.25556,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 79,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q839746",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Firenze%2C_loggia_dei_lanzi_%282020%29_01.jpg/960px-Firenze%2C_loggia_dei_lanzi_%282020%29_01.jpg",
+    "w": 800,
+    "h": 567,
+    "by": "Francesco Bini",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Firenze,_loggia_dei_lanzi_(2020)_01.jpg"
+   }
+  },
+  {
+   "id": "w184781037",
+   "name": {
+    "de": "San Miniato al Monte",
+    "tr": "San Miniato al Monte Bazilikası",
+    "en": "San Miniato al Monte"
+   },
+   "lat": 43.75945,
+   "lon": 11.26511,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 78,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q844337",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Sanminiato.jpg/960px-Sanminiato.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wikimedia Commons",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Sanminiato.jpg"
+   }
+  },
+  {
+   "id": "w442508011",
+   "name": {
+    "de": "Orsanmichele",
+    "tr": "Orsanmichele Kilisesi",
+    "en": "Orsanmichele"
+   },
+   "lat": 43.77071,
+   "lon": 11.25502,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 76,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q860816",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/La_chiesa_di_Orsanmichele%2C_detta_anticamente_anche_chiesa_di_San_Michele_in_Orto.jpg/960px-La_chiesa_di_Orsanmichele%2C_detta_anticamente_anche_chiesa_di_San_Michele_in_Orto.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Guido Castelli66",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:La_chiesa_di_Orsanmichele,_detta_anticamente_anche_chiesa_di_San_Michele_in_Orto.jpg"
+   }
+  },
+  {
+   "id": "n1701709658",
+   "name": {
+    "de": "Ospedale degli Innocenti",
+    "tr": "Ospedale degli Innocenti",
+    "en": "Hospital of Innocents"
+   },
+   "lat": 43.7761,
+   "lon": 11.26066,
+   "cats": [
+    "museum"
+   ],
+   "pop": 76,
+   "visit": 90,
+   "hours": "Th-Tu 08:30-14:00",
+   "week": [
+    [
+     [
+      510,
+      840
+     ]
+    ],
+    [
+     [
+      510,
+      840
+     ]
+    ],
+    [],
+    [
+     [
+      510,
+      840
+     ]
+    ],
+    [
+     [
+      510,
+      840
+     ]
+    ],
+    [
+     [
+      510,
+      840
+     ]
+    ],
+    [
+     [
+      510,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1257947",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Spedale_innocenti%2C_veduta_01.JPG/960px-Spedale_innocenti%2C_veduta_01.JPG",
+    "w": 800,
+    "h": 328,
+    "by": "sailko",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Spedale_innocenti,_veduta_01.JPG"
+   }
+  },
+  {
+   "id": "w24881563",
+   "name": {
+    "de": "Santo Spirito",
+    "tr": "Santo Spirito Bazilikası",
+    "en": "Santo Spirito"
+   },
+   "lat": 43.76741,
+   "lon": 11.24835,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 76,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1519975",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Chiesa_Santo_Spirito%2C_Firenze.jpg/960px-Chiesa_Santo_Spirito%2C_Firenze.jpg",
+    "w": 800,
+    "h": 577,
+    "by": "Lucarelli",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chiesa_Santo_Spirito,_Firenze.jpg"
+   }
+  },
+  {
+   "id": "n3518187675",
+   "name": {
+    "de": "Museo Galileo",
+    "tr": "Galileo Müzesi",
+    "en": "Museo Galileo"
+   },
+   "lat": 43.76766,
+   "lon": 11.25591,
+   "cats": [
+    "museum"
+   ],
+   "pop": 73,
+   "visit": 90,
+   "hours": "Mo,We-Su 09:30-18:00; Tu 09:30-13:00; Jan 01,06,easter,May 01,Jun 24,Aug 15,Nov 01,Dec 08,25-26 off",
+   "week": [
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      780
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museogalileo.it//",
+   "wikidata": "Q1668196",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Palazzo_Castellani_esterno.jpg/960px-Palazzo_Castellani_esterno.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Ebonaiuti",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Castellani_esterno.jpg"
+   }
+  },
+  {
+   "id": "w118425485",
+   "name": {
+    "de": "Santa Maria del Carmine",
+    "tr": "Santa Maria del Carmine Bazilikası",
+    "en": "Santa Maria del Carmine"
+   },
+   "lat": 43.76785,
+   "lon": 11.24387,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 71,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1042634",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Piazza_del_Carmine%2C_veduta_sulla_chiesa_del_carmine.jpg/960px-Piazza_del_Carmine%2C_veduta_sulla_chiesa_del_carmine.jpg",
+    "w": 800,
+    "h": 663,
+    "by": "Francesco Bini",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Piazza_del_Carmine,_veduta_sulla_chiesa_del_carmine.jpg"
+   }
+  },
+  {
+   "id": "w234428743",
+   "name": {
+    "de": "Santissima Annunziata",
+    "tr": "Santissima Annunziata Bazilikası",
+    "en": "Santissima Annunziata"
+   },
+   "lat": 43.77704,
+   "lon": 11.26135,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 74,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2287001",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Palazzo_budini_gattai%2C_vista_verso_piazza_santissima_annunziata%2C_basilica_04.jpg/960px-Palazzo_budini_gattai%2C_vista_verso_piazza_santissima_annunziata%2C_basilica_04.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Francesco Bini",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_budini_gattai,_vista_verso_piazza_santissima_annunziata,_basilica_04.jpg"
+   }
+  },
+  {
+   "id": "w456578419",
+   "name": {
+    "de": "Museo dell'Opera - Dommuseum",
+    "tr": "Museo dell'Opera del Duomo",
+    "en": "Museo dell'Opera del Duomo"
+   },
+   "lat": 43.77334,
+   "lon": 11.25807,
+   "cats": [
+    "museum"
+   ],
+   "pop": 73,
+   "visit": 90,
+   "hours": "Mo-Su 08:30-19:30; Tu[1] off",
+   "week": [
+    [
+     [
+      510,
+      1170
+     ]
+    ],
+    [],
+    [
+     [
+      510,
+      1170
+     ]
+    ],
+    [
+     [
+      510,
+      1170
+     ]
+    ],
+    [
+     [
+      510,
+      1170
+     ]
+    ],
+    [
+     [
+      510,
+      1170
+     ]
+    ],
+    [
+     [
+      510,
+      1170
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1200696",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Museum_Facade_Opera_del_Duomo_2015.jpg/960px-Museum_Facade_Opera_del_Duomo_2015.jpg",
+    "w": 800,
+    "h": 1007,
+    "by": "Giovanni Serafini",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_Facade_Opera_del_Duomo_2015.jpg"
+   }
+  },
+  {
+   "id": "n2361645427",
+   "name": {
+    "de": "Museum San Marco",
+    "tr": "San Marco Müzesi",
+    "en": "Museum of San Marco"
+   },
+   "lat": 43.77847,
+   "lon": 11.25944,
+   "cats": [
+    "museum"
+   ],
+   "pop": 72,
+   "visit": 90,
+   "hours": "Mo-Sa 08:15-13:50; Su [2], Su [4] 08:15-13:50; Mo [1], Mo [3] 08:15-13:50; Jan 1 off; Dec 25 off",
+   "week": [
+    [
+     [
+      495,
+      830
+     ]
+    ],
+    [
+     [
+      495,
+      830
+     ]
+    ],
+    [
+     [
+      495,
+      830
+     ]
+    ],
+    [
+     [
+      495,
+      830
+     ]
+    ],
+    [
+     [
+      495,
+      830
+     ]
+    ],
+    [
+     [
+      495,
+      830
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.polomusealetoscana.beniculturali.it/index.php?it/190/museo-di-san-marco-firenze",
+   "wikidata": "Q13453137",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Firenze%2C_chiesa_e_convento_di_san_marco%2C_facciata_01.jpg/960px-Firenze%2C_chiesa_e_convento_di_san_marco%2C_facciata_01.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Sailko",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Firenze,_chiesa_e_convento_di_san_marco,_facciata_01.jpg"
+   }
+  },
+  {
+   "id": "w204144329",
+   "name": {
+    "de": "Casa Buonarroti",
+    "tr": "Buonarroti Konağı",
+    "en": "Casa Buonarroti"
+   },
+   "lat": 43.76992,
+   "lon": 11.26364,
+   "cats": [
+    "museum"
+   ],
+   "pop": 70,
+   "visit": 90,
+   "hours": "We-Mo 10:00-16:30",
+   "week": [
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      990
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2418618",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/3035_-_Firenze_-_Busto_sopra_l%27ingresso_di_Casa_Buonarroti_-_Foto_Giovanni_Dall%27Orto%2C_28-Oct-2007.jpg/960px-3035_-_Firenze_-_Busto_sopra_l%27ingresso_di_Casa_Buonarroti_-_Foto_Giovanni_Dall%27Orto%2C_28-Oct-2007.jpg",
+    "w": 800,
+    "h": 1003,
+    "by": "Giovanni Dall'Orto",
+    "lic": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:3035_-_Firenze_-_Busto_sopra_l%27ingresso_di_Casa_Buonarroti_-_Foto_Giovanni_Dall%27Orto,_28-Oct-2007.jpg"
+   }
+  },
+  {
+   "id": "w478272186",
+   "name": {
+    "de": "Santa Trinita",
+    "tr": "Santa Trinita Bazilikası",
+    "en": "Basilica of the Holy Trinity"
+   },
+   "lat": 43.77014,
+   "lon": 11.25076,
+   "cats": [
+    "religion"
+   ],
+   "pop": 71,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1062114",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Basilica_di_Santa_Trinita%2C_Florence.jpg/960px-Basilica_di_Santa_Trinita%2C_Florence.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "LivornoDP",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Basilica_di_Santa_Trinita,_Florence.jpg"
+   }
+  },
+  {
+   "id": "w167273908",
+   "name": {
+    "de": "Ognissanti",
+    "tr": "Ognissanti Kilisesi",
+    "en": "Ognissanti Church"
+   },
+   "lat": 43.7726,
+   "lon": 11.2461,
+   "cats": [
+    "religion"
+   ],
+   "pop": 69,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2778991",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Chiesa_di_Ognissanti%2C_Firenze%2C_facciata.jpg/960px-Chiesa_di_Ognissanti%2C_Firenze%2C_facciata.jpg",
+    "w": 800,
+    "h": 1181,
+    "by": "Lucarelli",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chiesa_di_Ognissanti,_Firenze,_facciata.jpg"
+   }
+  },
+  {
+   "id": "w233265215",
+   "name": {
+    "de": "Piazzale Michelangelo",
+    "tr": "Michelangelo Meydanı",
+    "en": "Michelangelo Square"
+   },
+   "lat": 43.76279,
+   "lon": 11.26497,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 72,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1348158",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Blick_auf_und_vom_Piazzale_Michelangelo_%28LM28908%29.jpg/960px-Blick_auf_und_vom_Piazzale_Michelangelo_%28LM28908%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Michael Wittwer",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Blick_auf_und_vom_Piazzale_Michelangelo_(LM28908).jpg"
+   }
+  },
+  {
+   "id": "w307153268",
+   "name": {
+    "de": "Palazzo Davanzati",
+    "tr": "Davanzati Sarayı",
+    "en": "Palazzo Davanzati"
+   },
+   "lat": 43.77004,
+   "lon": 11.2529,
+   "cats": [
+    "museum"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.bargellomusei.beniculturali.it/musei/4/davanzati/",
+   "wikidata": "Q657629",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Palazzo_davanzati_12.JPG/960px-Palazzo_davanzati_12.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "sailko",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_davanzati_12.JPG"
+   }
+  },
+  {
+   "id": "n7959956070",
+   "name": {
+    "de": "Große Synagoge von Florenz",
+    "tr": "Floransa Büyük Sinagogu",
+    "en": "Great Synagogue of Florence"
+   },
+   "lat": 43.77271,
+   "lon": 11.26637,
+   "cats": [
+    "religion"
+   ],
+   "pop": 66,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1548456",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Firenze_synagoga_2009.JPG/960px-Firenze_synagoga_2009.JPG",
+    "w": 800,
+    "h": 1005,
+    "by": "דני",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Firenze_synagoga_2009.JPG"
+   }
+  },
+  {
+   "id": "n1135808773",
+   "name": {
+    "de": "Galleria Palatina",
+    "tr": "Galleria Palatina",
+    "en": "Galleria Palatina"
+   },
+   "lat": 43.76495,
+   "lon": 11.25002,
+   "cats": [
+    "museum"
+   ],
+   "pop": 59,
+   "visit": 90,
+   "hours": "Tu-Su 08:15-18:30; Mo off; Jan 1 off; Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      495,
+      1110
+     ]
+    ],
+    [
+     [
+      495,
+      1110
+     ]
+    ],
+    [
+     [
+      495,
+      1110
+     ]
+    ],
+    [
+     [
+      495,
+      1110
+     ]
+    ],
+    [
+     [
+      495,
+      1110
+     ]
+    ],
+    [
+     [
+      495,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.uffizi.it/palazzo-pitti/galleria-palatina",
+   "wikidata": "Q866498",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Palazzo_Pitti_nel_tardo_pomeriggio.jpg/960px-Palazzo_Pitti_nel_tardo_pomeriggio.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Almaak",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Pitti_nel_tardo_pomeriggio.jpg"
+   }
+  },
+  {
+   "id": "w27590454",
+   "name": {
+    "de": "Loggia del Mercato Nuovo",
+    "tr": "Mercato del Porcellino",
+    "en": "Loggia del Mercato Nuovo"
+   },
+   "lat": 43.77002,
+   "lon": 11.25424,
+   "cats": [
+    "monument",
+    "market",
+    "food"
+   ],
+   "pop": 62,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q917483",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Firenze-mercato.jpg/960px-Firenze-mercato.jpg",
+    "w": 800,
+    "h": 585,
+    "by": "Dan Kamminga",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Firenze-mercato.jpg"
+   }
+  },
+  {
+   "id": "w307106623",
+   "name": {
+    "de": "Museum Horne",
+    "tr": "Museo Horne",
+    "en": "Museo Horne"
+   },
+   "lat": 43.76753,
+   "lon": 11.25951,
+   "cats": [
+    "museum"
+   ],
+   "pop": 56,
+   "visit": 90,
+   "hours": "Mo-Sa 09:00-13:00",
+   "week": [
+    [
+     [
+      540,
+      780
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q531218",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Palazzo_corsi-horne_02.JPG/960px-Palazzo_corsi-horne_02.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "sailko",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_corsi-horne_02.JPG"
+   }
+  },
+  {
+   "id": "n5883143685",
+   "name": {
+    "de": "Farmacia di Santa Maria Novella",
+    "tr": "Museo dell'Officina Profumo - Farmaceutica di Santa Maria Novella",
+    "en": "Perfume Workshop-Pharmacy of Santa Maria Novella"
+   },
+   "lat": 43.77414,
+   "lon": 11.24778,
+   "cats": [
+    "museum"
+   ],
+   "pop": 67,
+   "visit": 90,
+   "hours": "10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2517185",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Farmacia_di_smn%2C_museo_01.JPG/960px-Farmacia_di_smn%2C_museo_01.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "sailko",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Farmacia_di_smn,_museo_01.JPG"
+   }
+  },
+  {
+   "id": "n12000993432",
+   "name": {
+    "de": "La Specola",
+    "tr": "La Specola",
+    "en": "Università di Firenze Museo Zoologico \"La Specola\""
+   },
+   "lat": 43.76458,
+   "lon": 11.24712,
+   "cats": [
+    "museum"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "Tu-Su 09:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.sma.unifi.it/p245.html",
+   "wikidata": "Q1799158",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Museo_della_specola%2C_felidi.JPG/960px-Museo_della_specola%2C_felidi.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "sailko",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_della_specola,_felidi.JPG"
+   }
+  },
+  {
+   "id": "w599901040",
+   "name": {
+    "de": "Sant'Ambrogio",
+    "tr": "Sant'Ambrogio Kilisesi",
+    "en": "Church of Saint Ambrose"
+   },
+   "lat": 43.77151,
+   "lon": 11.26677,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 58,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3672358",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Firenze_-_Florence_-_Piazza_Sant%27Ambrogio_-_ICE_Photocompilation_Viewing_from_NE_to_East_on_Chiesa_di_Sant%27Ambrogio.jpg/960px-Firenze_-_Florence_-_Piazza_Sant%27Ambrogio_-_ICE_Photocompilation_Viewing_from_NE_to_East_on_Chiesa_di_Sant%27Ambrogio.jpg",
+    "w": 800,
+    "h": 768,
+    "by": "Txllxt TxllxT",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Firenze_-_Florence_-_Piazza_Sant%27Ambrogio_-_ICE_Photocompilation_Viewing_from_NE_to_East_on_Chiesa_di_Sant%27Ambrogio.jpg"
+   }
+  },
+  {
+   "id": "n4701406592",
+   "name": {
+    "de": "Kapelle der heiligen drei Könige",
+    "tr": "Müneccim Şapeli",
+    "en": "Magi Chapel"
+   },
+   "lat": 43.77512,
+   "lon": 11.25586,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 64,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q737232",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/52/Altar_wall%2C_Chapel_of_the_Magi%2C_Florence..jpg",
+    "w": 800,
+    "h": 1070,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Altar_wall,_Chapel_of_the_Magi,_Florence..jpg"
+   }
+  },
+  {
+   "id": "w24735341",
+   "name": {
+    "de": "Fortezza da Basso",
+    "tr": "Fortezza da Basso",
+    "en": "Fortezza da Basso"
+   },
+   "lat": 43.78165,
+   "lon": 11.24882,
+   "cats": [
+    "history"
+   ],
+   "pop": 61,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q913295",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Fortezza_da_Basso_1.JPG/960px-Fortezza_da_Basso_1.JPG",
+    "w": 800,
+    "h": 335,
+    "by": "Sailko",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Fortezza_da_Basso_1.JPG"
+   }
+  },
+  {
+   "id": "w24879633",
+   "name": {
+    "de": "Belvedere",
+    "tr": "Belvedere",
+    "en": "Belvedere"
+   },
+   "lat": 43.76308,
+   "lon": 11.25375,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 65,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://museicivicifiorentini.comune.fi.it/fortebelvedere/",
+   "wikidata": "Q72786",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Forte_belvedere%2C_edificio_principale_02.JPG/960px-Forte_belvedere%2C_edificio_principale_02.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Sailko",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Forte_belvedere,_edificio_principale_02.JPG"
+   }
+  },
+  {
+   "id": "w118416085",
+   "name": {
+    "de": "San Frediano in Cestello",
+    "tr": "San Frediano in Cestello Kilisesi",
+    "en": "San Frediano in Cestello"
+   },
+   "lat": 43.76997,
+   "lon": 11.24401,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 57,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1071192",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/San_frediano_in_cestello%2C_veduta_dalla_piazza.JPG/960px-San_frediano_in_cestello%2C_veduta_dalla_piazza.JPG",
+    "w": 800,
+    "h": 537,
+    "by": "Sailko",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:San_frediano_in_cestello,_veduta_dalla_piazza.JPG"
+   }
+  },
+  {
+   "id": "w234429578",
+   "name": {
+    "de": "Santi Michele e Gaetano",
+    "tr": "Santi Michele e Gaetano Kilisesi",
+    "en": "San Gaetano"
+   },
+   "lat": 43.77241,
+   "lon": 11.25179,
+   "cats": [
+    "religion"
+   ],
+   "pop": 57,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q764060",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/San_Gaetano%2C_facciata_12.JPG/960px-San_Gaetano%2C_facciata_12.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "sailko",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:San_Gaetano,_facciata_12.JPG"
+   }
+  },
+  {
+   "id": "w451785463",
+   "name": {
+    "de": "Santi Apostoli",
+    "tr": "Santi Apostoli Kilisesi",
+    "en": "Santi Apostoli"
+   },
+   "lat": 43.76921,
+   "lon": 11.25214,
+   "cats": [
+    "religion"
+   ],
+   "pop": 57,
+   "visit": 30,
+   "hours": "Mo-Su 10:00-12:00, 16:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      720
+     ],
+     [
+      960,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      960,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      960,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      960,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      960,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      960,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      960,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2223430",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Piazza_del_limbo%2C_chiesa_dei_ss._apostoli%2C_01%2C0.jpg/960px-Piazza_del_limbo%2C_chiesa_dei_ss._apostoli%2C_01%2C0.jpg",
+    "w": 800,
+    "h": 732,
+    "by": "Sailko",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Piazza_del_limbo,_chiesa_dei_ss._apostoli,_01,0.jpg"
+   }
+  },
+  {
+   "id": "w159394659",
+   "name": {
+    "de": "Santa Felicita",
+    "tr": "Santa Felicita Kilisesi",
+    "en": "Santa Felicita"
+   },
+   "lat": 43.76681,
+   "lon": 11.2526,
+   "cats": [
+    "religion"
+   ],
+   "pop": 59,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1069665",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Santa_Felicita_%28Florence%29.jpg/960px-Santa_Felicita_%28Florence%29.jpg",
+    "w": 800,
+    "h": 988,
+    "by": "Ricardalovesmonuments",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Santa_Felicita_(Florence).jpg"
+   }
+  },
+  {
+   "id": "w234429579",
+   "name": {
+    "de": "Santa Maria Maggiore",
+    "tr": "Santa Maria Maggiore Kilisesi",
+    "en": "Chiesa di Santa Maria Maggiore"
+   },
+   "lat": 43.77328,
+   "lon": 11.25301,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 57,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q116950564",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Via_de%27_cerretani%2C_chiesa_di_santa_maria_maggiore%2C_01.jpg/960px-Via_de%27_cerretani%2C_chiesa_di_santa_maria_maggiore%2C_01.jpg",
+    "w": 800,
+    "h": 633,
+    "by": "Sailko",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Via_de%27_cerretani,_chiesa_di_santa_maria_maggiore,_01.jpg"
+   }
+  },
+  {
+   "id": "w303278550",
+   "name": {
+    "de": "Santa Maria Maddalena dei Pazzi",
+    "tr": "Santa Maria Maddalena dei Pazzi Kilisesi",
+    "en": "Church of Santa Maria Maddalena dei Pazzi"
+   },
+   "lat": 43.77416,
+   "lon": 11.26493,
+   "cats": [
+    "religion"
+   ],
+   "pop": 54,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1784984",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Santa_Maria_Maddalena_de%27_Pazzi_ingresso.JPG/960px-Santa_Maria_Maddalena_de%27_Pazzi_ingresso.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Sailko",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Santa_Maria_Maddalena_de%27_Pazzi_ingresso.JPG"
+   }
+  },
+  {
+   "id": "w307126295",
+   "name": {
+    "de": "Santi Simone e Giuda",
+    "tr": "Santi Simone e Giuda Kilisesi",
+    "en": "Santi Simone e Giuda"
+   },
+   "lat": 43.76981,
+   "lon": 11.26051,
+   "cats": [
+    "religion"
+   ],
+   "pop": 52,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1285138",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Piazza_san_simone%2C_chiesa_dei_santi_simone_e_giuda%2C_02%2C0.jpg/960px-Piazza_san_simone%2C_chiesa_dei_santi_simone_e_giuda%2C_02%2C0.jpg",
+    "w": 800,
+    "h": 750,
+    "by": "Sailko",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Piazza_san_simone,_chiesa_dei_santi_simone_e_giuda,_02,0.jpg"
+   }
+  },
+  {
+   "id": "n2934171474",
+   "name": {
+    "de": "Casa di Dante",
+    "tr": "Casa di Dante",
+    "en": "House of Dante"
+   },
+   "lat": 43.77109,
+   "lon": 11.25705,
+   "cats": [
+    "museum"
+   ],
+   "pop": 30,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3661285",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Casa_di_Dante_%28firenze%29.JPG/960px-Casa_di_Dante_%28firenze%29.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Draupnir3",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Casa_di_Dante_(firenze).JPG"
+   }
+  },
+  {
+   "id": "n4277839535",
+   "name": {
+    "de": "Museum des Abendmahls in Sant'Apollonia",
+    "tr": "Sant'Apollonia Manastırı",
+    "en": "Sant'Apollonia"
+   },
+   "lat": 43.77871,
+   "lon": 11.2566,
+   "cats": [
+    "museum"
+   ],
+   "pop": 53,
+   "visit": 90,
+   "hours": "Mo-Su 08:30-13:30",
+   "week": [
+    [
+     [
+      510,
+      810
+     ]
+    ],
+    [
+     [
+      510,
+      810
+     ]
+    ],
+    [
+     [
+      510,
+      810
+     ]
+    ],
+    [
+     [
+      510,
+      810
+     ]
+    ],
+    [
+     [
+      510,
+      810
+     ]
+    ],
+    [
+     [
+      510,
+      810
+     ]
+    ],
+    [
+     [
+      510,
+      810
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.polomusealetoscana.beniculturali.it/index.php?it/179/cenacolo-di-santapollonia-firenze",
+   "wikidata": "Q2786038",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Andrea_del_castagno%2C_sant%27apollonia_00.jpg/960px-Andrea_del_castagno%2C_sant%27apollonia_00.jpg",
+    "w": 800,
+    "h": 726,
+    "by": "Andrea del Castagno",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Andrea_del_castagno,_sant%27apollonia_00.jpg"
+   }
+  },
+  {
+   "id": "w72905104",
+   "name": {
+    "de": "Arco di Trionfo dei Lorena",
+    "tr": "Arco di Trionfo",
+    "en": "Triumphal Arch of the Lorraine"
+   },
+   "lat": 43.78415,
+   "lon": 11.26204,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 55,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3621797",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Firenze%2C_arco_lorenese%2C_lato_nord_02.jpg/960px-Firenze%2C_arco_lorenese%2C_lato_nord_02.jpg",
+    "w": 800,
+    "h": 598,
+    "by": "Sailko",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Firenze,_arco_lorenese,_lato_nord_02.jpg"
+   }
+  },
+  {
+   "id": "w253942619",
+   "name": {
+    "de": "Santo Stefano al Ponte",
+    "tr": "Santo Stefano al Ponte Kilisesi",
+    "en": "Santo Stefano al Ponte"
+   },
+   "lat": 43.76863,
+   "lon": 11.25431,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 52,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3674332",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Santo_stefano_al_ponte_vecchio%2C_facciata_01.JPG/960px-Santo_stefano_al_ponte_vecchio%2C_facciata_01.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "sailko",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Santo_stefano_al_ponte_vecchio,_facciata_01.JPG"
+   }
+  },
+  {
+   "id": "w305683142",
+   "name": {
+    "de": "San Felice",
+    "tr": "San Felice in Piazza Kilisesi",
+    "en": "San Felice church"
+   },
+   "lat": 43.76528,
+   "lon": 11.24758,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 51,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3585333",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/San_felice_in_piazza%2C_facciata.JPG/960px-San_felice_in_piazza%2C_facciata.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "sailko",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:San_felice_in_piazza,_facciata.JPG"
+   }
+  },
+  {
+   "id": "w306252410",
+   "name": {
+    "de": "Kreuzgang der Barfüßer",
+    "tr": "Chiostro dello Scalzo",
+    "en": "Cloister of the Scalzo"
+   },
+   "lat": 43.77967,
+   "lon": 11.25945,
+   "cats": [
+    "museum"
+   ],
+   "pop": 53,
+   "visit": 90,
+   "hours": "Tu-Sa 08:15-14:00; Mo [1] 08:15-14:00; Mo [3] 08:15-14:00; Su [2] 08:15-14:00; Su [4] 08:15-14:00; Jun 08-Jul 16 off",
+   "week": [
+    [],
+    [
+     [
+      495,
+      840
+     ]
+    ],
+    [
+     [
+      495,
+      840
+     ]
+    ],
+    [
+     [
+      495,
+      840
+     ]
+    ],
+    [
+     [
+      495,
+      840
+     ]
+    ],
+    [
+     [
+      495,
+      840
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.polomusealetoscana.beniculturali.it/index.php?it/183/chiostro-dello-scalzo-firenze",
+   "wikidata": "Q2979780",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Chiostro_dello_Scalzo.JPG/960px-Chiostro_dello_Scalzo.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "No machine-readable author provided. Sailko assumed (based on copyright claims).",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chiostro_dello_Scalzo.JPG"
+   }
+  },
+  {
+   "id": "r5826404",
+   "name": {
+    "de": "Villa Medici Poggio Imperiale",
+    "tr": "Medicea del Poggio Imperiale Villası",
+    "en": "Villa Medicea del Poggio Imperiale"
+   },
+   "lat": 43.74917,
+   "lon": 11.2477,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 57,
+   "visit": 40,
+   "hours": "Mo-Tu, Th-Fr 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1581507",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Villa_del_poggio_imperiale%2C_esterno_0%2C2.jpg/960px-Villa_del_poggio_imperiale%2C_esterno_0%2C2.jpg",
+    "w": 800,
+    "h": 318,
+    "by": "Sailko",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Villa_del_poggio_imperiale,_esterno_0,2.jpg"
+   }
+  },
+  {
+   "id": "n946019247",
+   "name": {
+    "de": "Caffè Le Giubbe Rosse",
+    "tr": "Le Giubbe Rosse",
+    "en": "Caffè Giubbe Rosse"
+   },
+   "lat": 43.77109,
+   "lon": 11.25392,
+   "cats": [
+    "monument"
+   ],
+   "pop": 52,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1025547",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Caff%C3%A9_giubbe_rosse.JPG/960px-Caff%C3%A9_giubbe_rosse.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "sailko",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Caff%C3%A9_giubbe_rosse.JPG"
+   }
+  },
+  {
+   "id": "n3213287243",
+   "name": {
+    "de": "Museo delle porcellane",
+    "tr": "Museo delle porcellane",
+    "en": "Porcelain Museum"
+   },
+   "lat": 43.7619,
+   "lon": 11.2524,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 48,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3868160",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Jard%C3%ADn_de_B%C3%B3boli%2C_Florencia%2C_Italia%2C_2022-09-19%2C_DD_15.jpg/960px-Jard%C3%ADn_de_B%C3%B3boli%2C_Florencia%2C_Italia%2C_2022-09-19%2C_DD_15.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jard%C3%ADn_de_B%C3%B3boli,_Florencia,_Italia,_2022-09-19,_DD_15.jpg"
+   }
+  },
+  {
+   "id": "w111183867",
+   "name": {
+    "de": "Chiesa russa ortodossa della Natività",
+    "tr": "Natività Rus Ortodoks Kilisesi",
+    "en": "Russian Church"
+   },
+   "lat": 43.78383,
+   "lon": 11.25485,
+   "cats": [
+    "religion"
+   ],
+   "pop": 51,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1072826",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Chiesa_russa_ortodossa_della_nativit%C3%A0_di_Firenze%2C_laterale.jpg/960px-Chiesa_russa_ortodossa_della_nativit%C3%A0_di_Firenze%2C_laterale.jpg",
+    "w": 800,
+    "h": 1195,
+    "by": "Vignaccia76",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chiesa_russa_ortodossa_della_nativit%C3%A0_di_Firenze,_laterale.jpg"
+   }
+  },
+  {
+   "id": "w480015428",
+   "name": {
+    "de": "Zentralmarkt",
+    "tr": "Mercato di San Lorenzo",
+    "en": "Central Market"
+   },
+   "lat": 43.7766,
+   "lon": 11.2532,
+   "cats": [
+    "monument"
+   ],
+   "pop": 58,
+   "visit": 25,
+   "hours": "Mo-Su 09:00-24:00",
+   "week": [
+    [
+     [
+      540,
+      1440
+     ]
+    ],
+    [
+     [
+      540,
+      1440
+     ]
+    ],
+    [
+     [
+      540,
+      1440
+     ]
+    ],
+    [
+     [
+      540,
+      1440
+     ]
+    ],
+    [
+     [
+      540,
+      1440
+     ]
+    ],
+    [
+     [
+      540,
+      1440
+     ]
+    ],
+    [
+     [
+      540,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mercatocentrale.it/firenze/",
+   "wikidata": "Q3854843",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Mercato_centrale_di_san_lorenzo_02.jpg/960px-Mercato_centrale_di_san_lorenzo_02.jpg",
+    "w": 800,
+    "h": 416,
+    "by": "Sailko",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mercato_centrale_di_san_lorenzo_02.jpg"
+   }
+  },
+  {
+   "id": "w72915036",
+   "name": {
+    "de": "Turm von San Niccolò",
+    "tr": "Torre San Niccolò",
+    "en": "Tower of San Niccolò"
+   },
+   "lat": 43.76448,
+   "lon": 11.26487,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 53,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3908806",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Torre_di_san_niccol%C3%B2%2C_vista_dalle_rampe_del_poggi%2C_06.jpg/960px-Torre_di_san_niccol%C3%B2%2C_vista_dalle_rampe_del_poggi%2C_06.jpg",
+    "w": 800,
+    "h": 1195,
+    "by": "Sailko",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Torre_di_san_niccol%C3%B2,_vista_dalle_rampe_del_poggi,_06.jpg"
+   }
+  },
+  {
+   "id": "w120136060",
+   "name": {
+    "de": "Galleria Rinaldo Carnielo",
+    "tr": "Galleria Rinaldo Carnielo",
+    "en": "Galleria Rinaldo Carnielo, Florence"
+   },
+   "lat": 43.78129,
+   "lon": 11.2665,
+   "cats": [
+    "museum"
+   ],
+   "pop": 44,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3757693",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Edificio_della_galleria_rinaldo_carnielo%2C_dopo_il_restauro%2C_02.jpg/960px-Edificio_della_galleria_rinaldo_carnielo%2C_dopo_il_restauro%2C_02.jpg",
+    "w": 800,
+    "h": 459,
+    "by": "Sailko",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Edificio_della_galleria_rinaldo_carnielo,_dopo_il_restauro,_02.jpg"
+   }
+  },
+  {
+   "id": "w306694385",
+   "name": {
+    "de": "Santa Lucia dei Magnoli",
+    "tr": "Santa Lucia dei Magnoli Kilisesi",
+    "en": "Santa Lucia dè Magnoli"
+   },
+   "lat": 43.76555,
+   "lon": 11.25685,
+   "cats": [
+    "religion"
+   ],
+   "pop": 46,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3673138",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Santa_lucia_dei_magnoli_01.JPG/960px-Santa_lucia_dei_magnoli_01.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "sailko",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Santa_lucia_dei_magnoli_01.JPG"
+   }
+  },
+  {
+   "id": "w306811250",
+   "name": {
+    "de": "San Jacopo sopr’Arno",
+    "tr": "San Jacopo Soprarno Kilisesi",
+    "en": "San Jacopo sopr'Arno"
+   },
+   "lat": 43.76818,
+   "lon": 11.25071,
+   "cats": [
+    "religion"
+   ],
+   "pop": 49,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3670741",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/San_jacopo_soprarno%2C_retro_%28mattina%29_02.JPG/960px-San_jacopo_soprarno%2C_retro_%28mattina%29_02.JPG",
+    "w": 800,
+    "h": 1141,
+    "by": "Sailko",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:San_jacopo_soprarno,_retro_(mattina)_02.JPG"
+   }
+  },
+  {
+   "id": "w428499481",
+   "name": {
+    "de": "Giardino delle Rose",
+    "tr": "Giardino delle Rose",
+    "en": "Giardino delle rose"
+   },
+   "lat": 43.76295,
+   "lon": 11.26319,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 51,
+   "visit": 60,
+   "hours": "Dec-Feb 09:00-17:00; Mar,Oct 09:00-18:00; Apr 09:00-19:00; May-Sep 09:00-20:00; PH off",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3105331",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Girdino_delle_rose_5.JPG/960px-Girdino_delle_rose_5.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Sailko",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Girdino_delle_rose_5.JPG"
+   }
+  },
+  {
+   "id": "n949722969",
+   "name": {
+    "de": "Museum Bardini",
+    "tr": "Museo Stefano Bardini",
+    "en": "Museo Bardini"
+   },
+   "lat": 43.76497,
+   "lon": 11.2584,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Mo,Fr-Su 11:00-17:00; Tu-Th off",
+   "week": [
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [],
+    [],
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3867573",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Museum_Bardini_Florenz.jpg/960px-Museum_Bardini_Florenz.jpg",
+    "w": 800,
+    "h": 767,
+    "by": "Ricardalovesmonuments",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_Bardini_Florenz.jpg"
+   }
+  },
+  {
+   "id": "n2361952103",
+   "name": {
+    "de": "Enoteca Pinchiorri",
+    "tr": "Enoteca Pinchiorri",
+    "en": "Enoteca Pinchiorri"
+   },
+   "lat": 43.77003,
+   "lon": 11.26232,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 53,
+   "visit": 75,
+   "hours": "Tu-Sa 19:30-22:00",
+   "week": [
+    [],
+    [
+     [
+      1170,
+      1320
+     ]
+    ],
+    [
+     [
+      1170,
+      1320
+     ]
+    ],
+    [
+     [
+      1170,
+      1320
+     ]
+    ],
+    [
+     [
+      1170,
+      1320
+     ]
+    ],
+    [
+     [
+      1170,
+      1320
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.enotecapinchiorri.com",
+   "wikidata": "Q1405579",
+   "img": null
+  },
+  {
+   "id": "n4652436365",
+   "name": {
+    "de": "Museo della moda e del costume (Florencie, Itálie)",
+    "tr": "Museo della Moda e del Costume",
+    "en": "Costume Gallery Florence"
+   },
+   "lat": 43.76452,
+   "lon": 11.24892,
+   "cats": [
+    "museum"
+   ],
+   "pop": 41,
+   "visit": 90,
+   "hours": "Tu-Su 08:15-18:30; Mo off; Jan 1 off; Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      495,
+      1110
+     ]
+    ],
+    [
+     [
+      495,
+      1110
+     ]
+    ],
+    [
+     [
+      495,
+      1110
+     ]
+    ],
+    [
+     [
+      495,
+      1110
+     ]
+    ],
+    [
+     [
+      495,
+      1110
+     ]
+    ],
+    [
+     [
+      495,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.uffizi.it/palazzo-pitti/museo-della-moda-e-del-costume",
+   "wikidata": "Q3757738",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Palazzo_Pitti_Nebenfl%C3%BCgel.jpg/960px-Palazzo_Pitti_Nebenfl%C3%BCgel.jpg",
+    "w": 800,
+    "h": 259,
+    "by": "Ricardalovesmonuments",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Pitti_Nebenfl%C3%BCgel.jpg"
+   }
+  },
+  {
+   "id": "w72905107",
+   "name": {
+    "de": "Porta alla Croce",
+    "tr": "Porta alla Croce",
+    "en": "Porta alla Croce, Florence"
+   },
+   "lat": 43.77073,
+   "lon": 11.27086,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 45,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q25054007",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Piazza_Cesare_Beccaria%2C_porta_alla_croce_03.jpg/960px-Piazza_Cesare_Beccaria%2C_porta_alla_croce_03.jpg",
+    "w": 800,
+    "h": 988,
+    "by": "Sailko",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Piazza_Cesare_Beccaria,_porta_alla_croce_03.jpg"
+   }
+  },
+  {
+   "id": "w109881059",
+   "name": {
+    "de": "Giardino Bardini",
+    "tr": "Giardino Bardini",
+    "en": "Giardino Bardini"
+   },
+   "lat": 43.76422,
+   "lon": 11.25695,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 50,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3763846",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Giardino_bardini%2C_terrazze_della_scalinata_principale%2C_05.jpg/960px-Giardino_bardini%2C_terrazze_della_scalinata_principale%2C_05.jpg",
+    "w": 800,
+    "h": 540,
+    "by": "Francesco Bini",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Giardino_bardini,_terrazze_della_scalinata_principale,_05.jpg"
+   }
+  },
+  {
+   "id": "w118932420",
+   "name": {
+    "de": "Porta San Frediano",
+    "tr": "Porta San Frediano",
+    "en": "Porta San Frediano"
+   },
+   "lat": 43.77051,
+   "lon": 11.24018,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 47,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3908785",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Porta_san_frediano_02.JPG/960px-Porta_san_frediano_02.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "sailko",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Porta_san_frediano_02.JPG"
+   }
+  },
+  {
+   "id": "w167972690",
+   "name": {
+    "de": "Porta Romana",
+    "tr": "Porta Romana",
+    "en": "Porta Romana, Florence"
+   },
+   "lat": 43.76074,
+   "lon": 11.2419,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 53,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3398708",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Porta_Romana_Florenz-6.jpg/960px-Porta_Romana_Florenz-6.jpg",
+    "w": 800,
+    "h": 486,
+    "by": "Rufus46",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Porta_Romana_Florenz-6.jpg"
+   }
+  },
+  {
+   "id": "w306395974",
+   "name": {
+    "de": "Chiesa di San Barnaba",
+    "tr": "San Barnaba Kilisesi",
+    "en": "San Barnaba"
+   },
+   "lat": 43.77787,
+   "lon": 11.25394,
+   "cats": [
+    "religion"
+   ],
+   "pop": 44,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1117930",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Firenze_-_chiesa_di_San_Barnaba_-_facciata.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Sailko",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Firenze_-_chiesa_di_San_Barnaba_-_facciata.jpg"
+   }
+  },
+  {
+   "id": "w307536892",
+   "name": {
+    "de": "Palais de San Donato",
+    "tr": "San Donato Villası",
+    "en": "Villa San Donato"
+   },
+   "lat": 43.7903,
+   "lon": 11.22559,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 51,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q290265",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/ff/San_Donato%2C_Villa.jpg",
+    "w": 800,
+    "h": 508,
+    "by": "Unknown authorUnknown author",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:San_Donato,_Villa.jpg"
+   }
+  },
+  {
+   "id": "w599897663",
+   "name": {
+    "de": "Kirche San Niccolò Oltrarno",
+    "tr": "San Niccolò Oltrarno Kilisesi",
+    "en": "Church of San Niccolò Oltrarno"
+   },
+   "lat": 43.76461,
+   "lon": 11.26117,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 49,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3671413",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/San_Niccol%C3%B2_campanile.JPG/960px-San_Niccol%C3%B2_campanile.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Sailko",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:San_Niccol%C3%B2_campanile.JPG"
+   }
+  },
+  {
+   "id": "w707346991",
+   "name": {
+    "de": "Porta San Giorgio",
+    "tr": "Porta San Giorgio",
+    "en": "Porta San Giorgio, Florence"
+   },
+   "lat": 43.76292,
+   "lon": 11.25496,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 44,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3908789",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Firenze%2C_porta_san_giorgio%2C_1324_%28rimaneggiata_nel_1937%29_02.jpg/960px-Firenze%2C_porta_san_giorgio%2C_1324_%28rimaneggiata_nel_1937%29_02.jpg",
+    "w": 800,
+    "h": 850,
+    "by": "Francesco Bini",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Firenze,_porta_san_giorgio,_1324_(rimaneggiata_nel_1937)_02.jpg"
+   }
+  },
+  {
+   "id": "w1393272390",
+   "name": {
+    "de": "Giardino dei Semplici",
+    "tr": "Giardino dei Semplici",
+    "en": "Giardino dei Semplici"
+   },
+   "lat": 43.77894,
+   "lon": 11.26168,
+   "cats": [
+    "museum",
+    "park",
+    "nature"
+   ],
+   "pop": 48,
+   "visit": 90,
+   "hours": "Nov-Mar Tu-Su 10:00-16:00; Apr-May Tu-Su 10:00-18:00; Jun-Aug Tu-Su 10:00-19:00; Sep-Oct Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.sma.unifi.it/vp-244-orto-botanico.html",
+   "wikidata": "Q1875558",
+   "img": null
+  },
+  {
+   "id": "n3112861998",
+   "name": {
+    "de": "Cenacolo di Fuligno",
+    "tr": "Cenacolo del Fuligno",
+    "en": "Cenacolo di Fuligno"
+   },
+   "lat": 43.77728,
+   "lon": 11.25137,
+   "cats": [
+    "museum"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": "Sa 09:00-13:00; We-Th 14:30-17:00 || \"orario variabile mese per mese; consultare il sito\"",
+   "week": [
+    [],
+    [],
+    [
+     [
+      870,
+      1020
+     ]
+    ],
+    [
+     [
+      870,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      540,
+      780
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://cultura.gov.it/luogo/cenacolo-del-fuligno",
+   "wikidata": "Q2944202",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Cenacolo_di_Fuligno%2C_Pietro_Perugino_01.JPG/960px-Cenacolo_di_Fuligno%2C_Pietro_Perugino_01.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "sailko",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Cenacolo_di_Fuligno,_Pietro_Perugino_01.JPG"
+   }
+  },
+  {
+   "id": "n3609574965",
+   "name": {
+    "de": "Museo Marino Marini (Chiesa di San Pancrazio)",
+    "tr": "Museo Marino Marini (Chiesa di San Pancrazio)",
+    "en": "Marino Marini Museum"
+   },
+   "lat": 43.77188,
+   "lon": 11.24996,
+   "cats": [
+    "museum"
+   ],
+   "pop": 45,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q913040",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Chiesa_di_San_Pancrazio%2C_facciata_2.JPG/960px-Chiesa_di_San_Pancrazio%2C_facciata_2.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Sailko",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Pancrazio,_facciata_2.JPG"
+   }
+  },
+  {
+   "id": "n5313778547",
+   "name": {
+    "de": "Museo Nazionale Alinari della Fotografia",
+    "tr": "Museo Nazionale Alinari della Fotografia",
+    "en": "Museo Novecento"
+   },
+   "lat": 43.77304,
+   "lon": 11.24884,
+   "cats": [
+    "museum"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.museonovecento.it/",
+   "wikidata": "Q38901928",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Florence_servitiu.jpg/960px-Florence_servitiu.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Eugenio Hansen, OFS",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Florence_servitiu.jpg"
+   }
+  },
+  {
+   "id": "w24908843",
+   "name": {
+    "de": "Parco delle Cascine",
+    "tr": "Parco delle Cascine",
+    "en": "Parco delle Cascine"
+   },
+   "lat": 43.78304,
+   "lon": 11.21573,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 48,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3364250",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Parco_delle_cascine%2C_anfiteatro.JPG/960px-Parco_delle_cascine%2C_anfiteatro.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Sailko",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Parco_delle_cascine,_anfiteatro.JPG"
+   }
+  },
+  {
+   "id": "w24942828",
+   "name": {
+    "de": "Piazza Torquato Tasso",
+    "tr": "Tasso Meydanı",
+    "en": "Piazza Tasso"
+   },
+   "lat": 43.76735,
+   "lon": 11.24101,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 41,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3902343",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Piazza_tasso_2.JPG/960px-Piazza_tasso_2.JPG",
+    "w": 800,
+    "h": 535,
+    "by": "Sailko",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Piazza_tasso_2.JPG"
+   }
+  },
+  {
+   "id": "w272379110",
+   "name": {
+    "de": "Ex anfiteatro romano di Firenze",
+    "tr": "Floransa Amfitiyatrosu",
+    "en": "Roman amphitheatre of Florence"
+   },
+   "lat": 43.76909,
+   "lon": 11.26,
+   "cats": [
+    "history"
+   ],
+   "pop": 49,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q519184",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Museo_Firenze_com%27era%2C_plastico_Florentia_4.JPG/960px-Museo_Firenze_com%27era%2C_plastico_Florentia_4.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Sailko",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_Firenze_com%27era,_plastico_Florentia_4.JPG"
+   }
+  },
+  {
+   "id": "w306379752",
+   "name": {
+    "de": "Collezione Luigi Bellini",
+    "tr": "Collezione Luigi Bellini",
+    "en": "Museo Bellini"
+   },
+   "lat": 43.76972,
+   "lon": 11.24625,
+   "cats": [
+    "museum"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": "off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3867574",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Museo_Bellini_%28Firenze%29.JPG/960px-Museo_Bellini_%28Firenze%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Sailko",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_Bellini_(Firenze).JPG"
+   }
+  },
+  {
+   "id": "w306694402",
+   "name": {
+    "de": "Casa museo Rodolfo Siviero",
+    "tr": "Siviero Konağı",
+    "en": "Casa museo Rodolfo Siviero"
+   },
+   "lat": 43.76479,
+   "lon": 11.26384,
+   "cats": [
+    "museum"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.museocasasiviero.it/",
+   "wikidata": "Q2940778",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Casa_museo_rodolfo_siviero.JPG/960px-Casa_museo_rodolfo_siviero.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "sailko",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Casa_museo_rodolfo_siviero.JPG"
+   }
+  },
+  {
+   "id": "n946018387",
+   "name": {
+    "de": "Caffè Paszkowski",
+    "tr": "Caffè Concerto Paszkowski",
+    "en": "Paszkowski"
+   },
+   "lat": 43.77195,
+   "lon": 11.2537,
+   "cats": [
+    "monument",
+    "cafe"
+   ],
+   "pop": 21,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1025546",
+   "img": null
+  },
+  {
+   "id": "n1536508532",
+   "name": {
+    "de": "Porta San Miniato",
+    "tr": "Porta San Miniato",
+    "en": "Porta San Miniato"
+   },
+   "lat": 43.76376,
+   "lon": 11.26162,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 21,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3908804",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Porta_san_miniato%2C_veduta_esterna_01.jpg/960px-Porta_san_miniato%2C_veduta_esterna_01.jpg",
+    "w": 800,
+    "h": 553,
+    "by": "Francesco Bini",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Porta_san_miniato,_veduta_esterna_01.jpg"
+   }
+  },
+  {
+   "id": "n4904007101",
+   "name": {
+    "de": "Fondazione Scienza e tecnica",
+    "tr": "Fondazione Scienza e tecnica",
+    "en": "Fondazione scienza e tecnica"
+   },
+   "lat": 43.77714,
+   "lon": 11.26359,
+   "cats": [
+    "museum"
+   ],
+   "pop": 21,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16556402",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Fondazione_scienza_e_tecnica%2C_corridoio_01.JPG/960px-Fondazione_scienza_e_tecnica%2C_corridoio_01.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Sailko",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fondazione_scienza_e_tecnica,_corridoio_01.JPG"
+   }
+  },
+  {
+   "id": "n5487878061",
+   "name": {
+    "de": "Museo fiorentino di preistoria \"Paolo Graziosi\"",
+    "tr": "Museo fiorentino di preistoria \"Paolo Graziosi\"",
+    "en": "Museo Fiorentino di Preistoria"
+   },
+   "lat": 43.77262,
+   "lon": 11.26017,
+   "cats": [
+    "museum"
+   ],
+   "pop": 21,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3868345",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Museo_fiorentino_di_preistoria.jpg/960px-Museo_fiorentino_di_preistoria.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Sailko",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_fiorentino_di_preistoria.jpg"
+   }
+  },
+  {
+   "id": "n7319882309",
+   "name": {
+    "de": "Casa Vasari",
+    "tr": "Vasari Konağı",
+    "en": "Casa Vasari"
+   },
+   "lat": 43.76801,
+   "lon": 11.26073,
+   "cats": [
+    "museum"
+   ],
+   "pop": 21,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3661178",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Borgo_santa_croce_8%2C_Casa_Vasari%2C_01.jpg/960px-Borgo_santa_croce_8%2C_Casa_Vasari%2C_01.jpg",
+    "w": 800,
+    "h": 1694,
+    "by": "Francesco Bini",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Borgo_santa_croce_8,_Casa_Vasari,_01.jpg"
+   }
+  },
+  {
+   "id": "w72915039",
+   "name": {
+    "de": "Porta al Prato",
+    "tr": "Porta al Prato",
+    "en": "Porta al Prato"
+   },
+   "lat": 43.77792,
+   "lon": 11.23995,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 21,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3908879",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Firenze%2C_porta_al_prato%2C_veduta_da_via_ponte_alle_mosse.jpg/960px-Firenze%2C_porta_al_prato%2C_veduta_da_via_ponte_alle_mosse.jpg",
+    "w": 800,
+    "h": 1176,
+    "by": "Francesco Bini",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Firenze,_porta_al_prato,_veduta_da_via_ponte_alle_mosse.jpg"
+   }
+  },
+  {
+   "id": "w111797401",
+   "name": {
+    "de": "Generale Manfredo Fanti",
+    "tr": "Generale Manfredo Fanti",
+    "en": "Monument to General Manfredo Fanti, Florence"
+   },
+   "lat": 43.77784,
+   "lon": 11.25876,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 21,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q25053560",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Pio_fedi%2C_Monumento_al_generale_Manfredo_Fanti%2C_firenze_1873%2C_01.jpg/960px-Pio_fedi%2C_Monumento_al_generale_Manfredo_Fanti%2C_firenze_1873%2C_01.jpg",
+    "w": 800,
+    "h": 645,
+    "by": "Francesco Bini",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pio_fedi,_Monumento_al_generale_Manfredo_Fanti,_firenze_1873,_01.jpg"
+   }
+  },
+  {
+   "id": "r1631844",
+   "name": {
+    "de": "Piazza Santo Spirito",
+    "tr": "Santo Spirito Meydanı",
+    "en": "Piazza Santo Spirito"
+   },
+   "lat": 43.76673,
+   "lon": 11.24769,
+   "cats": [
+    "monument"
+   ],
+   "pop": 21,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3902330",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Exterior_view_of_Santo_Spirito_%28Florence%29_03.jpg/960px-Exterior_view_of_Santo_Spirito_%28Florence%29_03.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "John Samuel",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_Santo_Spirito_(Florence)_03.jpg"
+   }
+  },
+  {
+   "id": "n3120274425",
+   "name": {
+    "de": "Museo nazionale di antropologia ed etnologia",
+    "tr": "Museo nazionale di antropologia ed etnologia",
+    "en": "Museo nazionale di antropologia ed etnologia"
+   },
+   "lat": 43.77172,
+   "lon": 11.25807,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3330682",
+   "img": null
+  },
+  {
+   "id": "n13809445979",
+   "name": {
+    "de": "Museo de' Medici",
+    "tr": "Museo de' Medici",
+    "en": "Museo de' Medici"
+   },
+   "lat": 43.7754,
+   "lon": 11.26012,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://museodemedici.org/",
+   "wikidata": "Q116030518",
+   "img": null
+  },
+  {
+   "id": "w24942836",
+   "name": {
+    "de": "Giardino Torrigiani",
+    "tr": "Giardino Torrigiani",
+    "en": "Giardino Torrigiani"
+   },
+   "lat": 43.76488,
+   "lon": 11.24228,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.giardinotorrigiani.it/",
+   "wikidata": "Q3763870",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Giardino_torrigiani%2Cveduta.JPG/960px-Giardino_torrigiani%2Cveduta.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Sailko",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Giardino_torrigiani,veduta.JPG"
+   }
+  },
+  {
+   "id": "w25028014",
+   "name": {
+    "de": "Giardino dell'Orticoltura",
+    "tr": "Giardino dell'Orticoltura",
+    "en": "Giardino dell'Orticultura"
+   },
+   "lat": 43.78724,
+   "lon": 11.26095,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": "Jan-Dec: Mo-Sa 07:00-20:00; Jan-Dec: Su 08:00-20:00; Jan-Dec: PH 08:00-20:00",
+   "week": [
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3763906",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Firenze%2C_giardino_dell%27orticultura_%282021%29_01.jpg/960px-Firenze%2C_giardino_dell%27orticultura_%282021%29_01.jpg",
+    "w": 800,
+    "h": 544,
+    "by": "Francesco Bini",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Firenze,_giardino_dell%27orticultura_(2021)_01.jpg"
+   }
+  },
+  {
+   "id": "w117838451",
+   "name": {
+    "de": "Orti Oricellari",
+    "tr": "Orti Oricellari",
+    "en": "Orti Oricellari"
+   },
+   "lat": 43.77596,
+   "lon": 11.24389,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3886236",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Orti_Oricellari.jpg/960px-Orti_Oricellari.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Peaceray",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Orti_Oricellari.jpg"
+   }
+  },
+  {
+   "id": "w117864778",
+   "name": {
+    "de": "Palazzo Corsini al Prato",
+    "tr": "Giardino Corsini",
+    "en": "Giardino Corsini"
+   },
+   "lat": 43.77717,
+   "lon": 11.242,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3763852",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Giardino_corsini%2C_viale.JPG/960px-Giardino_corsini%2C_viale.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "sailko",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Giardino_corsini,_viale.JPG"
+   }
+  },
+  {
+   "id": "w866278404",
+   "name": {
+    "de": "Porta a Faenza",
+    "tr": "Porta a Faenza",
+    "en": "Porta Faenza"
+   },
+   "lat": 43.78094,
+   "lon": 11.24925,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 18,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3908872",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Porta_Faenza_%28Fortezza_da_Basso%29.JPG/960px-Porta_Faenza_%28Fortezza_da_Basso%29.JPG",
+    "w": 800,
+    "h": 993,
+    "by": "Sailko",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Porta_Faenza_(Fortezza_da_Basso).JPG"
+   }
+  },
+  {
+   "id": "w1103860104",
+   "name": {
+    "de": "Giardini della Fortezza",
+    "tr": "Giardini della Fortezza",
+    "en": "Fortezza da Basso (Florence) - Gardens"
+   },
+   "lat": 43.78238,
+   "lon": 11.2515,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3763816",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Fontana_Fortezza_da_Basso.JPG/960px-Fontana_Fortezza_da_Basso.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Sailko",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Fontana_Fortezza_da_Basso.JPG"
+   }
+  },
+  {
+   "id": "r1586357",
+   "name": {
+    "de": "Giardino della Gherardesca",
+    "tr": "Giardino della Gherardesca",
+    "en": "Giardino della Gherardesca"
+   },
+   "lat": 43.77821,
+   "lon": 11.26555,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3763913",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Palazzo_della_gherardesca%2C_giardino_13.JPG/960px-Palazzo_della_gherardesca%2C_giardino_13.JPG",
+    "w": 800,
+    "h": 486,
+    "by": "sailko",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_della_gherardesca,_giardino_13.JPG"
+   }
+  },
+  {
+   "id": "n1713288174",
+   "name": {
+    "de": "Monumento a Garibaldi",
+    "tr": "Monumento a Garibaldi",
+    "en": "Monument to Giuseppe Garibaldi"
+   },
+   "lat": 43.77369,
+   "lon": 11.24096,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 14,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3862614",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Monumento_a_garibaldi%2C_lungarno_vespucci.JPG/960px-Monumento_a_garibaldi%2C_lungarno_vespucci.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "sailko",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Monumento_a_garibaldi,_lungarno_vespucci.JPG"
+   }
+  },
+  {
+   "id": "n2361727478",
+   "name": {
+    "de": "Museo Le Macchine di Leonardo da Vinci",
+    "tr": "Museo Le Macchine di Leonardo da Vinci",
+    "en": "Museo Le Macchine di Leonardo da Vinci"
+   },
+   "lat": 43.77454,
+   "lon": 11.25851,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": "Mo-Su 09:30-19:30",
+   "week": [
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museoleonardodavincifirenze.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2361861181",
+   "name": {
+    "de": "Rifugio Digitale",
+    "tr": "Rifugio Digitale",
+    "en": "Rifugio Digitale"
+   },
+   "lat": 43.76406,
+   "lon": 11.2686,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": "Mo-Fr 15:00-19:00, Sa-Su \"by appointment\"",
+   "week": [
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://rifugiodigitale.it/it/home/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2361872384",
+   "name": {
+    "de": "Museo del Giocattolo e di Pinocchio",
+    "tr": "Museo del Giocattolo e di Pinocchio",
+    "en": "Museo del Giocattolo e di Pinocchio"
+   },
+   "lat": 43.77249,
+   "lon": 11.25835,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museodelgiocattolo.it/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3999086976",
+   "name": {
+    "de": "Museo della Misericordia",
+    "tr": "Museo della Misericordia",
+    "en": "museo della Misericordia"
+   },
+   "lat": 43.77256,
+   "lon": 11.25562,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q69549435",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Cornice_dell%27altare_lineo_della_misericordia%2C_1578-80_ca..JPG/960px-Cornice_dell%27altare_lineo_della_misericordia%2C_1578-80_ca..JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Sailko",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cornice_dell%27altare_lineo_della_misericordia,_1578-80_ca..JPG"
+   }
+  },
+  {
+   "id": "n4277830370",
+   "name": {
+    "de": "Museo di Casa Martelli",
+    "tr": "Museo di Casa Martelli",
+    "en": "Museo di Casa Martelli"
+   },
+   "lat": 43.77407,
+   "lon": 11.25339,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": "Tu 13:30-17:30; Sa 09:00-12:00",
+   "week": [
+    [],
+    [
+     [
+      810,
+      1050
+     ]
+    ],
+    [],
+    [],
+    [],
+    [
+     [
+      540,
+      720
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.bargellomusei.beniculturali.it/musei/5/martelli/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n5964329388",
+   "name": {
+    "de": "Fondazione Zeffirelli Onlus",
+    "tr": "Fondazione Zeffirelli Onlus",
+    "en": "Fondazione Zeffirelli Onlus"
+   },
+   "lat": 43.76964,
+   "lon": 11.25781,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.fondazionefrancozeffirelli.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6139012501",
+   "name": {
+    "de": "Statuto",
+    "tr": "Statuto",
+    "en": "Statuto"
+   },
+   "lat": 43.78679,
+   "lon": 11.25038,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 14,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3968715",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Particolare_della_zona.jpg/960px-Particolare_della_zona.jpg",
+    "w": 800,
+    "h": 599,
+    "by": "Beppeyeah",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Particolare_della_zona.jpg"
+   }
+  },
+  {
+   "id": "n7285918790",
+   "name": {
+    "de": "Museo dell'Opificio delle Pietre Dure",
+    "tr": "Museo dell'Opificio delle Pietre Dure",
+    "en": "Museo dell'Opificio delle Pietre Dure"
+   },
+   "lat": 43.77614,
+   "lon": 11.25893,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": "Mo-Sa 08:15-14:00; Su off; PH off; Jun 24 off",
+   "week": [
+    [
+     [
+      495,
+      840
+     ]
+    ],
+    [
+     [
+      495,
+      840
+     ]
+    ],
+    [
+     [
+      495,
+      840
+     ]
+    ],
+    [
+     [
+      495,
+      840
+     ]
+    ],
+    [
+     [
+      495,
+      840
+     ]
+    ],
+    [
+     [
+      495,
+      840
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.opificiodellepietredure.it/index.php?it/73/il-museo",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n7319882285",
+   "name": {
+    "de": "Museo Storico della Cartografia Italiana",
+    "tr": "Museo Storico della Cartografia Italiana",
+    "en": "Cartography museum"
+   },
+   "lat": 43.77726,
+   "lon": 11.26032,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q93895605",
+   "img": null
+  },
+  {
+   "id": "n7319882292",
+   "name": {
+    "de": "Museo della Sanità - Ex-Ospedale di San Giovanni di Dio",
+    "tr": "Museo della Sanità - Ex-Ospedale di San Giovanni di Dio",
+    "en": "Museo della Sanità - Ex-Ospedale di San Giovanni di Dio"
+   },
+   "lat": 43.77187,
+   "lon": 11.24666,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n7319882297",
+   "name": {
+    "de": "Museo Agrario Tropicale dell'Istituto Agronomico Per L'Oltremare",
+    "tr": "Museo Agrario Tropicale dell'Istituto Agronomico Per L'Oltremare",
+    "en": "Museo Agrario Tropicale dell'Istituto Agronomico Per L'Oltremare"
+   },
+   "lat": 43.78498,
+   "lon": 11.2849,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n7319882298",
+   "name": {
+    "de": "Gipsoteca Istituto Statale d'Arte",
+    "tr": "Gipsoteca Istituto Statale d'Arte",
+    "en": "Gipsoteca Istituto Statale d'Arte"
+   },
+   "lat": 43.76016,
+   "lon": 11.24612,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n7319882299",
+   "name": {
+    "de": "Giardino delle Scuderie Reali e Edificio delle Pagliere",
+    "tr": "Giardino delle Scuderie Reali e Edificio delle Pagliere",
+    "en": "Giardino delle Scuderie Reali e Edificio delle Pagliere"
+   },
+   "lat": 43.75898,
+   "lon": 11.24544,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q55674628",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Giardini_dell%27instituto_d%27arte%2C_02%2C0.jpg/960px-Giardini_dell%27instituto_d%27arte%2C_02%2C0.jpg",
+    "w": 800,
+    "h": 348,
+    "by": "Sailko",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Giardini_dell%27instituto_d%27arte,_02,0.jpg"
+   }
+  },
+  {
+   "id": "n7319882301",
+   "name": {
+    "de": "Galleria Corsini",
+    "tr": "Galleria Corsini",
+    "en": "Galleria Corsini"
+   },
+   "lat": 43.77072,
+   "lon": 11.24921,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n7319882302",
+   "name": {
+    "de": "Fondazione di Studi di Storia dell'Arte Roberto Longhi",
+    "tr": "Fondazione di Studi di Storia dell'Arte Roberto Longhi",
+    "en": "Fondazione di Studi di Storia dell'Arte Roberto Longhi"
+   },
+   "lat": 43.75607,
+   "lon": 11.27842,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n7319882305",
+   "name": {
+    "de": "Chiesa di San Benedetto",
+    "tr": "Chiesa di San Benedetto",
+    "en": "Chiesa di San Benedetto"
+   },
+   "lat": 43.77233,
+   "lon": 11.25725,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n7319882311",
+   "name": {
+    "de": "Art Athletic Center, Museo Storico degli Attrezzi Sportivi Walter Rontani",
+    "tr": "Art Athletic Center, Museo Storico degli Attrezzi Sportivi Walter Rontani",
+    "en": "Art Athletic Center, Museo Storico degli Attrezzi Sportivi Walter Rontani"
+   },
+   "lat": 43.76568,
+   "lon": 11.24843,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q55373643",
+   "img": null
+  },
+  {
+   "id": "n7476305399",
+   "name": {
+    "de": "Museo Amalia Ciardi Dupré",
+    "tr": "Museo Amalia Ciardi Dupré",
+    "en": "Museo Amalia Ciardi Dupré"
+   },
+   "lat": 43.78097,
+   "lon": 11.26995,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w24604811",
+   "name": {
+    "de": "Piazza della Vittoria",
+    "tr": "Vittoria Meydanı",
+    "en": "Piazza della Vittoria"
+   },
+   "lat": 43.78609,
+   "lon": 11.2557,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 14,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3902456",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Piazza_della_vittoria_01.JPG/960px-Piazza_della_vittoria_01.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "sailko",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Piazza_della_vittoria_01.JPG"
+   }
+  },
+  {
+   "id": "w25025766",
+   "name": {
+    "de": "Mercato di Sant'Ambrogio",
+    "tr": "Mercato di Sant'Ambrogio",
+    "en": "Mercato di Sant'Ambrogio"
+   },
+   "lat": 43.77054,
+   "lon": 11.26689,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 14,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3854857",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Mercato_di_sant%27ambrogio.JPG/960px-Mercato_di_sant%27ambrogio.JPG",
+    "w": 800,
+    "h": 404,
+    "by": "sailko",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Mercato_di_sant%27ambrogio.JPG"
+   }
+  },
+  {
+   "id": "w49131710",
+   "name": {
+    "de": "Piazza D'Azeglio",
+    "tr": "Azeglio Meydanı",
+    "en": "Piazza d'Azeglio"
+   },
+   "lat": 43.7744,
+   "lon": 11.26771,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 14,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3902368",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Firenze_-_Florence_-_Piazza_Massimo_d%27Azeglio_-_View_South.jpg/960px-Firenze_-_Florence_-_Piazza_Massimo_d%27Azeglio_-_View_South.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Txllxt TxllxT",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Firenze_-_Florence_-_Piazza_Massimo_d%27Azeglio_-_View_South.jpg"
+   }
+  },
+  {
+   "id": "w307539780",
+   "name": {
+    "de": "Giardino Wanda Lattes e Alberto Nirenstein",
+    "tr": "Giardino Wanda Lattes e Alberto Nirenstein",
+    "en": "Borgo Allegri Garden"
+   },
+   "lat": 43.76904,
+   "lon": 11.26438,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 14,
+   "visit": 60,
+   "hours": "Mo-Su 09:30-12:30, 15:00-18:30",
+   "week": [
+    [
+     [
+      570,
+      750
+     ],
+     [
+      900,
+      1110
+     ]
+    ],
+    [
+     [
+      570,
+      750
+     ],
+     [
+      900,
+      1110
+     ]
+    ],
+    [
+     [
+      570,
+      750
+     ],
+     [
+      900,
+      1110
+     ]
+    ],
+    [
+     [
+      570,
+      750
+     ],
+     [
+      900,
+      1110
+     ]
+    ],
+    [
+     [
+      570,
+      750
+     ],
+     [
+      900,
+      1110
+     ]
+    ],
+    [
+     [
+      570,
+      750
+     ],
+     [
+      900,
+      1110
+     ]
+    ],
+    [
+     [
+      570,
+      750
+     ],
+     [
+      900,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16559262",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Giardino_di_borgo_allegri_01.JPG/960px-Giardino_di_borgo_allegri_01.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "sailko",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Giardino_di_borgo_allegri_01.JPG"
+   }
+  },
+  {
+   "id": "w473813641",
+   "name": {
+    "de": "Ghiacciaia delle Cascine (Piramide)",
+    "tr": "Ghiacciaia delle Cascine (Piramide)",
+    "en": "ghiacciaia delle Cascine"
+   },
+   "lat": 43.77956,
+   "lon": 11.22502,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 14,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15613335",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Piramide_delle_cascine_03.JPG/960px-Piramide_delle_cascine_03.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "sailko",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Piramide_delle_cascine_03.JPG"
+   }
+  },
+  {
+   "id": "w506785818",
+   "name": {
+    "de": "Giardino Giuliani",
+    "tr": "Giardino Giuliani",
+    "en": "Giardino Giuliani"
+   },
+   "lat": 43.76547,
+   "lon": 11.25582,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 14,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3763859",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Giardino_giuliani%2C_met%C3%A0_superiore_11_view.JPG/960px-Giardino_giuliani%2C_met%C3%A0_superiore_11_view.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "sailko",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Giardino_giuliani,_met%C3%A0_superiore_11_view.JPG"
+   }
+  },
+  {
+   "id": "w1236593933",
+   "name": {
+    "de": "Giardino dell'Ardiglione",
+    "tr": "Giardino dell'Ardiglione",
+    "en": "Giardino dell'Ardiglione"
+   },
+   "lat": 43.76712,
+   "lon": 11.24427,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 14,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16559255",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Via_dell%27ardiglione%2C_giardino_dei_nidiaci%2C_veduta_su_retro_del_carmine_03.jpg/960px-Via_dell%27ardiglione%2C_giardino_dei_nidiaci%2C_veduta_su_retro_del_carmine_03.jpg",
+    "w": 800,
+    "h": 529,
+    "by": "Francesco Bini",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Via_dell%27ardiglione,_giardino_dei_nidiaci,_veduta_su_retro_del_carmine_03.jpg"
+   }
+  },
+  {
+   "id": "w1329121874",
+   "name": {
+    "de": "Cortile dei Fiorentini",
+    "tr": "Cortile dei Fiorentini",
+    "en": "Cortile dei Fiorentini"
+   },
+   "lat": 43.77586,
+   "lon": 11.26326,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://museoarcheologiconazionaledifirenze.wordpress.com/2015/09/01/nel-cuore-del-museo-archeologico-di-firenze-il-cortile-dei-fiorentini/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w305128786",
+   "name": {
+    "de": "Giardino Corsi Annalena",
+    "tr": "Giardino Corsi Annalena",
+    "en": "Giardino Corsi Annalena"
+   },
+   "lat": 43.76357,
+   "lon": 11.24432,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 9,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3763850",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Giardino_Corsi_Annalena_1.JPG/960px-Giardino_Corsi_Annalena_1.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Sailko",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Giardino_Corsi_Annalena_1.JPG"
+   }
+  },
+  {
+   "id": "w306486071",
+   "name": {
+    "de": "Giardino del Borgo",
+    "tr": "Giardino del Borgo",
+    "en": "Giardino del Borgo"
+   },
+   "lat": 43.77655,
+   "lon": 11.2669,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 9,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3763904",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Borgo_pinti%2C_giardino_del_borgo_03.JPG/960px-Borgo_pinti%2C_giardino_del_borgo_03.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Sailko",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Borgo_pinti,_giardino_del_borgo_03.JPG"
+   }
+  },
+  {
+   "id": "n2178143601",
+   "name": {
+    "de": "parco del ventaglio",
+    "tr": "parco del ventaglio",
+    "en": "parco del ventaglio"
+   },
+   "lat": 43.78806,
+   "lon": 11.27963,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n5934103586",
+   "name": {
+    "de": "Belvedere sull'Arno",
+    "tr": "Belvedere sull'Arno",
+    "en": "Belvedere sull'Arno"
+   },
+   "lat": 43.76705,
+   "lon": 11.25444,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6334066504",
+   "name": {
+    "de": "Ricorboli",
+    "tr": "Ricorboli",
+    "en": "Ricorboli"
+   },
+   "lat": 43.76207,
+   "lon": 11.27407,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q64684847",
+   "img": null
+  }
+ ],
+ "fingerprint": "df89a75a72c2",
+ "updated": "2026-11-28"
+}

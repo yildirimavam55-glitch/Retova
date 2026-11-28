@@ -1,0 +1,6706 @@
+{
+ "slug": "hamburg",
+ "country": "DE",
+ "tz": "Europe/Berlin",
+ "demo": false,
+ "name": {
+  "de": "Hamburg",
+  "tr": "Hamburg",
+  "en": "Hamburg"
+ },
+ "center": [
+  53.5563,
+  9.9887
+ ],
+ "pois": [
+  {
+   "id": "w24981342",
+   "name": {
+    "de": "Elbphilharmonie",
+    "tr": "Elbphilharmonie",
+    "en": "Elbe Philharmonic Hall"
+   },
+   "lat": 53.54125,
+   "lon": 9.98411,
+   "cats": [
+    "monument"
+   ],
+   "pop": 100,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.elbphilharmonie.de/de/",
+   "wikidata": "Q673223",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/2019-05-10_Elbphilharmonie_Hamburg.jpg/960px-2019-05-10_Elbphilharmonie_Hamburg.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2019-05-10_Elbphilharmonie_Hamburg.jpg"
+   }
+  },
+  {
+   "id": "n4417808181",
+   "name": {
+    "de": "Speicherstadt",
+    "tr": "Speicherstadt",
+    "en": "Speicherstadt"
+   },
+   "lat": 53.54401,
+   "lon": 9.98698,
+   "cats": [
+    "monument"
+   ],
+   "pop": 98,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q661881",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Hamburg.Speicherstadtzollkanal.2010.wmt.jpg/960px-Hamburg.Speicherstadtzollkanal.2010.wmt.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "User:Wmeinhart - Wolfgang Meinhart, Hamburg",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hamburg.Speicherstadtzollkanal.2010.wmt.jpg"
+   }
+  },
+  {
+   "id": "w142944355",
+   "name": {
+    "de": "Hamburger Kunsthalle",
+    "tr": "Kunsthalle Hamburg",
+    "en": "Hamburger Kunsthalle"
+   },
+   "lat": 53.55529,
+   "lon": 10.00308,
+   "cats": [
+    "museum"
+   ],
+   "pop": 93,
+   "visit": 90,
+   "hours": "Tu-We 10:00-18:00; Th 10:00-21:00; Fr-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.hamburger-kunsthalle.de/",
+   "wikidata": "Q169542",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Hamburger-kunsthalle-alter-treppenaufgang.jpg/960px-Hamburger-kunsthalle-alter-treppenaufgang.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Daniela Kloth",
+    "lic": "GFDL 1.2",
+    "page": "https://commons.wikimedia.org/wiki/File:Hamburger-kunsthalle-alter-treppenaufgang.jpg"
+   }
+  },
+  {
+   "id": "n5894237785",
+   "name": {
+    "de": "Chilehaus",
+    "tr": "Chilehaus",
+    "en": "Chilehaus"
+   },
+   "lat": 53.54834,
+   "lon": 10.00185,
+   "cats": [
+    "monument"
+   ],
+   "pop": 91,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.chilehaus.de/de/Auf-einen-Blick.html",
+   "wikidata": "Q542783",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Chilehaus_-_Hamburg.jpg/960px-Chilehaus_-_Hamburg.jpg",
+    "w": 800,
+    "h": 807,
+    "by": "Esther Westerveld from Haarlemmermeer, Nederland",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chilehaus_-_Hamburg.jpg"
+   }
+  },
+  {
+   "id": "n6695848618",
+   "name": {
+    "de": "Ehemalige Hauptkirche St. Nikolai",
+    "tr": "Aziz Nikolai Kilisesi",
+    "en": "St. Nicholas Church, Hamburg"
+   },
+   "lat": 53.54766,
+   "lon": 9.9912,
+   "cats": [
+    "museum"
+   ],
+   "pop": 95,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-21:00",
+   "week": [
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mahnmal-st-nikolai.de/",
+   "wikidata": "Q425622",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/St_Nikolai.jpg/960px-St_Nikolai.jpg",
+    "w": 800,
+    "h": 1264,
+    "by": "LuxTonnerre",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Nikolai.jpg"
+   }
+  },
+  {
+   "id": "n10946039386",
+   "name": {
+    "de": "Miniatur Wunderland",
+    "tr": "Miniatur Wunderland",
+    "en": "Miniature Wonderland"
+   },
+   "lat": 53.54382,
+   "lon": 9.98894,
+   "cats": [
+    "monument"
+   ],
+   "pop": 93,
+   "visit": 25,
+   "hours": "Mo-Su 07:00-01:00",
+   "week": [
+    [
+     [
+      0,
+      60
+     ],
+     [
+      420,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      420,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      420,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      420,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      420,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      420,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      420,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.miniatur-wunderland.de",
+   "wikidata": "Q685524",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/DungeonMiwula.jpg/960px-DungeonMiwula.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Gulp",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DungeonMiwula.jpg"
+   }
+  },
+  {
+   "id": "w22731336",
+   "name": {
+    "de": "Hauptkirche St. Michaelis",
+    "tr": "Hauptkirche St. Michaelis",
+    "en": "Church of St. Michael"
+   },
+   "lat": 53.5484,
+   "lon": 9.9789,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 90,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.st-michaelis.de/",
+   "wikidata": "Q674472",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Sankt-Michaelis-Kirche_Hamburg.jpg/960px-Sankt-Michaelis-Kirche_Hamburg.jpg",
+    "w": 800,
+    "h": 1291,
+    "by": "Thomas Wolf, www.foto-tw.de",
+    "lic": "CC BY-SA 3.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Sankt-Michaelis-Kirche_Hamburg.jpg"
+   }
+  },
+  {
+   "id": "w148874791",
+   "name": {
+    "de": "Tierpark Hagenbeck",
+    "tr": "Tierpark Hagenbeck",
+    "en": "Tierpark Hagenbeck"
+   },
+   "lat": 53.59685,
+   "lon": 9.93809,
+   "cats": [
+    "park"
+   ],
+   "pop": 87,
+   "visit": 45,
+   "hours": "Jan-Feb: 09:00-16:30; Mar-Jun: 09:00-18:00; Jul-Aug: 09:00-19:00; Sep 1-Oct 25: 09:00-18:00; Oct 26-Dec 31: 09:00-16:30; Dec 24,Dec 31 09:00-13:00",
+   "week": [
+    [
+     [
+      540,
+      990
+     ]
+    ],
+    [
+     [
+      540,
+      990
+     ]
+    ],
+    [
+     [
+      540,
+      990
+     ]
+    ],
+    [
+     [
+      540,
+      990
+     ]
+    ],
+    [
+     [
+      540,
+      990
+     ]
+    ],
+    [
+     [
+      540,
+      990
+     ]
+    ],
+    [
+     [
+      540,
+      990
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.hagenbeck.de/",
+   "wikidata": "Q502326",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Ehemaliger_Haupteingang_Hagenbeck.jpg/960px-Ehemaliger_Haupteingang_Hagenbeck.jpg",
+    "w": 800,
+    "h": 469,
+    "by": "An-d",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ehemaliger_Haupteingang_Hagenbeck.jpg"
+   }
+  },
+  {
+   "id": "w142944431",
+   "name": {
+    "de": "Hamburger Rathaus",
+    "tr": "Rathaus",
+    "en": "Hamburg City Hall"
+   },
+   "lat": 53.55041,
+   "lon": 9.99237,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 87,
+   "visit": 40,
+   "hours": "Mo-Th 10:00-15:15; Fr-Su 10:00-13:15",
+   "week": [
+    [
+     [
+      600,
+      915
+     ]
+    ],
+    [
+     [
+      600,
+      915
+     ]
+    ],
+    [
+     [
+      600,
+      915
+     ]
+    ],
+    [
+     [
+      600,
+      915
+     ]
+    ],
+    [
+     [
+      600,
+      795
+     ]
+    ],
+    [
+     [
+      600,
+      795
+     ]
+    ],
+    [
+     [
+      600,
+      795
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.hamburg.de/rathaus/",
+   "wikidata": "Q3987",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Hamburg_Rathausmarkt_und_Rathaus.jpg/960px-Hamburg_Rathausmarkt_und_Rathaus.jpg",
+    "w": 800,
+    "h": 800,
+    "by": "Arnoldius",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hamburg_Rathausmarkt_und_Rathaus.jpg"
+   }
+  },
+  {
+   "id": "w363239302",
+   "name": {
+    "de": "St. Katharinen (Hamburg)",
+    "tr": "Hauptkirche St. Katharinen",
+    "en": "St. Catherine's Church, Hamburg"
+   },
+   "lat": 53.54596,
+   "lon": 9.99446,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 77,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.katharinen-hamburg.de/",
+   "wikidata": "Q616790",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Projekt_Hei%C3%9Fluftballon_-_Highflyer_-IMG-1407.jpg/960px-Projekt_Hei%C3%9Fluftballon_-_Highflyer_-IMG-1407.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Jean11",
+    "lic": "CC BY-SA 3.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Projekt_Hei%C3%9Fluftballon_-_Highflyer_-IMG-1407.jpg"
+   }
+  },
+  {
+   "id": "w34322749",
+   "name": {
+    "de": "Hauptkirche St. Petri",
+    "tr": "Hauptkirche St. Petri",
+    "en": "St. Peter’s Church"
+   },
+   "lat": 53.55034,
+   "lon": 9.99675,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 76,
+   "visit": 40,
+   "hours": "Mo-Fr 10:00-18:00; Sa 10:00-17:00; Su 09:00-20:00; PH open",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.sankt-petri.de/",
+   "wikidata": "Q535443",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Projekt_Hei%C3%9Fluftballon_-_Highflyer_-IMG-1418.jpg/960px-Projekt_Hei%C3%9Fluftballon_-_Highflyer_-IMG-1418.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Jean11",
+    "lic": "CC BY-SA 3.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Projekt_Hei%C3%9Fluftballon_-_Highflyer_-IMG-1418.jpg"
+   }
+  },
+  {
+   "id": "w42864381",
+   "name": {
+    "de": "Museum für Kunst und Gewerbe Hamburg",
+    "tr": "Museum für Kunst und Gewerbe Hamburg",
+    "en": "Museum of Art and Crafts Hamburg"
+   },
+   "lat": 53.5513,
+   "lon": 10.0093,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 74,
+   "visit": 90,
+   "hours": "Tu,We,Fr-Su 10:00-18:00; Th 10:00-21:00; Mo off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mkg-hamburg.de/",
+   "wikidata": "Q896052",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Museum_f%C3%BCr_Kunst_und_Gewerbe_Hamburg%2C_Ostfassade_mit_Hauptportal.jpg/960px-Museum_f%C3%BCr_Kunst_und_Gewerbe_Hamburg%2C_Ostfassade_mit_Hauptportal.jpg",
+    "w": 800,
+    "h": 488,
+    "by": "UweRohwedder",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_f%C3%BCr_Kunst_und_Gewerbe_Hamburg,_Ostfassade_mit_Hauptportal.jpg"
+   }
+  },
+  {
+   "id": "r8103463",
+   "name": {
+    "de": "Planten un Blomen",
+    "tr": "Planten un Blomen",
+    "en": "Planten un Blomen"
+   },
+   "lat": 53.55687,
+   "lon": 9.97998,
+   "cats": [
+    "monument",
+    "park",
+    "nature"
+   ],
+   "pop": 75,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://plantenunblomen.hamburg.de/",
+   "wikidata": "Q494440",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Sonnt%C3%A4gliche_Wiese_in_Planten_un_Blomen.jpg/960px-Sonnt%C3%A4gliche_Wiese_in_Planten_un_Blomen.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Hinnerk Haardt",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sonnt%C3%A4gliche_Wiese_in_Planten_un_Blomen.jpg"
+   }
+  },
+  {
+   "id": "w362942071",
+   "name": {
+    "de": "St. Marien-Dom",
+    "tr": "Domkirche Sankt Marien",
+    "en": "Domkirche St. Marien"
+   },
+   "lat": 53.55761,
+   "lon": 10.01361,
+   "cats": [
+    "religion"
+   ],
+   "pop": 72,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.mariendomhamburg.de/",
+   "wikidata": "Q573491",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Dom_St._Marien_Hamburg.jpg/960px-Dom_St._Marien_Hamburg.jpg",
+    "w": 800,
+    "h": 1311,
+    "by": "GeoTrinity (shifted by Rabanus Flavus)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dom_St._Marien_Hamburg.jpg"
+   }
+  },
+  {
+   "id": "w142944360",
+   "name": {
+    "de": "St. Jacobi",
+    "tr": "Evangelisch-lutherische Hauptkirche St. Jacobi",
+    "en": "St. James' Church"
+   },
+   "lat": 53.55036,
+   "lon": 10.00076,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 73,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q564532",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/St._Jacobi_%28Hamburg-Altstadt%29.11866.ajb.jpg/960px-St._Jacobi_%28Hamburg-Altstadt%29.11866.ajb.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Ajepbah",
+    "lic": "CC BY-SA 3.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Jacobi_(Hamburg-Altstadt).11866.ajb.jpg"
+   }
+  },
+  {
+   "id": "w45017024",
+   "name": {
+    "de": "Bismarck-Denkmal",
+    "tr": "Bismarck-Denkmal",
+    "en": "Bismarck Monument"
+   },
+   "lat": 53.54869,
+   "lon": 9.97205,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 74,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q540460",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Hamburg-Bismarck-Denkmal.jpg/960px-Hamburg-Bismarck-Denkmal.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hamburg-Bismarck-Denkmal.jpg"
+   }
+  },
+  {
+   "id": "w25337154",
+   "name": {
+    "de": "Internationales Maritimes Museum Hamburg",
+    "tr": "Internationales Maritimes Museum Hamburg",
+    "en": "International Maritime Museum Hamburg"
+   },
+   "lat": 53.54335,
+   "lon": 9.99982,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 70,
+   "visit": 90,
+   "hours": "Mo-Su,PH 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.imm-hamburg.de/",
+   "wikidata": "Q937608",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Hamburg-090613-0286-DSC_8383.jpg/960px-Hamburg-090613-0286-DSC_8383.jpg",
+    "w": 800,
+    "h": 511,
+    "by": "Mbdortmund",
+    "lic": "GFDL 1.2",
+    "page": "https://commons.wikimedia.org/wiki/File:Hamburg-090613-0286-DSC_8383.jpg"
+   }
+  },
+  {
+   "id": "w27593922",
+   "name": {
+    "de": "Fazle-Omar-Moschee",
+    "tr": "Fazıl Ömer Camii",
+    "en": "Fazl-e-Omar Mosque"
+   },
+   "lat": 53.58354,
+   "lon": 9.94334,
+   "cats": [
+    "religion"
+   ],
+   "pop": 64,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://fazle-omar-moschee.de",
+   "wikidata": "Q884982",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/bb/FazleOmarMoschee.jpg",
+    "w": 800,
+    "h": 469,
+    "by": "Daudata at German Wikipedia (Original text: Ahmadiyya Muslim Jamaat)",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:FazleOmarMoschee.jpg"
+   }
+  },
+  {
+   "id": "w23191265",
+   "name": {
+    "de": "Deichtorhallen",
+    "tr": "Deichtorhallen",
+    "en": "Deichtorhallen"
+   },
+   "lat": 53.54726,
+   "lon": 10.00676,
+   "cats": [
+    "museum",
+    "art",
+    "history"
+   ],
+   "pop": 66,
+   "visit": 90,
+   "hours": "Tu-Su 11:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.deichtorhallen.de/",
+   "wikidata": "Q1183156",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/DTH_Nordhalle.jpg/960px-DTH_Nordhalle.jpg",
+    "w": 800,
+    "h": 1066,
+    "by": "Deichtorhallen Hamburg GmbH",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DTH_Nordhalle.jpg"
+   }
+  },
+  {
+   "id": "w23734712",
+   "name": {
+    "de": "Hamburger Stadtpark",
+    "tr": "Hamburger Stadtpark",
+    "en": "Hamburg Stadtpark"
+   },
+   "lat": 53.59562,
+   "lon": 10.01753,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 69,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2472",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Stadtpark_%28Hamburg-Winterhude%29.Blick_vom_Planetarium.18mm.30809.ajb.jpg/960px-Stadtpark_%28Hamburg-Winterhude%29.Blick_vom_Planetarium.18mm.30809.ajb.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Ajepbah",
+    "lic": "CC BY-SA 3.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Stadtpark_(Hamburg-Winterhude).Blick_vom_Planetarium.18mm.30809.ajb.jpg"
+   }
+  },
+  {
+   "id": "w48361392",
+   "name": {
+    "de": "St. Pauli-Elbtunnel",
+    "tr": "St. Pauli-Elbtunnel",
+    "en": "St. Pauli Elbe Tunnel"
+   },
+   "lat": 53.54587,
+   "lon": 9.9666,
+   "cats": [
+    "monument"
+   ],
+   "pop": 77,
+   "visit": 25,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.hamburg.de/alter-elbtunnel/",
+   "wikidata": "Q460264",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Alter_Elbtunnel_%2C_Hamburg_%2C_An_den_Landungsbr%C3%BCcken.JPG/960px-Alter_Elbtunnel_%2C_Hamburg_%2C_An_den_Landungsbr%C3%BCcken.JPG",
+    "w": 800,
+    "h": 587,
+    "by": "Wolfi1946",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alter_Elbtunnel_,_Hamburg_,_An_den_Landungsbr%C3%BCcken.JPG"
+   }
+  },
+  {
+   "id": "w137318607",
+   "name": {
+    "de": "Cap San Diego",
+    "tr": "Cap San Diego",
+    "en": "Cap San Diego"
+   },
+   "lat": 53.54319,
+   "lon": 9.97624,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 75,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.capsandiego.de/",
+   "wikidata": "Q858079",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Cap_San_Diego-DSC_0417.jpg/960px-Cap_San_Diego-DSC_0417.jpg",
+    "w": 800,
+    "h": 565,
+    "by": "Peter Haas",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cap_San_Diego-DSC_0417.jpg"
+   }
+  },
+  {
+   "id": "w171034128",
+   "name": {
+    "de": "U-434",
+    "tr": "Sovyet denizaltısı B-515",
+    "en": "B-515"
+   },
+   "lat": 53.545,
+   "lon": 9.95521,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 77,
+   "visit": 90,
+   "hours": "Mo-Sa 09:00-20:00; Su 11:00-20:00",
+   "week": [
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.u-434.de/",
+   "wikidata": "Q882620",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/U-434.JPG/960px-U-434.JPG",
+    "w": 800,
+    "h": 1065,
+    "by": "Afflex",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:U-434.JPG"
+   }
+  },
+  {
+   "id": "w536703976",
+   "name": {
+    "de": "Köhlbrandbrücke",
+    "tr": "Köhlbrandbrücke",
+    "en": "Köhlbrand Bridge"
+   },
+   "lat": 53.51919,
+   "lon": 9.94651,
+   "cats": [
+    "monument"
+   ],
+   "pop": 69,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q520613",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Koehlbrandbruecke.wmt.jpg/960px-Koehlbrandbruecke.wmt.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "User:Wmeinhart - Wolfgang Meinhart, Hamburg",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Koehlbrandbruecke.wmt.jpg"
+   }
+  },
+  {
+   "id": "n265761266",
+   "name": {
+    "de": "Dialog im Dunkeln",
+    "tr": "Dialoghaus Hamburg",
+    "en": "Dialogue in the Dark"
+   },
+   "lat": 53.54621,
+   "lon": 10.00168,
+   "cats": [
+    "museum"
+   ],
+   "pop": 70,
+   "visit": 90,
+   "hours": "Tu-Th 10:00-17:00; Fr-Sa 10:00-17:45; Su, PH 11:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1065
+     ]
+    ],
+    [
+     [
+      600,
+      1065
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://dialog-in-hamburg.de",
+   "wikidata": "Q457196",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/PikiWiki_Israel_45993_Childrens_museum_in_Holon.JPG/960px-PikiWiki_Israel_45993_Childrens_museum_in_Holon.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Dr. Avishai Teicher",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_45993_Childrens_museum_in_Holon.JPG"
+   }
+  },
+  {
+   "id": "n1946264168",
+   "name": {
+    "de": "Freikirchlicher Bund der Gemeinde Gottes",
+    "tr": "Evangelische Freikirche Torstraße",
+    "en": "Church of God"
+   },
+   "lat": 53.57638,
+   "lon": 9.93704,
+   "cats": [
+    "religion"
+   ],
+   "pop": 78,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.torstr.de/uber-uns/unser-gemeindebund/",
+   "wikidata": "Q485823",
+   "img": null
+  },
+  {
+   "id": "n2720636699",
+   "name": {
+    "de": "Heinrich-Hertz-Turm",
+    "tr": "Heinrich-Hertz-Turm",
+    "en": "Heinrich Hertz Tower"
+   },
+   "lat": 53.56313,
+   "lon": 9.97581,
+   "cats": [
+    "monument"
+   ],
+   "pop": 72,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q648375",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Fernsehturm_Hamburg.jpg/960px-Fernsehturm_Hamburg.jpg",
+    "w": 800,
+    "h": 1587,
+    "by": "Thomas Wolf (Der Wolf im Wald)",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fernsehturm_Hamburg.jpg"
+   }
+  },
+  {
+   "id": "w33836835",
+   "name": {
+    "de": "Altonaer Museum",
+    "tr": "Altonaer Museum",
+    "en": "Altonaer Museum"
+   },
+   "lat": 53.54912,
+   "lon": 9.93419,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "Mo,We-Fr 10:00-17:00; Sa,Su 10:00-18:00; Tu off",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.shmh.de/altonaer-museum/",
+   "wikidata": "Q126971",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Altonaer_Museum.jpg/960px-Altonaer_Museum.jpg",
+    "w": 800,
+    "h": 558,
+    "by": "Bahnmoeller",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Altonaer_Museum.jpg"
+   }
+  },
+  {
+   "id": "w62196903",
+   "name": {
+    "de": "Centrum-Moschee Hamburg",
+    "tr": "Hamburg Merkez Camii",
+    "en": "Hamburg Central Mosque"
+   },
+   "lat": 53.55424,
+   "lon": 10.01656,
+   "cats": [
+    "religion"
+   ],
+   "pop": 62,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1054368",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Centrum-Moschee_Hamburg_im_Jahr_2019.jpg/960px-Centrum-Moschee_Hamburg_im_Jahr_2019.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Akifsahin",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Centrum-Moschee_Hamburg_im_Jahr_2019.jpg"
+   }
+  },
+  {
+   "id": "w137224834",
+   "name": {
+    "de": "Rickmer Rickmers",
+    "tr": "Rickmer Rickmers",
+    "en": "Rickmer Rickmers"
+   },
+   "lat": 53.54458,
+   "lon": 9.97295,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 69,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.rickmer-rickmers.de/",
+   "wikidata": "Q479965",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Rickmer_Rickmers_HH_08-2023.jpg/960px-Rickmer_Rickmers_HH_08-2023.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Pedemann",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rickmer_Rickmers_HH_08-2023.jpg"
+   }
+  },
+  {
+   "id": "w166381767",
+   "name": {
+    "de": "Stettin",
+    "tr": "Dampfeisbrecher Stettin",
+    "en": "SS Stettin"
+   },
+   "lat": 53.54343,
+   "lon": 9.91507,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 68,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.dampf-eisbrecher-stettin.de",
+   "wikidata": "Q462691",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Stettin_im_NOK2.JPG/960px-Stettin_im_NOK2.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Wusel007",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stettin_im_NOK2.JPG"
+   }
+  },
+  {
+   "id": "w845145391",
+   "name": {
+    "de": "Peking",
+    "tr": "Peking",
+    "en": "Peking"
+   },
+   "lat": 53.52641,
+   "lon": 10.00073,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 71,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://peking-freunde.de/",
+   "wikidata": "Q249918",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Peking_IMO_1163371_S_Hamburg_16-03-2022.jpg/960px-Peking_IMO_1163371_S_Hamburg_16-03-2022.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Wolfgang Fricke",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Peking_IMO_1163371_S_Hamburg_16-03-2022.jpg"
+   }
+  },
+  {
+   "id": "n13041286663",
+   "name": {
+    "de": "Komponistenquartier Hamburg",
+    "tr": "KomponistenQuartier Hamburg",
+    "en": "KomponistenQuartier Hamburg"
+   },
+   "lat": 53.55133,
+   "lon": 9.97687,
+   "cats": [
+    "museum"
+   ],
+   "pop": 61,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.komponistenquartier.de/",
+   "wikidata": "Q30526281",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Peterstra%C3%9Fe_29_Hamburg_3_%28cropped%29.JPG/960px-Peterstra%C3%9Fe_29_Hamburg_3_%28cropped%29.JPG",
+    "w": 800,
+    "h": 809,
+    "by": "Ymnes",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Peterstra%C3%9Fe_29_Hamburg_3_(cropped).JPG"
+   }
+  },
+  {
+   "id": "w24062815",
+   "name": {
+    "de": "Museum der Arbeit",
+    "tr": "Museum der Arbeit",
+    "en": "Museum of Work"
+   },
+   "lat": 53.58591,
+   "lon": 10.04563,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 56,
+   "visit": 90,
+   "hours": "Mo 10:00-21:00; We-Fr 10:00-17:00; Sa,Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.shmh.de/museum-der-arbeit/",
+   "wikidata": "Q1954534",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Museum_der_Arbeit.jpg/960px-Museum_der_Arbeit.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "NordNordWest",
+    "lic": "CC BY-SA 3.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_der_Arbeit.jpg"
+   }
+  },
+  {
+   "id": "w1171550683",
+   "name": {
+    "de": "BallinStadt",
+    "tr": "BallinStadt",
+    "en": "BallinStadt"
+   },
+   "lat": 53.52041,
+   "lon": 10.01696,
+   "cats": [
+    "museum"
+   ],
+   "pop": 61,
+   "visit": 90,
+   "hours": "Mar-Oct 10:00-18:00; Jan-Feb,Nov-Dec 10:00-16:30",
+   "week": [
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      990
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.ballinstadt.de/",
+   "wikidata": "Q805262",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Hamburg%2C_BallinStadt_museum_2015.jpg/960px-Hamburg%2C_BallinStadt_museum_2015.jpg",
+    "w": 800,
+    "h": 558,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hamburg,_BallinStadt_museum_2015.jpg"
+   }
+  },
+  {
+   "id": "n5892735585",
+   "name": {
+    "de": "Erotic Art Museum Hamburg",
+    "tr": "Erotic Art Museum",
+    "en": "Erotic Art Museum"
+   },
+   "lat": 53.54702,
+   "lon": 9.96162,
+   "cats": [
+    "museum"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://erotic-art-museum.com/",
+   "wikidata": "Q475236",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Hamburg_Erotic_Art_Museum.jpg/960px-Hamburg_Erotic_Art_Museum.jpg",
+    "w": 800,
+    "h": 539,
+    "by": "Staro1 at German Wikipedia",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hamburg_Erotic_Art_Museum.jpg"
+   }
+  },
+  {
+   "id": "w45184883",
+   "name": {
+    "de": "Gustaf-Adolfs-Kirche",
+    "tr": "Gustaf-Adolfskyrkan",
+    "en": "Gustaf Adolf Church"
+   },
+   "lat": 53.5457,
+   "lon": 9.97328,
+   "cats": [
+    "religion"
+   ],
+   "pop": 51,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.svenskakyrkan.se/hamburg",
+   "wikidata": "Q1555405",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Schwedische_Seemannskirche_Hamburg_01.jpg/960px-Schwedische_Seemannskirche_Hamburg_01.jpg",
+    "w": 800,
+    "h": 1151,
+    "by": "Dirtsc",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Schwedische_Seemannskirche_Hamburg_01.jpg"
+   }
+  },
+  {
+   "id": "w206525073",
+   "name": {
+    "de": "St. Johannis-Harvestehude",
+    "tr": "St. Johannis Harvestehude",
+    "en": "St. Johannis-Harvestehude"
+   },
+   "lat": 53.57094,
+   "lon": 9.9935,
+   "cats": [
+    "religion"
+   ],
+   "pop": 51,
+   "visit": 30,
+   "hours": "Su 14:30-16:30; Th 10:00-14:00",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      870,
+      990
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://stjohannis.hamburg/",
+   "wikidata": "Q879271",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/St._Johannis-Harvestehude_%28Hamburg-Rotherbaum%29.jpg/960px-St._Johannis-Harvestehude_%28Hamburg-Rotherbaum%29.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Jean11",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Johannis-Harvestehude_(Hamburg-Rotherbaum).jpg"
+   }
+  },
+  {
+   "id": "n861287892",
+   "name": {
+    "de": "Hafenmuseum",
+    "tr": "Deutsches Hafenmuseum",
+    "en": "Hafenmuseum"
+   },
+   "lat": 53.52569,
+   "lon": 10.00028,
+   "cats": [
+    "museum"
+   ],
+   "pop": 53,
+   "visit": 90,
+   "hours": "Nov-Mar: off; Mo-Fr 10:00-17:00; Tu off; Sa,Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://shmh.de/de/deutsches-hafenmuseum",
+   "wikidata": "Q1408998",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Kaischuppen_50_%28Hamburg-Kleiner_Grasbrook%29.Kopfbau.2.13018.ajb.jpg/960px-Kaischuppen_50_%28Hamburg-Kleiner_Grasbrook%29.Kopfbau.2.13018.ajb.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "Ajepbah",
+    "lic": "CC BY-SA 3.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Kaischuppen_50_(Hamburg-Kleiner_Grasbrook).Kopfbau.2.13018.ajb.jpg"
+   }
+  },
+  {
+   "id": "n979332538",
+   "name": {
+    "de": "Hamburger Dom",
+    "tr": "Hamburger DOM",
+    "en": "Hamburger Dom"
+   },
+   "lat": 53.55343,
+   "lon": 9.97011,
+   "cats": [
+    "monument"
+   ],
+   "pop": 64,
+   "visit": 25,
+   "hours": "2026 Mar 20-2026 Apr 19 Mo-Th 15:00-23:00; 2026 Mar 20-2026 Apr 19 Fr-Sa 15:00-24:00; 2026 Mar 20-2026 Apr 19 Su 14:00-23:00; 2026 Apr 03 off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.hamburg.de/dom",
+   "wikidata": "Q896467",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Hamburg_Dom_08.jpg",
+    "w": 800,
+    "h": 606,
+    "by": "Axel Hindemith",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Hamburg_Dom_08.jpg"
+   }
+  },
+  {
+   "id": "n1650071826",
+   "name": {
+    "de": "Automuseum Prototyp",
+    "tr": "PROTOTYP -Das Automuseum",
+    "en": "Prototype Museum"
+   },
+   "lat": 53.54336,
+   "lon": 10.00251,
+   "cats": [
+    "museum"
+   ],
+   "pop": 55,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.prototyp-hamburg.de/",
+   "wikidata": "Q16886704",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Automuseum_-_panoramio.jpg/960px-Automuseum_-_panoramio.jpg",
+    "w": 800,
+    "h": 734,
+    "by": "hh oldman",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Automuseum_-_panoramio.jpg"
+   }
+  },
+  {
+   "id": "n3912562937",
+   "name": {
+    "de": "Kaffeemuseum Burg",
+    "tr": "Kaffeemuseum Burg",
+    "en": "Kaffeemuseum Burg"
+   },
+   "lat": 53.54469,
+   "lon": 9.99674,
+   "cats": [
+    "museum"
+   ],
+   "pop": 30,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://kaffeemuseum-burg.de/",
+   "wikidata": "Q28478545",
+   "img": null
+  },
+  {
+   "id": "w27443629",
+   "name": {
+    "de": "Zoologisches Museum Hamburg",
+    "tr": "Zoologisches Museum",
+    "en": "Zoological Museum Hamburg"
+   },
+   "lat": 53.56713,
+   "lon": 9.97822,
+   "cats": [
+    "museum"
+   ],
+   "pop": 47,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://hamburg.leibniz-lib.de/de/",
+   "wikidata": "Q220267",
+   "img": null
+  },
+  {
+   "id": "w37229036",
+   "name": {
+    "de": "Imam-Ali-Moschee",
+    "tr": "Imam-Ali-Moschee",
+    "en": "Imam-Ali-Moschee"
+   },
+   "lat": 53.57466,
+   "lon": 10.00858,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 62,
+   "visit": 40,
+   "hours": "closed",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q668264",
+   "img": null
+  },
+  {
+   "id": "w98234152",
+   "name": {
+    "de": "St. Gertrud",
+    "tr": "Sankt Gertrud",
+    "en": "St. Gertrud"
+   },
+   "lat": 53.56736,
+   "lon": 10.02793,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 30,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q874288",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/32/StGertrud_Uhlenhorst_Hamburg.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "MartinDieter",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:StGertrud_Uhlenhorst_Hamburg.jpg"
+   }
+  },
+  {
+   "id": "w142944250",
+   "name": {
+    "de": "Deichstraße",
+    "tr": "Deichstraße",
+    "en": "Deichstraße"
+   },
+   "lat": 53.54663,
+   "lon": 9.98794,
+   "cats": [
+    "monument"
+   ],
+   "pop": 57,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1183151",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Deichstra%C3%9Fe_%28Hamburg-Altstadt%29.jpg/960px-Deichstra%C3%9Fe_%28Hamburg-Altstadt%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Bernhard Diener",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Deichstra%C3%9Fe_(Hamburg-Altstadt).jpg"
+   }
+  },
+  {
+   "id": "w432980656",
+   "name": {
+    "de": "Bleichen",
+    "tr": "BLEICHEN",
+    "en": "Bleichen"
+   },
+   "lat": 53.52937,
+   "lon": 9.99869,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 54,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.msbleichen.eu/",
+   "wikidata": "Q883560",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Old_Lady_Bleichen_0978.jpg/960px-Old_Lady_Bleichen_0978.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Torsten Bätge",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Lady_Bleichen_0978.jpg"
+   }
+  },
+  {
+   "id": "n128398939",
+   "name": {
+    "de": "Krameramtsstuben",
+    "tr": "Krameramtsstuben",
+    "en": "Grocers' Apartments"
+   },
+   "lat": 53.54802,
+   "lon": 9.98029,
+   "cats": [
+    "monument"
+   ],
+   "pop": 54,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q877252",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Krameramthh040911_060.jpg/960px-Krameramthh040911_060.jpg",
+    "w": 800,
+    "h": 1425,
+    "by": "Arnold Plesse",
+    "lic": "CC BY-SA 3.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Krameramthh040911_060.jpg"
+   }
+  },
+  {
+   "id": "n277296724",
+   "name": {
+    "de": "Deutsches Zollmuseum",
+    "tr": "Deutsches Zollmuseum",
+    "en": "German Customs Museum"
+   },
+   "lat": 53.54594,
+   "lon": 9.99801,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museum.zoll.de/",
+   "wikidata": "Q1206138",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Hamburg_Zollmuseum_Zollkreuzer_01_KMJ.jpg",
+    "w": 800,
+    "h": 611,
+    "by": "User KMJ on de.wikipedia",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hamburg_Zollmuseum_Zollkreuzer_01_KMJ.jpg"
+   }
+  },
+  {
+   "id": "n302710293",
+   "name": {
+    "de": "Speicherstadtmuseum",
+    "tr": "Speicherstadtmuseum",
+    "en": "Speicherstadtmuseum"
+   },
+   "lat": 53.54308,
+   "lon": 9.98753,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Mar-Nov Mo-Fr 10:00-17:00, Mar-Nov Sa,Su 10:00-18:00; Dec-Feb Th-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.shmh.de/speicherstadtmuseum/",
+   "wikidata": "Q2308634",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Am_Sandtorkai_36_Speicherstadt-Museum.jpg/960px-Am_Sandtorkai_36_Speicherstadt-Museum.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Pauli-Pirat",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Am_Sandtorkai_36_Speicherstadt-Museum.jpg"
+   }
+  },
+  {
+   "id": "n443383971",
+   "name": {
+    "de": "Panoptikum Hamburg",
+    "tr": "Panoptikum hamburg",
+    "en": "Panoptikum Hamburg"
+   },
+   "lat": 53.54943,
+   "lon": 9.96655,
+   "cats": [
+    "monument"
+   ],
+   "pop": 50,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.panoptikum.de/de/",
+   "wikidata": "Q1773801",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Panoptikum%2C_April_2019.jpg/960px-Panoptikum%2C_April_2019.jpg",
+    "w": 800,
+    "h": 578,
+    "by": "Wikiuka",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Panoptikum,_April_2019.jpg"
+   }
+  },
+  {
+   "id": "n1636614093",
+   "name": {
+    "de": "Freie Akademie der Künste in Hamburg",
+    "tr": "Freie Akademie der Künste",
+    "en": "Freie Akademie der Künste Hamburg"
+   },
+   "lat": 53.54853,
+   "lon": 10.00671,
+   "cats": [
+    "museum"
+   ],
+   "pop": 46,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.akademie-der-kuenste.de/",
+   "wikidata": "Q1453918",
+   "img": null
+  },
+  {
+   "id": "w43452267",
+   "name": {
+    "de": "Matthäuskirche",
+    "tr": "Matthäuskirche",
+    "en": "St. Matthew's Church"
+   },
+   "lat": 53.58893,
+   "lon": 10.01057,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 47,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q884363",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Hh-Matthaeuskirche1.jpg/960px-Hh-Matthaeuskirche1.jpg",
+    "w": 800,
+    "h": 1421,
+    "by": "Staro1",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hh-Matthaeuskirche1.jpg"
+   }
+  },
+  {
+   "id": "w166381764",
+   "name": {
+    "de": "Feuerschiff Elbe 3",
+    "tr": "Elbe 3",
+    "en": "Feuerschiff Elbe 3"
+   },
+   "lat": 53.54366,
+   "lon": 9.9133,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 27,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.elbe3.org/",
+   "wikidata": "Q1409670",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Hamburg_Hafen_32_%28RaBoe%29.jpg",
+    "w": 800,
+    "h": 524,
+    "by": "Ra Boe",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hamburg_Hafen_32_(RaBoe).jpg"
+   }
+  },
+  {
+   "id": "w675558933",
+   "name": {
+    "de": "Kirche des heiligen Prokop",
+    "tr": "St. Prokopius",
+    "en": "St. Prokop-Kirche (Hamburg-Stellingen)"
+   },
+   "lat": 53.58421,
+   "lon": 9.94698,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.prokopij.de/index_de.htm",
+   "wikidata": "Q1377140",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/St._Prokop%2C_Stellingen_02.jpg/960px-St._Prokop%2C_Stellingen_02.jpg",
+    "w": 800,
+    "h": 1198,
+    "by": "Sebastian Koppehel",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Prokop,_Stellingen_02.jpg"
+   }
+  },
+  {
+   "id": "w973035313",
+   "name": {
+    "de": "Davidwache",
+    "tr": "Polizeikommissariat 15 - Davidwache",
+    "en": "Davidwache"
+   },
+   "lat": 53.54889,
+   "lon": 9.96278,
+   "cats": [
+    "monument"
+   ],
+   "pop": 57,
+   "visit": 25,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://polizei.hamburg",
+   "wikidata": "Q1177761",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Davidwache.jpg/960px-Davidwache.jpg",
+    "w": 800,
+    "h": 1114,
+    "by": "User Pavel Krok on de.wikipedia",
+    "lic": "CC BY-SA 2.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Davidwache.jpg"
+   }
+  },
+  {
+   "id": "n274954444",
+   "name": {
+    "de": "Schule Bullenhuser Damm",
+    "tr": "Gedenkstätte Bullenhuser Damm",
+    "en": "Schule Bullenhuser Damm"
+   },
+   "lat": 53.54201,
+   "lon": 10.04756,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Su 10:00-17:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://bullenhuser-damm.gedenkstaetten-hamburg.de/",
+   "wikidata": "Q1004271",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Schule_Bullenhuser_Damm_in_Hamburg-Rothenburgsort_%281%29.jpg/960px-Schule_Bullenhuser_Damm_in_Hamburg-Rothenburgsort_%281%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Minderbinder",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Schule_Bullenhuser_Damm_in_Hamburg-Rothenburgsort_(1).jpg"
+   }
+  },
+  {
+   "id": "n946081680",
+   "name": {
+    "de": "Deutsches Zusatzstoffmuseum",
+    "tr": "Deutsches Zusatzstoffmuseum",
+    "en": "German Food Additives Museum"
+   },
+   "lat": 53.5408,
+   "lon": 10.02095,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "We,Fr-Su 11:00-17:00; Th 14:00-20:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      840,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.zusatzstoffmuseum.de",
+   "wikidata": "Q1206139",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Deutsches_Zusatzstoffmuseum_Hamburg.jpg/960px-Deutsches_Zusatzstoffmuseum_Hamburg.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Mef.ellingen",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Deutsches_Zusatzstoffmuseum_Hamburg.jpg"
+   }
+  },
+  {
+   "id": "n2712372730",
+   "name": {
+    "de": "Hamburger Schulmuseum",
+    "tr": "Hamburger Schulmuseum",
+    "en": "Hamburger Schulmuseum"
+   },
+   "lat": 53.55064,
+   "lon": 9.96337,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-16:00",
+   "week": [
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.hamburger-schulmuseum.de/",
+   "wikidata": "Q1573125",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/12183_Seilerstrasse_42_entzerrt.JPG/960px-12183_Seilerstrasse_42_entzerrt.JPG",
+    "w": 800,
+    "h": 590,
+    "by": "Hinnerk11",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:12183_Seilerstrasse_42_entzerrt.JPG"
+   }
+  },
+  {
+   "id": "n2713761708",
+   "name": {
+    "de": "Medizinhistorisches Museum am Universitätsklinikum Hamburg-Eppendorf",
+    "tr": "Medizinhistorisches Museum Hamburg",
+    "en": "Museum of Medical History Hamburg"
+   },
+   "lat": 53.59375,
+   "lon": 9.97716,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "We,Sa,Su 13:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      780,
+      1080
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      780,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.uke.de/kliniken-institute/institute/geschichte-und-ethik-der-medizin/medizinhistorisches-museum/index.html",
+   "wikidata": "Q1916544",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Martinistra%C3%9Fe_52%2C_Geb%C3%A4ude_N_30_%28Hamburg-Eppendorf%29.jpg/960px-Martinistra%C3%9Fe_52%2C_Geb%C3%A4ude_N_30_%28Hamburg-Eppendorf%29.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Ajepbah",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Martinistra%C3%9Fe_52,_Geb%C3%A4ude_N_30_(Hamburg-Eppendorf).jpg"
+   }
+  },
+  {
+   "id": "w23191264",
+   "name": {
+    "de": "Haus der Photographie",
+    "tr": "Haus der Photographie",
+    "en": "Haus der Photographie"
+   },
+   "lat": 53.54631,
+   "lon": 10.00625,
+   "cats": [
+    "museum",
+    "art",
+    "history"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Tu-Su 11:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.deichtorhallen.de/",
+   "wikidata": "Q134571475",
+   "img": null
+  },
+  {
+   "id": "w45030985",
+   "name": {
+    "de": "Benedikte-Kirche",
+    "tr": "Benediktekirken",
+    "en": "Benedikte church"
+   },
+   "lat": 53.54664,
+   "lon": 9.97766,
+   "cats": [
+    "religion"
+   ],
+   "pop": 25,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12307568",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Benediktekirche_Hamburg_01.jpg/960px-Benediktekirche_Hamburg_01.jpg",
+    "w": 800,
+    "h": 636,
+    "by": "Dirtsc",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Benediktekirche_Hamburg_01.jpg"
+   }
+  },
+  {
+   "id": "w53297335",
+   "name": {
+    "de": "Auferstehungskirche",
+    "tr": "Auferstehungskirche Barmbek",
+    "en": "Auferstehungskirche"
+   },
+   "lat": 53.59182,
+   "lon": 10.0519,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 25,
+   "visit": 40,
+   "hours": "Tu-Th 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.auferstehungskirche-barmbek.de/",
+   "wikidata": "Q759617",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Auferstehungskirche_Barmbek_2.jpg/960px-Auferstehungskirche_Barmbek_2.jpg",
+    "w": 800,
+    "h": 629,
+    "by": "An-d",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Auferstehungskirche_Barmbek_2.jpg"
+   }
+  },
+  {
+   "id": "w166390033",
+   "name": {
+    "de": "Flussschifferkirche",
+    "tr": "Flussschifferkirche",
+    "en": "Flussschifferkirche Hamburg"
+   },
+   "lat": 53.54459,
+   "lon": 9.98526,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 25,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.flussschifferkirche.de/",
+   "wikidata": "Q1434349",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Altstadt%2C_Hamburg%2C_Germany_-_panoramio_%28100%29.jpg/960px-Altstadt%2C_Hamburg%2C_Germany_-_panoramio_%28100%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "hh oldman",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Altstadt,_Hamburg,_Germany_-_panoramio_(100).jpg"
+   }
+  },
+  {
+   "id": "n568490944",
+   "name": {
+    "de": "Alsterfontäne",
+    "tr": "Alsterfontäne",
+    "en": "Alster Fountains"
+   },
+   "lat": 53.55507,
+   "lon": 9.99578,
+   "cats": [
+    "monument"
+   ],
+   "pop": 44,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://alsterfontaene.de/typisch-hamburg/",
+   "wikidata": "Q2651496",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Binnenalster_Panorama.jpg/960px-Binnenalster_Panorama.jpg",
+    "w": 800,
+    "h": 115,
+    "by": "Rainer Marks",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Binnenalster_Panorama.jpg"
+   }
+  },
+  {
+   "id": "n617018037",
+   "name": {
+    "de": "Bischofsturm (Hamburg)",
+    "tr": "Bischofsturm",
+    "en": "Bischofsturm"
+   },
+   "lat": 53.55001,
+   "lon": 9.9979,
+   "cats": [
+    "history"
+   ],
+   "pop": 44,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q866205",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Bischofsturm_wall.jpg/960px-Bischofsturm_wall.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Dirtsc",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bischofsturm_wall.jpg"
+   }
+  },
+  {
+   "id": "n3168353161",
+   "name": {
+    "de": "Hamburger Genossenschaftsmuseum",
+    "tr": "Hamburger Genossenschaftsmuseum",
+    "en": "Hamburger Genossenschaftsmuseum"
+   },
+   "lat": 53.55058,
+   "lon": 10.01208,
+   "cats": [
+    "museum"
+   ],
+   "pop": 21,
+   "visit": 90,
+   "hours": "Tu-Th 14:00 -17:00",
+   "week": [
+    [],
+    [
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      840,
+      1020
+     ]
+    ],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.kaufmann-stiftung.de/Genossenschaftsmuseum.html",
+   "wikidata": "Q19963918",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Registrierkasse_im_Hamburger_Genossenschaftsmuseum.jpeg/960px-Registrierkasse_im_Hamburger_Genossenschaftsmuseum.jpeg",
+    "w": 800,
+    "h": 600,
+    "by": "Wolf1949 (Diskussion)wolf1949",
+    "lic": "Copyrighted free use",
+    "page": "https://commons.wikimedia.org/wiki/File:Registrierkasse_im_Hamburger_Genossenschaftsmuseum.jpeg"
+   }
+  },
+  {
+   "id": "n5460118667",
+   "name": {
+    "de": "FC St. Pauli-Museum",
+    "tr": "FC St. Pauli - Museum",
+    "en": "FC St. Pauli-Museum"
+   },
+   "lat": 53.55465,
+   "lon": 9.96905,
+   "cats": [
+    "museum"
+   ],
+   "pop": 21,
+   "visit": 90,
+   "hours": "We,Fr 15:00-19:00; Th 15:00-22:00; Sa 11:00-19:00; Su 10:00-18:00; PH off",
+   "week": [
+    [],
+    [],
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      900,
+      1320
+     ]
+    ],
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.fcstpauli-museum.de/",
+   "wikidata": "Q56877977",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/2018-OCT-07_Millerntorstadion_Museum.jpg/960px-2018-OCT-07_Millerntorstadion_Museum.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "San Andreas",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2018-OCT-07_Millerntorstadion_Museum.jpg"
+   }
+  },
+  {
+   "id": "n11242020637",
+   "name": {
+    "de": "Zaubermuseum Bellachini",
+    "tr": "Zaubermuseum Bellachini",
+    "en": "Zaubermuseum Bellachini"
+   },
+   "lat": 53.555,
+   "lon": 10.01147,
+   "cats": [
+    "museum"
+   ],
+   "pop": 21,
+   "visit": 90,
+   "hours": "Th-Fr 11:00-17:00; Sa-Su 11:00-18:00",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://hamburger-zaubermuseum.com/",
+   "wikidata": "Q115775596",
+   "img": null
+  },
+  {
+   "id": "w28207271",
+   "name": {
+    "de": "Geologisch-Paläontologisches Museum Hamburg",
+    "tr": "Geologisch-Paläontologisches Museum",
+    "en": "Geologisch-Paläontologisches Museum Hamburg"
+   },
+   "lat": 53.56799,
+   "lon": 9.97406,
+   "cats": [
+    "museum"
+   ],
+   "pop": 21,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-17:00; Sa,Su,PH closed",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://hamburg.leibniz-lib.de/de/besuch/geologie-palaeontologie.html",
+   "wikidata": "Q1503225",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Hamburg%2C_Universit%C3%A4t_Hamburg%2C_Geologisch-Pal%C3%A4ontologisches_Museum_Hamburg_NIK_1830.JPG/960px-Hamburg%2C_Universit%C3%A4t_Hamburg%2C_Geologisch-Pal%C3%A4ontologisches_Museum_Hamburg_NIK_1830.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "--Nightflyer (talk) 21:53, 29 June 2016 (UTC)",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hamburg,_Universit%C3%A4t_Hamburg,_Geologisch-Pal%C3%A4ontologisches_Museum_Hamburg_NIK_1830.JPG"
+   }
+  },
+  {
+   "id": "w28712015",
+   "name": {
+    "de": "St.-Pauli-Kirche",
+    "tr": "Sankt Pauli Kirche",
+    "en": "St.-Pauli-Kirche"
+   },
+   "lat": 53.54688,
+   "lon": 9.95659,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 45,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.stpaulikirche.de/",
+   "wikidata": "Q2316651",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/St.-Pauli-Kirche_%28Hamburg-Altons-Altstadt%29.Westen.ajb.jpg/960px-St.-Pauli-Kirche_%28Hamburg-Altons-Altstadt%29.Westen.ajb.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Ajepbah",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St.-Pauli-Kirche_(Hamburg-Altons-Altstadt).Westen.ajb.jpg"
+   }
+  },
+  {
+   "id": "w31053577",
+   "name": {
+    "de": "Alter Botanischer Garten",
+    "tr": "Alter Botanischer Garten",
+    "en": "Alter Botanischer Garten Hamburg"
+   },
+   "lat": 53.55948,
+   "lon": 9.98604,
+   "cats": [
+    "monument",
+    "park",
+    "nature"
+   ],
+   "pop": 45,
+   "visit": 60,
+   "hours": "Oct-Mar 07:00-20:00;Apr 07:00-22:00;May-Sep 07:00-23:00",
+   "week": [
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://plantenunblomen.hamburg.de/",
+   "wikidata": "Q11679872",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Planten-un-blomen-johan-van-valckenburgh-br%C3%BCcke.jpg/960px-Planten-un-blomen-johan-van-valckenburgh-br%C3%BCcke.jpg",
+    "w": 800,
+    "h": 721,
+    "by": "Bejo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Planten-un-blomen-johan-van-valckenburgh-br%C3%BCcke.jpg"
+   }
+  },
+  {
+   "id": "w34544690",
+   "name": {
+    "de": "Mineralogisches Museum Hamburg",
+    "tr": "Mineralogisches Museum",
+    "en": "Mineralogisches Museum Hamburg"
+   },
+   "lat": 53.5663,
+   "lon": 9.98243,
+   "cats": [
+    "museum"
+   ],
+   "pop": 21,
+   "visit": 90,
+   "hours": "We 10:00-18:00, Su 10:00-17:00; PH closed",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.museen.uni-hamburg.de/mineralogie/de/start/index.html",
+   "wikidata": "Q1936597",
+   "img": null
+  },
+  {
+   "id": "w34869135",
+   "name": {
+    "de": "St. Trinitatis",
+    "tr": "Hauptkirche St. Trinitatis",
+    "en": "St. Trinitatis, Hamburg-Altona"
+   },
+   "lat": 53.54843,
+   "lon": 9.95053,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 21,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2323379",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Sankt_Trinitatis.jpg/960px-Sankt_Trinitatis.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wahrerwattwurm",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sankt_Trinitatis.jpg"
+   }
+  },
+  {
+   "id": "w35280679",
+   "name": {
+    "de": "Museum am Rothenbaum – Kulturen und Künste der Welt",
+    "tr": "Museum am Rothenbaum – Kulturen und Künste der Welt",
+    "en": "Museum am Rothenbaum"
+   },
+   "lat": 53.56862,
+   "lon": 9.98945,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 21,
+   "visit": 90,
+   "hours": "Tu,We,Fr-Su 10:00-18:00, Th 10:00-21:00; Jan 01,Dec 24,Dec 25,Dec 31 closed",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://markk-hamburg.de/",
+   "wikidata": "Q675774",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/MuseumFuerVoelkerkunde_Hamburg.jpg/960px-MuseumFuerVoelkerkunde_Hamburg.jpg",
+    "w": 800,
+    "h": 587,
+    "by": "Carol.Christiansen 13:04, 15 May 2007 (UTC)",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:MuseumFuerVoelkerkunde_Hamburg.jpg"
+   }
+  },
+  {
+   "id": "w37785744",
+   "name": {
+    "de": "St. Johannis",
+    "tr": "Sankt Johannis Altona",
+    "en": "St John's Church"
+   },
+   "lat": 53.55973,
+   "lon": 9.95338,
+   "cats": [
+    "religion"
+   ],
+   "pop": 21,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://gemeinde-altona-ost.de/willkommen/st-johanniskirche",
+   "wikidata": "Q1452652",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Altona%2C_St.-Johannis-Kirche_%284%29.JPG/960px-Altona%2C_St.-Johannis-Kirche_%284%29.JPG",
+    "w": 800,
+    "h": 721,
+    "by": "Chris06",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Altona,_St.-Johannis-Kirche_(4).JPG"
+   }
+  },
+  {
+   "id": "w45574500",
+   "name": {
+    "de": "St. Nikolai (Hamburg-Harvestehude)",
+    "tr": "Hauptkirche St. Nikolai",
+    "en": "Main Church St. Nokilai"
+   },
+   "lat": 53.58116,
+   "lon": 9.99026,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 21,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.hauptkirche-stnikolai.de/",
+   "wikidata": "Q1422053",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Hamburg.harvestehude.hauptkirche.st.nikolai.nord.wmt.jpg/960px-Hamburg.harvestehude.hauptkirche.st.nikolai.nord.wmt.jpg",
+    "w": 800,
+    "h": 1451,
+    "by": "User:Wmeinhart",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hamburg.harvestehude.hauptkirche.st.nikolai.nord.wmt.jpg"
+   }
+  },
+  {
+   "id": "w48449283",
+   "name": {
+    "de": "Mennonitengemeinde zu Hamburg und Altona",
+    "tr": "Mennonitengemeinde zu Hamburg und Altona",
+    "en": "Mennonitenkirche"
+   },
+   "lat": 53.56719,
+   "lon": 9.94859,
+   "cats": [
+    "religion"
+   ],
+   "pop": 21,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://mennoniten-hamburg.de",
+   "wikidata": "Q1419819",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/80/Mennonitenkirche_zu_Hamburg_und_Altona.JPG",
+    "w": 800,
+    "h": 1068,
+    "by": "Carl Auer",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mennonitenkirche_zu_Hamburg_und_Altona.JPG"
+   }
+  },
+  {
+   "id": "w49895313",
+   "name": {
+    "de": "Heimatmuseum Wandsbek",
+    "tr": "Heimatmuseum",
+    "en": "Heimatmuseum Wandsbek"
+   },
+   "lat": 53.57442,
+   "lon": 10.07798,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 21,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q14906798",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Hamburg_B%C3%B6hmestra%C3%9Fe_20.jpg/960px-Hamburg_B%C3%B6hmestra%C3%9Fe_20.jpg",
+    "w": 800,
+    "h": 542,
+    "by": "An-d",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hamburg_B%C3%B6hmestra%C3%9Fe_20.jpg"
+   }
+  },
+  {
+   "id": "w55955456",
+   "name": {
+    "de": "Stadtteilarchiv Ottensen e.V.",
+    "tr": "Stadtteilarchiv Ottensen e.V.",
+    "en": "Stadtteilarchiv Ottensen"
+   },
+   "lat": 53.55514,
+   "lon": 9.92973,
+   "cats": [
+    "museum"
+   ],
+   "pop": 21,
+   "visit": 90,
+   "hours": "Mo,Tu,Th 14:00-18:00; We 09:00-13:00",
+   "week": [
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://stadtteilarchiv-ottensen.de",
+   "wikidata": "Q76633488",
+   "img": null
+  },
+  {
+   "id": "w88207643",
+   "name": {
+    "de": "Schimmelmann-Mausoleum",
+    "tr": "Schimmelmann-Mausoleum",
+    "en": "Schimmelmann-Mausoleum"
+   },
+   "lat": 53.5732,
+   "lon": 10.07205,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 21,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q14912602",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Schimmelmann-Mausoleum.jpg/960px-Schimmelmann-Mausoleum.jpg",
+    "w": 800,
+    "h": 573,
+    "by": "An-d",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Schimmelmann-Mausoleum.jpg"
+   }
+  },
+  {
+   "id": "w582530178",
+   "name": {
+    "de": "Info-Pavillon Hannoverscher Bahnhof",
+    "tr": "Info-Pavillon Hannoverscher Bahnhof",
+    "en": "Info-Pavillon Hannoverscher Bahnhof"
+   },
+   "lat": 53.54358,
+   "lon": 10.00468,
+   "cats": [
+    "museum"
+   ],
+   "pop": 21,
+   "visit": 90,
+   "hours": "Apr-Oct Mo-Su 12:00-18:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://hannoverscher-bahnhof.hamburg.de/13857986/infopavillon/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w849896397",
+   "name": {
+    "de": "Schilleroper",
+    "tr": "Schilleroper",
+    "en": "Schilleroper"
+   },
+   "lat": 53.55801,
+   "lon": 9.96175,
+   "cats": [
+    "history"
+   ],
+   "pop": 21,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2235765",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Schilleroper_August_2022_%282%29.jpg/960px-Schilleroper_August_2022_%282%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Hinnerk11",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Schilleroper_August_2022_(2).jpg"
+   }
+  },
+  {
+   "id": "w1370754985",
+   "name": {
+    "de": "Jarrestadt",
+    "tr": "Jarrestadt",
+    "en": "Jarrestadt"
+   },
+   "lat": 53.58647,
+   "lon": 10.02515,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 21,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1683705",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Hh-jarrestadt-hof.jpg/960px-Hh-jarrestadt-hof.jpg",
+    "w": 800,
+    "h": 494,
+    "by": "Benutzer:Staro1",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hh-jarrestadt-hof.jpg"
+   }
+  },
+  {
+   "id": "w1431555591",
+   "name": {
+    "de": "Frohbotschaftskirche",
+    "tr": "Frohbotschaftskirche",
+    "en": "Frohbotschaftskirche"
+   },
+   "lat": 53.58127,
+   "lon": 10.06186,
+   "cats": [
+    "religion"
+   ],
+   "pop": 21,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15810829",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Frohebotschaftskirche_HH_Dulsberg_von_S%C3%BCdosten.jpg/960px-Frohebotschaftskirche_HH_Dulsberg_von_S%C3%BCdosten.jpg",
+    "w": 800,
+    "h": 563,
+    "by": "An-d",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frohebotschaftskirche_HH_Dulsberg_von_S%C3%BCdosten.jpg"
+   }
+  },
+  {
+   "id": "r168566",
+   "name": {
+    "de": "Hamburger Wallanlagen",
+    "tr": "Große Wallanlagen",
+    "en": "Große Wallanlagen"
+   },
+   "lat": 53.55292,
+   "lon": 9.97491,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 21,
+   "visit": 60,
+   "hours": "Oct-Apr 07:00-22:00; May-Sep 07:00-23:00",
+   "week": [
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1573199",
+   "img": null
+  },
+  {
+   "id": "r1429069",
+   "name": {
+    "de": "Sternschanzenpark",
+    "tr": "Sternschanzenpark",
+    "en": "Sternschanzenpark"
+   },
+   "lat": 53.56566,
+   "lon": 9.97126,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 21,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2345940",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Schanzenpark_im_Sommer_-_Hamburg.jpg/960px-Schanzenpark_im_Sommer_-_Hamburg.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "www.elbpresse.de",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Schanzenpark_im_Sommer_-_Hamburg.jpg"
+   }
+  },
+  {
+   "id": "r9426517",
+   "name": {
+    "de": "Altonaer Volkspark",
+    "tr": "Altonaer Volkspark",
+    "en": "Altona Volkspark"
+   },
+   "lat": 53.58031,
+   "lon": 9.89866,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 21,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q444045",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/HH-Altona_Volkspark_o.jpg",
+    "w": 800,
+    "h": 527,
+    "by": "Benjamin Rabe from Hamburg, Germany",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:HH-Altona_Volkspark_o.jpg"
+   }
+  },
+  {
+   "id": "r15312238",
+   "name": {
+    "de": "Platz der Republik",
+    "tr": "Platz der Republik",
+    "en": "Platz der Republik"
+   },
+   "lat": 53.54898,
+   "lon": 9.93544,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 21,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q19298641",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Sol_LeWitt_%22Black_Form%22_%28Front%2Crechts%2C_nah%29.JPG/960px-Sol_LeWitt_%22Black_Form%22_%28Front%2Crechts%2C_nah%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Tanja Nierhaus",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sol_LeWitt_%22Black_Form%22_(Front,rechts,_nah).JPG"
+   }
+  },
+  {
+   "id": "n282661908",
+   "name": {
+    "de": "Bunkermuseum",
+    "tr": "Bunkermuseum Hamburg",
+    "en": "Bunkermuseum"
+   },
+   "lat": 53.55302,
+   "lon": 10.06344,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Th 10:00-12:00,15:00-18:00; PH off",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      900,
+      1080
+     ]
+    ],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://hh-hamm.de/bunkermuseum/",
+   "wikidata": "Q76633436",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Bunkermuseum_Hamburg_01.jpg/960px-Bunkermuseum_Hamburg_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Uwe Rohwedder",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bunkermuseum_Hamburg_01.jpg"
+   }
+  },
+  {
+   "id": "n290366234",
+   "name": {
+    "de": "Altonaer Balkon",
+    "tr": "Altonaer Balkon",
+    "en": "Altonaer Balkon"
+   },
+   "lat": 53.54527,
+   "lon": 9.93583,
+   "cats": [
+    "view"
+   ],
+   "pop": 17,
+   "visit": 25,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q443975",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Altonaer_Balkon_%281%29.jpg/960px-Altonaer_Balkon_%281%29.jpg",
+    "w": 800,
+    "h": 424,
+    "by": "Swenrauh",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Altonaer_Balkon_(1).jpg"
+   }
+  },
+  {
+   "id": "n442010897",
+   "name": {
+    "de": "Park Fiction",
+    "tr": "Park Fiction",
+    "en": "Park Fiction"
+   },
+   "lat": 53.54619,
+   "lon": 9.95708,
+   "cats": [
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2052509",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Park_Fiction_%282%29.jpg/960px-Park_Fiction_%282%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Pauli-Pirat",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Park_Fiction_(2).jpg"
+   }
+  },
+  {
+   "id": "n1284582974",
+   "name": {
+    "de": "Geschichtswerkstatt Barmbek",
+    "tr": "Geschichtswerkstatt Barmbek",
+    "en": "Geschichtswerkstatt Barmbek"
+   },
+   "lat": 53.58682,
+   "lon": 10.04175,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu 14:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://geschichtswerkstatt-barmbek.de",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1429100736",
+   "name": {
+    "de": "Landhaus Scherrer",
+    "tr": "Landhaus Scherrer",
+    "en": "Landhaus Scherrer"
+   },
+   "lat": 53.54623,
+   "lon": 9.91662,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 17,
+   "visit": 75,
+   "hours": "Mo-Sa 12:00-15:00, 18:30+",
+   "week": [
+    [
+     [
+      720,
+      900
+     ]
+    ],
+    [
+     [
+      720,
+      900
+     ]
+    ],
+    [
+     [
+      720,
+      900
+     ]
+    ],
+    [
+     [
+      720,
+      900
+     ]
+    ],
+    [
+     [
+      720,
+      900
+     ]
+    ],
+    [
+     [
+      720,
+      900
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.landhausscherrer.de/",
+   "wikidata": "Q1797037",
+   "img": null
+  },
+  {
+   "id": "n1561759355",
+   "name": {
+    "de": "Ernst-Thälmann-Gedenkstätte",
+    "tr": "Gedenkstätte Ernst Thälmann",
+    "en": "Ernst-Thälmann-Gedenkstätte"
+   },
+   "lat": 53.59514,
+   "lon": 9.98424,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "\"Komme hier oft vorbei, hat fast nie auf.\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://gedenkstaetten-in-hamburg.de/gedenkstaetten/zeige/gedenkstaette-ernst-thaelmann",
+   "wikidata": "Q76633449",
+   "img": null
+  },
+  {
+   "id": "n2478728455",
+   "name": {
+    "de": "Traditionsschiffhafen Sandtorkai",
+    "tr": "Traditionsschiffhafen Sandtorkai",
+    "en": "Traditionsschiffhafen Sandtorkai"
+   },
+   "lat": 53.54241,
+   "lon": 9.98933,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://stiftung-hamburg-maritim.de/sandtorhafen/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2714950847",
+   "name": {
+    "de": "Museum für Hamburgische Geschichte",
+    "tr": "Museum für Hamburgische Geschichte",
+    "en": "Museum für Hamburgische Geschichte"
+   },
+   "lat": 53.55043,
+   "lon": 9.97136,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "24/7 \"Nur von außen zu besichtigen\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.millerntorwache.org",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2790798388",
+   "name": {
+    "de": "Cuneo",
+    "tr": "Cuneo",
+    "en": "Cuneo"
+   },
+   "lat": 53.54792,
+   "lon": 9.96254,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 17,
+   "visit": 75,
+   "hours": "Mo-Tu 17:00-24:00; Th-Sa 17:00-24:00",
+   "week": [
+    [
+     [
+      1020,
+      1440
+     ]
+    ],
+    [
+     [
+      1020,
+      1440
+     ]
+    ],
+    [],
+    [
+     [
+      1020,
+      1440
+     ]
+    ],
+    [
+     [
+      1020,
+      1440
+     ]
+    ],
+    [
+     [
+      1020,
+      1440
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://cuneo1905.de/",
+   "wikidata": "Q1143940",
+   "img": null
+  },
+  {
+   "id": "n3445660920",
+   "name": {
+    "de": "Mindways 3D Trickart",
+    "tr": "Mindways 3D Trickart",
+    "en": "Mindways 3D Trickart"
+   },
+   "lat": 53.54848,
+   "lon": 9.98916,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-18:00; Sa 10:00-20:00; Su 10:00-18:30",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://3dtrickart.de/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3550810789",
+   "name": {
+    "de": "Greenpeace Ausstellung",
+    "tr": "Greenpeace Ausstellung",
+    "en": "Greenpeace Exhibition"
+   },
+   "lat": 53.54179,
+   "lon": 10.00121,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu-Fr 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.greenpeace.de/ausstellung-veranstaltungen",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4210636662",
+   "name": {
+    "de": "Karolinenviertel",
+    "tr": "Karolinenviertel",
+    "en": "Karolinenviertel"
+   },
+   "lat": 53.55845,
+   "lon": 9.97267,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 17,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1734263",
+   "img": null
+  },
+  {
+   "id": "n5592174589",
+   "name": {
+    "de": "Geschichtsort Stadthaus",
+    "tr": "Geschichtsort Stadthaus",
+    "en": "Geschichtsort Stadthaus"
+   },
+   "lat": 53.55082,
+   "lon": 9.98665,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Sa 10:00-17:00; PH off",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6016244389",
+   "name": {
+    "de": "Museum der Illusionen",
+    "tr": "Museum der Illusionen",
+    "en": "Museum der Illusionen"
+   },
+   "lat": 53.55301,
+   "lon": 10.00211,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://hamburg.museumderillusionen.de/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6271709994",
+   "name": {
+    "de": "Dieter Roth Museum",
+    "tr": "Dieter Roth Museum",
+    "en": "Dieter Roth Museum"
+   },
+   "lat": 53.57937,
+   "lon": 9.98943,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.dieter-roth-Museum.de",
+   "wikidata": "Q76633442",
+   "img": null
+  },
+  {
+   "id": "n9448464552",
+   "name": {
+    "de": "Heine Haus, Gartenhaus",
+    "tr": "Heine Haus, Gartenhaus",
+    "en": "Heine Haus, Gartenhaus"
+   },
+   "lat": 53.54625,
+   "lon": 9.92853,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "\"Zu den Veranstaltungen und nach Vereinbarung\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.heine-haus-hamburg.de/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n11742284297",
+   "name": {
+    "de": "Ausstellung am Turmbunker",
+    "tr": "Ausstellung am Turmbunker",
+    "en": "Ausstellung am Turmbunker"
+   },
+   "lat": 53.5866,
+   "lon": 10.04483,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://geschichtswerkstatt-barmbek.de/ausstellungen-am-bunker/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n11828710029",
+   "name": {
+    "de": "Gipsabguss-Sammlung der Universität Hamburg",
+    "tr": "Gipsabguss-Sammlung der Universität Hamburg",
+    "en": "Gipsabguss-Sammlung der Universität Hamburg"
+   },
+   "lat": 53.56569,
+   "lon": 9.98331,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.kulturwissenschaften.uni-hamburg.de/ka/ueber-uns/gipsabgusssammlung.html",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12165859968",
+   "name": {
+    "de": "Historische Hafenbahn",
+    "tr": "Historische Hafenbahn",
+    "en": "Historische Hafenbahn"
+   },
+   "lat": 53.52725,
+   "lon": 9.99985,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://historische-hafenbahn.de/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12179084415",
+   "name": {
+    "de": "Botschaft der Wildtiere",
+    "tr": "Botschaft der Wildtiere",
+    "en": "Botschaft der Wildtiere"
+   },
+   "lat": 53.5382,
+   "lon": 10.0181,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.botschaftderwildtiere.de",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12208723498",
+   "name": {
+    "de": "Portugiesenviertel",
+    "tr": "Portugiesenviertel",
+    "en": "Portugiesenviertel"
+   },
+   "lat": 53.54562,
+   "lon": 9.97561,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 17,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.portugiesenviertel-hamburg.de/",
+   "wikidata": "Q2105354",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Portugiesenviertel.JPG/960px-Portugiesenviertel.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Northside at de.wikipedia",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Portugiesenviertel.JPG"
+   }
+  },
+  {
+   "id": "n12212213719",
+   "name": {
+    "de": "Port des Lumières",
+    "tr": "Port des Lumières",
+    "en": "Port des Lumières"
+   },
+   "lat": 53.54101,
+   "lon": 9.9993,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Su-Th 10:00-18:00; Fr,Sa 10:00-21:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.port-lumieres.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12422518179",
+   "name": {
+    "de": "Paradox",
+    "tr": "Paradox",
+    "en": "Paradox"
+   },
+   "lat": 53.55046,
+   "lon": 9.99045,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-We, Su 10:00-18:00; Th-Sa 10:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.paradoxmuseumhamburg.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13072721213",
+   "name": {
+    "de": "Lenzsiedlung",
+    "tr": "Lenzsiedlung",
+    "en": "Lenzsiedlung"
+   },
+   "lat": 53.58447,
+   "lon": 9.94927,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 17,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1574383",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/LuftLenzsiedlung.jpg/960px-LuftLenzsiedlung.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Stadtteil",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:LuftLenzsiedlung.jpg"
+   }
+  },
+  {
+   "id": "n13929436758",
+   "name": {
+    "de": "Kultur Kontor",
+    "tr": "Kultur Kontor",
+    "en": "Kultur Kontor"
+   },
+   "lat": 53.54938,
+   "lon": 10.00562,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo 10:00-17:00; We-Fr 10:00-17:00; Sa-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.shmh.de/kultur-kontor-hamburg/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n14006497758",
+   "name": {
+    "de": "Film- und Fernsehmuseum Hamburg",
+    "tr": "Film- und Fernsehmuseum Hamburg",
+    "en": "Film- und Fernsehmuseum Hamburg"
+   },
+   "lat": 53.56945,
+   "lon": 10.03399,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://filmmuseum-hamburg.de",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n14070690068",
+   "name": {
+    "de": "NaturRaum HafenCity",
+    "tr": "NaturRaum HafenCity",
+    "en": "NaturRaum HafenCity"
+   },
+   "lat": 53.5388,
+   "lon": 10.01624,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "We-Fr, Su 11:00-17:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://loki-schmidt-stiftung.de/hafencity",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n14324119027",
+   "name": {
+    "de": "ICAT – Institute for Contemporary Art & Transfer",
+    "tr": "ICAT – Institute for Contemporary Art & Transfer",
+    "en": "ICAT – Institute for Contemporary Art & Transfer"
+   },
+   "lat": 53.56789,
+   "lon": 10.03056,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu-Su,PH 14:00-18:00 \"Open during exhibition periods\"; Mo off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://hfbk-hamburg.de/de/informationen/einrichtungen/icat",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w4279326",
+   "name": {
+    "de": "Friedrichsberger Park",
+    "tr": "Friedrichsberger Park",
+    "en": "Friedrichsberger Park"
+   },
+   "lat": 53.57478,
+   "lon": 10.05317,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q51772336",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Friedrichsberger_Park_02.jpg/960px-Friedrichsberger_Park_02.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Uwe Rohwedder",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Friedrichsberger_Park_02.jpg"
+   }
+  },
+  {
+   "id": "w16538116",
+   "name": {
+    "de": "Schleidenpark",
+    "tr": "Schleidenpark",
+    "en": "Schleidenpark"
+   },
+   "lat": 53.58123,
+   "lon": 10.03317,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15606208",
+   "img": null
+  },
+  {
+   "id": "w19729777",
+   "name": {
+    "de": "Moorweide",
+    "tr": "Große Moorweide",
+    "en": "Moorweide"
+   },
+   "lat": 53.5627,
+   "lon": 9.99208,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1728944",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Hh-moorweide.jpg/960px-Hh-moorweide.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Benutzer:Staro1",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hh-moorweide.jpg"
+   }
+  },
+  {
+   "id": "w20362343",
+   "name": {
+    "de": "Innocentiapark",
+    "tr": "Innocentiapark",
+    "en": "Innocentia park"
+   },
+   "lat": 53.57818,
+   "lon": 9.9829,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1418566",
+   "img": null
+  },
+  {
+   "id": "w20413268",
+   "name": {
+    "de": "Alsterpark",
+    "tr": "Alstervorland",
+    "en": "Alsterpark"
+   },
+   "lat": 53.57371,
+   "lon": 10.00052,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q110071974",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/AussenalsterLuft1.jpg/960px-AussenalsterLuft1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Merlin Senger",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:AussenalsterLuft1.jpg"
+   }
+  },
+  {
+   "id": "w21808488",
+   "name": {
+    "de": "Hammer Park",
+    "tr": "Hammer Park",
+    "en": "Hammer Park"
+   },
+   "lat": 53.5588,
+   "lon": 10.05806,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1573708",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Hammer_Park_Magnolien_2020-1.jpg/960px-Hammer_Park_Magnolien_2020-1.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Uwe Rohwedder",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hammer_Park_Magnolien_2020-1.jpg"
+   }
+  },
+  {
+   "id": "w22750902",
+   "name": {
+    "de": "Stintfang",
+    "tr": "Stintfang",
+    "en": "Stintfang"
+   },
+   "lat": 53.54667,
+   "lon": 9.97199,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2350257",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Hamburg_Stintfang.JPG/960px-Hamburg_Stintfang.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Daniel Glage",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hamburg_Stintfang.JPG"
+   }
+  },
+  {
+   "id": "w23390466",
+   "name": {
+    "de": "Jacobipark",
+    "tr": "Jacobipark",
+    "en": "Jacobipark"
+   },
+   "lat": 53.56674,
+   "lon": 10.05402,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15820609",
+   "img": null
+  },
+  {
+   "id": "w23863135",
+   "name": {
+    "de": "Amsinckpark",
+    "tr": "Amsinckpark",
+    "en": "Amsinckpark"
+   },
+   "lat": 53.60123,
+   "lon": 9.94305,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q14552203",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Amsinck_Villa.JPG/960px-Amsinck_Villa.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Cb22hh",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Amsinck_Villa.JPG"
+   }
+  },
+  {
+   "id": "w24875290",
+   "name": {
+    "de": "Wasserkunst",
+    "tr": "Wasserkunst",
+    "en": "Wasserkunst"
+   },
+   "lat": 53.52432,
+   "lon": 10.05249,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Jun-Oct PH,Tu-Su 10:00-18:00; Nov-Dec PH,Sa,Su 10:00-17:00; Dec 24,Dec 25,Dec 31 off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://wasserkunst-hamburg.de/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w26790994",
+   "name": {
+    "de": "Johannes-Prassek-Park",
+    "tr": "Johannes-Prassek-Park",
+    "en": "Johannes-Prassek-Park"
+   },
+   "lat": 53.58211,
+   "lon": 10.02542,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q21037005",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Johannes-Prassek-Park_05.jpg/960px-Johannes-Prassek-Park_05.jpg",
+    "w": 800,
+    "h": 444,
+    "by": "SKopp",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Johannes-Prassek-Park_05.jpg"
+   }
+  },
+  {
+   "id": "w27471068",
+   "name": {
+    "de": "Hammaburg-Platz",
+    "tr": "Hammaburg-Platz",
+    "en": "Domplatz"
+   },
+   "lat": 53.54929,
+   "lon": 9.99743,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q105337998",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Domplatz_Hamburg_3.jpg/960px-Domplatz_Hamburg_3.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Uwe Rohwedder",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Domplatz_Hamburg_3.jpg"
+   }
+  },
+  {
+   "id": "w32202932",
+   "name": {
+    "de": "Henry-Vahl-Park",
+    "tr": "Henry-Vahl-Park",
+    "en": "Henry Vahl Park"
+   },
+   "lat": 53.57637,
+   "lon": 9.95426,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q98668699",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Henry-Vahl-Park_in_Hamburg-Eimsb%C3%BCttel_%281%29.jpg/960px-Henry-Vahl-Park_in_Hamburg-Eimsb%C3%BCttel_%281%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Pauli-Pirat",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Henry-Vahl-Park_in_Hamburg-Eimsb%C3%BCttel_(1).jpg"
+   }
+  },
+  {
+   "id": "w32613956",
+   "name": {
+    "de": "St. Bonifatius",
+    "tr": "Sankt Bonifatius",
+    "en": "St. Bonifatius, Hamburg-Wilhelmsburg"
+   },
+   "lat": 53.50437,
+   "lon": 9.98604,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2801514",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/St._Bonifatius_Hamburg-Wilhelmsburg_006_2.jpg/960px-St._Bonifatius_Hamburg-Wilhelmsburg_006_2.jpg",
+    "w": 800,
+    "h": 674,
+    "by": "St._Bonifatius_Hamburg-Wilhelmsburg_006.jpg: GeorgHH derivative work: Rabanus Fl",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Bonifatius_Hamburg-Wilhelmsburg_006_2.jpg"
+   }
+  },
+  {
+   "id": "w32889604",
+   "name": {
+    "de": "Christianskirche",
+    "tr": "Christianskirche",
+    "en": "Christianskirche"
+   },
+   "lat": 53.54698,
+   "lon": 9.93287,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.kirche-ottensen.de/dasein/#christianskirche",
+   "wikidata": "Q1082972",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Christianskirche_Hamburg-Ottensen_2006.JPG/960px-Christianskirche_Hamburg-Ottensen_2006.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "PodracerHH at German Wikipedia",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Christianskirche_Hamburg-Ottensen_2006.JPG"
+   }
+  },
+  {
+   "id": "w33845624",
+   "name": {
+    "de": "Altonaer Fischmarkt",
+    "tr": "Fischmarkt",
+    "en": "Altonaer Fischmarkt"
+   },
+   "lat": 53.54585,
+   "lon": 9.95205,
+   "cats": [
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q175551",
+   "img": null
+  },
+  {
+   "id": "w33913382",
+   "name": {
+    "de": "St. Petri",
+    "tr": "St. Petri-Kirche",
+    "en": "St. Petri"
+   },
+   "lat": 53.54921,
+   "lon": 9.93849,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1531643",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/St._Petri_Altona.JPG/960px-St._Petri_Altona.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "PodracerHH at German Wikipedia",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Petri_Altona.JPG"
+   }
+  },
+  {
+   "id": "w34322445",
+   "name": {
+    "de": "St. Sophien (Hamburg-Barmbek)",
+    "tr": "Sankt Sophien",
+    "en": "St. Sophienkirche (Hamburg-Barmbek-Süd)"
+   },
+   "lat": 53.57967,
+   "lon": 10.03475,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.sanktsophien.de/",
+   "wikidata": "Q1679407",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/St._Sophien_Hamburg%2C_Weidestra%C3%9Fe_53_%281%29.jpg/960px-St._Sophien_Hamburg%2C_Weidestra%C3%9Fe_53_%281%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Pauli-Pirat",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Sophien_Hamburg,_Weidestra%C3%9Fe_53_(1).jpg"
+   }
+  },
+  {
+   "id": "w37800418",
+   "name": {
+    "de": "Apostelkirche",
+    "tr": "Apostelkirche",
+    "en": "Apostelkirche"
+   },
+   "lat": 53.57592,
+   "lon": 9.945,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.ev-ke.de/",
+   "wikidata": "Q619888",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Apostelkirche.jpg/960px-Apostelkirche.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Robiglio",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Apostelkirche.jpg"
+   }
+  },
+  {
+   "id": "w38109120",
+   "name": {
+    "de": "Heine-Park",
+    "tr": "Heine-Park",
+    "en": "Heine-Park"
+   },
+   "lat": 53.54563,
+   "lon": 9.92771,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1595968",
+   "img": null
+  },
+  {
+   "id": "w58502860",
+   "name": {
+    "de": "Gröningers Braukeller",
+    "tr": "Gröninger Braukeller",
+    "en": "Gröninger Braukeller"
+   },
+   "lat": 53.54715,
+   "lon": 9.99623,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 17,
+   "visit": 75,
+   "hours": "Mo-Sa 16:00+",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.groeninger-hamburg.de",
+   "wikidata": "Q1551656",
+   "img": null
+  },
+  {
+   "id": "w59420130",
+   "name": {
+    "de": "Oberhafenkantine",
+    "tr": "Oberhafen-Kantine",
+    "en": "Oberhafenkantine"
+   },
+   "lat": 53.54463,
+   "lon": 10.0069,
+   "cats": [
+    "history",
+    "restaurant",
+    "food"
+   ],
+   "pop": 17,
+   "visit": 75,
+   "hours": "We-Sa 12:00-22:00; Su 12:00-17:30",
+   "week": [
+    [],
+    [],
+    [
+     [
+      720,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2009752",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Oberhafenkantine_2012_Frontansicht.jpg/960px-Oberhafenkantine_2012_Frontansicht.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "© 1971markus (☠): ⇒ Laberkasten ...",
+    "lic": "CC BY-SA 3.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Oberhafenkantine_2012_Frontansicht.jpg"
+   }
+  },
+  {
+   "id": "w60844677",
+   "name": {
+    "de": "Garten de l’Aigle",
+    "tr": "Garten Alma de l'Aigle",
+    "en": "Garten de l’Aigle"
+   },
+   "lat": 53.59938,
+   "lon": 9.97983,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20170875",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Nd_hh_garten_de_l_aigle_wiese_5.jpg/960px-Nd_hh_garten_de_l_aigle_wiese_5.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Dirtsc",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nd_hh_garten_de_l_aigle_wiese_5.jpg"
+   }
+  },
+  {
+   "id": "w132957556",
+   "name": {
+    "de": "Galerie Vera Munro",
+    "tr": "Galerie Vera Munro",
+    "en": "Gallery Vera Munro"
+   },
+   "lat": 53.58578,
+   "lon": 9.9951,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://veramunro.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w136926129",
+   "name": {
+    "de": "Friedhof Norderreihe",
+    "tr": "Wohlers Park",
+    "en": "Friedhof Norderreihe Altona"
+   },
+   "lat": 53.55822,
+   "lon": 9.95276,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1457375",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Hh-norderr5.jpg/960px-Hh-norderr5.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Staro1",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hh-norderr5.jpg"
+   }
+  },
+  {
+   "id": "w142944327",
+   "name": {
+    "de": "Galerie der Gegenwart",
+    "tr": "Galerie der Gegenwart",
+    "en": "Galerie der Gegenwart"
+   },
+   "lat": 53.55587,
+   "lon": 10.00192,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00, Th 10:00-21:00; Mo off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w148318483",
+   "name": {
+    "de": "Sanitaspark",
+    "tr": "Sanitaspark",
+    "en": "Sanitaspark"
+   },
+   "lat": 53.51573,
+   "lon": 9.9841,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q62269147",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Sanitaspark_in_Wilhelmsburg_%287%29.jpg/960px-Sanitaspark_in_Wilhelmsburg_%287%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Pauli-Pirat",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sanitaspark_in_Wilhelmsburg_(7).jpg"
+   }
+  },
+  {
+   "id": "w160459210",
+   "name": {
+    "de": "Gut vernetzt",
+    "tr": "Gut vernetzt",
+    "en": "Gut vernetzt"
+   },
+   "lat": 53.5409,
+   "lon": 9.99642,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo closed; Tu-Th 10:00-15:00; Fr-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      900
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w1110282508",
+   "name": {
+    "de": "Mindways 3D Trick Art",
+    "tr": "Mindways 3D Trick Art",
+    "en": "Mindways 3D Trick Art"
+   },
+   "lat": 53.57503,
+   "lon": 10.03375,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Sa 10:00-18:00, Su 10:30-17:00, 1Std vor Ende letzter Einlass",
+   "week": null,
+   "desc": null,
+   "web": "https://www.3dtrickart.de/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "r8758364",
+   "name": {
+    "de": "WasserForum",
+    "tr": "WasserForum",
+    "en": "WasserForum"
+   },
+   "lat": 53.53316,
+   "lon": 10.04249,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q76633490",
+   "img": null
+  },
+  {
+   "id": "n255580524",
+   "name": {
+    "de": "Bohrkopf T.R.U.D.E.",
+    "tr": "Bohrkopf T.R.U.D.E.",
+    "en": "Bohrkopf T.R.U.D.E."
+   },
+   "lat": 53.58485,
+   "lon": 10.04434,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 14,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1524874",
+   "img": null
+  },
+  {
+   "id": "n301993961",
+   "name": {
+    "de": "Feuerschiff LV 13",
+    "tr": "Das Feuerschiff",
+    "en": "Feuerschiff"
+   },
+   "lat": 53.54352,
+   "lon": 9.97893,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 11,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.das-feuerschiff.de/",
+   "wikidata": "Q33189243",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Feuerschiff_LV_13.jpg",
+    "w": 800,
+    "h": 777,
+    "by": "KMJ at German Wikipedia",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Feuerschiff_LV_13.jpg"
+   }
+  },
+  {
+   "id": "n332547238",
+   "name": {
+    "de": "Reiherstiegviertel",
+    "tr": "Reiherstiegviertel",
+    "en": "Reiherstiegviertel"
+   },
+   "lat": 53.51215,
+   "lon": 9.9901,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 11,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q86914173",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Blick_vom_Energiebunker_Wilhelmsburg_%2817%29.jpg/960px-Blick_vom_Energiebunker_Wilhelmsburg_%2817%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Pauli-Pirat",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Blick_vom_Energiebunker_Wilhelmsburg_(17).jpg"
+   }
+  },
+  {
+   "id": "n500618033",
+   "name": {
+    "de": "Café Gnosa",
+    "tr": "Cafe Gnosa",
+    "en": "Cafe Gnosa"
+   },
+   "lat": 53.55878,
+   "lon": 10.01279,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 11,
+   "visit": 40,
+   "hours": "10:00-23:00",
+   "week": [
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q28791184",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Cafe_und_Konditorei_Gnosa%2C_Lange_Reihe.jpg/960px-Cafe_und_Konditorei_Gnosa%2C_Lange_Reihe.jpg",
+    "w": 800,
+    "h": 960,
+    "by": "Oxfordian Kissuth",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cafe_und_Konditorei_Gnosa,_Lange_Reihe.jpg"
+   }
+  },
+  {
+   "id": "n1524336596",
+   "name": {
+    "de": "Bullerei",
+    "tr": "Bullerei",
+    "en": "Bullerei"
+   },
+   "lat": 53.56313,
+   "lon": 9.96615,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 11,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.bullerei.com/",
+   "wikidata": "Q25388618",
+   "img": null
+  },
+  {
+   "id": "n7385185146",
+   "name": {
+    "de": "Elbbrückenquartier",
+    "tr": "Quartier Elbbrücken",
+    "en": "Elbbrückenquartier"
+   },
+   "lat": 53.53635,
+   "lon": 10.02235,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 11,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1325071",
+   "img": null
+  },
+  {
+   "id": "w45981676",
+   "name": {
+    "de": "Landhaus Walter",
+    "tr": "Landhaus Walter",
+    "en": "Landhaus Walter"
+   },
+   "lat": 53.594,
+   "lon": 10.01516,
+   "cats": [
+    "history",
+    "restaurant",
+    "food"
+   ],
+   "pop": 11,
+   "visit": 75,
+   "hours": "Tu-Sa 12:00-19:00; Su 12:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      720,
+      1140
+     ]
+    ],
+    [
+     [
+      720,
+      1140
+     ]
+    ],
+    [
+     [
+      720,
+      1140
+     ]
+    ],
+    [
+     [
+      720,
+      1140
+     ]
+    ],
+    [
+     [
+      720,
+      1140
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://landhaus-walter.de/",
+   "wikidata": "Q19288791",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Hamburg.Stadtpark.Landhaus_walter.wmt.jpg/960px-Hamburg.Stadtpark.Landhaus_walter.wmt.jpg",
+    "w": 800,
+    "h": 493,
+    "by": "User:Wmeinhart - Wolfgang Meinhart, Hamburg",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hamburg.Stadtpark.Landhaus_walter.wmt.jpg"
+   }
+  },
+  {
+   "id": "w60264117",
+   "name": {
+    "de": "Fleetschlösschen",
+    "tr": "Fleetschlösschen",
+    "en": "Fleetschlösschen"
+   },
+   "lat": 53.54449,
+   "lon": 9.99793,
+   "cats": [
+    "history",
+    "restaurant",
+    "food"
+   ],
+   "pop": 11,
+   "visit": 75,
+   "hours": "Mo-Sa 11:30-22:00",
+   "week": [
+    [
+     [
+      690,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      1320
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://fleetschloesschen.de/",
+   "wikidata": "Q26219754",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Hamburg-090613-0254-DSC_8351-Speicherstadt-Fleetschl%C3%B6sschen.jpg/960px-Hamburg-090613-0254-DSC_8351-Speicherstadt-Fleetschl%C3%B6sschen.jpg",
+    "w": 800,
+    "h": 1195,
+    "by": "Mbdortmund",
+    "lic": "GFDL 1.2",
+    "page": "https://commons.wikimedia.org/wiki/File:Hamburg-090613-0254-DSC_8351-Speicherstadt-Fleetschl%C3%B6sschen.jpg"
+   }
+  },
+  {
+   "id": "w79294144",
+   "name": {
+    "de": "Trinkhalle (Hamburg)",
+    "tr": "Trinkhalle",
+    "en": "Trinkhalle im Hamburger Stadtpark"
+   },
+   "lat": 53.59273,
+   "lon": 10.01412,
+   "cats": [
+    "history",
+    "cafe"
+   ],
+   "pop": 11,
+   "visit": 40,
+   "hours": "Sa, Su 12:00-18:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.trinkhalle-im-stadtpark.de/",
+   "wikidata": "Q18681278",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Hamburg.Stadtpark.Trinkhalle.wmt.jpg/960px-Hamburg.Stadtpark.Trinkhalle.wmt.jpg",
+    "w": 800,
+    "h": 580,
+    "by": "User:Wmeinhart",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hamburg.Stadtpark.Trinkhalle.wmt.jpg"
+   }
+  },
+  {
+   "id": "w733736697",
+   "name": {
+    "de": "DB Lounge",
+    "tr": "DB Lounge",
+    "en": "DB Lounge"
+   },
+   "lat": 53.55341,
+   "lon": 10.00744,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 11,
+   "visit": 40,
+   "hours": "Mo-Fr 06:00-22:00; Sa,Su,PH 07:30-20:30",
+   "week": [
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      450,
+      1230
+     ]
+    ],
+    [
+     [
+      450,
+      1230
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.bahn.de/service/zug/db-lounge#hamburg",
+   "wikidata": "Q1152059",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Frankfurt-Flughafen_2011-08-by-RaBoe-04.jpg/960px-Frankfurt-Flughafen_2011-08-by-RaBoe-04.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "© Ra Boe / Wikipedia - Create the proper attribution for your usage by clicking ",
+    "lic": "CC BY-SA 3.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt-Flughafen_2011-08-by-RaBoe-04.jpg"
+   }
+  },
+  {
+   "id": "n345307047",
+   "name": {
+    "de": "Buchenbaum",
+    "tr": "Buchenbaum",
+    "en": "Buchenbaum"
+   },
+   "lat": 53.54574,
+   "lon": 9.93225,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n681318675",
+   "name": {
+    "de": "Dockland",
+    "tr": "Dockland",
+    "en": "Dockland"
+   },
+   "lat": 53.54334,
+   "lon": 9.93409,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n884889608",
+   "name": {
+    "de": "Parkhaus",
+    "tr": "Parkhaus",
+    "en": "Parkhaus"
+   },
+   "lat": 53.55291,
+   "lon": 9.93424,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  }
+ ],
+ "fingerprint": "1207c2919cd8",
+ "updated": "2026-11-28"
+}

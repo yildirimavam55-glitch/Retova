@@ -1,0 +1,6346 @@
+{
+ "slug": "mailand",
+ "country": "IT",
+ "tz": "Europe/Rome",
+ "demo": false,
+ "name": {
+  "de": "Mailand",
+  "tr": "Milano",
+  "en": "Milan"
+ },
+ "center": [
+  45.4653,
+  9.1925
+ ],
+ "pois": [
+  {
+   "id": "w218520505",
+   "name": {
+    "de": "Giuseppe Meazza Stadion",
+    "tr": "San Siro",
+    "en": "Giuseppe Meazza Stadium"
+   },
+   "lat": 45.47803,
+   "lon": 9.12397,
+   "cats": [
+    "monument"
+   ],
+   "pop": 100,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://sansirostadium.com/?lang=en",
+   "wikidata": "Q133566",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Stadio_Meazza_2021_3.jpg/960px-Stadio_Meazza_2021_3.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Prelvini",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stadio_Meazza_2021_3.jpg"
+   }
+  },
+  {
+   "id": "r18017026",
+   "name": {
+    "de": "Mailänder Dom",
+    "tr": "Duomo di Milano",
+    "en": "Milan Cathedral"
+   },
+   "lat": 45.46418,
+   "lon": 9.19161,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 98,
+   "visit": 40,
+   "hours": "Mo-Su 08:00-19:00",
+   "week": [
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.duomomilano.it/",
+   "wikidata": "Q18068",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/20110724_Milan_Cathedral_5260.jpg/960px-20110724_Milan_Cathedral_5260.jpg",
+    "w": 800,
+    "h": 695,
+    "by": "Jakub Hałun",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20110724_Milan_Cathedral_5260.jpg"
+   }
+  },
+  {
+   "id": "r6552704",
+   "name": {
+    "de": "Teatro alla Scala",
+    "tr": "La Scala",
+    "en": "La Scala"
+   },
+   "lat": 45.46759,
+   "lon": 9.18913,
+   "cats": [
+    "monument"
+   ],
+   "pop": 93,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.teatroallascala.org",
+   "wikidata": "Q5471",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/20110725_Milano_La_Scala_5507.jpg/960px-20110725_Milano_La_Scala_5507.jpg",
+    "w": 800,
+    "h": 416,
+    "by": "Jakub Hałun",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20110725_Milano_La_Scala_5507.jpg"
+   }
+  },
+  {
+   "id": "r19382652",
+   "name": {
+    "de": "Santa Maria delle Grazie",
+    "tr": "Santa Maria delle Grazie",
+    "en": "Santa Maria delle Grazie"
+   },
+   "lat": 45.46597,
+   "lon": 9.17118,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 88,
+   "visit": 40,
+   "hours": "Mo-Sa 09:00-12:20, 15:00-17:50; Su,PH 15:00-17:50",
+   "week": [
+    [
+     [
+      540,
+      740
+     ],
+     [
+      900,
+      1070
+     ]
+    ],
+    [
+     [
+      540,
+      740
+     ],
+     [
+      900,
+      1070
+     ]
+    ],
+    [
+     [
+      540,
+      740
+     ],
+     [
+      900,
+      1070
+     ]
+    ],
+    [
+     [
+      540,
+      740
+     ],
+     [
+      900,
+      1070
+     ]
+    ],
+    [
+     [
+      540,
+      740
+     ],
+     [
+      900,
+      1070
+     ]
+    ],
+    [
+     [
+      540,
+      740
+     ],
+     [
+      900,
+      1070
+     ]
+    ],
+    [
+     [
+      900,
+      1070
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://legraziemilano.it/",
+   "wikidata": "Q244952",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/3048_-_Milano_-_S._Maria_delle_Grazie_-_Facciata_-_Foto_Giovanni_Dall%27Orto_-_6-Mar-2008.jpg/960px-3048_-_Milano_-_S._Maria_delle_Grazie_-_Facciata_-_Foto_Giovanni_Dall%27Orto_-_6-Mar-2008.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Giovanni Dall'Orto",
+    "lic": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:3048_-_Milano_-_S._Maria_delle_Grazie_-_Facciata_-_Foto_Giovanni_Dall%27Orto_-_6-Mar-2008.jpg"
+   }
+  },
+  {
+   "id": "r1918",
+   "name": {
+    "de": "Castello Sforzesco",
+    "tr": "Sforzesco Şatosu",
+    "en": "Sforza Castle"
+   },
+   "lat": 45.47029,
+   "lon": 9.17956,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 86,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.milanocastello.it/",
+   "wikidata": "Q23354",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/20110725_Castello_Sforzesco_Milan_5557.jpg/960px-20110725_Castello_Sforzesco_Milan_5557.jpg",
+    "w": 800,
+    "h": 1204,
+    "by": "Jakub Hałun",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20110725_Castello_Sforzesco_Milan_5557.jpg"
+   }
+  },
+  {
+   "id": "w163757278",
+   "name": {
+    "de": "Galleria Vittorio Emanuele II",
+    "tr": "II. Vittorio Emanuele Galerisi",
+    "en": "Galleria Vittorio Emanuele II"
+   },
+   "lat": 45.46472,
+   "lon": 9.19003,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 86,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q51112",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Veduta_della_Galleria_Vittorio_Emanuele_II_da_piazza_del_Duomo%2C_Milano.jpg/960px-Veduta_della_Galleria_Vittorio_Emanuele_II_da_piazza_del_Duomo%2C_Milano.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Paolobon140",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Veduta_della_Galleria_Vittorio_Emanuele_II_da_piazza_del_Duomo,_Milano.jpg"
+   }
+  },
+  {
+   "id": "n1029667846",
+   "name": {
+    "de": "Pinakothek von Brera",
+    "tr": "Pinacoteca di Brera (Milano)",
+    "en": "Pinacoteca di Brera"
+   },
+   "lat": 45.47224,
+   "lon": 9.18841,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 80,
+   "visit": 90,
+   "hours": "Tu-Su 09:30-18:30; Mo, Jan 1, May 1, Dec 25 off",
+   "week": null,
+   "desc": null,
+   "web": "https://pinacotecabrera.org/",
+   "wikidata": "Q150066",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Milan_-_Pinacoth%C3%A8que_de_Brera_-_Cour_int%C3%A9rieure.jpg/960px-Milan_-_Pinacoth%C3%A8que_de_Brera_-_Cour_int%C3%A9rieure.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Jean-Christophe BENOIST",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milan_-_Pinacoth%C3%A8que_de_Brera_-_Cour_int%C3%A9rieure.jpg"
+   }
+  },
+  {
+   "id": "n13185691618",
+   "name": {
+    "de": "Vega",
+    "tr": "Vega",
+    "en": "Vega"
+   },
+   "lat": 45.46153,
+   "lon": 9.17174,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 80,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q262629",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/25/Vega_and_Sentinel-2_ready_and_waiting_on_the_launch_pad_%28cropped%29.jpg",
+    "w": 800,
+    "h": 797,
+    "by": "ESA_events",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vega_and_Sentinel-2_ready_and_waiting_on_the_launch_pad_(cropped).jpg"
+   }
+  },
+  {
+   "id": "n2400614071",
+   "name": {
+    "de": "Museo Poldi Pezzoli",
+    "tr": "Museo Poldi Pezzoli",
+    "en": "Museo Poldi Pezzoli"
+   },
+   "lat": 45.46847,
+   "lon": 9.19178,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 69,
+   "visit": 90,
+   "hours": "We-Mo 10:00-18:00; Tu, easter, Jan 01, Apr 25, May 01, Aug 15, Nov 01, Dec 25 off",
+   "week": null,
+   "desc": null,
+   "web": "https://www.museopoldipezzoli.it/",
+   "wikidata": "Q1190657",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Il_palazzo_che_ospita_il_Museo_Poldi-Pezzoli_in_via_Manzoni%2C_Milano.jpg/960px-Il_palazzo_che_ospita_il_Museo_Poldi-Pezzoli_in_via_Manzoni%2C_Milano.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Paolobon140",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Il_palazzo_che_ospita_il_Museo_Poldi-Pezzoli_in_via_Manzoni,_Milano.jpg"
+   }
+  },
+  {
+   "id": "r37717",
+   "name": {
+    "de": "Sant’Ambrogio",
+    "tr": "Basilica di Sant'Ambrogio",
+    "en": "Basilica of Sant'Ambrogio"
+   },
+   "lat": 45.46237,
+   "lon": 9.17568,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 76,
+   "visit": 30,
+   "hours": "Mo-Sa 10:00-12:00, 14:30-18:00; Su 15:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      720
+     ],
+     [
+      870,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      870,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      870,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      870,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      870,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      870,
+      1080
+     ]
+    ],
+    [
+     [
+      900,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.basilicasantambrogio.it",
+   "wikidata": "Q1071570",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Milan_Sant%27Ambrogio_016_4923.jpg/960px-Milan_Sant%27Ambrogio_016_4923.jpg",
+    "w": 800,
+    "h": 685,
+    "by": "Ludvig14",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milan_Sant%27Ambrogio_016_4923.jpg"
+   }
+  },
+  {
+   "id": "n11155707089",
+   "name": {
+    "de": "Bosco Verticale",
+    "tr": "Bosco Verticale",
+    "en": "Vertical Forest"
+   },
+   "lat": 45.48561,
+   "lon": 9.1904,
+   "cats": [
+    "monument"
+   ],
+   "pop": 78,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2501413",
+   "img": null
+  },
+  {
+   "id": "r36488",
+   "name": {
+    "de": "Königlicher Palast",
+    "tr": "Reale di Milano Sarayı",
+    "en": "Royal Palace"
+   },
+   "lat": 45.46291,
+   "lon": 9.19122,
+   "cats": [
+    "museum",
+    "art",
+    "history"
+   ],
+   "pop": 73,
+   "visit": 90,
+   "hours": "Tu-We, Fr-Su 10:00-19:30; Th 10:00-22:30; Mo off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1170
+     ]
+    ],
+    [
+     [
+      600,
+      1170
+     ]
+    ],
+    [
+     [
+      600,
+      1350
+     ]
+    ],
+    [
+     [
+      600,
+      1170
+     ]
+    ],
+    [
+     [
+      600,
+      1170
+     ]
+    ],
+    [
+     [
+      600,
+      1170
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.palazzorealemilano.it/",
+   "wikidata": "Q51105",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Veduta_di_tre_quarti_del_Palazzo_Reale_di_Milano.jpg/960px-Veduta_di_tre_quarti_del_Palazzo_Reale_di_Milano.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Paolobon140",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Veduta_di_tre_quarti_del_Palazzo_Reale_di_Milano.jpg"
+   }
+  },
+  {
+   "id": "n3910270284",
+   "name": {
+    "de": "Pietà Rondanini",
+    "tr": "Museo Pietà Rondanini",
+    "en": "Rondanini Pietà"
+   },
+   "lat": 45.4697,
+   "lon": 9.17885,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 75,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:30; Mo off, Jan 01 off , May 01 off , Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://rondanini.milanocastello.it/",
+   "wikidata": "Q1878666",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Michelangelo_piet%C3%A0_rondanini.jpg/960px-Michelangelo_piet%C3%A0_rondanini.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Paolo da Reggio",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Michelangelo_piet%C3%A0_rondanini.jpg"
+   }
+  },
+  {
+   "id": "n9551885699",
+   "name": {
+    "de": "Museo Civico di Storia Naturale di Milano",
+    "tr": "Milano Doğa Tarihi Müzesi",
+    "en": "Museo Civico di Storia Naturale di Milano"
+   },
+   "lat": 45.47273,
+   "lon": 9.20244,
+   "cats": [
+    "museum"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:30; Jan 01, Dec 25, May 01 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://museodistorianaturalemilano.it/",
+   "wikidata": "Q1533416",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Veduta_del_Museo_civico_di_storia_naturale_di_Milano.jpg/960px-Veduta_del_Museo_civico_di_storia_naturale_di_Milano.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Paolobon140",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Veduta_del_Museo_civico_di_storia_naturale_di_Milano.jpg"
+   }
+  },
+  {
+   "id": "r19371855",
+   "name": {
+    "de": "San Lorenzo Maggiore",
+    "tr": "San Lorenzo Bazilikası",
+    "en": "Basilica of San Lorenzo"
+   },
+   "lat": 45.45809,
+   "lon": 9.18209,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 69,
+   "visit": 40,
+   "hours": "Mo-Sa 08:00-18:30; Su 09:00-19:00",
+   "week": [
+    [
+     [
+      480,
+      1110
+     ]
+    ],
+    [
+     [
+      480,
+      1110
+     ]
+    ],
+    [
+     [
+      480,
+      1110
+     ]
+    ],
+    [
+     [
+      480,
+      1110
+     ]
+    ],
+    [
+     [
+      480,
+      1110
+     ]
+    ],
+    [
+     [
+      480,
+      1110
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.sanlorenzomaggiore.com",
+   "wikidata": "Q810080",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Milano_-_Basilica_san_Lorenzo_a_porta_Ticinese.jpg/960px-Milano_-_Basilica_san_Lorenzo_a_porta_Ticinese.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Blackcat",
+    "lic": "CC BY-SA 3.0 it",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_-_Basilica_san_Lorenzo_a_porta_Ticinese.jpg"
+   }
+  },
+  {
+   "id": "n1223091032",
+   "name": {
+    "de": "Museo del Novecento",
+    "tr": "Museo del Novecento",
+    "en": "Museo del Novecento"
+   },
+   "lat": 45.46339,
+   "lon": 9.19023,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 66,
+   "visit": 90,
+   "hours": "Tu-We,Fr-Su 09:30-19:30; Th 09:30-22:30; Mo off",
+   "week": [
+    [],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1350
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museodelnovecento.org/it/",
+   "wikidata": "Q261233",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Arengario_da_Piazzetta_Reale.jpg/960px-Arengario_da_Piazzetta_Reale.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "Emanuela Terzi",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arengario_da_Piazzetta_Reale.jpg"
+   }
+  },
+  {
+   "id": "n2153388340",
+   "name": {
+    "de": "Osservatorio Astronomico di Brera",
+    "tr": "Museo Astronomico di Brera",
+    "en": "Brera Astronomical Observatory"
+   },
+   "lat": 45.47171,
+   "lon": 9.18935,
+   "cats": [
+    "museum"
+   ],
+   "pop": 60,
+   "visit": 90,
+   "hours": "Tu, Th 10:00-15:00; Fr 14:00-18:00; Sa, Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      900
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      900
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://museoastronomico.brera.inaf.it/",
+   "wikidata": "Q1580885",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/L%27antico_osservatorio_astronomico_di_Brera_a_Milano.jpg/960px-L%27antico_osservatorio_astronomico_di_Brera_a_Milano.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Paolobon140",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:L%27antico_osservatorio_astronomico_di_Brera_a_Milano.jpg"
+   }
+  },
+  {
+   "id": "w45671470",
+   "name": {
+    "de": "Santa Maria presso San Satiro",
+    "tr": "Santa Maria presso San Satiro",
+    "en": "Santa Maria presso San Satiro"
+   },
+   "lat": 45.4627,
+   "lon": 9.18777,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 66,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q589462",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Milan_Santa_Maria_presso_San_Satiro_016_4771.jpg/960px-Milan_Santa_Maria_presso_San_Satiro_016_4771.jpg",
+    "w": 800,
+    "h": 773,
+    "by": "Ludvig14",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milan_Santa_Maria_presso_San_Satiro_016_4771.jpg"
+   }
+  },
+  {
+   "id": "n2324825968",
+   "name": {
+    "de": "Gallerie di piazza della Scala",
+    "tr": "Gallerie d'Italia",
+    "en": "Gallerie d'Italia – Milano"
+   },
+   "lat": 45.46726,
+   "lon": 9.19053,
+   "cats": [
+    "museum"
+   ],
+   "pop": 60,
+   "visit": 90,
+   "hours": "Tu,We,Fr,Sa,Su 09:30-19:30; Th 09:30-22:30; Mo off",
+   "week": [
+    [],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1350
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.gallerieditalia.com/it/milano/",
+   "wikidata": "Q2054135",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Veduta_del_Palazzo_della_Banca_Commerciale_Italiana%2C_piazza_della_Scala%2C_Milano%2C_tre_quarti_da_sinistra.jpg/960px-Veduta_del_Palazzo_della_Banca_Commerciale_Italiana%2C_piazza_della_Scala%2C_Milano%2C_tre_quarti_da_sinistra.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Paolobon140",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Veduta_del_Palazzo_della_Banca_Commerciale_Italiana,_piazza_della_Scala,_Milano,_tre_quarti_da_sinistra.jpg"
+   }
+  },
+  {
+   "id": "r10172760",
+   "name": {
+    "de": "Simplonpark",
+    "tr": "Parco Sempione",
+    "en": "Parco Sempione"
+   },
+   "lat": 45.473,
+   "lon": 9.17594,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 66,
+   "visit": 60,
+   "hours": "Jan-Feb,Nov-Dec 06:30-20:00; Mar-Apr 06:30-21:00; May 06:30-22:00; Jun-Sep 06:30-23:30; Oct 01-31 06:30-21:00",
+   "week": [
+    [
+     [
+      390,
+      1200
+     ]
+    ],
+    [
+     [
+      390,
+      1200
+     ]
+    ],
+    [
+     [
+      390,
+      1200
+     ]
+    ],
+    [
+     [
+      390,
+      1200
+     ]
+    ],
+    [
+     [
+      390,
+      1200
+     ]
+    ],
+    [
+     [
+      390,
+      1200
+     ]
+    ],
+    [
+     [
+      390,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q133963",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Parco_Sempione_Milano.jpg/960px-Parco_Sempione_Milano.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Alessandro Perazzoli",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parco_Sempione_Milano.jpg"
+   }
+  },
+  {
+   "id": "n2537169197",
+   "name": {
+    "de": "Pinacoteca del Castello Sforzesco",
+    "tr": "Pinacoteca del Castello Sforzesco",
+    "en": "Pinacoteca del Castello Sforzesco"
+   },
+   "lat": 45.47126,
+   "lon": 9.1798,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 60,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:30; Mo, Jan 01, May 01, Dec 25 off",
+   "week": null,
+   "desc": null,
+   "web": "https://pinacoteca.milanocastello.it/",
+   "wikidata": "Q3905124",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Castello_Sforzesco_%28Milan%29_-_Portico_di_Galeazzo_Maria.jpg/960px-Castello_Sforzesco_%28Milan%29_-_Portico_di_Galeazzo_Maria.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Carlo Dell'Orto",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Castello_Sforzesco_(Milan)_-_Portico_di_Galeazzo_Maria.jpg"
+   }
+  },
+  {
+   "id": "n6424667157",
+   "name": {
+    "de": "Galleria d'arte moderna di Milano",
+    "tr": "Galleria d'Arte Moderna di Milano",
+    "en": "Galleria d'arte moderna di Milano"
+   },
+   "lat": 45.47253,
+   "lon": 9.19968,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 61,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:30; Mo off; Jan 01 off; May 01 off; Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.gam-milano.com/it/home/",
+   "wikidata": "Q3757721",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/La_Villa_Reale_di_Milano%2C_vista_generale.jpg/960px-La_Villa_Reale_di_Milano%2C_vista_generale.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Paolobon140",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:La_Villa_Reale_di_Milano,_vista_generale.jpg"
+   }
+  },
+  {
+   "id": "n9560216692",
+   "name": {
+    "de": "Archäologisches Museum, Mailand",
+    "tr": "Civico museo archeologico di Milano",
+    "en": "Archaeological Museum of Milan"
+   },
+   "lat": 45.46562,
+   "lon": 9.17872,
+   "cats": [
+    "museum"
+   ],
+   "pop": 59,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:30; Mo off; Jan 1 off; May 1 off; Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museoarcheologicomilano.it/",
+   "wikidata": "Q604908",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Civico_museo_archeologico_di_Milano_a01.jpg/960px-Civico_museo_archeologico_di_Milano_a01.jpg",
+    "w": 800,
+    "h": 704,
+    "by": "Alberto Panzani",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Civico_museo_archeologico_di_Milano_a01.jpg"
+   }
+  },
+  {
+   "id": "w4915384",
+   "name": {
+    "de": "Monumentalfriedhof Mailand",
+    "tr": "Cimitero Monumentale di Milano",
+    "en": "monumental cemetery of Milan"
+   },
+   "lat": 45.4875,
+   "lon": 9.1779,
+   "cats": [
+    "monument"
+   ],
+   "pop": 68,
+   "visit": 25,
+   "hours": "Tu-Su 08:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://monumentale.comune.milano.it/",
+   "wikidata": "Q608405",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Cimitero_Monumentale_di_Milano_nella_sua_vista_esterna_frontale.jpg/960px-Cimitero_Monumentale_di_Milano_nella_sua_vista_esterna_frontale.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Paolobon140",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cimitero_Monumentale_di_Milano_nella_sua_vista_esterna_frontale.jpg"
+   }
+  },
+  {
+   "id": "w24971631",
+   "name": {
+    "de": "San Nazaro in Brolo",
+    "tr": "Basilica San Nazaro in Brolo",
+    "en": "San Nazaro in Brolo"
+   },
+   "lat": 45.45876,
+   "lon": 9.19271,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 61,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1255904",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/La_Basilica_di_San_Nazaro_in_Brolo%2C_Milano%2C_veduta_della_Cappella_Trivulzio.jpg/960px-La_Basilica_di_San_Nazaro_in_Brolo%2C_Milano%2C_veduta_della_Cappella_Trivulzio.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Paolobon140",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:La_Basilica_di_San_Nazaro_in_Brolo,_Milano,_veduta_della_Cappella_Trivulzio.jpg"
+   }
+  },
+  {
+   "id": "n2531365878",
+   "name": {
+    "de": "Museo Bagatti Valsecchi",
+    "tr": "Bagatti Valsecchi Müzesi",
+    "en": "Bagatti Valsecchi Museum"
+   },
+   "lat": 45.46948,
+   "lon": 9.19498,
+   "cats": [
+    "museum"
+   ],
+   "pop": 60,
+   "visit": 90,
+   "hours": "Th-Fr 13:00-17:45; Sa-Su 10:00-17:45; We 13:00-20:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      780,
+      1200
+     ]
+    ],
+    [
+     [
+      780,
+      1065
+     ]
+    ],
+    [
+     [
+      780,
+      1065
+     ]
+    ],
+    [
+     [
+      600,
+      1065
+     ]
+    ],
+    [
+     [
+      600,
+      1065
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://museobagattivalsecchi.org/",
+   "wikidata": "Q838986",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/20161101_Palazzo_Bagatti_Valsecchi%2C_Facciata_via_Santo_Spirito.jpg/960px-20161101_Palazzo_Bagatti_Valsecchi%2C_Facciata_via_Santo_Spirito.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Melancholia~itwiki",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20161101_Palazzo_Bagatti_Valsecchi,_Facciata_via_Santo_Spirito.jpg"
+   }
+  },
+  {
+   "id": "w39349468",
+   "name": {
+    "de": "San Bernardino alle Ossa",
+    "tr": "Chiesa di San Bernardino alle Ossa",
+    "en": "San Bernardino alle Ossa"
+   },
+   "lat": 45.4626,
+   "lon": 9.19556,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 69,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q734371",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Veduta_della_chiesa_di_San_Bernardino_alle_Ossa%2C_Milano._A_destra_la_facciata_di_Santo_Stefano.jpg/960px-Veduta_della_chiesa_di_San_Bernardino_alle_Ossa%2C_Milano._A_destra_la_facciata_di_Santo_Stefano.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Paolobon140",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Veduta_della_chiesa_di_San_Bernardino_alle_Ossa,_Milano._A_destra_la_facciata_di_Santo_Stefano.jpg"
+   }
+  },
+  {
+   "id": "w165882138",
+   "name": {
+    "de": "Basilika Sant'Eustorgio",
+    "tr": "Basilica di Sant'Eustorgio",
+    "en": "Basilica of Sant'Eustorgio"
+   },
+   "lat": 45.45397,
+   "lon": 9.1815,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 62,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.santeustorgio.it/",
+   "wikidata": "Q672082",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/10/7172MilanoSEustorgio.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Geobia",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:7172MilanoSEustorgio.JPG"
+   }
+  },
+  {
+   "id": "r2570199",
+   "name": {
+    "de": "Palazzo Lombardia",
+    "tr": "Palazzo Lombardia",
+    "en": "Palazzo Lombardia"
+   },
+   "lat": 45.48676,
+   "lon": 9.1958,
+   "cats": [
+    "monument"
+   ],
+   "pop": 61,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q616863",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Palazzo_Lombardia_%2817165328959%29.jpg/960px-Palazzo_Lombardia_%2817165328959%29.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Luca Nebuloni from Milan, Italy",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Lombardia_(17165328959).jpg"
+   }
+  },
+  {
+   "id": "w38000599",
+   "name": {
+    "de": "San Simpliciano",
+    "tr": "Basilica di San Simpliciano",
+    "en": "Basilica of San Simpliciano"
+   },
+   "lat": 45.47399,
+   "lon": 9.18469,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 60,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q509104",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Lombardia_Milano9_tango7174.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Tango7174",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lombardia_Milano9_tango7174.jpg"
+   }
+  },
+  {
+   "id": "w44601409",
+   "name": {
+    "de": "San Carlo al Corso",
+    "tr": "Basilica di San Carlo al Corso",
+    "en": "San Carlo al Corso"
+   },
+   "lat": 45.46629,
+   "lon": 9.19618,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 63,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q731479",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Milano_chiesa_San_Carlo_al_Corso.JPG/960px-Milano_chiesa_San_Carlo_al_Corso.JPG",
+    "w": 800,
+    "h": 576,
+    "by": "Arbalete",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_chiesa_San_Carlo_al_Corso.JPG"
+   }
+  },
+  {
+   "id": "w165090405",
+   "name": {
+    "de": "Santa Maria presso San Celso",
+    "tr": "Chiesa di San Celso",
+    "en": "Santa Maria presso San Celso Church"
+   },
+   "lat": 45.45431,
+   "lon": 9.1878,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 57,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q734515",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Milano_Santa_Maria_dei_Miracoli_-_facciata_1.jpg/960px-Milano_Santa_Maria_dei_Miracoli_-_facciata_1.jpg",
+    "w": 800,
+    "h": 895,
+    "by": "Saggittarius A",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Santa_Maria_dei_Miracoli_-_facciata_1.jpg"
+   }
+  },
+  {
+   "id": "n1097849757",
+   "name": {
+    "de": "Moschea al-Rahmàn",
+    "tr": "Segrate Camii",
+    "en": "Moschea di Segrate"
+   },
+   "lat": 45.4905,
+   "lon": 9.26098,
+   "cats": [
+    "religion"
+   ],
+   "pop": 57,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3866050",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Moschea_Segrate.JPG/960px-Moschea_Segrate.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Dans-eng",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Moschea_Segrate.JPG"
+   }
+  },
+  {
+   "id": "n2535087543",
+   "name": {
+    "de": "Pinacoteca Ambrosiana",
+    "tr": "Pinacoteca Ambrosiana",
+    "en": "Pinacoteca Ambrosiana"
+   },
+   "lat": 45.46364,
+   "lon": 9.18601,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 34,
+   "visit": 90,
+   "hours": "Tu-Fr 10:00-18:00; Sa-Su 10:00-18:00, Mo off, Jan 01, easter, May 01, Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.ambrosiana.it",
+   "wikidata": "Q1085811",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Veduta_della_Biblioteca_Ambrosiana%2C_Milano%2C_di_tre_quarti.jpg/960px-Veduta_della_Biblioteca_Ambrosiana%2C_Milano%2C_di_tre_quarti.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Paolobon140",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Veduta_della_Biblioteca_Ambrosiana,_Milano,_di_tre_quarti.jpg"
+   }
+  },
+  {
+   "id": "w45074507",
+   "name": {
+    "de": "Sant'Alessandro in Zebedia",
+    "tr": "Chiesa di Sant'Alessandro",
+    "en": "Sant'Alessandro in Zebedia Church"
+   },
+   "lat": 45.46093,
+   "lon": 9.18701,
+   "cats": [
+    "religion"
+   ],
+   "pop": 56,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q901491",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/20190826_Sant%27Alessandro_in_Zebedia%2C_facciata.jpg/960px-20190826_Sant%27Alessandro_in_Zebedia%2C_facciata.jpg",
+    "w": 800,
+    "h": 592,
+    "by": "Melancholia~itwiki",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20190826_Sant%27Alessandro_in_Zebedia,_facciata.jpg"
+   }
+  },
+  {
+   "id": "w164070432",
+   "name": {
+    "de": "Santa Maria della Passione",
+    "tr": "Chiesa di Santa Maria della Passione",
+    "en": "Santa Maria della Passione Church"
+   },
+   "lat": 45.46526,
+   "lon": 9.20378,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 54,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1256328",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/09/2964MilanoSMariaPassione.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Geobia",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2964MilanoSMariaPassione.jpg"
+   }
+  },
+  {
+   "id": "w345767751",
+   "name": {
+    "de": "Certosa di Garegnano",
+    "tr": "Certosa di Garegnano",
+    "en": "Garegnano Charterhouse"
+   },
+   "lat": 45.50236,
+   "lon": 9.12973,
+   "cats": [
+    "religion"
+   ],
+   "pop": 53,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q581827",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Milano%2C_certosa_di_garegnano_05.JPG/960px-Milano%2C_certosa_di_garegnano_05.JPG",
+    "w": 800,
+    "h": 1200,
+    "by": "Sailko",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano,_certosa_di_garegnano_05.JPG"
+   }
+  },
+  {
+   "id": "w564475658",
+   "name": {
+    "de": "Kloster Chiaravalle Milanese",
+    "tr": "Abbazia di Chiaravalle",
+    "en": "Chiaravalle Abbey"
+   },
+   "lat": 45.41603,
+   "lon": 9.23713,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 59,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.monasterochiaravalle.it/",
+   "wikidata": "Q860569",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/AbbaziaChiaravalle.jpg/960px-AbbaziaChiaravalle.jpg",
+    "w": 800,
+    "h": 587,
+    "by": "The original uploader was Yoruno at Italian Wikipedia.",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:AbbaziaChiaravalle.jpg"
+   }
+  },
+  {
+   "id": "w5110320",
+   "name": {
+    "de": "Giardini pubblici Indro Montanelli",
+    "tr": "Giardini pubblici Indro Montanelli",
+    "en": "Giardini Pubblici Indro Montanelli"
+   },
+   "lat": 45.47453,
+   "lon": 9.2,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 58,
+   "visit": 60,
+   "hours": "Apr-Sep 06:00-24:00; Oct-Mar 06:00-22:00",
+   "week": [
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q169090",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Milano%2C_Palazzo_Dugnani%2C_2016-06_CN-02.jpg/960px-Milano%2C_Palazzo_Dugnani%2C_2016-06_CN-02.jpg",
+    "w": 800,
+    "h": 505,
+    "by": "Steffen Schmitz",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano,_Palazzo_Dugnani,_2016-06_CN-02.jpg"
+   }
+  },
+  {
+   "id": "w23227442",
+   "name": {
+    "de": "Chiesa di San Fedele",
+    "tr": "Chiesa di San Fedele",
+    "en": "San Fedele Church"
+   },
+   "lat": 45.46675,
+   "lon": 9.19157,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 55,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q902210",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/San_Fedele%2C_Milano_2373.jpg/960px-San_Fedele%2C_Milano_2373.jpg",
+    "w": 800,
+    "h": 1054,
+    "by": "C messier",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:San_Fedele,_Milano_2373.jpg"
+   }
+  },
+  {
+   "id": "w27596084",
+   "name": {
+    "de": "San Pietro in Gessate",
+    "tr": "Chiesa di San Pietro in Gessate",
+    "en": "San Pietro in Gessate Church"
+   },
+   "lat": 45.4631,
+   "lon": 9.2015,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 50,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q901469",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/2542_-_Milano_-_San_Pietro_in_Gesate_-_Facciata_%281912%29_-_Foto_Giovanni_Dall%27Orto%2C_22-Feb-2008.jpg/960px-2542_-_Milano_-_San_Pietro_in_Gesate_-_Facciata_%281912%29_-_Foto_Giovanni_Dall%27Orto%2C_22-Feb-2008.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "G.dallorto",
+    "lic": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:2542_-_Milano_-_San_Pietro_in_Gesate_-_Facciata_(1912)_-_Foto_Giovanni_Dall%27Orto,_22-Feb-2008.jpg"
+   }
+  },
+  {
+   "id": "w42106021",
+   "name": {
+    "de": "San Marco",
+    "tr": "Chiesa parrocchiale di San Marco",
+    "en": "San Marco Church"
+   },
+   "lat": 45.47332,
+   "lon": 9.18896,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 58,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q839168",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Chiesa_di_San_Marco_-_Milano.JPG/960px-Chiesa_di_San_Marco_-_Milano.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Stefano Stabile",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Marco_-_Milano.JPG"
+   }
+  },
+  {
+   "id": "w45420079",
+   "name": {
+    "de": "San Vittore al Corpo",
+    "tr": "Basilica di San Vittore al Corpo",
+    "en": "San Vittore al Corpo"
+   },
+   "lat": 45.46259,
+   "lon": 9.17002,
+   "cats": [
+    "religion"
+   ],
+   "pop": 54,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.basilicasanvittore.it/",
+   "wikidata": "Q731222",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/07/041MilanoSVittore.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "MarkusMark",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:041MilanoSVittore.JPG"
+   }
+  },
+  {
+   "id": "w404140216",
+   "name": {
+    "de": "Navigli",
+    "tr": "Navigli",
+    "en": "Navigli"
+   },
+   "lat": 45.45021,
+   "lon": 9.16693,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 64,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q500717",
+   "img": null
+  },
+  {
+   "id": "r2357934",
+   "name": {
+    "de": "Palazzo Castiglioni",
+    "tr": "Palazzo Castiglioni",
+    "en": "Palazzo Castiglioni"
+   },
+   "lat": 45.47116,
+   "lon": 9.20115,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 57,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1228184",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/9028_-_Milano%2C_C.so_Venezia_-_Giuseppe_Sommaruga%2C_Pal._Castiglioni_%281904%29_-_Foto_Giovanni_Dall%27Orto_22-Apr-2007.jpg/960px-9028_-_Milano%2C_C.so_Venezia_-_Giuseppe_Sommaruga%2C_Pal._Castiglioni_%281904%29_-_Foto_Giovanni_Dall%27Orto_22-Apr-2007.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "G.dallorto",
+    "lic": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:9028_-_Milano,_C.so_Venezia_-_Giuseppe_Sommaruga,_Pal._Castiglioni_(1904)_-_Foto_Giovanni_Dall%27Orto_22-Apr-2007.jpg"
+   }
+  },
+  {
+   "id": "r2747454",
+   "name": {
+    "de": "Palazzo Belgioioso",
+    "tr": "Palazzo Belgioioso",
+    "en": "Belgioioso Palace"
+   },
+   "lat": 45.46767,
+   "lon": 9.19269,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 54,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q730981",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/4f/3650MilanoPalazzoBelgioiso.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Geobia",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:3650MilanoPalazzoBelgioiso.JPG"
+   }
+  },
+  {
+   "id": "w207376677",
+   "name": {
+    "de": "Chiesa di San Giorgio al Palazzo",
+    "tr": "Chiesa di San Giorgio al Palazzo",
+    "en": "San Giorgio al Palazzo Church"
+   },
+   "lat": 45.46108,
+   "lon": 9.18403,
+   "cats": [
+    "religion"
+   ],
+   "pop": 51,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1255733",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/IMG_5127_-_Milano_-_San_Giorgio_al_Palazzo_-_Foto_Giovanni_Dall%27Orto_-_17_febr._2007.jpg/960px-IMG_5127_-_Milano_-_San_Giorgio_al_Palazzo_-_Foto_Giovanni_Dall%27Orto_-_17_febr._2007.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "No machine-readable author provided. G.dallorto assumed (based on copyright clai",
+    "lic": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:IMG_5127_-_Milano_-_San_Giorgio_al_Palazzo_-_Foto_Giovanni_Dall%27Orto_-_17_febr._2007.jpg"
+   }
+  },
+  {
+   "id": "w740215877",
+   "name": {
+    "de": "Colonne di San Lorenzo",
+    "tr": "Colonne di San Lorenzo",
+    "en": "Colonne di San Lorenzo"
+   },
+   "lat": 45.45823,
+   "lon": 9.18105,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 62,
+   "visit": 40,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1053483",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Colonneslorenzo.jpg",
+    "w": 800,
+    "h": 865,
+    "by": "Original uploader was Bigorenzo at it.wikipedia",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Colonneslorenzo.jpg"
+   }
+  },
+  {
+   "id": "r18237414",
+   "name": {
+    "de": "Arco della Pace",
+    "tr": "Arco della Pace",
+    "en": "Arch of Peace"
+   },
+   "lat": 45.47569,
+   "lon": 9.17243,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 32,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q776576",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Triumphal_arch_in_Milan_%288870285141%29.jpg/960px-Triumphal_arch_in_Milan_%288870285141%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Filip Maljković from Pancevo, Serbia",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Triumphal_arch_in_Milan_(8870285141).jpg"
+   }
+  },
+  {
+   "id": "n1828995188",
+   "name": {
+    "de": "Cripta di San Giovanni in Conca",
+    "tr": "Cripta di San Giovanni in Conca",
+    "en": "San Giovanni in Conca"
+   },
+   "lat": 45.46109,
+   "lon": 9.18888,
+   "cats": [
+    "monument"
+   ],
+   "pop": 50,
+   "visit": 25,
+   "hours": "Tu-Sa 09:30-17:30",
+   "week": [
+    [],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q549977",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Milano_-_Cripta_di_San_Giovanni_in_Conca_-_2023-09-17_07-03-50_001.jpg/960px-Milano_-_Cripta_di_San_Giovanni_in_Conca_-_2023-09-17_07-03-50_001.jpg",
+    "w": 800,
+    "h": 451,
+    "by": "Ysogo",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_-_Cripta_di_San_Giovanni_in_Conca_-_2023-09-17_07-03-50_001.jpg"
+   }
+  },
+  {
+   "id": "n4639435721",
+   "name": {
+    "de": "Quadronno",
+    "tr": "Quadronno",
+    "en": "Quadronno"
+   },
+   "lat": 45.45418,
+   "lon": 9.19174,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 30,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q111729853",
+   "img": null
+  },
+  {
+   "id": "w44448850",
+   "name": {
+    "de": "Basilika San Babila",
+    "tr": "Basilica di San Babila",
+    "en": "San Babila Church"
+   },
+   "lat": 45.46697,
+   "lon": 9.19837,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 56,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.sanbabila.org/",
+   "wikidata": "Q1255602",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/San_Babila%2C_Milan%2C_from_across_piazza.jpg/960px-San_Babila%2C_Milan%2C_from_across_piazza.jpg",
+    "w": 800,
+    "h": 1060,
+    "by": "Daniel Case",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:San_Babila,_Milan,_from_across_piazza.jpg"
+   }
+  },
+  {
+   "id": "w138750066",
+   "name": {
+    "de": "Villa Necchi Campiglio",
+    "tr": "Necchi Campiglio Villası",
+    "en": "Villa Necchi Campiglio"
+   },
+   "lat": 45.46828,
+   "lon": 9.20182,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "We-Su 10:00-18:00; Mo-Tu off",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://fondoambiente.it/luoghi/villa-necchi-campiglio",
+   "wikidata": "Q2525507",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Villa_Necchi%2C_Milan%2C_Italy.jpg/960px-Villa_Necchi%2C_Milan%2C_Italy.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "Italy Chronicles Photos",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Villa_Necchi,_Milan,_Italy.jpg"
+   }
+  },
+  {
+   "id": "w376051694",
+   "name": {
+    "de": "San Vincenzo in Prato",
+    "tr": "Basilica di San Vincenzo in Prato",
+    "en": "San Vincenzo in Prato"
+   },
+   "lat": 45.45766,
+   "lon": 9.17399,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 52,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1255998",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f1/910MilanoSVincenzoPrato.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "MarkusMark",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:910MilanoSVincenzoPrato.JPG"
+   }
+  },
+  {
+   "id": "w406574184",
+   "name": {
+    "de": "Sant'Angelo",
+    "tr": "Chiesa di Sant'Angelo",
+    "en": "Sant'Angelo Church"
+   },
+   "lat": 45.47588,
+   "lon": 9.19287,
+   "cats": [
+    "religion"
+   ],
+   "pop": 50,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1256546",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/9434_-_Milano_-_S._Angelo_-_Facciata_-_Foto_Giovanni_Dall%27Orto_22-Apr-2007.jpg/960px-9434_-_Milano_-_S._Angelo_-_Facciata_-_Foto_Giovanni_Dall%27Orto_22-Apr-2007.jpg",
+    "w": 800,
+    "h": 1169,
+    "by": "No machine-readable author provided. G.dallorto assumed (based on copyright clai",
+    "lic": "CC BY-SA 2.5 it",
+    "page": "https://commons.wikimedia.org/wiki/File:9434_-_Milano_-_S._Angelo_-_Facciata_-_Foto_Giovanni_Dall%27Orto_22-Apr-2007.jpg"
+   }
+  },
+  {
+   "id": "n1898336420",
+   "name": {
+    "de": "Diözesanmuseum von Mailand",
+    "tr": "Museo Diocesano di Milano",
+    "en": "Diocesan Museum of Milan"
+   },
+   "lat": 45.45467,
+   "lon": 9.18103,
+   "cats": [
+    "museum"
+   ],
+   "pop": 49,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00; Mo off , Jan 01,May 01,Dec 25,26 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://chiostrisanteustorgio.it/",
+   "wikidata": "Q1846306",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Museo_Diocesano_Milano.jpg/960px-Museo_Diocesano_Milano.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Trotter Christie",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_Diocesano_Milano.jpg"
+   }
+  },
+  {
+   "id": "n8765487736",
+   "name": {
+    "de": "ADI Design Museum",
+    "tr": "ADI Design Museum",
+    "en": "ADI Design Museum"
+   },
+   "lat": 45.48317,
+   "lon": 9.17928,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 52,
+   "visit": 90,
+   "hours": "Sa-Th 10:30-20:00; Fr off",
+   "week": [
+    [
+     [
+      630,
+      1200
+     ]
+    ],
+    [
+     [
+      630,
+      1200
+     ]
+    ],
+    [
+     [
+      630,
+      1200
+     ]
+    ],
+    [
+     [
+      630,
+      1200
+     ]
+    ],
+    [],
+    [
+     [
+      630,
+      1200
+     ]
+    ],
+    [
+     [
+      630,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.adidesignmuseum.org/",
+   "wikidata": "Q85859030",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/ADI_Design_Museum_ingresso_principale.jpg/960px-ADI_Design_Museum_ingresso_principale.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "DeLo 99",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ADI_Design_Museum_ingresso_principale.jpg"
+   }
+  },
+  {
+   "id": "w27596330",
+   "name": {
+    "de": "Porta Venezia",
+    "tr": "Venezia Kapısı",
+    "en": "Porta Venezia"
+   },
+   "lat": 45.47449,
+   "lon": 9.2048,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 56,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2104876",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/I_caselli_di_Porta_Venezia_a_Milano.jpg/960px-I_caselli_di_Porta_Venezia_a_Milano.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Paolobon140",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:I_caselli_di_Porta_Venezia_a_Milano.jpg"
+   }
+  },
+  {
+   "id": "w44899340",
+   "name": {
+    "de": "San Barnaba",
+    "tr": "Chiesa dei Santi Barnaba e Paolo",
+    "en": "San Barnaba Church"
+   },
+   "lat": 45.45967,
+   "lon": 9.19904,
+   "cats": [
+    "religion"
+   ],
+   "pop": 49,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q24277",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/20170225_Chiesa_di_San_Barnaba.jpg/960px-20170225_Chiesa_di_San_Barnaba.jpg",
+    "w": 800,
+    "h": 806,
+    "by": "Melancholia~itwiki",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20170225_Chiesa_di_San_Barnaba.jpg"
+   }
+  },
+  {
+   "id": "w45672228",
+   "name": {
+    "de": "Civico Tempio di San Sebastiano",
+    "tr": "Civico Tempio di San Sebastiano",
+    "en": "San Sebastiano"
+   },
+   "lat": 45.46227,
+   "lon": 9.1861,
+   "cats": [
+    "religion"
+   ],
+   "pop": 52,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q431955",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Milano%2C_San_Sebastiano_03.jpg/960px-Milano%2C_San_Sebastiano_03.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Parsifall",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano,_San_Sebastiano_03.jpg"
+   }
+  },
+  {
+   "id": "w45735798",
+   "name": {
+    "de": "Basilica di Sant’Eufemia",
+    "tr": "Basilica di Sant’Eufemia",
+    "en": "Basilica di Sant'Eufemia"
+   },
+   "lat": 45.45749,
+   "lon": 9.1886,
+   "cats": [
+    "religion"
+   ],
+   "pop": 49,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q734216",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/IMG_5524_-_MI_-_Sant%27Eufemia_-_Foto_Giovanni_Dall%27Orto_-_21-Febr-2007.jpg/960px-IMG_5524_-_MI_-_Sant%27Eufemia_-_Foto_Giovanni_Dall%27Orto_-_21-Febr-2007.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "G.dallorto",
+    "lic": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:IMG_5524_-_MI_-_Sant%27Eufemia_-_Foto_Giovanni_Dall%27Orto_-_21-Febr-2007.jpg"
+   }
+  },
+  {
+   "id": "w138982557",
+   "name": {
+    "de": "Porta Nuova",
+    "tr": "Porta Nuova spagnola",
+    "en": "Porta Nuova"
+   },
+   "lat": 45.47985,
+   "lon": 9.19257,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 61,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q730701",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Panorama_milano_porta_Nuova.jpg/960px-Panorama_milano_porta_Nuova.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "Maurizio Ghidoli",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Panorama_milano_porta_Nuova.jpg"
+   }
+  },
+  {
+   "id": "w204612496",
+   "name": {
+    "de": "Basilica di San Calimero",
+    "tr": "Basilica di San Calimero",
+    "en": "Basilica di San Calimero"
+   },
+   "lat": 45.45663,
+   "lon": 9.19315,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 50,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2887100",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Milano_-_basilica_di_San_Calimero_-_2026-09-16_00-05-40_001.jpg/960px-Milano_-_basilica_di_San_Calimero_-_2026-09-16_00-05-40_001.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Ysogo",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_-_basilica_di_San_Calimero_-_2026-09-16_00-05-40_001.jpg"
+   }
+  },
+  {
+   "id": "w341447523",
+   "name": {
+    "de": "Armani/Silos",
+    "tr": "Armani/Silos",
+    "en": "Armani/Silos"
+   },
+   "lat": 45.45151,
+   "lon": 9.16469,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 55,
+   "visit": 90,
+   "hours": "We-Su 11:00-19:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.armanisilos.com/it/",
+   "wikidata": "Q20008149",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Armani_silos.jpg/960px-Armani_silos.jpg",
+    "w": 800,
+    "h": 1029,
+    "by": "Anna Bombińska",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Armani_silos.jpg"
+   }
+  },
+  {
+   "id": "w404140180",
+   "name": {
+    "de": "Chiaravalle",
+    "tr": "Chiaravalle",
+    "en": "Chiaravalle"
+   },
+   "lat": 45.41682,
+   "lon": 9.23944,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 48,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3667528",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/AbbaziaChiaravalle.jpg/960px-AbbaziaChiaravalle.jpg",
+    "w": 800,
+    "h": 587,
+    "by": "The original uploader was Yoruno at Italian Wikipedia.",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:AbbaziaChiaravalle.jpg"
+   }
+  },
+  {
+   "id": "n2531342458",
+   "name": {
+    "de": "Memoriale della Shoah",
+    "tr": "Memoriale della Shoah",
+    "en": "Milan Holocaust Memorial Foundation"
+   },
+   "lat": 45.48822,
+   "lon": 9.2082,
+   "cats": [
+    "museum"
+   ],
+   "pop": 53,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-16:00; Fr off; Fr[-1] 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.memorialeshoah.it",
+   "wikidata": "Q3854475",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Memoriale_della_Shoah_di_Milano.JPG/960px-Memoriale_della_Shoah_di_Milano.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Fcarbonara",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Memoriale_della_Shoah_di_Milano.JPG"
+   }
+  },
+  {
+   "id": "n2845994159",
+   "name": {
+    "de": "Cordusio",
+    "tr": "Cordusio",
+    "en": "Piazza Cordusio"
+   },
+   "lat": 45.46533,
+   "lon": 9.18632,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 54,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2071624",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Piazza_Cordusio_a_Milano%2C_veduta_generale.jpg/960px-Piazza_Cordusio_a_Milano%2C_veduta_generale.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Paolobon140",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Piazza_Cordusio_a_Milano,_veduta_generale.jpg"
+   }
+  },
+  {
+   "id": "w14350306",
+   "name": {
+    "de": "Acquario Civico",
+    "tr": "Acquario Civico",
+    "en": "Civic Aquarium of Milan"
+   },
+   "lat": 45.47399,
+   "lon": 9.18073,
+   "cats": [
+    "park"
+   ],
+   "pop": 53,
+   "visit": 45,
+   "hours": "Tu-Su 10:00-17:30; Mo off; Jan 01 off; May 01 off; Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.acquariodimilano.it/",
+   "wikidata": "Q3604681",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/0116_Acq_Brunetti.jpg/960px-0116_Acq_Brunetti.jpg",
+    "w": 800,
+    "h": 553,
+    "by": "Mauro Mariani at Italian Wikipedia",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:0116_Acq_Brunetti.jpg"
+   }
+  },
+  {
+   "id": "w42920379",
+   "name": {
+    "de": "Porta Garibaldi",
+    "tr": "Garibaldi Kapısı, Milano",
+    "en": "Porta Garibaldi"
+   },
+   "lat": 45.48076,
+   "lon": 9.18697,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 51,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q205844",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Arco_di_Porta_Garibaldi_a_Milano_%281826-1828%29%2C_architetto_Giacomo_Moraglia_%281791-1860%29.jpg/960px-Arco_di_Porta_Garibaldi_a_Milano_%281826-1828%29%2C_architetto_Giacomo_Moraglia_%281791-1860%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Paolobon140",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arco_di_Porta_Garibaldi_a_Milano_(1826-1828),_architetto_Giacomo_Moraglia_(1791-1860).jpg"
+   }
+  },
+  {
+   "id": "w172927160",
+   "name": {
+    "de": "Porta Ticinese",
+    "tr": "Porta Ticinese",
+    "en": "Porta Ticinese"
+   },
+   "lat": 45.45249,
+   "lon": 9.18021,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 53,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q734204",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Veduta_della_Porta_Ticinese%2C_Milano%2C_vista_dal_corso_San_Gottardo_verso_il_centro.jpg/960px-Veduta_della_Porta_Ticinese%2C_Milano%2C_vista_dal_corso_San_Gottardo_verso_il_centro.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Paolobon140",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Veduta_della_Porta_Ticinese,_Milano,_vista_dal_corso_San_Gottardo_verso_il_centro.jpg"
+   }
+  },
+  {
+   "id": "w425004880",
+   "name": {
+    "de": "Prada Museum",
+    "tr": "Fondazione Prada",
+    "en": "Fondazione Prada"
+   },
+   "lat": 45.44394,
+   "lon": 9.20432,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 58,
+   "visit": 90,
+   "hours": "Mo 10:00-19:00; Tu off; We-Su 10:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.fondazioneprada.org/",
+   "wikidata": "Q3747208",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Fondazione_Prada%2C_Milan.jpg/960px-Fondazione_Prada%2C_Milan.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Jay Dixit",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fondazione_Prada,_Milan.jpg"
+   }
+  },
+  {
+   "id": "r1868103",
+   "name": {
+    "de": "Palazzo Serbelloni",
+    "tr": "Palazzo Serbelloni",
+    "en": "Palazzo Serbelloni"
+   },
+   "lat": 45.46885,
+   "lon": 9.19992,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 52,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3361332",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/9004_-_Milano_-_Corso_Venezia_-_Palazzo_Serbelloni_-_Foto_Giovanni_Dall%27Orto_25-Apr-2007.jpg/960px-9004_-_Milano_-_Corso_Venezia_-_Palazzo_Serbelloni_-_Foto_Giovanni_Dall%27Orto_25-Apr-2007.jpg",
+    "w": 800,
+    "h": 566,
+    "by": "G.dallorto",
+    "lic": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:9004_-_Milano_-_Corso_Venezia_-_Palazzo_Serbelloni_-_Foto_Giovanni_Dall%27Orto_25-Apr-2007.jpg"
+   }
+  },
+  {
+   "id": "r20452446",
+   "name": {
+    "de": "Porta Nuova (Mailand)",
+    "tr": "Archi di Porta Nuova",
+    "en": "Archi di Porta Nuova"
+   },
+   "lat": 45.47214,
+   "lon": 9.19494,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 49,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3398707",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Antica_Porta_Nuova_-_Milano_-_04.JPG/960px-Antica_Porta_Nuova_-_Milano_-_04.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Stefano Stabile",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Antica_Porta_Nuova_-_Milano_-_04.JPG"
+   }
+  },
+  {
+   "id": "n2531211706",
+   "name": {
+    "de": "Casa-museo Boschi Di Stefano",
+    "tr": "Casa-museo Boschi Di Stefano",
+    "en": "Casa-museo Boschi Di Stefano"
+   },
+   "lat": 45.47903,
+   "lon": 9.21175,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:30; Mo off; Jan 1 off; May 1 off; Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.fondazioneboschidistefano.it/",
+   "wikidata": "Q3661033",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Casa_museo_Boschi-Di_Stefano_Milano.jpg/960px-Casa_museo_Boschi-Di_Stefano_Milano.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Lauraderiu",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Casa_museo_Boschi-Di_Stefano_Milano.jpg"
+   }
+  },
+  {
+   "id": "n2531219644",
+   "name": {
+    "de": "Civica Raccolta Delle Stampe Achille Bertarelli",
+    "tr": "Civica raccolta delle stampe Achille Bertarelli",
+    "en": "Civica raccolta delle stampe Achille Bertarelli"
+   },
+   "lat": 45.46953,
+   "lon": 9.17986,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.bertarelli.org/ita/index.html",
+   "wikidata": "Q3678764",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/19/Scultori_Adamo_-_Hercules_at_the_crossroads.jpg",
+    "w": 800,
+    "h": 557,
+    "by": "Scultori Adamo (1530 ca./ 1585), incisore",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Scultori_Adamo_-_Hercules_at_the_crossroads.jpg"
+   }
+  },
+  {
+   "id": "n9571069016",
+   "name": {
+    "de": "Museo della Permanente",
+    "tr": "Museo della Permanente",
+    "en": "Society for Fine Arts and Permanent Exhibition"
+   },
+   "lat": 45.47659,
+   "lon": 9.19551,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 40,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-13:00, 14:30-18:30",
+   "week": [
+    [
+     [
+      600,
+      780
+     ],
+     [
+      870,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      870,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      870,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      870,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      870,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      870,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      870,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.lapermanente.it/",
+   "wikidata": "Q3963841",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Society_for_Fine_Arts_and_Permanent_Exhibition.jpg/960px-Society_for_Fine_Arts_and_Permanent_Exhibition.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Jwslubbock",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Society_for_Fine_Arts_and_Permanent_Exhibition.jpg"
+   }
+  },
+  {
+   "id": "w161606053",
+   "name": {
+    "de": "Porta Romana",
+    "tr": "Roma Kapısı, Milano",
+    "en": "Porta Romana"
+   },
+   "lat": 45.45224,
+   "lon": 9.20206,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 54,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2104856",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Porta_Romana._Milano._Vista_da_Corso_Lodi.jpg/960px-Porta_Romana._Milano._Vista_da_Corso_Lodi.jpg",
+    "w": 800,
+    "h": 695,
+    "by": "Pax2you",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Porta_Romana._Milano._Vista_da_Corso_Lodi.jpg"
+   }
+  },
+  {
+   "id": "w290222578",
+   "name": {
+    "de": "Monumento a Vittorio Emanuele Secondo",
+    "tr": "Monumento a Vittorio Emanuele Secondo",
+    "en": "monument to Victor Emmanuel II"
+   },
+   "lat": 45.46419,
+   "lon": 9.18926,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 52,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3862632",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/GiorcesMilanoVEII.JPG/960px-GiorcesMilanoVEII.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Giorces",
+    "lic": "CC BY-SA 2.5 it",
+    "page": "https://commons.wikimedia.org/wiki/File:GiorcesMilanoVEII.JPG"
+   }
+  },
+  {
+   "id": "w404140226",
+   "name": {
+    "de": "Cimiano",
+    "tr": "Cimiano",
+    "en": "Cimiano"
+   },
+   "lat": 45.49936,
+   "lon": 9.25423,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 44,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3676855",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/Via_Palmanova_Cimiano.jpg",
+    "w": 800,
+    "h": 557,
+    "by": "Unknown authorUnknown author",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Via_Palmanova_Cimiano.jpg"
+   }
+  },
+  {
+   "id": "w404140245",
+   "name": {
+    "de": "San Siro",
+    "tr": "San Siro",
+    "en": "San Siro"
+   },
+   "lat": 45.47994,
+   "lon": 9.12586,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 55,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1149910",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Neighborhood_Harar-San_Siro%2C_Milan%2C_Italy.jpg/960px-Neighborhood_Harar-San_Siro%2C_Milan%2C_Italy.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "FlavMi",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Neighborhood_Harar-San_Siro,_Milan,_Italy.jpg"
+   }
+  },
+  {
+   "id": "r14196",
+   "name": {
+    "de": "Rotonda della Besana",
+    "tr": "Rotonda della Besana",
+    "en": "Rotonda della Besana"
+   },
+   "lat": 45.45978,
+   "lon": 9.20521,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 26,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q752332",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Besana%2C_Milano_01.jpg/960px-Besana%2C_Milano_01.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Parsifall",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Besana,_Milano_01.jpg"
+   }
+  },
+  {
+   "id": "r361040",
+   "name": {
+    "de": "Palazzo Borromeo",
+    "tr": "Palazzo Borromeo",
+    "en": "Palazzo Borromeo"
+   },
+   "lat": 45.46335,
+   "lon": 9.18194,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 26,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3889707",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/1674_-_Milano_-_Palazzo_Borromeo_-_Foto_Giovanni_Dall%27Orto_-_18-May-2007.jpg/960px-1674_-_Milano_-_Palazzo_Borromeo_-_Foto_Giovanni_Dall%27Orto_-_18-May-2007.jpg",
+    "w": 800,
+    "h": 547,
+    "by": "G.dallorto",
+    "lic": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:1674_-_Milano_-_Palazzo_Borromeo_-_Foto_Giovanni_Dall%27Orto_-_18-May-2007.jpg"
+   }
+  },
+  {
+   "id": "r3350738",
+   "name": {
+    "de": "Naviglio Pavese",
+    "tr": "Naviglio Pavese",
+    "en": "Naviglio Pavese"
+   },
+   "lat": 45.31326,
+   "lon": 9.14096,
+   "cats": [
+    "monument",
+    "water"
+   ],
+   "pop": 26,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q362331",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Navigli_di_Milano_Naviglio_Pavese38.jpg/960px-Navigli_di_Milano_Naviglio_Pavese38.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Yorick39",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Navigli_di_Milano_Naviglio_Pavese38.jpg"
+   }
+  },
+  {
+   "id": "r7641906",
+   "name": {
+    "de": "Parco agricolo Sud Milano",
+    "tr": "Parco agricolo Sud Milano",
+    "en": "Parco agricolo Sud Milano"
+   },
+   "lat": 45.41388,
+   "lon": 9.17759,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 26,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.parcoagricolosudmilano.it/",
+   "wikidata": "Q3895458",
+   "img": null
+  },
+  {
+   "id": "n2391622707",
+   "name": {
+    "de": "Palazzo Morando - Costume Moda Immagine",
+    "tr": "Morando Sarayı",
+    "en": "Palazzo Morando"
+   },
+   "lat": 45.46859,
+   "lon": 9.19626,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:30; Mo off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.costumemodaimmagine.mi.it/",
+   "wikidata": "Q20008384",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Milano_-_Palazzo_Morando_-_202109022236.jpeg/960px-Milano_-_Palazzo_Morando_-_202109022236.jpeg",
+    "w": 800,
+    "h": 800,
+    "by": "Lauraderiu",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_-_Palazzo_Morando_-_202109022236.jpeg"
+   }
+  },
+  {
+   "id": "n4010994767",
+   "name": {
+    "de": "Museo delle Culture",
+    "tr": "Museo delle culture",
+    "en": "MUDEC - Museum of Cultures"
+   },
+   "lat": 45.45205,
+   "lon": 9.16132,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Mo 14:30-19:30; Tu,We,Fr,Su 09:30-19:30; Th,Sa 09:30-22:30",
+   "week": [
+    [
+     [
+      870,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1350
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1350
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mudec.it",
+   "wikidata": "Q22811468",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Mudec_-_Museo_delle_culture%2C_primo_piano.jpg/960px-Mudec_-_Museo_delle_culture%2C_primo_piano.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "FrussiWMI",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mudec_-_Museo_delle_culture,_primo_piano.jpg"
+   }
+  },
+  {
+   "id": "n4554210102",
+   "name": {
+    "de": "Porta Monforte",
+    "tr": "Porta Monforte",
+    "en": "Porta Monforte"
+   },
+   "lat": 45.46785,
+   "lon": 9.20657,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 25,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3879029",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Milano_porta_Monforte_1907.jpg",
+    "w": 800,
+    "h": 511,
+    "by": "AnonymousUnknown author",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_porta_Monforte_1907.jpg"
+   }
+  },
+  {
+   "id": "n9560235279",
+   "name": {
+    "de": "Museo d'arte e scienza",
+    "tr": "Museo d'arte e scienza",
+    "en": "Museo d'Arte e Scienza"
+   },
+   "lat": 45.47027,
+   "lon": 9.18246,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Mo, We, Fr 10:00-18:00; Tu,Th 14:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://museoartescienza.com/",
+   "wikidata": "Q3328415",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Museo_d%27arte_e_scienza_08.jpg/960px-Museo_d%27arte_e_scienza_08.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Iopensa",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_d%27arte_e_scienza_08.jpg"
+   }
+  },
+  {
+   "id": "n9560479844",
+   "name": {
+    "de": "Triennale Bernocchi",
+    "tr": "Triennale Design Museum",
+    "en": "Palazzo dell'Arte Bernocchi"
+   },
+   "lat": 45.47216,
+   "lon": 9.1735,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Tu-Su 10:30-20:00; Mo off",
+   "week": [
+    [],
+    [
+     [
+      630,
+      1200
+     ]
+    ],
+    [
+     [
+      630,
+      1200
+     ]
+    ],
+    [
+     [
+      630,
+      1200
+     ]
+    ],
+    [
+     [
+      630,
+      1200
+     ]
+    ],
+    [
+     [
+      630,
+      1200
+     ]
+    ],
+    [
+     [
+      630,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://triennale.org/",
+   "wikidata": "Q3361355",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Triennale_Palazzo_dell%27Arte.jpg/960px-Triennale_Palazzo_dell%27Arte.jpg",
+    "w": 800,
+    "h": 967,
+    "by": "Airdagno",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Triennale_Palazzo_dell%27Arte.jpg"
+   }
+  },
+  {
+   "id": "n12912850856",
+   "name": {
+    "de": "Palazzo Citterio - Grande Brera",
+    "tr": "Palazzo Citterio - Grande Brera",
+    "en": "Palazzo Citterio"
+   },
+   "lat": 45.47044,
+   "lon": 9.1879,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Th-Su 14:00-19:00, Mo-We, Dec 25, May 01 off",
+   "week": null,
+   "desc": null,
+   "web": "https://palazzocitterio.org/",
+   "wikidata": "Q112138733",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/4610_-_Milano_-_Via_Brera_-_Palazzo_Citterio_-_Foto_Giovanni_Dall%27Orto%2C_3-Jan-2008.jpg/960px-4610_-_Milano_-_Via_Brera_-_Palazzo_Citterio_-_Foto_Giovanni_Dall%27Orto%2C_3-Jan-2008.jpg",
+    "w": 800,
+    "h": 1206,
+    "by": "Giovanni Dall'Orto",
+    "lic": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:4610_-_Milano_-_Via_Brera_-_Palazzo_Citterio_-_Foto_Giovanni_Dall%27Orto,_3-Jan-2008.jpg"
+   }
+  },
+  {
+   "id": "w27755673",
+   "name": {
+    "de": "Pusterla di Sant'Ambrogio",
+    "tr": "Pusterla di Sant'Ambrogio",
+    "en": "Pusterla di Sant'Ambrogio"
+   },
+   "lat": 45.46198,
+   "lon": 9.17384,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 25,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1241706",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Pusterla_di_Sant%27Ambrogio_-_Milan_-_facciata_esterna_-_02.JPG/960px-Pusterla_di_Sant%27Ambrogio_-_Milan_-_facciata_esterna_-_02.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Stefano Stabile",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pusterla_di_Sant%27Ambrogio_-_Milan_-_facciata_esterna_-_02.JPG"
+   }
+  },
+  {
+   "id": "w404140203",
+   "name": {
+    "de": "Corvetto",
+    "tr": "Corvetto",
+    "en": "Corvetto"
+   },
+   "lat": 45.43443,
+   "lon": 9.22601,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 25,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q25408772",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Milano_-_piazza_Angilberto_II.jpg/960px-Milano_-_piazza_Angilberto_II.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "FlavMi",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_-_piazza_Angilberto_II.jpg"
+   }
+  },
+  {
+   "id": "w945124617",
+   "name": {
+    "de": "Parco Emilio Alessandrini",
+    "tr": "Parco Emilio Alessandrini",
+    "en": "Parco Alessandrini"
+   },
+   "lat": 45.44952,
+   "lon": 9.2267,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 25,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3895396",
+   "img": null
+  },
+  {
+   "id": "r6280979",
+   "name": {
+    "de": "Palazzo Saporiti",
+    "tr": "Palazzo Saporiti",
+    "en": "Palazzo Saporiti"
+   },
+   "lat": 45.47157,
+   "lon": 9.20276,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 25,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q734359",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/9039_-_Milano%2C_Corso_Venezia_-_Giovanni_Perego%2C_Palazzo_Saporiti_%281812%29_-_Foto_Giovanni_Dall%27Orto_22-Apr-2007.jpg/960px-9039_-_Milano%2C_Corso_Venezia_-_Giovanni_Perego%2C_Palazzo_Saporiti_%281812%29_-_Foto_Giovanni_Dall%27Orto_22-Apr-2007.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "G.dallorto",
+    "lic": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:9039_-_Milano,_Corso_Venezia_-_Giovanni_Perego,_Palazzo_Saporiti_(1812)_-_Foto_Giovanni_Dall%27Orto_22-Apr-2007.jpg"
+   }
+  },
+  {
+   "id": "r18237430",
+   "name": {
+    "de": "Torre Branca",
+    "tr": "Branca Kulesi",
+    "en": "Branca Tower"
+   },
+   "lat": 45.47329,
+   "lon": 9.17288,
+   "cats": [
+    "view"
+   ],
+   "pop": 25,
+   "visit": 25,
+   "hours": "We 10:30-12:30,16:00-18:30; Sa 10:30-13:00,15:00-18:30,20:30-24:00; Su 10:30-14:00,14:30-19:00; May 15-Sep 15 Tu,Th,Fr 15:00-19:00,20:30-24:00; May 15-Sep 15 We 10:30-12:30,15:00-19:00,20:30-24:00; May 15-Sep 15 Sa,Su 10:30-14:00,14:30-19:30,20:30-24:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      630,
+      750
+     ],
+     [
+      960,
+      1110
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      630,
+      780
+     ],
+     [
+      900,
+      1110
+     ],
+     [
+      1230,
+      1440
+     ]
+    ],
+    [
+     [
+      630,
+      840
+     ],
+     [
+      870,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museobranca.it/torre-branca/",
+   "wikidata": "Q2444521",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Milano_Torre_Branca.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Arbalete",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Torre_Branca.JPG"
+   }
+  },
+  {
+   "id": "n461715328",
+   "name": {
+    "de": "Monte Stella",
+    "tr": "Monte Stella",
+    "en": "Monte Stella"
+   },
+   "lat": 45.49088,
+   "lon": 9.13448,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 23,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3862045",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Monte_stella_027.JPG/960px-Monte_stella_027.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Yorick39",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Monte_stella_027.JPG"
+   }
+  },
+  {
+   "id": "n2662637575",
+   "name": {
+    "de": "Terme Erculee",
+    "tr": "Terme Erculee",
+    "en": "Terme Erculee"
+   },
+   "lat": 45.46497,
+   "lon": 9.19591,
+   "cats": [
+    "history"
+   ],
+   "pop": 23,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3984381",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/2740_-_Milano_-_Avanzi_delle_Terme_Erculee_-_Foto_Giovanni_Dall%27Orto%2C_22-Feb-2008.jpg/960px-2740_-_Milano_-_Avanzi_delle_Terme_Erculee_-_Foto_Giovanni_Dall%27Orto%2C_22-Feb-2008.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "G.dallorto",
+    "lic": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:2740_-_Milano_-_Avanzi_delle_Terme_Erculee_-_Foto_Giovanni_Dall%27Orto,_22-Feb-2008.jpg"
+   }
+  },
+  {
+   "id": "n4546868687",
+   "name": {
+    "de": "Centro Direzionale",
+    "tr": "Centro Direzionale di Milano",
+    "en": "Centro Direzionale di Milano"
+   },
+   "lat": 45.48478,
+   "lon": 9.19616,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 23,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3664701",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Milan_Porta_Nuova_business_district_by_night.jpg/960px-Milan_Porta_Nuova_business_district_by_night.jpg",
+    "w": 800,
+    "h": 421,
+    "by": "http://www.dhub.com/#/home",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milan_Porta_Nuova_business_district_by_night.jpg"
+   }
+  },
+  {
+   "id": "n4675208443",
+   "name": {
+    "de": "Porta Vigentina",
+    "tr": "Porta Vigentina",
+    "en": "Porta Vigentina"
+   },
+   "lat": 45.452,
+   "lon": 9.19655,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 23,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3878824",
+   "img": null
+  },
+  {
+   "id": "n4897708750",
+   "name": {
+    "de": "Leonardo3 Museum - Il Mondo di Leonardo",
+    "tr": "Leonardo3 Museum - Il Mondo di Leonardo",
+    "en": "Leonardo3 Museum – The World of Leonardo"
+   },
+   "lat": 45.46653,
+   "lon": 9.18971,
+   "cats": [
+    "museum"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-18:00; Sa-Su, PH 09:30-20:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.leonardo3.net",
+   "wikidata": "Q55832575",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Leonardo3_Museum.jpg/960px-Leonardo3_Museum.jpg",
+    "w": 800,
+    "h": 1198,
+    "by": "Lyla2016",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Leonardo3_Museum.jpg"
+   }
+  },
+  {
+   "id": "n6808345598",
+   "name": {
+    "de": "Fontana a Pinocchio",
+    "tr": "Fontana a Pinocchio",
+    "en": "Fontana a Pinocchio"
+   },
+   "lat": 45.46794,
+   "lon": 9.21367,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 23,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3747330",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Monumento_a_Pinocchio_-_Milano.jpg/960px-Monumento_a_Pinocchio_-_Milano.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Sordelli",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Monumento_a_Pinocchio_-_Milano.jpg"
+   }
+  },
+  {
+   "id": "n7171859575",
+   "name": {
+    "de": "Museo del viaggio Fabrizio De André",
+    "tr": "Museo del viaggio Fabrizio De André",
+    "en": "Museum Fabrizio De André"
+   },
+   "lat": 45.42876,
+   "lon": 9.25004,
+   "cats": [
+    "museum"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": "Th 15:00-19:00",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://museodelviaggiorom.blogspot.com",
+   "wikidata": "Q84030844",
+   "img": null
+  },
+  {
+   "id": "n8071498092",
+   "name": {
+    "de": "Bagutto",
+    "tr": "Bagutto",
+    "en": "Antica Trattoria Bagutto"
+   },
+   "lat": 45.44416,
+   "lon": 9.26095,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 23,
+   "visit": 75,
+   "hours": "Mo-Fr 12:15-14:45,19:15-22:45; Sa 19:15-23:00; Su off",
+   "week": [
+    [
+     [
+      735,
+      885
+     ],
+     [
+      1155,
+      1365
+     ]
+    ],
+    [
+     [
+      735,
+      885
+     ],
+     [
+      1155,
+      1365
+     ]
+    ],
+    [
+     [
+      735,
+      885
+     ],
+     [
+      1155,
+      1365
+     ]
+    ],
+    [
+     [
+      735,
+      885
+     ],
+     [
+      1155,
+      1365
+     ]
+    ],
+    [
+     [
+      735,
+      885
+     ],
+     [
+      1155,
+      1365
+     ]
+    ],
+    [
+     [
+      1155,
+      1380
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16527177",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/74/Antica_trattoria_Bagutto.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Antica Trattoria \"Bagutto\"",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Antica_trattoria_Bagutto.jpg"
+   }
+  },
+  {
+   "id": "n9551726355",
+   "name": {
+    "de": "Antiquarium Alda Levi",
+    "tr": "Antiquarium Alda Levi",
+    "en": "Milan Antiquarium"
+   },
+   "lat": 45.45775,
+   "lon": 9.17965,
+   "cats": [
+    "museum"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": "Tu-Sa 10:00-15:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      900
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.museoarcheologicomilano.it/oltre-il-museo/antiquarium-alda-levi",
+   "wikidata": "Q2853355",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Antiquarium_Alda_Levi_%28Milan%29_-_Cloister.jpg/960px-Antiquarium_Alda_Levi_%28Milan%29_-_Cloister.jpg",
+    "w": 800,
+    "h": 307,
+    "by": "Nicopedia",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Antiquarium_Alda_Levi_(Milan)_-_Cloister.jpg"
+   }
+  },
+  {
+   "id": "n9571016844",
+   "name": {
+    "de": "Museo Martinitt e Stelline",
+    "tr": "Museo Martinitt e Stelline",
+    "en": "Museo Martinitt e Stelline"
+   },
+   "lat": 45.46565,
+   "lon": 9.17347,
+   "cats": [
+    "museum"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": "Tu-Sa 10:30-18:30; Su[1] 10:30-18:30; Jan 01,Apr 25,May 01,Aug,Nov 01,Dec 25,26",
+   "week": [
+    [],
+    [
+     [
+      630,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museomartinittestelline.it/",
+   "wikidata": "Q3972975",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Museo_Martinitt_e_Stelline_-_sala_1_installazione_Come_diventare_Martinitt_e_Stelline.jpg/960px-Museo_Martinitt_e_Stelline_-_sala_1_installazione_Come_diventare_Martinitt_e_Stelline.jpg",
+    "w": 800,
+    "h": 774,
+    "by": "Museo Martinitt e Stelline",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_Martinitt_e_Stelline_-_sala_1_installazione_Come_diventare_Martinitt_e_Stelline.jpg"
+   }
+  },
+  {
+   "id": "n10676509698",
+   "name": {
+    "de": "Circo Romano",
+    "tr": "Circo Romano",
+    "en": "Milan Circo romano"
+   },
+   "lat": 45.46401,
+   "lon": 9.18024,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 23,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q545495",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/64/Torre_del_Circo_di_Massimiano_Milano.jpg",
+    "w": 800,
+    "h": 1201,
+    "by": "No machine-readable author provided. Paolobon140 assumed (based on copyright cla",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Torre_del_Circo_di_Massimiano_Milano.jpg"
+   }
+  },
+  {
+   "id": "n11048341427",
+   "name": {
+    "de": "Porta Lodovica",
+    "tr": "Porta Lodovica",
+    "en": "Porta Lodovica"
+   },
+   "lat": 45.45208,
+   "lon": 9.18662,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 23,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3878748",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Milano%2C_Porta_Lodovica_01.jpg",
+    "w": 800,
+    "h": 479,
+    "by": "Unknown authorUnknown author",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano,_Porta_Lodovica_01.jpg"
+   }
+  },
+  {
+   "id": "w4519679",
+   "name": {
+    "de": "Villa Imperiale",
+    "tr": "Villa Imperiale",
+    "en": "Ancient Roman imperial palace of Milan"
+   },
+   "lat": 45.46512,
+   "lon": 9.18053,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 23,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3891628",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/ImperialpalaceMilan.jpg/960px-ImperialpalaceMilan.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Lorenzo Fratti",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ImperialpalaceMilan.jpg"
+   }
+  },
+  {
+   "id": "w124242933",
+   "name": {
+    "de": "Palazzina Appiani",
+    "tr": "Palazzina Appiani",
+    "en": "Palazzina Appiani"
+   },
+   "lat": 45.47539,
+   "lon": 9.17845,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 23,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://fondoambiente.it/luoghi/palazzina-appiani",
+   "wikidata": "Q104864941",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Facciata_Palazzina_Appiani.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Marchesa02",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Facciata_Palazzina_Appiani.jpg"
+   }
+  },
+  {
+   "id": "w222783160",
+   "name": {
+    "de": "Vettabbia-Park",
+    "tr": "Parco della Vettabbia",
+    "en": "Vettabbia Park"
+   },
+   "lat": 45.4228,
+   "lon": 9.22748,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 23,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q42298338",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Parco_della_Vettabbia_a_Milano.jpg/960px-Parco_della_Vettabbia_a_Milano.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Terramargia",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parco_della_Vettabbia_a_Milano.jpg"
+   }
+  },
+  {
+   "id": "r13954278",
+   "name": {
+    "de": "Parco Forlanini",
+    "tr": "Parco Forlanini",
+    "en": "Parco Forlanini"
+   },
+   "lat": 45.46593,
+   "lon": 9.26197,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 23,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3895399",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Forlanini_monlu%C3%A8_011.JPG/960px-Forlanini_monlu%C3%A8_011.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Yorick39",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Forlanini_monlu%C3%A8_011.JPG"
+   }
+  },
+  {
+   "id": "r13956213",
+   "name": {
+    "de": "Parco Lambro",
+    "tr": "Parco Lambro",
+    "en": "Parco Lambro"
+   },
+   "lat": 45.49686,
+   "lon": 9.2475,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 23,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3895415",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Lambro_parco_Lambro_035.JPG/960px-Lambro_parco_Lambro_035.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Yorick39",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lambro_parco_Lambro_035.JPG"
+   }
+  },
+  {
+   "id": "n9560662874",
+   "name": {
+    "de": "Museo delle Arti Decorative",
+    "tr": "Museo delle Arti Decorative",
+    "en": "Museo delle Arti Decorative"
+   },
+   "lat": 45.4704,
+   "lon": 9.17819,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 21,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:30; Mo off; Jan 1 off; May 1 off; Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://artidecorative.milanocastello.it/",
+   "wikidata": "Q3678765",
+   "img": null
+  },
+  {
+   "id": "n487236337",
+   "name": {
+    "de": "Monluè",
+    "tr": "Monluè",
+    "en": "Monluè"
+   },
+   "lat": 45.45662,
+   "lon": 9.2542,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3860903",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Forlanini_monlu%C3%A8_018.JPG/960px-Forlanini_monlu%C3%A8_018.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Yorick39",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Forlanini_monlu%C3%A8_018.JPG"
+   }
+  },
+  {
+   "id": "n1003848278",
+   "name": {
+    "de": "Studio Museo Francesco Messina",
+    "tr": "Studio Museo Francesco Messina",
+    "en": "Museo Francesco Messina"
+   },
+   "lat": 45.46096,
+   "lon": 9.18164,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:30; Mo off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.studiomuseofrancescomessina.it/",
+   "wikidata": "Q16337874",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Milano_-_ex_chiesa_di_san_Sisto_-_2026-09-13_14-55-03_001.jpg/960px-Milano_-_ex_chiesa_di_san_Sisto_-_2026-09-13_14-55-03_001.jpg",
+    "w": 800,
+    "h": 1063,
+    "by": "Sciking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_-_ex_chiesa_di_san_Sisto_-_2026-09-13_14-55-03_001.jpg"
+   }
+  },
+  {
+   "id": "n2119893075",
+   "name": {
+    "de": "Santa Giulia",
+    "tr": "Milano Santa Giulia",
+    "en": "Milano Santa Giulia"
+   },
+   "lat": 45.43625,
+   "lon": 9.24311,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3857803",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Milano_via_del_Futurismo.JPG/960px-Milano_via_del_Futurismo.JPG",
+    "w": 800,
+    "h": 599,
+    "by": "Arbalete",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_via_del_Futurismo.JPG"
+   }
+  },
+  {
+   "id": "n3486627427",
+   "name": {
+    "de": "Quartiere Varesina",
+    "tr": "Quartiere Varesina",
+    "en": "Quartiere Varesina"
+   },
+   "lat": 45.49787,
+   "lon": 9.14736,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3927208",
+   "img": null
+  },
+  {
+   "id": "n3780582358",
+   "name": {
+    "de": "Segnano",
+    "tr": "Segnano",
+    "en": "Segnano"
+   },
+   "lat": 45.507,
+   "lon": 9.20753,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3954305",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Milano_-_quartiere_Segnano_-_via_Comune_Antico.JPG/960px-Milano_-_quartiere_Segnano_-_via_Comune_Antico.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Arbalete",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_-_quartiere_Segnano_-_via_Comune_Antico.JPG"
+   }
+  },
+  {
+   "id": "n4450179834",
+   "name": {
+    "de": "Verziere",
+    "tr": "Verziere",
+    "en": "Verziere"
+   },
+   "lat": 45.46309,
+   "lon": 9.19692,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4010310",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Verziere_%281%29.jpg/960px-Verziere_%281%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Sordelli",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Verziere_(1).jpg"
+   }
+  },
+  {
+   "id": "n6060106486",
+   "name": {
+    "de": "Fonderia Napoleonica Eugenia",
+    "tr": "Fonderia Napoleonica Eugenia",
+    "en": "Fonderia Barigozzi"
+   },
+   "lat": 45.49296,
+   "lon": 9.18754,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": "Sa 11:00-19:00; Su 10:00-19:00; Mo-Fr off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.fonderianapoleonica.it/",
+   "wikidata": "Q3747250",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Marchio_Barigozzi_Cornaredo.JPG/960px-Marchio_Barigozzi_Cornaredo.JPG",
+    "w": 800,
+    "h": 487,
+    "by": "Bele92 at Italian Wikipedia",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marchio_Barigozzi_Cornaredo.JPG"
+   }
+  },
+  {
+   "id": "n7784412616",
+   "name": {
+    "de": "Quartiere Maggiolina",
+    "tr": "Maggiolina",
+    "en": "Maggiolina"
+   },
+   "lat": 45.49264,
+   "lon": 9.20093,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3843143",
+   "img": null
+  },
+  {
+   "id": "n12352410157",
+   "name": {
+    "de": "AEMuseum",
+    "tr": "AEMuseum",
+    "en": "AEMuseum"
+   },
+   "lat": 45.46233,
+   "lon": 9.15903,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q131277854",
+   "img": null
+  },
+  {
+   "id": "w4615454",
+   "name": {
+    "de": "Giardini Don Luigi Giussani",
+    "tr": "Giardini Don Luigi Giussani",
+    "en": "Don Giussani Park"
+   },
+   "lat": 45.45792,
+   "lon": 9.1664,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3895388",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Milano_Parco_don_Giussani.jpg/960px-Milano_Parco_don_Giussani.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Yorick39",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Parco_don_Giussani.jpg"
+   }
+  },
+  {
+   "id": "w26012019",
+   "name": {
+    "de": "Parco della Lambretta",
+    "tr": "Parco della Lambretta",
+    "en": "Parco della Lambretta"
+   },
+   "lat": 45.47979,
+   "lon": 9.25223,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3895515",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Milano_-_parco_della_Lambretta_-_03.jpg/960px-Milano_-_parco_della_Lambretta_-_03.jpg",
+    "w": 800,
+    "h": 547,
+    "by": "Yorick39",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_-_parco_della_Lambretta_-_03.jpg"
+   }
+  },
+  {
+   "id": "w27755672",
+   "name": {
+    "de": "Tempio della Vittoria",
+    "tr": "Tempio della Vittoria",
+    "en": "Tempio della Vittoria"
+   },
+   "lat": 45.46323,
+   "lon": 9.17563,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 20,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3944597",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Milano%2C_tempio_della_vittoria%2C_01.jpg/960px-Milano%2C_tempio_della_vittoria%2C_01.jpg",
+    "w": 800,
+    "h": 1314,
+    "by": "Sailko",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano,_tempio_della_vittoria,_01.jpg"
+   }
+  },
+  {
+   "id": "w36458137",
+   "name": {
+    "de": "Porta Volta",
+    "tr": "Volta Kapısı",
+    "en": "Porta Volta"
+   },
+   "lat": 45.48192,
+   "lon": 9.18219,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 20,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3879055",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Porta_volta.jpg/960px-Porta_volta.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Simone Priori",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Porta_volta.jpg"
+   }
+  },
+  {
+   "id": "w37042445",
+   "name": {
+    "de": "Parco Alessandrina Ravizza",
+    "tr": "Parco Alessandrina Ravizza",
+    "en": "Ravizza Park"
+   },
+   "lat": 45.44748,
+   "lon": 9.1925,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3895365",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Milano_parco_Ravizza_1.jpg/960px-Milano_parco_Ravizza_1.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Yorick39",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_parco_Ravizza_1.jpg"
+   }
+  },
+  {
+   "id": "w37697915",
+   "name": {
+    "de": "Giardini Perego",
+    "tr": "Giardini Perego",
+    "en": "Giardini Perego"
+   },
+   "lat": 45.47208,
+   "lon": 9.19206,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": "Nov-Feb: Mo-Su,PH 07:00-19:00; Mar: Mo-Su,PH 07:00-20:00; Apr: Mo-Su,PH 07:00-21:00; May-Sep: Mo-Su,PH 07:00-22:00; Oct: Mo-Su,PH 07:00-21:00",
+   "week": [
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.comune.milano.it/aree-tematiche/verde/verde-pubblico/parchi-cittadini/giardino-perego",
+   "wikidata": "Q3763867",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Mailand%2C_Giardini_Perego.jpg/960px-Mailand%2C_Giardini_Perego.jpg",
+    "w": 800,
+    "h": 449,
+    "by": "Lantus (talk)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mailand,_Giardini_Perego.jpg"
+   }
+  },
+  {
+   "id": "w58218030",
+   "name": {
+    "de": "Palazzo Trivulzio",
+    "tr": "Palazzo Trivulzio",
+    "en": "Palazzo Trivulzio"
+   },
+   "lat": 45.46059,
+   "lon": 9.18608,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 20,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3891018",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/IMG_5157_-_Milano_-_Palazzo_Trivulzio_in_piazza_sant%27Alessandro_-_Foto_Giovanni_Dall%27Orto_-_17_febr._2007.jpg/960px-IMG_5157_-_Milano_-_Palazzo_Trivulzio_in_piazza_sant%27Alessandro_-_Foto_Giovanni_Dall%27Orto_-_17_febr._2007.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "No machine-readable author provided. G.dallorto assumed (based on copyright clai",
+    "lic": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:IMG_5157_-_Milano_-_Palazzo_Trivulzio_in_piazza_sant%27Alessandro_-_Foto_Giovanni_Dall%27Orto_-_17_febr._2007.jpg"
+   }
+  },
+  {
+   "id": "w253820771",
+   "name": {
+    "de": "Monumento alle Cinque Giornate di Milano",
+    "tr": "Monumento alle Cinque Giornate di Milano",
+    "en": "Monument of the Five Days of Milan"
+   },
+   "lat": 45.46227,
+   "lon": 9.20715,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 20,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1179141",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/0318_-_Milano_-_Giuseppe_Grandi_%281843-1894%29_-_Monumento_alle_5_giornate%2C_%281895%29_-_Foto_Giovanni_Dall%27Orto.jpg/960px-0318_-_Milano_-_Giuseppe_Grandi_%281843-1894%29_-_Monumento_alle_5_giornate%2C_%281895%29_-_Foto_Giovanni_Dall%27Orto.jpg",
+    "w": 800,
+    "h": 1205,
+    "by": "Giovanni Dall'Orto",
+    "lic": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:0318_-_Milano_-_Giuseppe_Grandi_(1843-1894)_-_Monumento_alle_5_giornate,_(1895)_-_Foto_Giovanni_Dall%27Orto.jpg"
+   }
+  },
+  {
+   "id": "w290695600",
+   "name": {
+    "de": "Giardino della Guastalla",
+    "tr": "Giardino della Guastalla",
+    "en": "Guastalla gardens"
+   },
+   "lat": 45.46005,
+   "lon": 9.19706,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": "Jan-Feb: 07:00-19:00; Mar: 07:00-20:00; Apr: 07:00-21:00; May-Sep: 07:00-22:00; Oct: 07:00-21:00; Nov-Dec: 07:00-19:00",
+   "week": [
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3763817",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/61/7212MilanoGiardinoGuastalla.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Geobia",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:7212MilanoGiardinoGuastalla.JPG"
+   }
+  },
+  {
+   "id": "w404140187",
+   "name": {
+    "de": "Morivione",
+    "tr": "Morivione",
+    "en": "Morivione"
+   },
+   "lat": 45.44066,
+   "lon": 9.19418,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3863029",
+   "img": null
+  },
+  {
+   "id": "w451951405",
+   "name": {
+    "de": "Parco Andrea Campagna",
+    "tr": "Parco Andrea Campagna",
+    "en": "Andrea Campagna Park"
+   },
+   "lat": 45.43573,
+   "lon": 9.14285,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1193746",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Milano_parco_Andrea_Campagna_alberi.jpg/960px-Milano_parco_Andrea_Campagna_alberi.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Yorick39",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_parco_Andrea_Campagna_alberi.jpg"
+   }
+  },
+  {
+   "id": "r368365",
+   "name": {
+    "de": "Palazzo Casati Stampa di Soncino",
+    "tr": "Palazzo Casati Stampa di Soncino",
+    "en": "Palazzo Stampa di Soncino"
+   },
+   "lat": 45.46034,
+   "lon": 9.18307,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 20,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1228255",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/IMG_6689_-_Milano_-_Torre_di_Palazzo_Stampa_di_Soncino_-_Foto_Giovanni_Dall%27Orto_-_8-Mar-2007.jpg/960px-IMG_6689_-_Milano_-_Torre_di_Palazzo_Stampa_di_Soncino_-_Foto_Giovanni_Dall%27Orto_-_8-Mar-2007.jpg",
+    "w": 800,
+    "h": 1205,
+    "by": "G.dallorto",
+    "lic": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:IMG_6689_-_Milano_-_Torre_di_Palazzo_Stampa_di_Soncino_-_Foto_Giovanni_Dall%27Orto_-_8-Mar-2007.jpg"
+   }
+  },
+  {
+   "id": "r2640696",
+   "name": {
+    "de": "Palazzo Clerici",
+    "tr": "Palazzo Clerici",
+    "en": "Clerici Palace"
+   },
+   "lat": 45.46679,
+   "lon": 9.18691,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 20,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q737912",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Milano_-_Palazzo_Clerici_-_Facciata.JPG/960px-Milano_-_Palazzo_Clerici_-_Facciata.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Eugenio Menescardi",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_-_Palazzo_Clerici_-_Facciata.JPG"
+   }
+  },
+  {
+   "id": "r6008770",
+   "name": {
+    "de": "Palazzo Orsini",
+    "tr": "Palazzo Orsini",
+    "en": "Palazzo Orsini"
+   },
+   "lat": 45.47118,
+   "lon": 9.19057,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 20,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16586266",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Palazzo_Orsini_MI.jpg/960px-Palazzo_Orsini_MI.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Orric",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Orsini_MI.jpg"
+   }
+  },
+  {
+   "id": "r6497902",
+   "name": {
+    "de": "Palazzo Spinola",
+    "tr": "Palazzo Spinola",
+    "en": "Palazzo Spinola"
+   },
+   "lat": 45.46598,
+   "lon": 9.19406,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 20,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3890940",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Milano_-_palazzo_Spinola_-_facciata.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Arbalete",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_-_palazzo_Spinola_-_facciata.jpg"
+   }
+  },
+  {
+   "id": "r6711804",
+   "name": {
+    "de": "QT8",
+    "tr": "QT8",
+    "en": "QT8"
+   },
+   "lat": 45.48614,
+   "lon": 9.13718,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3926245",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Qt8-Milano.jpg/960px-Qt8-Milano.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "Goldmund100",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Qt8-Milano.jpg"
+   }
+  },
+  {
+   "id": "r7034378",
+   "name": {
+    "de": "Palazzo Annoni",
+    "tr": "Palazzo Annoni",
+    "en": "Palazzo Annoni"
+   },
+   "lat": 45.45971,
+   "lon": 9.18918,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 20,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q533422",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/0554_-_Milano_-_Fr._Maria_Richini%2C_Palazzo_Annoni_%281631%29_-_Foto_Giovanni_Dall%27Orto_5-May-2007.jpg/960px-0554_-_Milano_-_Fr._Maria_Richini%2C_Palazzo_Annoni_%281631%29_-_Foto_Giovanni_Dall%27Orto_5-May-2007.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "G.dallorto",
+    "lic": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:0554_-_Milano_-_Fr._Maria_Richini,_Palazzo_Annoni_(1631)_-_Foto_Giovanni_Dall%27Orto_5-May-2007.jpg"
+   }
+  },
+  {
+   "id": "r10692161",
+   "name": {
+    "de": "Parco Monluè",
+    "tr": "Parco Monluè",
+    "en": "parco Monluè"
+   },
+   "lat": 45.45738,
+   "lon": 9.25559,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3895419",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Milano_-_parco_Monlu%C3%A8_-_01.jpg/960px-Milano_-_parco_Monlu%C3%A8_-_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Yorick39",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_-_parco_Monlu%C3%A8_-_01.jpg"
+   }
+  },
+  {
+   "id": "r15893019",
+   "name": {
+    "de": "Parco Guido Galli",
+    "tr": "Parco Guido Galli",
+    "en": "parco Guido Galli"
+   },
+   "lat": 45.45533,
+   "lon": 9.23963,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3895406",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Milano_parco_Guido_Galli_1.jpg/960px-Milano_parco_Guido_Galli_1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Yorick39",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_parco_Guido_Galli_1.jpg"
+   }
+  },
+  {
+   "id": "r20660214",
+   "name": {
+    "de": "Parco agricolo del Ticinello",
+    "tr": "Parco agricolo del Ticinello",
+    "en": "Ticinello park"
+   },
+   "lat": 45.42197,
+   "lon": 9.18683,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3895361",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Parchi_a_Milano052.JPG/960px-Parchi_a_Milano052.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Yorick39",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parchi_a_Milano052.JPG"
+   }
+  },
+  {
+   "id": "n9571051169",
+   "name": {
+    "de": "Museo storico dei vigili del fuoco di Milano",
+    "tr": "Museo storico dei vigili del fuoco di Milano",
+    "en": "Museo storico dei vigili del fuoco di Milano"
+   },
+   "lat": 45.48423,
+   "lon": 9.17453,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.museovvfmilano.it/",
+   "wikidata": "Q16337855",
+   "img": null
+  },
+  {
+   "id": "n487236247",
+   "name": {
+    "de": "Cavriano",
+    "tr": "Cavriano",
+    "en": "Cavriano"
+   },
+   "lat": 45.46874,
+   "lon": 9.24126,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 18,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1109393",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Milano%2C_Cavriano_VL01.JPG/960px-Milano%2C_Cavriano_VL01.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Van Loon",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano,_Cavriano_VL01.JPG"
+   }
+  },
+  {
+   "id": "n1652687562",
+   "name": {
+    "de": "Bar Basso",
+    "tr": "Bar Basso",
+    "en": "Bar Basso"
+   },
+   "lat": 45.47677,
+   "lon": 9.21758,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 18,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.barbasso.com/",
+   "wikidata": "Q2404922",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Bar_Basso.jpg/960px-Bar_Basso.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Jwslubbock",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bar_Basso.jpg"
+   }
+  },
+  {
+   "id": "n2409671784",
+   "name": {
+    "de": "Teatro Romano",
+    "tr": "Roma Tiyatrosu, Milan",
+    "en": "Roman Theatre of Milan"
+   },
+   "lat": 45.46532,
+   "lon": 9.18284,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 18,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3982368",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Lapide_del_teatro_romano_a_Palazzo_Mezzanotte.jpg/960px-Lapide_del_teatro_romano_a_Palazzo_Mezzanotte.jpg",
+    "w": 800,
+    "h": 585,
+    "by": "Unknown authorUnknown author",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lapide_del_teatro_romano_a_Palazzo_Mezzanotte.jpg"
+   }
+  },
+  {
+   "id": "n2915890116",
+   "name": {
+    "de": "Schreibmaschinenmuseum",
+    "tr": "Museo della Macchina da Scrivere",
+    "en": "Museo Macchina da Scrivere"
+   },
+   "lat": 45.4946,
+   "lon": 9.18726,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Tu, Fr, Sa 15:00-19:00",
+   "week": [
+    [],
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.museodellamacchinadascrivere.org/",
+   "wikidata": "Q72177603",
+   "img": null
+  },
+  {
+   "id": "n9570889992",
+   "name": {
+    "de": "Museo del Profumo",
+    "tr": "Museo del Profumo",
+    "en": "Museo del Profumo"
+   },
+   "lat": 45.48887,
+   "lon": 9.17069,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Mo-Su 10:00, 15:00 \"by appointment\"",
+   "week": null,
+   "desc": null,
+   "web": "https://museodelprofumo.it/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w5052140",
+   "name": {
+    "de": "Parco Vittorio Formentano",
+    "tr": "Parco Vittorio Formentano",
+    "en": "Vittorio Formentano Park"
+   },
+   "lat": 45.46034,
+   "lon": 9.21574,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3895455",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Parco_palazzina_liberty_024.JPG/960px-Parco_palazzina_liberty_024.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Yorick39",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parco_palazzina_liberty_024.JPG"
+   }
+  },
+  {
+   "id": "w23119235",
+   "name": {
+    "de": "Giardino Alberto Moravia",
+    "tr": "Giardino Alberto Moravia",
+    "en": "Alberto Moravia Garden"
+   },
+   "lat": 45.45604,
+   "lon": 9.12659,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3763845",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Milano_giardino_Alberto_Moravia_1.jpg/960px-Milano_giardino_Alberto_Moravia_1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Yorick39",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_giardino_Alberto_Moravia_1.jpg"
+   }
+  },
+  {
+   "id": "w23157937",
+   "name": {
+    "de": "Parco Trotter",
+    "tr": "Parco Trotter",
+    "en": "Trotter park"
+   },
+   "lat": 45.49451,
+   "lon": 9.22394,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": "Oct-Mar Mo-Fr 16:30-19:00; Oct-Mar Sa-Su 08:30-19:00; Apr-Jun Mo-Fr 16:30-21:00; Apr-Jun Sa-Su 07:00-21:00; Jul Mo-Fr 16:30-22:00; Jul Sa-Su 07:00-22:00; Aug 07:00-22:00; Sep Mo-Fr 16:30-21:00; Sep Sa-Su 07:00-21:00",
+   "week": [
+    [
+     [
+      990,
+      1140
+     ]
+    ],
+    [
+     [
+      990,
+      1140
+     ]
+    ],
+    [
+     [
+      990,
+      1140
+     ]
+    ],
+    [
+     [
+      990,
+      1140
+     ]
+    ],
+    [
+     [
+      990,
+      1140
+     ]
+    ],
+    [
+     [
+      510,
+      1140
+     ]
+    ],
+    [
+     [
+      510,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3895447",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Trotter_133.JPG/960px-Trotter_133.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Yorick39",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Trotter_133.JPG"
+   }
+  },
+  {
+   "id": "w25670573",
+   "name": {
+    "de": "Parco di Villa Finzi",
+    "tr": "Parco di Villa Finzi",
+    "en": "parco di Villa Finzi"
+   },
+   "lat": 45.50518,
+   "lon": 9.21947,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": "Mo-Su,PH 07:00-20:30",
+   "week": [
+    [
+     [
+      420,
+      1230
+     ]
+    ],
+    [
+     [
+      420,
+      1230
+     ]
+    ],
+    [
+     [
+      420,
+      1230
+     ]
+    ],
+    [
+     [
+      420,
+      1230
+     ]
+    ],
+    [
+     [
+      420,
+      1230
+     ]
+    ],
+    [
+     [
+      420,
+      1230
+     ]
+    ],
+    [
+     [
+      420,
+      1230
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3895580",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Milano_Villa_Finzi_albero.jpg/960px-Milano_Villa_Finzi_albero.jpg",
+    "w": 800,
+    "h": 958,
+    "by": "Yorick39",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_Villa_Finzi_albero.jpg"
+   }
+  },
+  {
+   "id": "w42130418",
+   "name": {
+    "de": "Casa degli artisti",
+    "tr": "Casa degli artisti",
+    "en": "Casa degli Artisti"
+   },
+   "lat": 45.47674,
+   "lon": 9.18335,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.casadegliartisti.net/",
+   "wikidata": "Q3661195",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/5_CASA_DEGLI_ARTISTI.jpg/960px-5_CASA_DEGLI_ARTISTI.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Alberto albertini",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:5_CASA_DEGLI_ARTISTI.jpg"
+   }
+  },
+  {
+   "id": "w45953209",
+   "name": {
+    "de": "Giardino Oriana Fallaci",
+    "tr": "Giardino Oriana Fallaci",
+    "en": "Garden Oriana Fallaci"
+   },
+   "lat": 45.45349,
+   "lon": 9.19432,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q17494629",
+   "img": null
+  },
+  {
+   "id": "w64097525",
+   "name": {
+    "de": "Orto botanico Universitario \"Cascina Rosa\"",
+    "tr": "Orto botanico Universitario \"Cascina Rosa\"",
+    "en": "Orto Botanico Città Studi"
+   },
+   "lat": 45.4745,
+   "lon": 9.23554,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": "Mo-Th 12:00-17:00; Fr 12:00-16:00",
+   "week": [
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://ortibotanici.unimi.it/orto-botanico-citta-studi/",
+   "wikidata": "Q7105072",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Orto_botanico_Universitario_%22Cascina_Rosa%22.jpg/960px-Orto_botanico_Universitario_%22Cascina_Rosa%22.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Jwslubbock",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Orto_botanico_Universitario_%22Cascina_Rosa%22.jpg"
+   }
+  },
+  {
+   "id": "w166616181",
+   "name": {
+    "de": "Statua di San Francesco d'Assisi",
+    "tr": "Statua di San Francesco d'Assisi",
+    "en": "Monument to Saint Francis of Assisi"
+   },
+   "lat": 45.46791,
+   "lon": 9.21073,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 18,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16579821",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Milano_-_piazza_Risorgimento.jpg/960px-Milano_-_piazza_Risorgimento.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Arbalete",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_-_piazza_Risorgimento.jpg"
+   }
+  },
+  {
+   "id": "w204323019",
+   "name": {
+    "de": "Casa Galimberti",
+    "tr": "Casa Galimberti",
+    "en": "Casa Galimberti"
+   },
+   "lat": 45.47469,
+   "lon": 9.20705,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 18,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q376810",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Malpighi3_3.JPG/960px-Malpighi3_3.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "MSacerdoti",
+    "lic": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:Malpighi3_3.JPG"
+   }
+  },
+  {
+   "id": "r36491",
+   "name": {
+    "de": "Palazzo del Capitano di Giustizia",
+    "tr": "Palazzo del Capitano di Giustizia",
+    "en": "Palazzo del Capitano di Giustizia"
+   },
+   "lat": 45.46374,
+   "lon": 9.19522,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 18,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q17637998",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/DSC02893_-_Milano_-_L%27ex_palazzo_del_capitano_di_Giustizia_-_Foto_di_Giovanni_Dall%27Orto_-_29-1-2007.jpg/960px-DSC02893_-_Milano_-_L%27ex_palazzo_del_capitano_di_Giustizia_-_Foto_di_Giovanni_Dall%27Orto_-_29-1-2007.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "G.dallorto",
+    "lic": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:DSC02893_-_Milano_-_L%27ex_palazzo_del_capitano_di_Giustizia_-_Foto_di_Giovanni_Dall%27Orto_-_29-1-2007.jpg"
+   }
+  },
+  {
+   "id": "r319674",
+   "name": {
+    "de": "Palazzo Durini",
+    "tr": "Palazzo Durini",
+    "en": "Palazzo Durini"
+   },
+   "lat": 45.46512,
+   "lon": 9.19863,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 18,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q25841630",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Palais_Durini_-_Milan_%28IT25%29_-_2022-09-02_-_2.jpg/960px-Palais_Durini_-_Milan_%28IT25%29_-_2022-09-02_-_2.jpg",
+    "w": 800,
+    "h": 414,
+    "by": "Chabe01",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Durini_-_Milan_(IT25)_-_2022-09-02_-_2.jpg"
+   }
+  },
+  {
+   "id": "r6416227",
+   "name": {
+    "de": "Palazzo Borromeo d'Adda",
+    "tr": "Palazzo Borromeo d'Adda",
+    "en": "Palazzo Borromeo d'Adda"
+   },
+   "lat": 45.47146,
+   "lon": 9.19378,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 18,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3889706",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8b/3676MilanoPalazzoBorromeoDAdda.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Geobia",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:3676MilanoPalazzoBorromeoDAdda.JPG"
+   }
+  }
+ ],
+ "fingerprint": "b87de55a32cc",
+ "updated": "2026-11-28"
+}

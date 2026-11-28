@@ -1,0 +1,969 @@
+{
+ "slug": "antalya",
+ "country": "TR",
+ "tz": "Europe/Istanbul",
+ "demo": false,
+ "name": {
+  "de": "Antalya",
+  "tr": "Antalya",
+  "en": "Antalya"
+ },
+ "center": [
+  36.8865,
+  30.6987
+ ],
+ "pois": [
+  {
+   "id": "w154761774",
+   "name": {
+    "de": "Yivli-Minare-Moschee",
+    "tr": "Yivli Minare",
+    "en": "Yivli Minaret Mosque"
+   },
+   "lat": 36.88661,
+   "lon": 30.70447,
+   "cats": [
+    "religion"
+   ],
+   "pop": 92,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1753844",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Yivli_Minare_Mosque_04.jpg/960px-Yivli_Minare_Mosque_04.jpg",
+    "w": 800,
+    "h": 1298,
+    "by": "Bernard Gagnon",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Yivli_Minare_Mosque_04.jpg"
+   }
+  },
+  {
+   "id": "w91728341",
+   "name": {
+    "de": "Hadrianstor",
+    "tr": "Üç kapılar",
+    "en": "Hadrian's Gate"
+   },
+   "lat": 36.88526,
+   "lon": 30.70855,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 100,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1283114",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Hadrian_Kap%C4%B1s%C4%B1_%284%29.JPG/960px-Hadrian_Kap%C4%B1s%C4%B1_%284%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Cobija",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hadrian_Kap%C4%B1s%C4%B1_(4).JPG"
+   }
+  },
+  {
+   "id": "w435948613",
+   "name": {
+    "de": "Antalya Arkeoloji Müzesi (Museum)",
+    "tr": "Antalya Müzesi",
+    "en": "Antalya Archeological Museum"
+   },
+   "lat": 36.88577,
+   "lon": 30.67951,
+   "cats": [
+    "museum"
+   ],
+   "pop": 88,
+   "visit": 90,
+   "hours": "Mo-Sa 08:00-20:00",
+   "week": [
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.antalyamuzesi.gov.tr/",
+   "wikidata": "Q843241",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Turkey-2622_%282216327975%29.jpg/960px-Turkey-2622_%282216327975%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Dennis G. Jarvis",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Turkey-2622_(2216327975).jpg"
+   }
+  },
+  {
+   "id": "w91728307",
+   "name": {
+    "de": "Tekeli Mehmet Paşa Camii",
+    "tr": "Tekeli Mehmet Paşa Camii",
+    "en": "Tekeli Mehmet Paşa Mosque"
+   },
+   "lat": 36.88651,
+   "lon": 30.70589,
+   "cats": [
+    "religion"
+   ],
+   "pop": 75,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1589488",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Antalya_clock.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "User:Simm",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Antalya_clock.jpg"
+   }
+  },
+  {
+   "id": "w110321832",
+   "name": {
+    "de": "Leuchtturm Hıdırlık",
+    "tr": "Hıdırlık Kulesi",
+    "en": "Hıdırlık Tower"
+   },
+   "lat": 36.88125,
+   "lon": 30.70365,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 82,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q218118",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Antalya_-_Hidirlik_Tower.jpg/960px-Antalya_-_Hidirlik_Tower.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Ingo Mehling",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Antalya_-_Hidirlik_Tower.jpg"
+   }
+  },
+  {
+   "id": "w432156876",
+   "name": {
+    "de": "Ataturk muze",
+    "tr": "Antalya Atatürk Müzesi",
+    "en": "Ataturk museum"
+   },
+   "lat": 36.88069,
+   "lon": 30.70813,
+   "cats": [
+    "museum"
+   ],
+   "pop": 75,
+   "visit": 90,
+   "hours": "08:30-17:30",
+   "week": [
+    [
+     [
+      510,
+      1050
+     ]
+    ],
+    [
+     [
+      510,
+      1050
+     ]
+    ],
+    [
+     [
+      510,
+      1050
+     ]
+    ],
+    [
+     [
+      510,
+      1050
+     ]
+    ],
+    [
+     [
+      510,
+      1050
+     ]
+    ],
+    [
+     [
+      510,
+      1050
+     ]
+    ],
+    [
+     [
+      510,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4812882",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Antalya_Atat%C3%BCrk_M%C3%BCzesi.jpg/960px-Antalya_Atat%C3%BCrk_M%C3%BCzesi.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "User:E-92 in Turkish Wikipedia",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Antalya_Atat%C3%BCrk_M%C3%BCzesi.jpg"
+   }
+  },
+  {
+   "id": "w91735627",
+   "name": {
+    "de": "Muratpaşa Camii",
+    "tr": "Murat Paşa Camii",
+    "en": "Murat Paşa Mosque"
+   },
+   "lat": 36.89146,
+   "lon": 30.7026,
+   "cats": [
+    "religion"
+   ],
+   "pop": 73,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3409639",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Antalya_Muratpa%C5%9Fa_Mosque.JPG/960px-Antalya_Muratpa%C5%9Fa_Mosque.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Ont",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Antalya_Muratpa%C5%9Fa_Mosque.JPG"
+   }
+  },
+  {
+   "id": "w431519181",
+   "name": {
+    "de": "Kesik-Minarett",
+    "tr": "Kesik Minare",
+    "en": "Kesik Minare"
+   },
+   "lat": 36.88257,
+   "lon": 30.70606,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 74,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6395079",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Antalya_-_Kesik_Minare_-_Temple.jpg/960px-Antalya_-_Kesik_Minare_-_Temple.jpg",
+    "w": 800,
+    "h": 572,
+    "by": "Ingo Mehling",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Antalya_-_Kesik_Minare_-_Temple.jpg"
+   }
+  },
+  {
+   "id": "n4446644395",
+   "name": {
+    "de": "Suna & İnan Kıraç Kaleiçi Museum",
+    "tr": "Kaleiçi Müzesi",
+    "en": "Mediterranean Civilizations Museum"
+   },
+   "lat": 36.88408,
+   "lon": 30.70788,
+   "cats": [
+    "museum"
+   ],
+   "pop": 36,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4306139",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Antalya_Kaleici_museum_5860.jpg/960px-Antalya_Kaleici_museum_5860.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Dosseman",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Antalya_Kaleici_museum_5860.jpg"
+   }
+  },
+  {
+   "id": "n2402566006",
+   "name": {
+    "de": "Arapsu-Brücke",
+    "tr": "Arapsuyu Köprüsü",
+    "en": "Arapsu Bridge"
+   },
+   "lat": 36.88089,
+   "lon": 30.65931,
+   "cats": [
+    "history"
+   ],
+   "pop": 59,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q626172",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Old_bridge%2C_Arapsuyu%2C_Antalya%2C_Turkey._Pic_01.jpg/960px-Old_bridge%2C_Arapsuyu%2C_Antalya%2C_Turkey._Pic_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Ralf Rochow",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_bridge,_Arapsuyu,_Antalya,_Turkey._Pic_01.jpg"
+   }
+  },
+  {
+   "id": "n2880832121",
+   "name": {
+    "de": "Antalya Oyuncak Müzesi",
+    "tr": "Antalya Oyuncak Müzesi",
+    "en": "Antalya Toy Museum"
+   },
+   "lat": 36.88551,
+   "lon": 30.7019,
+   "cats": [
+    "museum"
+   ],
+   "pop": 31,
+   "visit": 90,
+   "hours": "Tu-Su 09:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6055656",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Antalya_Toy_Museum_feb_2015_5552.jpg/960px-Antalya_Toy_Museum_feb_2015_5552.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Dosseman",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Antalya_Toy_Museum_feb_2015_5552.jpg"
+   }
+  },
+  {
+   "id": "w110321827",
+   "name": {
+    "de": "Karaalioğlu Parkı",
+    "tr": "Karaalioğlu Parkı",
+    "en": "Karaalioğlu Park"
+   },
+   "lat": 36.87966,
+   "lon": 30.70608,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 62,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6367585",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Hand_sculpture_in_Karaalioglu_Park.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "BigSugarDaddy",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hand_sculpture_in_Karaalioglu_Park.jpg"
+   }
+  },
+  {
+   "id": "w502752451",
+   "name": {
+    "de": "Antalya Aquarium",
+    "tr": "Antalya Aquarium",
+    "en": "Antalya Aquarium"
+   },
+   "lat": 36.87905,
+   "lon": 30.66034,
+   "cats": [
+    "park"
+   ],
+   "pop": 24,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20470397",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Antalya_Aquarium.jpg/960px-Antalya_Aquarium.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "МаратД",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Antalya_Aquarium.jpg"
+   }
+  },
+  {
+   "id": "w431519184",
+   "name": {
+    "de": "İskele Camii",
+    "tr": "İskele Camii (Antalya)",
+    "en": "İskele Mosque (Antalya)"
+   },
+   "lat": 36.88482,
+   "lon": 30.70318,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4292340",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/%C4%B0skele_Camii.JPG/960px-%C4%B0skele_Camii.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Cobija",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C4%B0skele_Camii.JPG"
+   }
+  },
+  {
+   "id": "w432126270",
+   "name": {
+    "de": "Antalya Araba Muzesi Haritası",
+    "tr": "Antalya Araba Muzesi Haritası",
+    "en": "Antalya Araba Muzesi Haritası"
+   },
+   "lat": 36.91347,
+   "lon": 30.67464,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w1117210531",
+   "name": {
+    "de": "Bir Bakışta Türkiye, Açık Hava Müzesi",
+    "tr": "Bir Bakışta Türkiye, Açık Hava Müzesi",
+    "en": "Bir Bakışta Türkiye, Açık Hava Müzesi"
+   },
+   "lat": 36.91201,
+   "lon": 30.67616,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "08:30-20:30",
+   "week": [
+    [
+     [
+      510,
+      1230
+     ]
+    ],
+    [
+     [
+      510,
+      1230
+     ]
+    ],
+    [
+     [
+      510,
+      1230
+     ]
+    ],
+    [
+     [
+      510,
+      1230
+     ]
+    ],
+    [
+     [
+      510,
+      1230
+     ]
+    ],
+    [
+     [
+      510,
+      1230
+     ]
+    ],
+    [
+     [
+      510,
+      1230
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://kepezdokuma.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w1452372826",
+   "name": {
+    "de": "Antalya Nekropol Müzesi",
+    "tr": "Antalya Nekropol Müzesi",
+    "en": "Antalya Necropolis Museum"
+   },
+   "lat": 36.88718,
+   "lon": 30.7133,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w1452438262",
+   "name": {
+    "de": "Antalya Etnografya Müzesi",
+    "tr": "Antalya Etnografya Müzesi",
+    "en": "Antalya Etnographic Museum"
+   },
+   "lat": 36.88331,
+   "lon": 30.70391,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Mo-Sa 08:30-17:30",
+   "week": [
+    [
+     [
+      510,
+      1050
+     ]
+    ],
+    [
+     [
+      510,
+      1050
+     ]
+    ],
+    [
+     [
+      510,
+      1050
+     ]
+    ],
+    [
+     [
+      510,
+      1050
+     ]
+    ],
+    [
+     [
+      510,
+      1050
+     ]
+    ],
+    [
+     [
+      510,
+      1050
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q109518397",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Antalya_Etnografya_Museum.jpg/960px-Antalya_Etnografya_Museum.jpg",
+    "w": 800,
+    "h": 1422,
+    "by": "Vano111ru",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Antalya_Etnografya_Museum.jpg"
+   }
+  },
+  {
+   "id": "r8398636",
+   "name": {
+    "de": "Atatürk Kültür Parkı",
+    "tr": "Atatürk Kültür Parkı",
+    "en": "Atatürk Kültür Parkı"
+   },
+   "lat": 36.87169,
+   "lon": 30.6551,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 12,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q34891696",
+   "img": null
+  },
+  {
+   "id": "n925554838",
+   "name": {
+    "de": "Atatürk Heykeli",
+    "tr": "Atatürk Heykeli",
+    "en": "Atatürk statue"
+   },
+   "lat": 36.88668,
+   "lon": 30.70326,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 34,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q48802076",
+   "img": null
+  },
+  {
+   "id": "n1280250536",
+   "name": {
+    "de": "Alp Paşa Hotel",
+    "tr": "Alp Paşa Hotel",
+    "en": "Alp Pasa Hotel"
+   },
+   "lat": 36.88389,
+   "lon": 30.70678,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q111400136",
+   "img": null
+  },
+  {
+   "id": "n1374226597",
+   "name": {
+    "de": "Sunset Viewpoint",
+    "tr": "Sunset Viewpoint",
+    "en": "Sunset Viewpoint"
+   },
+   "lat": 36.88284,
+   "lon": 30.70315,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3739708666",
+   "name": {
+    "de": "Pazar Hamamı",
+    "tr": "Pazar Hamamı",
+    "en": "Pazaar Bathhouse"
+   },
+   "lat": 36.88755,
+   "lon": 30.70674,
+   "cats": [
+    "history"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q131738865",
+   "img": null
+  },
+  {
+   "id": "w91761482",
+   "name": {
+    "de": "Balbey Camii",
+    "tr": "Bali Bey Camii",
+    "en": "Bali Bey Mosque"
+   },
+   "lat": 36.88838,
+   "lon": 30.70633,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q127634807",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Antalya_Balbey_Mosque.jpg/960px-Antalya_Balbey_Mosque.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Interfase",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Antalya_Balbey_Mosque.jpg"
+   }
+  },
+  {
+   "id": "w307703705",
+   "name": {
+    "de": "Musellim Camii",
+    "tr": "Müsellim Camii",
+    "en": "Müsellim Mosque"
+   },
+   "lat": 36.88826,
+   "lon": 30.70403,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q127787148",
+   "img": null
+  },
+  {
+   "id": "w658182185",
+   "name": {
+    "de": "Şeyh Sinan Camii",
+    "tr": "Şeyh Sinan Camii (Antalya)",
+    "en": "Şeyh Sinan Mosque, Antalya"
+   },
+   "lat": 36.88625,
+   "lon": 30.71576,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q132134172",
+   "img": null
+  },
+  {
+   "id": "w658182190",
+   "name": {
+    "de": "Demircikara Cami",
+    "tr": "Demirci Kara Ali Camii",
+    "en": "Demirci Kara Ali Mosque"
+   },
+   "lat": 36.88461,
+   "lon": 30.71843,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q127642830",
+   "img": null
+  },
+  {
+   "id": "w663905135",
+   "name": {
+    "de": "Şarampol Camii",
+    "tr": "Şarampol Camii",
+    "en": "Şarampol Mosque"
+   },
+   "lat": 36.89439,
+   "lon": 30.70202,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q127788143",
+   "img": null
+  },
+  {
+   "id": "w666203805",
+   "name": {
+    "de": "Yenikapı Rum Kilisesi",
+    "tr": "Yenikapı Rum Ortodoks Kilisesi",
+    "en": "Yenikapı Greek Church"
+   },
+   "lat": 36.88226,
+   "lon": 30.70704,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://impisidias.com/",
+   "wikidata": "Q131539185",
+   "img": null
+  },
+  {
+   "id": "w1063659245",
+   "name": {
+    "de": "Ayanağa Camii",
+    "tr": "Ayan Ağa Camii",
+    "en": "Ayan Ağa Mosque"
+   },
+   "lat": 36.88798,
+   "lon": 30.70552,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q127634739",
+   "img": null
+  }
+ ],
+ "fingerprint": "72d3874deddf",
+ "updated": "2026-11-28"
+}

@@ -1,0 +1,4141 @@
+{
+ "slug": "malaga",
+ "country": "ES",
+ "tz": "Europe/Madrid",
+ "demo": false,
+ "name": {
+  "de": "Málaga",
+  "tr": "Malaga",
+  "en": "Málaga"
+ },
+ "center": [
+  36.7215,
+  -4.4221
+ ],
+ "pois": [
+  {
+   "id": "w1015333951",
+   "name": {
+    "de": "Iglesia Catedral de la Encarnación",
+    "tr": "Málaga Katedrali",
+    "en": "Cathedral Basilica of the Virgin of Incarnation"
+   },
+   "lat": 36.72018,
+   "lon": -4.41941,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 100,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://malagacatedral.com/",
+   "wikidata": "Q1582758",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Cathedral_of_M%C3%A1laga%2C_2016.jpg/960px-Cathedral_of_M%C3%A1laga%2C_2016.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Euku",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cathedral_of_M%C3%A1laga,_2016.jpg"
+   }
+  },
+  {
+   "id": "w436786724",
+   "name": {
+    "de": "Alcazaba",
+    "tr": "Alkazaba",
+    "en": "Alcazaba of Málaga"
+   },
+   "lat": 36.72102,
+   "lon": -4.41593,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 99,
+   "visit": 120,
+   "hours": "Apr-Oct: 09:00-20:00; Nov-Mar: 09:00-18:00",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3127243",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Alcazaba_de_M%C3%A1laga_overview.jpg/960px-Alcazaba_de_M%C3%A1laga_overview.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Fernando",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alcazaba_de_M%C3%A1laga_overview.jpg"
+   }
+  },
+  {
+   "id": "r12123064",
+   "name": {
+    "de": "Museo Picasso Málaga",
+    "tr": "Picasso Müzesi, Malaga",
+    "en": "Museo Picasso Málaga"
+   },
+   "lat": 36.72146,
+   "lon": -4.41809,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 87,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museopicassomalaga.org",
+   "wikidata": "Q1368396",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/MuseoPicassoMalaga.jpg/960px-MuseoPicassoMalaga.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Llecco",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:MuseoPicassoMalaga.jpg"
+   }
+  },
+  {
+   "id": "n1869188993",
+   "name": {
+    "de": "Gibralfaro",
+    "tr": "Gibralfaro",
+    "en": "Gibralfaro"
+   },
+   "lat": 36.72352,
+   "lon": -4.41056,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 87,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3751086",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Gibralfaro.jpg/960px-Gibralfaro.jpg",
+    "w": 800,
+    "h": 611,
+    "by": "RubiMA1",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gibralfaro.jpg"
+   }
+  },
+  {
+   "id": "w34474171",
+   "name": {
+    "de": "Museum von Málaga",
+    "tr": "Museo de Málaga",
+    "en": "Museo de Málaga"
+   },
+   "lat": 36.71997,
+   "lon": -4.41716,
+   "cats": [
+    "museum"
+   ],
+   "pop": 76,
+   "visit": 90,
+   "hours": "Su 09:00-15:00; Tu-Sa 09:00-21:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.museosdeandalucia.es/cultura/museos/MMA/",
+   "wikidata": "Q4276495",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Palacio_de_la_Aduana%2C_M%C3%A1laga_01.JPG/960px-Palacio_de_la_Aduana%2C_M%C3%A1laga_01.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Tyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palacio_de_la_Aduana,_M%C3%A1laga_01.JPG"
+   }
+  },
+  {
+   "id": "w34474214",
+   "name": {
+    "de": "Plaza de Toros de La Malagueta",
+    "tr": "Plaza de Toros de La Malagueta",
+    "en": "Bullring La Malagueta"
+   },
+   "lat": 36.72036,
+   "lon": -4.41078,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 81,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q523311",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/La_Malagueta%2C_plaza_de_toros_de_M%C3%A1laga.jpg/960px-La_Malagueta%2C_plaza_de_toros_de_M%C3%A1laga.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Malopez 21",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:La_Malagueta,_plaza_de_toros_de_M%C3%A1laga.jpg"
+   }
+  },
+  {
+   "id": "w491895574",
+   "name": {
+    "de": "Museum Jorge Rando",
+    "tr": "Museo Jorge Rando",
+    "en": "Museum Jorge Rando"
+   },
+   "lat": 36.72667,
+   "lon": -4.42371,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 68,
+   "visit": 90,
+   "hours": "Mo-Sa 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.museojorgerando.org",
+   "wikidata": "Q12184921",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Museumjorgerando.JPG/960px-Museumjorgerando.JPG",
+    "w": 800,
+    "h": 1204,
+    "by": "ArteNova21",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museumjorgerando.JPG"
+   }
+  },
+  {
+   "id": "w403541689",
+   "name": {
+    "de": "Burg von Gibralpharo",
+    "tr": "Gibralfaro Kalesi",
+    "en": "Castle of Gibralfaro"
+   },
+   "lat": 36.72337,
+   "lon": -4.41163,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 43,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1049197",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/M%C3%A1laga_Gibralfaro_02.jpg/960px-M%C3%A1laga_Gibralfaro_02.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Olaf Tausch",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%A1laga_Gibralfaro_02.jpg"
+   }
+  },
+  {
+   "id": "w348528024",
+   "name": {
+    "de": "Mezquita de al-Ándalus",
+    "tr": "Mezquita de al-Ándalus",
+    "en": "Al-Andalus Mosque"
+   },
+   "lat": 36.71906,
+   "lon": -4.43847,
+   "cats": [
+    "religion"
+   ],
+   "pop": 75,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11692328",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Minaret_M%C3%A1laga.jpg/960px-Minaret_M%C3%A1laga.jpg",
+    "w": 800,
+    "h": 1063,
+    "by": "Tyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Minaret_M%C3%A1laga.jpg"
+   }
+  },
+  {
+   "id": "w900776866",
+   "name": {
+    "de": "Carmen Thyssen Museum",
+    "tr": "Museo Carmen Thyssen Málaga",
+    "en": "Carmen Thyssen Museum"
+   },
+   "lat": 36.7216,
+   "lon": -4.42289,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 76,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.carmenthyssenmalaga.org",
+   "wikidata": "Q5043601",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Museo_Carmen_Thyssen_-_Palacio_de_Villal%C3%B3n.jpg/960px-Museo_Carmen_Thyssen_-_Palacio_de_Villal%C3%B3n.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Emilio J. Rodríguez Posada",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_Carmen_Thyssen_-_Palacio_de_Villal%C3%B3n.jpg"
+   }
+  },
+  {
+   "id": "n9809000937",
+   "name": {
+    "de": "Centro de Arte Contemporáneo de Málaga",
+    "tr": "Centro de Arte Contemporáneo",
+    "en": "Contemporary Art Museum of Malaga"
+   },
+   "lat": 36.71405,
+   "lon": -4.42541,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 37,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://cacmalaga.eu",
+   "wikidata": "Q3664802",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/M%C3%A1laga_-_Centro_de_Arte_Contempor%C3%A1neo_de_M%C3%A1laga_%28CAC%29_1.jpg/960px-M%C3%A1laga_-_Centro_de_Arte_Contempor%C3%A1neo_de_M%C3%A1laga_%28CAC%29_1.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Zarateman",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%A1laga_-_Centro_de_Arte_Contempor%C3%A1neo_de_M%C3%A1laga_(CAC)_1.jpg"
+   }
+  },
+  {
+   "id": "w581332756",
+   "name": {
+    "de": "Centro Pompidou Málaga",
+    "tr": "Centro Pompidou de Málaga",
+    "en": "Centre Pompidou Málaga"
+   },
+   "lat": 36.71904,
+   "lon": -4.41325,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 37,
+   "visit": 90,
+   "hours": "Mo-Su 09:30-20:00; Tu off",
+   "week": [
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://centrepompidou-malaga.eu",
+   "wikidata": "Q16545730",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/M%C3%A1laga_Centre_Pompidou.20150418.jpg/960px-M%C3%A1laga_Centre_Pompidou.20150418.jpg",
+    "w": 800,
+    "h": 437,
+    "by": "Epizentrum",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%A1laga_Centre_Pompidou.20150418.jpg"
+   }
+  },
+  {
+   "id": "w705117680",
+   "name": {
+    "de": "Casa natal de Pablo Ruiz Picasso",
+    "tr": "Fundación Picasso Museo Casa Natal",
+    "en": "Casa natal de Pablo Ruiz Picasso"
+   },
+   "lat": 36.72409,
+   "lon": -4.41754,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 66,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://fundacionpicasso.malaga.eu/",
+   "wikidata": "Q11681997",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Fundaci%C3%B3n_Casa_Natal_Picasso_Malaga.JPG/960px-Fundaci%C3%B3n_Casa_Natal_Picasso_Malaga.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Lupulo2010",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Fundaci%C3%B3n_Casa_Natal_Picasso_Malaga.JPG"
+   }
+  },
+  {
+   "id": "r3881069",
+   "name": {
+    "de": "Playa de La Malagueta",
+    "tr": "Playa de La Malagueta",
+    "en": "Malagueta Beach"
+   },
+   "lat": 36.7164,
+   "lon": -4.40831,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 36,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q106863668",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/La_Malagueta%2C_M%C3%A1laga%2C_Spain_-_panoramio_%284%29.jpg/960px-La_Malagueta%2C_M%C3%A1laga%2C_Spain_-_panoramio_%284%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Ricardo Ricote Rodrí…",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:La_Malagueta,_M%C3%A1laga,_Spain_-_panoramio_(4).jpg"
+   }
+  },
+  {
+   "id": "r9932909",
+   "name": {
+    "de": "Teatro romano",
+    "tr": "Roma Tiyatrosu, Malaca",
+    "en": "Roman Theatre"
+   },
+   "lat": 36.72129,
+   "lon": -4.4169,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 36,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.juntadeandalucia.es/cultura/enclaves/enclave-arqueologico-teatro-romano-de-malaga",
+   "wikidata": "Q3849447",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Roman_Malaga.jpg/960px-Roman_Malaga.jpg",
+    "w": 800,
+    "h": 598,
+    "by": "andynash",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Roman_Malaga.jpg"
+   }
+  },
+  {
+   "id": "w110229892",
+   "name": {
+    "de": "Cementerio Inglés",
+    "tr": "Cementerio Inglés de Málaga",
+    "en": "The English Cemetery in Málaga"
+   },
+   "lat": 36.72169,
+   "lon": -4.40682,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 64,
+   "visit": 40,
+   "hours": "Tu-Su 09:00-14:00; PH 09:00-14:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://cementerioinglesmalaga.org/",
+   "wikidata": "Q5378201",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Way_to_the_Primitive_English_Cemetery.jpg/960px-Way_to_the_Primitive_English_Cemetery.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Daniel Capilla",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Way_to_the_Primitive_English_Cemetery.jpg"
+   }
+  },
+  {
+   "id": "w98772458",
+   "name": {
+    "de": "Calle Marqués de Larios",
+    "tr": "Calle Marqués de Larios",
+    "en": "Marqués de Larios Street"
+   },
+   "lat": 36.71967,
+   "lon": -4.4216,
+   "cats": [
+    "monument"
+   ],
+   "pop": 66,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11680432",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Calle_Marqu%C3%A9s_de_Larios_M%C3%A1laga.jpg/960px-Calle_Marqu%C3%A9s_de_Larios_M%C3%A1laga.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "mahr",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Calle_Marqu%C3%A9s_de_Larios_M%C3%A1laga.jpg"
+   }
+  },
+  {
+   "id": "w176384466",
+   "name": {
+    "de": "Museo Revello de Toro",
+    "tr": "Museo Revello de Toro",
+    "en": "Museo Revello de Toro"
+   },
+   "lat": 36.72023,
+   "lon": -4.41827,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 32,
+   "visit": 90,
+   "hours": "Tu-Sa 10:00-20:00; Su,PH 10:00-14:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museorevellodetoro.net",
+   "wikidata": "Q6033729",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Mueso_Revello_de_Toro.jpg/960px-Mueso_Revello_de_Toro.jpg",
+    "w": 800,
+    "h": 1063,
+    "by": "Tyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mueso_Revello_de_Toro.jpg"
+   }
+  },
+  {
+   "id": "w705227838",
+   "name": {
+    "de": "Museo del Vino",
+    "tr": "Museo del Vino",
+    "en": "Museo del Vino Málaga"
+   },
+   "lat": 36.72328,
+   "lon": -4.42435,
+   "cats": [
+    "museum"
+   ],
+   "pop": 32,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.museovinomalaga.com",
+   "wikidata": "Q6034512",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Museo_del_Vino_M%C3%A1laga_2012_HQ.jpg/960px-Museo_del_Vino_M%C3%A1laga_2012_HQ.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Emilio J. Rodríguez-Posada",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_del_Vino_M%C3%A1laga_2012_HQ.jpg"
+   }
+  },
+  {
+   "id": "r7486813",
+   "name": {
+    "de": "Playa de La Caleta",
+    "tr": "Playa de La Caleta",
+    "en": "La Caleta Beach"
+   },
+   "lat": 36.72069,
+   "lon": -4.39672,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 32,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6078775",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Playa_de_la_Caleta%2C_M%C3%A1laga_13.JPG/960px-Playa_de_la_Caleta%2C_M%C3%A1laga_13.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Tyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Playa_de_la_Caleta,_M%C3%A1laga_13.JPG"
+   }
+  },
+  {
+   "id": "w99711526",
+   "name": {
+    "de": "Automobilmuseum von Málaga",
+    "tr": "Museo Automovilístico de Málaga",
+    "en": "Automobile Museum of Malaga"
+   },
+   "lat": 36.69983,
+   "lon": -4.43849,
+   "cats": [
+    "museum"
+   ],
+   "pop": 29,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museoautomovilmalaga.com",
+   "wikidata": "Q6033164",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Malaga_museo.jpg/960px-Malaga_museo.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Ko Oleg",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Malaga_museo.jpg"
+   }
+  },
+  {
+   "id": "w243047263",
+   "name": {
+    "de": "Antiguo Convento de Nuestra Señora de la Victoria",
+    "tr": "Basílica y Santuario de Santa María de la Victoria",
+    "en": "Basilica of Our Lady of Victory and Mercy"
+   },
+   "lat": 36.72911,
+   "lon": -4.41296,
+   "cats": [
+    "museum",
+    "religion"
+   ],
+   "pop": 29,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.amorycaridad.com/parroquia/",
+   "wikidata": "Q6121578",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Santuario_de_la_Victoria%2C_M%C3%A1laga%2C_Espa%C3%B1a%2C_2023-05-20%2C_DD_08.jpg/960px-Santuario_de_la_Victoria%2C_M%C3%A1laga%2C_Espa%C3%B1a%2C_2023-05-20%2C_DD_08.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Santuario_de_la_Victoria,_M%C3%A1laga,_Espa%C3%B1a,_2023-05-20,_DD_08.jpg"
+   }
+  },
+  {
+   "id": "w911251492",
+   "name": {
+    "de": "Interaktives Musikmuseum von Malaga",
+    "tr": "Museo Interactivo de la Música",
+    "en": "Interactive Music Museum of Málaga"
+   },
+   "lat": 36.72337,
+   "lon": -4.41968,
+   "cats": [
+    "museum"
+   ],
+   "pop": 29,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-19:00; Mo 10:00-16:00",
+   "week": [
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.musicaenaccion.com/",
+   "wikidata": "Q6033449",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Museo_Interactivo_de_la_M%C3%BAsica_de_M%C3%A1laga.jpg/960px-Museo_Interactivo_de_la_M%C3%BAsica_de_M%C3%A1laga.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Mikey 111",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_Interactivo_de_la_M%C3%BAsica_de_M%C3%A1laga.jpg"
+   }
+  },
+  {
+   "id": "r12349070",
+   "name": {
+    "de": "Bischofspalast von Málaga",
+    "tr": "Palacio Episcopal de Málaga",
+    "en": "Palacio Episcopal"
+   },
+   "lat": 36.72061,
+   "lon": -4.42051,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 29,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q97633210",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Spain_Andalusia_Malaga_BW_2015-10-24_10-47-04.jpg/960px-Spain_Andalusia_Malaga_BW_2015-10-24_10-47-04.jpg",
+    "w": 800,
+    "h": 550,
+    "by": "Berthold Werner",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Spain_Andalusia_Malaga_BW_2015-10-24_10-47-04.jpg"
+   }
+  },
+  {
+   "id": "n9007932118",
+   "name": {
+    "de": "Monte Sancha",
+    "tr": "Monte Sancha",
+    "en": "Monte Sancha"
+   },
+   "lat": 36.72389,
+   "lon": -4.40264,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 26,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5406836",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Playa_de_la_Caleta%2C_M%C3%A1laga_09.JPG/960px-Playa_de_la_Caleta%2C_M%C3%A1laga_09.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Tyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Playa_de_la_Caleta,_M%C3%A1laga_09.JPG"
+   }
+  },
+  {
+   "id": "w467588395",
+   "name": {
+    "de": "Centro de Ciencia Principia",
+    "tr": "Centro de Ciencia Principia",
+    "en": "Centro de Ciencia Principia"
+   },
+   "lat": 36.73335,
+   "lon": -4.42794,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.principia-malaga.com",
+   "wikidata": "Q5761603",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Centro_de_Ciencia_Principia.jpg/960px-Centro_de_Ciencia_Principia.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Miwipedia",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Centro_de_Ciencia_Principia.jpg"
+   }
+  },
+  {
+   "id": "w495632050",
+   "name": {
+    "de": "Museo de la Semana Santa",
+    "tr": "Museo de la Semana Santa",
+    "en": "Museo de la Semana Santa (Málaga)"
+   },
+   "lat": 36.72354,
+   "lon": -4.42215,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.agrupaciondecofradias.es/",
+   "wikidata": "Q6034294",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c4/ACofradiasSSMlg.jpg",
+    "w": 800,
+    "h": 897,
+    "by": "Miwipedia",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ACofradiasSSMlg.jpg"
+   }
+  },
+  {
+   "id": "w594080557",
+   "name": {
+    "de": "Museo de Artes y Costumbres Populares",
+    "tr": "Museo de Artes y Costumbres Populares",
+    "en": "Museo de Unicaja de Artes y Costumbres Populares"
+   },
+   "lat": 36.72004,
+   "lon": -4.4248,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.museoartespopulares.com",
+   "wikidata": "Q6033925",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Mes%C3%B3n_de_la_Victoria-rear.jpg/960px-Mes%C3%B3n_de_la_Victoria-rear.jpg",
+    "w": 800,
+    "h": 599,
+    "by": "Tyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mes%C3%B3n_de_la_Victoria-rear.jpg"
+   }
+  },
+  {
+   "id": "w975041059",
+   "name": {
+    "de": "Automobilmuseum von Málaga",
+    "tr": "Museo del Vidrio y Cristal",
+    "en": "Museo del Vidrio y Cristal, Málaga"
+   },
+   "lat": 36.72598,
+   "lon": -4.42128,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": "Tu-Su 11:00-19:00; Aug,Dec 25,Jan 01,Jan 06: off",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://museovidrioycristalmalaga.com/",
+   "wikidata": "Q107456390",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Museo_del_Vidrio_y_Cristal-front.jpg/960px-Museo_del_Vidrio_y_Cristal-front.jpg",
+    "w": 800,
+    "h": 727,
+    "by": "Tyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_del_Vidrio_y_Cristal-front.jpg"
+   }
+  },
+  {
+   "id": "r8223622",
+   "name": {
+    "de": "La Caleta",
+    "tr": "La Caleta",
+    "en": "La Caleta"
+   },
+   "lat": 36.72071,
+   "lon": -4.40283,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5962636",
+   "img": null
+  },
+  {
+   "id": "n1243318937",
+   "name": {
+    "de": "Monte Victoria",
+    "tr": "Monte Victoria",
+    "en": "Monte Victoria, Málaga"
+   },
+   "lat": 36.73145,
+   "lon": -4.40676,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q8538787",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Gibralfaro-seminario.jpg/960px-Gibralfaro-seminario.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "alf.melin",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gibralfaro-seminario.jpg"
+   }
+  },
+  {
+   "id": "n1243330727",
+   "name": {
+    "de": "Monte Coronado",
+    "tr": "Monte Coronado",
+    "en": "Monte Coronado, Málaga"
+   },
+   "lat": 36.74124,
+   "lon": -4.44247,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6022380",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Monte_Coronado.jpg/960px-Monte_Coronado.jpg",
+    "w": 800,
+    "h": 602,
+    "by": "Tyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Monte_Coronado.jpg"
+   }
+  },
+  {
+   "id": "n10583987014",
+   "name": {
+    "de": "OXO Museo del Videojuego",
+    "tr": "OXO Museo del Videojuego",
+    "en": "OXO Video Game Museum"
+   },
+   "lat": 36.72143,
+   "lon": -4.42007,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-22:00",
+   "week": [
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://oxomuseo.com",
+   "wikidata": "Q116750350",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/OXO_Museo_del_Videojuego.jpg/960px-OXO_Museo_del_Videojuego.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Daniel Capilla",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:OXO_Museo_del_Videojuego.jpg"
+   }
+  },
+  {
+   "id": "w35772542",
+   "name": {
+    "de": "Jardines de Pedro Luis Alonso",
+    "tr": "Jardines de Pedro Luis Alonso",
+    "en": "Jardines de Pedro Luis Alonso"
+   },
+   "lat": 36.72068,
+   "lon": -4.41384,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5926307",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/M%C3%A1laga_Jardines_01.jpg/960px-M%C3%A1laga_Jardines_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Olaf Tausch",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%A1laga_Jardines_01.jpg"
+   }
+  },
+  {
+   "id": "w141232987",
+   "name": {
+    "de": "Playa de Pedregalejo",
+    "tr": "Playa de Pedregalejo",
+    "en": "Playa de Pedregalejo"
+   },
+   "lat": 36.72007,
+   "lon": -4.37419,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2837655",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Vier_from_playa_de_Pedregalejo.jpg/960px-Vier_from_playa_de_Pedregalejo.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Tyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vier_from_playa_de_Pedregalejo.jpg"
+   }
+  },
+  {
+   "id": "w153212848",
+   "name": {
+    "de": "La Farola",
+    "tr": "La Farola de Málaga",
+    "en": "La Farola, Málaga"
+   },
+   "lat": 36.71417,
+   "lon": -4.41454,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 22,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5669119",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Farola_de_malaga.JPG/960px-Farola_de_malaga.JPG",
+    "w": 800,
+    "h": 531,
+    "by": "Danielmlg86",
+    "lic": "CC BY-SA 3.0 es",
+    "page": "https://commons.wikimedia.org/wiki/File:Farola_de_malaga.JPG"
+   }
+  },
+  {
+   "id": "w176397316",
+   "name": {
+    "de": "Mercado de Salamanca",
+    "tr": "Mercado Salamanca",
+    "en": "Mercado de Salamanca"
+   },
+   "lat": 36.72739,
+   "lon": -4.4244,
+   "cats": [
+    "history",
+    "monument",
+    "market",
+    "food"
+   ],
+   "pop": 22,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2843563",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Mercado_de_Salamanca.jpg/960px-Mercado_de_Salamanca.jpg",
+    "w": 800,
+    "h": 597,
+    "by": "Tyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mercado_de_Salamanca.jpg"
+   }
+  },
+  {
+   "id": "w184154065",
+   "name": {
+    "de": "Iglesia de Santiago",
+    "tr": "Iglesia de Santiago",
+    "en": "Iglesia de Santiago"
+   },
+   "lat": 36.72233,
+   "lon": -4.41751,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q97633205",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Iglesia_Parroquial_de_Santiago_Ap%C3%B3stol_3.jpg",
+    "w": 800,
+    "h": 1205,
+    "by": "Maksym Abramov",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_Parroquial_de_Santiago_Ap%C3%B3stol_3.jpg"
+   }
+  },
+  {
+   "id": "w272771303",
+   "name": {
+    "de": "Parque de la Memoria",
+    "tr": "Parque de la Memoria",
+    "en": "San Rafael Cemetery"
+   },
+   "lat": 36.70651,
+   "lon": -4.45222,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q8343401",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Cementerio_San_Rafael_M%C3%A1laga.jpg/960px-Cementerio_San_Rafael_M%C3%A1laga.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "JamesNarmer",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cementerio_San_Rafael_M%C3%A1laga.jpg"
+   }
+  },
+  {
+   "id": "r8223623",
+   "name": {
+    "de": "La Malagueta",
+    "tr": "La Malagueta",
+    "en": "La Malagueta"
+   },
+   "lat": 36.71675,
+   "lon": -4.41098,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5964174",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Puerto_de_Malaga_4.jpg/960px-Puerto_de_Malaga_4.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "perryplanet",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Puerto_de_Malaga_4.jpg"
+   }
+  },
+  {
+   "id": "r8242055",
+   "name": {
+    "de": "Parque de Málaga",
+    "tr": "Parque de Málaga",
+    "en": "Málaga Park"
+   },
+   "lat": 36.71942,
+   "lon": -4.41601,
+   "cats": [
+    "monument",
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6062671",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/El_Parque_de_M%C3%A1laga.JPG/960px-El_Parque_de_M%C3%A1laga.JPG",
+    "w": 800,
+    "h": 425,
+    "by": "Frog17",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:El_Parque_de_M%C3%A1laga.JPG"
+   }
+  },
+  {
+   "id": "r9749070",
+   "name": {
+    "de": "El Rocío",
+    "tr": "El Rocío",
+    "en": "El Rocío"
+   },
+   "lat": 36.72363,
+   "lon": -4.3892,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5823164",
+   "img": null
+  },
+  {
+   "id": "r9759216",
+   "name": {
+    "de": "Ave María",
+    "tr": "Ave María",
+    "en": "Ave María"
+   },
+   "lat": 36.69657,
+   "lon": -4.44063,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 38,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5713141",
+   "img": null
+  },
+  {
+   "id": "r9761497",
+   "name": {
+    "de": "Las Palmeras",
+    "tr": "Las Palmeras",
+    "en": "Las Palmeras"
+   },
+   "lat": 36.72703,
+   "lon": -4.40097,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5970661",
+   "img": null
+  },
+  {
+   "id": "r9761498",
+   "name": {
+    "de": "Los Pinos del Limonar",
+    "tr": "Los Pinos del Limonar",
+    "en": "Los Pinos del Limonar"
+   },
+   "lat": 36.7317,
+   "lon": -4.40388,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5980202",
+   "img": null
+  },
+  {
+   "id": "r9764338",
+   "name": {
+    "de": "Cañada de los Ingleses",
+    "tr": "Cañada de los Ingleses",
+    "en": "Cañada de los Ingleses"
+   },
+   "lat": 36.7226,
+   "lon": -4.40646,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5759550",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Centro_Cultural_Almar.JPG/960px-Centro_Cultural_Almar.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Tyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Centro_Cultural_Almar.JPG"
+   }
+  },
+  {
+   "id": "r9764339",
+   "name": {
+    "de": "Campos Elíseos",
+    "tr": "Campos Elíseos",
+    "en": "Campos Elíseos"
+   },
+   "lat": 36.72151,
+   "lon": -4.41119,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q8261254",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Callejeando_por_M%C3%A1laga_%289032624900%29.jpg/960px-Callejeando_por_M%C3%A1laga_%289032624900%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Emilio J. Rodríguez Posada",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Callejeando_por_M%C3%A1laga_(9032624900).jpg"
+   }
+  },
+  {
+   "id": "r9764340",
+   "name": {
+    "de": "Cristo de la Epidemia",
+    "tr": "Cristo de la Epidemia",
+    "en": "Cristo de la Epidemia"
+   },
+   "lat": 36.72929,
+   "lon": -4.41407,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q942558",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Plaza_del_Santuario%2C_M%C3%A1laga.jpg/960px-Plaza_del_Santuario%2C_M%C3%A1laga.jpg",
+    "w": 800,
+    "h": 602,
+    "by": "Tyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Plaza_del_Santuario,_M%C3%A1laga.jpg"
+   }
+  },
+  {
+   "id": "r9764342",
+   "name": {
+    "de": "Conde de Ureña",
+    "tr": "Conde de Ureña",
+    "en": "Conde de Ureña"
+   },
+   "lat": 36.72881,
+   "lon": -4.41077,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q8349671",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Calle_del_Conde_de_Ure%C3%B1a.jpg/960px-Calle_del_Conde_de_Ure%C3%B1a.jpg",
+    "w": 800,
+    "h": 595,
+    "by": "miez! from DE",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Calle_del_Conde_de_Ure%C3%B1a.jpg"
+   }
+  },
+  {
+   "id": "r9764343",
+   "name": {
+    "de": "Barcenillas",
+    "tr": "Barcenillas",
+    "en": "Barcenillas"
+   },
+   "lat": 36.72612,
+   "lon": -4.40986,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11680146",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Vista_de_Barcenillas_M%C3%A1laga.jpg/960px-Vista_de_Barcenillas_M%C3%A1laga.jpg",
+    "w": 800,
+    "h": 602,
+    "by": "Tyk",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vista_de_Barcenillas_M%C3%A1laga.jpg"
+   }
+  },
+  {
+   "id": "r9764348",
+   "name": {
+    "de": "Capuchinos",
+    "tr": "Capuchinos",
+    "en": "Barrio de Capuchinos"
+   },
+   "lat": 36.72928,
+   "lon": -4.42032,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q929550",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Plaza_de_Capuchinos%2C_M%C3%A1laga_01.jpg/960px-Plaza_de_Capuchinos%2C_M%C3%A1laga_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Tyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Plaza_de_Capuchinos,_M%C3%A1laga_01.jpg"
+   }
+  },
+  {
+   "id": "r9764351",
+   "name": {
+    "de": "El Molinillo",
+    "tr": "El Molinillo",
+    "en": "El Molinillo"
+   },
+   "lat": 36.72865,
+   "lon": -4.42413,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11681339",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/El_Molinillo_riverfront.jpg/960px-El_Molinillo_riverfront.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Tyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:El_Molinillo_riverfront.jpg"
+   }
+  },
+  {
+   "id": "r9770153",
+   "name": {
+    "de": "Polígono Carretera de Cártama",
+    "tr": "Polígono Carretera de Cártama",
+    "en": "Polígono Carretera de Cártama"
+   },
+   "lat": 36.71479,
+   "lon": -4.45043,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6082185",
+   "img": null
+  },
+  {
+   "id": "r9771061",
+   "name": {
+    "de": "Suárez",
+    "tr": "Suárez",
+    "en": "Suárez"
+   },
+   "lat": 36.72747,
+   "lon": -4.4412,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6136565",
+   "img": null
+  },
+  {
+   "id": "r9771081",
+   "name": {
+    "de": "Camino de Suárez",
+    "tr": "Camino de Suárez",
+    "en": "Camino de Suárez"
+   },
+   "lat": 36.72662,
+   "lon": -4.43686,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5742397",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Camino_de_Su%C3%A1rez_houses.jpg/960px-Camino_de_Su%C3%A1rez_houses.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Tyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Camino_de_Su%C3%A1rez_houses.jpg"
+   }
+  },
+  {
+   "id": "r10589380",
+   "name": {
+    "de": "La Trinidad",
+    "tr": "La Trinidad",
+    "en": "La Trinidad"
+   },
+   "lat": 36.72559,
+   "lon": -4.43063,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5965387",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/La_Trinidad%2C_M%C3%A1laga%2C_Spain_-_panoramio_%283%29.jpg/960px-La_Trinidad%2C_M%C3%A1laga%2C_Spain_-_panoramio_%283%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "logopop",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:La_Trinidad,_M%C3%A1laga,_Spain_-_panoramio_(3).jpg"
+   }
+  },
+  {
+   "id": "r10831432",
+   "name": {
+    "de": "Soho",
+    "tr": "Soho",
+    "en": "Soho"
+   },
+   "lat": 36.71469,
+   "lon": -4.42329,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5851678",
+   "img": null
+  },
+  {
+   "id": "r12121789",
+   "name": {
+    "de": "Palacio de Zea-Salvatierra",
+    "tr": "Palacio de Zea-Salvatierra",
+    "en": "Palacio de Zea-Salvatierra"
+   },
+   "lat": 36.72088,
+   "lon": -4.4191,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 22,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9054580",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Palacio_Zea_Salvatierra.jpg/960px-Palacio_Zea_Salvatierra.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Miwipedia",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palacio_Zea_Salvatierra.jpg"
+   }
+  },
+  {
+   "id": "r12490806",
+   "name": {
+    "de": "Castillo y Muralla de Santa Catalina",
+    "tr": "Santa Catalina Kalesi",
+    "en": "Castillo y Muralla de Santa Catalina"
+   },
+   "lat": 36.72492,
+   "lon": -4.39404,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 22,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5483542",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Castle_of_Santa_Catalina%2C_Palatial_Residence_02.jpg/960px-Castle_of_Santa_Catalina%2C_Palatial_Residence_02.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Daniel Capilla",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Castle_of_Santa_Catalina,_Palatial_Residence_02.jpg"
+   }
+  },
+  {
+   "id": "n6333090585",
+   "name": {
+    "de": "Casa Aranda",
+    "tr": "Casa Aranda",
+    "en": "Casa Aranda"
+   },
+   "lat": 36.72112,
+   "lon": -4.42385,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 18,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5754073",
+   "img": null
+  },
+  {
+   "id": "n8895062396",
+   "name": {
+    "de": "Centro de Interpretación Torrijos",
+    "tr": "Centro de Interpretación Torrijos",
+    "en": "Centro de Interpretación Torrijos"
+   },
+   "lat": 36.71346,
+   "lon": -4.42985,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Tu 11:30-13:00; Fr 11:30-13:00",
+   "week": [
+    [],
+    [
+     [
+      690,
+      780
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      690,
+      780
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n9067739532",
+   "name": {
+    "de": "Museo-Tesoro de la Cofradía de la Expiración",
+    "tr": "Museo-Tesoro de la Cofradía de la Expiración",
+    "en": "Museo-Tesoro de la Cofradía de la Expiración"
+   },
+   "lat": 36.7163,
+   "lon": -4.42808,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.expiracion.org",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n9067739533",
+   "name": {
+    "de": "Museo de la Archicofradía de la Esperanza",
+    "tr": "Museo de la Archicofradía de la Esperanza",
+    "en": "Museo de la Archicofradía de la Esperanza"
+   },
+   "lat": 36.71823,
+   "lon": -4.42703,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://pasoyesperanza.es",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n9067739534",
+   "name": {
+    "de": "Museo&Tour del Málaga Club de Fútbol",
+    "tr": "Museo&Tour del Málaga Club de Fútbol",
+    "en": "Museo&Tour del Málaga Club de Fútbol"
+   },
+   "lat": 36.73354,
+   "lon": -4.42673,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.malagacf.com/club/museo",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n9067739536",
+   "name": {
+    "de": "Museo de la Cofradía del Cautivo y la Trinidad",
+    "tr": "Museo de la Cofradía del Cautivo y la Trinidad",
+    "en": "Museo de la Cofradía del Cautivo y la Trinidad"
+   },
+   "lat": 36.7243,
+   "lon": -4.43114,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.cautivotrinidad.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n9174259322",
+   "name": {
+    "de": "Aula Museo de Geología Minerales y Tesoros de la Tierra",
+    "tr": "Aula Museo de Geología Minerales y Tesoros de la Tierra",
+    "en": "Aula Museo de Geología Minerales y Tesoros de la Tierra"
+   },
+   "lat": 36.72482,
+   "lon": -4.43432,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Tu 10:00-14:00;Th 10:00- 14:00;Sa 10:00-14:30",
+   "week": [
+    [],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      870
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://aulamuseodegeologiamalaga.com",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12735857788",
+   "name": {
+    "de": "Museo del Transporte Urbano de Málaga",
+    "tr": "Museo del Transporte Urbano de Málaga",
+    "en": "Urban Transport Museum Málaga"
+   },
+   "lat": 36.71282,
+   "lon": -4.4344,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-14:00",
+   "week": [
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://visita.malaga.eu/es/que-ver-y-hacer/visitas/museos-malaga/museos/museo-del-transporte-urbano-de-malaga-p109394",
+   "wikidata": "Q136527277",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Urban_Transport_Museum_M%C3%A1laga_01.jpg/960px-Urban_Transport_Museum_M%C3%A1laga_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Daniel Capilla",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Urban_Transport_Museum_M%C3%A1laga_01.jpg"
+   }
+  },
+  {
+   "id": "n14183072652",
+   "name": {
+    "de": "Málaga Espacio Expositivo Tabacalera",
+    "tr": "Málaga Espacio Expositivo Tabacalera",
+    "en": "Málaga Espacio Expositivo Tabacalera"
+   },
+   "lat": 36.69904,
+   "lon": -4.43849,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Tu-Su 09:30-20:00",
+   "week": [
+    [],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.meet-malaga.eu",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w27594154",
+   "name": {
+    "de": "Parque de Huelin",
+    "tr": "Parque de Huelin",
+    "en": "Parque de Huelin"
+   },
+   "lat": 36.70575,
+   "lon": -4.43262,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://parquesyjardines.malaga.eu/es/parques-y-jardines-de-malaga/parques-recomendados/parque-de-huelin/index.html",
+   "wikidata": "Q106875466",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Parque_de_Huelin.jpg/960px-Parque_de_Huelin.jpg",
+    "w": 800,
+    "h": 602,
+    "by": "Tyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parque_de_Huelin.jpg"
+   }
+  },
+  {
+   "id": "w61323058",
+   "name": {
+    "de": "Parque Forestal de El Morlaco",
+    "tr": "Parque Forestal de El Morlaco",
+    "en": "El Morlaco Park"
+   },
+   "lat": 36.72428,
+   "lon": -4.38527,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": "Mo-Su,PH 10:00-20:00; Apr-Sep Mo-Su,PH 10:00-22:00",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://medioambiente.malaga.eu/parques-y-jardines/parques-y-jardines-de-malaga/zonas-forestales/detalle-del-parque/Parque-Forestal-de-El-Morlaco/",
+   "wikidata": "Q105075081",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Rock_in_El_Morlaco_Park.jpg/960px-Rock_in_El_Morlaco_Park.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Daniel Capilla",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rock_in_El_Morlaco_Park.jpg"
+   }
+  },
+  {
+   "id": "w72440132",
+   "name": {
+    "de": "Parque Balneario Nuestra Señora del Carmen",
+    "tr": "Parque Balneario Nuestra Señora del Carmen",
+    "en": "Baños del Carmen"
+   },
+   "lat": 36.72084,
+   "lon": -4.38122,
+   "cats": [
+    "monument"
+   ],
+   "pop": 18,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5723875",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Ba%C3%B1osdelcarmenspg1.jpg/960px-Ba%C3%B1osdelcarmenspg1.jpg",
+    "w": 800,
+    "h": 259,
+    "by": "No machine-readable author provided. Spginternet~commonswiki assumed (based on c",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Ba%C3%B1osdelcarmenspg1.jpg"
+   }
+  },
+  {
+   "id": "w77532033",
+   "name": {
+    "de": "Parque del Oeste",
+    "tr": "Parque del Oeste",
+    "en": "Parque del Oeste"
+   },
+   "lat": 36.69282,
+   "lon": -4.44552,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.limposam.es/parque-del-oeste",
+   "wikidata": "Q21043097",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Parque_del_Oeste_M%C3%A1laga.jpg",
+    "w": 800,
+    "h": 519,
+    "by": "Josefina43",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parque_del_Oeste_M%C3%A1laga.jpg"
+   }
+  },
+  {
+   "id": "w93530287",
+   "name": {
+    "de": "Parque Forestal Monte Victoria",
+    "tr": "Parque Forestal Monte Victoria",
+    "en": "Monte Victoria Park"
+   },
+   "lat": 36.7319,
+   "lon": -4.40822,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://medioambiente.malaga.eu/parques-y-jardines/parques-y-jardines-de-malaga/zonas-forestales/detalle-del-parque/Parque-Forestal-Monte-Victoria/",
+   "wikidata": "Q108040470",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Monte_Victoria%2C_M%C3%A1laga_01.jpg/960px-Monte_Victoria%2C_M%C3%A1laga_01.jpg",
+    "w": 800,
+    "h": 602,
+    "by": "Tyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Monte_Victoria,_M%C3%A1laga_01.jpg"
+   }
+  },
+  {
+   "id": "w101040177",
+   "name": {
+    "de": "Cementerio de San Miguel",
+    "tr": "Cementerio Histórico de San Miguel",
+    "en": "San Miguel Cemetery"
+   },
+   "lat": 36.73406,
+   "lon": -4.41804,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 18,
+   "visit": 40,
+   "hours": "Mo-Su 09:00-18:00",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://cementeriosanmiguel.malaga.eu",
+   "wikidata": "Q5760368",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Panteones_de_San_Miguel.jpg/960px-Panteones_de_San_Miguel.jpg",
+    "w": 800,
+    "h": 602,
+    "by": "Tyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Panteones_de_San_Miguel.jpg"
+   }
+  },
+  {
+   "id": "w163723764",
+   "name": {
+    "de": "Playa de la Misericordia",
+    "tr": "Playa de la Misericordia",
+    "en": "Playa de la Misericordia"
+   },
+   "lat": 36.69123,
+   "lon": -4.44041,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6079134",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Playa_de_la_Misericordia.jpg/960px-Playa_de_la_Misericordia.jpg",
+    "w": 800,
+    "h": 602,
+    "by": "Tyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Playa_de_la_Misericordia.jpg"
+   }
+  },
+  {
+   "id": "w176403346",
+   "name": {
+    "de": "Ermita de Zamarrilla",
+    "tr": "Ermita de Zamarrilla",
+    "en": "Ermita de Zamarrilla"
+   },
+   "lat": 36.72136,
+   "lon": -4.43221,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.zamarrilla.es/ermita",
+   "wikidata": "Q5836459",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Ermita_de_Zamarrilla2.jpg/960px-Ermita_de_Zamarrilla2.jpg",
+    "w": 800,
+    "h": 598,
+    "by": "Tyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ermita_de_Zamarrilla2.jpg"
+   }
+  },
+  {
+   "id": "w176408927",
+   "name": {
+    "de": "Auditorio Municipal de Málaga",
+    "tr": "Auditorio Municipal de Málaga",
+    "en": "Auditorio Municipal de Málaga"
+   },
+   "lat": 36.69864,
+   "lon": -4.4658,
+   "cats": [
+    "monument"
+   ],
+   "pop": 18,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5711436",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Auditorio_Municipal_de_M%C3%A1laga1.jpg/960px-Auditorio_Municipal_de_M%C3%A1laga1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Tyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Auditorio_Municipal_de_M%C3%A1laga1.jpg"
+   }
+  },
+  {
+   "id": "w183845781",
+   "name": {
+    "de": "Iglesia de la Concepción",
+    "tr": "Iglesia de la Concepción",
+    "en": "Iglesia de la Concepción"
+   },
+   "lat": 36.72015,
+   "lon": -4.42251,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5912389",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/M%C3%A1laga_-_Colegio_Sagrado_Coraz%C3%B3n_Esclavas_4.jpg/960px-M%C3%A1laga_-_Colegio_Sagrado_Coraz%C3%B3n_Esclavas_4.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Zarateman",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%A1laga_-_Colegio_Sagrado_Coraz%C3%B3n_Esclavas_4.jpg"
+   }
+  },
+  {
+   "id": "w184108361",
+   "name": {
+    "de": "Iglesia de Stella Maris (Málaga)",
+    "tr": "Iglesia de Stella Maris",
+    "en": "Iglesia de Stella Maris"
+   },
+   "lat": 36.7169,
+   "lon": -4.42358,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2834928",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Stella_Maris_Church%2C_M%C3%A1laga2.jpg/960px-Stella_Maris_Church%2C_M%C3%A1laga2.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Tyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stella_Maris_Church,_M%C3%A1laga2.jpg"
+   }
+  },
+  {
+   "id": "w292167393",
+   "name": {
+    "de": "Playa de San Andrés",
+    "tr": "Playa de San Andrés",
+    "en": "Playa de Huelin"
+   },
+   "lat": 36.70246,
+   "lon": -4.43226,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5845643",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Huelin_Beach.jpg/960px-Huelin_Beach.jpg",
+    "w": 800,
+    "h": 563,
+    "by": "Tyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Huelin_Beach.jpg"
+   }
+  },
+  {
+   "id": "w375503769",
+   "name": {
+    "de": "Iglesia de Santa María Reina y Madre",
+    "tr": "Iglesia de Santa María Reina y Madre",
+    "en": "Oratorio de Santa María Reina y Madre, Málaga"
+   },
+   "lat": 36.72224,
+   "lon": -4.42422,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20021492",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Oratorio_de_Santa_Mar%C3%ADa_Reina_y_Madre%2C_M%C3%A1laga%2C_Espa%C3%B1a%2C_2023-05-20%2C_DD_01.jpg/960px-Oratorio_de_Santa_Mar%C3%ADa_Reina_y_Madre%2C_M%C3%A1laga%2C_Espa%C3%B1a%2C_2023-05-20%2C_DD_01.jpg",
+    "w": 800,
+    "h": 788,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oratorio_de_Santa_Mar%C3%ADa_Reina_y_Madre,_M%C3%A1laga,_Espa%C3%B1a,_2023-05-20,_DD_01.jpg"
+   }
+  },
+  {
+   "id": "w636378251",
+   "name": {
+    "de": "Cerro de la Tortuga",
+    "tr": "Cerro de la Tortuga",
+    "en": "Cerro de la Tortuga"
+   },
+   "lat": 36.72813,
+   "lon": -4.45752,
+   "cats": [
+    "history"
+   ],
+   "pop": 18,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q97634052",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Cerro_de_la_Tortuga%2C_M%C3%A1laga.jpg/960px-Cerro_de_la_Tortuga%2C_M%C3%A1laga.jpg",
+    "w": 800,
+    "h": 602,
+    "by": "Tyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cerro_de_la_Tortuga,_M%C3%A1laga.jpg"
+   }
+  },
+  {
+   "id": "w661438298",
+   "name": {
+    "de": "Palacio de Ferias y Congresos de Málaga",
+    "tr": "Palacio de Ferias y Congresos de Málaga",
+    "en": "Trade Fairs and Congress Center of Málaga"
+   },
+   "lat": 36.70604,
+   "lon": -4.46007,
+   "cats": [
+    "monument"
+   ],
+   "pop": 18,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://fycma.com",
+   "wikidata": "Q6057990",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Palacio_de_Ferias_y_Congresos_de_M%C3%A1laga.jpg/960px-Palacio_de_Ferias_y_Congresos_de_M%C3%A1laga.jpg",
+    "w": 800,
+    "h": 511,
+    "by": "teclasorg",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palacio_de_Ferias_y_Congresos_de_M%C3%A1laga.jpg"
+   }
+  },
+  {
+   "id": "w665529417",
+   "name": {
+    "de": "Museo Centro de Arte Contemporáneo de Málaga",
+    "tr": "Museo Centro de Arte Contemporáneo de Málaga",
+    "en": "Museo Centro de Arte Contemporáneo de Málaga"
+   },
+   "lat": 36.72135,
+   "lon": -4.41245,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Sep 01-Jun 30: Tu-Su 10:00-20:00; Jul 01-Aug 31: Tu-Su 10:00-14:00,17:30-21:30; Dec 24: 10:00-14:00; Dec 31: 10:00-14:00; Jan 05: 10:00-14:00; Dec 25: off; Jan 01: off; Jan 06: off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w665554340",
+   "name": {
+    "de": "Jardines de Puerta Oscura",
+    "tr": "Jardines de Puerta Oscura",
+    "en": "Jardines de Puerta Oscura"
+   },
+   "lat": 36.72085,
+   "lon": -4.4148,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5926309",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Jardines_de_Puerta_Oscura_01.JPG/960px-Jardines_de_Puerta_Oscura_01.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Tyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jardines_de_Puerta_Oscura_01.JPG"
+   }
+  },
+  {
+   "id": "w805973233",
+   "name": {
+    "de": "Iglesia de San Lázaro",
+    "tr": "Iglesia San Lázaro",
+    "en": "Iglesia de San Lázaro, Málaga"
+   },
+   "lat": 36.72678,
+   "lon": -4.41348,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5910694",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/87/San_L%C3%A1zaro_Church%2C_M%C3%A1laga.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "MarinGarcia",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:San_L%C3%A1zaro_Church,_M%C3%A1laga.jpg"
+   }
+  },
+  {
+   "id": "w807283399",
+   "name": {
+    "de": "Jardines Alfonso Canales",
+    "tr": "Jardines Alfonso Canales",
+    "en": "Jardines Alfonso Canales"
+   },
+   "lat": 36.71684,
+   "lon": -4.42081,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://parquesyjardines.malaga.eu/es/parques-y-jardines-de-malaga/jardines-historicos-y-emblematicos/jardines-alfonso-canales",
+   "wikidata": "Q5926283",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Jardines_Alfonso_Canales.jpg/960px-Jardines_Alfonso_Canales.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Miwipedia",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jardines_Alfonso_Canales.jpg"
+   }
+  },
+  {
+   "id": "w883339206",
+   "name": {
+    "de": "Iglesia de Nuestra Señora de Fátima",
+    "tr": "Iglesia de Nuestra Señora de Fátima",
+    "en": "Our Lady of Fatima Church"
+   },
+   "lat": 36.72404,
+   "lon": -4.42663,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5909345",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/F%C3%A1tima_M%C3%A1laga.JPG/960px-F%C3%A1tima_M%C3%A1laga.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Morancio",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:F%C3%A1tima_M%C3%A1laga.JPG"
+   }
+  },
+  {
+   "id": "w890640217",
+   "name": {
+    "de": "Iglesia de Santo Domingo",
+    "tr": "Iglesia de Santo Domingo",
+    "en": "Convento de Santo Domingo, Málaga"
+   },
+   "lat": 36.71961,
+   "lon": -4.42611,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5912203",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Convent_of_Sto_Domingo._M%C3%A1laga.jpg/960px-Convent_of_Sto_Domingo._M%C3%A1laga.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Tyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Convent_of_Sto_Domingo._M%C3%A1laga.jpg"
+   }
+  },
+  {
+   "id": "w901297482",
+   "name": {
+    "de": "Iglesia de Santa Ana y San Joaquín",
+    "tr": "Iglesia de Santa Ana y San Joaquín",
+    "en": "Iglesia de Santa Ana y San Joaquín"
+   },
+   "lat": 36.72522,
+   "lon": -4.44454,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5911491",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Santa_Ana_y_San_Joaqu%C3%ADn_M%C3%A1laga-2.png/960px-Santa_Ana_y_San_Joaqu%C3%ADn_M%C3%A1laga-2.png",
+    "w": 800,
+    "h": 600,
+    "by": "original file: Morancio derivative work: Rexmania",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Santa_Ana_y_San_Joaqu%C3%ADn_M%C3%A1laga-2.png"
+   }
+  },
+  {
+   "id": "w1076878144",
+   "name": {
+    "de": "Muelle Uno",
+    "tr": "Muelle Uno",
+    "en": "Muelle 1, Port of Málaga"
+   },
+   "lat": 36.71683,
+   "lon": -4.41367,
+   "cats": [
+    "monument"
+   ],
+   "pop": 18,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.muelleuno.com",
+   "wikidata": "Q117477770",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Port_of_M%C3%A1laga_%2822999244322%29.jpg/960px-Port_of_M%C3%A1laga_%2822999244322%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Adrian Scottow from London, England",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Port_of_M%C3%A1laga_(22999244322).jpg"
+   }
+  },
+  {
+   "id": "r3958235",
+   "name": {
+    "de": "Acueducto de San Telmo",
+    "tr": "San Telmo Su Kemeri",
+    "en": "Acueducto de San Telmo"
+   },
+   "lat": 36.75591,
+   "lon": -4.42452,
+   "cats": [
+    "history"
+   ],
+   "pop": 18,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5657061",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Puente_de_Arroyo_Hondo_%28vista_sur%29_%2815571360046%29.jpg/960px-Puente_de_Arroyo_Hondo_%28vista_sur%29_%2815571360046%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Daniel Capilla from España",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Puente_de_Arroyo_Hondo_(vista_sur)_(15571360046).jpg"
+   }
+  },
+  {
+   "id": "r9749069",
+   "name": {
+    "de": "Bellavista",
+    "tr": "Bellavista",
+    "en": "Bellavista"
+   },
+   "lat": 36.72338,
+   "lon": -4.39517,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 18,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5725203",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Avenida_Pintor_Joaqu%C3%ADn_Sorolla_43-47%2C_M%C3%A1laga.jpg/960px-Avenida_Pintor_Joaqu%C3%ADn_Sorolla_43-47%2C_M%C3%A1laga.jpg",
+    "w": 800,
+    "h": 602,
+    "by": "Tyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Avenida_Pintor_Joaqu%C3%ADn_Sorolla_43-47,_M%C3%A1laga.jpg"
+   }
+  },
+  {
+   "id": "r9749071",
+   "name": {
+    "de": "La Torrecilla",
+    "tr": "La Torrecilla",
+    "en": "La Torrecilla"
+   },
+   "lat": 36.72287,
+   "lon": -4.39153,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 18,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5965344",
+   "img": null
+  },
+  {
+   "id": "r12275297",
+   "name": {
+    "de": "Muralla nazarí y muro portuario",
+    "tr": "Muralla Nazarí y Muro Portuario",
+    "en": "Muralla nazarí y muro portuario"
+   },
+   "lat": 36.71832,
+   "lon": -4.42047,
+   "cats": [
+    "history"
+   ],
+   "pop": 18,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6032873",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Muro_portuario_M%C3%A1laga.JPG/960px-Muro_portuario_M%C3%A1laga.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Miwipedia",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Muro_portuario_M%C3%A1laga.JPG"
+   }
+  },
+  {
+   "id": "r13245568",
+   "name": {
+    "de": "Acueducto de la Trinidad",
+    "tr": "Acueducto de la Trinidad",
+    "en": "Aguas de la Trinidad"
+   },
+   "lat": 36.73067,
+   "lon": -4.45683,
+   "cats": [
+    "history"
+   ],
+   "pop": 18,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q108784114",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Aguas_de_la_Trinidad.svg/960px-Aguas_de_la_Trinidad.svg.png",
+    "w": 800,
+    "h": 352,
+    "by": "Daniel Capilla",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aguas_de_la_Trinidad.svg"
+   }
+  },
+  {
+   "id": "w404636182",
+   "name": {
+    "de": "Puerta de las Atarazanas",
+    "tr": "Mercado de Atarazanas",
+    "en": "Puerta de las Atarazanas"
+   },
+   "lat": 36.71843,
+   "lon": -4.42406,
+   "cats": [
+    "history",
+    "monument",
+    "market",
+    "food"
+   ],
+   "pop": 11,
+   "visit": 45,
+   "hours": "Mo-Sa 09:00-14:00",
+   "week": [
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10894370",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/M%C3%A1laga_-_Puerta_de_las_Atarazanas_2019-10-21_03.jpg/960px-M%C3%A1laga_-_Puerta_de_las_Atarazanas_2019-10-21_03.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Rafa Esteve",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%A1laga_-_Puerta_de_las_Atarazanas_2019-10-21_03.jpg"
+   }
+  },
+  {
+   "id": "w454577568",
+   "name": {
+    "de": "Mercado Municipal Ciudad Jardín",
+    "tr": "Mercado Municipal Ciudad Jardín",
+    "en": "Mercado Municipal Ciudad Jardín"
+   },
+   "lat": 36.74638,
+   "lon": -4.42209,
+   "cats": [
+    "history",
+    "market",
+    "food"
+   ],
+   "pop": 11,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6010543",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Mercado_de_Ciudad_Jard%C3%ADn.jpg/960px-Mercado_de_Ciudad_Jard%C3%ADn.jpg",
+    "w": 800,
+    "h": 588,
+    "by": "Tyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mercado_de_Ciudad_Jard%C3%ADn.jpg"
+   }
+  },
+  {
+   "id": "w540001699",
+   "name": {
+    "de": "Parroquia Santa Rosa de Lima",
+    "tr": "Parroquia Santa Rosa de Lima",
+    "en": "Iglesia de Santa Rosa de Lima"
+   },
+   "lat": 36.72226,
+   "lon": -4.44935,
+   "cats": [
+    "religion"
+   ],
+   "pop": 11,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q128463524",
+   "img": null
+  },
+  {
+   "id": "n6461154509",
+   "name": {
+    "de": "Torre Blanca",
+    "tr": "Torre Blanca",
+    "en": "Torre Blanca"
+   },
+   "lat": 36.72371,
+   "lon": -4.41274,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n9007094797",
+   "name": {
+    "de": "Calvario",
+    "tr": "Calvario",
+    "en": "Monte Calvario"
+   },
+   "lat": 36.73148,
+   "lon": -4.41188,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q106857396",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Seminario_M%C3%A1laga.jpg/960px-Seminario_M%C3%A1laga.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Bogdan Migulski",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Seminario_M%C3%A1laga.jpg"
+   }
+  },
+  {
+   "id": "n10221019839",
+   "name": {
+    "de": "Fuerte de San Lorenzo",
+    "tr": "Fuerte de San Lorenzo",
+    "en": "Fuerte de San Lorenzo"
+   },
+   "lat": 36.71726,
+   "lon": -4.42484,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q108651331",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Fuerte_de_San_Lorenzo%2C_M%C3%A1laga_-_IMG_20210921_231044.jpg/960px-Fuerte_de_San_Lorenzo%2C_M%C3%A1laga_-_IMG_20210921_231044.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "El Pantera",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fuerte_de_San_Lorenzo,_M%C3%A1laga_-_IMG_20210921_231044.jpg"
+   }
+  },
+  {
+   "id": "n12075518502",
+   "name": {
+    "de": "Mirador Hacienda Clavero",
+    "tr": "Mirador Hacienda Clavero",
+    "en": "Mirador Hacienda Clavero"
+   },
+   "lat": 36.73,
+   "lon": -4.39249,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13016857018",
+   "name": {
+    "de": "Salsa Menta Café",
+    "tr": "Salsa Menta Café",
+    "en": "Salsa Menta Café"
+   },
+   "lat": 36.71614,
+   "lon": -4.42281,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.petitpalace.com/en/hotels/malabar-by-petit-palace/gastronomy/",
+   "wikidata": "Q135437539",
+   "img": null
+  },
+  {
+   "id": "w98708763",
+   "name": {
+    "de": "Parroquia de San José Obrero",
+    "tr": "Parroquia de San José Obrero",
+    "en": "Iglesia de San José Obrero"
+   },
+   "lat": 36.71754,
+   "lon": -4.4439,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q106947280",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/M%C3%A1laga_-_Iglesia_de_San_Jos%C3%A9_Obrero_%28barrio_de_Carranque%29_04.jpg/960px-M%C3%A1laga_-_Iglesia_de_San_Jos%C3%A9_Obrero_%28barrio_de_Carranque%29_04.jpg",
+    "w": 800,
+    "h": 954,
+    "by": "Zarateman",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%A1laga_-_Iglesia_de_San_Jos%C3%A9_Obrero_(barrio_de_Carranque)_04.jpg"
+   }
+  },
+  {
+   "id": "w98875999",
+   "name": {
+    "de": "Parque del Norte",
+    "tr": "Parque del Norte",
+    "en": "Parque del Norte"
+   },
+   "lat": 36.72457,
+   "lon": -4.44556,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q112306050",
+   "img": null
+  },
+  {
+   "id": "w99017541",
+   "name": {
+    "de": "Jardines Isidoro Gallego Martín",
+    "tr": "Jardines Isidoro Gallego Martín",
+    "en": "Jardines Isidoro Gallego Martín"
+   },
+   "lat": 36.71392,
+   "lon": -4.45008,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q116751853",
+   "img": null
+  },
+  {
+   "id": "w139089143",
+   "name": {
+    "de": "Parque del Cine",
+    "tr": "Parque del Cine",
+    "en": "Parque del Cine"
+   },
+   "lat": 36.7247,
+   "lon": -4.46262,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": "May-Oct: Mo-Su 09:00-24:00; Nov-Apr: Mo-Su 09:00-21:00",
+   "week": [
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://parquesyjardines.malaga.eu/es/parques-y-jardines-de-malaga/parques-recomendados/parque-del-cine/index.html",
+   "wikidata": "Q116941755",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Worms_by_Mach%C3%BA_Harrras.jpg/960px-Worms_by_Mach%C3%BA_Harrras.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Daniel Capilla",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Worms_by_Mach%C3%BA_Harrras.jpg"
+   }
+  },
+  {
+   "id": "w163694845",
+   "name": {
+    "de": "Parque Litoral",
+    "tr": "Parque Litoral",
+    "en": "Parque Litoral"
+   },
+   "lat": 36.68471,
+   "lon": -4.45402,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://parquesyjardines.malaga.eu/es/parques-y-jardines-de-malaga/parques-recomendados/parque-litoral/index.html",
+   "wikidata": "Q112583314",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Litoral_Park_in_M%C3%A1laga.jpg/960px-Litoral_Park_in_M%C3%A1laga.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Daniel Capilla",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Litoral_Park_in_M%C3%A1laga.jpg"
+   }
+  },
+  {
+   "id": "w183253660",
+   "name": {
+    "de": "Palmeral de las Sorpresas",
+    "tr": "Palmeral de las Sorpresas",
+    "en": "Palmeral de las Sorpresas"
+   },
+   "lat": 36.71814,
+   "lon": -4.41662,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q106876448",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Malaga_-_panoramio_%285%29.jpg/960px-Malaga_-_panoramio_%285%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "chisloup",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Malaga_-_panoramio_(5).jpg"
+   }
+  },
+  {
+   "id": "w404645159",
+   "name": {
+    "de": "Mirador de Gibralfaro",
+    "tr": "Mirador de Gibralfaro",
+    "en": "Mirador de Gibralfaro"
+   },
+   "lat": 36.72298,
+   "lon": -4.40872,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w454563597",
+   "name": {
+    "de": "Parroquia de Cristo Rey",
+    "tr": "Parroquia de Cristo Rey",
+    "en": "Parroquia de Cristo Rey"
+   },
+   "lat": 36.73897,
+   "lon": -4.42433,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q126095571",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Cristo_Rey_Church_M%C3%A1laga.jpg/960px-Cristo_Rey_Church_M%C3%A1laga.jpg",
+    "w": 800,
+    "h": 593,
+    "by": "Tyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cristo_Rey_Church_M%C3%A1laga.jpg"
+   }
+  },
+  {
+   "id": "w468749029",
+   "name": {
+    "de": "Noria de Huerta de Ortega",
+    "tr": "Noria de Huerta de Ortega",
+    "en": "Noria de Huerta de Ortega"
+   },
+   "lat": 36.72875,
+   "lon": -4.42916,
+   "cats": [
+    "history"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q113950495",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Huerta_Godino_Waterwheel.jpg/960px-Huerta_Godino_Waterwheel.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Daniel Capilla",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Huerta_Godino_Waterwheel.jpg"
+   }
+  },
+  {
+   "id": "w488217908",
+   "name": {
+    "de": "Parroquía Divina Pastora y Santa Teresa",
+    "tr": "Parroquía Divina Pastora y Santa Teresa",
+    "en": "Parroquía Divina Pastora y Santa Teresa"
+   },
+   "lat": 36.72938,
+   "lon": -4.42192,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q117348139",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Divina_Pastora_Church%2C_M%C3%A1laga.jpg/960px-Divina_Pastora_Church%2C_M%C3%A1laga.jpg",
+    "w": 800,
+    "h": 579,
+    "by": "Tyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Divina_Pastora_Church,_M%C3%A1laga.jpg"
+   }
+  },
+  {
+   "id": "w756255338",
+   "name": {
+    "de": "Parroquia de la Natividad del Señor",
+    "tr": "Parroquia de la Natividad del Señor",
+    "en": "Parroquia de la Natividad del Señor"
+   },
+   "lat": 36.69483,
+   "lon": -4.44937,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q116192940",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Nativity_of_the_Lord_Parish.jpg/960px-Nativity_of_the_Lord_Parish.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Daniel Capilla",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nativity_of_the_Lord_Parish.jpg"
+   }
+  },
+  {
+   "id": "w900455326",
+   "name": {
+    "de": "Mirador Sur",
+    "tr": "Mirador Sur",
+    "en": "Mirador Sur"
+   },
+   "lat": 36.72311,
+   "lon": -4.38655,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w900455328",
+   "name": {
+    "de": "Mirador Este",
+    "tr": "Mirador Este",
+    "en": "Mirador Este"
+   },
+   "lat": 36.7226,
+   "lon": -4.385,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w921365184",
+   "name": {
+    "de": "Mirador del Carlerma y el Abrego",
+    "tr": "Mirador del Carlerma y el Abrego",
+    "en": "Mirador del Carlerma y el Abrego"
+   },
+   "lat": 36.74755,
+   "lon": -4.43159,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w980171495",
+   "name": {
+    "de": "Mirador de la Costa",
+    "tr": "Mirador de la Costa",
+    "en": "Mirador de la Costa"
+   },
+   "lat": 36.72483,
+   "lon": -4.40785,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w1234637866",
+   "name": {
+    "de": "Mirador Ciudad de Málaga",
+    "tr": "Mirador Ciudad de Málaga",
+    "en": "Mirador Ciudad de Málaga"
+   },
+   "lat": 36.75332,
+   "lon": -4.43861,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w1237534912",
+   "name": {
+    "de": "Mirador de los Camineros",
+    "tr": "Mirador de los Camineros",
+    "en": "Mirador de los Camineros"
+   },
+   "lat": 36.74576,
+   "lon": -4.44644,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w1245832280",
+   "name": {
+    "de": "Paseo de la Fama",
+    "tr": "Paseo de la Fama",
+    "en": "Paseo de la Fama"
+   },
+   "lat": 36.69614,
+   "lon": -4.43808,
+   "cats": [
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q116785029",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Paseo_de_la_Fama_de_M%C3%A1laga.jpg/960px-Paseo_de_la_Fama_de_M%C3%A1laga.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Daniel Capilla",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paseo_de_la_Fama_de_M%C3%A1laga.jpg"
+   }
+  },
+  {
+   "id": "w1497404733",
+   "name": {
+    "de": "Mirador del Amor Fugaz",
+    "tr": "Mirador del Amor Fugaz",
+    "en": "Mirador del Amor Fugaz"
+   },
+   "lat": 36.72929,
+   "lon": -4.40534,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  }
+ ],
+ "fingerprint": "1dee6fa6c33c",
+ "updated": "2026-11-28"
+}

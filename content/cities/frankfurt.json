@@ -1,0 +1,4918 @@
+{
+ "slug": "frankfurt",
+ "country": "DE",
+ "tz": "Europe/Berlin",
+ "demo": false,
+ "name": {
+  "de": "Frankfurt am Main",
+  "tr": "Frankfurt",
+  "en": "Frankfurt"
+ },
+ "center": [
+  50.1132,
+  8.679
+ ],
+ "pois": [
+  {
+   "id": "n12309202470",
+   "name": {
+    "de": "Frankfurter Wertpapierbörse",
+    "tr": "Frankfurt Menkul Kıymetler Borsası",
+    "en": "Frankfurt Stock Exchange"
+   },
+   "lat": 50.11527,
+   "lon": 8.67731,
+   "cats": [
+    "market",
+    "food",
+    "water"
+   ],
+   "pop": 100,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.boerse-frankfurt.de/",
+   "wikidata": "Q151139",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Frankfurt_Am_Main-Neue_Boerse_von_Suedosten-20120222.jpg/960px-Frankfurt_Am_Main-Neue_Boerse_von_Suedosten-20120222.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Mylius",
+    "lic": "GFDL 1.2",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Neue_Boerse_von_Suedosten-20120222.jpg"
+   }
+  },
+  {
+   "id": "n144346893",
+   "name": {
+    "de": "Städel Museum",
+    "tr": "Städel",
+    "en": "Städel Museum"
+   },
+   "lat": 50.10329,
+   "lon": 8.67386,
+   "cats": [
+    "museum"
+   ],
+   "pop": 88,
+   "visit": 90,
+   "hours": "Tu,We,Fr-Su 10:00-18:00; Th 10:00-21:00; Mo off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.staedelmuseum.de/de",
+   "wikidata": "Q163804",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Staedel-Frankfurt-2013-Ffm-862-867.jpg/960px-Staedel-Frankfurt-2013-Ffm-862-867.jpg",
+    "w": 800,
+    "h": 379,
+    "by": "Simsalabimbam",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Staedel-Frankfurt-2013-Ffm-862-867.jpg"
+   }
+  },
+  {
+   "id": "w11526375",
+   "name": {
+    "de": "Paulskirche",
+    "tr": "Paulskirche",
+    "en": "St. Paul's Church"
+   },
+   "lat": 50.11118,
+   "lon": 8.68071,
+   "cats": [
+    "monument"
+   ],
+   "pop": 85,
+   "visit": 25,
+   "hours": "Mo-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://frankfurt.de/frankfurt-entdecken-und-erleben/sehenswuerdigkeiten/fuer-historisch-interessierte/paulskirche",
+   "wikidata": "Q198106",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Paulskirche_%28Dom%29.jpg/960px-Paulskirche_%28Dom%29.jpg",
+    "w": 800,
+    "h": 565,
+    "by": "Jörg Braukmann",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paulskirche_(Dom).jpg"
+   }
+  },
+  {
+   "id": "w11018815",
+   "name": {
+    "de": "Kaiserdom St. Bartholomäus",
+    "tr": "Kaiserdom St. Bartholomäus",
+    "en": "Imperial Cathedral of Saint Bartholomew"
+   },
+   "lat": 50.11067,
+   "lon": 8.68535,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 92,
+   "visit": 40,
+   "hours": "Mo-Su 09:00-20:00",
+   "week": [
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.dom-frankfurt.de/dom/",
+   "wikidata": "Q57341",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Frankfurter_Dom_Eiserner_Steg.jpg/960px-Frankfurter_Dom_Eiserner_Steg.jpg",
+    "w": 800,
+    "h": 765,
+    "by": "rupp.de",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurter_Dom_Eiserner_Steg.jpg"
+   }
+  },
+  {
+   "id": "w30119021",
+   "name": {
+    "de": "Senckenberg-Naturmuseum",
+    "tr": "Senckenberg Müzesi",
+    "en": "Senckenberg Museum"
+   },
+   "lat": 50.11754,
+   "lon": 8.65129,
+   "cats": [
+    "museum"
+   ],
+   "pop": 86,
+   "visit": 90,
+   "hours": "Mo-Tu 09:00-17:00; We 09:00-20:00; Th-Fr 09:00-17:00; Sa,Su,PH 09:00-18:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://museumfrankfurt.senckenberg.de/de/",
+   "wikidata": "Q706441",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Frankfurt_Am_Main-Senckenberg_Naturmuseum_von_Osten-20120325.jpg/960px-Frankfurt_Am_Main-Senckenberg_Naturmuseum_von_Osten-20120325.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Mylius",
+    "lic": "GFDL 1.2",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Senckenberg_Naturmuseum_von_Osten-20120325.jpg"
+   }
+  },
+  {
+   "id": "n34223060",
+   "name": {
+    "de": "Römer",
+    "tr": "Römer",
+    "en": "Römer"
+   },
+   "lat": 50.11047,
+   "lon": 8.68166,
+   "cats": [
+    "monument"
+   ],
+   "pop": 80,
+   "visit": 25,
+   "hours": "Mo-Su 10:30-12:30",
+   "week": [
+    [
+     [
+      630,
+      750
+     ]
+    ],
+    [
+     [
+      630,
+      750
+     ]
+    ],
+    [
+     [
+      630,
+      750
+     ]
+    ],
+    [
+     [
+      630,
+      750
+     ]
+    ],
+    [
+     [
+      630,
+      750
+     ]
+    ],
+    [
+     [
+      630,
+      750
+     ]
+    ],
+    [
+     [
+      630,
+      750
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q195146",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Frankfurter_R%C3%B6mer_2019.jpg/960px-Frankfurter_R%C3%B6mer_2019.jpg",
+    "w": 800,
+    "h": 621,
+    "by": "Thomas Wolf, www.foto-tw.de",
+    "lic": "CC BY-SA 3.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurter_R%C3%B6mer_2019.jpg"
+   }
+  },
+  {
+   "id": "w384153099",
+   "name": {
+    "de": "Alte Oper",
+    "tr": "Alte Oper",
+    "en": "Alte Oper"
+   },
+   "lat": 50.11603,
+   "lon": 8.67199,
+   "cats": [
+    "monument"
+   ],
+   "pop": 78,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.alteoper.de/",
+   "wikidata": "Q436079",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Alte_Oper_Frankfurt_2019.jpg/960px-Alte_Oper_Frankfurt_2019.jpg",
+    "w": 800,
+    "h": 537,
+    "by": "Thomas Wolf, www.foto-tw.de",
+    "lic": "CC BY-SA 3.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Alte_Oper_Frankfurt_2019.jpg"
+   }
+  },
+  {
+   "id": "w24856100",
+   "name": {
+    "de": "Zoo Frankfurt",
+    "tr": "Zoo Frankfurt",
+    "en": "Frankfurt Zoological Garden"
+   },
+   "lat": 50.11567,
+   "lon": 8.70286,
+   "cats": [
+    "park"
+   ],
+   "pop": 69,
+   "visit": 45,
+   "hours": "Apr-Oct Mo-Su 09:00-19:00; Nov-Mar Mo-Su 09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.zoo-frankfurt.de/",
+   "wikidata": "Q220036",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Exotarium%2C_Zoo_Frankfurt.jpg/960px-Exotarium%2C_Zoo_Frankfurt.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Exotarium,_Zoo_Frankfurt.jpg"
+   }
+  },
+  {
+   "id": "w28426081",
+   "name": {
+    "de": "Katharinenkirche",
+    "tr": "Katharinenkirche",
+    "en": "St. Catherine's Church"
+   },
+   "lat": 50.11319,
+   "lon": 8.67941,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 69,
+   "visit": 30,
+   "hours": "Mo-Sa 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q195176",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Frankfurt_Am_Main-Katharinenkirche-Ansicht_von_der_Grossen_Eschenheimer_Strasse-20100808.jpg/960px-Frankfurt_Am_Main-Katharinenkirche-Ansicht_von_der_Grossen_Eschenheimer_Strasse-20100808.jpg",
+    "w": 800,
+    "h": 1133,
+    "by": "Mylius",
+    "lic": "GFDL 1.2",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Katharinenkirche-Ansicht_von_der_Grossen_Eschenheimer_Strasse-20100808.jpg"
+   }
+  },
+  {
+   "id": "w35216115",
+   "name": {
+    "de": "Museum für Moderne Kunst",
+    "tr": "Museum MMK",
+    "en": "Museum für Moderne Kunst"
+   },
+   "lat": 50.11198,
+   "lon": 8.68502,
+   "cats": [
+    "museum"
+   ],
+   "pop": 69,
+   "visit": 90,
+   "hours": "Tu,Th-Su 11:00-18:00; We 11:00-19:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mmk.art",
+   "wikidata": "Q456994",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Museum_fuer_Moderne_Kunst_Portalseite.jpg/960px-Museum_fuer_Moderne_Kunst_Portalseite.jpg",
+    "w": 800,
+    "h": 614,
+    "by": "Eva K.",
+    "lic": "GFDL 1.2",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_fuer_Moderne_Kunst_Portalseite.jpg"
+   }
+  },
+  {
+   "id": "w174501393",
+   "name": {
+    "de": "Goethe-Haus",
+    "tr": "Goethe-Haus",
+    "en": "Goethe House"
+   },
+   "lat": 50.11121,
+   "lon": 8.67756,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 75,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.goethehaus-frankfurt.de/",
+   "wikidata": "Q896039",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Frankfurt_Am_Main-Goethe-Haus-Ansicht_am_Grossen_Hirschgraben.jpg/960px-Frankfurt_Am_Main-Goethe-Haus-Ansicht_am_Grossen_Hirschgraben.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Mylius",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Goethe-Haus-Ansicht_am_Grossen_Hirschgraben.jpg"
+   }
+  },
+  {
+   "id": "n385171326",
+   "name": {
+    "de": "Deutsches Architekturmuseum",
+    "tr": "Deutsches Architekturmuseum",
+    "en": "German Architecture Museum"
+   },
+   "lat": 50.10498,
+   "lon": 8.67731,
+   "cats": [
+    "museum"
+   ],
+   "pop": 63,
+   "visit": 90,
+   "hours": "Tu,Th-Su 11:00-18:00; We 11:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://dam-online.de/",
+   "wikidata": "Q885179",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Deutsches_Architekturmuseum%2C_Frankfurt.jpg/960px-Deutsches_Architekturmuseum%2C_Frankfurt.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Deutsches_Architekturmuseum,_Frankfurt.jpg"
+   }
+  },
+  {
+   "id": "w689507214",
+   "name": {
+    "de": "Schirn Kunsthalle Frankfurt",
+    "tr": "Schirn Kunsthalle",
+    "en": "Schirn Kunsthalle Frankfurt"
+   },
+   "lat": 50.11026,
+   "lon": 8.68384,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 68,
+   "visit": 90,
+   "hours": "closed \"Wegen Sanierung vorübergehender Umzug in die Dondorf Druckerei in Bockenheim.\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.schirn.de/",
+   "wikidata": "Q176293",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/Schirn1.jpg",
+    "w": 800,
+    "h": 1187,
+    "by": "nfu-peng",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Schirn1.jpg"
+   }
+  },
+  {
+   "id": "n2547104680",
+   "name": {
+    "de": "Historisches Museum Frankfurt",
+    "tr": "Historisches Museum Frankfurt",
+    "en": "Historical Museum Frankfurt"
+   },
+   "lat": 50.1096,
+   "lon": 8.68244,
+   "cats": [
+    "museum"
+   ],
+   "pop": 66,
+   "visit": 90,
+   "hours": "Tu-We, Fr-Su 11:00-18:00; Th 11:00-21:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1260
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.historisches-museum-frankfurt.de",
+   "wikidata": "Q198347",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Frankfurt_Am_Main-Saalhof-Ansicht_vom_Eisernen_Steg.jpg/960px-Frankfurt_Am_Main-Saalhof-Ansicht_vom_Eisernen_Steg.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Mylius",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Saalhof-Ansicht_vom_Eisernen_Steg.jpg"
+   }
+  },
+  {
+   "id": "n144343388",
+   "name": {
+    "de": "Museum Angewandte Kunst",
+    "tr": "Museum Angewandte Kunst",
+    "en": "Museum für angewandte Kunst Frankfurt"
+   },
+   "lat": 50.10627,
+   "lon": 8.68095,
+   "cats": [
+    "museum"
+   ],
+   "pop": 64,
+   "visit": 90,
+   "hours": "Tu,Th-Su 10:00-18:00; We 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.museumangewandtekunst.de/",
+   "wikidata": "Q198418",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Frankfurt_Museum_Angewandte_Kunst_2011.jpg/960px-Frankfurt_Museum_Angewandte_Kunst_2011.jpg",
+    "w": 800,
+    "h": 542,
+    "by": "User:FA2010",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Museum_Angewandte_Kunst_2011.jpg"
+   }
+  },
+  {
+   "id": "w4793541",
+   "name": {
+    "de": "Palmengarten Frankfurt",
+    "tr": "Palmengarten Frankfurt",
+    "en": "Palmengarten"
+   },
+   "lat": 50.12368,
+   "lon": 8.65578,
+   "cats": [
+    "monument",
+    "park",
+    "nature"
+   ],
+   "pop": 67,
+   "visit": 60,
+   "hours": "Nov-Feb 09:00-16:00; Mar-Oct 09:00-19:00",
+   "week": [
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.palmengarten.de/",
+   "wikidata": "Q663149",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Palmengartenfrankfurt.jpg",
+    "w": 800,
+    "h": 1143,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palmengartenfrankfurt.jpg"
+   }
+  },
+  {
+   "id": "w113871390",
+   "name": {
+    "de": "Nuur-Moschee",
+    "tr": "Nur Camii",
+    "en": "Noor Mosque"
+   },
+   "lat": 50.0857,
+   "lon": 8.69633,
+   "cats": [
+    "religion"
+   ],
+   "pop": 61,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ahmadiyya.de/gebetsstaette/moscheen/frankfurt-am-main/",
+   "wikidata": "Q266918",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Nuur-Moschee_Frankfurt_Germany.jpg/960px-Nuur-Moschee_Frankfurt_Germany.jpg",
+    "w": 800,
+    "h": 621,
+    "by": "rupp.de",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nuur-Moschee_Frankfurt_Germany.jpg"
+   }
+  },
+  {
+   "id": "n144349808",
+   "name": {
+    "de": "Liebieghaus Skulpturensammlung",
+    "tr": "Liebieghaus Skulpturensammlung",
+    "en": "Liebieghaus"
+   },
+   "lat": 50.10167,
+   "lon": 8.67175,
+   "cats": [
+    "museum"
+   ],
+   "pop": 64,
+   "visit": 90,
+   "hours": "Tu,We 12:00-18:00; Th 10:00-21:00; Fr-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.liebieghaus.de/de",
+   "wikidata": "Q1823966",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Liebieghaus_Galeriefl%C3%BCgel_Haupteingang.jpg/960px-Liebieghaus_Galeriefl%C3%BCgel_Haupteingang.jpg",
+    "w": 800,
+    "h": 1001,
+    "by": "Photo: Andreas Praefcke",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Liebieghaus_Galeriefl%C3%BCgel_Haupteingang.jpg"
+   }
+  },
+  {
+   "id": "n4292738515",
+   "name": {
+    "de": "Museum für Kommunikation",
+    "tr": "Museum für Kommunikation",
+    "en": "Museum for Communication Frankfurt"
+   },
+   "lat": 50.10438,
+   "lon": 8.67587,
+   "cats": [
+    "museum"
+   ],
+   "pop": 59,
+   "visit": 90,
+   "hours": "Tu,Th-Su,PH 10:00-18:00; We 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mfk-frankfurt.de/",
+   "wikidata": "Q1954640",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Museum-fuer-kommunikation-ffm006.jpg/960px-Museum-fuer-kommunikation-ffm006.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "dontworry",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum-fuer-kommunikation-ffm006.jpg"
+   }
+  },
+  {
+   "id": "w265793228",
+   "name": {
+    "de": "Jüdisches Museum Frankfurt",
+    "tr": "Jüdisches Museum",
+    "en": "Jewish Museum"
+   },
+   "lat": 50.10722,
+   "lon": 8.67424,
+   "cats": [
+    "museum"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.juedischesmuseum.de/",
+   "wikidata": "Q278571",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Frankfurt_Am_Main-Untermainkai_15_von_Suedwesten-20100808.jpg/960px-Frankfurt_Am_Main-Untermainkai_15_von_Suedwesten-20100808.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Mylius",
+    "lic": "GFDL 1.2",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Untermainkai_15_von_Suedwesten-20100808.jpg"
+   }
+  },
+  {
+   "id": "w249067273",
+   "name": {
+    "de": "Westend-Synagoge",
+    "tr": "Westend Synagoge",
+    "en": "Westend-Synagoge"
+   },
+   "lat": 50.12104,
+   "lon": 8.66461,
+   "cats": [
+    "religion"
+   ],
+   "pop": 61,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://en.juedisches-frankfurt.de/places/the-westend-synagogue",
+   "wikidata": "Q321239",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Frankfurt_Am_Main-Westendsynagoge-Ansicht_Freiherr-vom-Stein-Strasse-20080725.jpg/960px-Frankfurt_Am_Main-Westendsynagoge-Ansicht_Freiherr-vom-Stein-Strasse-20080725.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Mylius",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Westendsynagoge-Ansicht_Freiherr-vom-Stein-Strasse-20080725.jpg"
+   }
+  },
+  {
+   "id": "n6113413213",
+   "name": {
+    "de": "Bildungsstätte Anne Frank",
+    "tr": "Bildungsstätte Anne Frank",
+    "en": "Anne Frank Educational Centre"
+   },
+   "lat": 50.13645,
+   "lon": 8.66872,
+   "cats": [
+    "museum"
+   ],
+   "pop": 57,
+   "visit": 90,
+   "hours": "Mo-Fr 09:00-17:00, Sa-Su 12:00-18:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://bs-anne-frank.de/",
+   "wikidata": "Q1711260",
+   "img": null
+  },
+  {
+   "id": "n12245796003",
+   "name": {
+    "de": "Archäologisches Museum Frankfurt",
+    "tr": "Archäologisches Museum",
+    "en": "Frankfurt Archaeological Museum"
+   },
+   "lat": 50.10907,
+   "lon": 8.67817,
+   "cats": [
+    "museum"
+   ],
+   "pop": 34,
+   "visit": 90,
+   "hours": "Tu, Th-Su 10:00-18:00; We 10:00-20:00; Mo off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.archaeologisches-museum.frankfurt.de/",
+   "wikidata": "Q636924",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Archaeologisches_Museum_Frankfurt_Neubau.jpg/960px-Archaeologisches_Museum_Frankfurt_Neubau.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Haselburg-müller",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Archaeologisches_Museum_Frankfurt_Neubau.jpg"
+   }
+  },
+  {
+   "id": "w53671623",
+   "name": {
+    "de": "Eschenheimer Turm",
+    "tr": "Eschenheimer Turm",
+    "en": "Eschenheimer Turm"
+   },
+   "lat": 50.11695,
+   "lon": 8.6797,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 64,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q883643",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Eschenheimer_Turm_in_the_evening_sun_from_north_west.jpg/960px-Eschenheimer_Turm_in_the_evening_sun_from_north_west.jpg",
+    "w": 800,
+    "h": 2180,
+    "by": "Jürgen Matern",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eschenheimer_Turm_in_the_evening_sun_from_north_west.jpg"
+   }
+  },
+  {
+   "id": "r1688621",
+   "name": {
+    "de": "Palais Thurn und Taxis",
+    "tr": "Palais Thurn und Taxis",
+    "en": "Palais Thurn und Taxis"
+   },
+   "lat": 50.11517,
+   "lon": 8.67994,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 64,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q282656",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/Palais_Thurn_und_Taxis_Modell.jpg",
+    "w": 800,
+    "h": 470,
+    "by": "Ursprünglich von Benutzer:TomAlt hochgeladen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Thurn_und_Taxis_Modell.jpg"
+   }
+  },
+  {
+   "id": "n300928576",
+   "name": {
+    "de": "Weltkulturen Museum",
+    "tr": "Weltkulturen Museum",
+    "en": "Museum der Weltkulturen"
+   },
+   "lat": 50.10574,
+   "lon": 8.67936,
+   "cats": [
+    "museum"
+   ],
+   "pop": 54,
+   "visit": 90,
+   "hours": "We 11:00-20:00; Th-Su 11:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.weltkulturenmuseum.de/",
+   "wikidata": "Q1954571",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Museum-der-Weltkulturen-Frankfurt-2013-Ffm-711.jpg/960px-Museum-der-Weltkulturen-Frankfurt-2013-Ffm-711.jpg",
+    "w": 800,
+    "h": 476,
+    "by": "Simsalabimbam",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum-der-Weltkulturen-Frankfurt-2013-Ffm-711.jpg"
+   }
+  },
+  {
+   "id": "n7427950218",
+   "name": {
+    "de": "Museum Giersch",
+    "tr": "Museum Giersch der Goethe-Universität",
+    "en": "Museum Giersch"
+   },
+   "lat": 50.10138,
+   "lon": 8.67023,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 52,
+   "visit": 90,
+   "hours": "Tu,We,Fr-Su 10:00-18:00; Th 10:00-20:00; PH 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mggu.de/",
+   "wikidata": "Q1954440",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Museum-giersch-ffm001.jpg/960px-Museum-giersch-ffm001.jpg",
+    "w": 800,
+    "h": 731,
+    "by": "dontworry",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum-giersch-ffm001.jpg"
+   }
+  },
+  {
+   "id": "w4783983",
+   "name": {
+    "de": "Rothschildpark",
+    "tr": "Rothschildpark",
+    "en": "Rothschild Park"
+   },
+   "lat": 50.11744,
+   "lon": 8.66969,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 56,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1680073",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Rothschildpark-Sued-2010-Frankfurt-Park-Tower-FFM.jpg/960px-Rothschildpark-Sued-2010-Frankfurt-Park-Tower-FFM.jpg",
+    "w": 800,
+    "h": 663,
+    "by": "FFM_Rothschildpark-Sued_2010.jpg: Frank Behnsen derivative work: Dontworry",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rothschildpark-Sued-2010-Frankfurt-Park-Tower-FFM.jpg"
+   }
+  },
+  {
+   "id": "w49842069",
+   "name": {
+    "de": "Liebfrauenkirche",
+    "tr": "Liebfrauenkirche",
+    "en": "Liebfrauen, Frankfurt"
+   },
+   "lat": 50.11305,
+   "lon": 8.68144,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 55,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://liebfrauen.net/",
+   "wikidata": "Q1423050",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Frankfurt_Am_Main-Liebfrauenkirche_von_Suedwesten-20140501.jpg/960px-Frankfurt_Am_Main-Liebfrauenkirche_von_Suedwesten-20140501.jpg",
+    "w": 800,
+    "h": 571,
+    "by": "Mylius",
+    "lic": "GFDL 1.2",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Liebfrauenkirche_von_Suedwesten-20140501.jpg"
+   }
+  },
+  {
+   "id": "n1851804853",
+   "name": {
+    "de": "Frankfurter Kunstverein",
+    "tr": "Frankfurter Kunstverein",
+    "en": "Frankfurter Kunstverein"
+   },
+   "lat": 50.11078,
+   "lon": 8.68299,
+   "cats": [
+    "museum"
+   ],
+   "pop": 52,
+   "visit": 90,
+   "hours": "Tu-Su 11:00-19:00; Th 11:00-21:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1260
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.fkv.de/",
+   "wikidata": "Q1444994",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Frankfurter_Kunstverein_2018.jpg/960px-Frankfurter_Kunstverein_2018.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Norbert Miguletz (Foto)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurter_Kunstverein_2018.jpg"
+   }
+  },
+  {
+   "id": "n6882184609",
+   "name": {
+    "de": "Ikonen-Museum",
+    "tr": "Ikonen-Museum",
+    "en": "Icon museum of Frankfurt"
+   },
+   "lat": 50.10675,
+   "lon": 8.688,
+   "cats": [
+    "museum"
+   ],
+   "pop": 29,
+   "visit": 90,
+   "hours": "We 12:00-20:00; Fr-Su 10:00-17:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.ikonenmuseumfrankfurt.de/",
+   "wikidata": "Q16831924",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Deutschordenskirche-ffm001.jpg/960px-Deutschordenskirche-ffm001.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "dontworry",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Deutschordenskirche-ffm001.jpg"
+   }
+  },
+  {
+   "id": "w29407015",
+   "name": {
+    "de": "Botanischer Garten Frankfurt am Main",
+    "tr": "Botanischer Garten",
+    "en": "Botanischer Garten Frankfurt am Main"
+   },
+   "lat": 50.12753,
+   "lon": 8.65796,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 51,
+   "visit": 60,
+   "hours": "Mar-Oct: Mo-Sa 09:00-18:00; Mar-Oct: Su,PH 09:00-13:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.palmengarten.de/de/botanischer-garten.html",
+   "wikidata": "Q319334",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Frankfurt_am_Main%2C_Botanischer_Garten%2C_Botanische_Sammlungen_%28Flora_of_the_Canary_Islands%29.jpg/960px-Frankfurt_am_Main%2C_Botanischer_Garten%2C_Botanische_Sammlungen_%28Flora_of_the_Canary_Islands%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Dr. Thomas Liptak",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Botanischer_Garten,_Botanische_Sammlungen_(Flora_of_the_Canary_Islands).jpg"
+   }
+  },
+  {
+   "id": "w43837374",
+   "name": {
+    "de": "Goetheturm",
+    "tr": "Goetheturm",
+    "en": "Goethe Tower"
+   },
+   "lat": 50.08899,
+   "lon": 8.71137,
+   "cats": [
+    "monument"
+   ],
+   "pop": 55,
+   "visit": 25,
+   "hours": "Apr-Oct: Mo-Su,PH 08:00-dusk; Apr-Oct: 20:00+ closed",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://frankfurt.de/frankfurt-entdecken-und-erleben/sehenswuerdigkeiten/aussichtspunkte/goetheturm",
+   "wikidata": "Q547717",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Goetheturm.jpg/960px-Goetheturm.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "No machine-readable author provided. Popie~commonswiki assumed (based on copyrig",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Goetheturm.jpg"
+   }
+  },
+  {
+   "id": "w53567953",
+   "name": {
+    "de": "Kirche St. Leonhard",
+    "tr": "Leonhardskirche, Frankfurt Am Main",
+    "en": "St. Leonhard"
+   },
+   "lat": 50.10891,
+   "lon": 8.68016,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 54,
+   "visit": 30,
+   "hours": "Mo-Fr 15:00-19:00; Sa-Su 11:00-18:00",
+   "week": [
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.dom-frankfurt.de/dompfarrei/kirchorte/st-leonhard/kirche",
+   "wikidata": "Q1151086",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Frankfurt_Am_Main-Leonhardskirche-Ansicht_vom_Mainkai-Gegenwart.jpg/960px-Frankfurt_Am_Main-Leonhardskirche-Ansicht_vom_Mainkai-Gegenwart.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "No machine-readable author provided. Mylius assumed (based on copyright claims).",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Leonhardskirche-Ansicht_vom_Mainkai-Gegenwart.jpg"
+   }
+  },
+  {
+   "id": "w156298612",
+   "name": {
+    "de": "Dreikönigskirche",
+    "tr": "Dreikönigskirche",
+    "en": "Dreikönigskirche"
+   },
+   "lat": 50.10723,
+   "lon": 8.68504,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 55,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://dreikoenigsgemeinde.ekhn.de/startseite.html",
+   "wikidata": "Q1185719",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Frankfurt_Am_Main-Dreikoenigskirche_vom_Mainkai-20110408.jpg/960px-Frankfurt_Am_Main-Dreikoenigskirche_vom_Mainkai-20110408.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Mylius",
+    "lic": "GFDL 1.2",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Dreikoenigskirche_vom_Mainkai-20110408.jpg"
+   }
+  },
+  {
+   "id": "w238778872",
+   "name": {
+    "de": "Frauenfriedenskirche",
+    "tr": "Frauenfriedenskirche",
+    "en": "Frauenfriedenskirche"
+   },
+   "lat": 50.12845,
+   "lon": 8.64573,
+   "cats": [
+    "religion"
+   ],
+   "pop": 57,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.frauenfrieden.de",
+   "wikidata": "Q876874",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Frauenfriedenskirche%2C_Frankfurt.jpg/960px-Frauenfriedenskirche%2C_Frankfurt.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "No machine-readable author provided. Melkom assumed (based on copyright claims).",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frauenfriedenskirche,_Frankfurt.jpg"
+   }
+  },
+  {
+   "id": "n5420844046",
+   "name": {
+    "de": "Historische Eisenbahn Frankfurt",
+    "tr": "Historische Eisenbahn Frankfurt",
+    "en": "Historic Railway, Frankfurt"
+   },
+   "lat": 50.11546,
+   "lon": 8.72989,
+   "cats": [
+    "museum"
+   ],
+   "pop": 55,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.historische-eisenbahn-frankfurt.de/",
+   "wikidata": "Q1620847",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Dampflok_BR_01_118_Hbf_Neustadt_%28Weinstr.%29.jpg/960px-Dampflok_BR_01_118_Hbf_Neustadt_%28Weinstr.%29.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Gunther Hißler",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dampflok_BR_01_118_Hbf_Neustadt_(Weinstr.).jpg"
+   }
+  },
+  {
+   "id": "w4751997",
+   "name": {
+    "de": "Grüneburgpark",
+    "tr": "Grüneburgpark",
+    "en": "Grüneburgpark"
+   },
+   "lat": 50.12719,
+   "lon": 8.66088,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 51,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q880754",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Gr%C3%BCneburgpark_Frankfurt_am_Main_2021-08-17_01.jpg/960px-Gr%C3%BCneburgpark_Frankfurt_am_Main_2021-08-17_01.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Leonhard Lenz",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gr%C3%BCneburgpark_Frankfurt_am_Main_2021-08-17_01.jpg"
+   }
+  },
+  {
+   "id": "w39383376",
+   "name": {
+    "de": "Portikus",
+    "tr": "Portikus",
+    "en": "Portikus"
+   },
+   "lat": 50.10802,
+   "lon": 8.68731,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": "Tu-Su 11:00-18:00; We 11:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.portikus.de/",
+   "wikidata": "Q2105106",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Portikus_Frankfurt.jpg/960px-Portikus_Frankfurt.jpg",
+    "w": 800,
+    "h": 669,
+    "by": "EvaK",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Portikus_Frankfurt.jpg"
+   }
+  },
+  {
+   "id": "w174825000",
+   "name": {
+    "de": "Staufenmauer",
+    "tr": "Staufenmauer",
+    "en": "Staufenmauer"
+   },
+   "lat": 50.11354,
+   "lon": 8.68675,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 49,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q895613",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Staufenmauer.jpg/960px-Staufenmauer.jpg",
+    "w": 800,
+    "h": 500,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Staufenmauer.jpg"
+   }
+  },
+  {
+   "id": "w312451733",
+   "name": {
+    "de": "Geldmuseum der Deutschen Bundesbank",
+    "tr": "Geldmuseum",
+    "en": "Money Museum of the Deutsche Bundesbank"
+   },
+   "lat": 50.13578,
+   "lon": 8.66182,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": "Su-Fr,PH 09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.bundesbank.de/",
+   "wikidata": "Q1499511",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Frankfurt%2C_Geldmuseum%2C_exterior_view.jpg/960px-Frankfurt%2C_Geldmuseum%2C_exterior_view.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Dr. Thomas Liptak",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt,_Geldmuseum,_exterior_view.jpg"
+   }
+  },
+  {
+   "id": "n1605537983",
+   "name": {
+    "de": "Experiminta",
+    "tr": "ExperiMINTa",
+    "en": "Experiminta"
+   },
+   "lat": 50.11542,
+   "lon": 8.64783,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Mo-Fr 09:30-14:00; Sa,Su,PH 10:30-17:30",
+   "week": [
+    [
+     [
+      570,
+      840
+     ]
+    ],
+    [
+     [
+      570,
+      840
+     ]
+    ],
+    [
+     [
+      570,
+      840
+     ]
+    ],
+    [
+     [
+      570,
+      840
+     ]
+    ],
+    [
+     [
+      570,
+      840
+     ]
+    ],
+    [
+     [
+      630,
+      1050
+     ]
+    ],
+    [
+     [
+      630,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.experiminta.de/",
+   "wikidata": "Q1384457",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Experiminta_ffm_010.jpg/960px-Experiminta_ffm_010.jpg",
+    "w": 800,
+    "h": 480,
+    "by": "Peng (talk) 13:19, 25 September 2011 (UTC)",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Experiminta_ffm_010.jpg"
+   }
+  },
+  {
+   "id": "n3891320264",
+   "name": {
+    "de": "Deutsches Museum für Kochkunst und Tafelkultur",
+    "tr": "Deutsches Museum für Kochkunst und Tafelkultur",
+    "en": "German Museum of Culinary Arts and Dining Culture"
+   },
+   "lat": 50.11414,
+   "lon": 8.68301,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Su 15:00-17:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      900,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.tafelkultur.com/",
+   "wikidata": "Q26791742",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/DMKTLogoNeu.png",
+    "w": 800,
+    "h": 247,
+    "by": "Deutsche Tafelkultur e.V.",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:DMKTLogoNeu.png"
+   }
+  },
+  {
+   "id": "w27621329",
+   "name": {
+    "de": "Peterskirche",
+    "tr": "Peterskirche",
+    "en": "Sankt Peter Frankfurt"
+   },
+   "lat": 50.11749,
+   "lon": 8.68379,
+   "cats": [
+    "religion"
+   ],
+   "pop": 46,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1247627",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Frankfurt_Peterskirche.20130817.jpg/960px-Frankfurt_Peterskirche.20130817.jpg",
+    "w": 800,
+    "h": 1055,
+    "by": "Epizentrum",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Peterskirche.20130817.jpg"
+   }
+  },
+  {
+   "id": "w55456112",
+   "name": {
+    "de": "Nebbiensches Gartenhaus",
+    "tr": "Nebbiensches Gartenhaus",
+    "en": "Nebbiensches Gartenhaus (Frankfurt am Main)"
+   },
+   "lat": 50.11752,
+   "lon": 8.67644,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "We-Su 12:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1973187",
+   "img": null
+  },
+  {
+   "id": "w114711252",
+   "name": {
+    "de": "Heimatmuseum Seckbach",
+    "tr": "Heimatmuseum Seckbach",
+    "en": "Heimatmuseum Seckbach"
+   },
+   "lat": 50.14338,
+   "lon": 8.72632,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Mo-Sa Off; Jan-Dec: Su[1] 15:00-17:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      900,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1595647",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Heimatmuseum-Seckbach.jpg",
+    "w": 800,
+    "h": 1055,
+    "by": "de:User:Martin-vogel",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Heimatmuseum-Seckbach.jpg"
+   }
+  },
+  {
+   "id": "w146395623",
+   "name": {
+    "de": "Technische Sammlung Hochhut",
+    "tr": "Technische Sammlung Hochhut",
+    "en": "Technische Sammlung Hochhut"
+   },
+   "lat": 50.10477,
+   "lon": 8.63819,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "\"nach Vereinbarung\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.technische-sammlung-hochhut.de",
+   "wikidata": "Q1355073",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Frankfurt_am_Main%2C_Technische_Sammlung_Hochhut_-_exterior_view.jpg/960px-Frankfurt_am_Main%2C_Technische_Sammlung_Hochhut_-_exterior_view.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Dr. Thomas Liptak",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Technische_Sammlung_Hochhut_-_exterior_view.jpg"
+   }
+  },
+  {
+   "id": "n604247",
+   "name": {
+    "de": "Adorno-Ampel",
+    "tr": "Adorno Ampel",
+    "en": "Adorno-Ampel"
+   },
+   "lat": 50.1182,
+   "lon": 8.65343,
+   "cats": [
+    "monument"
+   ],
+   "pop": 45,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q61602970",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Ffm-adorno-ampel001.jpg/960px-Ffm-adorno-ampel001.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ffm-adorno-ampel001.jpg"
+   }
+  },
+  {
+   "id": "n7435791753",
+   "name": {
+    "de": "Hindemith Kabinett im Kuhhirtenturm",
+    "tr": "Hindemith Kabinett im Kuhhirtenturm",
+    "en": "Hindemith Kabinett im Kuhhirtenturm"
+   },
+   "lat": 50.10669,
+   "lon": 8.68972,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": "Su 11:00-18:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.hindemith.info/de/kabinett/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13891998724",
+   "name": {
+    "de": "Schirn Kunsthalle (temporärer Standort)",
+    "tr": "Schirn Kunsthalle (temporärer Standort)",
+    "en": "Schirn Kunsthalle (temporärer Standort)"
+   },
+   "lat": 50.1212,
+   "lon": 8.65282,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.schirn.de/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w4723745",
+   "name": {
+    "de": "Bethmannpark",
+    "tr": "Bethmannpark",
+    "en": "Bethmannpark"
+   },
+   "lat": 50.11901,
+   "lon": 8.6909,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": "Mo-Fr 07:00-dusk; Sa,Su,PH 10:00-dusk",
+   "week": [
+    [
+     [
+      420,
+      1110
+     ]
+    ],
+    [
+     [
+      420,
+      1110
+     ]
+    ],
+    [
+     [
+      420,
+      1110
+     ]
+    ],
+    [
+     [
+      420,
+      1110
+     ]
+    ],
+    [
+     [
+      420,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://frankfurt.de/themen/umwelt-und-gruen/orte/parks/parks-von-a-bis-z/bethmannpark",
+   "wikidata": "Q831379",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Frankfurt_Bethmannpark.2.20130508.jpg/960px-Frankfurt_Bethmannpark.2.20130508.jpg",
+    "w": 800,
+    "h": 458,
+    "by": "Epizentrum",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Bethmannpark.2.20130508.jpg"
+   }
+  },
+  {
+   "id": "w4817049",
+   "name": {
+    "de": "Niddapark",
+    "tr": "Volkspark Niddatal",
+    "en": "Niddapark"
+   },
+   "lat": 50.14035,
+   "lon": 8.63315,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1250721",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Volkspark_Niddatal_2021-08-17_03.jpg/960px-Volkspark_Niddatal_2021-08-17_03.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Leonhard Lenz",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Volkspark_Niddatal_2021-08-17_03.jpg"
+   }
+  },
+  {
+   "id": "w4886946",
+   "name": {
+    "de": "Ostpark Frankfurt am Main",
+    "tr": "Ostpark",
+    "en": "East Park Frankfurt am Main"
+   },
+   "lat": 50.11985,
+   "lon": 8.72303,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2035835",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Ostpark-2011-ffm-110.jpg/960px-Ostpark-2011-ffm-110.jpg",
+    "w": 800,
+    "h": 308,
+    "by": "Dontworry",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ostpark-2011-ffm-110.jpg"
+   }
+  },
+  {
+   "id": "w4938195",
+   "name": {
+    "de": "Huthpark",
+    "tr": "Huthpark",
+    "en": "Huthpark"
+   },
+   "lat": 50.14408,
+   "lon": 8.71471,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1330528",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Huthpark_Hundewiese.jpg/960px-Huthpark_Hundewiese.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Fnordson",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Huthpark_Hundewiese.jpg"
+   }
+  },
+  {
+   "id": "w11651042",
+   "name": {
+    "de": "Holzhausenschlösschen",
+    "tr": "Holzhausenschlösschen",
+    "en": "Holzhausenschlösschen"
+   },
+   "lat": 50.12618,
+   "lon": 8.67917,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 44,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2719403",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Holzhausenschloesschen_pano.jpg/960px-Holzhausenschloesschen_pano.jpg",
+    "w": 800,
+    "h": 972,
+    "by": "Eva K.",
+    "lic": "GFDL 1.2",
+    "page": "https://commons.wikimedia.org/wiki/File:Holzhausenschloesschen_pano.jpg"
+   }
+  },
+  {
+   "id": "w34512676",
+   "name": {
+    "de": "St. Ignatius",
+    "tr": "Sankt Ignatius",
+    "en": "St. Ignatius"
+   },
+   "lat": 50.11914,
+   "lon": 8.67174,
+   "cats": [
+    "religion"
+   ],
+   "pop": 20,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ignatius.de/kirche-st-ignatius/die-st-ignatiuskirche/",
+   "wikidata": "Q1657371",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Ignatiuskirche_Frankfurt_2009.jpg/960px-Ignatiuskirche_Frankfurt_2009.jpg",
+    "w": 800,
+    "h": 1251,
+    "by": "Elke Wetzig (Elya)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ignatiuskirche_Frankfurt_2009.jpg"
+   }
+  },
+  {
+   "id": "w47443984",
+   "name": {
+    "de": "Heilig-Geist-Kirche (Frankfurt-Riederwald)",
+    "tr": "Heilig Geist",
+    "en": "Church of the Holy Spirit (Frankfurt-Riederwald)"
+   },
+   "lat": 50.12948,
+   "lon": 8.73422,
+   "cats": [
+    "religion"
+   ],
+   "pop": 36,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q14914921",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Heilig-Geist-Kirche%2C_Frankfurt-Riederwald.jpg/960px-Heilig-Geist-Kirche%2C_Frankfurt-Riederwald.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Sebastian Kasten",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Heilig-Geist-Kirche,_Frankfurt-Riederwald.jpg"
+   }
+  },
+  {
+   "id": "w96715037",
+   "name": {
+    "de": "St. Wendel (Frankfurt am Main)",
+    "tr": "Sankt Wendel",
+    "en": "St. Wendel, Frankfurt"
+   },
+   "lat": 50.09205,
+   "lon": 8.69431,
+   "cats": [
+    "religion"
+   ],
+   "pop": 40,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15129892",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/St.Wendel-Kirche_%282%29.JPG/960px-St.Wendel-Kirche_%282%29.JPG",
+    "w": 800,
+    "h": 1195,
+    "by": "Gaki64",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St.Wendel-Kirche_(2).JPG"
+   }
+  },
+  {
+   "id": "w104276143",
+   "name": {
+    "de": "Heilig-Kreuz-Kirche (Frankfurt-Bornheim)",
+    "tr": "Heilig-Kreuz-Kirche",
+    "en": "Holy Cross Church (Frankfurt-Bornheim)"
+   },
+   "lat": 50.12715,
+   "lon": 8.71818,
+   "cats": [
+    "religion"
+   ],
+   "pop": 44,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1498625",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Frankfurt_heiligkreuzkirche.JPG/960px-Frankfurt_heiligkreuzkirche.JPG",
+    "w": 800,
+    "h": 631,
+    "by": "Dirk Ingo Franke",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_heiligkreuzkirche.JPG"
+   }
+  },
+  {
+   "id": "w113989860",
+   "name": {
+    "de": "Maria-Rosenkranz-Kirche",
+    "tr": "Maria Rosenkranz",
+    "en": "Maria Rosenkranz Church"
+   },
+   "lat": 50.14125,
+   "lon": 8.72159,
+   "cats": [
+    "religion"
+   ],
+   "pop": 38,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1895582",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Maria-Rosenkranz.JPG/960px-Maria-Rosenkranz.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Metroskop",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Maria-Rosenkranz.JPG"
+   }
+  },
+  {
+   "id": "w119932421",
+   "name": {
+    "de": "Herz-Jesu-Kirche",
+    "tr": "Herz-Jesu",
+    "en": "Herz Jesu Oberrad"
+   },
+   "lat": 50.09753,
+   "lon": 8.72179,
+   "cats": [
+    "religion"
+   ],
+   "pop": 34,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.bonifatius-ffm.de/herz-jesu",
+   "wikidata": "Q30634259",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Oberrad%2C_Herz-Jesu-Kirche.jpg/960px-Oberrad%2C_Herz-Jesu-Kirche.jpg",
+    "w": 800,
+    "h": 797,
+    "by": "Karsten Ratzke",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oberrad,_Herz-Jesu-Kirche.jpg"
+   }
+  },
+  {
+   "id": "w968095863",
+   "name": {
+    "de": "Holbeinsteg",
+    "tr": "Holbeinsteg",
+    "en": "Holbeinsteg"
+   },
+   "lat": 50.10411,
+   "lon": 8.67172,
+   "cats": [
+    "monument"
+   ],
+   "pop": 20,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1624281",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Frankfurt_Am_Main-Holbeinsteg-Ansicht_vom_Maintower-20110328.jpg/960px-Frankfurt_Am_Main-Holbeinsteg-Ansicht_vom_Maintower-20110328.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Mylius",
+    "lic": "GFDL 1.2",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Holbeinsteg-Ansicht_vom_Maintower-20110328.jpg"
+   }
+  },
+  {
+   "id": "n280785562",
+   "name": {
+    "de": "Bockenheimer Warte",
+    "tr": "Bockenheimer Warte",
+    "en": "Bockenheimer Warte"
+   },
+   "lat": 50.12011,
+   "lon": 8.65089,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q889179",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Bockenheimer_Warte_2007_2.jpg/960px-Bockenheimer_Warte_2007_2.jpg",
+    "w": 800,
+    "h": 1203,
+    "by": "Eva K.",
+    "lic": "GFDL 1.2",
+    "page": "https://commons.wikimedia.org/wiki/File:Bockenheimer_Warte_2007_2.jpg"
+   }
+  },
+  {
+   "id": "n463191856",
+   "name": {
+    "de": "Café Laumer",
+    "tr": "Café Laumer",
+    "en": "Café Laumer"
+   },
+   "lat": 50.11805,
+   "lon": 8.66245,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": "Mo-Fr 08:00-19:00; Sa-Su 09:00-19:00",
+   "week": [
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://cafelaumer.de/",
+   "wikidata": "Q1025630",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Frankfurt%2C_Cafe_Laumer.jpg/960px-Frankfurt%2C_Cafe_Laumer.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Karsten11",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt,_Cafe_Laumer.jpg"
+   }
+  },
+  {
+   "id": "n843464889",
+   "name": {
+    "de": "Art Foyer, DZ BANK [Kunstsammlung]",
+    "tr": "Art Foyer, DZ BANK [Kunstsammlung]",
+    "en": "Art Foyer, DZ BANK [Kunstsammlung]"
+   },
+   "lat": 50.11022,
+   "lon": 8.65951,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Tu-Sa 11:00-19:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://kunststiftungdzbank.de",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1591630307",
+   "name": {
+    "de": "Ehemaliges Polizeigefängnis Klapperfeld",
+    "tr": "Ehemaliges Polizeigefängnis Klapperfeld",
+    "en": "Ehemaliges Polizeigefängnis Klapperfeld"
+   },
+   "lat": 50.11543,
+   "lon": 8.68971,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Sa 15:00-18:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      900,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.klapperfeld.de/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1853549297",
+   "name": {
+    "de": "Museum Judengasse",
+    "tr": "Museum Judengasse",
+    "en": "Museum Judengasse"
+   },
+   "lat": 50.11234,
+   "lon": 8.68856,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.juedischesmuseum.de/besuch/standort-museum-judengasse",
+   "wikidata": "Q21251780",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Museum-judengasse-ffm002.jpg/960px-Museum-judengasse-ffm002.jpg",
+    "w": 800,
+    "h": 430,
+    "by": "dontworry",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum-judengasse-ffm002.jpg"
+   }
+  },
+  {
+   "id": "n2057974145",
+   "name": {
+    "de": "Heimatmuseum",
+    "tr": "Heimatmuseum",
+    "en": "Heimatmuseum"
+   },
+   "lat": 50.09963,
+   "lon": 8.73691,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2671107504",
+   "name": {
+    "de": "Bibelhaus am Museumsufer - Erlebnismuseum",
+    "tr": "Bibelhaus Erlebnis Museum",
+    "en": "Bibelhaus Erlebnismuseum"
+   },
+   "lat": 50.10536,
+   "lon": 8.68165,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Tu-Sa 10:00-17:00; Su 14:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.bibelhaus-frankfurt.de/",
+   "wikidata": "Q76633730",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Frankfurt_am_Main%2C_Bibelhaus_ErlebnisMuseum_-_Au%C3%9Fenansicht.jpg/960px-Frankfurt_am_Main%2C_Bibelhaus_ErlebnisMuseum_-_Au%C3%9Fenansicht.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Dr. Thomas Liptak",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Bibelhaus_ErlebnisMuseum_-_Au%C3%9Fenansicht.jpg"
+   }
+  },
+  {
+   "id": "n3107318561",
+   "name": {
+    "de": "Eiskeller (Affenstein)",
+    "tr": "Heinrich Hoffmanns Eiskeller",
+    "en": "Heinrich Hoffmanns Eiskeller"
+   },
+   "lat": 50.1286,
+   "lon": 8.66972,
+   "cats": [
+    "history"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.eiskeller-frankfurt.blogspot.de/",
+   "wikidata": "Q1313715",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Frankfurt_Am_Main-Affenstein-Turm-Suedwesttotale-20080725.jpg/960px-Frankfurt_Am_Main-Affenstein-Turm-Suedwesttotale-20080725.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Mylius",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Affenstein-Turm-Suedwesttotale-20080725.jpg"
+   }
+  },
+  {
+   "id": "n3157469110",
+   "name": {
+    "de": "Tower MMK",
+    "tr": "Tower MMK",
+    "en": "Tower MMK"
+   },
+   "lat": 50.11037,
+   "lon": 8.67298,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Mo off, We 10:00-20:00, Tu,Th-Su,PH 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mmk.art/de/visit/tower",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n7367769766",
+   "name": {
+    "de": "Hochbunker an der Friedberger Anlage",
+    "tr": "Hochbunker an der Friedberger Anlage",
+    "en": "Hochbunker an der Friedberger Anlage"
+   },
+   "lat": 50.11456,
+   "lon": 8.69552,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "May-Nov: We 17:00-19:00; May-Nov: Su 11:00-14:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.initiative-neunter-november.de/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n10262404371",
+   "name": {
+    "de": "Geschichtsort Adlerwerke",
+    "tr": "Geschichtsort Adlerwerke",
+    "en": "Geschichtsort Adlerwerke"
+   },
+   "lat": 50.10193,
+   "lon": 8.64192,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Tu-Fr 14:00-18:00; Su 14:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      840,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://geschichtsort-adlerwerke.de/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n10587495568",
+   "name": {
+    "de": "Kai Middendorff Galerie",
+    "tr": "Kai Middendorff Galerie",
+    "en": "Kai Middendorff Galerie"
+   },
+   "lat": 50.10839,
+   "lon": 8.65942,
+   "cats": [
+    "art"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": "We-Fr 14:00-18:30; Sa 11:30-16:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      840,
+      1110
+     ]
+    ],
+    [
+     [
+      840,
+      1110
+     ]
+    ],
+    [
+     [
+      840,
+      1110
+     ]
+    ],
+    [
+     [
+      690,
+      960
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.kaimiddendorff.com/",
+   "wikidata": "Q31840959",
+   "img": null
+  },
+  {
+   "id": "n10957941753",
+   "name": {
+    "de": "City West (Frankfurt am Main)",
+    "tr": "City West",
+    "en": "City West"
+   },
+   "lat": 50.1171,
+   "lon": 8.63607,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1094030",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/City-West_Frankfurt.JPG/960px-City-West_Frankfurt.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Truktus",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:City-West_Frankfurt.JPG"
+   }
+  },
+  {
+   "id": "n12846818218",
+   "name": {
+    "de": "Sweetpics Museum",
+    "tr": "Sweetpics Museum",
+    "en": "Sweetpics Museum"
+   },
+   "lat": 50.10663,
+   "lon": 8.69404,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.sweetpics.de",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13516500243",
+   "name": {
+    "de": "CUCUTENI - Frühgeschichtliches Figuren Museum",
+    "tr": "CUCUTENI - Frühgeschichtliches Figuren Museum",
+    "en": "CUCUTENI - Frühgeschichtliches Figuren Museum"
+   },
+   "lat": 50.12655,
+   "lon": 8.69629,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13686823901",
+   "name": {
+    "de": "City of Wow",
+    "tr": "City of Wow",
+    "en": "City of Wow"
+   },
+   "lat": 50.09664,
+   "lon": 8.64196,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://cityofwow.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w4756592",
+   "name": {
+    "de": "Sinaipark",
+    "tr": "Sinaipark",
+    "en": "Sinaipark"
+   },
+   "lat": 50.14539,
+   "lon": 8.67253,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q13860690",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Frankfurt_am_Main_-_Sinaipark.JPG/960px-Frankfurt_am_Main_-_Sinaipark.JPG",
+    "w": 800,
+    "h": 536,
+    "by": "Daviidos",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main_-_Sinaipark.JPG"
+   }
+  },
+  {
+   "id": "w8662674",
+   "name": {
+    "de": "Carl-von-Weinberg-Park",
+    "tr": "Waldspielpark Carl-von-Weinberg",
+    "en": "Carl von Weinberg Park"
+   },
+   "lat": 50.07511,
+   "lon": 8.64657,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://frankfurt.de/themen/umwelt-und-gruen/aktivitaeten/spielen/waldspielparks/waldspielpark-carl-von-weinberg",
+   "wikidata": "Q1036640",
+   "img": null
+  },
+  {
+   "id": "w8662680",
+   "name": {
+    "de": "Park Louisa",
+    "tr": "Waldspielpark Louisa",
+    "en": "Louisa Park"
+   },
+   "lat": 50.08682,
+   "lon": 8.66786,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2052546",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Frankfurt%2C_Louisa-Park.JPG/960px-Frankfurt%2C_Louisa-Park.JPG",
+    "w": 800,
+    "h": 530,
+    "by": "Karsten Ratzke",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt,_Louisa-Park.JPG"
+   }
+  },
+  {
+   "id": "w8662962",
+   "name": {
+    "de": "Seehofpark",
+    "tr": "Seehofpark",
+    "en": "Seehofpark"
+   },
+   "lat": 50.0962,
+   "lon": 8.70469,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1348920",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Frankfurt%2C_Seehofpark.JPG/960px-Frankfurt%2C_Seehofpark.JPG",
+    "w": 800,
+    "h": 530,
+    "by": "Karsten Ratzke",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt,_Seehofpark.JPG"
+   }
+  },
+  {
+   "id": "w13215029",
+   "name": {
+    "de": "Wasserpark Frankfurt",
+    "tr": "Wasserpark",
+    "en": "Wasserpark Frankfurt"
+   },
+   "lat": 50.13688,
+   "lon": 8.69935,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": "Nov-Feb: 08:00-17:00; Mar,Oct: 08:00-18:00; Apr,Sep:08:00-19:00; May-Aug: 08:00-20:00",
+   "week": [
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1345847",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Frankfurt_am_Main%2C_Wasserpark_Frankfurt%2C_Pumpwerk.jpg/960px-Frankfurt_am_Main%2C_Wasserpark_Frankfurt%2C_Pumpwerk.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Dr. Thomas Liptak",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Wasserpark_Frankfurt,_Pumpwerk.jpg"
+   }
+  },
+  {
+   "id": "w28471368",
+   "name": {
+    "de": "Epiphaniaskirche (Frankfurt am Main)",
+    "tr": "Epiphaniaskirche",
+    "en": "Church of the Epiphany"
+   },
+   "lat": 50.12836,
+   "lon": 8.68366,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15110374",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Epiphaniaskirche_von_Westen.JPG/960px-Epiphaniaskirche_von_Westen.JPG",
+    "w": 800,
+    "h": 1195,
+    "by": "Gaki64",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Epiphaniaskirche_von_Westen.JPG"
+   }
+  },
+  {
+   "id": "w29466696",
+   "name": {
+    "de": "Christuskirche",
+    "tr": "Christuskirche",
+    "en": "Christuskirche"
+   },
+   "lat": 50.11799,
+   "lon": 8.6558,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15794402",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Frankfurt%2C_Beethovenplatz%2C_Christuskirche_2.jpg/960px-Frankfurt%2C_Beethovenplatz%2C_Christuskirche_2.jpg",
+    "w": 800,
+    "h": 1204,
+    "by": "Karsten Ratzke",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt,_Beethovenplatz,_Christuskirche_2.jpg"
+   }
+  },
+  {
+   "id": "w35428742",
+   "name": {
+    "de": "Affentor",
+    "tr": "Affentorhäuser",
+    "en": "Affentorhäuser"
+   },
+   "lat": 50.10474,
+   "lon": 8.69003,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q382401",
+   "img": null
+  },
+  {
+   "id": "w36730042",
+   "name": {
+    "de": "Licht- und Luftbad Niederrad",
+    "tr": "Licht- und Luftbad Niederrad",
+    "en": "Licht- und Luftbad Niederrad"
+   },
+   "lat": 50.09338,
+   "lon": 8.64544,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1248353",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/FFM-Niederrad_LILU_Mitte_Westblick.jpg/960px-FFM-Niederrad_LILU_Mitte_Westblick.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Frank Behnsen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:FFM-Niederrad_LILU_Mitte_Westblick.jpg"
+   }
+  },
+  {
+   "id": "w36868250",
+   "name": {
+    "de": "Allerheiligenkirche",
+    "tr": "Allerheiligenkirche",
+    "en": "All Saints Church"
+   },
+   "lat": 50.11698,
+   "lon": 8.70248,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": "sunrise-sunset",
+   "week": [
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1283837",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Allerheiligen_Turm_17102009.JPG/960px-Allerheiligen_Turm_17102009.JPG",
+    "w": 800,
+    "h": 1350,
+    "by": "Total number of my uploaded files: 1116",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Allerheiligen_Turm_17102009.JPG"
+   }
+  },
+  {
+   "id": "w41412377",
+   "name": {
+    "de": "Sommerhoffpark",
+    "tr": "Sommerhoffpark",
+    "en": "Sommerhoffpark"
+   },
+   "lat": 50.09673,
+   "lon": 8.64859,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2300540",
+   "img": null
+  },
+  {
+   "id": "w44894863",
+   "name": {
+    "de": "Matthäuskirche",
+    "tr": "Matthäuskirche",
+    "en": "Matthäuskirche Frankfurt am Main"
+   },
+   "lat": 50.11044,
+   "lon": 8.65746,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1910579",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Matthaeuskirche_vor_Hochhaeusern.jpg/960px-Matthaeuskirche_vor_Hochhaeusern.jpg",
+    "w": 800,
+    "h": 1195,
+    "by": "Eva K. / Eva K.",
+    "lic": "GFDL 1.2",
+    "page": "https://commons.wikimedia.org/wiki/File:Matthaeuskirche_vor_Hochhaeusern.jpg"
+   }
+  },
+  {
+   "id": "w47850783",
+   "name": {
+    "de": "Gethsemanekirche",
+    "tr": "Gethsemanekirche",
+    "en": "Gethsemanekirche"
+   },
+   "lat": 50.12535,
+   "lon": 8.68651,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ev-gethsemane.ekhn.de/startseite.html",
+   "wikidata": "Q1519967",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Gethsemanekirche_Frankfurt_am_Main.jpg/960px-Gethsemanekirche_Frankfurt_am_Main.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "EvaK",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Gethsemanekirche_Frankfurt_am_Main.jpg"
+   }
+  },
+  {
+   "id": "w52119166",
+   "name": {
+    "de": "St. Antonius (Frankfurt-Westend)",
+    "tr": "Sankt Antonius",
+    "en": "St. Antonius (Frankfurt-Westend)"
+   },
+   "lat": 50.11153,
+   "lon": 8.66075,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q607011",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Antoniuskirche_Westend.jpg/960px-Antoniuskirche_Westend.jpg",
+    "w": 800,
+    "h": 1240,
+    "by": "Eva K. / Eva K.",
+    "lic": "GFDL 1.2",
+    "page": "https://commons.wikimedia.org/wiki/File:Antoniuskirche_Westend.jpg"
+   }
+  },
+  {
+   "id": "w53125894",
+   "name": {
+    "de": "St. Pius (Frankfurt)",
+    "tr": "St. Pius",
+    "en": "Saint Pius X church"
+   },
+   "lat": 50.11177,
+   "lon": 8.63266,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q19516848",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/St-Pius-Kirche_%28Frankfurt_am_Main%29.JPG/960px-St-Pius-Kirche_%28Frankfurt_am_Main%29.JPG",
+    "w": 800,
+    "h": 611,
+    "by": "Gaki64",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St-Pius-Kirche_(Frankfurt_am_Main).JPG"
+   }
+  },
+  {
+   "id": "w53125907",
+   "name": {
+    "de": "Dreifaltigkeitskirche",
+    "tr": "Dreifaltigkeitskirche",
+    "en": "Dreifaltigkeitskirche"
+   },
+   "lat": 50.11331,
+   "lon": 8.63111,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15806717",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Dreifaltigkeitskirche_Frankfurt_am_Main.JPG/960px-Dreifaltigkeitskirche_Frankfurt_am_Main.JPG",
+    "w": 800,
+    "h": 916,
+    "by": "Gaki64",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dreifaltigkeitskirche_Frankfurt_am_Main.JPG"
+   }
+  },
+  {
+   "id": "w53571249",
+   "name": {
+    "de": "Johanniskirche",
+    "tr": "Johanniskirche",
+    "en": "St. John's Church"
+   },
+   "lat": 50.13085,
+   "lon": 8.71141,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": "Th 15:00-17:00",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      900,
+      1020
+     ]
+    ],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://johanniskantorei-bornheim.de/kantorei/johanniskirche/",
+   "wikidata": "Q1698933",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Johanniskirche_Bornheim_Ostseite_03102009.jpg/960px-Johanniskirche_Bornheim_Ostseite_03102009.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Total number of my uploaded files: 1116",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Johanniskirche_Bornheim_Ostseite_03102009.jpg"
+   }
+  },
+  {
+   "id": "w69482507",
+   "name": {
+    "de": "Lukaskirche",
+    "tr": "Lukaskirche",
+    "en": "Lukaskirche (Frankfurt)"
+   },
+   "lat": 50.10148,
+   "lon": 8.67638,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1876998",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Lukaskirche_2008.jpg/960px-Lukaskirche_2008.jpg",
+    "w": 800,
+    "h": 578,
+    "by": "Emmaus",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Lukaskirche_2008.jpg"
+   }
+  },
+  {
+   "id": "w69557425",
+   "name": {
+    "de": "Elli-Lucht-Park",
+    "tr": "Elli-Lucht-Park",
+    "en": "Elli-Lucht-Park"
+   },
+   "lat": 50.0898,
+   "lon": 8.64734,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q13357601",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Elli-Lucht-Park_07.jpg/960px-Elli-Lucht-Park_07.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "sarang",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Elli-Lucht-Park_07.jpg"
+   }
+  },
+  {
+   "id": "w86342171",
+   "name": {
+    "de": "Galluswarte",
+    "tr": "Galluswarte",
+    "en": "Galluswarte"
+   },
+   "lat": 50.10306,
+   "lon": 8.64439,
+   "cats": [
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1492631",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Galluswarte%2C_Gallus%2C_Frankfurt%2C_Hesse%2C_Germany_-_panoramio.jpg/960px-Galluswarte%2C_Gallus%2C_Frankfurt%2C_Hesse%2C_Germany_-_panoramio.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "trolvag",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Galluswarte,_Gallus,_Frankfurt,_Hesse,_Germany_-_panoramio.jpg"
+   }
+  },
+  {
+   "id": "w109788514",
+   "name": {
+    "de": "Bergkirche (Frankfurt am Main)",
+    "tr": "Bergkirche",
+    "en": "Bergkirche (Frankfurt am Main)"
+   },
+   "lat": 50.08788,
+   "lon": 8.69659,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q17488069",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Bergkirche_Frankfurt-Sachsenhausen.JPG/960px-Bergkirche_Frankfurt-Sachsenhausen.JPG",
+    "w": 800,
+    "h": 536,
+    "by": "Gaki64",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bergkirche_Frankfurt-Sachsenhausen.JPG"
+   }
+  },
+  {
+   "id": "w116374273",
+   "name": {
+    "de": "Zollamt MMK",
+    "tr": "Zollamt MMK",
+    "en": "Zollamt MMK"
+   },
+   "lat": 50.11127,
+   "lon": 8.68441,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Tu, Th-Su 10:00-18:00; We 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mmk.art/en/visit/zollamt",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w131722213",
+   "name": {
+    "de": "Hafenpark",
+    "tr": "Hafenpark",
+    "en": "Hafenpark"
+   },
+   "lat": 50.10814,
+   "lon": 8.70774,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q27919966",
+   "img": null
+  },
+  {
+   "id": "w145203774",
+   "name": {
+    "de": "Riederhöfe",
+    "tr": "Großer Riederhof Torbau",
+    "en": "Riederhöfe"
+   },
+   "lat": 50.11731,
+   "lon": 8.73036,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1405385",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Frankfurt_Am_Main-Riederhoefe-Grosser_Riederhof-Portal-Mylius-1880.jpg/960px-Frankfurt_Am_Main-Riederhoefe-Grosser_Riederhof-Portal-Mylius-1880.jpg",
+    "w": 800,
+    "h": 580,
+    "by": "Carl Friedrich Mylius (1827—1916)",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Riederhoefe-Grosser_Riederhof-Portal-Mylius-1880.jpg"
+   }
+  },
+  {
+   "id": "w148244494",
+   "name": {
+    "de": "Neue Nicolaikirche",
+    "tr": "Neue Sankt Nicolai Kirche",
+    "en": "Neue St. Nicolaikirche (Frankfurt am Main)"
+   },
+   "lat": 50.11619,
+   "lon": 8.7071,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.st-nicolai-gemeinde.de/",
+   "wikidata": "Q15836587",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Neue-Nicolaikirche_Frankfurt_am_Main.JPG/960px-Neue-Nicolaikirche_Frankfurt_am_Main.JPG",
+    "w": 800,
+    "h": 739,
+    "by": "Gaki64",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Neue-Nicolaikirche_Frankfurt_am_Main.JPG"
+   }
+  },
+  {
+   "id": "w148834375",
+   "name": {
+    "de": "Langer Franz",
+    "tr": "Langer Franz",
+    "en": "Langer Franz"
+   },
+   "lat": 50.1104,
+   "lon": 8.67971,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1775321",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Frankfurt_R%C3%B6mer_Langer_Franz.jpg/960px-Frankfurt_R%C3%B6mer_Langer_Franz.jpg",
+    "w": 800,
+    "h": 1325,
+    "by": "Photo: Andreas Praefcke",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_R%C3%B6mer_Langer_Franz.jpg"
+   }
+  },
+  {
+   "id": "w149539974",
+   "name": {
+    "de": "Wartburgkirche",
+    "tr": "Wartburgkirche",
+    "en": "Wartburgkirche (Frankfurt am Main)"
+   },
+   "lat": 50.13114,
+   "lon": 8.69946,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15853676",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Wartburgkirche_von_S%C3%BCden.JPG/960px-Wartburgkirche_von_S%C3%BCden.JPG",
+    "w": 800,
+    "h": 1195,
+    "by": "Gaki64",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wartburgkirche_von_S%C3%BCden.JPG"
+   }
+  },
+  {
+   "id": "w164182183",
+   "name": {
+    "de": "Günthersburgpark",
+    "tr": "Günthersburgpark",
+    "en": "Günthersburgpark"
+   },
+   "lat": 50.1304,
+   "lon": 8.70321,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1561984",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/G%C3%BCnthersburgpark_%28DerHexer%29_2012-05-11_02.jpg/960px-G%C3%BCnthersburgpark_%28DerHexer%29_2012-05-11_02.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "DerHexer, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:G%C3%BCnthersburgpark_(DerHexer)_2012-05-11_02.jpg"
+   }
+  },
+  {
+   "id": "w174931826",
+   "name": {
+    "de": "Alte Stadtbibliothek",
+    "tr": "Alte Stadtbibliothek",
+    "en": "Old City Library"
+   },
+   "lat": 50.10946,
+   "lon": 8.69309,
+   "cats": [
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q436249",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Frankfurt_Am_Main-Alte_Stadtbibliothek_von_der_Ignatz-Bubis-Bruecke-20100424.jpg/960px-Frankfurt_Am_Main-Alte_Stadtbibliothek_von_der_Ignatz-Bubis-Bruecke-20100424.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Mylius",
+    "lic": "GFDL 1.2",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Alte_Stadtbibliothek_von_der_Ignatz-Bubis-Bruecke-20100424.jpg"
+   }
+  },
+  {
+   "id": "w424232058",
+   "name": {
+    "de": "Villa Leonhardi",
+    "tr": "Villa Leonhardi",
+    "en": "Villa Leonhardi"
+   },
+   "lat": 50.12363,
+   "lon": 8.65365,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.villa-leonhardi.de/",
+   "wikidata": "Q14544542",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Frankfurt_Palmengarten_Villa_Leonhardi.jpg/960px-Frankfurt_Palmengarten_Villa_Leonhardi.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Dr. Thomas Liptak",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Palmengarten_Villa_Leonhardi.jpg"
+   }
+  },
+  {
+   "id": "w449377753",
+   "name": {
+    "de": "Kleinmarkthalle Frankfurt",
+    "tr": "Kleinmarkthalle",
+    "en": "Kleinmarkthalle Frankfurt"
+   },
+   "lat": 50.11274,
+   "lon": 8.68309,
+   "cats": [
+    "monument",
+    "market",
+    "food"
+   ],
+   "pop": 16,
+   "visit": 45,
+   "hours": "Mo-Fr 08:00-18:00; Sa 08:00-16:00; PH off",
+   "week": [
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      960
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://kleinmarkthalle.de/",
+   "wikidata": "Q1746954",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Kleinmarkthalle_Frankfurt_Osten_entlaubt.jpg/960px-Kleinmarkthalle_Frankfurt_Osten_entlaubt.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Eva K. / Eva K.",
+    "lic": "GFDL 1.2",
+    "page": "https://commons.wikimedia.org/wiki/File:Kleinmarkthalle_Frankfurt_Osten_entlaubt.jpg"
+   }
+  },
+  {
+   "id": "w854437147",
+   "name": {
+    "de": "Rennbahnpark",
+    "tr": "Rennbahnpark",
+    "en": "Rennbahnpark"
+   },
+   "lat": 50.08648,
+   "lon": 8.65313,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://rennbahn-park.de",
+   "wikidata": "Q116504124",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Rennbahnpark_%28Frankfurt_am_Main%29_Eingang.jpg/960px-Rennbahnpark_%28Frankfurt_am_Main%29_Eingang.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Gaki64",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rennbahnpark_(Frankfurt_am_Main)_Eingang.jpg"
+   }
+  },
+  {
+   "id": "w900459505",
+   "name": {
+    "de": "Seckbacher Ried",
+    "tr": "Seckbacher Ried",
+    "en": "Seckbacher Ried"
+   },
+   "lat": 50.14399,
+   "lon": 8.73675,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1284337",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Seckbacher_Ried.JPG/960px-Seckbacher_Ried.JPG",
+    "w": 800,
+    "h": 1208,
+    "by": "Karsten Ratzke",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Seckbacher_Ried.JPG"
+   }
+  },
+  {
+   "id": "w1127997491",
+   "name": {
+    "de": "Zeppelinallee",
+    "tr": "Zeppelinallee",
+    "en": "Zeppelinallee"
+   },
+   "lat": 50.12551,
+   "lon": 8.65247,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q191428",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Zeppelinallee-2010-ffm-033.jpg/960px-Zeppelinallee-2010-ffm-033.jpg",
+    "w": 800,
+    "h": 616,
+    "by": "Dontworry",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zeppelinallee-2010-ffm-033.jpg"
+   }
+  },
+  {
+   "id": "r17770584",
+   "name": {
+    "de": "Friedrich-Ebert-Anlage",
+    "tr": "Friedrich-Ebert-Anlage",
+    "en": "Friedrich-Ebert-Anlage"
+   },
+   "lat": 50.11195,
+   "lon": 8.65563,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1457711",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Ludwig-erhard-anlage-ffm001.jpg/960px-Ludwig-erhard-anlage-ffm001.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "dontworry",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ludwig-erhard-anlage-ffm001.jpg"
+   }
+  },
+  {
+   "id": "w4799843",
+   "name": {
+    "de": "Obermainanlage",
+    "tr": "Obermainanlage",
+    "en": "Obermainanlage"
+   },
+   "lat": 50.11132,
+   "lon": 8.69431,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 10,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q111701901",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Obermainanlage-weiher-2011-ffm-059-62-a.jpg/960px-Obermainanlage-weiher-2011-ffm-059-62-a.jpg",
+    "w": 800,
+    "h": 316,
+    "by": "Dontworry",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Obermainanlage-weiher-2011-ffm-059-62-a.jpg"
+   }
+  },
+  {
+   "id": "w89571101",
+   "name": {
+    "de": "Friedberger Warte",
+    "tr": "Friedberger Warte",
+    "en": "Friedberger Warte"
+   },
+   "lat": 50.14073,
+   "lon": 8.69907,
+   "cats": [
+    "monument"
+   ],
+   "pop": 10,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1456376",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Frankfurt%2C_Friedberger_Warte_3.jpeg/960px-Frankfurt%2C_Friedberger_Warte_3.jpeg",
+    "w": 800,
+    "h": 725,
+    "by": "Aisano",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frankfurt,_Friedberger_Warte_3.jpeg"
+   }
+  },
+  {
+   "id": "n262846856",
+   "name": {
+    "de": "Goetheruh",
+    "tr": "Goetheruh",
+    "en": "Goetheruh"
+   },
+   "lat": 50.08977,
+   "lon": 8.71132,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1745231328",
+   "name": {
+    "de": "Main Tower",
+    "tr": "Main Tower",
+    "en": "Main Tower"
+   },
+   "lat": 50.11241,
+   "lon": 8.67217,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": "Mar Su[-1] - Oct Su[-1] - 1 day: Mo-Th,Su,PH 10:00-21:00; Fr,Sa 10:00-23:00; Oct Su[-1] - Mar Su[-1] - 1 day: Mo-Th,Su,PH 10:00-19:00; Fr,Sa 10:00-21:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.maintower.de",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2623902914",
+   "name": {
+    "de": "Mainblick",
+    "tr": "Mainblick",
+    "en": "Mainblick"
+   },
+   "lat": 50.0927,
+   "lon": 8.64228,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n10053778744",
+   "name": {
+    "de": "Skyline-Panorama",
+    "tr": "Skyline-Panorama",
+    "en": "Skyline-Panorama"
+   },
+   "lat": 50.0866,
+   "lon": 8.6517,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13955651601",
+   "name": {
+    "de": "Great view on Frankfurt Skyline",
+    "tr": "Great view on Frankfurt Skyline",
+    "en": "Great view on Frankfurt Skyline"
+   },
+   "lat": 50.10781,
+   "lon": 8.69264,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  }
+ ],
+ "fingerprint": "5a51243c6720",
+ "updated": "2026-11-28"
+}

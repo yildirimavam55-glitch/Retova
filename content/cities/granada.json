@@ -1,0 +1,3288 @@
+{
+ "slug": "granada",
+ "country": "ES",
+ "tz": "Europe/Madrid",
+ "demo": false,
+ "name": {
+  "de": "Granada",
+  "tr": "Granada",
+  "en": "Granada"
+ },
+ "center": [
+  37.1777,
+  -3.5941
+ ],
+ "pois": [
+  {
+   "id": "w92528618",
+   "name": {
+    "de": "Alhambra",
+    "tr": "Elhamra Sarayı",
+    "en": "Alhambra"
+   },
+   "lat": 37.17606,
+   "lon": -3.58904,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 100,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q47476",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Alhambra_detail.jpg/960px-Alhambra_detail.jpg",
+    "w": 800,
+    "h": 542,
+    "by": "Jebulon",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alhambra_detail.jpg"
+   }
+  },
+  {
+   "id": "w196490785",
+   "name": {
+    "de": "Generalife",
+    "tr": "Generalife",
+    "en": "Generalife"
+   },
+   "lat": 37.17695,
+   "lon": -3.58507,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 80,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q525811",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Generalife_Palace%2C_Alhambra%2C_Granada%2C_Spain.jpg/960px-Generalife_Palace%2C_Alhambra%2C_Granada%2C_Spain.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Charles J. Sharp",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Generalife_Palace,_Alhambra,_Granada,_Spain.jpg"
+   }
+  },
+  {
+   "id": "n3054870688",
+   "name": {
+    "de": "Albaicín",
+    "tr": "Albaicin",
+    "en": "Albaicín"
+   },
+   "lat": 37.18157,
+   "lon": -3.59467,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 79,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q576339",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Albaicin-granada.JPG/960px-Albaicin-granada.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Miguel303xm",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Albaicin-granada.JPG"
+   }
+  },
+  {
+   "id": "w124069145",
+   "name": {
+    "de": "Iglesia Catedral de la Anunciación",
+    "tr": "Granada Katedrali",
+    "en": "S.A.I. Catedral Metropolitana de la Encarnación"
+   },
+   "lat": 37.17646,
+   "lon": -3.59917,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 75,
+   "visit": 30,
+   "hours": "Mo-Sa 10:00-18:30; Su 15:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      900,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://catedraldegranada.com/",
+   "wikidata": "Q5419362",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Spain_Andalusia_Granada_BW_2015-10-25_13-20-43.jpg/960px-Spain_Andalusia_Granada_BW_2015-10-25_13-20-43.jpg",
+    "w": 800,
+    "h": 874,
+    "by": "Berthold Werner",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Spain_Andalusia_Granada_BW_2015-10-25_13-20-43.jpg"
+   }
+  },
+  {
+   "id": "r2640220",
+   "name": {
+    "de": "Palacio de Carlos V",
+    "tr": "V. Karl Sarayı",
+    "en": "Palace of Charles V"
+   },
+   "lat": 37.17676,
+   "lon": -3.58994,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 68,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2046808",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Palacio_de_Carlos_V_04.JPG/960px-Palacio_de_Carlos_V_04.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Superchilum",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palacio_de_Carlos_V_04.JPG"
+   }
+  },
+  {
+   "id": "w877866023",
+   "name": {
+    "de": "Puerta de Elvira",
+    "tr": "Puerta de Elvira",
+    "en": "Puerta de Elvira"
+   },
+   "lat": 37.18215,
+   "lon": -3.59959,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 55,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2452989",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Granada_Puerta_de_Elvira_16-03-2011_13-29-20-1.JPG/960px-Granada_Puerta_de_Elvira_16-03-2011_13-29-20-1.JPG",
+    "w": 800,
+    "h": 532,
+    "by": "Paul Hermans",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Granada_Puerta_de_Elvira_16-03-2011_13-29-20-1.JPG"
+   }
+  },
+  {
+   "id": "r5429567",
+   "name": {
+    "de": "Cartuja von Granada",
+    "tr": "Monasterio de La Cartuja",
+    "en": "Granada Charterhouse"
+   },
+   "lat": 37.19198,
+   "lon": -3.59943,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 56,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2961287",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Monasterio_de_la_Cartuja_Granada.jpg/960px-Monasterio_de_la_Cartuja_Granada.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Germán Póo-Caamaño from Victoria, Canadá",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Monasterio_de_la_Cartuja_Granada.jpg"
+   }
+  },
+  {
+   "id": "n4932003408",
+   "name": {
+    "de": "Palacio de los Olvidados",
+    "tr": "Palacio de los Olvidados",
+    "en": "Palace of the Forgotten"
+   },
+   "lat": 37.1785,
+   "lon": -3.59386,
+   "cats": [
+    "museum"
+   ],
+   "pop": 52,
+   "visit": 90,
+   "hours": "Mo-Su 10:30-18:30",
+   "week": [
+    [
+     [
+      630,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://palaciodelosolvidados.es",
+   "wikidata": "Q30621860",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Palacio_de_los_Olvidados_en_Granada_01_%28cropped%29.jpg/960px-Palacio_de_los_Olvidados_en_Granada_01_%28cropped%29.jpg",
+    "w": 800,
+    "h": 864,
+    "by": "Dorieo",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palacio_de_los_Olvidados_en_Granada_01_(cropped).jpg"
+   }
+  },
+  {
+   "id": "n10215764779",
+   "name": {
+    "de": "Sacromonte",
+    "tr": "Sacromonte",
+    "en": "Sacromonte"
+   },
+   "lat": 37.18187,
+   "lon": -3.58499,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 59,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2842387",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Albaicin_2012_San_Nicolas_Sacromonte.jpg/960px-Albaicin_2012_San_Nicolas_Sacromonte.jpg",
+    "w": 800,
+    "h": 540,
+    "by": "Jebulon",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Albaicin_2012_San_Nicolas_Sacromonte.jpg"
+   }
+  },
+  {
+   "id": "n13584658940",
+   "name": {
+    "de": "Archäologisches Museum Granada",
+    "tr": "Museo Arqueológico y Etnológico de Granada",
+    "en": "Archaeological Museum of Granada"
+   },
+   "lat": 37.17869,
+   "lon": -3.59165,
+   "cats": [
+    "museum"
+   ],
+   "pop": 50,
+   "visit": 90,
+   "hours": "Jun 16-Sep 15: Tu-Su 09:00-15:00; Sep 16-Jun 15: Tu-Sa 09:00-21:00; Su 09:00-15:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.museosdeandalucia.es",
+   "wikidata": "Q4785407",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Museo_Arqueologico_de_la_Alhambra..JPG/960px-Museo_Arqueologico_de_la_Alhambra..JPG",
+    "w": 800,
+    "h": 1208,
+    "by": "SaraGuerri",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_Arqueologico_de_la_Alhambra..JPG"
+   }
+  },
+  {
+   "id": "w51683602",
+   "name": {
+    "de": "Palacio del Partal",
+    "tr": "Palacio del Partal",
+    "en": "Partal"
+   },
+   "lat": 37.17737,
+   "lon": -3.5886,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 58,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q72622974",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/El_Partal-Alhambra_%281%29.jpg/960px-El_Partal-Alhambra_%281%29.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "Alberto-g-rovi",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:El_Partal-Alhambra_(1).jpg"
+   }
+  },
+  {
+   "id": "w120728821",
+   "name": {
+    "de": "Casa Huerta de San Vicente",
+    "tr": "Federico García Lorca Ev Müzesi",
+    "en": "Casa-Museo Federico García Lorca"
+   },
+   "lat": 37.17062,
+   "lon": -3.60939,
+   "cats": [
+    "museum"
+   ],
+   "pop": 55,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://huertadesanvicente.com/",
+   "wikidata": "Q5904202",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Huerta_de_San_Vicente.jpg/960px-Huerta_de_San_Vicente.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Alimanja",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Huerta_de_San_Vicente.jpg"
+   }
+  },
+  {
+   "id": "r2788286",
+   "name": {
+    "de": "Corral del Carbón",
+    "tr": "Corral del Carbón",
+    "en": "Corral del Carbón"
+   },
+   "lat": 37.17491,
+   "lon": -3.59801,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 56,
+   "visit": 40,
+   "hours": "Mo-Fr 09:00-15:00; Sa-Su 10:00-14:00, 17:00-19:00",
+   "week": [
+    [
+     [
+      540,
+      900
+     ]
+    ],
+    [
+     [
+      540,
+      900
+     ]
+    ],
+    [
+     [
+      540,
+      900
+     ]
+    ],
+    [
+     [
+      540,
+      900
+     ]
+    ],
+    [
+     [
+      540,
+      900
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      1020,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      1020,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.legadoandalusi.es/",
+   "wikidata": "Q954839",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Granada_Corral_del_Carb%C3%B3n_16-03-2011_17-29-46_16-03-2011_17-29-46.JPG/960px-Granada_Corral_del_Carb%C3%B3n_16-03-2011_17-29-46_16-03-2011_17-29-46.JPG",
+    "w": 800,
+    "h": 1204,
+    "by": "Paul Hermans",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Granada_Corral_del_Carb%C3%B3n_16-03-2011_17-29-46_16-03-2011_17-29-46.JPG"
+   }
+  },
+  {
+   "id": "w124079505",
+   "name": {
+    "de": "Basilika San Juan de Dios",
+    "tr": "Basílica de San Juan de Dios",
+    "en": "Basilica of Saint John of God"
+   },
+   "lat": 37.1806,
+   "lon": -3.60299,
+   "cats": [
+    "religion"
+   ],
+   "pop": 28,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.sjdgranada.es/?q=basilica-san-juan-de-dios",
+   "wikidata": "Q97604504",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Granada-Bas%C3%ADlica_de_San_Juan_de_Dios-1-Fachada.JPG/960px-Granada-Bas%C3%ADlica_de_San_Juan_de_Dios-1-Fachada.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Javi Guerra Hernando",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Granada-Bas%C3%ADlica_de_San_Juan_de_Dios-1-Fachada.JPG"
+   }
+  },
+  {
+   "id": "w197142196",
+   "name": {
+    "de": "Mezquita de Granada",
+    "tr": "Mezquita de Granada",
+    "en": "Granada Mosque"
+   },
+   "lat": 37.18141,
+   "lon": -3.59204,
+   "cats": [
+    "religion"
+   ],
+   "pop": 55,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://mezquitadegranada.com",
+   "wikidata": "Q6012246",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Aa_mosque_moske_albaicin_2016.jpg/960px-Aa_mosque_moske_albaicin_2016.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Øyvind Holmstad",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aa_mosque_moske_albaicin_2016.jpg"
+   }
+  },
+  {
+   "id": "w121794615",
+   "name": {
+    "de": "Alcázar Genil",
+    "tr": "Alcázar Genil",
+    "en": "Alcázar Genil"
+   },
+   "lat": 37.16476,
+   "lon": -3.60054,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 49,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5295924",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Granada-Alc%C3%A1zar_del_Genil_%28siglo_XIII%29-1.JPG/960px-Granada-Alc%C3%A1zar_del_Genil_%28siglo_XIII%29-1.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Javi Guerra Hernando",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Granada-Alc%C3%A1zar_del_Genil_(siglo_XIII)-1.JPG"
+   }
+  },
+  {
+   "id": "r20394345",
+   "name": {
+    "de": "Palacio de Dar-Al-Horra",
+    "tr": "Palacio de Dar al-Horra",
+    "en": "Palacio de Dar-Al-Horra"
+   },
+   "lat": 37.18159,
+   "lon": -3.59642,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 50,
+   "visit": 40,
+   "hours": "May 01-Sep 14: Mo-Su 09:00-14:30,17:00-20:30; Sep 15-Apr 30: Mo-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q727101",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Dar_al-Horra.JPG/960px-Dar_al-Horra.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Pepepitos",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Dar_al-Horra.JPG"
+   }
+  },
+  {
+   "id": "w24375721",
+   "name": {
+    "de": "Abadía del Sacromonte",
+    "tr": "Abadía del Sacromonte",
+    "en": "Abadía del Sacromonte"
+   },
+   "lat": 37.18323,
+   "lon": -3.57712,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 26,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5654672",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Abad%C3%ADa_del_Sacromonte_III.JPG/960px-Abad%C3%ADa_del_Sacromonte_III.JPG",
+    "w": 800,
+    "h": 450,
+    "by": "Pepepitos",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Abad%C3%ADa_del_Sacromonte_III.JPG"
+   }
+  },
+  {
+   "id": "w43658892",
+   "name": {
+    "de": "Cuarto Real de Santo Domingo",
+    "tr": "Cuarto Real de Santo Domingo",
+    "en": "Cuarto Real de Santo Domingo"
+   },
+   "lat": 37.17167,
+   "lon": -3.59509,
+   "cats": [
+    "museum",
+    "history",
+    "palace"
+   ],
+   "pop": 48,
+   "visit": 120,
+   "hours": "Mar-Sep: 10:00-14:00,17:00-21:00; Oct-Feb: 10:30-14:30,16:00-20:00",
+   "week": [
+    [
+     [
+      630,
+      870
+     ],
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      630,
+      870
+     ],
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      630,
+      870
+     ],
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      630,
+      870
+     ],
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      630,
+      870
+     ],
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      630,
+      870
+     ],
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      630,
+      870
+     ],
+     [
+      960,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://albaicin-granada.com/",
+   "wikidata": "Q5793291",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Cuarto_real_de_Santo_Domingo_%28exterior%29.jpg/960px-Cuarto_real_de_Santo_Domingo_%28exterior%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Psicobyte",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cuarto_real_de_Santo_Domingo_(exterior).jpg"
+   }
+  },
+  {
+   "id": "w880551373",
+   "name": {
+    "de": "Maristán nazarí",
+    "tr": "Restos Arqueológicos del Maristán",
+    "en": "Maristán hospital"
+   },
+   "lat": 37.17872,
+   "lon": -3.59284,
+   "cats": [
+    "history"
+   ],
+   "pop": 50,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5999398",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Marist%C3%A1n_Nazar%C3%AD_10.jpg/960px-Marist%C3%A1n_Nazar%C3%AD_10.jpg",
+    "w": 800,
+    "h": 593,
+    "by": "MakovaSL",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marist%C3%A1n_Nazar%C3%AD_10.jpg"
+   }
+  },
+  {
+   "id": "n1381852660",
+   "name": {
+    "de": "Alcaicería de Granada",
+    "tr": "Alcaicería",
+    "en": "Alcaicería of Granada"
+   },
+   "lat": 37.17536,
+   "lon": -3.59919,
+   "cats": [
+    "monument"
+   ],
+   "pop": 48,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5663883",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Entrada_a_la_alcaicer%C3%ADa_de_Granada.jpg/960px-Entrada_a_la_alcaicer%C3%ADa_de_Granada.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Jesus Abizanda from Barbastro, Huesca, Spain",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Entrada_a_la_alcaicer%C3%ADa_de_Granada.jpg"
+   }
+  },
+  {
+   "id": "n4646694089",
+   "name": {
+    "de": "Casa de los Tiros",
+    "tr": "Casa de los Tiros",
+    "en": "Casa de los Tiros"
+   },
+   "lat": 37.17475,
+   "lon": -3.59553,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Sep 16-May 31: Tu-Sa 10:00-20:30; Sep 16-May 31: Su,PH 10:00-17:00; Jan 01,May 01,Dec 25: off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1230
+     ]
+    ],
+    [
+     [
+      600,
+      1230
+     ]
+    ],
+    [
+     [
+      600,
+      1230
+     ]
+    ],
+    [
+     [
+      600,
+      1230
+     ]
+    ],
+    [
+     [
+      600,
+      1230
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5755346",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Fachada_del_Museo_Casa_de_los_Tiros.jpg/960px-Fachada_del_Museo_Casa_de_los_Tiros.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Pattiz",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fachada_del_Museo_Casa_de_los_Tiros.jpg"
+   }
+  },
+  {
+   "id": "w26935518",
+   "name": {
+    "de": "Muralla de la Alcazaba",
+    "tr": "El Hamra Sarayı",
+    "en": "Muralla de la Alcazaba"
+   },
+   "lat": 37.17711,
+   "lon": -3.59181,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 52,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q52866272",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Grenade_Albaicin_Mirador_san_Nicolas.JPG/960px-Grenade_Albaicin_Mirador_san_Nicolas.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Jebulon",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grenade_Albaicin_Mirador_san_Nicolas.JPG"
+   }
+  },
+  {
+   "id": "w42675279",
+   "name": {
+    "de": "Torres Bermejas",
+    "tr": "Torres Bermejas",
+    "en": "Torres Bermejas Castle"
+   },
+   "lat": 37.1755,
+   "lon": -3.59345,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 22,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q98501260",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Torres_Bermejas.jpg/960px-Torres_Bermejas.jpg",
+    "w": 800,
+    "h": 860,
+    "by": "Pepepitos",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Torres_Bermejas.jpg"
+   }
+  },
+  {
+   "id": "w223073527",
+   "name": {
+    "de": "Puerta de Bibarrambla",
+    "tr": "Puerta de Bib-Rambla",
+    "en": "Gate of Bibarrambla"
+   },
+   "lat": 37.17554,
+   "lon": -3.58998,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 42,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q43080083",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Puerta_de_Bibrambla.jpg/960px-Puerta_de_Bibrambla.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Splendora",
+    "lic": "CC BY-SA 3.0 es",
+    "page": "https://commons.wikimedia.org/wiki/File:Puerta_de_Bibrambla.jpg"
+   }
+  },
+  {
+   "id": "n2816220886",
+   "name": {
+    "de": "Museo Cuevas del Sacromonte",
+    "tr": "Sacromente",
+    "en": "Museo Cuevas del Sacromonte"
+   },
+   "lat": 37.18313,
+   "lon": -3.58432,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": "Oct 15-Mar 14: Mo-Su 10:00-18:00; Mar 15-Oct 14: Mo-Su 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.sacromontegranada.com/",
+   "wikidata": "Q47517357",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Museo-cuevas_del_Sacromonte_%28Granada%29%2C_vista_general%2C_julio_de_2017.jpg/960px-Museo-cuevas_del_Sacromonte_%28Granada%29%2C_vista_general%2C_julio_de_2017.jpg",
+    "w": 800,
+    "h": 597,
+    "by": "Eunostos",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo-cuevas_del_Sacromonte_(Granada),_vista_general,_julio_de_2017.jpg"
+   }
+  },
+  {
+   "id": "w44041572",
+   "name": {
+    "de": "Carmen de los Mártires",
+    "tr": "Carmen de los Mártires",
+    "en": "Carmen de los Mártires"
+   },
+   "lat": 37.17273,
+   "lon": -3.58631,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": "Apr 01-Oct 14: Mo-Fr 10:00-14:00,18:00-20:00; Apr 01-Oct 14: PH,Sa-Su 10:00-20:00; Oct 15-Mar 31: Mo-Fr 10:00-14:00,16:00-18:00; Oct 15-Mar 31: PH,Sa-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      840
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.andalucia.org/en/granada-cultural-tourism-carmen-de-los-martires",
+   "wikidata": "Q5752721",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Jard%C3%ADn_de_El_Carmen_de_los_M%C3%A1rtires_%28Granada%29.jpg/960px-Jard%C3%ADn_de_El_Carmen_de_los_M%C3%A1rtires_%28Granada%29.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Cocolisa",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jard%C3%ADn_de_El_Carmen_de_los_M%C3%A1rtires_(Granada).jpg"
+   }
+  },
+  {
+   "id": "w124062567",
+   "name": {
+    "de": "Botanischer Garten der Universität von Granada",
+    "tr": "Jardín Botánico de la Universidad de Granada",
+    "en": "Botanical Garden of the University of Granada"
+   },
+   "lat": 37.17772,
+   "lon": -3.60219,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": "Mo-Fr 08:00-20:00",
+   "week": [
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://jardinbotanico.ugr.es/",
+   "wikidata": "Q5926623",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/bb/JardinBotanicoGranada6.jpg",
+    "w": 800,
+    "h": 1168,
+    "by": "No machine-readable author provided. Javier martin assumed (based on copyright c",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:JardinBotanicoGranada6.jpg"
+   }
+  },
+  {
+   "id": "w484270192",
+   "name": {
+    "de": "Puerta de Fajalauza",
+    "tr": "Puerta de Fajalauza",
+    "en": "Puerta de Fajalauza, Granada"
+   },
+   "lat": 37.18623,
+   "lon": -3.59152,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 20,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://rinconesdegranada.com/puerta-de-fajalauza",
+   "wikidata": "Q6091781",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Puerta_de_Fajalauza.JPG/960px-Puerta_de_Fajalauza.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Pepepitos",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Puerta_de_Fajalauza.JPG"
+   }
+  },
+  {
+   "id": "w24479691",
+   "name": {
+    "de": "Parque de las Ciencias",
+    "tr": "Parque de las Ciencias",
+    "en": "Parque de las Ciencias"
+   },
+   "lat": 37.16272,
+   "lon": -3.60594,
+   "cats": [
+    "museum"
+   ],
+   "pop": 41,
+   "visit": 90,
+   "hours": "Tu-Sa 10:00-19:00; Su,PH 10:00-15:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.parqueciencias.com",
+   "wikidata": "Q6062790",
+   "img": null
+  },
+  {
+   "id": "n7120674921",
+   "name": {
+    "de": "Café Alameda",
+    "tr": "Alameda Café",
+    "en": "Café Alameda"
+   },
+   "lat": 37.1723,
+   "lon": -3.59824,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5739134",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Caf%C3%A9_Alameda_%28Grenade%29.jpg/960px-Caf%C3%A9_Alameda_%28Grenade%29.jpg",
+    "w": 800,
+    "h": 389,
+    "by": "aristoi",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_Alameda_(Grenade).jpg"
+   }
+  },
+  {
+   "id": "w223074706",
+   "name": {
+    "de": "Silla del Moro",
+    "tr": "Silla del Moro",
+    "en": "Silla del Moro"
+   },
+   "lat": 37.17833,
+   "lon": -3.58383,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q98501261",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Silla_del_Moro.JPG/960px-Silla_del_Moro.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Pepepitos",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Silla_del_Moro.JPG"
+   }
+  },
+  {
+   "id": "w880120842",
+   "name": {
+    "de": "Puerta Monaita",
+    "tr": "Puerta Monaita",
+    "en": "Monaita Gate"
+   },
+   "lat": 37.182,
+   "lon": -3.59758,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5016588",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/PuertaMonaita.JPG/960px-PuertaMonaita.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Antonio Herrera (ahenav)",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:PuertaMonaita.JPG"
+   }
+  },
+  {
+   "id": "r20306260",
+   "name": {
+    "de": "Basílica de Nuestra Señora de las Angustias",
+    "tr": "Iglesia Virgen de las Angustias",
+    "en": "Basilica of Our Lady of Sorrows"
+   },
+   "lat": 37.16995,
+   "lon": -3.59712,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q21177802",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Entrance_church_Nuestra_Senora_de_las_Angustias%2C_Granada%2C_Spain.jpg/960px-Entrance_church_Nuestra_Senora_de_las_Angustias%2C_Granada%2C_Spain.jpg",
+    "w": 800,
+    "h": 1197,
+    "by": "Jebulon",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Entrance_church_Nuestra_Senora_de_las_Angustias,_Granada,_Spain.jpg"
+   }
+  },
+  {
+   "id": "n533647928",
+   "name": {
+    "de": "Casa Museo Manuel de Falla",
+    "tr": "Casa Museo Manuel de Falla",
+    "en": "Universo Manuel de Falla"
+   },
+   "lat": 37.17335,
+   "lon": -3.58883,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q107456446",
+   "img": null
+  },
+  {
+   "id": "n1351200937",
+   "name": {
+    "de": "Fundación Rodríguez-Acosta",
+    "tr": "Fundación Rodríguez Acosta",
+    "en": "Fundación Rodríguez-Acosta"
+   },
+   "lat": 37.17501,
+   "lon": -3.59264,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": "Apr 01-Oct 14: 10:00-18:30; Oct 15-Mar 31: 10:00-16:30; Dec 24,25,31: 10:00-13:30",
+   "week": [
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      990
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.fundacionrodriguezacosta.com/",
+   "wikidata": "Q52423090",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Fundaci%C3%B3n_Rodr%C3%ADguez-Acosta_%2828213205056%29.jpg/960px-Fundaci%C3%B3n_Rodr%C3%ADguez-Acosta_%2828213205056%29.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Bobo Boom",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fundaci%C3%B3n_Rodr%C3%ADguez-Acosta_(28213205056).jpg"
+   }
+  },
+  {
+   "id": "n1984298172",
+   "name": {
+    "de": "Dar al-Arusa",
+    "tr": "Dar al-Arusa",
+    "en": "Dar Al-Arusa Palace"
+   },
+   "lat": 37.17644,
+   "lon": -3.58066,
+   "cats": [
+    "history"
+   ],
+   "pop": 14,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q98500559",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Daralusa_II.JPG/960px-Daralusa_II.JPG",
+    "w": 800,
+    "h": 450,
+    "by": "Pepepitos",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Daralusa_II.JPG"
+   }
+  },
+  {
+   "id": "n5236626821",
+   "name": {
+    "de": "Galería Alea",
+    "tr": "Galería Alea",
+    "en": "Galeria Alea"
+   },
+   "lat": 37.17882,
+   "lon": -3.59055,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.galeria-alea.com",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n5605028637",
+   "name": {
+    "de": "Cripta de Fray Leopoldo de Alpandeire",
+    "tr": "Cripta de Fray Leopoldo de Alpandeire",
+    "en": "Cripta de Fray Leopoldo de Alpandeire"
+   },
+   "lat": 37.1847,
+   "lon": -3.60196,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n5819193184",
+   "name": {
+    "de": "Los Albercones",
+    "tr": "Los Albercones",
+    "en": "Los Albercones"
+   },
+   "lat": 37.17664,
+   "lon": -3.58365,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 14,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5979284",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Los_Albercones_I.JPG/960px-Los_Albercones_I.JPG",
+    "w": 800,
+    "h": 1422,
+    "by": "Pepepitos",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Los_Albercones_I.JPG"
+   }
+  },
+  {
+   "id": "n8190384520",
+   "name": {
+    "de": "Casa Museo Max Moreau",
+    "tr": "Casa Museo Max Moreau",
+    "en": "Casa Museo Max Moreau"
+   },
+   "lat": 37.18092,
+   "lon": -3.59384,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n8914071198",
+   "name": {
+    "de": "Cercado Bajo de Cartuja",
+    "tr": "Cercado Bajo de Cartuja",
+    "en": "Cercado Bajo de Cartuja"
+   },
+   "lat": 37.18992,
+   "lon": -3.60372,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 14,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5762496",
+   "img": null
+  },
+  {
+   "id": "n10031167703",
+   "name": {
+    "de": "Museo Memoria de Andalucía",
+    "tr": "Museo Memoria de Andalucía",
+    "en": "Museo CajaGranada. Memoria de Andalucía"
+   },
+   "lat": 37.16207,
+   "lon": -3.60746,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": "Tu,We 09:30-14:00; Fr 09:30-14:00,17:00-19:00; Sa 10:30-14:00; Aug,Dec 24,31 off",
+   "week": [
+    [],
+    [
+     [
+      570,
+      840
+     ]
+    ],
+    [
+     [
+      570,
+      840
+     ]
+    ],
+    [],
+    [
+     [
+      570,
+      840
+     ],
+     [
+      1020,
+      1140
+     ]
+    ],
+    [
+     [
+      630,
+      840
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q107456480",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Centro_Cultural_CajaGranada_Museo_Memoria_de_Andaluc%C3%ADa.jpg/960px-Centro_Cultural_CajaGranada_Museo_Memoria_de_Andaluc%C3%ADa.jpg",
+    "w": 800,
+    "h": 1338,
+    "by": "Emejiaortiz",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Centro_Cultural_CajaGranada_Museo_Memoria_de_Andaluc%C3%ADa.jpg"
+   }
+  },
+  {
+   "id": "n10215851512",
+   "name": {
+    "de": "Pajaritos",
+    "tr": "Pajaritos",
+    "en": "Pajaritos"
+   },
+   "lat": 37.18594,
+   "lon": -3.61095,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 14,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6057427",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Granada_Avenida_de_Andaluces_b.jpg/960px-Granada_Avenida_de_Andaluces_b.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "JiriMatejicek",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Granada_Avenida_de_Andaluces_b.jpg"
+   }
+  },
+  {
+   "id": "n11827355623",
+   "name": {
+    "de": "Cueva de Chorrohumo",
+    "tr": "Cueva de Chorrohumo",
+    "en": "Cueva de Chorrohumo"
+   },
+   "lat": 37.18167,
+   "lon": -3.58724,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13477502054",
+   "name": {
+    "de": "Mecánicas de la memoria. Diario Patria.",
+    "tr": "Mecánicas de la memoria. Diario Patria.",
+    "en": "Mecánicas de la memoria. Diario Patria."
+   },
+   "lat": 37.1935,
+   "lon": -3.59656,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": "Mo-Fr 09:00-20:00; PH off",
+   "week": [
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13859779828",
+   "name": {
+    "de": "Centro Europeo de las Mujeres Mariana Pineda",
+    "tr": "Centro Europeo de las Mujeres Mariana Pineda",
+    "en": "Biblioteca del Centro Europeo de las Mujeres - Mariana Pineda"
+   },
+   "lat": 37.17289,
+   "lon": -3.60239,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": "Jul-Aug: Mo-Fr 10:00-13:30; Sep-Jun: Mo-Fr 18:00-21:00",
+   "week": [
+    [
+     [
+      1080,
+      1260
+     ]
+    ],
+    [
+     [
+      1080,
+      1260
+     ]
+    ],
+    [
+     [
+      1080,
+      1260
+     ]
+    ],
+    [
+     [
+      1080,
+      1260
+     ]
+    ],
+    [
+     [
+      1080,
+      1260
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q85683796",
+   "img": null
+  },
+  {
+   "id": "w100268334",
+   "name": {
+    "de": "Iglesia de San Miguel Bajo",
+    "tr": "Iglesia de San Miguel Bajo",
+    "en": "Iglesia de San Miguel Bajo"
+   },
+   "lat": 37.18071,
+   "lon": -3.59671,
+   "cats": [
+    "religion"
+   ],
+   "pop": 33,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q73174274",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Granada_Albaizin_02gm.jpg/960px-Granada_Albaizin_02gm.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Martin Haisch",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Granada_Albaizin_02gm.jpg"
+   }
+  },
+  {
+   "id": "w118183617",
+   "name": {
+    "de": "Iglesia de San Matías",
+    "tr": "Iglesia de San Matías",
+    "en": "Iglesia de San Matías"
+   },
+   "lat": 37.17367,
+   "lon": -3.59651,
+   "cats": [
+    "religion"
+   ],
+   "pop": 14,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5909024",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/DSC_0259_Iglesia_Imperial_de_San_Mat%C3%ADas.jpg/960px-DSC_0259_Iglesia_Imperial_de_San_Mat%C3%ADas.jpg",
+    "w": 800,
+    "h": 1195,
+    "by": "SabrinaRP19",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DSC_0259_Iglesia_Imperial_de_San_Mat%C3%ADas.jpg"
+   }
+  },
+  {
+   "id": "w118249688",
+   "name": {
+    "de": "Iglesia de San Ildefonso",
+    "tr": "Iglesia de San Ildefonso",
+    "en": "church of Saint Ildefonsus"
+   },
+   "lat": 37.18382,
+   "lon": -3.59937,
+   "cats": [
+    "religion"
+   ],
+   "pop": 14,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q97604422",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Granada%2C_Iglesia_de_San_Ildefonso.jpg/960px-Granada%2C_Iglesia_de_San_Ildefonso.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Palickap",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Granada,_Iglesia_de_San_Ildefonso.jpg"
+   }
+  },
+  {
+   "id": "w118441804",
+   "name": {
+    "de": "Museo Meersmans",
+    "tr": "Museo Meersmans",
+    "en": "Museo Meersmans"
+   },
+   "lat": 37.17388,
+   "lon": -3.58811,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w155265056",
+   "name": {
+    "de": "Iglesia de Santo Domingo",
+    "tr": "Iglesia de Santo Domingo",
+    "en": "Iglesia de Santo Domingo, Granada"
+   },
+   "lat": 37.17294,
+   "lon": -3.5945,
+   "cats": [
+    "religion"
+   ],
+   "pop": 14,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q28664071",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Granada_-_Iglesia_de_Santo_Domingo.jpg/960px-Granada_-_Iglesia_de_Santo_Domingo.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "0000ff",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Granada_-_Iglesia_de_Santo_Domingo.jpg"
+   }
+  },
+  {
+   "id": "w158416828",
+   "name": {
+    "de": "Iglesia de San Andrés",
+    "tr": "Iglesia de San Andrés",
+    "en": "church of Saint Andrew"
+   },
+   "lat": 37.18112,
+   "lon": -3.59931,
+   "cats": [
+    "religion"
+   ],
+   "pop": 14,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q97603227",
+   "img": null
+  },
+  {
+   "id": "w163693524",
+   "name": {
+    "de": "Ermita de San Sebastián",
+    "tr": "Ermita de San Sebastián",
+    "en": "Ermita de San Sebastián"
+   },
+   "lat": 37.16627,
+   "lon": -3.60006,
+   "cats": [
+    "religion"
+   ],
+   "pop": 14,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5836226",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Ermita_de_San_Sebasti%C3%A1n_y_Fabi%C3%A1n.jpg/960px-Ermita_de_San_Sebasti%C3%A1n_y_Fabi%C3%A1n.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Kangarey",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ermita_de_San_Sebasti%C3%A1n_y_Fabi%C3%A1n.jpg"
+   }
+  },
+  {
+   "id": "w188362078",
+   "name": {
+    "de": "Iglesia de San Gregorio Bético",
+    "tr": "Iglesia de San Gregorio Bético",
+    "en": "Iglesia de San Gregorio Bético, Granada"
+   },
+   "lat": 37.17804,
+   "lon": -3.59606,
+   "cats": [
+    "religion"
+   ],
+   "pop": 14,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q73227131",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Granada%2C_Parroquia_de_San_Gregorio_B%C3%A9tico.jpg/960px-Granada%2C_Parroquia_de_San_Gregorio_B%C3%A9tico.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Palickap",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Granada,_Parroquia_de_San_Gregorio_B%C3%A9tico.jpg"
+   }
+  },
+  {
+   "id": "w1079190089",
+   "name": {
+    "de": "Bosque de la Alhambra",
+    "tr": "Bosque de la Alhambra",
+    "en": "Alhambra Forest"
+   },
+   "lat": 37.17754,
+   "lon": -3.59063,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 14,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5732469",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/59/Alhambra-de-Granada.jpg",
+    "w": 800,
+    "h": 400,
+    "by": "Pepe Saura",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alhambra-de-Granada.jpg"
+   }
+  },
+  {
+   "id": "w1082011318",
+   "name": {
+    "de": "Alfar romano de la Cartuja",
+    "tr": "Alfar Romano de Cartuja",
+    "en": "Alfar romano de la Cartuja"
+   },
+   "lat": 37.19547,
+   "lon": -3.59942,
+   "cats": [
+    "history"
+   ],
+   "pop": 14,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q21077062",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Alfar_romano_Granada1.jpg",
+    "w": 800,
+    "h": 1079,
+    "by": "MakovaSL",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alfar_romano_Granada1.jpg"
+   }
+  },
+  {
+   "id": "w1132258758",
+   "name": {
+    "de": "Pozos Altos y Alberca Rota",
+    "tr": "Pozos Altos y Alberca Rota",
+    "en": "Pozos Altos y Alberca Rota"
+   },
+   "lat": 37.1777,
+   "lon": -3.57556,
+   "cats": [
+    "history"
+   ],
+   "pop": 14,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q98500520",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Alberca_Rota.JPG/960px-Alberca_Rota.JPG",
+    "w": 800,
+    "h": 450,
+    "by": "No machine-readable author provided. Pepepitos~commonswiki assumed (based on cop",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Alberca_Rota.JPG"
+   }
+  },
+  {
+   "id": "r8603767",
+   "name": {
+    "de": "Colegiata del Salvador",
+    "tr": "Iglesia del Salvador",
+    "en": "Colegiata del Salvador"
+   },
+   "lat": 37.18227,
+   "lon": -3.59132,
+   "cats": [
+    "religion"
+   ],
+   "pop": 35,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q47766458",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Granada_Plaza_del_Salvador_Salvador_a.jpg/960px-Granada_Plaza_del_Salvador_Salvador_a.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "JiriMatejicek",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Granada_Plaza_del_Salvador_Salvador_a.jpg"
+   }
+  },
+  {
+   "id": "r11753471",
+   "name": {
+    "de": "Palacio de los Córdova",
+    "tr": "Palacio de los Córdova",
+    "en": "Palacio de los Córdova"
+   },
+   "lat": 37.17982,
+   "lon": -3.58703,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 14,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q43115208",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Casa_del_Gran_Capit%C3%A1n_%28Casa_de_los_C%C3%B3rdoba%29.JPG/960px-Casa_del_Gran_Capit%C3%A1n_%28Casa_de_los_C%C3%B3rdoba%29.JPG",
+    "w": 800,
+    "h": 530,
+    "by": "SaraGuerri",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Casa_del_Gran_Capit%C3%A1n_(Casa_de_los_C%C3%B3rdoba).JPG"
+   }
+  },
+  {
+   "id": "r14940720",
+   "name": {
+    "de": "Colegiata de los Santos Justo y Pastor",
+    "tr": "Iglesia de los Santos Justo y Pastor",
+    "en": "Colegiata de los Santos Justo y Pastor"
+   },
+   "lat": 37.17855,
+   "lon": -3.60181,
+   "cats": [
+    "religion"
+   ],
+   "pop": 14,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q43114862",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Church_of_Santos_Justo_y_Pastor%2C_Granada_2.JPG/960px-Church_of_Santos_Justo_y_Pastor%2C_Granada_2.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Superchilum",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Church_of_Santos_Justo_y_Pastor,_Granada_2.JPG"
+   }
+  },
+  {
+   "id": "w182781569",
+   "name": {
+    "de": "Iglesia de San Gil y Santa Ana",
+    "tr": "Iglesia de San Gil y Santa Ana",
+    "en": "Iglesia de San Gil y Santa Ana"
+   },
+   "lat": 37.17749,
+   "lon": -3.59451,
+   "cats": [
+    "religion"
+   ],
+   "pop": 12,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.granadadirect.com/monumentos/iglesia-santa-ana-granada/",
+   "wikidata": "Q5910251",
+   "img": null
+  },
+  {
+   "id": "w423971605",
+   "name": {
+    "de": "Iglesia de San Cristóbal",
+    "tr": "Iglesia de San Cristóbal",
+    "en": "Iglesia de San Cristóbal"
+   },
+   "lat": 37.18359,
+   "lon": -3.59646,
+   "cats": [
+    "religion"
+   ],
+   "pop": 11,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2673220",
+   "img": null
+  },
+  {
+   "id": "w118170982",
+   "name": {
+    "de": "Iglesia de San Cecilio",
+    "tr": "Iglesia de San Cecilio",
+    "en": "Iglesia de San Cecilio"
+   },
+   "lat": 37.17353,
+   "lon": -3.59062,
+   "cats": [
+    "religion"
+   ],
+   "pop": 10,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.archidiocesisgranada.es/index.php/guia-diocesana/parroquias/parroquia-de-san-cecilio",
+   "wikidata": "Q97605859",
+   "img": null
+  },
+  {
+   "id": "w1118064763",
+   "name": {
+    "de": "Iglesia de Santiago",
+    "tr": "Iglesia de Santiago",
+    "en": "Iglesia de Santiago"
+   },
+   "lat": 37.17931,
+   "lon": -3.59907,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 10,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.archidiocesisgranada.es/index.php/patrimonio-cultural/visitas-bic/iglesia-de-santiago-2",
+   "wikidata": "Q41258447",
+   "img": null
+  },
+  {
+   "id": "w28100416",
+   "name": {
+    "de": "Parque Almunia de Aynadamar",
+    "tr": "Parque Almunia de Aynadamar",
+    "en": "Almunia de Aynadamar Park"
+   },
+   "lat": 37.19458,
+   "lon": -3.62549,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 9,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q24024680",
+   "img": null
+  },
+  {
+   "id": "w163211650",
+   "name": {
+    "de": "Convento de las Comendadoras de Santiago",
+    "tr": "Convento de las Comendadoras de Santiago",
+    "en": "Convento de las Comendadoras de Santiago"
+   },
+   "lat": 37.17207,
+   "lon": -3.59345,
+   "cats": [
+    "religion"
+   ],
+   "pop": 9,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q97603155",
+   "img": null
+  },
+  {
+   "id": "w166029566",
+   "name": {
+    "de": "Iglesia de San José de Calasanz",
+    "tr": "Iglesia Escolapios",
+    "en": "Iglesia de San José de Calasanz"
+   },
+   "lat": 37.1682,
+   "lon": -3.59486,
+   "cats": [
+    "religion"
+   ],
+   "pop": 9,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q97603162",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Parroquia_desde_abajo.png/960px-Parroquia_desde_abajo.png",
+    "w": 800,
+    "h": 1111,
+    "by": "Adriana linares romero",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parroquia_desde_abajo.png"
+   }
+  },
+  {
+   "id": "w197139174",
+   "name": {
+    "de": "Iglesia de San Juan de los Reyes",
+    "tr": "Iglesia de San Juan de los Reyes",
+    "en": "Iglesia de San Juan de los Reyes"
+   },
+   "lat": 37.17994,
+   "lon": -3.59182,
+   "cats": [
+    "religion"
+   ],
+   "pop": 9,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q43080125",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Iglesia_de_San_Juan_de_los_Reyes.JPG/960px-Iglesia_de_San_Juan_de_los_Reyes.JPG",
+    "w": 800,
+    "h": 1208,
+    "by": "SaraGuerri",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Juan_de_los_Reyes.JPG"
+   }
+  },
+  {
+   "id": "w365284137",
+   "name": {
+    "de": "Jardines del Triunfo",
+    "tr": "Jardines del Triunfo",
+    "en": "Gardens of the Triumph"
+   },
+   "lat": 37.18394,
+   "lon": -3.60213,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 9,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q25393232",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Jardines_del_Triunfo_de_Granada%2C_julio_de_2017%2C_foto_02.jpg/960px-Jardines_del_Triunfo_de_Granada%2C_julio_de_2017%2C_foto_02.jpg",
+    "w": 800,
+    "h": 597,
+    "by": "Eunostos",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jardines_del_Triunfo_de_Granada,_julio_de_2017,_foto_02.jpg"
+   }
+  },
+  {
+   "id": "w1084639071",
+   "name": {
+    "de": "Convento del Ángel Custodio",
+    "tr": "Iglesia Conventual del Santo Ángel Custodio",
+    "en": "Convento del Ángel Custodio"
+   },
+   "lat": 37.16986,
+   "lon": -3.59985,
+   "cats": [
+    "religion"
+   ],
+   "pop": 9,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q97603147",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Granada%2C_Convento_del_Angel_Custodio_1.jpg/960px-Granada%2C_Convento_del_Angel_Custodio_1.jpg",
+    "w": 800,
+    "h": 597,
+    "by": "AndyVolykhov",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Granada,_Convento_del_Angel_Custodio_1.jpg"
+   }
+  },
+  {
+   "id": "r11679069",
+   "name": {
+    "de": "Iglesia de Nuestra Señora de Gracia",
+    "tr": "Iglesia de Nuestra Señora de Gracia",
+    "en": "Iglesia de Nuestra Señora de Gracia"
+   },
+   "lat": 37.17304,
+   "lon": -3.6052,
+   "cats": [
+    "religion"
+   ],
+   "pop": 9,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q85876141",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/%C3%89glise_Nuestra_Se%C3%B1ora_Gracia_-_Grenade_%28ES61%29_-_2023-04-26_-_1.jpg/960px-%C3%89glise_Nuestra_Se%C3%B1ora_Gracia_-_Grenade_%28ES61%29_-_2023-04-26_-_1.jpg",
+    "w": 800,
+    "h": 782,
+    "by": "Chabe01",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Nuestra_Se%C3%B1ora_Gracia_-_Grenade_(ES61)_-_2023-04-26_-_1.jpg"
+   }
+  },
+  {
+   "id": "n3783642761",
+   "name": {
+    "de": "Instituto Andaluz de la Juventud",
+    "tr": "Instituto Andaluz de la Juventud",
+    "en": "Instituto Andaluz de la Juventud"
+   },
+   "lat": 37.17376,
+   "lon": -3.59544,
+   "cats": [
+    "art"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q43081578",
+   "img": null
+  },
+  {
+   "id": "w98866733",
+   "name": {
+    "de": "Iglesia de San Bartolomeo",
+    "tr": "Iglesia de San Bartolomeo",
+    "en": "Iglesia de San Bartolomeo"
+   },
+   "lat": 37.18369,
+   "lon": -3.59421,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q73226221",
+   "img": null
+  },
+  {
+   "id": "w159661121",
+   "name": {
+    "de": "Iglesia de San Isidro",
+    "tr": "Iglesia de San Isidro",
+    "en": "Iglesia de San Isidro"
+   },
+   "lat": 37.1874,
+   "lon": -3.6039,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q70336716",
+   "img": null
+  },
+  {
+   "id": "w420540407",
+   "name": {
+    "de": "Fuente de las Granadas",
+    "tr": "Fuente de las Granadas",
+    "en": "Fuente de las Granadas"
+   },
+   "lat": 37.16936,
+   "lon": -3.59583,
+   "cats": [
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q138941952",
+   "img": null
+  },
+  {
+   "id": "n1426439548",
+   "name": {
+    "de": "Mirador del Barranco del Abogado",
+    "tr": "Mirador del Barranco del Abogado",
+    "en": "Mirador del Barranco del Abogado"
+   },
+   "lat": 37.17004,
+   "lon": -3.58502,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2246108726",
+   "name": {
+    "de": "Mirador de San Miguel Alto",
+    "tr": "Mirador de San Miguel Alto",
+    "en": "Mirador de San Miguel Alto"
+   },
+   "lat": 37.18476,
+   "lon": -3.58799,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q113366280",
+   "img": null
+  },
+  {
+   "id": "n2320162769",
+   "name": {
+    "de": "Mirador de la Silla del Moro",
+    "tr": "Mirador de la Silla del Moro",
+    "en": "Mirador de la Silla del Moro"
+   },
+   "lat": 37.17856,
+   "lon": -3.57978,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4234692262",
+   "name": {
+    "de": "Mirador de Alixares",
+    "tr": "Mirador de Alixares",
+    "en": "Mirador de Alixares"
+   },
+   "lat": 37.1718,
+   "lon": -3.58378,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4646616591",
+   "name": {
+    "de": "Mirador Mario Maya",
+    "tr": "Mirador Mario Maya",
+    "en": "Mirador Mario Maya"
+   },
+   "lat": 37.18144,
+   "lon": -3.58626,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n5690894128",
+   "name": {
+    "de": "Mirador de la Placeta de la Puerta del Sol",
+    "tr": "Mirador de la Placeta de la Puerta del Sol",
+    "en": "Mirador de la Placeta de la Puerta del Sol"
+   },
+   "lat": 37.17511,
+   "lon": -3.59448,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n5891296485",
+   "name": {
+    "de": "Parque Periurbano",
+    "tr": "Parque Periurbano",
+    "en": "Parque Periurbano"
+   },
+   "lat": 37.17413,
+   "lon": -3.57861,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n5909852885",
+   "name": {
+    "de": "Mirador del Carmen de los Mártires",
+    "tr": "Mirador del Carmen de los Mártires",
+    "en": "Mirador del Carmen de los Mártires"
+   },
+   "lat": 37.17149,
+   "lon": -3.58649,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6564824513",
+   "name": {
+    "de": "Mirador de la Lona",
+    "tr": "Mirador de la Lona",
+    "en": "Mirador de la Lona"
+   },
+   "lat": 37.1807,
+   "lon": -3.59767,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6564828710",
+   "name": {
+    "de": "Mirador Ojo de Granada",
+    "tr": "Mirador Ojo de Granada",
+    "en": "Mirador Ojo de Granada"
+   },
+   "lat": 37.17954,
+   "lon": -3.5978,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6918834085",
+   "name": {
+    "de": "Albayzin",
+    "tr": "Albayzin",
+    "en": "Albayzin"
+   },
+   "lat": 37.19535,
+   "lon": -3.57914,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n7004550890",
+   "name": {
+    "de": "Mirador de la Cruz de la Rauda",
+    "tr": "Mirador de la Cruz de la Rauda",
+    "en": "Mirador de la Cruz de la Rauda"
+   },
+   "lat": 37.18331,
+   "lon": -3.58963,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n7416079381",
+   "name": {
+    "de": "Mirador Generalife",
+    "tr": "Mirador Generalife",
+    "en": "Mirador Generalife"
+   },
+   "lat": 37.178,
+   "lon": -3.58567,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n8379570882",
+   "name": {
+    "de": "Salón de Embajadores",
+    "tr": "Salón de Embajadores",
+    "en": "Hall of Ambassadors"
+   },
+   "lat": 37.17757,
+   "lon": -3.58969,
+   "cats": [
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q72706622",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/20140811_Granada-La_Alhambra_-_Palacio_Nazari_-_Palacio_de_Comares.jpg/960px-20140811_Granada-La_Alhambra_-_Palacio_Nazari_-_Palacio_de_Comares.jpg",
+    "w": 800,
+    "h": 1125,
+    "by": "Immasureda",
+    "lic": "CC BY-SA 3.0 es",
+    "page": "https://commons.wikimedia.org/wiki/File:20140811_Granada-La_Alhambra_-_Palacio_Nazari_-_Palacio_de_Comares.jpg"
+   }
+  },
+  {
+   "id": "n8807255945",
+   "name": {
+    "de": "Cruz de Lagos",
+    "tr": "Cruz de Lagos",
+    "en": "Cruz de Lagos"
+   },
+   "lat": 37.15843,
+   "lon": -3.60705,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q110688956",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Cruz_de_Lagos.jpg/960px-Cruz_de_Lagos.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Iblancasa",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cruz_de_Lagos.jpg"
+   }
+  },
+  {
+   "id": "n13968400156",
+   "name": {
+    "de": "Mirador de La Abadía",
+    "tr": "Mirador de La Abadía",
+    "en": "Mirador de La Abadía"
+   },
+   "lat": 37.17826,
+   "lon": -3.57108,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w124062514",
+   "name": {
+    "de": "Convento del Santísimo Corpus Christi",
+    "tr": "Convento del Santísimo Corpus",
+    "en": "Convento del Santísimo Corpus Christi"
+   },
+   "lat": 37.17418,
+   "lon": -3.60177,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q97605827",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Convento_del_Sant%C3%ADsimo_Corpus_Christi.jpg/960px-Convento_del_Sant%C3%ADsimo_Corpus_Christi.jpg",
+    "w": 800,
+    "h": 1422,
+    "by": "Iblancasa",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Convento_del_Sant%C3%ADsimo_Corpus_Christi.jpg"
+   }
+  },
+  {
+   "id": "w160203116",
+   "name": {
+    "de": "Hospital del Corpus Christi u Hospitalicos",
+    "tr": "Iglesia de los Hospitalicos",
+    "en": "Hospital del Corpus Christi u Hospitalicos"
+   },
+   "lat": 37.17733,
+   "lon": -3.59695,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q97604501",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Hospital_del_Corpus_Christi_u_Hospitalicos.jpg/960px-Hospital_del_Corpus_Christi_u_Hospitalicos.jpg",
+    "w": 800,
+    "h": 1422,
+    "by": "Iblancasa",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hospital_del_Corpus_Christi_u_Hospitalicos.jpg"
+   }
+  },
+  {
+   "id": "w164178307",
+   "name": {
+    "de": "Plaza de la Trinidad",
+    "tr": "Plaza de la Trinidad",
+    "en": "Plaza de la Trinidad, Granada"
+   },
+   "lat": 37.17606,
+   "lon": -3.60169,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q121557164",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/FuenteTrinidad.JPG/960px-FuenteTrinidad.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "TL4LT",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:FuenteTrinidad.JPG"
+   }
+  },
+  {
+   "id": "w421846007",
+   "name": {
+    "de": "Casa Molino de Ángel Ganivet",
+    "tr": "Casa Molino de Ángel Ganivet",
+    "en": "Casa Molino de Ángel Ganivet"
+   },
+   "lat": 37.16836,
+   "lon": -3.58829,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": "Mo-Fr 09:00-14:00",
+   "week": [
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q77601658",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Casa_Molino_de_%C3%81ngel_Ganivet%2C_en_la_cuesta_del_Molino.jpg/960px-Casa_Molino_de_%C3%81ngel_Ganivet%2C_en_la_cuesta_del_Molino.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Jjmerelo",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Casa_Molino_de_%C3%81ngel_Ganivet,_en_la_cuesta_del_Molino.jpg"
+   }
+  },
+  {
+   "id": "w532924460",
+   "name": {
+    "de": "Fuente de los Leones del Paseo del Salón",
+    "tr": "Fuente de los Cuatro Leones",
+    "en": "Fuente de los Leones del Paseo del Salón"
+   },
+   "lat": 37.16958,
+   "lon": -3.59271,
+   "cats": [
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q97603721",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Fuente_de_los_Leones_del_Paseo_del_Sal%C3%B3n_%281%29.jpg/960px-Fuente_de_los_Leones_del_Paseo_del_Sal%C3%B3n_%281%29.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Fergunet",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fuente_de_los_Leones_del_Paseo_del_Sal%C3%B3n_(1).jpg"
+   }
+  },
+  {
+   "id": "w596126982",
+   "name": {
+    "de": "Fuente de la Bomba",
+    "tr": "Fuente de la Bomba",
+    "en": "Fuente de la Bomba"
+   },
+   "lat": 37.16807,
+   "lon": -3.59007,
+   "cats": [
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q97603703",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Fuente_de_la_Bomba_%281%29.jpg/960px-Fuente_de_la_Bomba_%281%29.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Fergunet",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fuente_de_la_Bomba_(1).jpg"
+   }
+  },
+  {
+   "id": "w1467977447",
+   "name": {
+    "de": "Ermita de San Juan de Letrán",
+    "tr": "Ermita de San Juan de Letrán",
+    "en": "Ermita de San Juan de Letrán"
+   },
+   "lat": 37.1862,
+   "lon": -3.60786,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q97605841",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Granada_-_Parroquia_de_San_Juan_de_Letr%C3%A1n_05.jpg/960px-Granada_-_Parroquia_de_San_Juan_de_Letr%C3%A1n_05.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Zarateman",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Granada_-_Parroquia_de_San_Juan_de_Letr%C3%A1n_05.jpg"
+   }
+  },
+  {
+   "id": "r20682810",
+   "name": {
+    "de": "Palacio de los Marqueses de Cartagena",
+    "tr": "Palacio de los Marqueses de Cartagena",
+    "en": "Palacio de la Cuesta de Gomérez"
+   },
+   "lat": 37.17627,
+   "lon": -3.5932,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 5,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q43115859",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/2_imagen.jpg/960px-2_imagen.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Paco ubago y león",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2_imagen.jpg"
+   }
+  }
+ ],
+ "fingerprint": "fbf799ffb177",
+ "updated": "2026-11-28"
+}

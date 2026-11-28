@@ -1,0 +1,6912 @@
+{
+ "slug": "muenchen",
+ "country": "DE",
+ "tz": "Europe/Berlin",
+ "demo": false,
+ "name": {
+  "de": "München",
+  "tr": "Münih",
+  "en": "Munich"
+ },
+ "center": [
+  48.144,
+  11.5722
+ ],
+ "pois": [
+  {
+   "id": "w1189205212",
+   "name": {
+    "de": "Oktoberfest",
+    "tr": "Oktoberfest",
+    "en": "Oktoberfest"
+   },
+   "lat": 48.13142,
+   "lon": 11.54933,
+   "cats": [
+    "monument"
+   ],
+   "pop": 100,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.oktoberfest.de/",
+   "wikidata": "Q102400",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/O%27zapft_is%21_M%C3%BCnchens_5_Jahreszeit_hat_begonnen_-_O%27zapft_is%21_Munich_5_season%2C_the_Oktoberfest_has_begun_%289855483374%29.jpg/960px-O%27zapft_is%21_M%C3%BCnchens_5_Jahreszeit_hat_begonnen_-_O%27zapft_is%21_Munich_5_season%2C_the_Oktoberfest_has_begun_%289855483374%29.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Heribert Pohl --- Thanks for half a million clicks! from Germering bei München, ",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:O%27zapft_is!_M%C3%BCnchens_5_Jahreszeit_hat_begonnen_-_O%27zapft_is!_Munich_5_season,_the_Oktoberfest_has_begun_(9855483374).jpg"
+   }
+  },
+  {
+   "id": "r3866522",
+   "name": {
+    "de": "Deutsches Museum",
+    "tr": "Deutsches Museum",
+    "en": "German Museum"
+   },
+   "lat": 48.13002,
+   "lon": 11.58303,
+   "cats": [
+    "museum"
+   ],
+   "pop": 84,
+   "visit": 90,
+   "hours": "Mo-Su 09:00-17:00; May 1 off; Nov 1 off; Dec 24,25,31 off; Jan 1 off",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.deutsches-museum.de/",
+   "wikidata": "Q131617",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Deutsches_Museum_Portrait_4.jpg/960px-Deutsches_Museum_Portrait_4.jpg",
+    "w": 800,
+    "h": 412,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Deutsches_Museum_Portrait_4.jpg"
+   }
+  },
+  {
+   "id": "n3189375851",
+   "name": {
+    "de": "Schloss Nymphenburg",
+    "tr": "Nymphenburg Sarayı",
+    "en": "Nymphenburg Palace"
+   },
+   "lat": 48.15826,
+   "lon": 11.5033,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 87,
+   "visit": 120,
+   "hours": "Apr 01-Oct 15 09:00-18:00; Oct 16-Mar 31 10:00-16:00; Jan 01,Dec 24,Dec 25,Dec 31 off; \"Faschingsdienstag geschlossen\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.schloss-nymphenburg.de/",
+   "wikidata": "Q131631",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Schloss_Nymphenburg%2C_Weitwinkelansicht.jpg/960px-Schloss_Nymphenburg%2C_Weitwinkelansicht.jpg",
+    "w": 800,
+    "h": 360,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Schloss_Nymphenburg,_Weitwinkelansicht.jpg"
+   }
+  },
+  {
+   "id": "w4647135",
+   "name": {
+    "de": "Alte Pinakothek",
+    "tr": "Alte Pinakothek",
+    "en": "Alte Pinakothek"
+   },
+   "lat": 48.14829,
+   "lon": 11.56996,
+   "cats": [
+    "art"
+   ],
+   "pop": 81,
+   "visit": 75,
+   "hours": "Tu,We 10:00-20:30; Th-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1230
+     ]
+    ],
+    [
+     [
+      600,
+      1230
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.pinakothek.de/de/alte-pinakothek",
+   "wikidata": "Q154568",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/68/Alte_Pinakothek.JPG",
+    "w": 800,
+    "h": 350,
+    "by": "Markus Würfel",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alte_Pinakothek.JPG"
+   }
+  },
+  {
+   "id": "w225698612",
+   "name": {
+    "de": "Frauenkirche",
+    "tr": "Münih Katedrali",
+    "en": "Frauenkirche"
+   },
+   "lat": 48.1386,
+   "lon": 11.5736,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 83,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.muenchner-dom.de/",
+   "wikidata": "Q167193",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Frauenkirche_Munich_-_View_from_Peterskirche_Tower.jpg/960px-Frauenkirche_Munich_-_View_from_Peterskirche_Tower.jpg",
+    "w": 800,
+    "h": 499,
+    "by": "Diliff",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Frauenkirche_Munich_-_View_from_Peterskirche_Tower.jpg"
+   }
+  },
+  {
+   "id": "w159075298",
+   "name": {
+    "de": "Englischer Garten",
+    "tr": "Englischer Garten",
+    "en": "English Garden"
+   },
+   "lat": 48.16491,
+   "lon": 11.60622,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 81,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q260223",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Aerial_image_of_Englischer_Garten_in_Munich_%28view_from_the_southwest%29.jpg/960px-Aerial_image_of_Englischer_Garten_in_Munich_%28view_from_the_southwest%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Carsten Steger",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Englischer_Garten_in_Munich_(view_from_the_southwest).jpg"
+   }
+  },
+  {
+   "id": "r532621",
+   "name": {
+    "de": "Glyptothek",
+    "tr": "Glyptothek",
+    "en": "Glyptothek"
+   },
+   "lat": 48.14657,
+   "lon": 11.56583,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 79,
+   "visit": 90,
+   "hours": "Mo off; Tu-We 10:00-17:00; Th 10:00-20:00; Fr-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.antike-am-koenigsplatz.mwn.de/glyptothek/",
+   "wikidata": "Q162077",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Glyptothek_M%C3%BCnchen%2C_April_2023.jpg/960px-Glyptothek_M%C3%BCnchen%2C_April_2023.jpg",
+    "w": 800,
+    "h": 355,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Glyptothek_M%C3%BCnchen,_April_2023.jpg"
+   }
+  },
+  {
+   "id": "r1644123",
+   "name": {
+    "de": "Neue Pinakothek",
+    "tr": "Neue Pinakothek",
+    "en": "Neue Pinakothek"
+   },
+   "lat": 48.14994,
+   "lon": 11.57098,
+   "cats": [
+    "museum"
+   ],
+   "pop": 75,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.pinakothek.de/de/neue-pinakothek",
+   "wikidata": "Q170152",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Ausstellungsraum_Neue_Pinakothek.JPG/960px-Ausstellungsraum_Neue_Pinakothek.JPG",
+    "w": 800,
+    "h": 567,
+    "by": "Bärwinkel,Klaus",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ausstellungsraum_Neue_Pinakothek.JPG"
+   }
+  },
+  {
+   "id": "r147095",
+   "name": {
+    "de": "Neues Rathaus",
+    "tr": "Münih Yeni Belediye Binası",
+    "en": "New Town Hall"
+   },
+   "lat": 48.13779,
+   "lon": 11.57597,
+   "cats": [
+    "monument"
+   ],
+   "pop": 77,
+   "visit": 25,
+   "hours": "Oct-Apr Mo-Fr 10:00-17:00; May-Sep 10:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q152979",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Marienplatz_und_Rathaus_M%C3%BCnchen.jpg/960px-Marienplatz_und_Rathaus_M%C3%BCnchen.jpg",
+    "w": 800,
+    "h": 696,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marienplatz_und_Rathaus_M%C3%BCnchen.jpg"
+   }
+  },
+  {
+   "id": "w298266716",
+   "name": {
+    "de": "BMW Museum",
+    "tr": "BMW Müzesi",
+    "en": "BMW Museum"
+   },
+   "lat": 48.17675,
+   "lon": 11.55908,
+   "cats": [
+    "museum"
+   ],
+   "pop": 73,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.bmw-welt.com/en/ausstellungen/ausstellungen-im-bmw-museum/uebersicht.html",
+   "wikidata": "Q703212",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Museo_BMW%2C_M%C3%BAnich%2C_Alemania_2012-04-28%2C_DD_01.JPG/960px-Museo_BMW%2C_M%C3%BAnich%2C_Alemania_2012-04-28%2C_DD_01.JPG",
+    "w": 800,
+    "h": 563,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_BMW,_M%C3%BAnich,_Alemania_2012-04-28,_DD_01.JPG"
+   }
+  },
+  {
+   "id": "r7456359",
+   "name": {
+    "de": "Residenz",
+    "tr": "Münih Residansı",
+    "en": "Munich Residence"
+   },
+   "lat": 48.14117,
+   "lon": 11.57931,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 79,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.residenz-muenchen.de/",
+   "wikidata": "Q686548",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/M%C3%BCnchner_Residenz_2014-08-02_Pano.jpg/960px-M%C3%BCnchner_Residenz_2014-08-02_Pano.jpg",
+    "w": 800,
+    "h": 323,
+    "by": "Wikiolo derivative work: MagentaGreen",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchner_Residenz_2014-08-02_Pano.jpg"
+   }
+  },
+  {
+   "id": "w15804929",
+   "name": {
+    "de": "BMW Welt",
+    "tr": "BMW Welt",
+    "en": "BMW Welt"
+   },
+   "lat": 48.17736,
+   "lon": 11.55655,
+   "cats": [
+    "museum"
+   ],
+   "pop": 75,
+   "visit": 90,
+   "hours": "Mo-Sa 07:30-24:00; Su,PH 09:00-24:00",
+   "week": [
+    [
+     [
+      450,
+      1440
+     ]
+    ],
+    [
+     [
+      450,
+      1440
+     ]
+    ],
+    [
+     [
+      450,
+      1440
+     ]
+    ],
+    [
+     [
+      450,
+      1440
+     ]
+    ],
+    [
+     [
+      450,
+      1440
+     ]
+    ],
+    [
+     [
+      450,
+      1440
+     ]
+    ],
+    [
+     [
+      540,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.bmw-welt.com/",
+   "wikidata": "Q699614",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/BMW_Welt_Night.jpg/960px-BMW_Welt_Night.jpg",
+    "w": 800,
+    "h": 453,
+    "by": "Richard Bartz",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:BMW_Welt_Night.jpg"
+   }
+  },
+  {
+   "id": "w25514390",
+   "name": {
+    "de": "Theatinerkirche St. Kajetan",
+    "tr": "Teatin Kilisesi",
+    "en": "Theatine Church"
+   },
+   "lat": 48.14204,
+   "lon": 11.5766,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 72,
+   "visit": 40,
+   "hours": "Mo-Su 06:30-20:00",
+   "week": [
+    [
+     [
+      390,
+      1200
+     ]
+    ],
+    [
+     [
+      390,
+      1200
+     ]
+    ],
+    [
+     [
+      390,
+      1200
+     ]
+    ],
+    [
+     [
+      390,
+      1200
+     ]
+    ],
+    [
+     [
+      390,
+      1200
+     ]
+    ],
+    [
+     [
+      390,
+      1200
+     ]
+    ],
+    [
+     [
+      390,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.theatinerkirche.de/",
+   "wikidata": "Q259799",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Exterior_of_Theatinerkirche%2C_Munich.jpg/960px-Exterior_of_Theatinerkirche%2C_Munich.jpg",
+    "w": 800,
+    "h": 921,
+    "by": "Wilfredor",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_Theatinerkirche,_Munich.jpg"
+   }
+  },
+  {
+   "id": "n50840808",
+   "name": {
+    "de": "Bavaria",
+    "tr": "Bavaria",
+    "en": "Bavaria"
+   },
+   "lat": 48.13069,
+   "lon": 11.54594,
+   "cats": [
+    "view"
+   ],
+   "pop": 71,
+   "visit": 25,
+   "hours": "Apr 01-Oct 15: Mo-Su,PH 09:00-18:00; 09:00-20:00 \"während Oktoberfest\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.schloesser.bayern.de/deutsch/schloss/objekte/mu_ruhm.htm",
+   "wikidata": "Q707669",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Bavaria_statue_in_Munich.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Stylianos Karavias (Hoverfish on en.wikipedia)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bavaria_statue_in_Munich.JPG"
+   }
+  },
+  {
+   "id": "n305581866",
+   "name": {
+    "de": "Bayerisches Nationalmuseum",
+    "tr": "Ulusal Bavyera Müzesi",
+    "en": "Bavarian National Museum"
+   },
+   "lat": 48.14339,
+   "lon": 11.59115,
+   "cats": [
+    "museum"
+   ],
+   "pop": 68,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00; Th 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.bayerisches-nationalmuseum.de/",
+   "wikidata": "Q631056",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Mueprinzregstrbnatmus20012018c85.jpg/960px-Mueprinzregstrbnatmus20012018c85.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Fentriss",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mueprinzregstrbnatmus20012018c85.jpg"
+   }
+  },
+  {
+   "id": "w150797531",
+   "name": {
+    "de": "Haus der Kunst",
+    "tr": "Haus der Kunst",
+    "en": "Haus der Kunst"
+   },
+   "lat": 48.14412,
+   "lon": 11.58596,
+   "cats": [
+    "museum"
+   ],
+   "pop": 71,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-20:00; Th 10:00-22:00",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.hausderkunst.de/",
+   "wikidata": "Q697782",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Haus_der_Kunst_-_Munich_-_2013.jpg/960px-Haus_der_Kunst_-_Munich_-_2013.jpg",
+    "w": 800,
+    "h": 339,
+    "by": "Avda",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Haus_der_Kunst_-_Munich_-_2013.jpg"
+   }
+  },
+  {
+   "id": "w47515468",
+   "name": {
+    "de": "Sankt Johann Nepomuk",
+    "tr": "Sankt Johann Nepomuk",
+    "en": "Sankt Johann Nepomuk / Asam Church"
+   },
+   "lat": 48.13521,
+   "lon": 11.56952,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 75,
+   "visit": 30,
+   "hours": "Mo-Th, Sa, Su 09:00-19:00; Fr 13:00-19:00",
+   "week": [
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      780,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q152973",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/St._Nepomuk_retusche.jpg/960px-St._Nepomuk_retusche.jpg",
+    "w": 800,
+    "h": 642,
+    "by": "Wikiolo, derivative work Lämpel",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Nepomuk_retusche.jpg"
+   }
+  },
+  {
+   "id": "w10053440",
+   "name": {
+    "de": "Pinakothek der Moderne",
+    "tr": "Pinakothek der Moderne",
+    "en": "Pinakothek der Moderne"
+   },
+   "lat": 48.14716,
+   "lon": 11.57223,
+   "cats": [
+    "art"
+   ],
+   "pop": 67,
+   "visit": 75,
+   "hours": "Tu-We, Fr-Su 10:00-18:00; Th 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.pinakothek-der-moderne.de/",
+   "wikidata": "Q250195",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Pinakothek_der_Moderne_SO-1.jpg/960px-Pinakothek_der_Moderne_SO-1.jpg",
+    "w": 800,
+    "h": 665,
+    "by": "Rufus46",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pinakothek_der_Moderne_SO-1.jpg"
+   }
+  },
+  {
+   "id": "w36943165",
+   "name": {
+    "de": "Sankt Michael",
+    "tr": "Sankt Michael",
+    "en": "St. Michael's Church"
+   },
+   "lat": 48.13895,
+   "lon": 11.57041,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 71,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.st-michael-muenchen.de/",
+   "wikidata": "Q265745",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/89/20060416-Michaelskirche_Muenchen.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Luidger",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20060416-Michaelskirche_Muenchen.jpg"
+   }
+  },
+  {
+   "id": "w228534603",
+   "name": {
+    "de": "Sankt Peterskirche",
+    "tr": "St. Peter",
+    "en": "St. Peter's Church, Munich"
+   },
+   "lat": 48.13647,
+   "lon": 11.57603,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 71,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://alterpeter.de/",
+   "wikidata": "Q707645",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Alter_Peter_und_Rindermarkt.jpg/960px-Alter_Peter_und_Rindermarkt.jpg",
+    "w": 800,
+    "h": 1692,
+    "by": "Richard Huber",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alter_Peter_und_Rindermarkt.jpg"
+   }
+  },
+  {
+   "id": "w10053878",
+   "name": {
+    "de": "Olympiapark",
+    "tr": "Olimpik Park (Münih)",
+    "en": "Olympiapark"
+   },
+   "lat": 48.16878,
+   "lon": 11.54965,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 70,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q383296",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/M%C3%BCnchen_-_Olympische_Bauten.jpg/960px-M%C3%BCnchen_-_Olympische_Bauten.jpg",
+    "w": 800,
+    "h": 415,
+    "by": "Wladyslaw Sojka",
+    "lic": "FAL",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_-_Olympische_Bauten.jpg"
+   }
+  },
+  {
+   "id": "w22727580",
+   "name": {
+    "de": "Siegestor",
+    "tr": "Siegestor",
+    "en": "Siegestor"
+   },
+   "lat": 48.15235,
+   "lon": 11.58214,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 68,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.muenchen.de/sehenswuerdigkeiten/siegestor",
+   "wikidata": "Q254294",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Siegestor_bei_Nacht.JPG/960px-Siegestor_bei_Nacht.JPG",
+    "w": 800,
+    "h": 534,
+    "by": "Martin Falbisoner",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Siegestor_bei_Nacht.JPG"
+   }
+  },
+  {
+   "id": "n11829267544",
+   "name": {
+    "de": "Hofbräuhaus",
+    "tr": "Hofbräuhaus",
+    "en": "Hofbräuhaus am Platzl"
+   },
+   "lat": 48.13763,
+   "lon": 11.57998,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 73,
+   "visit": 75,
+   "hours": "Mo-Su 11:00-24:00",
+   "week": [
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      660,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.hofbraeuhaus.de/",
+   "wikidata": "Q152971",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/2023-02-03_Hofbr%C3%A4uhaus_am_Platzl_07.jpg/960px-2023-02-03_Hofbr%C3%A4uhaus_am_Platzl_07.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2023-02-03_Hofbr%C3%A4uhaus_am_Platzl_07.jpg"
+   }
+  },
+  {
+   "id": "w150797532",
+   "name": {
+    "de": "Hofgarten",
+    "tr": "Hofgarten",
+    "en": "Hofgarten (München)"
+   },
+   "lat": 48.14274,
+   "lon": 11.58046,
+   "cats": [
+    "history",
+    "park",
+    "nature"
+   ],
+   "pop": 65,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q707673",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Aerial_image_of_the_Hofgarten_M%C3%BCnchen_%28view_from_the_southeast%29.jpg/960px-Aerial_image_of_the_Hofgarten_M%C3%BCnchen_%28view_from_the_southeast%29.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Carsten Steger",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Hofgarten_M%C3%BCnchen_(view_from_the_southeast).jpg"
+   }
+  },
+  {
+   "id": "w156435529",
+   "name": {
+    "de": "Tierpark Hellabrunn",
+    "tr": "Münih Hayvanat Bahçesi",
+    "en": "Hellabrunn Zoo"
+   },
+   "lat": 48.09644,
+   "lon": 11.55519,
+   "cats": [
+    "park"
+   ],
+   "pop": 65,
+   "visit": 45,
+   "hours": "Apr-Oct: 09:00-18:00; Nov-Mar: 09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.hellabrunn.de/",
+   "wikidata": "Q264691",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Hellabrunn_elefantenhaus.jpg/960px-Hellabrunn_elefantenhaus.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "No machine-readable author provided. Maxl assumed (based on copyright claims).",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Hellabrunn_elefantenhaus.jpg"
+   }
+  },
+  {
+   "id": "w240014249",
+   "name": {
+    "de": "Viktualienmarkt",
+    "tr": "Viktualienmarkt",
+    "en": "Viktualienmarkt"
+   },
+   "lat": 48.1355,
+   "lon": 11.57618,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 66,
+   "visit": 45,
+   "hours": "Mo-Sa 08:00-18:00",
+   "week": [
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.viktualienmarkt-muenchen.de/",
+   "wikidata": "Q686629",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Viki-Markt.Maibaum.JPG/960px-Viki-Markt.Maibaum.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "User:Mattes",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Viki-Markt.Maibaum.JPG"
+   }
+  },
+  {
+   "id": "w1545700562",
+   "name": {
+    "de": "Kunstareal München",
+    "tr": "Kunstareal",
+    "en": "Kunstareal"
+   },
+   "lat": 48.14786,
+   "lon": 11.56802,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 64,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://kunstareal.de",
+   "wikidata": "Q259225",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/M%C3%BCnchen_-_Pinakotheken_%28Luftbild%29.jpg/960px-M%C3%BCnchen_-_Pinakotheken_%28Luftbild%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Maximilian Dörrbecker (Chumwa)",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_-_Pinakotheken_(Luftbild).jpg"
+   }
+  },
+  {
+   "id": "n11099726845",
+   "name": {
+    "de": "Museum Brandhorst",
+    "tr": "Müze Brandhorst",
+    "en": "Museum Brandhorst"
+   },
+   "lat": 48.14812,
+   "lon": 11.57409,
+   "cats": [
+    "art"
+   ],
+   "pop": 62,
+   "visit": 75,
+   "hours": "Tu,We,Fr-Su 10:00-18:00; Th 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museum-brandhorst.de/",
+   "wikidata": "Q258597",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Museum_Brandhorst_M%C3%BCnchen%2C_s%C3%BCdwestliche_Seite-7625.jpg/960px-Museum_Brandhorst_M%C3%BCnchen%2C_s%C3%BCdwestliche_Seite-7625.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_Brandhorst_M%C3%BCnchen,_s%C3%BCdwestliche_Seite-7625.jpg"
+   }
+  },
+  {
+   "id": "w4054817",
+   "name": {
+    "de": "Altes Rathaus",
+    "tr": "Altes Rathaus",
+    "en": "Old Town Hall"
+   },
+   "lat": 48.13682,
+   "lon": 11.57706,
+   "cats": [
+    "monument"
+   ],
+   "pop": 37,
+   "visit": 25,
+   "hours": "Su-Fr 09:00-21:30",
+   "week": [
+    [
+     [
+      540,
+      1290
+     ]
+    ],
+    [
+     [
+      540,
+      1290
+     ]
+    ],
+    [
+     [
+      540,
+      1290
+     ]
+    ],
+    [
+     [
+      540,
+      1290
+     ]
+    ],
+    [
+     [
+      540,
+      1290
+     ]
+    ],
+    [],
+    [
+     [
+      540,
+      1290
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q439458",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Altes_Rathaus_in_M%C3%BCnchen%2C_2023.jpg/960px-Altes_Rathaus_in_M%C3%BCnchen%2C_2023.jpg",
+    "w": 800,
+    "h": 1495,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Altes_Rathaus_in_M%C3%BCnchen,_2023.jpg"
+   }
+  },
+  {
+   "id": "w23458583",
+   "name": {
+    "de": "Nationaltheater München",
+    "tr": "Bayerisches Nationaltheater",
+    "en": "National Theatre Munich"
+   },
+   "lat": 48.13956,
+   "lon": 11.57951,
+   "cats": [
+    "monument"
+   ],
+   "pop": 63,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.staatsoper.de",
+   "wikidata": "Q707679",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Nationaltheater_Munich.jpg/960px-Nationaltheater_Munich.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "xiquinhosilva",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nationaltheater_Munich.jpg"
+   }
+  },
+  {
+   "id": "w164084344",
+   "name": {
+    "de": "Olympiaturm",
+    "tr": "Olympiaturm",
+    "en": "Olympic Tower"
+   },
+   "lat": 48.17441,
+   "lon": 11.55374,
+   "cats": [
+    "monument"
+   ],
+   "pop": 66,
+   "visit": 25,
+   "hours": "off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.olympiapark.de/en/the-olympic-park/park-overview/olympic-tower",
+   "wikidata": "Q599148",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/M%C3%BCnchen_-_Olympiaturm_3.JPG/960px-M%C3%BCnchen_-_Olympiaturm_3.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Maximilian Dörrbecker",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_-_Olympiaturm_3.JPG"
+   }
+  },
+  {
+   "id": "w237426208",
+   "name": {
+    "de": "Lenbachhaus",
+    "tr": "Lenbachhaus",
+    "en": "Lenbachhaus"
+   },
+   "lat": 48.14693,
+   "lon": 11.56376,
+   "cats": [
+    "art"
+   ],
+   "pop": 66,
+   "visit": 75,
+   "hours": "Mo off, Tu-Su,PH 10:00-18:00; Th 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.lenbachhaus.de/",
+   "wikidata": "Q262234",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Lenbachhaus%2C_2023.jpg/960px-Lenbachhaus%2C_2023.jpg",
+    "w": 800,
+    "h": 365,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lenbachhaus,_2023.jpg"
+   }
+  },
+  {
+   "id": "r6035286",
+   "name": {
+    "de": "Isartor",
+    "tr": "Isartor",
+    "en": "Isartor"
+   },
+   "lat": 48.13511,
+   "lon": 11.58183,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 64,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q260660",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Isartor_M%C3%BCnchen%2C_ohne_Autos.jpg/960px-Isartor_M%C3%BCnchen%2C_ohne_Autos.jpg",
+    "w": 800,
+    "h": 515,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Isartor_M%C3%BCnchen,_ohne_Autos.jpg"
+   }
+  },
+  {
+   "id": "w325929848",
+   "name": {
+    "de": "Maximilianeum",
+    "tr": "Maximilianeum",
+    "en": "Maximilianeum"
+   },
+   "lat": 48.13641,
+   "lon": 11.59453,
+   "cats": [
+    "monument"
+   ],
+   "pop": 67,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q266759",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Westseite_des_Maximilianeum%2C_2013.jpg/960px-Westseite_des_Maximilianeum%2C_2013.jpg",
+    "w": 800,
+    "h": 574,
+    "by": "High Contrast",
+    "lic": "CC BY 3.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Westseite_des_Maximilianeum,_2013.jpg"
+   }
+  },
+  {
+   "id": "w19330628",
+   "name": {
+    "de": "St. Lukas",
+    "tr": "St. Lukas",
+    "en": "St. Lukas"
+   },
+   "lat": 48.13519,
+   "lon": 11.58739,
+   "cats": [
+    "religion"
+   ],
+   "pop": 57,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://sanktlukas.de/",
+   "wikidata": "Q321485",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/2023-02-10_St._Lukaskirche_M%C3%BCnchen_01.jpg/960px-2023-02-10_St._Lukaskirche_M%C3%BCnchen_01.jpg",
+    "w": 800,
+    "h": 768,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2023-02-10_St._Lukaskirche_M%C3%BCnchen_01.jpg"
+   }
+  },
+  {
+   "id": "w85213217",
+   "name": {
+    "de": "Villa Stuck",
+    "tr": "Villa Stuck",
+    "en": "Villa Stuck"
+   },
+   "lat": 48.14048,
+   "lon": 11.59952,
+   "cats": [
+    "museum"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "Tu-Su 11:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.villastuck.de/",
+   "wikidata": "Q264573",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Villa_Stuck_%28Munich%29_Regi51.JPG/960px-Villa_Stuck_%28Munich%29_Regi51.JPG",
+    "w": 800,
+    "h": 422,
+    "by": "M(e)ister Eiskalt derivative work: User:Regi51",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Villa_Stuck_(Munich)_Regi51.JPG"
+   }
+  },
+  {
+   "id": "w337782843",
+   "name": {
+    "de": "Sendlinger Tor",
+    "tr": "Sendlinger Tor",
+    "en": "Sendlinger Tor"
+   },
+   "lat": 48.13405,
+   "lon": 11.56772,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 62,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q254394",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Sendlinger_Tor%2C_M%C3%BAnich%2C_Alemania12.JPG/960px-Sendlinger_Tor%2C_M%C3%BAnich%2C_Alemania12.JPG",
+    "w": 800,
+    "h": 532,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sendlinger_Tor,_M%C3%BAnich,_Alemania12.JPG"
+   }
+  },
+  {
+   "id": "n51555772",
+   "name": {
+    "de": "Untergiesing",
+    "tr": "Untergiesing",
+    "en": "Untergiesing-Harlaching"
+   },
+   "lat": 48.11191,
+   "lon": 11.56547,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 57,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q265068",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Auer_M%C3%BChlbach-bjs091104-01.jpg/960px-Auer_M%C3%BChlbach-bjs091104-01.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Bjs",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Auer_M%C3%BChlbach-bjs091104-01.jpg"
+   }
+  },
+  {
+   "id": "n2618685230",
+   "name": {
+    "de": "Friedensengel",
+    "tr": "Friedensengel",
+    "en": "Angel of Peace"
+   },
+   "lat": 48.14134,
+   "lon": 11.597,
+   "cats": [
+    "monument"
+   ],
+   "pop": 62,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q504642",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Muenchen-_Friedensenangel.JPG/960px-Muenchen-_Friedensenangel.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Sirabder87",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Muenchen-_Friedensenangel.JPG"
+   }
+  },
+  {
+   "id": "w16723611",
+   "name": {
+    "de": "Botanischer Garten München-Nymphenburg",
+    "tr": "Botanischer Garten München-Nymphenburg",
+    "en": "Botanical Garden München-Nymphenburg"
+   },
+   "lat": 48.16313,
+   "lon": 11.49951,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 56,
+   "visit": 60,
+   "hours": "Oct 29-Mar 30 09:00-16:30 \"letzter Einlass um 16 Uhr, Südeingang schließt um 16:15 Uhr\", Mar 31-Oct 28 09:00-17:30 \"letzter Einlass um 17:00 Uhr, Südeingang schließt um 17:45 Uhr\"; Dec 24, Dec 31: off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://botmuc.snsb.de/",
+   "wikidata": "Q707660",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Aerial_image_of_the_Botanical_Garden_Munich-Nymphenburg_%28view_from_the_west%29.jpg/960px-Aerial_image_of_the_Botanical_Garden_Munich-Nymphenburg_%28view_from_the_west%29.jpg",
+    "w": 800,
+    "h": 462,
+    "by": "Carsten Steger",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Botanical_Garden_Munich-Nymphenburg_(view_from_the_west).jpg"
+   }
+  },
+  {
+   "id": "w27959434",
+   "name": {
+    "de": "Sammlung Schack",
+    "tr": "Sammlung Schack",
+    "en": "Schack Collection"
+   },
+   "lat": 48.14247,
+   "lon": 11.5934,
+   "cats": [
+    "museum"
+   ],
+   "pop": 56,
+   "visit": 90,
+   "hours": "We-Su 10:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.pinakothek.de/de/sammlung-schack",
+   "wikidata": "Q523652",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/M%C3%BCnchen_Schack-Galerie.JPG/960px-M%C3%BCnchen_Schack-Galerie.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Maximilian Dörrbecker (Chumwa)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_Schack-Galerie.JPG"
+   }
+  },
+  {
+   "id": "w280336045",
+   "name": {
+    "de": "NS-Dokumentationszentrum",
+    "tr": "Ulusal Sosyalizm Tarihi Münih Dokümantasyon Merkezi",
+    "en": "NS-Dokumentationszentrum"
+   },
+   "lat": 48.14535,
+   "lon": 11.5677,
+   "cats": [
+    "museum"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-19:00; PH 10:00-19:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.nsdoku.de/",
+   "wikidata": "Q1961427",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/NS-Dokumentationszentrum_M%C3%BCnchen-7619.jpg/960px-NS-Dokumentationszentrum_M%C3%BCnchen-7619.jpg",
+    "w": 800,
+    "h": 800,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:NS-Dokumentationszentrum_M%C3%BCnchen-7619.jpg"
+   }
+  },
+  {
+   "id": "n5223300524",
+   "name": {
+    "de": "Staatliches Museum Ägyptischer Kunst",
+    "tr": "Staatliches Museum Ägyptischer Kunst",
+    "en": "State Museum of Egyptian Art"
+   },
+   "lat": 48.14699,
+   "lon": 11.56828,
+   "cats": [
+    "museum"
+   ],
+   "pop": 58,
+   "visit": 90,
+   "hours": "Tu 10:00-20:00; We-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://smaek.de/",
+   "wikidata": "Q464872",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/MUC_SM%C3%84K_2013-06.jpg/960px-MUC_SM%C3%84K_2013-06.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Bbb-Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:MUC_SM%C3%84K_2013-06.jpg"
+   }
+  },
+  {
+   "id": "w52103816",
+   "name": {
+    "de": "Karlstor (München)",
+    "tr": "Karlstor",
+    "en": "Karlstor (München)"
+   },
+   "lat": 48.13901,
+   "lon": 11.56676,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 58,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q567400",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Munich_-_Stachus_01_-_Karls_Tor.jpg/960px-Munich_-_Stachus_01_-_Karls_Tor.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "User:Nino Barbieri",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Munich_-_Stachus_01_-_Karls_Tor.jpg"
+   }
+  },
+  {
+   "id": "w24164434",
+   "name": {
+    "de": "Jüdisches Museum",
+    "tr": "Jüdisches Museum",
+    "en": "Jewish Museum Munich"
+   },
+   "lat": 48.13433,
+   "lon": 11.5723,
+   "cats": [
+    "museum"
+   ],
+   "pop": 55,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.juedisches-museum-muenchen.de/",
+   "wikidata": "Q320903",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/M%C3%BCnchen_J%C3%BCdisches_Zentrum_und_J%C3%BCdisches_Museum.jpg/960px-M%C3%BCnchen_J%C3%BCdisches_Zentrum_und_J%C3%BCdisches_Museum.jpg",
+    "w": 800,
+    "h": 391,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_J%C3%BCdisches_Zentrum_und_J%C3%BCdisches_Museum.jpg"
+   }
+  },
+  {
+   "id": "w24513641",
+   "name": {
+    "de": "St. Paul",
+    "tr": "St. Paul",
+    "en": "Saint Paul's Church"
+   },
+   "lat": 48.13642,
+   "lon": 11.55224,
+   "cats": [
+    "religion"
+   ],
+   "pop": 60,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q247638",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Aerial_image_of_St._Paul%27s_Church_in_Munich_%28view_from_the_southeast%29.jpg/960px-Aerial_image_of_St._Paul%27s_Church_in_Munich_%28view_from_the_southeast%29.jpg",
+    "w": 800,
+    "h": 571,
+    "by": "Carsten Steger",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_St._Paul%27s_Church_in_Munich_(view_from_the_southeast).jpg"
+   }
+  },
+  {
+   "id": "w25440202",
+   "name": {
+    "de": "St. Ludwig",
+    "tr": "Ludwigskirche",
+    "en": "Ludwigskirche"
+   },
+   "lat": 48.14884,
+   "lon": 11.58122,
+   "cats": [
+    "religion"
+   ],
+   "pop": 57,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q250951",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Mueludwigk032025zob.jpg/960px-Mueludwigk032025zob.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Fentriss",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mueludwigk032025zob.jpg"
+   }
+  },
+  {
+   "id": "w125213617",
+   "name": {
+    "de": "Bürgersaal",
+    "tr": "Bürgersaalkirche",
+    "en": "Bürgersaalkirche"
+   },
+   "lat": 48.13903,
+   "lon": 11.56826,
+   "cats": [
+    "religion"
+   ],
+   "pop": 55,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q251948",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/B%C3%BCrgersaalkirche_M%C3%BCnchen%2C_Au%C3%9Fenansicht.jpg/960px-B%C3%BCrgersaalkirche_M%C3%BCnchen%2C_Au%C3%9Fenansicht.jpg",
+    "w": 800,
+    "h": 888,
+    "by": "Thomas Ledl",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:B%C3%BCrgersaalkirche_M%C3%BCnchen,_Au%C3%9Fenansicht.jpg"
+   }
+  },
+  {
+   "id": "w244969498",
+   "name": {
+    "de": "Propyläen",
+    "tr": "Propyläen",
+    "en": "Propylaea"
+   },
+   "lat": 48.14607,
+   "lon": 11.56426,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 60,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q822301",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Propyl%C3%A4en_M%C3%BCnchen.jpg/960px-Propyl%C3%A4en_M%C3%BCnchen.jpg",
+    "w": 800,
+    "h": 381,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Propyl%C3%A4en_M%C3%BCnchen.jpg"
+   }
+  },
+  {
+   "id": "n11933309402",
+   "name": {
+    "de": "Münchner Stadtmuseum",
+    "tr": "Münchner Stadtmuseum",
+    "en": "Munich City Museum"
+   },
+   "lat": 48.13511,
+   "lon": 11.57303,
+   "cats": [
+    "museum"
+   ],
+   "pop": 54,
+   "visit": 90,
+   "hours": "\"closed: see description\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.muenchner-stadtmuseum.de",
+   "wikidata": "Q452685",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/M%C3%BCnchner_Stadtmuseum_2022.jpg/960px-M%C3%BCnchner_Stadtmuseum_2022.jpg",
+    "w": 800,
+    "h": 405,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchner_Stadtmuseum_2022.jpg"
+   }
+  },
+  {
+   "id": "n12595800910",
+   "name": {
+    "de": "Katakombenheiliger",
+    "tr": "Katakombenheiliger",
+    "en": "Catacomb saints"
+   },
+   "lat": 48.11431,
+   "lon": 11.51833,
+   "cats": [
+    "religion"
+   ],
+   "pop": 66,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1735547",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Mari%C3%A4_Himmelfahrt_-_Hirschau_-017.JPG/960px-Mari%C3%A4_Himmelfahrt_-_Hirschau_-017.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "DALIBRI",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mari%C3%A4_Himmelfahrt_-_Hirschau_-017.JPG"
+   }
+  },
+  {
+   "id": "w106463846",
+   "name": {
+    "de": "Abtei St. Bonifaz",
+    "tr": "Basilika St. Bonifaz",
+    "en": "St. Boniface’s Abbey"
+   },
+   "lat": 48.14406,
+   "lon": 11.56422,
+   "cats": [
+    "religion"
+   ],
+   "pop": 53,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q279303",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/2022-08-30_Abtei_St._Bonifaz.jpg/960px-2022-08-30_Abtei_St._Bonifaz.jpg",
+    "w": 800,
+    "h": 513,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2022-08-30_Abtei_St._Bonifaz.jpg"
+   }
+  },
+  {
+   "id": "n1700472228",
+   "name": {
+    "de": "Schwabing-West",
+    "tr": "Schwabing-West",
+    "en": "Schwabing-West"
+   },
+   "lat": 48.16827,
+   "lon": 11.56987,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 31,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q252910",
+   "img": null
+  },
+  {
+   "id": "n5418220511",
+   "name": {
+    "de": "Alter Hof",
+    "tr": "Alter Hof",
+    "en": "Alter Hof"
+   },
+   "lat": 48.1382,
+   "lon": 11.57801,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 58,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q315084",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/60/Alterhof.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Robert Theml",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alterhof.jpg"
+   }
+  },
+  {
+   "id": "w88438056",
+   "name": {
+    "de": "St. Salvator",
+    "tr": "Salvatorkirche",
+    "en": "Church of Saint Salvator"
+   },
+   "lat": 48.14164,
+   "lon": 11.57485,
+   "cats": [
+    "religion"
+   ],
+   "pop": 52,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q328188",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/19/Salvatorkirche_Munich_I.jpg",
+    "w": 800,
+    "h": 1201,
+    "by": "Dusselmann",
+    "lic": "CC BY 3.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Salvatorkirche_Munich_I.jpg"
+   }
+  },
+  {
+   "id": "w91268639",
+   "name": {
+    "de": "Dreifaltigkeitskirche",
+    "tr": "Dreifaltigkeitskirche",
+    "en": "Trinity Church"
+   },
+   "lat": 48.14082,
+   "lon": 11.57078,
+   "cats": [
+    "religion"
+   ],
+   "pop": 50,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q524044",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Muepacellistr04032017c90.jpg/960px-Muepacellistr04032017c90.jpg",
+    "w": 800,
+    "h": 906,
+    "by": "Fentriss",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Muepacellistr04032017c90.jpg"
+   }
+  },
+  {
+   "id": "w144135867",
+   "name": {
+    "de": "Alter Botanischer Garten",
+    "tr": "Alter Botanischer Garten",
+    "en": "Alter Botanischer Garten"
+   },
+   "lat": 48.14173,
+   "lon": 11.56411,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 48,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q153829",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Alter_Botanischer_Garten_Muenchen_Kunstpavillon-1.jpg/960px-Alter_Botanischer_Garten_Muenchen_Kunstpavillon-1.jpg",
+    "w": 800,
+    "h": 625,
+    "by": "Rufus46",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alter_Botanischer_Garten_Muenchen_Kunstpavillon-1.jpg"
+   }
+  },
+  {
+   "id": "n656253064",
+   "name": {
+    "de": "Bier- und Oktoberfestmuseum",
+    "tr": "Bier- und Oktoberfestmuseum",
+    "en": "Beer and Oktoberfest Museum"
+   },
+   "lat": 48.13525,
+   "lon": 11.58025,
+   "cats": [
+    "museum"
+   ],
+   "pop": 51,
+   "visit": 90,
+   "hours": "Mo-Sa 11:00-19:00",
+   "week": [
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.bier-und-oktoberfestmuseum.de",
+   "wikidata": "Q857725",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Muesterneckerstr215042017c90b.jpg/960px-Muesterneckerstr215042017c90b.jpg",
+    "w": 800,
+    "h": 1199,
+    "by": "Fentriss",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Muesterneckerstr215042017c90b.jpg"
+   }
+  },
+  {
+   "id": "n2866790927",
+   "name": {
+    "de": "Staatliche Graphische Sammlung München",
+    "tr": "Staatliche Graphische Sammlung",
+    "en": "Staatliche Graphische Sammlung München"
+   },
+   "lat": 48.14454,
+   "lon": 11.56638,
+   "cats": [
+    "museum"
+   ],
+   "pop": 49,
+   "visit": 90,
+   "hours": "Mo 14:00-17:00; Tu-Th 10:00-13:00, 14:00-17:00; Fr 10:00-13:00",
+   "week": [
+    [
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.sgsm.eu/",
+   "wikidata": "Q464404",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/M%C3%BCnchen_Museum_f%C3%BCr_Abg%C3%BCsse_klassischer_Bildwerke_%28Geb%C3%A4uder%C3%BCckseite%29.JPG/960px-M%C3%BCnchen_Museum_f%C3%BCr_Abg%C3%BCsse_klassischer_Bildwerke_%28Geb%C3%A4uder%C3%BCckseite%29.JPG",
+    "w": 800,
+    "h": 419,
+    "by": "Maximilian Dörrbecker (Chumwa)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_Museum_f%C3%BCr_Abg%C3%BCsse_klassischer_Bildwerke_(Geb%C3%A4uder%C3%BCckseite).JPG"
+   }
+  },
+  {
+   "id": "w25430646",
+   "name": {
+    "de": "Maria Schutz und St. Andreas",
+    "tr": "Kathedrale Maria Schutz und St. Andreas",
+    "en": "Kathedrale Maria Schutz und St. Andreas"
+   },
+   "lat": 48.10637,
+   "lon": 11.56458,
+   "cats": [
+    "religion"
+   ],
+   "pop": 47,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.ukr-kirche.de/",
+   "wikidata": "Q835542",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Muenchen-Maria-Schutz-bjs2007-01.jpg/960px-Muenchen-Maria-Schutz-bjs2007-01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Bjs",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Muenchen-Maria-Schutz-bjs2007-01.jpg"
+   }
+  },
+  {
+   "id": "w25695553",
+   "name": {
+    "de": "Museum Fünf Kontinente",
+    "tr": "Münih Ulusal Etnoloji Müzesi",
+    "en": "Five Continents Museum"
+   },
+   "lat": 48.13752,
+   "lon": 11.58556,
+   "cats": [
+    "museum"
+   ],
+   "pop": 53,
+   "visit": 90,
+   "hours": "Tu-Su 09:30-17:30",
+   "week": [
+    [],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museum-fuenf-kontinente.de/",
+   "wikidata": "Q454217",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/10-04-2023_Museum_f%C3%BCnf_Kontinente_08.jpg/960px-10-04-2023_Museum_f%C3%BCnf_Kontinente_08.jpg",
+    "w": 800,
+    "h": 376,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:10-04-2023_Museum_f%C3%BCnf_Kontinente_08.jpg"
+   }
+  },
+  {
+   "id": "w48605346",
+   "name": {
+    "de": "Allerheiligenkirche am Kreuz",
+    "tr": "Allerheiligenkirche am Kreuz",
+    "en": "Kreuzkirche"
+   },
+   "lat": 48.13568,
+   "lon": 11.56784,
+   "cats": [
+    "religion"
+   ],
+   "pop": 48,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q875754",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/KreuzkircheM%C3%BCnchen.JPG/960px-KreuzkircheM%C3%BCnchen.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "tk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:KreuzkircheM%C3%BCnchen.JPG"
+   }
+  },
+  {
+   "id": "w124911353",
+   "name": {
+    "de": "Bayerische Staatskanzlei",
+    "tr": "Bavyera Eyalet Şansölyeliği",
+    "en": "Bavarian State Chancellery"
+   },
+   "lat": 48.14235,
+   "lon": 11.58275,
+   "cats": [
+    "monument"
+   ],
+   "pop": 56,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.bayern.de/staatskanzlei/staatskanzlei/",
+   "wikidata": "Q812286",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Bayerische_Staatskanzlei_pano.jpg/960px-Bayerische_Staatskanzlei_pano.jpg",
+    "w": 800,
+    "h": 391,
+    "by": "Richard Bartz",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Bayerische_Staatskanzlei_pano.jpg"
+   }
+  },
+  {
+   "id": "w288804074",
+   "name": {
+    "de": "St. Michael",
+    "tr": "St. Michael",
+    "en": "St Michael in Berg am Laim"
+   },
+   "lat": 48.1251,
+   "lon": 11.63042,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 47,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q462460",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0d/St._Michael_Berg_am_Laim-7.jpg",
+    "w": 800,
+    "h": 1085,
+    "by": "Rufus46",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Michael_Berg_am_Laim-7.jpg"
+   }
+  },
+  {
+   "id": "w388187792",
+   "name": {
+    "de": "Allerheiligen Hofkirche",
+    "tr": "Allerheiligen Hofkirche",
+    "en": "Allerheiligen-Hofkirche"
+   },
+   "lat": 48.1405,
+   "lon": 11.5799,
+   "cats": [
+    "religion"
+   ],
+   "pop": 51,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.residenz-muenchen.de/deutsch/ahkirche/",
+   "wikidata": "Q2648512",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Allerheiligen-Hofkirche_von_vorne.jpg/960px-Allerheiligen-Hofkirche_von_vorne.jpg",
+    "w": 800,
+    "h": 938,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Allerheiligen-Hofkirche_von_vorne.jpg"
+   }
+  },
+  {
+   "id": "n307738674",
+   "name": {
+    "de": "Deutsches Jagd- und Fischereimuseum",
+    "tr": "Deutsches Jagd- und Fischereimuseum",
+    "en": "Deutsches Jagd- und Fischereimuseum"
+   },
+   "lat": 48.13834,
+   "lon": 11.57159,
+   "cats": [
+    "museum"
+   ],
+   "pop": 48,
+   "visit": 90,
+   "hours": "Mo-Su 09:30-17:00; Th 09:30-21:00",
+   "week": [
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1260
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.jagd-fischerei-museum.de/",
+   "wikidata": "Q152966",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Jagd-_und_Fischereimuseum_in_M%C3%BCnchen%2C_Jagdwaffen.JPG/960px-Jagd-_und_Fischereimuseum_in_M%C3%BCnchen%2C_Jagdwaffen.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "High Contrast",
+    "lic": "CC BY 3.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Jagd-_und_Fischereimuseum_in_M%C3%BCnchen,_Jagdwaffen.JPG"
+   }
+  },
+  {
+   "id": "n3740121490",
+   "name": {
+    "de": "Sammlung Goetz",
+    "tr": "Sammlung Goetz",
+    "en": "Sammlung Goetz"
+   },
+   "lat": 48.16613,
+   "lon": 11.62304,
+   "cats": [
+    "art"
+   ],
+   "pop": 48,
+   "visit": 75,
+   "hours": "\"Bis auf weiteres geschlossen.\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.sammlung-goetz.de/museum/ausstellungsgebaeude/",
+   "wikidata": "Q319071",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Goetz_Collection_Munich_3.jpg/960px-Goetz_Collection_Munich_3.jpg",
+    "w": 800,
+    "h": 569,
+    "by": "Till Niermann",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Goetz_Collection_Munich_3.jpg"
+   }
+  },
+  {
+   "id": "n5418190337",
+   "name": {
+    "de": "Palais Leuchtenberg",
+    "tr": "Palais Leuchtenberg",
+    "en": "Palais Leuchtenberg"
+   },
+   "lat": 48.1441,
+   "lon": 11.57722,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 51,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q201939",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Palais_Leuchtenberg.jpg/960px-Palais_Leuchtenberg.jpg",
+    "w": 800,
+    "h": 468,
+    "by": "ich",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Leuchtenberg.jpg"
+   }
+  },
+  {
+   "id": "w27910913",
+   "name": {
+    "de": "Klosterkirche St. Anna im Lehel",
+    "tr": "Sankt-Anna-Klosterkirche",
+    "en": "Abbey Church of St. Anna"
+   },
+   "lat": 48.14023,
+   "lon": 11.58587,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 47,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q875536",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/StAnna_Klosterkirche_Muenchen.jpg/960px-StAnna_Klosterkirche_Muenchen.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Oliver Raupach",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:StAnna_Klosterkirche_Muenchen.jpg"
+   }
+  },
+  {
+   "id": "r1395282",
+   "name": {
+    "de": "Westpark",
+    "tr": "Westpark",
+    "en": "Westpark"
+   },
+   "lat": 48.12439,
+   "lon": 11.52229,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 49,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q994667",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Aerial_image_of_Westpark_in_Munich_%28view_from_the_west%29.jpg/960px-Aerial_image_of_Westpark_in_Munich_%28view_from_the_west%29.jpg",
+    "w": 800,
+    "h": 688,
+    "by": "Carsten Steger",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Westpark_in_Munich_(view_from_the_west).jpg"
+   }
+  },
+  {
+   "id": "r4192267",
+   "name": {
+    "de": "Archäologische Staatssammlung",
+    "tr": "Archäologische Staatssammlung",
+    "en": "Bavarian State Archaeological Collection"
+   },
+   "lat": 48.14412,
+   "lon": 11.59127,
+   "cats": [
+    "museum"
+   ],
+   "pop": 49,
+   "visit": 90,
+   "hours": "Tu,We,Fr,Sa 10:00-17:00; Th,Su 10:00-19:00; Mo off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.archaeologie.bayern/",
+   "wikidata": "Q636743",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/2024-04-15_Arch%C3%A4ologische_Staatssammlung_nach_Wiederer%C3%B6ffnung_06.jpg/960px-2024-04-15_Arch%C3%A4ologische_Staatssammlung_nach_Wiederer%C3%B6ffnung_06.jpg",
+    "w": 800,
+    "h": 457,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2024-04-15_Arch%C3%A4ologische_Staatssammlung_nach_Wiederer%C3%B6ffnung_06.jpg"
+   }
+  },
+  {
+   "id": "r5412847",
+   "name": {
+    "de": "Müllersches Volksbad",
+    "tr": "Müllersches Volksbad",
+    "en": "Müllersches Volksbad"
+   },
+   "lat": 48.13223,
+   "lon": 11.58832,
+   "cats": [
+    "monument"
+   ],
+   "pop": 27,
+   "visit": 25,
+   "hours": "We-Su,PH 07:30-23:00; Mo 07:30-23:00 open \"Große Halle Montags nur bis 17 Uhr geöffnet\"; Tu 07:30-23:00 open \"15:00-20Uhr Frauenbadetag in der kleinen Halle\"",
+   "week": [
+    [
+     [
+      450,
+      1380
+     ]
+    ],
+    [
+     [
+      450,
+      1380
+     ]
+    ],
+    [
+     [
+      450,
+      1380
+     ]
+    ],
+    [
+     [
+      450,
+      1380
+     ]
+    ],
+    [
+     [
+      450,
+      1380
+     ]
+    ],
+    [
+     [
+      450,
+      1380
+     ]
+    ],
+    [
+     [
+      450,
+      1380
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.swm.de/baeder/muellersches-volksbad",
+   "wikidata": "Q1958790",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/M%C3%BCllersches_Volksbad_in_M%C3%BCnchen%2C_2021.jpg/960px-M%C3%BCllersches_Volksbad_in_M%C3%BCnchen%2C_2021.jpg",
+    "w": 800,
+    "h": 493,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCllersches_Volksbad_in_M%C3%BCnchen,_2021.jpg"
+   }
+  },
+  {
+   "id": "n260432742",
+   "name": {
+    "de": "MVG Museum",
+    "tr": "MVG Müzesi",
+    "en": "MVG Museum"
+   },
+   "lat": 48.10301,
+   "lon": 11.60223,
+   "cats": [
+    "museum"
+   ],
+   "pop": 47,
+   "visit": 90,
+   "hours": "2026 Mar 14, Mar 15, Mar 29, Apr 12, Apr 26, May 10, May 24, Jun 13, Jun 14, Jun 28, Jul 12, Jul 26 11:00-17:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.mvg.de/ueber-die-mvg/mvg-museum.html",
+   "wikidata": "Q280024",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/MVG_Museum_M%C3%BCnchen.JPG/960px-MVG_Museum_M%C3%BCnchen.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Jcornelius",
+    "lic": "CC BY-SA 2.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:MVG_Museum_M%C3%BCnchen.JPG"
+   }
+  },
+  {
+   "id": "n11148135506",
+   "name": {
+    "de": "Olympisches Dorf in München",
+    "tr": "Olympisches Dorf",
+    "en": "Olympic Village"
+   },
+   "lat": 48.18175,
+   "lon": 11.55193,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 56,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4012854",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/2012-07-18_-_Landtagsprojekt_M%C3%BCnchen_-_7928.JPG/960px-2012-07-18_-_Landtagsprojekt_M%C3%BCnchen_-_7928.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Sven Teschke, Büdingen",
+    "lic": "CC BY-SA 3.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:2012-07-18_-_Landtagsprojekt_M%C3%BCnchen_-_7928.JPG"
+   }
+  },
+  {
+   "id": "w16129581",
+   "name": {
+    "de": "Staatstheater am Gärtnerplatz",
+    "tr": "Staatstheater am Gärtnerplatz",
+    "en": "Staatstheater am Gärtnerplatz"
+   },
+   "lat": 48.13097,
+   "lon": 11.57535,
+   "cats": [
+    "monument"
+   ],
+   "pop": 51,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q318058",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Das_Staatstheater_am_G%C3%A4rtnerplatz_04.jpg/960px-Das_Staatstheater_am_G%C3%A4rtnerplatz_04.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Das_Staatstheater_am_G%C3%A4rtnerplatz_04.jpg"
+   }
+  },
+  {
+   "id": "w18956760",
+   "name": {
+    "de": "Alpines Museum",
+    "tr": "Alpines Museum",
+    "en": "Alpine Museum"
+   },
+   "lat": 48.13526,
+   "lon": 11.58906,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.alpenverein.de/museum",
+   "wikidata": "Q520455",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Alpines_Museum_M%C3%BCnchen_neu_04.jpg/960px-Alpines_Museum_M%C3%BCnchen_neu_04.jpg",
+    "w": 800,
+    "h": 597,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alpines_Museum_M%C3%BCnchen_neu_04.jpg"
+   }
+  },
+  {
+   "id": "w19679713",
+   "name": {
+    "de": "Luitpoldpark",
+    "tr": "Luitpoldpark",
+    "en": "Luitpoldpark"
+   },
+   "lat": 48.17262,
+   "lon": 11.56985,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 44,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.muenchen.de/sehenswuerdigkeiten/luitpoldpark",
+   "wikidata": "Q1677091",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Aerial_image_of_Luitpoldpark_in_Munich_%28view_from_the_southwest%29.jpg/960px-Aerial_image_of_Luitpoldpark_in_Munich_%28view_from_the_southwest%29.jpg",
+    "w": 800,
+    "h": 480,
+    "by": "Carsten Steger",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Luitpoldpark_in_Munich_(view_from_the_southwest).jpg"
+   }
+  },
+  {
+   "id": "w33418524",
+   "name": {
+    "de": "St. Johann Baptist",
+    "tr": "St. Johann Baptist",
+    "en": "New St. John's Church"
+   },
+   "lat": 48.13379,
+   "lon": 11.59831,
+   "cats": [
+    "religion"
+   ],
+   "pop": 44,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q176018",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Pfarrkirche_St._Johann_Baptist_%28Haidhausen%29.jpg/960px-Pfarrkirche_St._Johann_Baptist_%28Haidhausen%29.jpg",
+    "w": 800,
+    "h": 1722,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pfarrkirche_St._Johann_Baptist_(Haidhausen).jpg"
+   }
+  },
+  {
+   "id": "w83892492",
+   "name": {
+    "de": "Damenstiftskirche",
+    "tr": "Damenstiftskirche St. Anna",
+    "en": "St. Anna Damenstiftskirche"
+   },
+   "lat": 48.13735,
+   "lon": 11.56927,
+   "cats": [
+    "religion"
+   ],
+   "pop": 45,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q318800",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Damenstiftkirche.JPG/960px-Damenstiftkirche.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "tk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Damenstiftkirche.JPG"
+   }
+  },
+  {
+   "id": "w98064749",
+   "name": {
+    "de": "Löwenbräukeller",
+    "tr": "Löwenbräukeller",
+    "en": "Löwenbräukeller"
+   },
+   "lat": 48.14813,
+   "lon": 11.55821,
+   "cats": [
+    "history",
+    "restaurant",
+    "food"
+   ],
+   "pop": 53,
+   "visit": 75,
+   "hours": "Mo-Su 10:00-00:00",
+   "week": [
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://loewenbraeukeller.com/de/",
+   "wikidata": "Q874045",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Loewenbraeukeller_Muenchen-1.jpg/960px-Loewenbraeukeller_Muenchen-1.jpg",
+    "w": 800,
+    "h": 1066,
+    "by": "Rufus46",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Loewenbraeukeller_Muenchen-1.jpg"
+   }
+  },
+  {
+   "id": "r1394363",
+   "name": {
+    "de": "Schlosspark Nymphenburg",
+    "tr": "Schlosspark Nymphenburg",
+    "en": "Schlosspark Nymphenburg"
+   },
+   "lat": 48.15633,
+   "lon": 11.49377,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 26,
+   "visit": 60,
+   "hours": "Nov-Dec,Jan-Mar 06:00-18:00 \"Haupttor\"; Apr,Oct 06:00-20:00 \"Haupttor\"; May-Sep 06:00-21:30 \"Haupttor\"; Nov-Dec,Jan-Mar 06:00-17:30 \"Übrige Parktore\"; Apr,Oct 06:00-19:30 \"Übrige Parktore\"; May-Sep 06:00-21:00 \"Übrige Parktore\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.schloesser.bayern.de/deutsch/garten/objekte/ny_park.htm",
+   "wikidata": "Q268492",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Park_Nymphenburg.JPG/960px-Park_Nymphenburg.JPG",
+    "w": 800,
+    "h": 526,
+    "by": "Florian Adler",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Park_Nymphenburg.JPG"
+   }
+  },
+  {
+   "id": "r1396807",
+   "name": {
+    "de": "Hirschgarten",
+    "tr": "Hirschgarten",
+    "en": "Hirschgarten"
+   },
+   "lat": 48.14833,
+   "lon": 11.51396,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 26,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q261850",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Aerial_image_of_Hirschgarten_in_Munich_%28view_from_the_southwest%29.jpg/960px-Aerial_image_of_Hirschgarten_in_Munich_%28view_from_the_southwest%29.jpg",
+    "w": 800,
+    "h": 549,
+    "by": "Carsten Steger",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Hirschgarten_in_Munich_(view_from_the_southwest).jpg"
+   }
+  },
+  {
+   "id": "n249814994",
+   "name": {
+    "de": "Museum Mineralogia München",
+    "tr": "Museum Mineralogia München",
+    "en": "Museum Mineralogia Munich"
+   },
+   "lat": 48.14811,
+   "lon": 11.57236,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Tu-Su,PH 13:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://msm.snsb.de/",
+   "wikidata": "Q1792764",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/2023-02-12_Museum_Mineralogia_M%C3%BCnchen_01.jpg/960px-2023-02-12_Museum_Mineralogia_M%C3%BCnchen_01.jpg",
+    "w": 800,
+    "h": 452,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2023-02-12_Museum_Mineralogia_M%C3%BCnchen_01.jpg"
+   }
+  },
+  {
+   "id": "n296313563",
+   "name": {
+    "de": "Museum Mensch und Natur",
+    "tr": "Museum Mensch und Natur",
+    "en": "Museum of Man and Nature"
+   },
+   "lat": 48.16028,
+   "lon": 11.50384,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Mo off; Tu-Fr 09:00-17:00; Sa,Su,PH 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://mmn-muenchen.snsb.de",
+   "wikidata": "Q1954475",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/M%C3%BCnchen_-_Museum_Mensch_und_Natur_%28Zugang_aus_dem_Schlossrondell%29.JPG/960px-M%C3%BCnchen_-_Museum_Mensch_und_Natur_%28Zugang_aus_dem_Schlossrondell%29.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Maximilian Dörrbecker",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_-_Museum_Mensch_und_Natur_(Zugang_aus_dem_Schlossrondell).JPG"
+   }
+  },
+  {
+   "id": "n296314458",
+   "name": {
+    "de": "Marstallmuseum",
+    "tr": "Marstallmuseum Nymphenburg",
+    "en": "Marstallmuseum"
+   },
+   "lat": 48.15659,
+   "lon": 11.50447,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.schloss-nymphenburg.de/deutsch/marstall/index.htm",
+   "wikidata": "Q1902850",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Marstallmuseum_Nymphenburg-1.jpg/960px-Marstallmuseum_Nymphenburg-1.jpg",
+    "w": 800,
+    "h": 449,
+    "by": "Rufus46",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marstallmuseum_Nymphenburg-1.jpg"
+   }
+  },
+  {
+   "id": "n569013243",
+   "name": {
+    "de": "Der Schmied von Kochel",
+    "tr": "Schmied-von-Kochel-Denkmal",
+    "en": "The Smith of Kochel"
+   },
+   "lat": 48.12187,
+   "lon": 11.54152,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 24,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q256342",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/M%C3%BCnchen_Schmied_von_Kochel_Denkmal1.JPG/960px-M%C3%BCnchen_Schmied_von_Kochel_Denkmal1.JPG",
+    "w": 800,
+    "h": 1056,
+    "by": "Jonny8",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_Schmied_von_Kochel_Denkmal1.JPG"
+   }
+  },
+  {
+   "id": "n656295784",
+   "name": {
+    "de": "Gedenkstein Alte Hauptsynagoge",
+    "tr": "Gedenkstein Alte Hauptsynagoge",
+    "en": "memorial stone old central synagogue"
+   },
+   "lat": 48.14008,
+   "lon": 11.56837,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 24,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q435610",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/Synagoge_Herzog-Max-Strasse_Lenbachplatz_1889.jpg",
+    "w": 800,
+    "h": 538,
+    "by": "Wikimedia Commons",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Synagoge_Herzog-Max-Strasse_Lenbachplatz_1889.jpg"
+   }
+  },
+  {
+   "id": "n5418179579",
+   "name": {
+    "de": "Leopoldstraße",
+    "tr": "Leopoldstraße",
+    "en": "Leopoldstraße"
+   },
+   "lat": 48.15523,
+   "lon": 11.58371,
+   "cats": [
+    "monument"
+   ],
+   "pop": 24,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q877933",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Walking_Man.JPG",
+    "w": 800,
+    "h": 1066,
+    "by": "Jonathan Borofsky",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Walking_Man.JPG"
+   }
+  },
+  {
+   "id": "n5951675866",
+   "name": {
+    "de": "Museum of Urban and Contemporary Art (MUCA)",
+    "tr": "MUCA",
+    "en": "Museum of Urban and Contemporary Art (MUCA)"
+   },
+   "lat": 48.1367,
+   "lon": 11.57005,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "We, Fr-Su 10:00-18:00; Th 10:00-20:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.muca.eu/",
+   "wikidata": "Q29464448",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Museum_of_Urban_and_Contemporary_Art_Muenchen-1.jpg/960px-Museum_of_Urban_and_Contemporary_Art_Muenchen-1.jpg",
+    "w": 800,
+    "h": 555,
+    "by": "Rufus46",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_of_Urban_and_Contemporary_Art_Muenchen-1.jpg"
+   }
+  },
+  {
+   "id": "w18961351",
+   "name": {
+    "de": "Chinesischer Turm",
+    "tr": "Chinesischer Turm",
+    "en": "Chinese Tower"
+   },
+   "lat": 48.15256,
+   "lon": 11.5921,
+   "cats": [
+    "monument"
+   ],
+   "pop": 24,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3995164",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Chinesischer_Turm%2C_M%C3%BCnchen.jpg/960px-Chinesischer_Turm%2C_M%C3%BCnchen.jpg",
+    "w": 800,
+    "h": 1113,
+    "by": "Thomas Ledl",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chinesischer_Turm,_M%C3%BCnchen.jpg"
+   }
+  },
+  {
+   "id": "w30419789",
+   "name": {
+    "de": "St. Rupert",
+    "tr": "St. Rupert",
+    "en": "St. Rupert"
+   },
+   "lat": 48.13565,
+   "lon": 11.53589,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.erzbistum-muenchen.de/pfarrei/heiligeedithstein-muenchen/Pfarrei/st-rupert/104577#Kita",
+   "wikidata": "Q2323050",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Iglesia_de_San_Ruperto%2C_M%C3%BAnich%2C_Alemania%2C_2013-03-30%2C_DD_02.JPG/960px-Iglesia_de_San_Ruperto%2C_M%C3%BAnich%2C_Alemania%2C_2013-03-30%2C_DD_02.JPG",
+    "w": 800,
+    "h": 506,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Ruperto,_M%C3%BAnich,_Alemania,_2013-03-30,_DD_02.JPG"
+   }
+  },
+  {
+   "id": "w31358710",
+   "name": {
+    "de": "Erlöserkirche",
+    "tr": "Erlöserkirche",
+    "en": "Erlöserkirche"
+   },
+   "lat": 48.16474,
+   "lon": 11.58783,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.erloeserkirche.de/",
+   "wikidata": "Q1355772",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Erl%C3%B6serkirche%2C_M%C3%BCnchen_1.jpg/960px-Erl%C3%B6serkirche%2C_M%C3%BCnchen_1.jpg",
+    "w": 800,
+    "h": 766,
+    "by": "Thomas Ledl",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Erl%C3%B6serkirche,_M%C3%BCnchen_1.jpg"
+   }
+  },
+  {
+   "id": "w37389806",
+   "name": {
+    "de": "St. Benno (München)",
+    "tr": "St. Benno Kirche",
+    "en": "St. Benno's Church"
+   },
+   "lat": 48.15201,
+   "lon": 11.55272,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://cms.st-benno-muenchen.de/",
+   "wikidata": "Q320201",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/St._Benno_%28M%C3%BCnchen%29.jpg",
+    "w": 800,
+    "h": 1303,
+    "by": "Furukama",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Benno_(M%C3%BCnchen).jpg"
+   }
+  },
+  {
+   "id": "w77649044",
+   "name": {
+    "de": "St. Anna im Lehel",
+    "tr": "Sankt-Anna-Pfarrkirche",
+    "en": "Parish Church of St. Anna"
+   },
+   "lat": 48.14034,
+   "lon": 11.5874,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.erzbistum-muenchen.de/pfarrei/st-anna-muenchen",
+   "wikidata": "Q318804",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Pfarrkirche_St._Anna_M%C3%BCnchen-Lehel.jpg/960px-Pfarrkirche_St._Anna_M%C3%BCnchen-Lehel.jpg",
+    "w": 800,
+    "h": 638,
+    "by": "Ricardalovesmonuments",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pfarrkirche_St._Anna_M%C3%BCnchen-Lehel.jpg"
+   }
+  },
+  {
+   "id": "w123421597",
+   "name": {
+    "de": "Auer Dult",
+    "tr": "Auer-Dult (Haushaltwaren Antiquitäten)",
+    "en": "Auer Dult"
+   },
+   "lat": 48.12497,
+   "lon": 11.58299,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 24,
+   "visit": 45,
+   "hours": "\"saisonal\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.auerdult.de/",
+   "wikidata": "Q250166",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Auer_Kirchweihdult_01.jpg/960px-Auer_Kirchweihdult_01.jpg",
+    "w": 800,
+    "h": 290,
+    "by": "Andreas Bohnenstengel",
+    "lic": "CC BY-SA 3.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Auer_Kirchweihdult_01.jpg"
+   }
+  },
+  {
+   "id": "w152093774",
+   "name": {
+    "de": "Herz-Jesu-Kirche",
+    "tr": "Herz-Jesu-Kirche",
+    "en": "Herz-Jesu-Kirche"
+   },
+   "lat": 48.15637,
+   "lon": 11.52875,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.erzbistum-muenchen.de/pfarrei/herz-jesu-muenchen",
+   "wikidata": "Q879736",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Muenchen-Herz-Jesu-bjs-2.jpg/960px-Muenchen-Herz-Jesu-bjs-2.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Bjs",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Muenchen-Herz-Jesu-bjs-2.jpg"
+   }
+  },
+  {
+   "id": "w471620092",
+   "name": {
+    "de": "Verkehrszentrum",
+    "tr": "Alman Ulaşım Müzesi",
+    "en": "Deutsches Museum Verkehrszentrum"
+   },
+   "lat": 48.13276,
+   "lon": 11.5433,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Mo-Su 09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.deutsches-museum.de/verkehrszentrum",
+   "wikidata": "Q1372880",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Deutsches_Museum_Verkehrszentrum%2C_2021.jpg/960px-Deutsches_Museum_Verkehrszentrum%2C_2021.jpg",
+    "w": 800,
+    "h": 448,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Deutsches_Museum_Verkehrszentrum,_2021.jpg"
+   }
+  },
+  {
+   "id": "n307729970",
+   "name": {
+    "de": "Deutsches Theatermuseum",
+    "tr": "Deutsches Theatermuseum",
+    "en": "Deutsches Theatermuseum"
+   },
+   "lat": 48.14367,
+   "lon": 11.58054,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Tu-Su 11:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.deutschestheatermuseum.de/",
+   "wikidata": "Q1206066",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/M%C3%BCnchen_Theatermuseum_%28Ansicht_mit_Hofgartenarkaden%29.JPG/960px-M%C3%BCnchen_Theatermuseum_%28Ansicht_mit_Hofgartenarkaden%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Maximilian Dörrbecker (Chumwa)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_Theatermuseum_(Ansicht_mit_Hofgartenarkaden).JPG"
+   }
+  },
+  {
+   "id": "w4428419",
+   "name": {
+    "de": "Ostpark",
+    "tr": "Ostpark",
+    "en": "Ostpark"
+   },
+   "lat": 48.11425,
+   "lon": 11.63845,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1455683",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Ostpark_Muenchen-4.jpg/960px-Ostpark_Muenchen-4.jpg",
+    "w": 800,
+    "h": 559,
+    "by": "Rufus46",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ostpark_Muenchen-4.jpg"
+   }
+  },
+  {
+   "id": "w24246138",
+   "name": {
+    "de": "St. Maximilian",
+    "tr": "St. Maximilian",
+    "en": "St. Maximilian"
+   },
+   "lat": 48.12689,
+   "lon": 11.57379,
+   "cats": [
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.st-maximilian.de/",
+   "wikidata": "Q1642649",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/M%C3%BCnchen-Isarvorstadt_St._Maximilian_323.jpg/960px-M%C3%BCnchen-Isarvorstadt_St._Maximilian_323.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "GFreihalter",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen-Isarvorstadt_St._Maximilian_323.jpg"
+   }
+  },
+  {
+   "id": "w31095497",
+   "name": {
+    "de": "St. Joseph (München)",
+    "tr": "St. Joseph",
+    "en": "St. Joseph"
+   },
+   "lat": 48.15544,
+   "lon": 11.56766,
+   "cats": [
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q872376",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/St._Joseph_Muenchen-1.jpg",
+    "w": 800,
+    "h": 998,
+    "by": "Rufus46",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Joseph_Muenchen-1.jpg"
+   }
+  },
+  {
+   "id": "w32945956",
+   "name": {
+    "de": "Kirche St. Ursula",
+    "tr": "Kirche St. Ursula",
+    "en": "St. Ursula"
+   },
+   "lat": 48.16156,
+   "lon": 11.58049,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q874511",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Iglesia_de_Santa_%C3%9Arsula%2C_M%C3%BAnich%2C_Alemania%2C_2024-05-11%2C_DD_01.jpg/960px-Iglesia_de_Santa_%C3%9Arsula%2C_M%C3%BAnich%2C_Alemania%2C_2024-05-11%2C_DD_01.jpg",
+    "w": 800,
+    "h": 1092,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Santa_%C3%9Arsula,_M%C3%BAnich,_Alemania,_2024-05-11,_DD_01.jpg"
+   }
+  },
+  {
+   "id": "n338920695",
+   "name": {
+    "de": "Tantris",
+    "tr": "Tantris",
+    "en": "Tantris"
+   },
+   "lat": 48.16988,
+   "lon": 11.58825,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": "We-Sa 12:00-16:00,19:00-24:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      720,
+      960
+     ],
+     [
+      1140,
+      1440
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ],
+     [
+      1140,
+      1440
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ],
+     [
+      1140,
+      1440
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ],
+     [
+      1140,
+      1440
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://tantris.de/",
+   "wikidata": "Q876820",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Tantris_abends_mod.jpg/960px-Tantris_abends_mod.jpg",
+    "w": 800,
+    "h": 498,
+    "by": "Oliver Raupach",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Tantris_abends_mod.jpg"
+   }
+  },
+  {
+   "id": "n348146579",
+   "name": {
+    "de": "Simpl",
+    "tr": "Alter Simpl",
+    "en": "Simpl"
+   },
+   "lat": 48.15087,
+   "lon": 11.57618,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": "Mo-We 11:00-00:00; Th-Sa 11:00-01:00; Su 11:00-22:00",
+   "week": [
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      660,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.alter-simpl.de/",
+   "wikidata": "Q1602508",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Tuerkenstr._57_Muenchen-1.jpg/960px-Tuerkenstr._57_Muenchen-1.jpg",
+    "w": 800,
+    "h": 1166,
+    "by": "Rufus46",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tuerkenstr._57_Muenchen-1.jpg"
+   }
+  },
+  {
+   "id": "n704397712",
+   "name": {
+    "de": "DenkStätte Weiße Rose",
+    "tr": "DenkStätte Weiße Rose",
+    "en": "DenkStätte Weiße Rose"
+   },
+   "lat": 48.15094,
+   "lon": 11.57984,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": "Mo-Fr 10:30-16:30; Sa 11:30-16:00; PH off",
+   "week": [
+    [
+     [
+      630,
+      990
+     ]
+    ],
+    [
+     [
+      630,
+      990
+     ]
+    ],
+    [
+     [
+      630,
+      990
+     ]
+    ],
+    [
+     [
+      630,
+      990
+     ]
+    ],
+    [
+     [
+      630,
+      990
+     ]
+    ],
+    [
+     [
+      690,
+      960
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.weisse-rose-stiftung.de/denkstaette-weisse-rose-am-lichthof-der-lmu-muenchen/",
+   "wikidata": "Q55521383",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Visitors_Walk_Past_White_Rose_Poster_at_Entrance_to_Main_Building_of_Ludwig-Maximilians-Universitat_-_Munich_-_Germany.jpg/960px-Visitors_Walk_Past_White_Rose_Poster_at_Entrance_to_Main_Building_of_Ludwig-Maximilians-Universitat_-_Munich_-_Germany.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Adam Jones, Ph.D.",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Visitors_Walk_Past_White_Rose_Poster_at_Entrance_to_Main_Building_of_Ludwig-Maximilians-Universitat_-_Munich_-_Germany.jpg"
+   }
+  },
+  {
+   "id": "n13957343283",
+   "name": {
+    "de": "Tollwood-Festival",
+    "tr": "Tollwood Sommerfestival",
+    "en": "Tollwood Festival"
+   },
+   "lat": 48.16712,
+   "lon": 11.54899,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 20,
+   "visit": 45,
+   "hours": "Jun 19 - Jul 19 Mo-Fr 14:00-01:00; Jun 19 - Jul 19 Sa-Su 11:00-01:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2439377",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Tollwood_panorama.jpg/960px-Tollwood_panorama.jpg",
+    "w": 800,
+    "h": 314,
+    "by": "Jörg Padberg",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tollwood_panorama.jpg"
+   }
+  },
+  {
+   "id": "w37216977",
+   "name": {
+    "de": "Platz der Freiheit (München)",
+    "tr": "Platz der Freiheit",
+    "en": "Platz der Freiheit (München)"
+   },
+   "lat": 48.15396,
+   "lon": 11.53658,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q25089176",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Denkmal_am_Platz_der_Freiheit_in_M%C3%BCnchen.jpg/960px-Denkmal_am_Platz_der_Freiheit_in_M%C3%BCnchen.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Root47",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Denkmal_am_Platz_der_Freiheit_in_M%C3%BCnchen.jpg"
+   }
+  },
+  {
+   "id": "w66758185",
+   "name": {
+    "de": "Aumeister",
+    "tr": "Wirtshaus Aumeister",
+    "en": "Aumeister"
+   },
+   "lat": 48.18603,
+   "lon": 11.61981,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": "Mo closed; Tu-Sa 11:00-23:00; easter-Oct Su[1] Su 11:00-20:00; Oct Su[2]-easter Su 11:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.aumeister.de/",
+   "wikidata": "Q773271",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Aumeister.jpg/960px-Aumeister.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "N p holmes",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aumeister.jpg"
+   }
+  },
+  {
+   "id": "w98822698",
+   "name": {
+    "de": "Schloss Suresnes",
+    "tr": "Schloss Suresnes",
+    "en": "Castle Suresnes"
+   },
+   "lat": 48.16052,
+   "lon": 11.58983,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 20,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q303326",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/10-09-2023_Schloss_Suresnes_in_Schwabing_30.jpg/960px-10-09-2023_Schloss_Suresnes_in_Schwabing_30.jpg",
+    "w": 800,
+    "h": 376,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:10-09-2023_Schloss_Suresnes_in_Schwabing_30.jpg"
+   }
+  },
+  {
+   "id": "w118673950",
+   "name": {
+    "de": "Haidhausen-Museum",
+    "tr": "Haidhausen Museum",
+    "en": "Haidhausen-Museum"
+   },
+   "lat": 48.13373,
+   "lon": 11.60141,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": "Su 14:00-17:00; Mo-We 17:00-19:00",
+   "week": [
+    [
+     [
+      1020,
+      1140
+     ]
+    ],
+    [
+     [
+      1020,
+      1140
+     ]
+    ],
+    [
+     [
+      1020,
+      1140
+     ]
+    ],
+    [],
+    [],
+    [],
+    [
+     [
+      840,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://haidhausen-museum.mux.de/",
+   "wikidata": "Q1569133",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kirchenstr._24_Haidhausen-Museum_Muenchen-1.jpg/960px-Kirchenstr._24_Haidhausen-Museum_Muenchen-1.jpg",
+    "w": 800,
+    "h": 676,
+    "by": "Rufus46",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kirchenstr._24_Haidhausen-Museum_Muenchen-1.jpg"
+   }
+  },
+  {
+   "id": "w215291417",
+   "name": {
+    "de": "Obelisk am Karolinenplatz",
+    "tr": "Karolinenplatz",
+    "en": "Obelisk am Karolinenplatz"
+   },
+   "lat": 48.14469,
+   "lon": 11.56916,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 20,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q256024",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Obelisk_Muenchen.jpeg/960px-Obelisk_Muenchen.jpeg",
+    "w": 800,
+    "h": 1067,
+    "by": "Martin Dosch",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Obelisk_Muenchen.jpeg"
+   }
+  },
+  {
+   "id": "w438653844",
+   "name": {
+    "de": "Bavariapark",
+    "tr": "Bavariapark",
+    "en": "Bavariapark (Munich)"
+   },
+   "lat": 48.13091,
+   "lon": 11.54312,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q812003",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Aerial_image_of_Bavariapark_%28view_from_the_southeast%29.jpg/960px-Aerial_image_of_Bavariapark_%28view_from_the_southeast%29.jpg",
+    "w": 800,
+    "h": 514,
+    "by": "Carsten Steger",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Bavariapark_(view_from_the_southeast).jpg"
+   }
+  },
+  {
+   "id": "w1448291398",
+   "name": {
+    "de": "Elisabethmarkt",
+    "tr": "Elisabethmarkt",
+    "en": "Elisabethmarkt"
+   },
+   "lat": 48.15681,
+   "lon": 11.57436,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 20,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://maerkte-muenchen.de/unsere-maerkte/elisabethmarkt.html",
+   "wikidata": "Q319310",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Elisabethmarkt_Muenchen.jpg/960px-Elisabethmarkt_Muenchen.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Oliver Raupach",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Elisabethmarkt_Muenchen.jpg"
+   }
+  },
+  {
+   "id": "n335729783",
+   "name": {
+    "de": "Jazzclub Unterfahrt",
+    "tr": "Jazzclub Unterfahrt",
+    "en": "Jazzclub Unterfahrt"
+   },
+   "lat": 48.1354,
+   "lon": 11.60088,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 17,
+   "visit": 75,
+   "hours": "Mo-Su 19:30-01:00",
+   "week": [
+    [
+     [
+      0,
+      60
+     ],
+     [
+      1170,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      1170,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      1170,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      1170,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      1170,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      1170,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      1170,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.unterfahrt.de",
+   "wikidata": "Q1424325",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Andy_Scherrer_Unterfahrt_OhWeh-001.jpg/960px-Andy_Scherrer_Unterfahrt_OhWeh-001.jpg",
+    "w": 800,
+    "h": 1066,
+    "by": "OhWeh",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Andy_Scherrer_Unterfahrt_OhWeh-001.jpg"
+   }
+  },
+  {
+   "id": "n605007386",
+   "name": {
+    "de": "Gaststätte Fraunhofer",
+    "tr": "Gaststätte Fraunhofer",
+    "en": "Gaststaette Fraunhofer"
+   },
+   "lat": 48.13072,
+   "lon": 11.57261,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 17,
+   "visit": 75,
+   "hours": "Mo-Su 17:30-01:00",
+   "week": [
+    [
+     [
+      0,
+      60
+     ],
+     [
+      1050,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      1050,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      1050,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      1050,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      1050,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      1050,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      1050,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.fraunhofertheater.de/ueber_das_wirtshaus",
+   "wikidata": "Q1495666",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Gastst%C3%A4tte_Fraunhofer_in_M%C3%BCnchen.jpg/960px-Gastst%C3%A4tte_Fraunhofer_in_M%C3%BCnchen.jpg",
+    "w": 800,
+    "h": 958,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gastst%C3%A4tte_Fraunhofer_in_M%C3%BCnchen.jpg"
+   }
+  },
+  {
+   "id": "n666304999",
+   "name": {
+    "de": "Luitpoldhügel",
+    "tr": "Luitpoldhügel",
+    "en": "Luitpoldhügel"
+   },
+   "lat": 48.17242,
+   "lon": 11.5709,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1146187",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Luitpoldhuegel_Muenchen.jpg/960px-Luitpoldhuegel_Muenchen.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Oliver Raupach",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Luitpoldhuegel_Muenchen.jpg"
+   }
+  },
+  {
+   "id": "n953031130",
+   "name": {
+    "de": "Pfanni Museum",
+    "tr": "Pfanni Museum",
+    "en": "Pfanni Museum"
+   },
+   "lat": 48.12561,
+   "lon": 11.60584,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "closed",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://ottoeckart.de/kartoffelmuseum/",
+   "wikidata": "Q832438",
+   "img": null
+  },
+  {
+   "id": "n1700472110",
+   "name": {
+    "de": "Am Riesenfeld",
+    "tr": "Am Riesenfeld",
+    "en": "Am Riesenfeld"
+   },
+   "lat": 48.18238,
+   "lon": 11.55855,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 17,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q23785440",
+   "img": null
+  },
+  {
+   "id": "n1700472219",
+   "name": {
+    "de": "Oberwiesenfeld",
+    "tr": "Oberwiesenfeld Süd",
+    "en": "Oberwiesenfeld"
+   },
+   "lat": 48.16479,
+   "lon": 11.54715,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 17,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2011498",
+   "img": null
+  },
+  {
+   "id": "n1700532837",
+   "name": {
+    "de": "Marsfeld",
+    "tr": "Marsfeld",
+    "en": "Marsfeld"
+   },
+   "lat": 48.14629,
+   "lon": 11.54694,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 17,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1170096",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Marsfeld.jpg/960px-Marsfeld.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Lothur",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marsfeld.jpg"
+   }
+  },
+  {
+   "id": "n3193833789",
+   "name": {
+    "de": "Borstei",
+    "tr": "Borstei",
+    "en": "Borstei"
+   },
+   "lat": 48.17005,
+   "lon": 11.53396,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 17,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q894210",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Borstei_Martin_Mayer_Sitzender_Keiler_03.jpg/960px-Borstei_Martin_Mayer_Sitzender_Keiler_03.jpg",
+    "w": 800,
+    "h": 536,
+    "by": "Boberger. Photo: Bengt Oberger",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Borstei_Martin_Mayer_Sitzender_Keiler_03.jpg"
+   }
+  },
+  {
+   "id": "n4960087973",
+   "name": {
+    "de": "Zamilapark",
+    "tr": "Zamilapark",
+    "en": "Zamilapark"
+   },
+   "lat": 48.14169,
+   "lon": 11.64628,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 17,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q145797",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/M%C3%BCnchen_-_Zamilapark_%28Luftbild%29.jpg/960px-M%C3%BCnchen_-_Zamilapark_%28Luftbild%29.jpg",
+    "w": 800,
+    "h": 546,
+    "by": "Maximilian Dörrbecker (Chumwa)",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_-_Zamilapark_(Luftbild).jpg"
+   }
+  },
+  {
+   "id": "n6351556179",
+   "name": {
+    "de": "Hi-Sky",
+    "tr": "Umadum Riesenrad",
+    "en": "Hi-Sky"
+   },
+   "lat": 48.12487,
+   "lon": 11.60694,
+   "cats": [
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 25,
+   "hours": "Mo off; Tu-Th, Su 12:00-19:30; Fr, Sa 12:00-20:30",
+   "week": [
+    [],
+    [
+     [
+      720,
+      1170
+     ]
+    ],
+    [
+     [
+      720,
+      1170
+     ]
+    ],
+    [
+     [
+      720,
+      1170
+     ]
+    ],
+    [
+     [
+      720,
+      1230
+     ]
+    ],
+    [
+     [
+      720,
+      1230
+     ]
+    ],
+    [
+     [
+      720,
+      1170
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://umadum.info",
+   "wikidata": "Q66809930",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Hi-Sky_2019.jpg/960px-Hi-Sky_2019.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Janjonas",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hi-Sky_2019.jpg"
+   }
+  },
+  {
+   "id": "n11747779098",
+   "name": {
+    "de": "Sea Life München",
+    "tr": "SeaLife München",
+    "en": "Sea Life München"
+   },
+   "lat": 48.1738,
+   "lon": 11.55622,
+   "cats": [
+    "park"
+   ],
+   "pop": 17,
+   "visit": 45,
+   "hours": "Mo-Fr 10:00-17:00; Sa,Su,PH 09:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.visitsealife.com/muenchen/",
+   "wikidata": "Q2261873",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/M%C3%BCnchen_-_Sea_Life.JPG/960px-M%C3%BCnchen_-_Sea_Life.JPG",
+    "w": 800,
+    "h": 406,
+    "by": "Maximilian Dörrbecker",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_-_Sea_Life.JPG"
+   }
+  },
+  {
+   "id": "w3812129",
+   "name": {
+    "de": "Finanzgarten",
+    "tr": "Dichtergarten",
+    "en": "Dichtergarten"
+   },
+   "lat": 48.1442,
+   "lon": 11.58131,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1149563",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Dichtergarten_Muenchen-1.jpg/960px-Dichtergarten_Muenchen-1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Rufus46",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dichtergarten_Muenchen-1.jpg"
+   }
+  },
+  {
+   "id": "w4641748",
+   "name": {
+    "de": "Flaucher",
+    "tr": "Flaucher",
+    "en": "Flaucher"
+   },
+   "lat": 48.10931,
+   "lon": 11.55711,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1427434",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Flaucher_21.jpg/960px-Flaucher_21.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Schlaier",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Flaucher_21.jpg"
+   }
+  },
+  {
+   "id": "w23040742",
+   "name": {
+    "de": "Maximiliansanlagen",
+    "tr": "Maximiliansanlagen",
+    "en": "Maximiliansanlagen"
+   },
+   "lat": 48.14039,
+   "lon": 11.59588,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1914181",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Maximiliansanlagen_Muenchen-4.jpg/960px-Maximiliansanlagen_Muenchen-4.jpg",
+    "w": 800,
+    "h": 544,
+    "by": "Rufus46",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Maximiliansanlagen_Muenchen-4.jpg"
+   }
+  },
+  {
+   "id": "w37521863",
+   "name": {
+    "de": "Kriechbaumhof",
+    "tr": "Kriechbaumhof",
+    "en": "Kriechbaumhof"
+   },
+   "lat": 48.13241,
+   "lon": 11.60001,
+   "cats": [
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 25,
+   "hours": "Tu-Th 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.jdav-muenchen.de/index.php?id=11",
+   "wikidata": "Q26974027",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/M%C3%BCnchen-Haidhausen_Kriechbaumhof_561.jpg/960px-M%C3%BCnchen-Haidhausen_Kriechbaumhof_561.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "GFreihalter",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen-Haidhausen_Kriechbaumhof_561.jpg"
+   }
+  },
+  {
+   "id": "w120079050",
+   "name": {
+    "de": "Sudetendeutsches Museum",
+    "tr": "Sudetendeutsches Museum",
+    "en": "Sudetendeutsches Museum"
+   },
+   "lat": 48.13022,
+   "lon": 11.58882,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.sudetendeutsches-museum.de/",
+   "wikidata": "Q107622221",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/2024-12-17_Sudetendeutsches_Museum_22.jpg/960px-2024-12-17_Sudetendeutsches_Museum_22.jpg",
+    "w": 800,
+    "h": 552,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2024-12-17_Sudetendeutsches_Museum_22.jpg"
+   }
+  },
+  {
+   "id": "w491736235",
+   "name": {
+    "de": "Südpark",
+    "tr": "Südpark/Sendlinger Wald",
+    "en": "Suedpark Muenchen"
+   },
+   "lat": 48.10353,
+   "lon": 11.50965,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q25089145",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/S%C3%BCdpark_%28M%C3%BCnchen%29_01.jpg/960px-S%C3%BCdpark_%28M%C3%BCnchen%29_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Anselm Rapp",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:S%C3%BCdpark_(M%C3%BCnchen)_01.jpg"
+   }
+  },
+  {
+   "id": "w538083551",
+   "name": {
+    "de": "Alte Utting",
+    "tr": "Alte Utting",
+    "en": "Alte Utting"
+   },
+   "lat": 48.11995,
+   "lon": 11.55629,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": "Mo off; Th-We 16:00-24:00; Th 16:00-01:00; Fr 16:00-02:00, Sa 14:00-02:00, Su 11:00-22:00",
+   "week": [
+    [
+     [
+      960,
+      1440
+     ]
+    ],
+    [
+     [
+      960,
+      1440
+     ]
+    ],
+    [
+     [
+      960,
+      1440
+     ]
+    ],
+    [
+     [
+      960,
+      1440
+     ]
+    ],
+    [
+     [
+      960,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      840,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      660,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://alte-utting.de/",
+   "wikidata": "Q30133833",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/2023-08-22_Alte_Utting_01.jpg/960px-2023-08-22_Alte_Utting_01.jpg",
+    "w": 800,
+    "h": 538,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2023-08-22_Alte_Utting_01.jpg"
+   }
+  },
+  {
+   "id": "r2405755",
+   "name": {
+    "de": "Staatliche Antikensammlung",
+    "tr": "Staatliche Antikensammlung",
+    "en": "Staatliche Antikensammlung"
+   },
+   "lat": 48.14515,
+   "lon": 11.56491,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00, We 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.antike-am-koenigsplatz.mwn.de/",
+   "wikidata": "Q136215198",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Staatliche_Antikensammlungen_M%C3%BCnchen.jpg/960px-Staatliche_Antikensammlungen_M%C3%BCnchen.jpg",
+    "w": 800,
+    "h": 345,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Staatliche_Antikensammlungen_M%C3%BCnchen.jpg"
+   }
+  },
+  {
+   "id": "r16341171",
+   "name": {
+    "de": "Frühlingsanlagen",
+    "tr": "Frühlingsanlagen",
+    "en": "Frühlingsanlagen München"
+   },
+   "lat": 48.12431,
+   "lon": 11.57367,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15056218",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/2021_Fr%C3%BChlingsanlagen_09.jpg/960px-2021_Fr%C3%BChlingsanlagen_09.jpg",
+    "w": 800,
+    "h": 449,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2021_Fr%C3%BChlingsanlagen_09.jpg"
+   }
+  },
+  {
+   "id": "n158712415",
+   "name": {
+    "de": "Olympiaberg",
+    "tr": "Olympiaberg",
+    "en": "Olympiaberg"
+   },
+   "lat": 48.16985,
+   "lon": 11.55163,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 14,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q124150300",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Olympiaberg2006.jpg/960px-Olympiaberg2006.jpg",
+    "w": 800,
+    "h": 604,
+    "by": "Andreas Thum",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Olympiaberg2006.jpg"
+   }
+  },
+  {
+   "id": "n201978860",
+   "name": {
+    "de": "Zwei Brunnen römischen Typs",
+    "tr": "Römischer Brunnen",
+    "en": "Zwei Brunnen römischen Typs"
+   },
+   "lat": 48.15067,
+   "lon": 11.58096,
+   "cats": [
+    "monument"
+   ],
+   "pop": 14,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q41181127",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Brunnen_am_Professor-Huber-Platz_Muenchen-1.jpg/960px-Brunnen_am_Professor-Huber-Platz_Muenchen-1.jpg",
+    "w": 800,
+    "h": 948,
+    "by": "Rufus46",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Brunnen_am_Professor-Huber-Platz_Muenchen-1.jpg"
+   }
+  },
+  {
+   "id": "n253247251",
+   "name": {
+    "de": "Forschungsbrauerei",
+    "tr": "Forschungsbrauerei",
+    "en": "Forschungsbrauerei"
+   },
+   "lat": 48.09419,
+   "lon": 11.62476,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 14,
+   "visit": 75,
+   "hours": "Mo-Sa 11:00-23:00; Su, PH 10:00-22:00",
+   "week": [
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1438023",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Forschungsbrauerei-M%C3%BCnchen-Perlach.jpg/960px-Forschungsbrauerei-M%C3%BCnchen-Perlach.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Sir Boris",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Forschungsbrauerei-M%C3%BCnchen-Perlach.jpg"
+   }
+  },
+  {
+   "id": "n292910955",
+   "name": {
+    "de": "Hofbrunnwerk",
+    "tr": "Hofbrunnwerk",
+    "en": "Hofbrunnwerk"
+   },
+   "lat": 48.14329,
+   "lon": 11.58227,
+   "cats": [
+    "monument"
+   ],
+   "pop": 14,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1622955",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Hofbrunnwerk-2.JPG/960px-Hofbrunnwerk-2.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "X",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Hofbrunnwerk-2.JPG"
+   }
+  },
+  {
+   "id": "n315978249",
+   "name": {
+    "de": "St. Emmeramsmühle",
+    "tr": "Emmeramsmühle",
+    "en": "Emmeramsmühle"
+   },
+   "lat": 48.17601,
+   "lon": 11.62722,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 14,
+   "visit": 75,
+   "hours": "Mo-Su 11:00-23:00",
+   "week": [
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://emmerams-muehle.de/",
+   "wikidata": "Q2318126",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Emmeramsmuehle_Muenchen.jpg/960px-Emmeramsmuehle_Muenchen.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Oliver Raupach",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Emmeramsmuehle_Muenchen.jpg"
+   }
+  },
+  {
+   "id": "n390909981",
+   "name": {
+    "de": "A Museum of contemporary art",
+    "tr": "A Museum of contemporary art",
+    "en": "A Museum of contemporary art"
+   },
+   "lat": 48.14929,
+   "lon": 11.57904,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": "We-Su 12:00-19:00; Mo,Tu,PH off",
+   "week": [
+    [],
+    [],
+    [
+     [
+      720,
+      1140
+     ]
+    ],
+    [
+     [
+      720,
+      1140
+     ]
+    ],
+    [
+     [
+      720,
+      1140
+     ]
+    ],
+    [
+     [
+      720,
+      1140
+     ]
+    ],
+    [
+     [
+      720,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.visit-amuseum.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n443435665",
+   "name": {
+    "de": "Feuerwehrmuseum",
+    "tr": "Feuerwehrmuseum",
+    "en": "Feuerwehrmuseum"
+   },
+   "lat": 48.1328,
+   "lon": 11.57061,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": "Sa 10:00-17:00; PH off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://stadt.muenchen.de/infos/feuerwehrausstellung-muenchen.html",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n719809011",
+   "name": {
+    "de": "Borstei-Museum",
+    "tr": "Borstei-Museum",
+    "en": "Borstei-Museum"
+   },
+   "lat": 48.1707,
+   "lon": 11.5378,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": "\"Öffnung nach Absprache per e-mail unter post@borstei-museum.de\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.borsteimuseum-muenchen.de",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n793272424",
+   "name": {
+    "de": "Prinzessturm",
+    "tr": "Reste der Stadtmauer",
+    "en": "Ruins of the city wall"
+   },
+   "lat": 48.13564,
+   "lon": 11.58273,
+   "cats": [
+    "history"
+   ],
+   "pop": 14,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2110739",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Val_125_6.jpg",
+    "w": 800,
+    "h": 1101,
+    "by": "Unknown authorUnknown author",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Val_125_6.jpg"
+   }
+  },
+  {
+   "id": "n886117299",
+   "name": {
+    "de": "Hotel Deutsche Eiche",
+    "tr": "Deutsche Eiche",
+    "en": "Hotel Deutsche Eiche"
+   },
+   "lat": 48.13272,
+   "lon": 11.57629,
+   "cats": [
+    "monument",
+    "restaurant",
+    "food"
+   ],
+   "pop": 14,
+   "visit": 75,
+   "hours": "Mo-Su 07:00-24:00",
+   "week": [
+    [
+     [
+      420,
+      1440
+     ]
+    ],
+    [
+     [
+      420,
+      1440
+     ]
+    ],
+    [
+     [
+      420,
+      1440
+     ]
+    ],
+    [
+     [
+      420,
+      1440
+     ]
+    ],
+    [
+     [
+      420,
+      1440
+     ]
+    ],
+    [
+     [
+      420,
+      1440
+     ]
+    ],
+    [
+     [
+      420,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.deutsche-eiche.de/restaurant/",
+   "wikidata": "Q1630878",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Hotel_Deutsche_Eiche%2C_August_2020.jpg/960px-Hotel_Deutsche_Eiche%2C_August_2020.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hotel_Deutsche_Eiche,_August_2020.jpg"
+   }
+  },
+  {
+   "id": "n1270683846",
+   "name": {
+    "de": "Ausstellungshalle DomagkAteliers",
+    "tr": "Ausstellungshalle DomagkAteliers",
+    "en": "Ausstellungshalle DomagkAteliers"
+   },
+   "lat": 48.18279,
+   "lon": 11.59969,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": "\"Künstlersonntag jeden 3. Sonntag im Monat von 15-18 Uhr\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.domagkateliers.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1453430753",
+   "name": {
+    "de": "Hampel Auktionen",
+    "tr": "Hampel Fine Art Auctions",
+    "en": "Hampel Auktionen"
+   },
+   "lat": 48.15082,
+   "lon": 11.57438,
+   "cats": [
+    "art"
+   ],
+   "pop": 14,
+   "visit": 75,
+   "hours": "Mo-Fr 09:00-17:30",
+   "week": [
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.hampel-auctions.com/",
+   "wikidata": "Q114238000",
+   "img": null
+  },
+  {
+   "id": "n1540358126",
+   "name": {
+    "de": "Fideliopark",
+    "tr": "Fideliopark",
+    "en": "Fideliopark"
+   },
+   "lat": 48.16094,
+   "lon": 11.64093,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 14,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1411255",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Englschalking_Fideliopark.jpg/960px-Englschalking_Fideliopark.jpg",
+    "w": 800,
+    "h": 591,
+    "by": "X",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Englschalking_Fideliopark.jpg"
+   }
+  },
+  {
+   "id": "n1686466649",
+   "name": {
+    "de": "Parkstadt Bogenhausen",
+    "tr": "Parkstadt Bogenhausen",
+    "en": "Parkstadt Bogenhausen"
+   },
+   "lat": 48.14296,
+   "lon": 11.6198,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 14,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2052795",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Muenchen_Parkstadt_Bogenhausen_1.JPG/960px-Muenchen_Parkstadt_Bogenhausen_1.JPG",
+    "w": 800,
+    "h": 1123,
+    "by": "O DM",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Muenchen_Parkstadt_Bogenhausen_1.JPG"
+   }
+  },
+  {
+   "id": "n1686466925",
+   "name": {
+    "de": "Steinhausen",
+    "tr": "Steinhausen",
+    "en": "Steinhausen"
+   },
+   "lat": 48.13763,
+   "lon": 11.61386,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 14,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2340820",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Siedlung-Steinhausen-bjs09-01.jpg/960px-Siedlung-Steinhausen-bjs09-01.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Bjs",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Siedlung-Steinhausen-bjs09-01.jpg"
+   }
+  },
+  {
+   "id": "n1700532821",
+   "name": {
+    "de": "Friedenheim",
+    "tr": "Friedenheim",
+    "en": "Neufriedenheim"
+   },
+   "lat": 48.1362,
+   "lon": 11.51833,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 14,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1456665",
+   "img": null
+  },
+  {
+   "id": "n1700532826",
+   "name": {
+    "de": "Glockenbachviertel",
+    "tr": "Glockenbach",
+    "en": "Glockenbachviertel"
+   },
+   "lat": 48.12786,
+   "lon": 11.57061,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 14,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1531839",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Muenchen_hanssachsstrasse.jpg/960px-Muenchen_hanssachsstrasse.jpg",
+    "w": 800,
+    "h": 562,
+    "by": "Tkx",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Muenchen_hanssachsstrasse.jpg"
+   }
+  },
+  {
+   "id": "n1942606148",
+   "name": {
+    "de": "Parkstadt Schwabing",
+    "tr": "Parkstadt Schwabing",
+    "en": "Parkstadt Schwabing"
+   },
+   "lat": 48.18111,
+   "lon": 11.59254,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 14,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q21041950",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Munich%2C_Highlight_Towers.jpg/960px-Munich%2C_Highlight_Towers.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "sMike",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Munich,_Highlight_Towers.jpg"
+   }
+  },
+  {
+   "id": "n2205792764",
+   "name": {
+    "de": "Kunsthalle der Hypo-Kulturstiftung",
+    "tr": "Kunsthalle der Hypo-Kulturstiftung",
+    "en": "Kunsthalle der Hypo-Kulturstiftung"
+   },
+   "lat": 48.13997,
+   "lon": 11.57588,
+   "cats": [
+    "art"
+   ],
+   "pop": 14,
+   "visit": 75,
+   "hours": "Mo-Su 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.kunsthalle-muc.de/",
+   "wikidata": "Q1367890",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/M%C3%BCnchen_-_Hypo-Kunsthalle.JPG/960px-M%C3%BCnchen_-_Hypo-Kunsthalle.JPG",
+    "w": 800,
+    "h": 496,
+    "by": "Maximilian Dörrbecker",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_-_Hypo-Kunsthalle.JPG"
+   }
+  },
+  {
+   "id": "n2503219196",
+   "name": {
+    "de": "Kunstraum",
+    "tr": "Kunstraum",
+    "en": "Kunstraum"
+   },
+   "lat": 48.13049,
+   "lon": 11.56804,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": "We-Su 14:00-19:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      840,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.kunstraum-muenchen.de/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2701938189",
+   "name": {
+    "de": "Erwin-von-Kreibig-Museum",
+    "tr": "Erwin von Kreibig Museum",
+    "en": "Erwin von Kreibig Museum"
+   },
+   "lat": 48.15752,
+   "lon": 11.50902,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": "Tu-Su,Sa,Su 14:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      840,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://museen-in-bayern.de/museen/detailseite-museum/erwin-von-kreibig-museum",
+   "wikidata": "Q76628635",
+   "img": null
+  },
+  {
+   "id": "n3181657450",
+   "name": {
+    "de": "Cosimapark",
+    "tr": "Cosimapark",
+    "en": "Cosimapark"
+   },
+   "lat": 48.15631,
+   "lon": 11.63284,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 14,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1136041",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Klingsorstr10_Muenchen-01.jpg/960px-Klingsorstr10_Muenchen-01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "AHert",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Klingsorstr10_Muenchen-01.jpg"
+   }
+  },
+  {
+   "id": "n3208075737",
+   "name": {
+    "de": "Domagkpark",
+    "tr": "Domagkpark",
+    "en": "Domagkpark"
+   },
+   "lat": 48.18624,
+   "lon": 11.59506,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 14,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.domagkpark.de/",
+   "wikidata": "Q23786102",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Panorama_Domagkpark_von_Westen.jpg/960px-Panorama_Domagkpark_von_Westen.jpg",
+    "w": 800,
+    "h": 338,
+    "by": "Lumor2020",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Panorama_Domagkpark_von_Westen.jpg"
+   }
+  },
+  {
+   "id": "n3377769706",
+   "name": {
+    "de": "Siedlung am Perlacher Forst",
+    "tr": "Siedlung am Perlacher Forst",
+    "en": "Siedlung am Perlacher Forst"
+   },
+   "lat": 48.09109,
+   "lon": 11.59743,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 14,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2282701",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/eb/M%C3%BCnchen_Fasangarten_Aerial.jpg",
+    "w": 800,
+    "h": 599,
+    "by": "Bayerische Vermessungsverwaltung – www.geodaten.bayern.de",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_Fasangarten_Aerial.jpg"
+   }
+  },
+  {
+   "id": "n4027839155",
+   "name": {
+    "de": "Sammlung Bollert",
+    "tr": "Sammlung Bollert",
+    "en": "Sammlung Bollert"
+   },
+   "lat": 48.14316,
+   "lon": 11.58922,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": "Th-Su 10:00-17:00",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.bayerisches-nationalmuseum.de/besuch",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n5225028625",
+   "name": {
+    "de": "Villenkolonie Neuwittelsbach",
+    "tr": "Villenkolonie Neuwittelsbach",
+    "en": "Villenkolonie Neuwittelsbach"
+   },
+   "lat": 48.15668,
+   "lon": 11.52114,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 14,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2526188",
+   "img": null
+  },
+  {
+   "id": "n5225028626",
+   "name": {
+    "de": "Siedlung Neuhausen",
+    "tr": "Siedlung Neuhausen",
+    "en": "Neuhausen Estate"
+   },
+   "lat": 48.15032,
+   "lon": 11.52545,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 14,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2282652",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Siedlung_Neuhausen_Muenchen_2.JPG/960px-Siedlung_Neuhausen_Muenchen_2.JPG",
+    "w": 800,
+    "h": 530,
+    "by": "O DM",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Siedlung_Neuhausen_Muenchen_2.JPG"
+   }
+  }
+ ],
+ "fingerprint": "64c1a4def6db",
+ "updated": "2026-11-28"
+}

@@ -1,0 +1,4094 @@
+{
+ "slug": "neapel",
+ "country": "IT",
+ "tz": "Europe/Rome",
+ "demo": false,
+ "name": {
+  "de": "Neapel",
+  "tr": "Napoli",
+  "en": "Naples"
+ },
+ "center": [
+  40.8484,
+  14.2515
+ ],
+ "pois": [
+  {
+   "id": "w29403569",
+   "name": {
+    "de": "Teatro San Carlo",
+    "tr": "San Carlo Tiyatrosu",
+    "en": "Theatre of Saint Charles"
+   },
+   "lat": 40.83735,
+   "lon": 14.2498,
+   "cats": [
+    "monument"
+   ],
+   "pop": 98,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.teatrosancarlo.it/",
+   "wikidata": "Q628491",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Teatro_de_San_Carlos%2C_N%C3%A1poles%2C_Italia%2C_2023-03-25%2C_DD_184-186_HDR.jpg/960px-Teatro_de_San_Carlos%2C_N%C3%A1poles%2C_Italia%2C_2023-03-25%2C_DD_184-186_HDR.jpg",
+    "w": 800,
+    "h": 512,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Teatro_de_San_Carlos,_N%C3%A1poles,_Italia,_2023-03-25,_DD_184-186_HDR.jpg"
+   }
+  },
+  {
+   "id": "r3824019",
+   "name": {
+    "de": "Archäologisches Nationalmuseum Neapel",
+    "tr": "Napoli Ulusal Arkeoloji Müzesi",
+    "en": "Naples National Archaeological Museum"
+   },
+   "lat": 40.85361,
+   "lon": 14.25046,
+   "cats": [
+    "museum"
+   ],
+   "pop": 100,
+   "visit": 90,
+   "hours": "We-Mo 09:00-19:30; Tu off",
+   "week": [
+    [
+     [
+      540,
+      1170
+     ]
+    ],
+    [],
+    [
+     [
+      540,
+      1170
+     ]
+    ],
+    [
+     [
+      540,
+      1170
+     ]
+    ],
+    [
+     [
+      540,
+      1170
+     ]
+    ],
+    [
+     [
+      540,
+      1170
+     ]
+    ],
+    [
+     [
+      540,
+      1170
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museoarcheologiconapoli.it/",
+   "wikidata": "Q637248",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Museo_Archeologico_Nazionale_di_Napoli_-_panoramio_%281%29.jpg/960px-Museo_Archeologico_Nazionale_di_Napoli_-_panoramio_%281%29.jpg",
+    "w": 800,
+    "h": 716,
+    "by": "Mister No",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_Archeologico_Nazionale_di_Napoli_-_panoramio_(1).jpg"
+   }
+  },
+  {
+   "id": "r9734895",
+   "name": {
+    "de": "Museo Nazionale di Capodimonte",
+    "tr": "Museo di Capodimonte",
+    "en": "Museo di Capodimonte"
+   },
+   "lat": 40.86703,
+   "lon": 14.25058,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 98,
+   "visit": 90,
+   "hours": "Th-Tu 08:30-19:30",
+   "week": [
+    [
+     [
+      510,
+      1170
+     ]
+    ],
+    [
+     [
+      510,
+      1170
+     ]
+    ],
+    [],
+    [
+     [
+      510,
+      1170
+     ]
+    ],
+    [
+     [
+      510,
+      1170
+     ]
+    ],
+    [
+     [
+      510,
+      1170
+     ]
+    ],
+    [
+     [
+      510,
+      1170
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museocapodimonte.beniculturali.it/",
+   "wikidata": "Q290549",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Reggia_di_Capodimonte_1.JPG/960px-Reggia_di_Capodimonte_1.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Mentnafunangann",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Reggia_di_Capodimonte_1.JPG"
+   }
+  },
+  {
+   "id": "r15009683",
+   "name": {
+    "de": "Castel Nuovo",
+    "tr": "Castel Nuovo",
+    "en": "Castel Nuovo"
+   },
+   "lat": 40.83831,
+   "lon": 14.25329,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 99,
+   "visit": 120,
+   "hours": "Mo-Su 09:00-19:00",
+   "week": [
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.comune.napoli.it/vivere-il-comune/luoghi/castel-nuovo-maschio-angioino/",
+   "wikidata": "Q781219",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Naples-Castel_Nuovo.jpg",
+    "w": 800,
+    "h": 457,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Naples-Castel_Nuovo.jpg"
+   }
+  },
+  {
+   "id": "w122982019",
+   "name": {
+    "de": "Kathedrale von Neapel",
+    "tr": "Napoli Katedrali",
+    "en": "Cathedral of the Assumption of Mary"
+   },
+   "lat": 40.85265,
+   "lon": 14.25977,
+   "cats": [
+    "religion"
+   ],
+   "pop": 96,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q256486",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Naples_duomo_facade.jpg/960px-Naples_duomo_facade.jpg",
+    "w": 800,
+    "h": 1335,
+    "by": "Velvet",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Naples_duomo_facade.jpg"
+   }
+  },
+  {
+   "id": "r62237",
+   "name": {
+    "de": "Königlicher Palast in Neapel",
+    "tr": "Reale Sarayı",
+    "en": "Royal Palace of Naples"
+   },
+   "lat": 40.83646,
+   "lon": 14.25057,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 95,
+   "visit": 120,
+   "hours": "Th-Tu 09:00-20:00; We off",
+   "week": [
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://palazzorealedinapoli.org/",
+   "wikidata": "Q426339",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Palazzo_Reale_di_Napoli.jpg/960px-Palazzo_Reale_di_Napoli.jpg",
+    "w": 800,
+    "h": 340,
+    "by": "Sordelli",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Reale_di_Napoli.jpg"
+   }
+  },
+  {
+   "id": "w338168783",
+   "name": {
+    "de": "Castel dell’Ovo",
+    "tr": "Ovo Kalesi",
+    "en": "Castle dell'Ovo"
+   },
+   "lat": 40.82775,
+   "lon": 14.24805,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 95,
+   "visit": 120,
+   "hours": "Mo-Sa 09:00-18:30; Su 09:00-14:00",
+   "week": [
+    [
+     [
+      540,
+      1110
+     ]
+    ],
+    [
+     [
+      540,
+      1110
+     ]
+    ],
+    [
+     [
+      540,
+      1110
+     ]
+    ],
+    [
+     [
+      540,
+      1110
+     ]
+    ],
+    [
+     [
+      540,
+      1110
+     ]
+    ],
+    [
+     [
+      540,
+      1110
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q645041",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Castel_dell%27_Ovo.jpg/960px-Castel_dell%27_Ovo.jpg",
+    "w": 800,
+    "h": 498,
+    "by": "PaestumPaestum",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Castel_dell%27_Ovo.jpg"
+   }
+  },
+  {
+   "id": "w123977918",
+   "name": {
+    "de": "Cappella Sansevero",
+    "tr": "Cappella Sansevero",
+    "en": "Sansevero Chapel"
+   },
+   "lat": 40.8493,
+   "lon": 14.25492,
+   "cats": [
+    "museum"
+   ],
+   "pop": 92,
+   "visit": 90,
+   "hours": "We-Mo 09:00-19:00",
+   "week": [
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museosansevero.it/",
+   "wikidata": "Q897839",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Immagine_d%27insieme_2%2C_Cappella_Sansevero.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "David Sivyer",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Immagine_d%27insieme_2,_Cappella_Sansevero.jpg"
+   }
+  },
+  {
+   "id": "w29403971",
+   "name": {
+    "de": "Castel Sant’Elmo (Neapel)",
+    "tr": "Sant’Elmo Kalesi",
+    "en": "Castel Sant'Elmo"
+   },
+   "lat": 40.84372,
+   "lon": 14.23929,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 88,
+   "visit": 120,
+   "hours": "Mo-Su 08:30-18:30",
+   "week": [
+    [
+     [
+      510,
+      1110
+     ]
+    ],
+    [
+     [
+      510,
+      1110
+     ]
+    ],
+    [
+     [
+      510,
+      1110
+     ]
+    ],
+    [
+     [
+      510,
+      1110
+     ]
+    ],
+    [
+     [
+      510,
+      1110
+     ]
+    ],
+    [
+     [
+      510,
+      1110
+     ]
+    ],
+    [
+     [
+      510,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.polomusealecampania.beniculturali.it/index.php/il-castello",
+   "wikidata": "Q1048627",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Napoli_s_Elmo_da_Castel_dell%27Ovo_1040688.JPG/960px-Napoli_s_Elmo_da_Castel_dell%27Ovo_1040688.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Lalupa",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Napoli_s_Elmo_da_Castel_dell%27Ovo_1040688.JPG"
+   }
+  },
+  {
+   "id": "w27182810",
+   "name": {
+    "de": "San Francesco di Paola",
+    "tr": "Basilica di San Francesco di Paola",
+    "en": "Basilica of San Francesco di Paola"
+   },
+   "lat": 40.83558,
+   "lon": 14.24774,
+   "cats": [
+    "religion"
+   ],
+   "pop": 83,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q241410",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/San_Francesco_di_Paola_%28Naples%29_exterior.jpg/960px-San_Francesco_di_Paola_%28Naples%29_exterior.jpg",
+    "w": 800,
+    "h": 332,
+    "by": "PaestumPaestum",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:San_Francesco_di_Paola_(Naples)_exterior.jpg"
+   }
+  },
+  {
+   "id": "w261250167",
+   "name": {
+    "de": "Basilika Santa Chiara",
+    "tr": "Basilica di Santa Chiara",
+    "en": "Basilica of Santa Chiara"
+   },
+   "lat": 40.8468,
+   "lon": 14.25293,
+   "cats": [
+    "religion"
+   ],
+   "pop": 86,
+   "visit": 30,
+   "hours": "Mo-Sa 08:00-12:45,16:30-20:00; Su 09:00-12:45,16:30-20:00",
+   "week": [
+    [
+     [
+      480,
+      765
+     ],
+     [
+      990,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      765
+     ],
+     [
+      990,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      765
+     ],
+     [
+      990,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      765
+     ],
+     [
+      990,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      765
+     ],
+     [
+      990,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      765
+     ],
+     [
+      990,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      765
+     ],
+     [
+      990,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q810104",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Monastero_di_SantaChiaraNaples.jpg/960px-Monastero_di_SantaChiaraNaples.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "IlSistemone",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Monastero_di_SantaChiaraNaples.jpg"
+   }
+  },
+  {
+   "id": "w242286729",
+   "name": {
+    "de": "Galleria Umberto I",
+    "tr": "Galleria Umberto I",
+    "en": "Galleria Umberto I"
+   },
+   "lat": 40.83851,
+   "lon": 14.24935,
+   "cats": [
+    "monument"
+   ],
+   "pop": 88,
+   "visit": 25,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1007726",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Galleria_San_Martino._01.JPG/960px-Galleria_San_Martino._01.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Miguel Hermoso Cuesta",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Galleria_San_Martino._01.JPG"
+   }
+  },
+  {
+   "id": "w27182911",
+   "name": {
+    "de": "Piazza del Plebiscito",
+    "tr": "Piazza del Plebiscito",
+    "en": "piazza del Plebiscito"
+   },
+   "lat": 40.83588,
+   "lon": 14.24865,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 87,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1047594",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Basilica_reale_pontificia_di_San_Francesco_di_Paola_Piazza_del_Plebiscito_Napoli_Neapel_Italy_Foto_Wolfgang_Pehlemann_P1070687.jpg/960px-Basilica_reale_pontificia_di_San_Francesco_di_Paola_Piazza_del_Plebiscito_Napoli_Neapel_Italy_Foto_Wolfgang_Pehlemann_P1070687.jpg",
+    "w": 800,
+    "h": 331,
+    "by": "Wolfgang Pehlemann",
+    "lic": "CC BY-SA 3.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Basilica_reale_pontificia_di_San_Francesco_di_Paola_Piazza_del_Plebiscito_Napoli_Neapel_Italy_Foto_Wolfgang_Pehlemann_P1070687.jpg"
+   }
+  },
+  {
+   "id": "r2830094",
+   "name": {
+    "de": "Castel Capuano",
+    "tr": "Capuano Kalesi",
+    "en": "Castel Capuano"
+   },
+   "lat": 40.85327,
+   "lon": 14.2642,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 79,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q858940",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Napoli_-_Castel_Capuano.jpg/960px-Napoli_-_Castel_Capuano.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Armando Mancini",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Napoli_-_Castel_Capuano.jpg"
+   }
+  },
+  {
+   "id": "w123122218",
+   "name": {
+    "de": "San Lorenzo Maggiore",
+    "tr": "Basilica di San Lorenzo Maggiore",
+    "en": "San Lorenzo Maggiore"
+   },
+   "lat": 40.85092,
+   "lon": 14.25804,
+   "cats": [
+    "religion"
+   ],
+   "pop": 78,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1084608",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2c/San_Lorenzo_facciata.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "No machine-readable author provided. Inviaggiocommons assumed (based on copyrigh",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:San_Lorenzo_facciata.jpg"
+   }
+  },
+  {
+   "id": "w155968530",
+   "name": {
+    "de": "Osservatorio Astronomico di Capodimonte",
+    "tr": "Parco dell'Osservatorio Astronomico di Capodimonte",
+    "en": "Astronomical Observatory of Capodimonte"
+   },
+   "lat": 40.86326,
+   "lon": 14.25596,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 71,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.oacn.inaf.it/",
+   "wikidata": "Q2034636",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/67/Observatory_Capodimonte.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "JoAnn Miller from Mexico City, Mexico",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Observatory_Capodimonte.jpg"
+   }
+  },
+  {
+   "id": "w123153059",
+   "name": {
+    "de": "San Paolo Maggiore",
+    "tr": "Basilica di San Paolo Maggiore",
+    "en": "San Paolo Maggiore"
+   },
+   "lat": 40.85134,
+   "lon": 14.25697,
+   "cats": [
+    "religion"
+   ],
+   "pop": 75,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.sanpaolomaggiore.it/basilica.html",
+   "wikidata": "Q693174",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Basilica_di_San_Paolo_Maggiore_%28Napoli%29%2C_facciata_01.jpg/960px-Basilica_di_San_Paolo_Maggiore_%28Napoli%29%2C_facciata_01.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Mongolo1984",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Paolo_Maggiore_(Napoli),_facciata_01.jpg"
+   }
+  },
+  {
+   "id": "w261249895",
+   "name": {
+    "de": "Gesù Nuovo",
+    "tr": "Chiesa del Gesù Nuovo",
+    "en": "Church of Gesù Nuovo"
+   },
+   "lat": 40.84761,
+   "lon": 14.25184,
+   "cats": [
+    "religion"
+   ],
+   "pop": 81,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q718774",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Facciata_della_chiesa_del_Ges%C3%B9_Nuovo_%28Napoli%29_-_BW_2013-05-16.jpg/960px-Facciata_della_chiesa_del_Ges%C3%B9_Nuovo_%28Napoli%29_-_BW_2013-05-16.jpg",
+    "w": 800,
+    "h": 706,
+    "by": "Berthold Werner",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Facciata_della_chiesa_del_Ges%C3%B9_Nuovo_(Napoli)_-_BW_2013-05-16.jpg"
+   }
+  },
+  {
+   "id": "w29509497",
+   "name": {
+    "de": "Santa Maria della Sanità",
+    "tr": "Basilica di Santa Maria della Sanità",
+    "en": "Santa Maria della Sanità, Naples"
+   },
+   "lat": 40.85972,
+   "lon": 14.24899,
+   "cats": [
+    "religion"
+   ],
+   "pop": 69,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q514901",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/SantaMariaSanit%C3%A0Facciata.jpg/960px-SantaMariaSanit%C3%A0Facciata.jpg",
+    "w": 800,
+    "h": 860,
+    "by": "operapropria",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:SantaMariaSanit%C3%A0Facciata.jpg"
+   }
+  },
+  {
+   "id": "w183749303",
+   "name": {
+    "de": "Chiesa di San Giorgio Maggiore",
+    "tr": "San Giorgio Maggiore",
+    "en": "San Giorgio Maggiore, Naples"
+   },
+   "lat": 40.8497,
+   "lon": 14.26073,
+   "cats": [
+    "religion"
+   ],
+   "pop": 70,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q281957",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Napoli_-_Chiesa_di_San_Giorgio_Maggiore.jpg/960px-Napoli_-_Chiesa_di_San_Giorgio_Maggiore.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Armando Mancini",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Napoli_-_Chiesa_di_San_Giorgio_Maggiore.jpg"
+   }
+  },
+  {
+   "id": "w248486206",
+   "name": {
+    "de": "San Giacomo degli Spagnoli",
+    "tr": "Chiesa di San Giacomo degli Spagnoli",
+    "en": "San Giacomo degli Spagnoli"
+   },
+   "lat": 40.84063,
+   "lon": 14.25015,
+   "cats": [
+    "religion"
+   ],
+   "pop": 66,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q955081",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Portale_Spagn.jpg/960px-Portale_Spagn.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Baku",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Portale_Spagn.jpg"
+   }
+  },
+  {
+   "id": "r12409454",
+   "name": {
+    "de": "Santa Maria del Carmine Maggiore",
+    "tr": "Basilica Santuario di Santa Maria del Carmine Maggiore",
+    "en": "Santa Maria del Carmine"
+   },
+   "lat": 40.84671,
+   "lon": 14.26797,
+   "cats": [
+    "religion"
+   ],
+   "pop": 73,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q717930",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Santa_Maria_del_Carmine_Maggiore_%28Naples%29.jpg/960px-Santa_Maria_del_Carmine_Maggiore_%28Naples%29.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "it:User:Maurizio rea",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Carmine_Maggiore_(Naples).jpg"
+   }
+  },
+  {
+   "id": "w29509820",
+   "name": {
+    "de": "Santissima Annunziata Maggiore",
+    "tr": "Chiesa della Santissima Annunziata maggiore",
+    "en": "Santissima Annunziata Maggiore, Naples"
+   },
+   "lat": 40.85105,
+   "lon": 14.26533,
+   "cats": [
+    "religion"
+   ],
+   "pop": 70,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1256490",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Basilica_della_Santissima_Annunziata_Maggiore_Naples.jpg/960px-Basilica_della_Santissima_Annunziata_Maggiore_Naples.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Alex Ranaldi",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Basilica_della_Santissima_Annunziata_Maggiore_Naples.jpg"
+   }
+  },
+  {
+   "id": "w123028910",
+   "name": {
+    "de": "Girolamini",
+    "tr": "Chiesa dei Girolamini",
+    "en": "Girolamini"
+   },
+   "lat": 40.85207,
+   "lon": 14.25837,
+   "cats": [
+    "religion"
+   ],
+   "pop": 73,
+   "visit": 30,
+   "hours": "Tu-Fr 09:00-16:45,Sa-Su 08:30-12:45; Mo off",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1005
+     ]
+    ],
+    [
+     [
+      540,
+      1005
+     ]
+    ],
+    [
+     [
+      540,
+      1005
+     ]
+    ],
+    [
+     [
+      540,
+      1005
+     ]
+    ],
+    [
+     [
+      510,
+      765
+     ]
+    ],
+    [
+     [
+      510,
+      765
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.beniculturali.it/evento/dal-21-marzo-accesso-regolare-alla-chiesa-dei-girolamini",
+   "wikidata": "Q289414",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Napoli_-_Chiesa_dei_Girolamini.jpg/960px-Napoli_-_Chiesa_dei_Girolamini.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Armando Mancini",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Napoli_-_Chiesa_dei_Girolamini.jpg"
+   }
+  },
+  {
+   "id": "w248515230",
+   "name": {
+    "de": "San Ferdinando",
+    "tr": "Chiesa di San Ferdinando",
+    "en": "Church of San Ferdinando, Naples"
+   },
+   "lat": 40.83769,
+   "lon": 14.2488,
+   "cats": [
+    "religion"
+   ],
+   "pop": 64,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1255667",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Napoli_s_Ferdinando_1040518.JPG/960px-Napoli_s_Ferdinando_1040518.JPG",
+    "w": 800,
+    "h": 756,
+    "by": "Lalupa",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Napoli_s_Ferdinando_1040518.JPG"
+   }
+  },
+  {
+   "id": "r62884",
+   "name": {
+    "de": "Real Albergo dei Poveri",
+    "tr": "Real Albergo dei Poveri",
+    "en": "Ospedale L'Albergo Reale dei Poveri"
+   },
+   "lat": 40.86345,
+   "lon": 14.26548,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 70,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q221640",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/72/Albergo_dei_Poveri_%28Naples%29.jpg",
+    "w": 800,
+    "h": 612,
+    "by": "Unknown authorUnknown author",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Albergo_dei_Poveri_(Naples).jpg"
+   }
+  },
+  {
+   "id": "n2612127266",
+   "name": {
+    "de": "Gran Caffè Gambrinus",
+    "tr": "Gran Caffè Gambrinus",
+    "en": "Caffè Gambrinus, Naples"
+   },
+   "lat": 40.83672,
+   "lon": 14.24851,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 73,
+   "visit": 40,
+   "hours": "Mo-Su 08:00-23:00; PH closed",
+   "week": [
+    [
+     [
+      480,
+      1380
+     ]
+    ],
+    [
+     [
+      480,
+      1380
+     ]
+    ],
+    [
+     [
+      480,
+      1380
+     ]
+    ],
+    [
+     [
+      480,
+      1380
+     ]
+    ],
+    [
+     [
+      480,
+      1380
+     ]
+    ],
+    [
+     [
+      480,
+      1380
+     ]
+    ],
+    [
+     [
+      480,
+      1380
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://grancaffegambrinus.com/",
+   "wikidata": "Q2932919",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Napoli_-_Il_Bar_Gambrinus.jpg/960px-Napoli_-_Il_Bar_Gambrinus.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Armando Mancini",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Napoli_-_Il_Bar_Gambrinus.jpg"
+   }
+  },
+  {
+   "id": "w158945390",
+   "name": {
+    "de": "Porta Capuana",
+    "tr": "Capuana Kapısı",
+    "en": "Porta Capuana"
+   },
+   "lat": 40.85442,
+   "lon": 14.26546,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 70,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q834089",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Porta_Capuana_2025.jpg/960px-Porta_Capuana_2025.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "August Dominus",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Porta_Capuana_2025.jpg"
+   }
+  },
+  {
+   "id": "w209119070",
+   "name": {
+    "de": "Basilica dell'Incoronata Madre del Buon Consiglio",
+    "tr": "Basilica dell'Incoronata Madre del Buon Consiglio",
+    "en": "Madre del Buon Consiglio"
+   },
+   "lat": 40.86472,
+   "lon": 14.24702,
+   "cats": [
+    "religion"
+   ],
+   "pop": 70,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q677362",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Madre_del_Buon_Consiglio_%28Naples%29_01.jpg/960px-Madre_del_Buon_Consiglio_%28Naples%29_01.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Bernard Gagnon",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Madre_del_Buon_Consiglio_(Naples)_01.jpg"
+   }
+  },
+  {
+   "id": "w248688357",
+   "name": {
+    "de": "Sant’Anna dei Lombardi",
+    "tr": "Chiesa di Sant'Anna dei Lombardi",
+    "en": "Sant'Anna dei Lombardi"
+   },
+   "lat": 40.8447,
+   "lon": 14.25071,
+   "cats": [
+    "religion"
+   ],
+   "pop": 69,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1256559",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/AnnaL.jpg/960px-AnnaL.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Baku",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:AnnaL.jpg"
+   }
+  },
+  {
+   "id": "w270103233",
+   "name": {
+    "de": "San Gregorio Armeno",
+    "tr": "Chiesa di San Gregorio Armeno",
+    "en": "San Gregorio Armeno"
+   },
+   "lat": 40.84964,
+   "lon": 14.25761,
+   "cats": [
+    "religion"
+   ],
+   "pop": 74,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1255785",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Iglesia_de_San_Gregorio_Armeno%2C_N%C3%A1poles%2C_Italia%2C_2023-03-25%2C_DD_86-88_HDR.jpg/960px-Iglesia_de_San_Gregorio_Armeno%2C_N%C3%A1poles%2C_Italia%2C_2023-03-25%2C_DD_86-88_HDR.jpg",
+    "w": 800,
+    "h": 682,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Gregorio_Armeno,_N%C3%A1poles,_Italia,_2023-03-25,_DD_86-88_HDR.jpg"
+   }
+  },
+  {
+   "id": "w270240996",
+   "name": {
+    "de": "Port'Alba",
+    "tr": "Port'Alba",
+    "en": "Port'Alba, Naples"
+   },
+   "lat": 40.84944,
+   "lon": 14.25078,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 67,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1239540",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/cd/PortAlbaNaples4.JPG",
+    "w": 800,
+    "h": 1516,
+    "by": "IlSistemone",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:PortAlbaNaples4.JPG"
+   }
+  },
+  {
+   "id": "w287855529",
+   "name": {
+    "de": "Pio Monte della Misericordia",
+    "tr": "Pio Monte della Misericordia",
+    "en": "Pio Monte della Misericordia"
+   },
+   "lat": 40.85181,
+   "lon": 14.26035,
+   "cats": [
+    "religion"
+   ],
+   "pop": 76,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3737242",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/PioMonteMisericordiaNaples.jpg/960px-PioMonteMisericordiaNaples.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "IlSistemone",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:PioMonteMisericordiaNaples.jpg"
+   }
+  },
+  {
+   "id": "n2866685547",
+   "name": {
+    "de": "Catacombe di San Gennaro",
+    "tr": "Catacombe di San Gennaro",
+    "en": "Catacombs of San Gennaro"
+   },
+   "lat": 40.86378,
+   "lon": 14.24706,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 74,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.catacombedinapoli.it/",
+   "wikidata": "Q3663206",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Catacombe_di_San_Gennaro_023.jpg/960px-Catacombe_di_San_Gennaro_023.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Dominik Matus",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Catacombe_di_San_Gennaro_023.jpg"
+   }
+  },
+  {
+   "id": "n13789450953",
+   "name": {
+    "de": "Santa Maria Donnaregina Vecchia",
+    "tr": "Santa Maria Donnaregina Vecchia",
+    "en": "Santa Maria Donna Regina Vecchia"
+   },
+   "lat": 40.85458,
+   "lon": 14.25853,
+   "cats": [
+    "museum"
+   ],
+   "pop": 46,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1256210",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Donnaregina_Vecchia1.jpg",
+    "w": 800,
+    "h": 1089,
+    "by": "AlessandroDM",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Donnaregina_Vecchia1.jpg"
+   }
+  },
+  {
+   "id": "w288219065",
+   "name": {
+    "de": "Chiesa di Sant'Antonio Abate",
+    "tr": "Chiesa di Sant'Antonio Abate",
+    "en": "Church of Sant'Antonio Abate"
+   },
+   "lat": 40.86116,
+   "lon": 14.26507,
+   "cats": [
+    "religion"
+   ],
+   "pop": 59,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q616403",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Facciata_Abate2.JPG/960px-Facciata_Abate2.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Baku",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Facciata_Abate2.JPG"
+   }
+  },
+  {
+   "id": "n3683555296",
+   "name": {
+    "de": "Palazzo delle Arti di Napoli",
+    "tr": "Palazzo delle Arti Napoli",
+    "en": "Museo PAN"
+   },
+   "lat": 40.83678,
+   "lon": 14.23694,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 59,
+   "visit": 90,
+   "hours": "Mo-Fr 09:30-20:30; Sa-Su 09:30-21:00",
+   "week": [
+    [
+     [
+      570,
+      1230
+     ]
+    ],
+    [
+     [
+      570,
+      1230
+     ]
+    ],
+    [
+     [
+      570,
+      1230
+     ]
+    ],
+    [
+     [
+      570,
+      1230
+     ]
+    ],
+    [
+     [
+      570,
+      1230
+     ]
+    ],
+    [
+     [
+      570,
+      1260
+     ]
+    ],
+    [
+     [
+      570,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.palazzoartinapoli.net/",
+   "wikidata": "Q1228306",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Palazzo_Carafa_di_Roccella_100_2893.JPG/960px-Palazzo_Carafa_di_Roccella_100_2893.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Johnnyrotten",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Carafa_di_Roccella_100_2893.JPG"
+   }
+  },
+  {
+   "id": "n13810374911",
+   "name": {
+    "de": "Nationalmuseum von San Martino",
+    "tr": "Museo nazionale di San Martino",
+    "en": "Museo Nazionale di San Martino"
+   },
+   "lat": 40.8436,
+   "lon": 14.24102,
+   "cats": [
+    "museum"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3329345",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Napoli_s_Martino_QDP_1050019.JPG/960px-Napoli_s_Martino_QDP_1050019.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Lalupa",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Napoli_s_Martino_QDP_1050019.JPG"
+   }
+  },
+  {
+   "id": "w35396816",
+   "name": {
+    "de": "Villa Floridiana",
+    "tr": "Parco Villa Floridiana",
+    "en": "Villa Floridiana"
+   },
+   "lat": 40.84058,
+   "lon": 14.23065,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 67,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q718315",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Villa_floridiana02.jpg/960px-Villa_floridiana02.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "http://www.everyfoto.com",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Villa_floridiana02.jpg"
+   }
+  },
+  {
+   "id": "w183334570",
+   "name": {
+    "de": "Santa Maria degli Angeli a Pizzofalcone",
+    "tr": "Chiesa di Santa Maria degli Angeli a Pizzofalcone",
+    "en": "Santa Maria degli Angeli a Pizzofalcone"
+   },
+   "lat": 40.83534,
+   "lon": 14.24448,
+   "cats": [
+    "religion"
+   ],
+   "pop": 60,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q719093",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Napoli_-_Chiesa_di_Santa_Maria_degli_Angeli_a_Pizzofalcone4.jpg/960px-Napoli_-_Chiesa_di_Santa_Maria_degli_Angeli_a_Pizzofalcone4.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Armando Mancini",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Napoli_-_Chiesa_di_Santa_Maria_degli_Angeli_a_Pizzofalcone4.jpg"
+   }
+  },
+  {
+   "id": "w183710784",
+   "name": {
+    "de": "Chiesa di Santa Maria Egiziaca a Pizzofalcone",
+    "tr": "Chiesa di Santa Maria Egiziaca a Pizzofalcone",
+    "en": "Santa Maria Egiziaca a Pizzofalcone, Naples"
+   },
+   "lat": 40.83415,
+   "lon": 14.24701,
+   "cats": [
+    "religion"
+   ],
+   "pop": 58,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1256222",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/EgiziacaPizzo2.jpg/960px-EgiziacaPizzo2.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Baku",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:EgiziacaPizzo2.jpg"
+   }
+  },
+  {
+   "id": "w253496296",
+   "name": {
+    "de": "Porta Nolana",
+    "tr": "Porta Nolana",
+    "en": "Porta Nolana"
+   },
+   "lat": 40.85032,
+   "lon": 14.26792,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 64,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1239397",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Porta_Nolana%2C_Napoli.jpg/960px-Porta_Nolana%2C_Napoli.jpg",
+    "w": 800,
+    "h": 518,
+    "by": "Sergioizzo",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Porta_Nolana,_Napoli.jpg"
+   }
+  },
+  {
+   "id": "w267071762",
+   "name": {
+    "de": "Kirche der heiligen Philippus und Jakobus in Neapel",
+    "tr": "Santi Filippo e Giacomo",
+    "en": "Santi Filippo e Giacomo, Naples"
+   },
+   "lat": 40.84879,
+   "lon": 14.25722,
+   "cats": [
+    "religion"
+   ],
+   "pop": 62,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1256446",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Fachada_Filippo_e_Giacomo_03.JPG/960px-Fachada_Filippo_e_Giacomo_03.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Miguel Hermoso Cuesta",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fachada_Filippo_e_Giacomo_03.JPG"
+   }
+  },
+  {
+   "id": "w270097736",
+   "name": {
+    "de": "Santa Maria delle Anime del Purgatorio ad Arco",
+    "tr": "Chiesa di Santa Maria delle Anime del Purgatorio ad Arco",
+    "en": "Purgatorio ad Arco, Naples"
+   },
+   "lat": 40.85064,
+   "lon": 14.25569,
+   "cats": [
+    "religion"
+   ],
+   "pop": 67,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1256356",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Napoli_-_Purgatorio_ad_Arco_1030822-3.JPG/960px-Napoli_-_Purgatorio_ad_Arco_1030822-3.JPG",
+    "w": 800,
+    "h": 730,
+    "by": "Lalupa",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Napoli_-_Purgatorio_ad_Arco_1030822-3.JPG"
+   }
+  },
+  {
+   "id": "w288081368",
+   "name": {
+    "de": "Santi Apostoli",
+    "tr": "Chiesa dei Santi Apostoli",
+    "en": "Santi Apostoli"
+   },
+   "lat": 40.85469,
+   "lon": 14.26039,
+   "cats": [
+    "religion"
+   ],
+   "pop": 60,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1256429",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Napoli_-_Santi_Apostoli_3600.jpg/960px-Napoli_-_Santi_Apostoli_3600.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Phyrexian",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Napoli_-_Santi_Apostoli_3600.jpg"
+   }
+  },
+  {
+   "id": "w349249586",
+   "name": {
+    "de": "Villa Comunale",
+    "tr": "Villa Comunale",
+    "en": "Villa Comunale"
+   },
+   "lat": 40.8327,
+   "lon": 14.23368,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 66,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1415098",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Interno_della_Villa_Nazionale.jpg/960px-Interno_della_Villa_Nazionale.jpg",
+    "w": 800,
+    "h": 470,
+    "by": "Unknown authorUnknown author",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Interno_della_Villa_Nazionale.jpg"
+   }
+  },
+  {
+   "id": "r10244327",
+   "name": {
+    "de": "Centro Direzionale",
+    "tr": "Centro Direzionale di Napoli",
+    "en": "Centro Direzionale"
+   },
+   "lat": 40.85815,
+   "lon": 14.28114,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 74,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q646019",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Centro_Direzionale_-_Napoli.jpg/960px-Centro_Direzionale_-_Napoli.jpg",
+    "w": 800,
+    "h": 536,
+    "by": "Salvatore Serafino from Napoli, Italia",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Centro_Direzionale_-_Napoli.jpg"
+   }
+  },
+  {
+   "id": "n5294455978",
+   "name": {
+    "de": "Quartieri Spagnoli",
+    "tr": "Quartieri Spagnoli",
+    "en": "Quartieri Spagnoli"
+   },
+   "lat": 40.84148,
+   "lon": 14.24642,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 73,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1351547",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/%28Explored%29_Laundry_day_in_Naples_%286018066134%29.jpg/960px-%28Explored%29_Laundry_day_in_Naples_%286018066134%29.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Jeroen Bennink from Amsterdam, The Netherlands",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:(Explored)_Laundry_day_in_Naples_(6018066134).jpg"
+   }
+  },
+  {
+   "id": "n10766356202",
+   "name": {
+    "de": "Pizzofalcone",
+    "tr": "Pizzofalcone",
+    "en": "Pizzofalcone"
+   },
+   "lat": 40.83158,
+   "lon": 14.24667,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 69,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1236912",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Napoli_%282012%29_-Vista_di_Pizzofalcone%2C_Santa_Lucia%2C_piazza_Plebiscito_e_delle_pendici_del_Vomero_sulla_vigna_di_san_Martino_-_by_RaBoe_158.jpg/960px-Napoli_%282012%29_-Vista_di_Pizzofalcone%2C_Santa_Lucia%2C_piazza_Plebiscito_e_delle_pendici_del_Vomero_sulla_vigna_di_san_Martino_-_by_RaBoe_158.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "© Ra Boe / Wikipedia",
+    "lic": "CC BY-SA 3.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Napoli_(2012)_-Vista_di_Pizzofalcone,_Santa_Lucia,_piazza_Plebiscito_e_delle_pendici_del_Vomero_sulla_vigna_di_san_Martino_-_by_RaBoe_158.jpg"
+   }
+  },
+  {
+   "id": "w166243077",
+   "name": {
+    "de": "Sant’Angelo a Nilo",
+    "tr": "Chiesa di Sant'Angelo a Nilo",
+    "en": "Sant'Angelo a Nilo"
+   },
+   "lat": 40.84835,
+   "lon": 14.2556,
+   "cats": [
+    "religion"
+   ],
+   "pop": 60,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1256549",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/S_Angelo_a_Nilo_1030730.JPG/960px-S_Angelo_a_Nilo_1030730.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Lalupa",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:S_Angelo_a_Nilo_1030730.JPG"
+   }
+  },
+  {
+   "id": "w183334567",
+   "name": {
+    "de": "Chiesa di San Nicola alla Carità",
+    "tr": "Chiesa di San Nicola alla Carità",
+    "en": "San Nicola alla Carità, Naples"
+   },
+   "lat": 40.84546,
+   "lon": 14.2489,
+   "cats": [
+    "religion"
+   ],
+   "pop": 56,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q774851",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Nicola_Carit%C3%A04.jpg/960px-Nicola_Carit%C3%A04.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Baku",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nicola_Carit%C3%A04.jpg"
+   }
+  },
+  {
+   "id": "w183340573",
+   "name": {
+    "de": "Chiesa di Santa Caterina a Chiaia",
+    "tr": "Chiesa di Santa Caterina a Chiaia",
+    "en": "Santa Caterina a Chiaia"
+   },
+   "lat": 40.83522,
+   "lon": 14.24194,
+   "cats": [
+    "religion"
+   ],
+   "pop": 60,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1256144",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Santa_Caterina%2C_Naples.jpg/960px-Santa_Caterina%2C_Naples.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Baku",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Santa_Caterina,_Naples.jpg"
+   }
+  },
+  {
+   "id": "w183749378",
+   "name": {
+    "de": "Santa Maria della Pace (Neapel)",
+    "tr": "Santa Maria della Pace",
+    "en": "Santa Maria della Pace, Naples"
+   },
+   "lat": 40.8523,
+   "lon": 14.26199,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 58,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1256324",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/SantaMariaPaceNapoli2.jpg/960px-SantaMariaPaceNapoli2.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "IlSistemone",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:SantaMariaPaceNapoli2.jpg"
+   }
+  },
+  {
+   "id": "w183944425",
+   "name": {
+    "de": "Concezione a Montecalvario",
+    "tr": "Santa Maria della Concezione a Montecalvario",
+    "en": "Santa Maria della Concezione a Montecalvario, Naples"
+   },
+   "lat": 40.8428,
+   "lon": 14.24616,
+   "cats": [
+    "religion"
+   ],
+   "pop": 55,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q868687",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/EsternoConcezioneMont.jpg/960px-EsternoConcezioneMont.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Carlo Raso",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:EsternoConcezioneMont.jpg"
+   }
+  },
+  {
+   "id": "n3733540789",
+   "name": {
+    "de": "Museo nazionale della ceramica Duca di Martina",
+    "tr": "Museo nazionale della ceramica Duca di Martina",
+    "en": "Museo Nazionale della Ceramica Duca di Martina"
+   },
+   "lat": 40.83942,
+   "lon": 14.2301,
+   "cats": [
+    "museum"
+   ],
+   "pop": 56,
+   "visit": 90,
+   "hours": "We-Su 08:30-16:15; Tu off",
+   "week": [
+    [],
+    [],
+    [
+     [
+      510,
+      975
+     ]
+    ],
+    [
+     [
+      510,
+      975
+     ]
+    ],
+    [
+     [
+      510,
+      975
+     ]
+    ],
+    [
+     [
+      510,
+      975
+     ]
+    ],
+    [
+     [
+      510,
+      975
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.polomusealecampania.beniculturali.it/index.php/il-museo",
+   "wikidata": "Q3868424",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Villa_floridiana02.jpg/960px-Villa_floridiana02.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "http://www.everyfoto.com",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Villa_floridiana02.jpg"
+   }
+  },
+  {
+   "id": "n8125035463",
+   "name": {
+    "de": "Sanità",
+    "tr": "Rione Sanità",
+    "en": "Rione Sanità"
+   },
+   "lat": 40.85764,
+   "lon": 14.25196,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 68,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1114092",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Rione_Sanit%C3%A0_%28Naples%29.jpg/960px-Rione_Sanit%C3%A0_%28Naples%29.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Alexandre",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rione_Sanit%C3%A0_(Naples).jpg"
+   }
+  },
+  {
+   "id": "w29428054",
+   "name": {
+    "de": "Botanischer Garten von Neapel",
+    "tr": "Orto Botanico di Napoli",
+    "en": "Botanical Garden of Naples"
+   },
+   "lat": 40.86255,
+   "lon": 14.2625,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 57,
+   "visit": 60,
+   "hours": "Mo,We,Fr 09:00-14:00; Tu,Th 09:00-16:00; Sa-Su off",
+   "week": [
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q848422",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Napoli_-_Real_orto_botanico.jpg/960px-Napoli_-_Real_orto_botanico.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Armando Mancini",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Napoli_-_Real_orto_botanico.jpg"
+   }
+  },
+  {
+   "id": "n3465967210",
+   "name": {
+    "de": "Pizzofalcone",
+    "tr": "Monte Echia",
+    "en": "Monte Echia"
+   },
+   "lat": 40.83123,
+   "lon": 14.24792,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 63,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2794197",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Pizzofalcone.jpg/960px-Pizzofalcone.jpg",
+    "w": 800,
+    "h": 530,
+    "by": "Sordelli",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pizzofalcone.jpg"
+   }
+  },
+  {
+   "id": "n10686502863",
+   "name": {
+    "de": "Capodimonte",
+    "tr": "Capodimonte",
+    "en": "Capodimonte"
+   },
+   "lat": 40.86518,
+   "lon": 14.24844,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 33,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q858208",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/NapoliCapodimonteDaSanMartino.jpg/960px-NapoliCapodimonteDaSanMartino.jpg",
+    "w": 800,
+    "h": 1106,
+    "by": "MM",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:NapoliCapodimonteDaSanMartino.jpg"
+   }
+  },
+  {
+   "id": "w183334565",
+   "name": {
+    "de": "Porta San Gennaro",
+    "tr": "Porta San Gennaro",
+    "en": "Porta San Gennaro"
+   },
+   "lat": 40.8551,
+   "lon": 14.25613,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 57,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1239408",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Porta_San_Gennaro_2012.jpg/960px-Porta_San_Gennaro_2012.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "ho visto nina volare",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Porta_San_Gennaro_2012.jpg"
+   }
+  },
+  {
+   "id": "n9522414870",
+   "name": {
+    "de": "Borgo Sant'Antonio Abate",
+    "tr": "Borgo Sant'Antonio Abate",
+    "en": "Borgo Sant'Antonio Abate"
+   },
+   "lat": 40.85642,
+   "lon": 14.26567,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 53,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3642538",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/54/Borgo_Sant%27Anonio_Abate_foto_di_Marco_D%27Antonio.jpg",
+    "w": 800,
+    "h": 1219,
+    "by": "Mark1000 (Marco d'Antonio)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Borgo_Sant%27Anonio_Abate_foto_di_Marco_D%27Antonio.jpg"
+   }
+  },
+  {
+   "id": "r9391853",
+   "name": {
+    "de": "Real Bosco di Capodimonte",
+    "tr": "Real Bosco di Capodimonte",
+    "en": "Capodimonte park"
+   },
+   "lat": 40.87426,
+   "lon": 14.25583,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 53,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://capodimonte.cultura.gov.it/",
+   "wikidata": "Q3895569",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Parco_di_Capodimonte._0269.JPG/960px-Parco_di_Capodimonte._0269.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Giuseppe Guida",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parco_di_Capodimonte._0269.JPG"
+   }
+  },
+  {
+   "id": "n2762632324",
+   "name": {
+    "de": "Römisches Theater von Neapel",
+    "tr": "Roma Tiyatrosu, Neapolis",
+    "en": "Roman Theatre of Neapolis"
+   },
+   "lat": 40.85231,
+   "lon": 14.25652,
+   "cats": [
+    "history"
+   ],
+   "pop": 28,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2202658",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/CaveaAnticaglia.jpg/960px-CaveaAnticaglia.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "CityClass",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:CaveaAnticaglia.jpg"
+   }
+  },
+  {
+   "id": "n3466005069",
+   "name": {
+    "de": "Gallerie d'Italia",
+    "tr": "Gallerie d'Italia",
+    "en": "Gallerie d'Italia"
+   },
+   "lat": 40.84042,
+   "lon": 14.24881,
+   "cats": [
+    "museum"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-18:00; Sa-Su 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.gallerieditalia.com/it/napoli/",
+   "wikidata": "Q3757772",
+   "img": null
+  },
+  {
+   "id": "n5280124543",
+   "name": {
+    "de": "Galleria dell'Accademia",
+    "tr": "Galleria e Gipsoteca dell'Accademia",
+    "en": "Naples Academy of Fine Arts"
+   },
+   "lat": 40.85157,
+   "lon": 14.25095,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": "Tu-Fr 09:30-15:00",
+   "week": [
+    [],
+    [
+     [
+      570,
+      900
+     ]
+    ],
+    [
+     [
+      570,
+      900
+     ]
+    ],
+    [
+     [
+      570,
+      900
+     ]
+    ],
+    [
+     [
+      570,
+      900
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3757741",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/AccademiaBelleArtiNaples2.jpg/960px-AccademiaBelleArtiNaples2.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "IlSistemone",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:AccademiaBelleArtiNaples2.jpg"
+   }
+  },
+  {
+   "id": "n13789450952",
+   "name": {
+    "de": "Diözesanmuseum von Neapel",
+    "tr": "Museo Diocesano",
+    "en": "Diocesan Museum of Naples"
+   },
+   "lat": 40.85387,
+   "lon": 14.25883,
+   "cats": [
+    "museum"
+   ],
+   "pop": 51,
+   "visit": 90,
+   "hours": "Mo,We-Sa 09:30-16:30; Su 09:30-14:00",
+   "week": [
+    [
+     [
+      570,
+      990
+     ]
+    ],
+    [],
+    [
+     [
+      570,
+      990
+     ]
+    ],
+    [
+     [
+      570,
+      990
+     ]
+    ],
+    [
+     [
+      570,
+      990
+     ]
+    ],
+    [
+     [
+      570,
+      990
+     ]
+    ],
+    [
+     [
+      570,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3868276",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Santa_Maria_Donnaregina-Napoli.JPG/960px-Santa_Maria_Donnaregina-Napoli.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Adam91",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Santa_Maria_Donnaregina-Napoli.JPG"
+   }
+  },
+  {
+   "id": "n13789755439",
+   "name": {
+    "de": "Museo delle Carrozze",
+    "tr": "Museo delle Carrozze",
+    "en": "Museo delle Carrozze"
+   },
+   "lat": 40.8355,
+   "lon": 14.233,
+   "cats": [
+    "museum"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q22814838",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/VillaPignatelliMuseoCarrozze.jpg/960px-VillaPignatelliMuseoCarrozze.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "IlSistemone",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:VillaPignatelliMuseoCarrozze.jpg"
+   }
+  },
+  {
+   "id": "n13915431230",
+   "name": {
+    "de": "Museo artistico industriale Filippo Palizzi",
+    "tr": "Museo artistico industriale Filippo Palizzi",
+    "en": "Museo artistico industriale 'Filippo Palizzi'"
+   },
+   "lat": 40.83423,
+   "lon": 14.24836,
+   "cats": [
+    "museum"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3867742",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Museo_Indus.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Baku",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_Indus.jpg"
+   }
+  },
+  {
+   "id": "w79299088",
+   "name": {
+    "de": "Chiostro delle Clarisse",
+    "tr": "Chiostro delle Clarisse",
+    "en": "Chiostro delle Clarisse"
+   },
+   "lat": 40.84597,
+   "lon": 14.25319,
+   "cats": [
+    "museum",
+    "park",
+    "nature"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": "Mo-Sa 09:30-17:30+; Su 10:00-14:30+",
+   "week": [
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      870
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q21192700",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Naples_santa_chiara_cloitre_trav%C3%A9e_centrale.JPG/960px-Naples_santa_chiara_cloitre_trav%C3%A9e_centrale.JPG",
+    "w": 800,
+    "h": 545,
+    "by": "Velvet",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Naples_santa_chiara_cloitre_trav%C3%A9e_centrale.JPG"
+   }
+  },
+  {
+   "id": "w1122261408",
+   "name": {
+    "de": "Castello Aselmeyer",
+    "tr": "Castello Aselmeyer",
+    "en": "Château Aselmeyer"
+   },
+   "lat": 40.83876,
+   "lon": 14.23282,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 28,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q604040",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/68/Castello_Aselmeyer%2C_a_private_palace_built_by_the_architect_Lamont_Young_in_the_Neo-Gothic_style.jpg",
+    "w": 800,
+    "h": 766,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Castello_Aselmeyer,_a_private_palace_built_by_the_architect_Lamont_Young_in_the_Neo-Gothic_style.jpg"
+   }
+  },
+  {
+   "id": "n4194078289",
+   "name": {
+    "de": "Galleria Borbonica",
+    "tr": "Galleria Borbonica",
+    "en": "Galleria Borbonica"
+   },
+   "lat": 40.83548,
+   "lon": 14.24628,
+   "cats": [
+    "museum"
+   ],
+   "pop": 60,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.galleriaborbonica.com",
+   "wikidata": "Q4000489",
+   "img": null
+  },
+  {
+   "id": "n2785675445",
+   "name": {
+    "de": "Museum der Anatomie",
+    "tr": "Museo di anatomia umana",
+    "en": "Anatomical Museum, Naples"
+   },
+   "lat": 40.85337,
+   "lon": 14.25556,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.musa.unicampania.it/index.php/le-sezioni/anatomia",
+   "wikidata": "Q1123095",
+   "img": null
+  },
+  {
+   "id": "n5370523028",
+   "name": {
+    "de": "Fontana dei Papiri",
+    "tr": "Fontana dei Papiri",
+    "en": "Fontana dei Papiri"
+   },
+   "lat": 40.83493,
+   "lon": 14.25164,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 25,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1534326",
+   "img": null
+  },
+  {
+   "id": "n9069159717",
+   "name": {
+    "de": "Obelisco - Meridiana",
+    "tr": "Obelisco - Meridiana",
+    "en": "Obelisco - Meridiana"
+   },
+   "lat": 40.83282,
+   "lon": 14.2289,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 25,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q56323322",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Obelisco_Villa_comunale.jpg/960px-Obelisco_Villa_comunale.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Baku",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Obelisco_Villa_comunale.jpg"
+   }
+  },
+  {
+   "id": "n10035118930",
+   "name": {
+    "de": "Colli Aminei",
+    "tr": "Colli Aminei",
+    "en": "Colli Aminei"
+   },
+   "lat": 40.8684,
+   "lon": 14.23411,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 49,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3683078",
+   "img": null
+  },
+  {
+   "id": "n13287788568",
+   "name": {
+    "de": "Musei Universitari di Mineralogia, Zoologia ed Antropologia",
+    "tr": "Musei Universitari di Mineralogia, Zoologia ed Antropologia",
+    "en": "Centro Musei delle Scienze Naturali e Fisiche"
+   },
+   "lat": 40.84667,
+   "lon": 14.25651,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Tu,We,Fr 09:00-13:30; Mo,Th 09:00-13:30, 14:15-16:30",
+   "week": [
+    [
+     [
+      540,
+      810
+     ],
+     [
+      855,
+      990
+     ]
+    ],
+    [
+     [
+      540,
+      810
+     ]
+    ],
+    [
+     [
+      540,
+      810
+     ]
+    ],
+    [
+     [
+      540,
+      810
+     ],
+     [
+      855,
+      990
+     ]
+    ],
+    [
+     [
+      540,
+      810
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.museiscienzenaturaliefisiche.it/",
+   "wikidata": "Q3664864",
+   "img": null
+  },
+  {
+   "id": "w267077343",
+   "name": {
+    "de": "Museo Universitario di Paleontologia",
+    "tr": "Museo Universitario di Paleontologia",
+    "en": "Paleontology museum of Naples"
+   },
+   "lat": 40.8468,
+   "lon": 14.25837,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Tu,We,Fr 09:00-13:30; Mo,Th 09:00-13:30, 14:15-16:30",
+   "week": [
+    [
+     [
+      540,
+      810
+     ],
+     [
+      855,
+      990
+     ]
+    ],
+    [
+     [
+      540,
+      810
+     ]
+    ],
+    [
+     [
+      540,
+      810
+     ]
+    ],
+    [
+     [
+      540,
+      810
+     ],
+     [
+      855,
+      990
+     ]
+    ],
+    [
+     [
+      540,
+      810
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.museiscienzenaturaliefisiche.it/it/musei/museo-di-paleontologia.html",
+   "wikidata": "Q3868220",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/77/Complesso_Marcellino.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Baku",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Complesso_Marcellino.jpg"
+   }
+  },
+  {
+   "id": "w436159430",
+   "name": {
+    "de": "Forte di Vigliena",
+    "tr": "Forte di Vigliena",
+    "en": "Forte di Vigliena"
+   },
+   "lat": 40.83779,
+   "lon": 14.29648,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 25,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3748692",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Torre_del_forte_di_Vigliena.jpg/960px-Torre_del_forte_di_Vigliena.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Ferdinando Scala",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Torre_del_forte_di_Vigliena.jpg"
+   }
+  },
+  {
+   "id": "n4394926693",
+   "name": {
+    "de": "Ospedale delle Bambole",
+    "tr": "Ospedale delle Bambole",
+    "en": "Ospedale delle Bambole"
+   },
+   "lat": 40.84974,
+   "lon": 14.25868,
+   "cats": [
+    "museum"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": "Mo-Fr 14:30-18:30; Tu,Th 10:00-14:30; Sa 10:00-12:00",
+   "week": [
+    [
+     [
+      870,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      870
+     ]
+    ],
+    [
+     [
+      870,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      870
+     ]
+    ],
+    [
+     [
+      870,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://ospedaledellebambole.it/",
+   "wikidata": "Q86664226",
+   "img": null
+  },
+  {
+   "id": "n5370523008",
+   "name": {
+    "de": "Fontana dei Leoni",
+    "tr": "Fontana dei Leoni",
+    "en": "Fontana dei Leoni"
+   },
+   "lat": 40.83536,
+   "lon": 14.25062,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 22,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1002731",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Anonima5.jpg/960px-Anonima5.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Baku",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Anonima5.jpg"
+   }
+  },
+  {
+   "id": "n10685872641",
+   "name": {
+    "de": "Doganella",
+    "tr": "Doganella",
+    "en": "Doganella"
+   },
+   "lat": 40.86963,
+   "lon": 14.2846,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3712536",
+   "img": null
+  },
+  {
+   "id": "n12548707833",
+   "name": {
+    "de": "Museo San Giuseppe dei Nudi",
+    "tr": "Museo San Giuseppe dei Nudi",
+    "en": "Museo San Giuseppe dei Nudi"
+   },
+   "lat": 40.85294,
+   "lon": 14.24794,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.sangiuseppedeinudi.org/",
+   "wikidata": "Q140291914",
+   "img": null
+  },
+  {
+   "id": "n13813622751",
+   "name": {
+    "de": "Museo Orientale Umberto Scerrato",
+    "tr": "Museo Orientale Umberto Scerrato",
+    "en": "Museo Orientale Umberto Scerrato"
+   },
+   "lat": 40.8312,
+   "lon": 14.24434,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Mo-Su closed; PH closed",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://museorientale.unior.it/",
+   "wikidata": "Q16580532",
+   "img": null
+  },
+  {
+   "id": "w339324910",
+   "name": {
+    "de": "Monumento ai Caduti del Mare",
+    "tr": "Monumento ai Caduti del Mare",
+    "en": "Monumento ai Caduti del Mare"
+   },
+   "lat": 40.83146,
+   "lon": 14.24125,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 22,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q56323312",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Napoli_-_Colonna_spezzata2.jpg/960px-Napoli_-_Colonna_spezzata2.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Armando Mancini",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Napoli_-_Colonna_spezzata2.jpg"
+   }
+  },
+  {
+   "id": "n2601104325",
+   "name": {
+    "de": "Museo Hermann Nitsch",
+    "tr": "Museo Hermann Nitsch",
+    "en": "Museo Archivio/Laboratorio per le Arti Contemporanee Hermann Nitsch"
+   },
+   "lat": 40.85027,
+   "lon": 14.24812,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-19:00, Sa-Su 10:00-16:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museonitsch.org/it/",
+   "wikidata": "Q21552047",
+   "img": null
+  },
+  {
+   "id": "n2685752767",
+   "name": {
+    "de": "ARCA - Arte Religiosa Contemporanea",
+    "tr": "ARCA - Arte Religiosa Contemporanea",
+    "en": "ARCA - Museum of Contemporary Religious Art"
+   },
+   "lat": 40.84397,
+   "lon": 14.25294,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q21551893",
+   "img": null
+  },
+  {
+   "id": "n2916165379",
+   "name": {
+    "de": "Scavi di Santa Maria di Agnone",
+    "tr": "Scavi di Santa Maria di Agnone",
+    "en": "Scavi di Santa Maria di Agnone"
+   },
+   "lat": 40.8538,
+   "lon": 14.26168,
+   "cats": [
+    "history"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3673617",
+   "img": null
+  },
+  {
+   "id": "n4281257105",
+   "name": {
+    "de": "Museo Fondazione PLART - Plastiche e Arte",
+    "tr": "Museo Fondazione PLART - Plastiche e Arte",
+    "en": "Museo Fondazione PLART - Plastiche e Arte"
+   },
+   "lat": 40.83621,
+   "lon": 14.23233,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.fondazioneplart.it/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n5157946200",
+   "name": {
+    "de": "Fontana delle Conchiglie",
+    "tr": "Fontana delle Conchiglie",
+    "en": "Fontana delle Conchiglie"
+   },
+   "lat": 40.83586,
+   "lon": 14.25187,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3747401",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Fontana_conciglia.JPG/960px-Fontana_conciglia.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Baku",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fontana_conciglia.JPG"
+   }
+  },
+  {
+   "id": "n5223459922",
+   "name": {
+    "de": "Galeria Lia Rumma",
+    "tr": "Galeria Lia Rumma",
+    "en": "Lia Rumma Gallery"
+   },
+   "lat": 40.83287,
+   "lon": 14.24273,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu-Sa 11:00-13:30, 14:30-19:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      810
+     ],
+     [
+      870,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      810
+     ],
+     [
+      870,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      810
+     ],
+     [
+      870,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      810
+     ],
+     [
+      870,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      810
+     ],
+     [
+      870,
+      1140
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://liarumma.it/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n5325449120",
+   "name": {
+    "de": "Rione Carità",
+    "tr": "Rione Carità",
+    "en": "Rione Carità"
+   },
+   "lat": 40.84179,
+   "lon": 14.2507,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 17,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3936279",
+   "img": null
+  },
+  {
+   "id": "n7045296374",
+   "name": {
+    "de": "Museodivino",
+    "tr": "Museodivino",
+    "en": "Museodivino"
+   },
+   "lat": 40.84773,
+   "lon": 14.25405,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.museodivinonapoli.it/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n7175603427",
+   "name": {
+    "de": "Museo Della Pace",
+    "tr": "Museo Della Pace",
+    "en": "Museo Della Pace"
+   },
+   "lat": 40.84002,
+   "lon": 14.25346,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n8866314829",
+   "name": {
+    "de": "LAPIS Museum - Museo dell'Acqua Napoli",
+    "tr": "LAPIS Museum - Museo dell'Acqua Napoli",
+    "en": "LAPIS Museum - Museo dell'Acqua Napoli"
+   },
+   "lat": 40.8503,
+   "lon": 14.2546,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.lapismuseum.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n9989549223",
+   "name": {
+    "de": "Frullone",
+    "tr": "Frullone",
+    "en": "Frullone"
+   },
+   "lat": 40.88392,
+   "lon": 14.22863,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 17,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q132445120",
+   "img": null
+  },
+  {
+   "id": "n10855692439",
+   "name": {
+    "de": "Casa Morra",
+    "tr": "Casa Morra",
+    "en": "Casa Morra"
+   },
+   "lat": 40.85422,
+   "lon": 14.24324,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu-Fr 10:00-18:00; Sa 10:00-14:00; Su-Mo off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.fondazionemorra.org/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12085972000",
+   "name": {
+    "de": "Museo Tessile",
+    "tr": "Museo Tessile",
+    "en": "Museo Tessile"
+   },
+   "lat": 40.85887,
+   "lon": 14.27549,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12206971413",
+   "name": {
+    "de": "Complesso Museale dell'Augustissima Arciconfraternita dei Pellegrini",
+    "tr": "Complesso Museale dell'Augustissima Arciconfraternita dei Pellegrini",
+    "en": "Museum Complex of the Most August Confraternity of Pilgrims"
+   },
+   "lat": 40.84733,
+   "lon": 14.24771,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://museodeipellegrini.it/",
+   "wikidata": "Q21551964",
+   "img": null
+  },
+  {
+   "id": "n12344123297",
+   "name": {
+    "de": "Museo di Napoli",
+    "tr": "Museo di Napoli",
+    "en": "Museo di Napoli"
+   },
+   "lat": 40.85473,
+   "lon": 14.24582,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "\"on appointment\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://museodinapoli.wordpress.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12607645579",
+   "name": {
+    "de": "Mu - Casa Museo Murolo",
+    "tr": "Mu - Casa Museo Murolo",
+    "en": "Mu - Casa Museo Murolo"
+   },
+   "lat": 40.84271,
+   "lon": 14.23395,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Fr-Sa 10:00-18:30, Su 10:00-13:30",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      810
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.casamuseomurolo.it/#",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13141276875",
+   "name": {
+    "de": "Jago Museum",
+    "tr": "Jago Museum",
+    "en": "Jago Museum"
+   },
+   "lat": 40.85641,
+   "lon": 14.25604,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://jago.art/museum/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13176976115",
+   "name": {
+    "de": "Resti del Complesso di San Gaudioso",
+    "tr": "Resti del Complesso di San Gaudioso",
+    "en": "Complesso di San Gaudioso"
+   },
+   "lat": 40.85252,
+   "lon": 14.25375,
+   "cats": [
+    "history"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3685209",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Arco_San_Gaudioso%2C_Cosimo_Fanzago.jpg/960px-Arco_San_Gaudioso%2C_Cosimo_Fanzago.jpg",
+    "w": 800,
+    "h": 1203,
+    "by": "Pinotto992",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arco_San_Gaudioso,_Cosimo_Fanzago.jpg"
+   }
+  },
+  {
+   "id": "n13186655245",
+   "name": {
+    "de": "Museo dello Scudillo",
+    "tr": "Museo dello Scudillo",
+    "en": "Museo dello Scudillo"
+   },
+   "lat": 40.86325,
+   "lon": 14.2327,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13789450946",
+   "name": {
+    "de": "Farmacia Storica degli Incurabili",
+    "tr": "Farmacia Storica degli Incurabili",
+    "en": "Farmacia Storica degli Incurabili"
+   },
+   "lat": 40.85411,
+   "lon": 14.25524,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.museoartisanitarie.it/03a_farmacia.html",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13994420162",
+   "name": {
+    "de": "casa sanità. memorie nel futuro",
+    "tr": "casa sanità. memorie nel futuro",
+    "en": "casa sanità. memorie nel futuro"
+   },
+   "lat": 40.8594,
+   "lon": 14.2499,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w37346941",
+   "name": {
+    "de": "Parco del Poggio",
+    "tr": "Parco del Poggio",
+    "en": "Parco del Poggio"
+   },
+   "lat": 40.8668,
+   "lon": 14.23987,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3895502",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/ParcoPoggioNaples2.jpg/960px-ParcoPoggioNaples2.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "IlSistemone",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ParcoPoggioNaples2.jpg"
+   }
+  },
+  {
+   "id": "w161979905",
+   "name": {
+    "de": "Parco di Via Nicolardi",
+    "tr": "Parco di Via Nicolardi",
+    "en": "Parco di Via Nicolardi"
+   },
+   "lat": 40.87527,
+   "lon": 14.23856,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3895576",
+   "img": null
+  },
+  {
+   "id": "w358680506",
+   "name": {
+    "de": "Museo della Fondazione Nunziatella",
+    "tr": "Museo della Fondazione Nunziatella",
+    "en": "Museo della Fondazione Nunziatella"
+   },
+   "lat": 40.8332,
+   "lon": 14.24414,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w557108938",
+   "name": {
+    "de": "Museo tattile-olfattivo",
+    "tr": "Museo tattile-olfattivo",
+    "en": "Museo tattile-olfattivo"
+   },
+   "lat": 40.86335,
+   "lon": 14.26255,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w1169442497",
+   "name": {
+    "de": "Ponte romano",
+    "tr": "Ponte romano",
+    "en": "Roman bridge"
+   },
+   "lat": 40.85123,
+   "lon": 14.23678,
+   "cats": [
+    "history"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3908181",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Ponte_romano1.jpg/960px-Ponte_romano1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Baku",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ponte_romano1.jpg"
+   }
+  },
+  {
+   "id": "r3622561",
+   "name": {
+    "de": "Convento di San Domenico Maggiore",
+    "tr": "Convento di San Domenico Maggiore",
+    "en": "Convento di San Domenico Maggiore"
+   },
+   "lat": 40.84911,
+   "lon": 14.2535,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n9576504812",
+   "name": {
+    "de": "Rione Antignano",
+    "tr": "Rione Antignano",
+    "en": "Rione Antignano"
+   },
+   "lat": 40.8478,
+   "lon": 14.22794,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 14,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3936277",
+   "img": null
+  },
+  {
+   "id": "n12892644422",
+   "name": {
+    "de": "Stadera",
+    "tr": "Stadera",
+    "en": "Stadera"
+   },
+   "lat": 40.8752,
+   "lon": 14.30315,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 11,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q134722463",
+   "img": null
+  },
+  {
+   "id": "n4309168118",
+   "name": {
+    "de": "Acquario di Napoli",
+    "tr": "Acquario di Napoli",
+    "en": "Naples Aquarium"
+   },
+   "lat": 40.83273,
+   "lon": 14.23552,
+   "cats": [
+    "park"
+   ],
+   "pop": 5,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.szn.it/index.php/it/acquario/la-storia",
+   "wikidata": "Q131310134",
+   "img": null
+  },
+  {
+   "id": "n4974403259",
+   "name": {
+    "de": "Belvedere",
+    "tr": "Belvedere",
+    "en": "Belvedere"
+   },
+   "lat": 40.8655,
+   "lon": 14.25036,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w912500344",
+   "name": {
+    "de": "Vittorio Emanuele II",
+    "tr": "Vittorio Emanuele II",
+    "en": "Equestrian statue of Vittorio Emanuele II"
+   },
+   "lat": 40.8437,
+   "lon": 14.25551,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q21141651",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Vittorio_Emanuele_II_statua_Piazza_Bovio_Napoli_B.jpg/960px-Vittorio_Emanuele_II_statua_Piazza_Bovio_Napoli_B.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Xerse",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vittorio_Emanuele_II_statua_Piazza_Bovio_Napoli_B.jpg"
+   }
+  },
+  {
+   "id": "w914334439",
+   "name": {
+    "de": "Monumento ad Armando Diaz",
+    "tr": "Monumento ad Armando Diaz",
+    "en": "Equestrian statue of Armando Diaz"
+   },
+   "lat": 40.83227,
+   "lon": 14.23036,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q21141638",
+   "img": null
+  }
+ ],
+ "fingerprint": "b5dc441253ec",
+ "updated": "2026-11-28"
+}

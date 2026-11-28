@@ -1,0 +1,3664 @@
+{
+ "slug": "venedig",
+ "country": "IT",
+ "tz": "Europe/Rome",
+ "demo": false,
+ "name": {
+  "de": "Venedig",
+  "tr": "Venedik",
+  "en": "Venice"
+ },
+ "center": [
+  45.436,
+  12.3361
+ ],
+ "pois": [
+  {
+   "id": "w138800932",
+   "name": {
+    "de": "Markusdom",
+    "tr": "San Marco Bazilikası",
+    "en": "St Mark's Basilica"
+   },
+   "lat": 45.43456,
+   "lon": 12.33984,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 100,
+   "visit": 30,
+   "hours": "Oct 29-Apr 15,Apr 16-Oct 27 Mo-Sa 09:30-17:00; Oct 29-Apr 15 Su 14:00-16:30; Apr 16-Oct 27 Su 14:00-17:00",
+   "week": [
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      840,
+      990
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.basilicasanmarco.it/",
+   "wikidata": "Q172988",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Venice_-_St._Marc%27s_Basilica_01.jpg/960px-Venice_-_St._Marc%27s_Basilica_01.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Nino Barbieri",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Venice_-_St._Marc%27s_Basilica_01.jpg"
+   }
+  },
+  {
+   "id": "r2289364",
+   "name": {
+    "de": "Rialtobrücke",
+    "tr": "Rialto Köprüsü",
+    "en": "Rialto Bridge"
+   },
+   "lat": 45.43804,
+   "lon": 12.33593,
+   "cats": [
+    "monument"
+   ],
+   "pop": 94,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q52505",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Rialto_2025_4.jpg/960px-Rialto_2025_4.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "kallerna",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rialto_2025_4.jpg"
+   }
+  },
+  {
+   "id": "w138803225",
+   "name": {
+    "de": "Seufzerbrücke",
+    "tr": "Ahlar Köprüsü",
+    "en": "Bridge of Sighs"
+   },
+   "lat": 45.43406,
+   "lon": 12.34086,
+   "cats": [
+    "monument"
+   ],
+   "pop": 94,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q52517",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Antonio_Contin_-_Ponte_dei_sospiri_%28Venice%29.jpg/960px-Antonio_Contin_-_Ponte_dei_sospiri_%28Venice%29.jpg",
+    "w": 800,
+    "h": 510,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Antonio_Contin_-_Ponte_dei_sospiri_(Venice).jpg"
+   }
+  },
+  {
+   "id": "w172349507",
+   "name": {
+    "de": "Markusplatz",
+    "tr": "San Marco Meydanı",
+    "en": "St. Mark's Square"
+   },
+   "lat": 45.43426,
+   "lon": 12.33851,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 94,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q217527",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Piazza_San_Marco_%28Venice%29_at_night-msu-2021-6449-.jpg/960px-Piazza_San_Marco_%28Venice%29_at_night-msu-2021-6449-.jpg",
+    "w": 800,
+    "h": 575,
+    "by": "Matthias Süßen",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Piazza_San_Marco_(Venice)_at_night-msu-2021-6449-.jpg"
+   }
+  },
+  {
+   "id": "w138801509",
+   "name": {
+    "de": "Santa Maria della Salute",
+    "tr": "Santa Maria della Salute Bazilikası",
+    "en": "Santa Maria della Salute"
+   },
+   "lat": 45.43057,
+   "lon": 12.33472,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 91,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q52531",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Santa_Maria_della_Salute_from_Hotel_Monaco.jpg/960px-Santa_Maria_della_Salute_from_Hotel_Monaco.jpg",
+    "w": 800,
+    "h": 1201,
+    "by": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Santa_Maria_della_Salute_from_Hotel_Monaco.jpg"
+   }
+  },
+  {
+   "id": "n251501878",
+   "name": {
+    "de": "Teatro La Fenice",
+    "tr": "Fenice Tiyatrosu",
+    "en": "Teatro La Fenice"
+   },
+   "lat": 45.43371,
+   "lon": 12.33386,
+   "cats": [
+    "monument"
+   ],
+   "pop": 88,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.teatrolafenice.it/",
+   "wikidata": "Q223942",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Teatro_La_Fenice_%28Venice%29_-_Facade.jpg/960px-Teatro_La_Fenice_%28Venice%29_-_Facade.jpg",
+    "w": 800,
+    "h": 760,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Teatro_La_Fenice_(Venice)_-_Facade.jpg"
+   }
+  },
+  {
+   "id": "n895805118",
+   "name": {
+    "de": "Gallerie dell'Accademia",
+    "tr": "Accademia",
+    "en": "Accademia Gallery"
+   },
+   "lat": 45.43137,
+   "lon": 12.32809,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 88,
+   "visit": 90,
+   "hours": "Tu-Su 08:15-19:15; Mo 08:15-14:00",
+   "week": [
+    [
+     [
+      495,
+      840
+     ]
+    ],
+    [
+     [
+      495,
+      1155
+     ]
+    ],
+    [
+     [
+      495,
+      1155
+     ]
+    ],
+    [
+     [
+      495,
+      1155
+     ]
+    ],
+    [
+     [
+      495,
+      1155
+     ]
+    ],
+    [
+     [
+      495,
+      1155
+     ]
+    ],
+    [
+     [
+      495,
+      1155
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.gallerieaccademia.it/en",
+   "wikidata": "Q338330",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Accademia_%28Venice%29.jpg/960px-Accademia_%28Venice%29.jpg",
+    "w": 800,
+    "h": 724,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Accademia_(Venice).jpg"
+   }
+  },
+  {
+   "id": "w206333242",
+   "name": {
+    "de": "Biblioteca Marciana",
+    "tr": "Biblioteca Marciana",
+    "en": "Marciana National Library"
+   },
+   "lat": 45.43348,
+   "lon": 12.33923,
+   "cats": [
+    "monument"
+   ],
+   "pop": 86,
+   "visit": 25,
+   "hours": "Mo-Fr 08:00-19:00; Sa 08:00-13:30; Su off",
+   "week": [
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      810
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://marciana.venezia.sbn.it",
+   "wikidata": "Q578460",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Libreria_Marciana_Venezia_sera.jpg/960px-Libreria_Marciana_Venezia_sera.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Libreria_Marciana_Venezia_sera.jpg"
+   }
+  },
+  {
+   "id": "w162227289",
+   "name": {
+    "de": "Ca’ d’Oro",
+    "tr": "Ca' d'Oro",
+    "en": "Ca' d'Oro"
+   },
+   "lat": 45.44088,
+   "lon": 12.33391,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 85,
+   "visit": 90,
+   "hours": "Mo 09:00-14:00; Tu-Su 09:00-19:00; Jan 01 off; Dec 25 off",
+   "week": [
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://polomusealeveneto.beniculturali.it/musei/galleria-giorgio-franchetti-alla-ca-doro",
+   "wikidata": "Q820872",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Ca%27_d%27Oro_facciata.jpg/960px-Ca%27_d%27Oro_facciata.jpg",
+    "w": 800,
+    "h": 702,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ca%27_d%27Oro_facciata.jpg"
+   }
+  },
+  {
+   "id": "n2189685759",
+   "name": {
+    "de": "Arsenal",
+    "tr": "Venedik Tersanesi",
+    "en": "Venetian Arsenal"
+   },
+   "lat": 45.43543,
+   "lon": 12.35334,
+   "cats": [
+    "monument"
+   ],
+   "pop": 87,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "arsenale.comune.venezia.it",
+   "wikidata": "Q1262248",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Arsenal_-_Venice%2C_Italy_-_panoramio.jpg/960px-Arsenal_-_Venice%2C_Italy_-_panoramio.jpg",
+    "w": 800,
+    "h": 554,
+    "by": "Sergey Ashmarin",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arsenal_-_Venice,_Italy_-_panoramio.jpg"
+   }
+  },
+  {
+   "id": "w138841819",
+   "name": {
+    "de": "Santa Maria Gloriosa dei Frari",
+    "tr": "Frari Santa Maria Gloriosa Bazilikası",
+    "en": "Santa Maria Gloriosa dei Frari"
+   },
+   "lat": 45.43687,
+   "lon": 12.32636,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 83,
+   "visit": 30,
+   "hours": "Mo-Sa 09:00-18:00; Su 13:00-18:00",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      780,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.basilicadeifrari.it/",
+   "wikidata": "Q224961",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Facade_of_Santa_Maria_Gloriosa_dei_Frari_%28Venice%29.jpg/960px-Facade_of_Santa_Maria_Gloriosa_dei_Frari_%28Venice%29.jpg",
+    "w": 800,
+    "h": 732,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Facade_of_Santa_Maria_Gloriosa_dei_Frari_(Venice).jpg"
+   }
+  },
+  {
+   "id": "w154856677",
+   "name": {
+    "de": "Il Redentore",
+    "tr": "Il Redentore",
+    "en": "Il Redentore"
+   },
+   "lat": 45.42495,
+   "lon": 12.33238,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 80,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q830807",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Chiesa_del_Redentore_%28Venice%29.jpg/960px-Chiesa_del_Redentore_%28Venice%29.jpg",
+    "w": 800,
+    "h": 620,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chiesa_del_Redentore_(Venice).jpg"
+   }
+  },
+  {
+   "id": "w138804537",
+   "name": {
+    "de": "San Giorgio Maggiore",
+    "tr": "San Giorgio Maggiore Kilisesi",
+    "en": "Church of San Giorgio Maggiore"
+   },
+   "lat": 45.42937,
+   "lon": 12.34331,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 80,
+   "visit": 30,
+   "hours": "Mo-Su 07:00-18:00",
+   "week": [
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q713558",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Basilica_di_San_Giorgio_Maggiore_%28Venice%29.jpg/960px-Basilica_di_San_Giorgio_Maggiore_%28Venice%29.jpg",
+    "w": 800,
+    "h": 601,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Giorgio_Maggiore_(Venice).jpg"
+   }
+  },
+  {
+   "id": "r2382783",
+   "name": {
+    "de": "Ca’ Pesaro",
+    "tr": "Ca' Pesaro",
+    "en": "Ca' Pesaro"
+   },
+   "lat": 45.44097,
+   "lon": 12.33152,
+   "cats": [
+    "museum"
+   ],
+   "pop": 76,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q756807",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Ca%27Pesaro_di_Baldassarre_Longhena_facciata_sul_Canal_Grande.jpg/960px-Ca%27Pesaro_di_Baldassarre_Longhena_facciata_sul_Canal_Grande.jpg",
+    "w": 800,
+    "h": 593,
+    "by": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ca%27Pesaro_di_Baldassarre_Longhena_facciata_sul_Canal_Grande.jpg"
+   }
+  },
+  {
+   "id": "w216882411",
+   "name": {
+    "de": "Cannaregio",
+    "tr": "Cannaregio",
+    "en": "Cannaregio"
+   },
+   "lat": 45.4438,
+   "lon": 12.32814,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 79,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q52423",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Canale_di_Cannaregio_-_Viewed_from_Grand_Canal.jpg/960px-Canale_di_Cannaregio_-_Viewed_from_Grand_Canal.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Canale_di_Cannaregio_-_Viewed_from_Grand_Canal.jpg"
+   }
+  },
+  {
+   "id": "r1927025",
+   "name": {
+    "de": "Ca’ Rezzonico",
+    "tr": "Ca' Rezzonico",
+    "en": "Ca' Rezzonico"
+   },
+   "lat": 45.43354,
+   "lon": 12.32655,
+   "cats": [
+    "museum"
+   ],
+   "pop": 80,
+   "visit": 90,
+   "hours": "Apr-Oct 10:00-18:00; Apr-Oct Tu off; Nov-Mar We-Mo 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://carezzonico.visitmuve.it",
+   "wikidata": "Q1052171",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Ca%27_Rezzonico_%28Venice%29.jpg/960px-Ca%27_Rezzonico_%28Venice%29.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ca%27_Rezzonico_(Venice).jpg"
+   }
+  },
+  {
+   "id": "w153483298",
+   "name": {
+    "de": "Santi Giovanni e Paolo",
+    "tr": "Santi Giovanni ve Paolo Kilisesi",
+    "en": "Basilica of Saints John and Paul"
+   },
+   "lat": 45.43925,
+   "lon": 12.3422,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 80,
+   "visit": 30,
+   "hours": "Mo-Sa 09:00-18:00; Su 12:00-18:00",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q155225",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Basilica_dei_Santi_Giovanni_e_Paolo.jpg/960px-Basilica_dei_Santi_Giovanni_e_Paolo.jpg",
+    "w": 800,
+    "h": 614,
+    "by": "kallerna",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Basilica_dei_Santi_Giovanni_e_Paolo.jpg"
+   }
+  },
+  {
+   "id": "w173619525",
+   "name": {
+    "de": "Palazzo Grassi",
+    "tr": "Palazzo Grassi",
+    "en": "Palazzo Grassi"
+   },
+   "lat": 45.43377,
+   "lon": 12.32794,
+   "cats": [
+    "museum"
+   ],
+   "pop": 77,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.palazzograssi.it",
+   "wikidata": "Q907964",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Palais_Grassi.jpg/960px-Palais_Grassi.jpg",
+    "w": 800,
+    "h": 528,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Grassi.jpg"
+   }
+  },
+  {
+   "id": "w216882424",
+   "name": {
+    "de": "Dorsoduro",
+    "tr": "Dorsoduro",
+    "en": "Dorsoduro"
+   },
+   "lat": 45.43311,
+   "lon": 12.3233,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 77,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q52422",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Ponte_de_l%27Avogaria_%28Venice%29_-_Initio_del_rio_de_Malpaga.jpg/960px-Ponte_de_l%27Avogaria_%28Venice%29_-_Initio_del_rio_de_Malpaga.jpg",
+    "w": 800,
+    "h": 522,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ponte_de_l%27Avogaria_(Venice)_-_Initio_del_rio_de_Malpaga.jpg"
+   }
+  },
+  {
+   "id": "w162035005",
+   "name": {
+    "de": "San Zaccaria",
+    "tr": "Chiesa di San Zaccaria",
+    "en": "San Zaccaria"
+   },
+   "lat": 45.43471,
+   "lon": 12.3436,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 78,
+   "visit": 30,
+   "hours": "Mo-Sa 10:00-12:00, 16:00-18:00; Su 16:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      720
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [
+     [
+      960,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q794876",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Chiesa_di_San_Zaccaria_Venezia.jpg/960px-Chiesa_di_San_Zaccaria_Venezia.jpg",
+    "w": 800,
+    "h": 1270,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Zaccaria_Venezia.jpg"
+   }
+  },
+  {
+   "id": "n5366368715",
+   "name": {
+    "de": "Peggy Guggenheim Collection",
+    "tr": "Peggy Guggenheim Koleksiyonu",
+    "en": "Peggy Guggenheim Collection"
+   },
+   "lat": 45.4308,
+   "lon": 12.33154,
+   "cats": [
+    "art"
+   ],
+   "pop": 81,
+   "visit": 75,
+   "hours": "We-Mo 10:00-18:00, Tu off,Dec 25 off",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.guggenheim-venice.it/",
+   "wikidata": "Q1049033",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Pal_Venier_dei_Leone.jpg/960px-Pal_Venier_dei_Leone.jpg",
+    "w": 800,
+    "h": 526,
+    "by": "Abxbay",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pal_Venier_dei_Leone.jpg"
+   }
+  },
+  {
+   "id": "n13195470201",
+   "name": {
+    "de": "Ghetto",
+    "tr": "Ghetto di Venezia",
+    "en": "Venetian Ghetto"
+   },
+   "lat": 45.44536,
+   "lon": 12.32684,
+   "cats": [
+    "monument"
+   ],
+   "pop": 83,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.ghettovenezia.com/",
+   "wikidata": "Q649030",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Venetian_Ghetto_from_above.jpg/960px-Venetian_Ghetto_from_above.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "San Marco Venice",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Venetian_Ghetto_from_above.jpg"
+   }
+  },
+  {
+   "id": "w216882430",
+   "name": {
+    "de": "San Polo",
+    "tr": "San Polo",
+    "en": "San Polo"
+   },
+   "lat": 45.43797,
+   "lon": 12.32953,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 73,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q52429",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Campo_San_Polo_%28Venice%29.jpg/960px-Campo_San_Polo_%28Venice%29.jpg",
+    "w": 800,
+    "h": 357,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Campo_San_Polo_(Venice).jpg"
+   }
+  },
+  {
+   "id": "n4121738102",
+   "name": {
+    "de": "Museo Correr",
+    "tr": "Museo Correr",
+    "en": "Museo Correr"
+   },
+   "lat": 45.4336,
+   "lon": 12.33718,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 77,
+   "visit": 90,
+   "hours": "10:00-19:00; Nov-Mar 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1470912",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/8240_-_Venezia_-_San_Marco_dal_Museo_Correr_-_Foto_Giovanni_Dall%27Orto%2C_12-Aug-2006.jpg/960px-8240_-_Venezia_-_San_Marco_dal_Museo_Correr_-_Foto_Giovanni_Dall%27Orto%2C_12-Aug-2006.jpg",
+    "w": 800,
+    "h": 1207,
+    "by": "G.dallorto",
+    "lic": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:8240_-_Venezia_-_San_Marco_dal_Museo_Correr_-_Foto_Giovanni_Dall%27Orto,_12-Aug-2006.jpg"
+   }
+  },
+  {
+   "id": "w216882429",
+   "name": {
+    "de": "San Marco",
+    "tr": "San Marco",
+    "en": "San Marco"
+   },
+   "lat": 45.43491,
+   "lon": 12.33414,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 75,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q52427",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Isole_di_san_marco.png",
+    "w": 800,
+    "h": 625,
+    "by": "Abxbay",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Isole_di_san_marco.png"
+   }
+  },
+  {
+   "id": "w138800840",
+   "name": {
+    "de": "Santa Maria dei Miracoli",
+    "tr": "Chiesa di Santa Maria dei Miracoli",
+    "en": "Santa Maria dei Miracoli, Venice"
+   },
+   "lat": 45.4395,
+   "lon": 12.33924,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 74,
+   "visit": 30,
+   "hours": "Mo-Sa 10:30-16:30",
+   "week": [
+    [
+     [
+      630,
+      990
+     ]
+    ],
+    [
+     [
+      630,
+      990
+     ]
+    ],
+    [
+     [
+      630,
+      990
+     ]
+    ],
+    [
+     [
+      630,
+      990
+     ]
+    ],
+    [
+     [
+      630,
+      990
+     ]
+    ],
+    [
+     [
+      630,
+      990
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q533680",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Santa_Maria_dei_Miracoli_%28facciata%29.jpg/960px-Santa_Maria_dei_Miracoli_%28facciata%29.jpg",
+    "w": 800,
+    "h": 1202,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Santa_Maria_dei_Miracoli_(facciata).jpg"
+   }
+  },
+  {
+   "id": "w216882423",
+   "name": {
+    "de": "Castello",
+    "tr": "Castello",
+    "en": "Castello"
+   },
+   "lat": 45.43462,
+   "lon": 12.35039,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 74,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q52425",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Isole_di_castello.png/960px-Isole_di_castello.png",
+    "w": 800,
+    "h": 630,
+    "by": "Abxbay",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Isole_di_castello.png"
+   }
+  },
+  {
+   "id": "w216882432",
+   "name": {
+    "de": "Santa Croce",
+    "tr": "Santa Croce",
+    "en": "Santa Croce"
+   },
+   "lat": 45.4386,
+   "lon": 12.3238,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 70,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q52428",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/San_Simeone_Piccolo_%28Venice%29.jpg/960px-San_Simeone_Piccolo_%28Venice%29.jpg",
+    "w": 800,
+    "h": 1136,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:San_Simeone_Piccolo_(Venice).jpg"
+   }
+  },
+  {
+   "id": "w138843143",
+   "name": {
+    "de": "Scuola Grande di San Rocco",
+    "tr": "Scuola Grande di San Rocco",
+    "en": "Scuola Grande di San Rocco"
+   },
+   "lat": 45.43653,
+   "lon": 12.3253,
+   "cats": [
+    "museum"
+   ],
+   "pop": 75,
+   "visit": 90,
+   "hours": "Mo-Sa 09:30-17:30",
+   "week": [
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.scuolagrandesanrocco.it/",
+   "wikidata": "Q1270723",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Scuola_Grande_di_San_Rocco_%28Venice%29.jpg/960px-Scuola_Grande_di_San_Rocco_%28Venice%29.jpg",
+    "w": 800,
+    "h": 648,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Scuola_Grande_di_San_Rocco_(Venice).jpg"
+   }
+  },
+  {
+   "id": "w138800353",
+   "name": {
+    "de": "San Salvador",
+    "tr": "Chiesa di San Salvador",
+    "en": "San Salvador"
+   },
+   "lat": 45.43669,
+   "lon": 12.33654,
+   "cats": [
+    "religion"
+   ],
+   "pop": 71,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1028202",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Chiesa_di_San_Salvador.jpg/960px-Chiesa_di_San_Salvador.jpg",
+    "w": 800,
+    "h": 1088,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Salvador.jpg"
+   }
+  },
+  {
+   "id": "w138800730",
+   "name": {
+    "de": "San Pietro di Castello",
+    "tr": "Basilica di San Pietro di Castello",
+    "en": "San Pietro di Castello"
+   },
+   "lat": 45.43454,
+   "lon": 12.35986,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 72,
+   "visit": 30,
+   "hours": "Mo-Sa 10:30-17:00",
+   "week": [
+    [
+     [
+      630,
+      1020
+     ]
+    ],
+    [
+     [
+      630,
+      1020
+     ]
+    ],
+    [
+     [
+      630,
+      1020
+     ]
+    ],
+    [
+     [
+      630,
+      1020
+     ]
+    ],
+    [
+     [
+      630,
+      1020
+     ]
+    ],
+    [
+     [
+      630,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q945981",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/San_Pietro_di_Castello_%28Venice%29_Abside.jpg/960px-San_Pietro_di_Castello_%28Venice%29_Abside.jpg",
+    "w": 800,
+    "h": 470,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:San_Pietro_di_Castello_(Venice)_Abside.jpg"
+   }
+  },
+  {
+   "id": "w142378731",
+   "name": {
+    "de": "Madonna dell’Orto",
+    "tr": "Madonna dell'Orto",
+    "en": "Madonna dell'Orto"
+   },
+   "lat": 45.44652,
+   "lon": 12.33264,
+   "cats": [
+    "religion"
+   ],
+   "pop": 73,
+   "visit": 30,
+   "hours": "Mo-Sa 10:30-17:00",
+   "week": [
+    [
+     [
+      630,
+      1020
+     ]
+    ],
+    [
+     [
+      630,
+      1020
+     ]
+    ],
+    [
+     [
+      630,
+      1020
+     ]
+    ],
+    [
+     [
+      630,
+      1020
+     ]
+    ],
+    [
+     [
+      630,
+      1020
+     ]
+    ],
+    [
+     [
+      630,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q861436",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Madonna_dell%27Orto.jpg/960px-Madonna_dell%27Orto.jpg",
+    "w": 800,
+    "h": 975,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Madonna_dell%27Orto.jpg"
+   }
+  },
+  {
+   "id": "w138804531",
+   "name": {
+    "de": "San Francesco della Vigna",
+    "tr": "San Francesco della Vigna",
+    "en": "San Francesco della Vigna"
+   },
+   "lat": 45.43822,
+   "lon": 12.34808,
+   "cats": [
+    "religion"
+   ],
+   "pop": 70,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q946542",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/San_Francesco_della_vigna.jpg/960px-San_Francesco_della_vigna.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:San_Francesco_della_vigna.jpg"
+   }
+  },
+  {
+   "id": "w138842928",
+   "name": {
+    "de": "Santo Stefano",
+    "tr": "Santo Stefano di Venezia",
+    "en": "Santo Stefano"
+   },
+   "lat": 45.43366,
+   "lon": 12.33112,
+   "cats": [
+    "religion"
+   ],
+   "pop": 69,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q974832",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Campo_Santo_Stefano_%28Venice%29.jpg/960px-Campo_Santo_Stefano_%28Venice%29.jpg",
+    "w": 800,
+    "h": 551,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Campo_Santo_Stefano_(Venice).jpg"
+   }
+  },
+  {
+   "id": "w138843459",
+   "name": {
+    "de": "Santa Maria di Nazareth",
+    "tr": "Chiesa di Santa Maria di Nazareth",
+    "en": "Santa Maria degli Scalzi"
+   },
+   "lat": 45.44148,
+   "lon": 12.32195,
+   "cats": [
+    "religion"
+   ],
+   "pop": 69,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q748689",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Chiesa_degli_Scalzi_1_%287227498868%29-edit.jpg/960px-Chiesa_degli_Scalzi_1_%287227498868%29-edit.jpg",
+    "w": 800,
+    "h": 926,
+    "by": "Tony Hisgett, edited by MenkinAlRire (upright, centered, col.aberration, sharpne",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chiesa_degli_Scalzi_1_(7227498868)-edit.jpg"
+   }
+  },
+  {
+   "id": "n2249980982",
+   "name": {
+    "de": "Harry’s Bar",
+    "tr": "Harry's Bar",
+    "en": "Harry's Bar"
+   },
+   "lat": 45.43241,
+   "lon": 12.33726,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 77,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.harrysbarvenezia.com/",
+   "wikidata": "Q1586965",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Italy_-_Venice%2C_Harry%27s_Bar%2C_San_Marco.jpg/960px-Italy_-_Venice%2C_Harry%27s_Bar%2C_San_Marco.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Felix Haslimeier from Edinburgh, Scotland",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Italy_-_Venice,_Harry%27s_Bar,_San_Marco.jpg"
+   }
+  },
+  {
+   "id": "w118714648",
+   "name": {
+    "de": "Santa Maria del Rosario",
+    "tr": "Santa Maria del Rosario",
+    "en": "Gesuati"
+   },
+   "lat": 45.42954,
+   "lon": 12.32733,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 68,
+   "visit": 30,
+   "hours": "Mo-Sa 10:30-16:30",
+   "week": [
+    [
+     [
+      630,
+      990
+     ]
+    ],
+    [
+     [
+      630,
+      990
+     ]
+    ],
+    [
+     [
+      630,
+      990
+     ]
+    ],
+    [
+     [
+      630,
+      990
+     ]
+    ],
+    [
+     [
+      630,
+      990
+     ]
+    ],
+    [
+     [
+      630,
+      990
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.chorusvenezia.org/chiesa-di-santa-maria-del-rosario-gesuati",
+   "wikidata": "Q1093909",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Venezia_Gesuati_R01.jpg/960px-Venezia_Gesuati_R01.jpg",
+    "w": 800,
+    "h": 565,
+    "by": "Marc Ryckaert (MJJR)",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Venezia_Gesuati_R01.jpg"
+   }
+  },
+  {
+   "id": "w138801661",
+   "name": {
+    "de": "San Giorgio dei Greci",
+    "tr": "San Giorgio dei Greci",
+    "en": "San Giorgio dei Greci"
+   },
+   "lat": 45.43543,
+   "lon": 12.34483,
+   "cats": [
+    "religion"
+   ],
+   "pop": 72,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1784082",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Chiesa_di_S.Giorgio_dei_Greci.jpg/960px-Chiesa_di_S.Giorgio_dei_Greci.jpg",
+    "w": 800,
+    "h": 1097,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chiesa_di_S.Giorgio_dei_Greci.jpg"
+   }
+  },
+  {
+   "id": "w138804072",
+   "name": {
+    "de": "San Moisè",
+    "tr": "San Moisè",
+    "en": "San Moisè"
+   },
+   "lat": 45.43309,
+   "lon": 12.33615,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 70,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1068131",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/San_Moise_%28Venice%29.jpg/960px-San_Moise_%28Venice%29.jpg",
+    "w": 800,
+    "h": 746,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:San_Moise_(Venice).jpg"
+   }
+  },
+  {
+   "id": "r2317795",
+   "name": {
+    "de": "Punta della Dogana",
+    "tr": "Punta della Dogana",
+    "en": "Punta della Dogana"
+   },
+   "lat": 45.43072,
+   "lon": 12.33627,
+   "cats": [
+    "art"
+   ],
+   "pop": 73,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.palazzograssi.it/fr/about/les-lieux/punta-della-dogana/",
+   "wikidata": "Q2931413",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/0_Venise%2C_Canal_della_Giudecca%2C_Dogana%2C_Santa._Maria_della_Salute_et_Canal_Grande.JPG/960px-0_Venise%2C_Canal_della_Giudecca%2C_Dogana%2C_Santa._Maria_della_Salute_et_Canal_Grande.JPG",
+    "w": 800,
+    "h": 532,
+    "by": "Jean-Pol GRANDMONT",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:0_Venise,_Canal_della_Giudecca,_Dogana,_Santa._Maria_della_Salute_et_Canal_Grande.JPG"
+   }
+  },
+  {
+   "id": "w138804512",
+   "name": {
+    "de": "Santa Maria Formosa",
+    "tr": "Chiesa di Santa Maria Formosa",
+    "en": "Santa Maria Formosa"
+   },
+   "lat": 45.43703,
+   "lon": 12.34101,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 68,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1813687",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Santa_Maria_Formosa_Facciata_e_campanile.jpg/960px-Santa_Maria_Formosa_Facciata_e_campanile.jpg",
+    "w": 800,
+    "h": 685,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Santa_Maria_Formosa_Facciata_e_campanile.jpg"
+   }
+  },
+  {
+   "id": "w138800998",
+   "name": {
+    "de": "Santa Maria Zobenigo",
+    "tr": "Santa Maria Zobenigo",
+    "en": "Santa Maria Zobenigo"
+   },
+   "lat": 45.4326,
+   "lon": 12.3328,
+   "cats": [
+    "religion"
+   ],
+   "pop": 66,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q220811",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Chiesa_di_Santa_Maria_del_Giglio_Venezia.jpg/960px-Chiesa_di_Santa_Maria_del_Giglio_Venezia.jpg",
+    "w": 800,
+    "h": 1206,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chiesa_di_Santa_Maria_del_Giglio_Venezia.jpg"
+   }
+  },
+  {
+   "id": "w138801077",
+   "name": {
+    "de": "San Giovanni in Bragora",
+    "tr": "Chiesa di San Giovanni in Bragora",
+    "en": "San Giovanni in Bragora"
+   },
+   "lat": 45.43435,
+   "lon": 12.34699,
+   "cats": [
+    "religion"
+   ],
+   "pop": 66,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q521260",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Chiesa_di_San_Giovanni_in_Bragora_-_Venezia.jpg/960px-Chiesa_di_San_Giovanni_in_Bragora_-_Venezia.jpg",
+    "w": 800,
+    "h": 574,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Giovanni_in_Bragora_-_Venezia.jpg"
+   }
+  },
+  {
+   "id": "w138803298",
+   "name": {
+    "de": "Santa Maria della Pietà",
+    "tr": "Chiesa di Santa Maria della Pieta",
+    "en": "Santa Maria della Pietà"
+   },
+   "lat": 45.43419,
+   "lon": 12.34495,
+   "cats": [
+    "religion"
+   ],
+   "pop": 69,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1559661",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Chiesa_della_Piet%C3%A0_Venezia.jpg/960px-Chiesa_della_Piet%C3%A0_Venezia.jpg",
+    "w": 800,
+    "h": 1216,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chiesa_della_Piet%C3%A0_Venezia.jpg"
+   }
+  },
+  {
+   "id": "w138801674",
+   "name": {
+    "de": "Santi Apostoli",
+    "tr": "Chiesa dei Santi Apostoli",
+    "en": "Santi Apostoli"
+   },
+   "lat": 45.44051,
+   "lon": 12.33674,
+   "cats": [
+    "religion"
+   ],
+   "pop": 63,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2717786",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Santi_Apostoli_%28Exterieur%29.jpg/960px-Santi_Apostoli_%28Exterieur%29.jpg",
+    "w": 800,
+    "h": 1451,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Santi_Apostoli_(Exterieur).jpg"
+   }
+  },
+  {
+   "id": "w138802202",
+   "name": {
+    "de": "Scuola Grande di San Marco",
+    "tr": "Scuola Grande San Marco",
+    "en": "Scuola Grande di San Marco"
+   },
+   "lat": 45.43979,
+   "lon": 12.34151,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 67,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1273362",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Scuola_Grande_di_San_Marco_Ospedale_di_Venezia_facciata.jpg/960px-Scuola_Grande_di_San_Marco_Ospedale_di_Venezia_facciata.jpg",
+    "w": 800,
+    "h": 678,
+    "by": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Scuola_Grande_di_San_Marco_Ospedale_di_Venezia_facciata.jpg"
+   }
+  },
+  {
+   "id": "w138841862",
+   "name": {
+    "de": "San Nicolò dei Mendicoli",
+    "tr": "San Nicolò dei Mendicoli",
+    "en": "San Nicolò dei Mendicoli"
+   },
+   "lat": 45.43252,
+   "lon": 12.31591,
+   "cats": [
+    "religion"
+   ],
+   "pop": 63,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2483408",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Chiesa_di_San_Nicol%C3%B2_dei_Mendicoli_-_Venezia.jpg/960px-Chiesa_di_San_Nicol%C3%B2_dei_Mendicoli_-_Venezia.jpg",
+    "w": 800,
+    "h": 634,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Nicol%C3%B2_dei_Mendicoli_-_Venezia.jpg"
+   }
+  },
+  {
+   "id": "w138842015",
+   "name": {
+    "de": "San Pantalon",
+    "tr": "Chiesa di San Pantalon",
+    "en": "Chiesa di San Pantalon"
+   },
+   "lat": 45.43572,
+   "lon": 12.32478,
+   "cats": [
+    "religion"
+   ],
+   "pop": 68,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.sanpantalon.it",
+   "wikidata": "Q1093901",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Venezia_-_chiesa_di_San_Pantaleone.jpg/960px-Venezia_-_chiesa_di_San_Pantaleone.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Venezia_-_chiesa_di_San_Pantaleone.jpg"
+   }
+  },
+  {
+   "id": "w138843118",
+   "name": {
+    "de": "San Sebastiano",
+    "tr": "Chiesa di San Sebastian",
+    "en": "San Sebastiano"
+   },
+   "lat": 45.43199,
+   "lon": 12.32005,
+   "cats": [
+    "religion"
+   ],
+   "pop": 67,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q588559",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/San_Sebastiano_%28Venice%29_Facade.jpg/960px-San_Sebastiano_%28Venice%29_Facade.jpg",
+    "w": 800,
+    "h": 902,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:San_Sebastiano_(Venice)_Facade.jpg"
+   }
+  },
+  {
+   "id": "n895801921",
+   "name": {
+    "de": "Glasmuseum",
+    "tr": "Museo del Vetro",
+    "en": "Glass Museum"
+   },
+   "lat": 45.45662,
+   "lon": 12.35689,
+   "cats": [
+    "museum"
+   ],
+   "pop": 64,
+   "visit": 90,
+   "hours": "Apr-Oct: Mo-Su 10:00-18:00; Nov-Mar: Mo-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://museovetro.visitmuve.it/",
+   "wikidata": "Q3867986",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Glass_Museum_IMG_4295.JPG/960px-Glass_Museum_IMG_4295.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Deror avi",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Glass_Museum_IMG_4295.JPG"
+   }
+  },
+  {
+   "id": "w138803921",
+   "name": {
+    "de": "Santa Maria Assunta",
+    "tr": "I Gesuiti, Venedik",
+    "en": "I Gesuiti"
+   },
+   "lat": 45.44333,
+   "lon": 12.33914,
+   "cats": [
+    "religion"
+   ],
+   "pop": 66,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q46592",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Chiesa_dei_Gesuiti_Cannaregio_Venezia_facciata.jpg/960px-Chiesa_dei_Gesuiti_Cannaregio_Venezia_facciata.jpg",
+    "w": 800,
+    "h": 970,
+    "by": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chiesa_dei_Gesuiti_Cannaregio_Venezia_facciata.jpg"
+   }
+  },
+  {
+   "id": "w138804284",
+   "name": {
+    "de": "San Giovanni Crisostomo",
+    "tr": "San Giovanni Grisostomo",
+    "en": "San Giovanni Grisostomo, Venice"
+   },
+   "lat": 45.43916,
+   "lon": 12.33725,
+   "cats": [
+    "religion"
+   ],
+   "pop": 62,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q915746",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Chiesa_di_San_Giovanni_Grisostomo.jpg/960px-Chiesa_di_San_Giovanni_Grisostomo.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Giovanni_Grisostomo.jpg"
+   }
+  },
+  {
+   "id": "w138841815",
+   "name": {
+    "de": "San Nicola da Tolentino",
+    "tr": "San Nicola da Tolentino",
+    "en": "Tolentini"
+   },
+   "lat": 45.43757,
+   "lon": 12.32205,
+   "cats": [
+    "religion"
+   ],
+   "pop": 61,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2219891",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Chiesa_di_San_Nicola_da_Tolentino_%28Venice%29.jpg/960px-Chiesa_di_San_Nicola_da_Tolentino_%28Venice%29.jpg",
+    "w": 800,
+    "h": 553,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Nicola_da_Tolentino_(Venice).jpg"
+   }
+  },
+  {
+   "id": "r4817102",
+   "name": {
+    "de": "Sant’Elena",
+    "tr": "Sant'Elena",
+    "en": "Sant'Elena"
+   },
+   "lat": 45.42874,
+   "lon": 12.36395,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 67,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2118904",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Sant%27Elena_Venice_Aug_2020_1.jpg/960px-Sant%27Elena_Venice_Aug_2020_1.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Kasa Fue",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sant%27Elena_Venice_Aug_2020_1.jpg"
+   }
+  },
+  {
+   "id": "n3158707594",
+   "name": {
+    "de": "Museo civico di storia naturale di Venezia",
+    "tr": "Venedik Doğa Tarihi Müzesi",
+    "en": "Natural History Museum"
+   },
+   "lat": 45.44167,
+   "lon": 12.32854,
+   "cats": [
+    "museum"
+   ],
+   "pop": 60,
+   "visit": 90,
+   "hours": "Oct-May: Tu-Su 09:00-17:00 \"last entry 16.00\"; Jun-Sep: Tu-Th,Su 10:00-18:00 \"last entry 17.00\"; Fr-Sa 10:00-20:00 \"last entry 19:00\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://msn.visitmuve.it/",
+   "wikidata": "Q3867834",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Fondaco_dei_Turchi.jpg/960px-Fondaco_dei_Turchi.jpg",
+    "w": 800,
+    "h": 594,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fondaco_dei_Turchi.jpg"
+   }
+  },
+  {
+   "id": "w314636453",
+   "name": {
+    "de": "Scuola di San Giorgio degli Schiavoni",
+    "tr": "Scuola di San Giorgio degli Schiavoni",
+    "en": "Scuola di San Giorgio degli Schiavoni"
+   },
+   "lat": 45.43621,
+   "lon": 12.34594,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 64,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1290662",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Chiesa_di_San_Giorgio_degli_Schiavoni.jpg/960px-Chiesa_di_San_Giorgio_degli_Schiavoni.jpg",
+    "w": 800,
+    "h": 1205,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Giorgio_degli_Schiavoni.jpg"
+   }
+  },
+  {
+   "id": "w138802715",
+   "name": {
+    "de": "Museo storico navale",
+    "tr": "Museo Storico Navale",
+    "en": "Historic Naval Museum"
+   },
+   "lat": 45.43273,
+   "lon": 12.3502,
+   "cats": [
+    "museum"
+   ],
+   "pop": 60,
+   "visit": 90,
+   "hours": "Mo,We-Su 11:00-17:00; Tu closed; PH closed",
+   "week": [
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1954326",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/6224_-_Venezia_-_Museo_navale_-_Foto_Giovanni_Dall%27Orto_3-Aug-2007.jpg/960px-6224_-_Venezia_-_Museo_navale_-_Foto_Giovanni_Dall%27Orto_3-Aug-2007.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "G.dallorto",
+    "lic": "CC BY-SA 2.5 it",
+    "page": "https://commons.wikimedia.org/wiki/File:6224_-_Venezia_-_Museo_navale_-_Foto_Giovanni_Dall%27Orto_3-Aug-2007.jpg"
+   }
+  },
+  {
+   "id": "w313876763",
+   "name": {
+    "de": "Palazzo Barbarigo",
+    "tr": "Palazzo Barbarigo",
+    "en": "Palazzo Barbarigo"
+   },
+   "lat": 45.4309,
+   "lon": 12.33052,
+   "cats": [
+    "monument"
+   ],
+   "pop": 63,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2362239",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Barbarigo_IMG_3977.JPG/960px-Barbarigo_IMG_3977.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Deror avi",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Barbarigo_IMG_3977.JPG"
+   }
+  },
+  {
+   "id": "n2189681860",
+   "name": {
+    "de": "Giardini della Biennale",
+    "tr": "Giardini della Biennale",
+    "en": "Giardini della Biennale"
+   },
+   "lat": 45.42902,
+   "lon": 12.35793,
+   "cats": [
+    "museum"
+   ],
+   "pop": 64,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q724170",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Giardini_2007.jpg/960px-Giardini_2007.jpg",
+    "w": 800,
+    "h": 626,
+    "by": "AlMare",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Giardini_2007.jpg"
+   }
+  },
+  {
+   "id": "w312111367",
+   "name": {
+    "de": "Palazzo Bembo",
+    "tr": "Palazzo Bembo",
+    "en": "Palazzo Bembo"
+   },
+   "lat": 45.43694,
+   "lon": 12.33518,
+   "cats": [
+    "monument"
+   ],
+   "pop": 59,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3889640",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Palais_Bembo.jpg/960px-Palais_Bembo.jpg",
+    "w": 800,
+    "h": 623,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Bembo.jpg"
+   }
+  },
+  {
+   "id": "r2317696",
+   "name": {
+    "de": "Palazzo Grimani di Santa Maria Formosa",
+    "tr": "Grimani di Santa Maria Formosa Sarayı",
+    "en": "Palazzo Grimani di Santa Maria Formosa"
+   },
+   "lat": 45.43704,
+   "lon": 12.34222,
+   "cats": [
+    "museum"
+   ],
+   "pop": 64,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:30; Mo off; Jan 1 off; May 1 off; Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://polomusealeveneto.beniculturali.it/musei/museo-di-palazzo-grimani",
+   "wikidata": "Q2898082",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Palazzo_grimani_di_s.m._formosa%2C_ingresso_attr._al_sanmichelio_con_tre_busti_romani.jpg/960px-Palazzo_grimani_di_s.m._formosa%2C_ingresso_attr._al_sanmichelio_con_tre_busti_romani.jpg",
+    "w": 800,
+    "h": 1279,
+    "by": "Sailko",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_grimani_di_s.m._formosa,_ingresso_attr._al_sanmichelio_con_tre_busti_romani.jpg"
+   }
+  },
+  {
+   "id": "n4330799289",
+   "name": {
+    "de": "Biblioteca di Studi Teatrali di Casa Goldoni",
+    "tr": "Casa di Carlo Goldoni",
+    "en": "Casa di Goldoni"
+   },
+   "lat": 45.43617,
+   "lon": 12.32832,
+   "cats": [
+    "museum"
+   ],
+   "pop": 54,
+   "visit": 90,
+   "hours": "Th-Su 12:00-16:00",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://carlogoldoni.visitmuve.it/",
+   "wikidata": "Q856400",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Casa_goldoni%2C_01.jpg/960px-Casa_goldoni%2C_01.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Sailko",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Casa_goldoni,_01.jpg"
+   }
+  },
+  {
+   "id": "n2189647589",
+   "name": {
+    "de": "Scuola Grande dei Carmini",
+    "tr": "Scuola Grande dei Carmini",
+    "en": "Scuola Grande dei Carmini"
+   },
+   "lat": 45.4337,
+   "lon": 12.32238,
+   "cats": [
+    "monument"
+   ],
+   "pop": 55,
+   "visit": 25,
+   "hours": "Mo-Su 11:00-16:00",
+   "week": [
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1641449",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Scuola_Grande_dei_Carmini_%28Venice%29.jpg/960px-Scuola_Grande_dei_Carmini_%28Venice%29.jpg",
+    "w": 800,
+    "h": 884,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Scuola_Grande_dei_Carmini_(Venice).jpg"
+   }
+  },
+  {
+   "id": "n4479285990",
+   "name": {
+    "de": "Palazzo Mocenigo a San Stae",
+    "tr": "Palazzo Mocenigo",
+    "en": "Museo di Palazzo Mocenigo"
+   },
+   "lat": 45.4407,
+   "lon": 12.32983,
+   "cats": [
+    "museum"
+   ],
+   "pop": 55,
+   "visit": 90,
+   "hours": "Mo off; Apr-Oct: Tu-Su 10:00-18:00 \"last admission 17:00\"; Nov-Mar: Tu-Su 10:00-17:00 \"last admission 16:00\"; May-Sep: Fr,Sa 10:00-20:00 \"last admission 19:00\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://mocenigo.visitmuve.it/en/home/",
+   "wikidata": "Q3890502",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/%28Venice%29_Mocenigo_Palace-Museum_seen_from_Ca%27_Pesaro.jpg/960px-%28Venice%29_Mocenigo_Palace-Museum_seen_from_Ca%27_Pesaro.jpg",
+    "w": 800,
+    "h": 398,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:(Venice)_Mocenigo_Palace-Museum_seen_from_Ca%27_Pesaro.jpg"
+   }
+  },
+  {
+   "id": "w138841864",
+   "name": {
+    "de": "Squero di San Trovaso",
+    "tr": "Squero de San Trovaso",
+    "en": "Squero di San Trovaso"
+   },
+   "lat": 45.43034,
+   "lon": 12.32586,
+   "cats": [
+    "monument",
+    "water"
+   ],
+   "pop": 30,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.squerosantrovaso.com/",
+   "wikidata": "Q741242",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Venezia_-_Dorsoduro_-_Squero_di_San_Trovaso.jpg/960px-Venezia_-_Dorsoduro_-_Squero_di_San_Trovaso.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Jorge Franganillo",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Venezia_-_Dorsoduro_-_Squero_di_San_Trovaso.jpg"
+   }
+  },
+  {
+   "id": "n4237129800",
+   "name": {
+    "de": "Istituto Veneto di Scienze, Lettere ed Arti",
+    "tr": "Istituto Veneto di Scienze Lettere ed Arti",
+    "en": "Istituto Veneto di Scienze, Lettere ed Arti"
+   },
+   "lat": 45.43195,
+   "lon": 12.32963,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 50,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1674868",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Palazzo_Loredan_in_Campo_Santo_Stefano_%28Venice%29.jpg/960px-Palazzo_Loredan_in_Campo_Santo_Stefano_%28Venice%29.jpg",
+    "w": 800,
+    "h": 491,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Loredan_in_Campo_Santo_Stefano_(Venice).jpg"
+   }
+  },
+  {
+   "id": "w791153565",
+   "name": {
+    "de": "Giardino Eden",
+    "tr": "Giardino Eden Hundertwasser",
+    "en": "Eden Hundertwasser Garden"
+   },
+   "lat": 45.42365,
+   "lon": 12.33457,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 56,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://propertylistings.ft.com/propertynews/italy/6958-the-mysterious-venetian-garden-that-once-inspired-writers-and-artists-from-across-the-world.html",
+   "wikidata": "Q15972040",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Le_jardin_dEden_%28Giudecca%2C_Venise%29_%286143482588%29.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Jean-Pierre Dalbéra from Paris, France",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Le_jardin_dEden_(Giudecca,_Venise)_(6143482588).jpg"
+   }
+  },
+  {
+   "id": "w174476472",
+   "name": {
+    "de": "Giardini Papadopoli",
+    "tr": "Giardini Papadopoli",
+    "en": "Giardini Papadopoli"
+   },
+   "lat": 45.43846,
+   "lon": 12.32072,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 48,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3105321",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Giardini_Papadopoli_-_Rio_Novo.jpg/960px-Giardini_Papadopoli_-_Rio_Novo.jpg",
+    "w": 800,
+    "h": 484,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Giardini_Papadopoli_-_Rio_Novo.jpg"
+   }
+  },
+  {
+   "id": "w180833795",
+   "name": {
+    "de": "Giardini Reali",
+    "tr": "Giardini Reali di Venezia",
+    "en": "Royal Gardens of Venice"
+   },
+   "lat": 45.43303,
+   "lon": 12.33821,
+   "cats": [
+    "history",
+    "monument",
+    "park",
+    "nature"
+   ],
+   "pop": 45,
+   "visit": 60,
+   "hours": "Mo-Tu closed; Oct 16-Apr 14 We-Su 09:00-17:00; Apr 15-Oct 15 We-Su 09:30-19:00; Dec 25 off; Dec 31 off; Jan 1 off; easter off; Jul Sa[3] closed",
+   "week": [
+    [],
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.venicegardensfoundation.org/it/giardini-reali",
+   "wikidata": "Q56323219",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/San_Marco%2C_30100_Venice%2C_Italy_-_panoramio_%28710%29.jpg/960px-San_Marco%2C_30100_Venice%2C_Italy_-_panoramio_%28710%29.jpg",
+    "w": 800,
+    "h": 451,
+    "by": "trolvag",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:San_Marco,_30100_Venice,_Italy_-_panoramio_(710).jpg"
+   }
+  },
+  {
+   "id": "w4715855",
+   "name": {
+    "de": "Parco Savorgnan",
+    "tr": "Parco Savorgnan",
+    "en": "Giardini Savorgnan"
+   },
+   "lat": 45.44342,
+   "lon": 12.32385,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": "08:00-18:00; Apr Su[-1]-Nov Su[-1] 08:00-20:30",
+   "week": [
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3105322",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Giardino_Savorgnan.jpg/960px-Giardino_Savorgnan.jpg",
+    "w": 800,
+    "h": 502,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Giardino_Savorgnan.jpg"
+   }
+  },
+  {
+   "id": "w138802191",
+   "name": {
+    "de": "Magazzini del sale",
+    "tr": "Magazzini del Sale",
+    "en": "Magazzini del sale"
+   },
+   "lat": 45.42894,
+   "lon": 12.33341,
+   "cats": [
+    "art"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3843086",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Venezia_-_Magazzini_del_Sale_-_Foto_di_Paolo_Steffan.jpg",
+    "w": 800,
+    "h": 504,
+    "by": "Vaghestelledellorsa, Paolo Steffan",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Venezia_-_Magazzini_del_Sale_-_Foto_di_Paolo_Steffan.jpg"
+   }
+  },
+  {
+   "id": "w1219737892",
+   "name": {
+    "de": "Santa Chiara",
+    "tr": "Ex Chiesa di Santa Chiara",
+    "en": "Santa Chiara"
+   },
+   "lat": 45.45202,
+   "lon": 12.35091,
+   "cats": [
+    "monument"
+   ],
+   "pop": 22,
+   "visit": 25,
+   "hours": "Mo-Su 10:30-16:00",
+   "week": [
+    [
+     [
+      630,
+      960
+     ]
+    ],
+    [
+     [
+      630,
+      960
+     ]
+    ],
+    [
+     [
+      630,
+      960
+     ]
+    ],
+    [
+     [
+      630,
+      960
+     ]
+    ],
+    [
+     [
+      630,
+      960
+     ]
+    ],
+    [
+     [
+      630,
+      960
+     ]
+    ],
+    [
+     [
+      630,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.santachiaramurano.com/",
+   "wikidata": "Q3585409",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Ex_sta_chiara_murano.JPG/960px-Ex_sta_chiara_murano.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Abxbay",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ex_sta_chiara_murano.JPG"
+   }
+  },
+  {
+   "id": "w1549403561",
+   "name": {
+    "de": "Dandolo",
+    "tr": "Sottomarino S 513 Enrico Dandolo",
+    "en": "Submarine S 513 Enrico Dandolo"
+   },
+   "lat": 45.43734,
+   "lon": 12.35201,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 19,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3725716",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/31/Enrico_Dandolo_%28S_513%29.jpg",
+    "w": 800,
+    "h": 430,
+    "by": "Original uploader was Gaetano56 at it.wikipedia",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Enrico_Dandolo_(S_513).jpg"
+   }
+  },
+  {
+   "id": "r21126707",
+   "name": {
+    "de": "Parco delle rimembranze",
+    "tr": "Parco delle Rimembranze",
+    "en": "Parco delle rimembranze"
+   },
+   "lat": 45.42749,
+   "lon": 12.36134,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q49538213",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Parco_delle_Rimembranze%2C_Ven%C3%A8cia.JPG/960px-Parco_delle_Rimembranze%2C_Ven%C3%A8cia.JPG",
+    "w": 800,
+    "h": 575,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parco_delle_Rimembranze,_Ven%C3%A8cia.JPG"
+   }
+  },
+  {
+   "id": "n4068154736",
+   "name": {
+    "de": "Museo di Fisica \"Anton Maria Traversi\"",
+    "tr": "Museo di Fisica \"Anton Maria Traversi\"",
+    "en": "Museo di Fisica \"Anton Maria Traversi\""
+   },
+   "lat": 45.44351,
+   "lon": 12.33672,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4362153490",
+   "name": {
+    "de": "La Biennale di Venezia - Arsenale",
+    "tr": "La Biennale di Venezia - Arsenale",
+    "en": "La Biennale di Venezia - Arsenale"
+   },
+   "lat": 45.43348,
+   "lon": 12.35058,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://labiannale.org",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6721050985",
+   "name": {
+    "de": "Le Stanze della Fotografia",
+    "tr": "Le Stanze della Fotografia",
+    "en": "Le Stanze della Fotografia"
+   },
+   "lat": 45.42911,
+   "lon": 12.34572,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "Th-Tu 11:00-19:00",
+   "week": [
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.lestanzedellafotografia.it/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6781991085",
+   "name": {
+    "de": "Simone Cenedese",
+    "tr": "Simone Cenedese",
+    "en": "Simone Cenedese"
+   },
+   "lat": 45.45344,
+   "lon": 12.35109,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n8121403011",
+   "name": {
+    "de": "Museo del Manicomio",
+    "tr": "Museo del Manicomio",
+    "en": "Museo del Manicomio"
+   },
+   "lat": 45.42014,
+   "lon": 12.35609,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "Mo-Su 11:30-14:45",
+   "week": [
+    [
+     [
+      690,
+      885
+     ]
+    ],
+    [
+     [
+      690,
+      885
+     ]
+    ],
+    [
+     [
+      690,
+      885
+     ]
+    ],
+    [
+     [
+      690,
+      885
+     ]
+    ],
+    [
+     [
+      690,
+      885
+     ]
+    ],
+    [
+     [
+      690,
+      885
+     ]
+    ],
+    [
+     [
+      690,
+      885
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n8955726417",
+   "name": {
+    "de": "Museo Wagner",
+    "tr": "Museo Wagner",
+    "en": "Wagner Museum"
+   },
+   "lat": 45.44253,
+   "lon": 12.32961,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n11073224905",
+   "name": {
+    "de": "Leonardo da Vinci",
+    "tr": "Leonardo da Vinci",
+    "en": "Leonardo da Vinci"
+   },
+   "lat": 45.43306,
+   "lon": 12.32523,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "Mo-Sa 10:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.leonardoavenezia.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n11966413569",
+   "name": {
+    "de": "Palazzo Diedo",
+    "tr": "Palazzo Diedo",
+    "en": "Palazzo Diedo"
+   },
+   "lat": 45.4435,
+   "lon": 12.33208,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "Th-Su 10:00-19:00",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://berggruenarts.org/it/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n14269922401",
+   "name": {
+    "de": "Museo Fortuny",
+    "tr": "Museo Fortuny",
+    "en": "Museo Fortuny"
+   },
+   "lat": 45.43542,
+   "lon": 12.33226,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "Nov-Mar We-Mo 10:00-17:00;Apr-Oct We-Mo 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://fortuny.visitmuve.it/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n14270342501",
+   "name": {
+    "de": "Palazzo Manfrin",
+    "tr": "Palazzo Manfrin",
+    "en": "Palazzo Manfrin"
+   },
+   "lat": 45.44384,
+   "lon": 12.32494,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w138841259",
+   "name": {
+    "de": "Molino Stucky",
+    "tr": "Molino Stucky",
+    "en": "Molino Stucky"
+   },
+   "lat": 45.42771,
+   "lon": 12.31948,
+   "cats": [
+    "monument"
+   ],
+   "pop": 9,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q19913992",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Molino_Stucky_%28Venice%29.jpg/960px-Molino_Stucky_%28Venice%29.jpg",
+    "w": 800,
+    "h": 536,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Molino_Stucky_(Venice).jpg"
+   }
+  },
+  {
+   "id": "w233887039",
+   "name": {
+    "de": "Rialtomarkt",
+    "tr": "Mercato di Rialto",
+    "en": "Rialto Market"
+   },
+   "lat": 45.43959,
+   "lon": 12.33458,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 9,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1921148",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/CDP_IMG_4092.JPG/960px-CDP_IMG_4092.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Deror avi",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:CDP_IMG_4092.JPG"
+   }
+  },
+  {
+   "id": "n4149848091",
+   "name": {
+    "de": "Al Paradiso",
+    "tr": "Al Paradiso",
+    "en": "Al Paradiso"
+   },
+   "lat": 45.43796,
+   "lon": 12.33378,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q141222053",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Al_Paradiso_Restoranti_Venice_%2815455553281%29.jpg/960px-Al_Paradiso_Restoranti_Venice_%2815455553281%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Iain Cameron",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Al_Paradiso_Restoranti_Venice_(15455553281).jpg"
+   }
+  },
+  {
+   "id": "w834663604",
+   "name": {
+    "de": "Fondaco Marcello",
+    "tr": "Fondaco Marcello",
+    "en": "Fondaco Marcello"
+   },
+   "lat": 45.43511,
+   "lon": 12.32953,
+   "cats": [
+    "art"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.facebook.com/fondacomarcello",
+   "wikidata": "Q66721955",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Venezia-Murano-Burano%2C_Venezia%2C_Italy_-_panoramio_%28688%29.jpg/960px-Venezia-Murano-Burano%2C_Venezia%2C_Italy_-_panoramio_%28688%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Lothar John",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Venezia-Murano-Burano,_Venezia,_Italy_-_panoramio_(688).jpg"
+   }
+  }
+ ],
+ "fingerprint": "e87f007cd46d",
+ "updated": "2026-11-28"
+}

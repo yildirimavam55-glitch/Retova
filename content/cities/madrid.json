@@ -1,0 +1,6500 @@
+{
+ "slug": "madrid",
+ "country": "ES",
+ "tz": "Europe/Madrid",
+ "demo": false,
+ "name": {
+  "de": "Madrid",
+  "tr": "Madrid",
+  "en": "Madrid"
+ },
+ "center": [
+  40.4199,
+  -3.7024
+ ],
+ "pois": [
+  {
+   "id": "r7726080",
+   "name": {
+    "de": "Museo del Prado",
+    "tr": "Prado Müzesi",
+    "en": "Prado Museum"
+   },
+   "lat": 40.41382,
+   "lon": -3.69162,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 100,
+   "visit": 90,
+   "hours": "Mo-Sa 10:00-20:00; Su 10:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museodelprado.es/",
+   "wikidata": "Q160112",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Museo_del_Prado_2016_%2825185969599%29.jpg/960px-Museo_del_Prado_2016_%2825185969599%29.jpg",
+    "w": 800,
+    "h": 597,
+    "by": "Emilio J. Rodríguez Posada",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_del_Prado_2016_(25185969599).jpg"
+   }
+  },
+  {
+   "id": "w991444051",
+   "name": {
+    "de": "Museo Reina Sofía",
+    "tr": "Kraliçe Sofia Ulusal Sanat Müzesi",
+    "en": "Museo Nacional Centro de Arte Reina Sofía"
+   },
+   "lat": 40.40804,
+   "lon": -3.6946,
+   "cats": [
+    "museum"
+   ],
+   "pop": 89,
+   "visit": 90,
+   "hours": "Mo 10:00-21:00; We-Sa 10:00-21:00; Su 10:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museoreinasofia.es/",
+   "wikidata": "Q460889",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/MNCARS_05.jpg/960px-MNCARS_05.jpg",
+    "w": 800,
+    "h": 585,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:MNCARS_05.jpg"
+   }
+  },
+  {
+   "id": "n4451986389",
+   "name": {
+    "de": "Königspalast von Madrid",
+    "tr": "Madrid Kraliyet Sarayı",
+    "en": "Royal Palace of Madrid"
+   },
+   "lat": 40.41674,
+   "lon": -3.71362,
+   "cats": [
+    "museum"
+   ],
+   "pop": 93,
+   "visit": 90,
+   "hours": "Oct-Mar: 10:00-18:00; Apr-Sep: 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.patrimonionacional.es/real-sitio/palacio-real-de-madrid",
+   "wikidata": "Q171517",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Palacio_Real_de_Madrid_Julio_2016_%28cropped%29.jpg/960px-Palacio_Real_de_Madrid_Julio_2016_%28cropped%29.jpg",
+    "w": 800,
+    "h": 605,
+    "by": "Tim Adams",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palacio_Real_de_Madrid_Julio_2016_(cropped).jpg"
+   }
+  },
+  {
+   "id": "r75658",
+   "name": {
+    "de": "Almudena-Kathedrale",
+    "tr": "Almudena Katedrali",
+    "en": "Almudena Cathedral"
+   },
+   "lat": 40.41571,
+   "lon": -3.71449,
+   "cats": [
+    "religion"
+   ],
+   "pop": 88,
+   "visit": 30,
+   "hours": "Mo-Su 10:00-20:30; Jul-Aug Mo-Su 10:00-21:00",
+   "week": [
+    [
+     [
+      600,
+      1230
+     ]
+    ],
+    [
+     [
+      600,
+      1230
+     ]
+    ],
+    [
+     [
+      600,
+      1230
+     ]
+    ],
+    [
+     [
+      600,
+      1230
+     ]
+    ],
+    [
+     [
+      600,
+      1230
+     ]
+    ],
+    [
+     [
+      600,
+      1230
+     ]
+    ],
+    [
+     [
+      600,
+      1230
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://catedraldelaalmudena.es/",
+   "wikidata": "Q849711",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Almudena_2022_-_overview.jpg/960px-Almudena_2022_-_overview.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Fernando",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Almudena_2022_-_overview.jpg"
+   }
+  },
+  {
+   "id": "r1869336",
+   "name": {
+    "de": "Museo Thyssen-Bornemisza",
+    "tr": "Thyssen-Bornemisza Müzesi",
+    "en": "Thyssen-Bornemisza Museum"
+   },
+   "lat": 40.41622,
+   "lon": -3.6951,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 87,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-19:00; Mo 12:00-16:00",
+   "week": [
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museothyssen.org/",
+   "wikidata": "Q176251",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Site_of_the_Retiro_and_the_Prado_in_Madrid_49_%2829684554308%29.jpg/960px-Site_of_the_Retiro_and_the_Prado_in_Madrid_49_%2829684554308%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Kyle Magnuson from Los Angeles, United States",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Site_of_the_Retiro_and_the_Prado_in_Madrid_49_(29684554308).jpg"
+   }
+  },
+  {
+   "id": "r16657232",
+   "name": {
+    "de": "Hauptplatz",
+    "tr": "Plaza Mayor, Madrid",
+    "en": "Plaza Mayor"
+   },
+   "lat": 40.4154,
+   "lon": -3.70737,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 86,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1123493",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Madrid%2C_Plaza_Mayor%2C_2016%2C_%2802%29.jpg/960px-Madrid%2C_Plaza_Mayor%2C_2016%2C_%2802%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Draceane",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Madrid,_Plaza_Mayor,_2016,_(02).jpg"
+   }
+  },
+  {
+   "id": "n255288522",
+   "name": {
+    "de": "Archäologisches Nationalmuseum",
+    "tr": "Arkeoloji Müzesi (Madrid)",
+    "en": "National Archaeological Museum of Spain"
+   },
+   "lat": 40.42343,
+   "lon": -3.68889,
+   "cats": [
+    "museum"
+   ],
+   "pop": 76,
+   "visit": 90,
+   "hours": "Mo off; Tu-Sa 09:30-20:00; Su 09:30-15:00; PH 09:30-15:00; Jan 01,06,May 01,Dec 24,25,31 off",
+   "week": [
+    [],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://man.mcu.es/",
+   "wikidata": "Q1352282",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Museo_Arqueol%C3%B3gico_Nacional_%2835039235760%29.jpg/960px-Museo_Arqueol%C3%B3gico_Nacional_%2835039235760%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Emilio J. Rodríguez Posada",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_Arqueol%C3%B3gico_Nacional_(35039235760).jpg"
+   }
+  },
+  {
+   "id": "r13616929",
+   "name": {
+    "de": "Parque del Retiro",
+    "tr": "Retiro Parkı",
+    "en": "El Retiro Park"
+   },
+   "lat": 40.41486,
+   "lon": -3.68271,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 78,
+   "visit": 60,
+   "hours": "Oct-Mar: 06:00-22:00; Apr-Sep: 06:00-24:00",
+   "week": [
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1131807",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/June_Parc_Retiro_Madrid_-_Mythos_Spain_Photography_2014_-_panoramio_%288%29.jpg/960px-June_Parc_Retiro_Madrid_-_Mythos_Spain_Photography_2014_-_panoramio_%288%29.jpg",
+    "w": 800,
+    "h": 601,
+    "by": "pictures Jettcom",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:June_Parc_Retiro_Madrid_-_Mythos_Spain_Photography_2014_-_panoramio_(8).jpg"
+   }
+  },
+  {
+   "id": "r7424032",
+   "name": {
+    "de": "Puerta del Sol",
+    "tr": "Puerta del Sol",
+    "en": "Puerta del Sol"
+   },
+   "lat": 40.41686,
+   "lon": -3.70349,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 85,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q427163",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Puerta_del_Sol_%28Madrid%29_10.jpg/960px-Puerta_del_Sol_%28Madrid%29_10.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Tomás Fano",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Puerta_del_Sol_(Madrid)_10.jpg"
+   }
+  },
+  {
+   "id": "w549109296",
+   "name": {
+    "de": "Tempel von Debod",
+    "tr": "Debod Tapınağı",
+    "en": "Temple of Debod"
+   },
+   "lat": 40.42407,
+   "lon": -3.71747,
+   "cats": [
+    "museum"
+   ],
+   "pop": 84,
+   "visit": 90,
+   "hours": "PH,Tu-Su 10:00-19:00; Mo off; Jan 01,06,May 01,Dec 24,25,31: off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1140249",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/Templo_de_Debod_Madrid.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Templo_de_Debod_Madrid.JPG"
+   }
+  },
+  {
+   "id": "r7148326",
+   "name": {
+    "de": "Bahnhof Madrid Atocha",
+    "tr": "Madrid Atocha Garı",
+    "en": "Madrid Atocha railway station"
+   },
+   "lat": 40.40519,
+   "lon": -3.68913,
+   "cats": [
+    "monument"
+   ],
+   "pop": 83,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q23093",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Estaci%C3%B3n_de_Atocha_%28Madrid%29_06.jpg/960px-Estaci%C3%B3n_de_Atocha_%28Madrid%29_06.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Roxanna Salceda from United States",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_de_Atocha_(Madrid)_06.jpg"
+   }
+  },
+  {
+   "id": "r8170494",
+   "name": {
+    "de": "Moncloa-Palast",
+    "tr": "Moncloa Sarayı",
+    "en": "Palace of Moncloa"
+   },
+   "lat": 40.4437,
+   "lon": -3.7371,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 80,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1367970",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/92/Fachada_Moncloa.png",
+    "w": 800,
+    "h": 581,
+    "by": "Pool Moncloa",
+    "lic": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:Fachada_Moncloa.png"
+   }
+  },
+  {
+   "id": "w4308024",
+   "name": {
+    "de": "Plaza de España",
+    "tr": "Plaza de España",
+    "en": "plaza de España"
+   },
+   "lat": 40.42276,
+   "lon": -3.71294,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 78,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1326261",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Plaza_de_Espa%C3%B1a_de_Madrid_-_02.jpg/960px-Plaza_de_Espa%C3%B1a_de_Madrid_-_02.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Carlos Delgado",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Plaza_de_Espa%C3%B1a_de_Madrid_-_02.jpg"
+   }
+  },
+  {
+   "id": "n1719813601",
+   "name": {
+    "de": "Museo Sorolla",
+    "tr": "Sorolla Müzesi",
+    "en": "Sorolla Museum"
+   },
+   "lat": 40.43539,
+   "lon": -3.69251,
+   "cats": [
+    "museum"
+   ],
+   "pop": 72,
+   "visit": 90,
+   "hours": "Mo off; Tu-Sa 09:30-20:00; Su 10:00-15:00; Jan 01,06,May 01,Dec 24,25,31 off",
+   "week": [
+    [],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://museosorolla.mcu.es/",
+   "wikidata": "Q1592523",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Museo_Sorolla_%28Madrid%29_07.jpg/960px-Museo_Sorolla_%28Madrid%29_07.jpg",
+    "w": 800,
+    "h": 604,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0 es",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_Sorolla_(Madrid)_07.jpg"
+   }
+  },
+  {
+   "id": "w174805987",
+   "name": {
+    "de": "Puerta de Alcalá",
+    "tr": "Puerta de Alcalá",
+    "en": "Puerta de Alcala"
+   },
+   "lat": 40.41999,
+   "lon": -3.68872,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 75,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1140634",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Puerta_de_Alcal%C3%A1_2025.jpg/960px-Puerta_de_Alcal%C3%A1_2025.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Fernando Pascullo",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Puerta_de_Alcal%C3%A1_2025.jpg"
+   }
+  },
+  {
+   "id": "w15244804",
+   "name": {
+    "de": "Königlicher Botanischer Garten von Madrid",
+    "tr": "Real Jardín Botánico de Madrid",
+    "en": "Royal Botanical Garden of Madrid"
+   },
+   "lat": 40.41117,
+   "lon": -3.69075,
+   "cats": [
+    "monument",
+    "park",
+    "nature"
+   ],
+   "pop": 71,
+   "visit": 60,
+   "hours": "Jan,Feb,Nov,Dec: 10:00-18:00; Apr,Sep: 10:00-20:00; Mar,Oct: 10:00-19:00; May-Aug: 10:00-21:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.rjb.csic.es/",
+   "wikidata": "Q1794858",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/RealJardinBotanico_Puerta_del_Rey.jpg/960px-RealJardinBotanico_Puerta_del_Rey.jpg",
+    "w": 800,
+    "h": 869,
+    "by": "Håkan Svensson (Xauxa)",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:RealJardinBotanico_Puerta_del_Rey.jpg"
+   }
+  },
+  {
+   "id": "n1862926475",
+   "name": {
+    "de": "Chueca",
+    "tr": "Chueca",
+    "en": "Chueca"
+   },
+   "lat": 40.42274,
+   "lon": -3.69933,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 72,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q284642",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Chueca.jpg",
+    "w": 800,
+    "h": 661,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chueca.jpg"
+   }
+  },
+  {
+   "id": "r1621002",
+   "name": {
+    "de": "Museo de América",
+    "tr": "Amerika Müzesi",
+    "en": "Museum of the Americas"
+   },
+   "lat": 40.4383,
+   "lon": -3.72196,
+   "cats": [
+    "museum"
+   ],
+   "pop": 69,
+   "visit": 90,
+   "hours": "Tu-Sa 09:30-15:00; Th 09:30-19:00; PH,Su 10:00-15:00; Mo off; Jan 01,06,May 01,Dec 24,25,31: off",
+   "week": [
+    [],
+    [
+     [
+      570,
+      900
+     ]
+    ],
+    [
+     [
+      570,
+      900
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      900
+     ]
+    ],
+    [
+     [
+      570,
+      900
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2568412",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Museo_de_Am%C3%A9rica_de_Madrid_-_01.jpg/960px-Museo_de_Am%C3%A9rica_de_Madrid_-_01.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Carlos Delgado",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_de_Am%C3%A9rica_de_Madrid_-_01.jpg"
+   }
+  },
+  {
+   "id": "r18295230",
+   "name": {
+    "de": "Zoo Aquarium de Madrid",
+    "tr": "Zoo Aquarium de Madrid",
+    "en": "Zoo Aquarium de Madrid"
+   },
+   "lat": 40.40907,
+   "lon": -3.76385,
+   "cats": [
+    "park"
+   ],
+   "pop": 68,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.zoomadrid.com/",
+   "wikidata": "Q1994806",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/OsosPardosZooMadrid.JPG/960px-OsosPardosZooMadrid.JPG",
+    "w": 800,
+    "h": 759,
+    "by": "Manuel de Corselas",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:OsosPardosZooMadrid.JPG"
+   }
+  },
+  {
+   "id": "n510812824",
+   "name": {
+    "de": "Sobrino de Botín",
+    "tr": "Sobrino de Botin",
+    "en": "Sobrino de Botín"
+   },
+   "lat": 40.41417,
+   "lon": -3.70798,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 75,
+   "visit": 75,
+   "hours": "Mo-Su 13:00-16:00, 20:00-00:00",
+   "week": [
+    [
+     [
+      780,
+      960
+     ],
+     [
+      1200,
+      1440
+     ]
+    ],
+    [
+     [
+      780,
+      960
+     ],
+     [
+      1200,
+      1440
+     ]
+    ],
+    [
+     [
+      780,
+      960
+     ],
+     [
+      1200,
+      1440
+     ]
+    ],
+    [
+     [
+      780,
+      960
+     ],
+     [
+      1200,
+      1440
+     ]
+    ],
+    [
+     [
+      780,
+      960
+     ],
+     [
+      1200,
+      1440
+     ]
+    ],
+    [
+     [
+      780,
+      960
+     ],
+     [
+      1200,
+      1440
+     ]
+    ],
+    [
+     [
+      780,
+      960
+     ],
+     [
+      1200,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.botin.es/",
+   "wikidata": "Q2263744",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Casa_Bot%C3%ADn_2.JPG/960px-Casa_Bot%C3%ADn_2.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Esetena",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Casa_Bot%C3%ADn_2.JPG"
+   }
+  },
+  {
+   "id": "n12921081474",
+   "name": {
+    "de": "Museum der Geschichte Madrids",
+    "tr": "Museo de Historia de Madrid",
+    "en": "Madrid History Museum"
+   },
+   "lat": 40.42579,
+   "lon": -3.70076,
+   "cats": [
+    "museum"
+   ],
+   "pop": 63,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-20:00; Mo off; Jan 01,06,May 01,Dec 24,25,31: off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.munimadrid.es/museodehistoria",
+   "wikidata": "Q876383",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Museo_de_Historia_de_Madrid_%28Espa%C3%B1a%29_03.jpg/960px-Museo_de_Historia_de_Madrid_%28Espa%C3%B1a%29_03.jpg",
+    "w": 800,
+    "h": 458,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0 es",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_de_Historia_de_Madrid_(Espa%C3%B1a)_03.jpg"
+   }
+  },
+  {
+   "id": "r4525000",
+   "name": {
+    "de": "Nationalmuseum für Anthropologie",
+    "tr": "Antropoloji Müzesi (Madrid)",
+    "en": "National Museum of Anthropology"
+   },
+   "lat": 40.40776,
+   "lon": -3.68911,
+   "cats": [
+    "museum"
+   ],
+   "pop": 63,
+   "visit": 90,
+   "hours": "Tu-Sa 09:30-20:00; Su 09:30-15:00",
+   "week": [
+    [],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2917041",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Museo_Nacional_de_Antropolog%C3%ADa_%28Espa%C3%B1a%29_01.jpg/960px-Museo_Nacional_de_Antropolog%C3%ADa_%28Espa%C3%B1a%29_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_Nacional_de_Antropolog%C3%ADa_(Espa%C3%B1a)_01.jpg"
+   }
+  },
+  {
+   "id": "w30763731",
+   "name": {
+    "de": "Palacio de Liria",
+    "tr": "Liria Sarayı",
+    "en": "Liria Palace"
+   },
+   "lat": 40.4277,
+   "lon": -3.71242,
+   "cats": [
+    "museum",
+    "art",
+    "history",
+    "palace"
+   ],
+   "pop": 71,
+   "visit": 120,
+   "hours": "Mo 10:00-15:00; Tu-Su,PH 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      900
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.palaciodeliria.com",
+   "wikidata": "Q3288223",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Palacio_de_Liria_%28Madrid%29_02.jpg/960px-Palacio_de_Liria_%28Madrid%29_02.jpg",
+    "w": 800,
+    "h": 555,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palacio_de_Liria_(Madrid)_02.jpg"
+   }
+  },
+  {
+   "id": "w135087935",
+   "name": {
+    "de": "Museum Lázaro Galdiano",
+    "tr": "Lazaro Galdiano Müzesi",
+    "en": "Lázaro Galdiano Museum"
+   },
+   "lat": 40.43699,
+   "lon": -3.68577,
+   "cats": [
+    "museum"
+   ],
+   "pop": 66,
+   "visit": 90,
+   "hours": "Tu-Su 09:30-15:00; PH off",
+   "week": [
+    [],
+    [
+     [
+      570,
+      900
+     ]
+    ],
+    [
+     [
+      570,
+      900
+     ]
+    ],
+    [
+     [
+      570,
+      900
+     ]
+    ],
+    [
+     [
+      570,
+      900
+     ]
+    ],
+    [
+     [
+      570,
+      900
+     ]
+    ],
+    [
+     [
+      570,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q386570",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Museo_L%C3%A1zaro_Galdiano_%28Madrid%29_05.jpg/960px-Museo_L%C3%A1zaro_Galdiano_%28Madrid%29_05.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0 es",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_L%C3%A1zaro_Galdiano_(Madrid)_05.jpg"
+   }
+  },
+  {
+   "id": "w335232793",
+   "name": {
+    "de": "Puerta de Toledo",
+    "tr": "Toledo Kapısı",
+    "en": "Gate of Toledo"
+   },
+   "lat": 40.40674,
+   "lon": -3.71162,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 66,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2657591",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Puerta_de_Toledo.jpg/960px-Puerta_de_Toledo.jpg",
+    "w": 800,
+    "h": 958,
+    "by": "Edescas",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Puerta_de_Toledo.jpg"
+   }
+  },
+  {
+   "id": "r4726588",
+   "name": {
+    "de": "Monasterio de las Descalzas Reales",
+    "tr": "Descalzas Reales Manastırı",
+    "en": "Convent of Las Descalzas Reales"
+   },
+   "lat": 40.41868,
+   "lon": -3.70614,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 68,
+   "visit": 40,
+   "hours": "Tu-Sa 10:00-14:00,16:00-18:30; Su,PH 10:00-15:00; Mo off; Jan 01,06,May 01,Dec 24,25,31: off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      960,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      960,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      960,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      960,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      960,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.patrimonionacional.es/visita/monasterio-de-las-descalzas-reales",
+   "wikidata": "Q2268271",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Monasterio_de_las_Descalzas_Reales_%28Madrid%29_07.jpg/960px-Monasterio_de_las_Descalzas_Reales_%28Madrid%29_07.jpg",
+    "w": 800,
+    "h": 589,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Monasterio_de_las_Descalzas_Reales_(Madrid)_07.jpg"
+   }
+  },
+  {
+   "id": "r6785520",
+   "name": {
+    "de": "Museo Nacional de Ciencias Naturales (MNCN-CSIC)",
+    "tr": "Museo Nacional de Ciencias Naturales",
+    "en": "National Museum of Natural Sciences"
+   },
+   "lat": 40.44063,
+   "lon": -3.68974,
+   "cats": [
+    "museum"
+   ],
+   "pop": 61,
+   "visit": 90,
+   "hours": "Tu-Fr 10:00-17:00; Sa-Su 10:00-20:00; PH 10:00-20:00; PH Mo 10:00-20:00; Dec 24 10:00-15:00; Dec 31 10:00-15:00; Mo off; Jan 01,06,May 01,Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mncn.csic.es/",
+   "wikidata": "Q1966699",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Palacio_de_las_Artes_e_Industrias_%28Madrid%29_01.jpg/960px-Palacio_de_las_Artes_e_Industrias_%28Madrid%29_01.jpg",
+    "w": 800,
+    "h": 371,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palacio_de_las_Artes_e_Industrias_(Madrid)_01.jpg"
+   }
+  },
+  {
+   "id": "w28702618",
+   "name": {
+    "de": "Real Basílica de San Francisco el Grande",
+    "tr": "Büyük Aziz Francis Kraliyet Bazilikası",
+    "en": "Royal Basilica of Saint Francis the Great"
+   },
+   "lat": 40.41043,
+   "lon": -3.71456,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 67,
+   "visit": 30,
+   "hours": "Tu-Fr 10:30-12:30,16:00-18:00; Sa 10:30-12:30,16:00-18:00 \"Si no se ofician actos religiosos\"; Jul, Aug, Sep: Tu-Su 10:30-12:30,17:00-19:00",
+   "week": [
+    [],
+    [
+     [
+      630,
+      750
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [
+     [
+      630,
+      750
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [
+     [
+      630,
+      750
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [
+     [
+      630,
+      750
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2473884",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Madrid_Real_Bas%C3%ADlica_de_San_Francisco_el_Grande_16-03-2010_16-35-14.JPG/960px-Madrid_Real_Bas%C3%ADlica_de_San_Francisco_el_Grande_16-03-2010_16-35-14.JPG",
+    "w": 800,
+    "h": 531,
+    "by": "Paul Hermans",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Madrid_Real_Bas%C3%ADlica_de_San_Francisco_el_Grande_16-03-2010_16-35-14.JPG"
+   }
+  },
+  {
+   "id": "w292649859",
+   "name": {
+    "de": "Museo Naval de Madrid",
+    "tr": "Denizcilik Müzesi",
+    "en": "Naval Museum of Madrid"
+   },
+   "lat": 40.41752,
+   "lon": -3.69239,
+   "cats": [
+    "museum"
+   ],
+   "pop": 64,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-19:00; Mo,PH off; Jan 01,06,Dec 24,25,31: off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1815235",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Museo_Naval_Madrid_2024.jpg/960px-Museo_Naval_Madrid_2024.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Fernando",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_Naval_Madrid_2024.jpg"
+   }
+  },
+  {
+   "id": "r4545711",
+   "name": {
+    "de": "Palacio del Congreso de los Diputados",
+    "tr": "Palacio del Congreso de los Diputados",
+    "en": "Palacio de las Cortes"
+   },
+   "lat": 40.41641,
+   "lon": -3.69658,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 69,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9054619",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Congreso_de_los_Diputados_%28Espa%C3%B1a%29_17.jpg/960px-Congreso_de_los_Diputados_%28Espa%C3%B1a%29_17.jpg",
+    "w": 800,
+    "h": 406,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados_(Espa%C3%B1a)_17.jpg"
+   }
+  },
+  {
+   "id": "w23596451",
+   "name": {
+    "de": "Kristallpalast",
+    "tr": "Kristal Saray",
+    "en": "Crystal Palace"
+   },
+   "lat": 40.41359,
+   "lon": -3.68206,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 67,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2420025",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Palacio_de_Cristal%2C_Retiro%2C_Madrid.jpg/960px-Palacio_de_Cristal%2C_Retiro%2C_Madrid.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "vpogarcia",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palacio_de_Cristal,_Retiro,_Madrid.jpg"
+   }
+  },
+  {
+   "id": "w193326001",
+   "name": {
+    "de": "Arco de la Victoria",
+    "tr": "Arco de la Victoria",
+    "en": "Arco de la Victoria"
+   },
+   "lat": 40.43591,
+   "lon": -3.7202,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 65,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2859883",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Madrid_Arco_de_la_Victoria01.jpg/960px-Madrid_Arco_de_la_Victoria01.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Xauxa Håkan Svensson",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Madrid_Arco_de_la_Victoria01.jpg"
+   }
+  },
+  {
+   "id": "w218098831",
+   "name": {
+    "de": "Zentralmoschee Madrid",
+    "tr": "Mezquita Central de Madrid",
+    "en": "Madrid Central Mosque"
+   },
+   "lat": 40.45676,
+   "lon": -3.70087,
+   "cats": [
+    "religion"
+   ],
+   "pop": 63,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q183179",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Madrid_central_mosque.jpg",
+    "w": 800,
+    "h": 470,
+    "by": "Original uploader was Garies at en.wikipedia",
+    "lic": "FAL",
+    "page": "https://commons.wikimedia.org/wiki/File:Madrid_central_mosque.jpg"
+   }
+  },
+  {
+   "id": "r535694",
+   "name": {
+    "de": "Parque del Oeste",
+    "tr": "Parque del Oeste",
+    "en": "Parque del Oeste"
+   },
+   "lat": 40.42957,
+   "lon": -3.72443,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 64,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2369398",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Madrid_-_parque_del_Oeste.jpg/960px-Madrid_-_parque_del_Oeste.jpg",
+    "w": 800,
+    "h": 536,
+    "by": "Manuel Martín Vicente",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Madrid_-_parque_del_Oeste.jpg"
+   }
+  },
+  {
+   "id": "r4544509",
+   "name": {
+    "de": "Museo Cerralbo",
+    "tr": "Cerralbo Müzesi",
+    "en": "Cerralbo Museum"
+   },
+   "lat": 40.42371,
+   "lon": -3.71441,
+   "cats": [
+    "museum"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": "Th 09:30-15:00, 17:00-20:00; Tu-We, Fr-Sa 09:30-15:00; Su 10:00-15:00",
+   "week": [
+    [],
+    [
+     [
+      570,
+      900
+     ]
+    ],
+    [
+     [
+      570,
+      900
+     ]
+    ],
+    [
+     [
+      570,
+      900
+     ],
+     [
+      1020,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      900
+     ]
+    ],
+    [
+     [
+      570,
+      900
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q976019",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Palacio_del_Marqu%C3%A9s_de_Cerralbo_%28Madrid%29_01.jpg/960px-Palacio_del_Marqu%C3%A9s_de_Cerralbo_%28Madrid%29_01.jpg",
+    "w": 800,
+    "h": 552,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palacio_del_Marqu%C3%A9s_de_Cerralbo_(Madrid)_01.jpg"
+   }
+  },
+  {
+   "id": "r1609614",
+   "name": {
+    "de": "Palacio de Santa Cruz",
+    "tr": "Palacio de Santa Cruz",
+    "en": "Santa Cruz Palace"
+   },
+   "lat": 40.41437,
+   "lon": -3.70598,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 59,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2982559",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Palacio_de_Santa_Cruz6.jpg/960px-Palacio_de_Santa_Cruz6.jpg",
+    "w": 800,
+    "h": 676,
+    "by": "Gryffindor",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palacio_de_Santa_Cruz6.jpg"
+   }
+  },
+  {
+   "id": "r2027964",
+   "name": {
+    "de": "Museo del Traje",
+    "tr": "Museo del Traje",
+    "en": "Museo del Traje"
+   },
+   "lat": 40.44012,
+   "lon": -3.72924,
+   "cats": [
+    "museum"
+   ],
+   "pop": 59,
+   "visit": 90,
+   "hours": "Tu-Sa 09:30-19:00; PH,Su 10:00-15:00; Jul,Aug: Tu 09:30-22:30; Mo off; Jan 01,06,May 01,Nov 09,24,25,Dec 31: off",
+   "week": [
+    [],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.culturaydeporte.gob.es/mtraje/inicio.html",
+   "wikidata": "Q9047135",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Madrid_-_Museo_del_Traje_02.jpg/960px-Madrid_-_Museo_del_Traje_02.jpg",
+    "w": 800,
+    "h": 551,
+    "by": "Zarateman",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Madrid_-_Museo_del_Traje_02.jpg"
+   }
+  },
+  {
+   "id": "w85817355",
+   "name": {
+    "de": "Casón del Buen Retiro",
+    "tr": "Casón del Buen Retiro",
+    "en": "Casón del Buen Retiro"
+   },
+   "lat": 40.41526,
+   "lon": -3.68961,
+   "cats": [
+    "museum"
+   ],
+   "pop": 60,
+   "visit": 90,
+   "hours": "Mo-Th 09:00-15:00; Fr 09:00-14:30; Mo 15:00-18:00; We 15:00-18:00; Jun 16-Sep 15: Mo-Fr 09:00-14:30; PH off",
+   "week": [
+    [
+     [
+      900,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      900
+     ]
+    ],
+    [
+     [
+      900,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      900
+     ]
+    ],
+    [
+     [
+      540,
+      870
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3321174",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Cas%C3%B3n_del_Buen_Retiro_-_Este.jpg/960px-Cas%C3%B3n_del_Buen_Retiro_-_Este.jpg",
+    "w": 800,
+    "h": 640,
+    "by": "Fernando",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cas%C3%B3n_del_Buen_Retiro_-_Este.jpg"
+   }
+  },
+  {
+   "id": "w187020469",
+   "name": {
+    "de": "Synagoge (Madrid)",
+    "tr": "Sinagoga de Madrid",
+    "en": "Beth Yaacov Synagogue"
+   },
+   "lat": 40.4354,
+   "lon": -3.69986,
+   "cats": [
+    "religion"
+   ],
+   "pop": 61,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3178007",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Synagogue_de_Madrid.JPG/960px-Synagogue_de_Madrid.JPG",
+    "w": 800,
+    "h": 1112,
+    "by": "24 Mars 2006",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Synagogue_de_Madrid.JPG"
+   }
+  },
+  {
+   "id": "w286816147",
+   "name": {
+    "de": "CaixaForum Madrid",
+    "tr": "CaixaForum Madrid",
+    "en": "CaixaForum Madrid"
+   },
+   "lat": 40.41111,
+   "lon": -3.69357,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 63,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://fundacionlacaixa.org/es/caixaforum-madrid",
+   "wikidata": "Q1026041",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Caixaforum_Madrid_2024.jpg/960px-Caixaforum_Madrid_2024.jpg",
+    "w": 800,
+    "h": 640,
+    "by": "Fernando",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Caixaforum_Madrid_2024.jpg"
+   }
+  },
+  {
+   "id": "w380275213",
+   "name": {
+    "de": "Puente de Segovia",
+    "tr": "Puente de Segovia",
+    "en": "Bridge of Segovia"
+   },
+   "lat": 40.414,
+   "lon": -3.72285,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 56,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2838423",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Puente_de_Segovia_%28Madrid%29_08.jpg/960px-Puente_de_Segovia_%28Madrid%29_08.jpg",
+    "w": 800,
+    "h": 577,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Puente_de_Segovia_(Madrid)_08.jpg"
+   }
+  },
+  {
+   "id": "r2336078",
+   "name": {
+    "de": "Real Monasterio de la Encarnación",
+    "tr": "Tecessüm Kraliyet Manastırı",
+    "en": "Royal Convent of La Encarnación"
+   },
+   "lat": 40.42002,
+   "lon": -3.71168,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 58,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.patrimonionacional.es/visita/real-monasterio-de-la-encarnacion",
+   "wikidata": "Q205524",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Real_Monasterio_de_la_Encarnaci%C3%B3n_%28Madrid%29_01.jpg/960px-Real_Monasterio_de_la_Encarnaci%C3%B3n_%28Madrid%29_01.jpg",
+    "w": 800,
+    "h": 571,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Real_Monasterio_de_la_Encarnaci%C3%B3n_(Madrid)_01.jpg"
+   }
+  },
+  {
+   "id": "r19258933",
+   "name": {
+    "de": "Museo del Romanticismo",
+    "tr": "Museo del Romanticismo",
+    "en": "Museum of Romanticism"
+   },
+   "lat": 40.42602,
+   "lon": -3.69892,
+   "cats": [
+    "museum"
+   ],
+   "pop": 35,
+   "visit": 90,
+   "hours": "May 02-Oct 31: Tu-Sa 09:30-20:30; May 02-Oct 31: Su,PH 10:00-15:00; Nov 01-Apr 30: Tu-Sa 09:30-18:00; Nov 01-Apr 30: Su,PH 10:00-15:00; Mo off; Jan 01,06,May 01,15,Dec 24,25,31: off",
+   "week": [
+    [],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.culturaydeporte.gob.es/mromanticismo",
+   "wikidata": "Q6974501",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Museo_del_Romanticismo_-_Fachada_-_Fachada_del_Museo_del_Romanticismo.jpg",
+    "w": 800,
+    "h": 605,
+    "by": "Pablo Linés (photo)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_del_Romanticismo_-_Fachada_-_Fachada_del_Museo_del_Romanticismo.jpg"
+   }
+  },
+  {
+   "id": "n7188805009",
+   "name": {
+    "de": "Universidad",
+    "tr": "Universidad",
+    "en": "Universidad"
+   },
+   "lat": 40.42543,
+   "lon": -3.70602,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 59,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10387767",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Vista_de_Madrid_-_Centro_08.jpg/960px-Vista_de_Madrid_-_Centro_08.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "César Astudillo from Spain",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vista_de_Madrid_-_Centro_08.jpg"
+   }
+  },
+  {
+   "id": "w49016410",
+   "name": {
+    "de": "Päpstliche Basilika St. Michael",
+    "tr": "San Miguel Bazilikası, Madrid",
+    "en": "Pontifical Basilica of St. Michael"
+   },
+   "lat": 40.41439,
+   "lon": -3.70963,
+   "cats": [
+    "religion"
+   ],
+   "pop": 59,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4407295",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Bas%C3%ADlica_of_San_Miguel.jpg/960px-Bas%C3%ADlica_of_San_Miguel.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Bernard Gagnon",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_of_San_Miguel.jpg"
+   }
+  },
+  {
+   "id": "w86627568",
+   "name": {
+    "de": "San Isidro",
+    "tr": "Colegiata de San Isidro",
+    "en": "St. Isidore's Collegiate Church"
+   },
+   "lat": 40.41289,
+   "lon": -3.7069,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 59,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3682887",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Main_facade_of_the_Colegiata_de_San_Isidro_2022.jpg/960px-Main_facade_of_the_Colegiata_de_San_Isidro_2022.jpg",
+    "w": 800,
+    "h": 800,
+    "by": "Fernando",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Main_facade_of_the_Colegiata_de_San_Isidro_2022.jpg"
+   }
+  },
+  {
+   "id": "w263295118",
+   "name": {
+    "de": "Puente de Toledo",
+    "tr": "Puente de Toledo",
+    "en": "Bridge of Toledo"
+   },
+   "lat": 40.39912,
+   "lon": -3.71515,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 57,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3845616",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Un_paseo_a_media_tarde_por_los_alrededores_del_r%C3%ADo_Manzanares_%2814170903005%29.jpg/960px-Un_paseo_a_media_tarde_por_los_alrededores_del_r%C3%ADo_Manzanares_%2814170903005%29.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "M a n u e l from Valdemoro, Spain",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Un_paseo_a_media_tarde_por_los_alrededores_del_r%C3%ADo_Manzanares_(14170903005).jpg"
+   }
+  },
+  {
+   "id": "w1002779501",
+   "name": {
+    "de": "Ermita de San Antonio de la Florida",
+    "tr": "Ermita de San Antonio de la Florida",
+    "en": "Royal Chapel of St. Anthony of La Florida"
+   },
+   "lat": 40.42572,
+   "lon": -3.72592,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 61,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3109752",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b8/San_Antonio_de_la_Florida.jpg",
+    "w": 800,
+    "h": 587,
+    "by": "J.L. de Diego",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:San_Antonio_de_la_Florida.jpg"
+   }
+  },
+  {
+   "id": "r4008847",
+   "name": {
+    "de": "Palast des Senats",
+    "tr": "Palacio del Senado",
+    "en": "Palace of the Senate"
+   },
+   "lat": 40.42145,
+   "lon": -3.71198,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 62,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10343739",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Senado_fachada_Madrid.jpg/960px-Senado_fachada_Madrid.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Esetena",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Senado_fachada_Madrid.jpg"
+   }
+  },
+  {
+   "id": "n3434168948",
+   "name": {
+    "de": "Lavapiés",
+    "tr": "Lavapiés",
+    "en": "Lavapiés"
+   },
+   "lat": 40.4084,
+   "lon": -3.70096,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 63,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2566034",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Lavapi%C3%A9s.JPG/960px-Lavapi%C3%A9s.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Garygillmore",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lavapi%C3%A9s.JPG"
+   }
+  },
+  {
+   "id": "n7179564348",
+   "name": {
+    "de": "Argüelles",
+    "tr": "Argüelles",
+    "en": "Argüelles"
+   },
+   "lat": 40.42834,
+   "lon": -3.71764,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 58,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q64874",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/22/%28Arg%C3%BCelles%29_El_70_%25_de_los_hogares_madrile%C3%B1os_son_viviendas_en_propiedad%2C_frente_al_26_%25_que_viven_de_alquiler.jpg",
+    "w": 800,
+    "h": 800,
+    "by": "Diario de Madrid",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:(Arg%C3%BCelles)_El_70_%25_de_los_hogares_madrile%C3%B1os_son_viviendas_en_propiedad,_frente_al_26_%25_que_viven_de_alquiler.jpg"
+   }
+  },
+  {
+   "id": "n7188805013",
+   "name": {
+    "de": "Atocha",
+    "tr": "Atocha",
+    "en": "Atocha"
+   },
+   "lat": 40.40026,
+   "lon": -3.68218,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 60,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3814594",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Madrid_-_Edificios_Retama_1.JPG/960px-Madrid_-_Edificios_Retama_1.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Zarateman",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Madrid_-_Edificios_Retama_1.JPG"
+   }
+  },
+  {
+   "id": "w38755268",
+   "name": {
+    "de": "Basílica de Nuestra Señora de Atocha",
+    "tr": "Basílica de Nuestra Señora de Atocha",
+    "en": "Basilica of Nuestra Señora de Atocha"
+   },
+   "lat": 40.40559,
+   "lon": -3.6835,
+   "cats": [
+    "religion"
+   ],
+   "pop": 61,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.basilicadeatocha.es/",
+   "wikidata": "Q3402038",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Madrid_-_Real_Bas%C3%ADlica_de_Nuestra_de_Atocha_06.JPG/960px-Madrid_-_Real_Bas%C3%ADlica_de_Nuestra_de_Atocha_06.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Zarateman",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Madrid_-_Real_Bas%C3%ADlica_de_Nuestra_de_Atocha_06.JPG"
+   }
+  },
+  {
+   "id": "w171007753",
+   "name": {
+    "de": "Madrid Río",
+    "tr": "Madrid Río",
+    "en": "Madrid Río"
+   },
+   "lat": 40.40059,
+   "lon": -3.70984,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 61,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6062341",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Madrid_in_May_2017_64_edited.jpg/960px-Madrid_in_May_2017_64_edited.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Nicolas Vigier",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Madrid_in_May_2017_64_edited.jpg"
+   }
+  },
+  {
+   "id": "r8278843",
+   "name": {
+    "de": "Nationalmuseum für dekorative Künste",
+    "tr": "Museo Nacional de Artes Decorativas",
+    "en": "National Museum of Decorative Arts"
+   },
+   "lat": 40.41779,
+   "lon": -3.68973,
+   "cats": [
+    "museum"
+   ],
+   "pop": 52,
+   "visit": 90,
+   "hours": "Tu-We, Fr-Sa 09:30-15:00; Su 10:00-15:00; Th 09:30-15:00, 17:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      570,
+      900
+     ]
+    ],
+    [
+     [
+      570,
+      900
+     ]
+    ],
+    [
+     [
+      570,
+      900
+     ],
+     [
+      1020,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      900
+     ]
+    ],
+    [
+     [
+      570,
+      900
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5361303",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Museo_Nacional_de_Artes_Decorativas_%28Madrid%29_01.jpg/960px-Museo_Nacional_de_Artes_Decorativas_%28Madrid%29_01.jpg",
+    "w": 800,
+    "h": 893,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_Nacional_de_Artes_Decorativas_(Madrid)_01.jpg"
+   }
+  },
+  {
+   "id": "r12953502",
+   "name": {
+    "de": "El Rastro",
+    "tr": "el rasto",
+    "en": "Rastro Market"
+   },
+   "lat": 40.40863,
+   "lon": -3.70795,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 63,
+   "visit": 45,
+   "hours": "Su 09:00-15:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      540,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2916187",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Rastro_de_Madrid_%28Espa%C3%B1a%29_7.jpg/960px-Rastro_de_Madrid_%28Espa%C3%B1a%29_7.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rastro_de_Madrid_(Espa%C3%B1a)_7.jpg"
+   }
+  },
+  {
+   "id": "n317911511",
+   "name": {
+    "de": "Eisenbahnmuseum Madrid",
+    "tr": "Museo del Ferrocarril de Madrid",
+    "en": "Railway Museum of Madrid"
+   },
+   "lat": 40.39932,
+   "lon": -3.69215,
+   "cats": [
+    "museum"
+   ],
+   "pop": 57,
+   "visit": 90,
+   "hours": "Oct 01-May 31: Mo-Th 09:30-15:00; Oct 01-May 31: PH,Fr,Sa,Su 09:30-18:00; Jun 01-Sep 30: Tu-Su 10:00-15:00; Aug 16-31,Jan 01,06,May 01,Dec 25 off",
+   "week": [
+    [
+     [
+      570,
+      900
+     ]
+    ],
+    [
+     [
+      570,
+      900
+     ]
+    ],
+    [
+     [
+      570,
+      900
+     ]
+    ],
+    [
+     [
+      570,
+      900
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6034436",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Delicias_fachada.JPG",
+    "w": 800,
+    "h": 556,
+    "by": "Pilarcita",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Delicias_fachada.JPG"
+   }
+  },
+  {
+   "id": "n3426617375",
+   "name": {
+    "de": "Café Gijón",
+    "tr": "Gran Café Gijón",
+    "en": "Café Gijón"
+   },
+   "lat": 40.42221,
+   "lon": -3.69237,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 58,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://cafegijon.com/",
+   "wikidata": "Q1025608",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Caf%C3%A9_Gij%C3%B3n.jpg/960px-Caf%C3%A9_Gij%C3%B3n.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Roberto Garcia",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_Gij%C3%B3n.jpg"
+   }
+  },
+  {
+   "id": "n4687234609",
+   "name": {
+    "de": "Aluche",
+    "tr": "Aluche",
+    "en": "Aluche"
+   },
+   "lat": 40.39236,
+   "lon": -3.75711,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 54,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q31140",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/92/%28Aluche%29_Hospital_Central_de_la_Defensa_Gomez_Ulla_%285825313021%29_by_Ricardo_Ricote_%28cropped%29.jpg",
+    "w": 800,
+    "h": 584,
+    "by": "Ricardo Ricote Rodríguez from Madrid, España",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:(Aluche)_Hospital_Central_de_la_Defensa_Gomez_Ulla_(5825313021)_by_Ricardo_Ricote_(cropped).jpg"
+   }
+  },
+  {
+   "id": "n7185162179",
+   "name": {
+    "de": "Jerónimos",
+    "tr": "Jerónimos",
+    "en": "Jerónimos"
+   },
+   "lat": 40.41609,
+   "lon": -3.68927,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 54,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10306766",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Madrid_%2846946372665%29.jpg/960px-Madrid_%2846946372665%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Brian Adamson from London, UK",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Madrid_(46946372665).jpg"
+   }
+  },
+  {
+   "id": "n7188805008",
+   "name": {
+    "de": "Stadtviertel Justicia in Madrid",
+    "tr": "Justicia",
+    "en": "Justicia"
+   },
+   "lat": 40.42328,
+   "lon": -3.69668,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 55,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1992319",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Vistas_desde_el_CBA_%2823992778196%29.jpg/960px-Vistas_desde_el_CBA_%2823992778196%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "--v from USA",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vistas_desde_el_CBA_(23992778196).jpg"
+   }
+  },
+  {
+   "id": "n7188805010",
+   "name": {
+    "de": "Sol",
+    "tr": "Sol",
+    "en": "Sol"
+   },
+   "lat": 40.41726,
+   "lon": -3.70445,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 57,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2465181",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/%28Sol%29_31869-Madrid_%2836345547282%29.jpg/960px-%28Sol%29_31869-Madrid_%2836345547282%29.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "xiquinhosilva from Cacau",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:(Sol)_31869-Madrid_(36345547282).jpg"
+   }
+  },
+  {
+   "id": "n7188805011",
+   "name": {
+    "de": "Cortes",
+    "tr": "Cortes",
+    "en": "Cortes"
+   },
+   "lat": 40.41478,
+   "lon": -3.69758,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 54,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2535637",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Vistas_desde_el_CBA_%286274945798%29.jpg/960px-Vistas_desde_el_CBA_%286274945798%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Ricardo Ricote Rodríguez from Madrid, España",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vistas_desde_el_CBA_(6274945798).jpg"
+   }
+  },
+  {
+   "id": "n7188805012",
+   "name": {
+    "de": "Embajadores",
+    "tr": "Embajadores",
+    "en": "Embajadores"
+   },
+   "lat": 40.40959,
+   "lon": -3.70299,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 55,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2449844",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Escuelas_P%C3%ADas_-_Plaza_de_Agust%C3%ADn_Lara_%288584925381%29.jpg/960px-Escuelas_P%C3%ADas_-_Plaza_de_Agust%C3%ADn_Lara_%288584925381%29.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "gaelx from Madrid / A Coruña",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Escuelas_P%C3%ADas_-_Plaza_de_Agust%C3%ADn_Lara_(8584925381).jpg"
+   }
+  },
+  {
+   "id": "n7235139932",
+   "name": {
+    "de": "El Viso",
+    "tr": "El Viso",
+    "en": "El Viso"
+   },
+   "lat": 40.44489,
+   "lon": -3.68471,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 59,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4778",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/%28El_Viso%29_Vista_de_Madrid_-_Salamanca_01_%28cropped%29.jpg/960px-%28El_Viso%29_Vista_de_Madrid_-_Salamanca_01_%28cropped%29.jpg",
+    "w": 800,
+    "h": 578,
+    "by": "Enrique Dans from Madrid (Spain).",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:(El_Viso)_Vista_de_Madrid_-_Salamanca_01_(cropped).jpg"
+   }
+  },
+  {
+   "id": "n7235154708",
+   "name": {
+    "de": "Hispanoamérica",
+    "tr": "Hispanoamérica",
+    "en": "Hispanoamérica"
+   },
+   "lat": 40.45527,
+   "lon": -3.6772,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 57,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3814573",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Hispanoam%C3%A9rica%2C_Madrid%2C_Spain_-_panoramio.jpg/960px-Hispanoam%C3%A9rica%2C_Madrid%2C_Spain_-_panoramio.jpg",
+    "w": 800,
+    "h": 385,
+    "by": "Alejandro Polanco",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hispanoam%C3%A9rica,_Madrid,_Spain_-_panoramio.jpg"
+   }
+  },
+  {
+   "id": "w29471311",
+   "name": {
+    "de": "Real Observatorio de Madrid",
+    "tr": "Real Observatorio de Madrid",
+    "en": "Royal Observatory of Madrid"
+   },
+   "lat": 40.40844,
+   "lon": -3.68727,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 55,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4274351",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Real_Observatorio_de_Madrid_en_abril_de_2023_10.jpg/960px-Real_Observatorio_de_Madrid_en_abril_de_2023_10.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Emilio J. Rodríguez Posada",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Real_Observatorio_de_Madrid_en_abril_de_2023_10.jpg"
+   }
+  },
+  {
+   "id": "w577853686",
+   "name": {
+    "de": "San Jerónimo el Real",
+    "tr": "San Jerónimo Kraliyet Kilisesi",
+    "en": "Church of Saint Jerome the Royal"
+   },
+   "lat": 40.41449,
+   "lon": -3.69094,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 59,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7414379",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Iglesia_de_San_Jer%C3%B3nimo_el_Real_%28Madrid%29_04.jpg/960px-Iglesia_de_San_Jer%C3%B3nimo_el_Real_%28Madrid%29_04.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Ernesto Paz Caínzos from Spain",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Jer%C3%B3nimo_el_Real_(Madrid)_04.jpg"
+   }
+  },
+  {
+   "id": "r1505193",
+   "name": {
+    "de": "Jardines del Campo del Moro",
+    "tr": "Jardines del Campo del Moro",
+    "en": "Moorish Garden"
+   },
+   "lat": 40.4179,
+   "lon": -3.71769,
+   "cats": [
+    "monument",
+    "park",
+    "nature"
+   ],
+   "pop": 57,
+   "visit": 60,
+   "hours": "Apr-Sep: 09:00-20:00; Oct-Mar: 09:00-18:00",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1070622",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Campo_del_Moro_%28Madrid%29_04.jpg/960px-Campo_del_Moro_%28Madrid%29_04.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Bjaglin from Sweden",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Campo_del_Moro_(Madrid)_04.jpg"
+   }
+  },
+  {
+   "id": "r2061818",
+   "name": {
+    "de": "Jardines de Sabatini",
+    "tr": "Jardines de Sabatini",
+    "en": "Sabatini Gardens"
+   },
+   "lat": 40.42056,
+   "lon": -3.71397,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 58,
+   "visit": 60,
+   "hours": "Oct-Apr: 09:00-21:00; May-Sep: 09:00-22:00",
+   "week": [
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2419365",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Jardines_de_Sabatini_%28Madrid%29_07.jpg/960px-Jardines_de_Sabatini_%28Madrid%29_07.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "r0x sm",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jardines_de_Sabatini_(Madrid)_07.jpg"
+   }
+  },
+  {
+   "id": "r4655046",
+   "name": {
+    "de": "Metropolis-Haus",
+    "tr": "Metropolis Binası, Madrid",
+    "en": "Metropolis Building"
+   },
+   "lat": 40.41877,
+   "lon": -3.69748,
+   "cats": [
+    "monument"
+   ],
+   "pop": 63,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q465250",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Edificio_Metr%C3%B3polis%2C_calle_de_Alcal%C3%A1%2C_Madrid%2C_Espa%C3%B1a%2C_2017-05-18%2C_DD_08.jpg/960px-Edificio_Metr%C3%B3polis%2C_calle_de_Alcal%C3%A1%2C_Madrid%2C_Espa%C3%B1a%2C_2017-05-18%2C_DD_08.jpg",
+    "w": 800,
+    "h": 545,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Edificio_Metr%C3%B3polis,_calle_de_Alcal%C3%A1,_Madrid,_Espa%C3%B1a,_2017-05-18,_DD_08.jpg"
+   }
+  },
+  {
+   "id": "n325076341",
+   "name": {
+    "de": "Monumento a los Caídos por España",
+    "tr": "Monumento a los Caídos por España",
+    "en": "Monument to the Fallen for Spain"
+   },
+   "lat": 40.41639,
+   "lon": -3.69288,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 56,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3034186",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Monumento_a_los_Ca%C3%ADdos_por_Espa%C3%B1a_-_SW.jpg/960px-Monumento_a_los_Ca%C3%ADdos_por_Espa%C3%B1a_-_SW.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Fernando",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Monumento_a_los_Ca%C3%ADdos_por_Espa%C3%B1a_-_SW.jpg"
+   }
+  },
+  {
+   "id": "n347277264",
+   "name": {
+    "de": "Stadtviertel La Latina",
+    "tr": "Barrio de La Latina",
+    "en": "Barrio de La Latina"
+   },
+   "lat": 40.41238,
+   "lon": -3.71106,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 59,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3845152",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Barrio_de_la_Latina%2C_con_la_Real_Bas%C3%ADlica_de_San_Francisco_el_Grande_%28Madrid%29.jpg/960px-Barrio_de_la_Latina%2C_con_la_Real_Bas%C3%ADlica_de_San_Francisco_el_Grande_%28Madrid%29.jpg",
+    "w": 800,
+    "h": 1088,
+    "by": "Ivanpascual.es",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Barrio_de_la_Latina,_con_la_Real_Bas%C3%ADlica_de_San_Francisco_el_Grande_(Madrid).jpg"
+   }
+  },
+  {
+   "id": "n1427507331",
+   "name": {
+    "de": "Cerro Garabitas",
+    "tr": "Cerro de Garabitas",
+    "en": "Cerro Garabitas"
+   },
+   "lat": 40.43449,
+   "lon": -3.7565,
+   "cats": [
+    "view",
+    "park",
+    "nature"
+   ],
+   "pop": 30,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5763007",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Cerro_de_Garabitas._Casa_de_Campo%2C_Madrid_06.jpg/960px-Cerro_de_Garabitas._Casa_de_Campo%2C_Madrid_06.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Riozujar",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cerro_de_Garabitas._Casa_de_Campo,_Madrid_06.jpg"
+   }
+  },
+  {
+   "id": "n2179349505",
+   "name": {
+    "de": "San Juan Bautista",
+    "tr": "San Juan Bautista",
+    "en": "San Juan Bautista"
+   },
+   "lat": 40.4507,
+   "lon": -3.65631,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 46,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q165609",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/San_Juan_Bautista_%28Madrid%29_%28cropped%29.JPG/960px-San_Juan_Bautista_%28Madrid%29_%28cropped%29.JPG",
+    "w": 800,
+    "h": 396,
+    "by": "Asqueladd",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:San_Juan_Bautista_(Madrid)_(cropped).JPG"
+   }
+  },
+  {
+   "id": "n2179349508",
+   "name": {
+    "de": "Ventas",
+    "tr": "Ventas",
+    "en": "Ventas"
+   },
+   "lat": 40.43084,
+   "lon": -3.65924,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 53,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q71762",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/4e/%28Ventas%29_Aerial-SouthEast_Madrid_%28cropped%29.jpg",
+    "w": 800,
+    "h": 406,
+    "by": "Michiel1972",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:(Ventas)_Aerial-SouthEast_Madrid_(cropped).jpg"
+   }
+  },
+  {
+   "id": "n3285059207",
+   "name": {
+    "de": "Estrella",
+    "tr": "Estrella",
+    "en": "Estrella"
+   },
+   "lat": 40.41176,
+   "lon": -3.667,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 49,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3773738",
+   "img": null
+  },
+  {
+   "id": "n3285059210",
+   "name": {
+    "de": "Niño Jesús",
+    "tr": "Niño Jesús",
+    "en": "Niño Jesús"
+   },
+   "lat": 40.41109,
+   "lon": -3.67372,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 48,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3773746",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Ni%C3%B1o_Jes%C3%BAs%2C_Madrid%2C_Spain_-_panoramio_%2819%29.jpg/960px-Ni%C3%B1o_Jes%C3%BAs%2C_Madrid%2C_Spain_-_panoramio_%2819%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Ricardo Ricote Rodrí…",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ni%C3%B1o_Jes%C3%BAs,_Madrid,_Spain_-_panoramio_(19).jpg"
+   }
+  },
+  {
+   "id": "n4173744335",
+   "name": {
+    "de": "Museo de Arte Contemporáneo",
+    "tr": "Museo de Arte Contemporáneo",
+    "en": "Museo de Arte Contemporáneo"
+   },
+   "lat": 40.4276,
+   "lon": -3.71053,
+   "cats": [
+    "museum"
+   ],
+   "pop": 52,
+   "visit": 90,
+   "hours": "Tu-Sa 10:00-14:00,17:30-21:00; Su,PH 10:30-14:00; Mo off; Jan 01,06,May 01,Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      1050,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      1050,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      1050,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      1050,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      1050,
+      1260
+     ]
+    ],
+    [
+     [
+      630,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.madrid.es/museoartecontemporaneo",
+   "wikidata": "Q6940528",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Cuartel_del_Conde-Duque_%28Madrid%29_05.jpg/960px-Cuartel_del_Conde-Duque_%28Madrid%29_05.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cuartel_del_Conde-Duque_(Madrid)_05.jpg"
+   }
+  },
+  {
+   "id": "n4213142633",
+   "name": {
+    "de": "Museo de Cera",
+    "tr": "Museo de Cera",
+    "en": "Madrid Wax Museum"
+   },
+   "lat": 40.42481,
+   "lon": -3.69141,
+   "cats": [
+    "museum"
+   ],
+   "pop": 49,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-14:30, 16:30-20:30; Sa-Su,PH 10:00-20:30",
+   "week": [
+    [
+     [
+      600,
+      870
+     ],
+     [
+      990,
+      1230
+     ]
+    ],
+    [
+     [
+      600,
+      870
+     ],
+     [
+      990,
+      1230
+     ]
+    ],
+    [
+     [
+      600,
+      870
+     ],
+     [
+      990,
+      1230
+     ]
+    ],
+    [
+     [
+      600,
+      870
+     ],
+     [
+      990,
+      1230
+     ]
+    ],
+    [
+     [
+      600,
+      870
+     ],
+     [
+      990,
+      1230
+     ]
+    ],
+    [
+     [
+      600,
+      1230
+     ]
+    ],
+    [
+     [
+      600,
+      1230
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museoceramadrid.com/",
+   "wikidata": "Q15121263",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Entrada_al_Museo_de_Cera_%284300311860%29_%28cropped%29.jpg/960px-Entrada_al_Museo_de_Cera_%284300311860%29_%28cropped%29.jpg",
+    "w": 800,
+    "h": 801,
+    "by": "M.Peinado from Alcalá de Henares, España",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Entrada_al_Museo_de_Cera_(4300311860)_(cropped).jpg"
+   }
+  },
+  {
+   "id": "w331008210",
+   "name": {
+    "de": "Instituto Geológico y Minero de España",
+    "tr": "Instituto Geológico y Minero de España",
+    "en": "Geological Survey of Spain"
+   },
+   "lat": 40.44252,
+   "lon": -3.69963,
+   "cats": [
+    "museum"
+   ],
+   "pop": 30,
+   "visit": 90,
+   "hours": "Mo-Su,PH 09:00-14:00; Jan 01,06,Dec 24,25,31: off",
+   "week": [
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.igme.es/museo/",
+   "wikidata": "Q5535322",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Instituto_Geol%C3%B3gico_y_Minero_de_Espa%C3%B1a_%28Madrid%29_02.jpg/960px-Instituto_Geol%C3%B3gico_y_Minero_de_Espa%C3%B1a_%28Madrid%29_02.jpg",
+    "w": 800,
+    "h": 767,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0 es",
+    "page": "https://commons.wikimedia.org/wiki/File:Instituto_Geol%C3%B3gico_y_Minero_de_Espa%C3%B1a_(Madrid)_02.jpg"
+   }
+  },
+  {
+   "id": "r132468",
+   "name": {
+    "de": "Palacio de Buenavista",
+    "tr": "Palacio de Buenavista",
+    "en": "Palacio de Buenavista"
+   },
+   "lat": 40.42097,
+   "lon": -3.69454,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 30,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3889284",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Madrid._Edificio_del_Ministerio_de_la_Guerra._1891_%28cropped%29.jpg/960px-Madrid._Edificio_del_Ministerio_de_la_Guerra._1891_%28cropped%29.jpg",
+    "w": 800,
+    "h": 584,
+    "by": "Hauser y Menet / Fondos de la Biblioteca Nacional de España.",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Madrid._Edificio_del_Ministerio_de_la_Guerra._1891_(cropped).jpg"
+   }
+  },
+  {
+   "id": "n158849464",
+   "name": {
+    "de": "Museo Casa de la Moneda",
+    "tr": "Museo Casa de la Moneda",
+    "en": "Museo Casa de la Moneda"
+   },
+   "lat": 40.4226,
+   "lon": -3.66915,
+   "cats": [
+    "museum"
+   ],
+   "pop": 29,
+   "visit": 90,
+   "hours": "Tu-Fr 10:00-17:30; Sa-Su 10:00-14:00; PH 10:00-14:00; Jan 01,06,Mar 19,Dec 24,25,31 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museocasadelamoneda.es",
+   "wikidata": "Q39072661",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Museo_Casa_de_la_Moneda.jpg/960px-Museo_Casa_de_la_Moneda.jpg",
+    "w": 800,
+    "h": 580,
+    "by": "Martinevans123",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_Casa_de_la_Moneda.jpg"
+   }
+  },
+  {
+   "id": "w4518846",
+   "name": {
+    "de": "Mercado de San Miguel",
+    "tr": "San Miguel Pazarı",
+    "en": "Market of San Miguel"
+   },
+   "lat": 40.41536,
+   "lon": -3.70901,
+   "cats": [
+    "monument",
+    "market",
+    "food"
+   ],
+   "pop": 29,
+   "visit": 45,
+   "hours": "Mo-Th 10:00-24:00; Fr,Sa 10:00-01:00; Su 10:00-24:00",
+   "week": [
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6770825",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Mercado_de_San_Miguel_%28Madrid%29_04.jpg/960px-Mercado_de_San_Miguel_%28Madrid%29_04.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Juan Antonio Flores Segal from Madrid (Spain)",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mercado_de_San_Miguel_(Madrid)_04.jpg"
+   }
+  },
+  {
+   "id": "w202214472",
+   "name": {
+    "de": "Iglesia de Nuestra Señora de Montserrat",
+    "tr": "Iglesia de Nuestra Señora de Montserrat",
+    "en": "Church of Nuestra Señora de Montserrat"
+   },
+   "lat": 40.42767,
+   "lon": -3.70674,
+   "cats": [
+    "religion"
+   ],
+   "pop": 29,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3821803",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Iglesia_de_Nuestra_Se%C3%B1ora_de_Montserrat_%28Madrid%29_08.jpg/960px-Iglesia_de_Nuestra_Se%C3%B1ora_de_Montserrat_%28Madrid%29_08.jpg",
+    "w": 800,
+    "h": 527,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0 es",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Nuestra_Se%C3%B1ora_de_Montserrat_(Madrid)_08.jpg"
+   }
+  },
+  {
+   "id": "w205938230",
+   "name": {
+    "de": "Dehesa de la Villa",
+    "tr": "Dehesa de la Villa",
+    "en": "Dehesa de la Villa Park"
+   },
+   "lat": 40.45789,
+   "lon": -3.72279,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 29,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4887686",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Dehesa_de_la_Villa_%28Madrid%29.JPG/960px-Dehesa_de_la_Villa_%28Madrid%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Zupez zeta",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dehesa_de_la_Villa_(Madrid).JPG"
+   }
+  },
+  {
+   "id": "w255839209",
+   "name": {
+    "de": "Parroquia de San Manuel y San Benito",
+    "tr": "Parroquia de San Manuel y San Benito",
+    "en": "Church of Saint Manuel and Saint Benedict"
+   },
+   "lat": 40.42088,
+   "lon": -3.6862,
+   "cats": [
+    "religion"
+   ],
+   "pop": 29,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://samasabe.es/",
+   "wikidata": "Q5117114",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/Iglesia_de_San_Manuel_y_San_Benito_desde_El_Retiro%2C_Madrid_%28Espa%C3%B1a%29.jpg",
+    "w": 800,
+    "h": 836,
+    "by": "MaGrc",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Manuel_y_San_Benito_desde_El_Retiro,_Madrid_(Espa%C3%B1a).jpg"
+   }
+  },
+  {
+   "id": "w294481533",
+   "name": {
+    "de": "Basilika Jesús de Medinaceli",
+    "tr": "Basílica de Jesús de Medinaceli",
+    "en": "Basilica of Jesus de Medinaceli"
+   },
+   "lat": 40.41432,
+   "lon": -3.69533,
+   "cats": [
+    "religion"
+   ],
+   "pop": 29,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4867355",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Bas%C3%ADlica_de_Jes%C3%BAs_de_Medinaceli_%28Madrid%29_01.jpg/960px-Bas%C3%ADlica_de_Jes%C3%BAs_de_Medinaceli_%28Madrid%29_01.jpg",
+    "w": 800,
+    "h": 589,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_Jes%C3%BAs_de_Medinaceli_(Madrid)_01.jpg"
+   }
+  },
+  {
+   "id": "w663950471",
+   "name": {
+    "de": "Palacio Longoria",
+    "tr": "Longoria Sarayı",
+    "en": "Longoria Palace"
+   },
+   "lat": 40.42534,
+   "lon": -3.69677,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 29,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1164358",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Palacio_Longoria_%28Madrid%29_15.jpg/960px-Palacio_Longoria_%28Madrid%29_15.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palacio_Longoria_(Madrid)_15.jpg"
+   }
+  },
+  {
+   "id": "r18316567",
+   "name": {
+    "de": "San Ginés (Madrid)",
+    "tr": "Parroquia de San Ginés",
+    "en": "Church of San Ginés de Arlés"
+   },
+   "lat": 40.41706,
+   "lon": -3.70701,
+   "cats": [
+    "religion"
+   ],
+   "pop": 29,
+   "visit": 30,
+   "hours": "Tu,Fr 18:00-19:00; Sa 10:00-11:00,11:30-12:00",
+   "week": [
+    [],
+    [
+     [
+      1080,
+      1140
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      1080,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      660
+     ],
+     [
+      690,
+      720
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5117097",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Iglesia_de_San_Gin%C3%A9s_%28Madrid%29_09.jpg/960px-Iglesia_de_San_Gin%C3%A9s_%28Madrid%29_09.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Gin%C3%A9s_(Madrid)_09.jpg"
+   }
+  },
+  {
+   "id": "w195280594",
+   "name": {
+    "de": "Kirche San Francisco de Sales",
+    "tr": "Parroquia San Francisco de Sales",
+    "en": "Church of San Francisco de Sales"
+   },
+   "lat": 40.45455,
+   "lon": -3.70376,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5117091",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Iglesia_de_San_Francisco_de_Sales_%28Madrid%29_01.jpg/960px-Iglesia_de_San_Francisco_de_Sales_%28Madrid%29_01.jpg",
+    "w": 800,
+    "h": 1017,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Francisco_de_Sales_(Madrid)_01.jpg"
+   }
+  },
+  {
+   "id": "w247136939",
+   "name": {
+    "de": "Parroquia San Nicolás de Bari de los Servitas",
+    "tr": "Parroquia San Nicolás de Bari de los Servitas",
+    "en": "San Nicolas de los Servitas Church, Madrid"
+   },
+   "lat": 40.41587,
+   "lon": -3.71184,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7415013",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Iglesia_de_San_Nicol%C3%A1s_de_los_Servitas_%28Madrid%29_01.jpg/960px-Iglesia_de_San_Nicol%C3%A1s_de_los_Servitas_%28Madrid%29_01.jpg",
+    "w": 800,
+    "h": 966,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Nicol%C3%A1s_de_los_Servitas_(Madrid)_01.jpg"
+   }
+  },
+  {
+   "id": "w256373323",
+   "name": {
+    "de": "Parroquia Concepción de Nuestra Señora",
+    "tr": "Parroquia Concepción de Nuestra Señora",
+    "en": "Basilica of the Immaculate Conception"
+   },
+   "lat": 40.42461,
+   "lon": -3.68245,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16746788",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Iglesia_de_la_Concepci%C3%B3n_de_Nuestra_Se%C3%B1ora_%28Madrid%29_01.jpg/960px-Iglesia_de_la_Concepci%C3%B3n_de_Nuestra_Se%C3%B1ora_%28Madrid%29_01.jpg",
+    "w": 800,
+    "h": 1102,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0 es",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_la_Concepci%C3%B3n_de_Nuestra_Se%C3%B1ora_(Madrid)_01.jpg"
+   }
+  },
+  {
+   "id": "w306752586",
+   "name": {
+    "de": "Iglesia de San Martín",
+    "tr": "Iglesia de San Martín",
+    "en": "Church of San Martín"
+   },
+   "lat": 40.42138,
+   "lon": -3.70441,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5117119",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/Iglesia_de_San_Mart%C3%ADn_de_Tours_%28Madrid%29_01.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Luis García from Madrid (Spain).",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Mart%C3%ADn_de_Tours_(Madrid)_01.jpg"
+   }
+  },
+  {
+   "id": "w319031839",
+   "name": {
+    "de": "Iglesia de las Calatravas (Concepción Real de Calatrava)",
+    "tr": "Calatravas Kilisesi",
+    "en": "Church of las Calatravas"
+   },
+   "lat": 40.41831,
+   "lon": -3.69899,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5117778",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Church_of_the_Calatravas%2C_Madrid.jpg/960px-Church_of_the_Calatravas%2C_Madrid.jpg",
+    "w": 800,
+    "h": 1234,
+    "by": "kallerna",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Church_of_the_Calatravas,_Madrid.jpg"
+   }
+  },
+  {
+   "id": "w350695096",
+   "name": {
+    "de": "Parroquia Basílica Virgen Milagrosa",
+    "tr": "Parroquia Basílica Virgen Milagrosa",
+    "en": "Basilica of St. Vincent de Paul"
+   },
+   "lat": 40.43693,
+   "lon": -3.6949,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://basilicalamilagrosa.es/",
+   "wikidata": "Q16746780",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Iglesia_de_la_Milagrosa_%28Madrid%29_03.jpg/960px-Iglesia_de_la_Milagrosa_%28Madrid%29_03.jpg",
+    "w": 800,
+    "h": 1118,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0 es",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_la_Milagrosa_(Madrid)_03.jpg"
+   }
+  },
+  {
+   "id": "w359537791",
+   "name": {
+    "de": "Parroquia San Fermín de los Navarros",
+    "tr": "Parroquia San Fermín de los Navarros",
+    "en": "Church of San Fermín de los Navarros"
+   },
+   "lat": 40.43251,
+   "lon": -3.69254,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.sanfermindelosnavarros.org/",
+   "wikidata": "Q5117094",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Iglesia_San_Fermin_de_los_Navarros.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "J.L. De Diego",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_San_Fermin_de_los_Navarros.jpg"
+   }
+  },
+  {
+   "id": "w722360391",
+   "name": {
+    "de": "Monumento a Alfonso XII",
+    "tr": "XII. Alfonso Anıtı",
+    "en": "Monument to Alfonso XII"
+   },
+   "lat": 40.41731,
+   "lon": -3.68307,
+   "cats": [
+    "view",
+    "history",
+    "monument"
+   ],
+   "pop": 27,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3862645",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Monumento_a_Alfonso_XII_de_Espa%C3%B1a_en_los_Jardines_del_Retiro_-_04.jpg/960px-Monumento_a_Alfonso_XII_de_Espa%C3%B1a_en_los_Jardines_del_Retiro_-_04.jpg",
+    "w": 800,
+    "h": 480,
+    "by": "Carlos Delgado",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Monumento_a_Alfonso_XII_de_Espa%C3%B1a_en_los_Jardines_del_Retiro_-_04.jpg"
+   }
+  },
+  {
+   "id": "r21068496",
+   "name": {
+    "de": "Parroquia de San Marcos",
+    "tr": "Parroquia de San Marcos",
+    "en": "Church of San Marcos"
+   },
+   "lat": 40.42501,
+   "lon": -3.7112,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5117112",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Parroquia_San_Marcos_DSCF0003.JPG/960px-Parroquia_San_Marcos_DSCF0003.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Museo8bits",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parroquia_San_Marcos_DSCF0003.JPG"
+   }
+  },
+  {
+   "id": "n2437748225",
+   "name": {
+    "de": "Lhardy",
+    "tr": "Lhardy",
+    "en": "Lhardy"
+   },
+   "lat": 40.41661,
+   "lon": -3.70138,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://lhardy.com/",
+   "wikidata": "Q3237508",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Restaurante_Lhardy-2009.jpg/960px-Restaurante_Lhardy-2009.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Tamorlan",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Restaurante_Lhardy-2009.jpg"
+   }
+  },
+  {
+   "id": "n4404280736",
+   "name": {
+    "de": "Real Monasterio de Santa Isabel",
+    "tr": "Real Monasterio de Santa Isabel",
+    "en": "King's Monasterio de Santa Isabel"
+   },
+   "lat": 40.40949,
+   "lon": -3.69624,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": "\"El acceso al templo sólo es posible en horario de culto y por la fachada principal.\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9067089",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Real_Monasterio_de_Santa_Isabel_%28Madrid%29_02.jpg/960px-Real_Monasterio_de_Santa_Isabel_%28Madrid%29_02.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Real_Monasterio_de_Santa_Isabel_(Madrid)_02.jpg"
+   }
+  },
+  {
+   "id": "w11476987",
+   "name": {
+    "de": "Parque de Berlín",
+    "tr": "Parque de Berlín",
+    "en": "Berlin Park"
+   },
+   "lat": 40.45042,
+   "lon": -3.67576,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 26,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9055888",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Parque_de_Berl%C3%ADn_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "J.L. De Diego",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Parque_de_Berl%C3%ADn_01.jpg"
+   }
+  },
+  {
+   "id": "w32897827",
+   "name": {
+    "de": "Parroquia de Santa Bárbara",
+    "tr": "Parroquia de Santa Bárbara",
+    "en": "Church of Santa Barbara, Madrid"
+   },
+   "lat": 40.42443,
+   "lon": -3.69389,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 26,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.parroquiadesantabarbara.es/",
+   "wikidata": "Q5117141",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Iglesia_Parroquial_de_Santa_B%C3%A1rbara_%28Madrid%29_03.jpg/960px-Iglesia_Parroquial_de_Santa_B%C3%A1rbara_%28Madrid%29_03.jpg",
+    "w": 800,
+    "h": 579,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_Parroquial_de_Santa_B%C3%A1rbara_(Madrid)_03.jpg"
+   }
+  },
+  {
+   "id": "w48761444",
+   "name": {
+    "de": "La Casa Encendida",
+    "tr": "La Casa Encendida",
+    "en": "La Casa Encendida"
+   },
+   "lat": 40.40609,
+   "lon": -3.69988,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-22:00; PH off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.lacasaencendida.es/",
+   "wikidata": "Q5962732",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Casa_Encendida%2C_patio_interior%2C_Madrid%2C_2018_01.jpg/960px-Casa_Encendida%2C_patio_interior%2C_Madrid%2C_2018_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Benjamín Núñez González",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Casa_Encendida,_patio_interior,_Madrid,_2018_01.jpg"
+   }
+  },
+  {
+   "id": "w193326003",
+   "name": {
+    "de": "Puerta de San Vicente",
+    "tr": "Puerta de San Vicente",
+    "en": "Puerta de San Vicente"
+   },
+   "lat": 40.42024,
+   "lon": -3.72041,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 26,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q860191",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Puerta_de_San_Vicente_%28Madrid%29_01.jpg/960px-Puerta_de_San_Vicente_%28Madrid%29_01.jpg",
+    "w": 800,
+    "h": 597,
+    "by": "Luis García from Madrid (Spain).",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Puerta_de_San_Vicente_(Madrid)_01.jpg"
+   }
+  },
+  {
+   "id": "w235350223",
+   "name": {
+    "de": "iglesia de San Sebastián (Madrid)",
+    "tr": "Parroquia de San Sebastián",
+    "en": "San Sebastian Church"
+   },
+   "lat": 40.41369,
+   "lon": -3.70138,
+   "cats": [
+    "religion"
+   ],
+   "pop": 26,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://parroquiadesansebastian.org/",
+   "wikidata": "Q7415298",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Iglesia_de_San_Sebasti%C3%A1n_%28Madrid%29_01.jpg/960px-Iglesia_de_San_Sebasti%C3%A1n_%28Madrid%29_01.jpg",
+    "w": 800,
+    "h": 595,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Sebasti%C3%A1n_(Madrid)_01.jpg"
+   }
+  },
+  {
+   "id": "w290715227",
+   "name": {
+    "de": "Parroquia de San Agustín",
+    "tr": "Parroquia de San Agustín",
+    "en": "Church of San Agustín"
+   },
+   "lat": 40.44561,
+   "lon": -3.68727,
+   "cats": [
+    "religion"
+   ],
+   "pop": 26,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5909813",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Iglesia_de_San_Agust%C3%ADn_%28Madrid%29_08.jpg/960px-Iglesia_de_San_Agust%C3%ADn_%28Madrid%29_08.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "xGaztelu",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Agust%C3%ADn_(Madrid)_08.jpg"
+   }
+  },
+  {
+   "id": "w315239463",
+   "name": {
+    "de": "Circo Price",
+    "tr": "Circo Price",
+    "en": "Circo Price"
+   },
+   "lat": 40.40562,
+   "lon": -3.69848,
+   "cats": [
+    "monument"
+   ],
+   "pop": 26,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5121553",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Teatro_Circo_Price_-_01.jpg/960px-Teatro_Circo_Price_-_01.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Carlos Delgado",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Teatro_Circo_Price_-_01.jpg"
+   }
+  },
+  {
+   "id": "w376246107",
+   "name": {
+    "de": "Iglesia de la Buena Dicha",
+    "tr": "Iglesia de la Buena Dicha",
+    "en": "Church of la Buena Dicha"
+   },
+   "lat": 40.42173,
+   "lon": -3.70618,
+   "cats": [
+    "religion"
+   ],
+   "pop": 26,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5117770",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Iglesia_de_la_Buena_Dicha_%28Madrid%29_02.jpg/960px-Iglesia_de_la_Buena_Dicha_%28Madrid%29_02.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_la_Buena_Dicha_(Madrid)_02.jpg"
+   }
+  },
+  {
+   "id": "w380275680",
+   "name": {
+    "de": "Viaducto de Segovia",
+    "tr": "Viaducto de Segovia",
+    "en": "Segovia Viaduct"
+   },
+   "lat": 40.41389,
+   "lon": -3.71365,
+   "cats": [
+    "monument"
+   ],
+   "pop": 26,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6160850",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Viaducto_madrid.JPG/960px-Viaducto_madrid.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "No machine-readable author provided. Garygillmore~commonswiki assumed (based on ",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Viaducto_madrid.JPG"
+   }
+  },
+  {
+   "id": "r168021",
+   "name": {
+    "de": "Centro Cultural Islámico de Madrid",
+    "tr": "Centro Cultural Islámico de Madrid",
+    "en": "Islamic Cultural Center and Mosque of Madrid"
+   },
+   "lat": 40.43846,
+   "lon": -3.65802,
+   "cats": [
+    "religion"
+   ],
+   "pop": 26,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://centro-islamico.com",
+   "wikidata": "Q2879509",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Centro_Cultural_Isl%C3%A1mico_-_Mezquita_de_Madrid_01.jpg/960px-Centro_Cultural_Isl%C3%A1mico_-_Mezquita_de_Madrid_01.jpg",
+    "w": 800,
+    "h": 546,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Centro_Cultural_Isl%C3%A1mico_-_Mezquita_de_Madrid_01.jpg"
+   }
+  },
+  {
+   "id": "r9276615",
+   "name": {
+    "de": "Planetario de Madrid",
+    "tr": "Planetario de Madrid",
+    "en": "Madrid Planetarium"
+   },
+   "lat": 40.39265,
+   "lon": -3.68526,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.planetmad.es/",
+   "wikidata": "Q9060456",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/77/Planetario_de_Madrid_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "J.L. De Diego",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Planetario_de_Madrid_01.jpg"
+   }
+  },
+  {
+   "id": "r20060070",
+   "name": {
+    "de": "Parque Lineal del Manzanares",
+    "tr": "Parque Lineal del Manzanares",
+    "en": "Manzanares Linear Park"
+   },
+   "lat": 40.35945,
+   "lon": -3.67676,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 26,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6062319",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/%C2%AE_MADRID_P.L.M._PARQUE_MANZANARES_PANO_NOR-ESTE_-_panoramio_%288%29_%28colour%2C_contrast%2C_tone%29.jpg/960px-%C2%AE_MADRID_P.L.M._PARQUE_MANZANARES_PANO_NOR-ESTE_-_panoramio_%288%29_%28colour%2C_contrast%2C_tone%29.jpg",
+    "w": 800,
+    "h": 536,
+    "by": "Concepcion AMAT ORTA…",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C2%AE_MADRID_P.L.M._PARQUE_MANZANARES_PANO_NOR-ESTE_-_panoramio_(8)_(colour,_contrast,_tone).jpg"
+   }
+  },
+  {
+   "id": "n942080471",
+   "name": {
+    "de": "Estatua de Espartero",
+    "tr": "Estatua de Espartero",
+    "en": "Monument to General Espartero (Madrid)"
+   },
+   "lat": 40.42112,
+   "lon": -3.6836,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 24,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q8845596",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Estatua_de_Espartero_%28Madrid%29_2.jpg/960px-Estatua_de_Espartero_%28Madrid%29_2.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Artistosteles",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Estatua_de_Espartero_(Madrid)_2.jpg"
+   }
+  },
+  {
+   "id": "n1916887139",
+   "name": {
+    "de": "Abismo",
+    "tr": "Abismo",
+    "en": "Abismo"
+   },
+   "lat": 40.41275,
+   "lon": -3.74929,
+   "cats": [
+    "monument"
+   ],
+   "pop": 24,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q321477",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Abismo_pda.JPG/960px-Abismo_pda.JPG",
+    "w": 800,
+    "h": 450,
+    "by": "User:Coaster J",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Abismo_pda.JPG"
+   }
+  },
+  {
+   "id": "n1916887148",
+   "name": {
+    "de": "Tornado (Parque de Atracciones de Madrid)",
+    "tr": "Tornado",
+    "en": "Tornado"
+   },
+   "lat": 40.41345,
+   "lon": -3.74852,
+   "cats": [
+    "monument"
+   ],
+   "pop": 24,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2444215",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Tornado_PdA_Loop.JPG/960px-Tornado_PdA_Loop.JPG",
+    "w": 800,
+    "h": 450,
+    "by": "User:Coaster J",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tornado_PdA_Loop.JPG"
+   }
+  },
+  {
+   "id": "n5774110605",
+   "name": {
+    "de": "Casa de Cervantes",
+    "tr": "Casa de Cervantes",
+    "en": "Casa de Cervantes, Madrid"
+   },
+   "lat": 40.4143,
+   "lon": -3.69856,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Mo-Fr 10:30-17:30; Sa 12:00-17:00",
+   "week": [
+    [
+     [
+      630,
+      1050
+     ]
+    ],
+    [
+     [
+      630,
+      1050
+     ]
+    ],
+    [
+     [
+      630,
+      1050
+     ]
+    ],
+    [
+     [
+      630,
+      1050
+     ]
+    ],
+    [
+     [
+      630,
+      1050
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5754774",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Casa_de_Cervantes_%28Madrid%29_01.jpg/960px-Casa_de_Cervantes_%28Madrid%29_01.jpg",
+    "w": 800,
+    "h": 1142,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0 es",
+    "page": "https://commons.wikimedia.org/wiki/File:Casa_de_Cervantes_(Madrid)_01.jpg"
+   }
+  },
+  {
+   "id": "w4093418",
+   "name": {
+    "de": "Parque de Aluche",
+    "tr": "Parque de Aluche",
+    "en": "Aluche Park"
+   },
+   "lat": 40.38961,
+   "lon": -3.75983,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 24,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6061995",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/1f/ParqueAluche.jpg",
+    "w": 800,
+    "h": 516,
+    "by": "Jesu85",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:ParqueAluche.jpg"
+   }
+  },
+  {
+   "id": "w30759780",
+   "name": {
+    "de": "Real Fábrica de Tapices",
+    "tr": "Real Fábrica de Tapices",
+    "en": "Real Fábrica de Tapices"
+   },
+   "lat": 40.4058,
+   "lon": -3.68241,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-14:00; Sa, Su off; PH off; Aug off",
+   "week": [
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.realfabricadetapices.com/",
+   "wikidata": "Q570665",
+   "img": null
+  },
+  {
+   "id": "w179677457",
+   "name": {
+    "de": "Casa de las Siete Chimeneas",
+    "tr": "Casa de las Siete Chimeneas",
+    "en": "House of the Seven Chimneys"
+   },
+   "lat": 40.42023,
+   "lon": -3.6966,
+   "cats": [
+    "monument"
+   ],
+   "pop": 24,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5915581",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Casa_de_las_Siete_Chimeneas.jpg/960px-Casa_de_las_Siete_Chimeneas.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Mentxuwiki",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Casa_de_las_Siete_Chimeneas.jpg"
+   }
+  },
+  {
+   "id": "w223452728",
+   "name": {
+    "de": "Andén 0 - Nave de Motores de Pacífico",
+    "tr": "Andén 0 - Nave de Motores de Pacífico",
+    "en": "Pacífico Power Plant"
+   },
+   "lat": 40.40415,
+   "lon": -3.67408,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Fr 16:00-22:00; Sa 10:00-14:00; 16:00-20:00; Su 10:00-14:00",
+   "week": [
+    [
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      960,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://museosmetromadrid.es/nave-de-motores_0/",
+   "wikidata": "Q16610970",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Oficinas_metro_Pac%C3%ADfico.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "J.L. de Diego",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Oficinas_metro_Pac%C3%ADfico.jpg"
+   }
+  },
+  {
+   "id": "w224294236",
+   "name": {
+    "de": "Parroquia de Santa Teresa y San José",
+    "tr": "Parroquia de Santa Teresa y San José",
+    "en": "Templo Nacional de Santa Teresa de Jesús y Convento de los Padres Carmelitas Descalzos"
+   },
+   "lat": 40.42239,
+   "lon": -3.71484,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18191370",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Iglesia_de_Santa_Teresa_y_San_Jos%C3%A9_%28Madrid%29_06.jpg/960px-Iglesia_de_Santa_Teresa_y_San_Jos%C3%A9_%28Madrid%29_06.jpg",
+    "w": 800,
+    "h": 589,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Santa_Teresa_y_San_Jos%C3%A9_(Madrid)_06.jpg"
+   }
+  },
+  {
+   "id": "w244280544",
+   "name": {
+    "de": "Britischer Friedhof in Madrid",
+    "tr": "Cementerio Británico",
+    "en": "British Cemetery"
+   },
+   "lat": 40.39501,
+   "lon": -3.72263,
+   "cats": [
+    "monument"
+   ],
+   "pop": 24,
+   "visit": 25,
+   "hours": "Tu 10:30-13:00; Th 10:30-13:00; Sa 10:30-13:00; PH off",
+   "week": [
+    [],
+    [
+     [
+      630,
+      780
+     ]
+    ],
+    [],
+    [
+     [
+      630,
+      780
+     ]
+    ],
+    [],
+    [
+     [
+      630,
+      780
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q8343402",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Cementerio_de_los_ingleses_1.jpg/960px-Cementerio_de_los_ingleses_1.jpg",
+    "w": 800,
+    "h": 524,
+    "by": "Edescas",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cementerio_de_los_ingleses_1.jpg"
+   }
+  },
+  {
+   "id": "w568626354",
+   "name": {
+    "de": "Puerta de Hierro",
+    "tr": "Puerta de Hierro",
+    "en": "Puerta de Hierro"
+   },
+   "lat": 40.45561,
+   "lon": -3.74434,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 24,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q962107",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Puerta_de_Hierro_%28Madrid%29_02.jpg/960px-Puerta_de_Hierro_%28Madrid%29_02.jpg",
+    "w": 800,
+    "h": 558,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0 es",
+    "page": "https://commons.wikimedia.org/wiki/File:Puerta_de_Hierro_(Madrid)_02.jpg"
+   }
+  },
+  {
+   "id": "r4101237",
+   "name": {
+    "de": "Faro de Moncloa",
+    "tr": "Faro de Moncloa",
+    "en": "Faro de Moncloa"
+   },
+   "lat": 40.4373,
+   "lon": -3.72168,
+   "cats": [
+    "monument"
+   ],
+   "pop": 24,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q386413",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Faro_de_la_Moncloa.jpg/960px-Faro_de_la_Moncloa.jpg",
+    "w": 800,
+    "h": 1126,
+    "by": "Carlos Delgado",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Faro_de_la_Moncloa.jpg"
+   }
+  },
+  {
+   "id": "r6345116",
+   "name": {
+    "de": "Fuente de Cibeles",
+    "tr": "Fuente de Cibeles",
+    "en": "Fuente de Cibeles"
+   },
+   "lat": 40.41933,
+   "lon": -3.69309,
+   "cats": [
+    "monument",
+    "water"
+   ],
+   "pop": 24,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2736564",
+   "img": null
+  },
+  {
+   "id": "r18565266",
+   "name": {
+    "de": "Real Oratorio del Caballero de Gracia",
+    "tr": "Real Oratorio del Caballero de Gracia",
+    "en": "Oratory of the Caballero de Gracia"
+   },
+   "lat": 40.41967,
+   "lon": -3.70065,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7099937",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Real_Oratorio_del_Caballero_de_Gracia_%28Madrid%29_02.jpg/960px-Real_Oratorio_del_Caballero_de_Gracia_%28Madrid%29_02.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Real_Oratorio_del_Caballero_de_Gracia_(Madrid)_02.jpg"
+   }
+  },
+  {
+   "id": "n26065697",
+   "name": {
+    "de": "Café Comercial",
+    "tr": "Café Comercial",
+    "en": "Café Comercial"
+   },
+   "lat": 40.42871,
+   "lon": -3.70197,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 21,
+   "visit": 75,
+   "hours": "Mo-Th 08:30-01:00; Fr-Su 08:30-02:00",
+   "week": [
+    [
+     [
+      0,
+      120
+     ],
+     [
+      510,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      510,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      510,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      510,
+      1440
+     ]
+    ],
+    [
+     [
+      510,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      510,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      510,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://cafecomercialmadrid.com/",
+   "wikidata": "Q5017237",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Caf%C3%A9_Comercial_%28Madrid%29_01.jpg/960px-Caf%C3%A9_Comercial_%28Madrid%29_01.jpg",
+    "w": 800,
+    "h": 461,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0 es",
+    "page": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_Comercial_(Madrid)_01.jpg"
+   }
+  },
+  {
+   "id": "n2697589099",
+   "name": {
+    "de": "Café de Oriente",
+    "tr": "Café de Oriente",
+    "en": "Café de Oriente"
+   },
+   "lat": 40.41767,
+   "lon": -3.71154,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 21,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.cafedeoriente.es/",
+   "wikidata": "Q1025684",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Caf%C3%A9_de_Oriente_%282%29.jpg/960px-Caf%C3%A9_de_Oriente_%282%29.jpg",
+    "w": 800,
+    "h": 647,
+    "by": "Eric Titcombe",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_de_Oriente_(2).jpg"
+   }
+  },
+  {
+   "id": "n4684485889",
+   "name": {
+    "de": "Casa Lucio",
+    "tr": "Casa Lucio",
+    "en": "Casa Lucio"
+   },
+   "lat": 40.41209,
+   "lon": -3.70967,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 21,
+   "visit": 75,
+   "hours": "Mo-Su 13:00-16:00, 20:30-24:00",
+   "week": [
+    [
+     [
+      780,
+      960
+     ],
+     [
+      1230,
+      1440
+     ]
+    ],
+    [
+     [
+      780,
+      960
+     ],
+     [
+      1230,
+      1440
+     ]
+    ],
+    [
+     [
+      780,
+      960
+     ],
+     [
+      1230,
+      1440
+     ]
+    ],
+    [
+     [
+      780,
+      960
+     ],
+     [
+      1230,
+      1440
+     ]
+    ],
+    [
+     [
+      780,
+      960
+     ],
+     [
+      1230,
+      1440
+     ]
+    ],
+    [
+     [
+      780,
+      960
+     ],
+     [
+      1230,
+      1440
+     ]
+    ],
+    [
+     [
+      780,
+      960
+     ],
+     [
+      1230,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://casalucio.es/",
+   "wikidata": "Q5754310",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Casa_Lucio-2009.jpg/960px-Casa_Lucio-2009.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Tamorlan",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Casa_Lucio-2009.jpg"
+   }
+  },
+  {
+   "id": "w4290609",
+   "name": {
+    "de": "Jardines del Descubrimiento",
+    "tr": "Jardines del Descubrimiento",
+    "en": "Jardines del Descubrimiento"
+   },
+   "lat": 40.42473,
+   "lon": -3.68912,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 21,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5926324",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Plaza_de_Col%C3%B3n_%28Madrid%29_06.jpg/960px-Plaza_de_Col%C3%B3n_%28Madrid%29_06.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Enrique Dans from Madrid (Spain).",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Plaza_de_Col%C3%B3n_(Madrid)_06.jpg"
+   }
+  },
+  {
+   "id": "w4308600",
+   "name": {
+    "de": "La Rosaleda",
+    "tr": "La Rosaleda",
+    "en": "Rosaleda Gardens"
+   },
+   "lat": 40.42647,
+   "lon": -3.72194,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 21,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16626568",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Rosaleda_de_Madrid_con_la_Almudena_al_fondo_%2830265228876%29.jpg/960px-Rosaleda_de_Madrid_con_la_Almudena_al_fondo_%2830265228876%29.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "manuel m. v. from Valdemoro, Spain",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rosaleda_de_Madrid_con_la_Almudena_al_fondo_(30265228876).jpg"
+   }
+  },
+  {
+   "id": "w23069934",
+   "name": {
+    "de": "Parque de Enrique Tierno Galván",
+    "tr": "Parque de Enrique Tierno Galván",
+    "en": "Enrique Tierno Galván Park"
+   },
+   "lat": 40.39,
+   "lon": -3.68199,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 21,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6062644",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/S.D._MADRID_PARQUE_TIERNO_GALVAN_-_ZOOMVISION_-_ESTANQUE_2.jpg/960px-S.D._MADRID_PARQUE_TIERNO_GALVAN_-_ZOOMVISION_-_ESTANQUE_2.jpg",
+    "w": 800,
+    "h": 536,
+    "by": "RICHTEA",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:S.D._MADRID_PARQUE_TIERNO_GALVAN_-_ZOOMVISION_-_ESTANQUE_2.jpg"
+   }
+  },
+  {
+   "id": "w31233858",
+   "name": {
+    "de": "Jardín del Príncipe de Anglona",
+    "tr": "Jardín del Príncipe de Anglona",
+    "en": "Garden of the Prince of Anglona"
+   },
+   "lat": 40.41352,
+   "lon": -3.71143,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 21,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9011007",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/MADRID_A.V.U._JARDIN_PRINCIPE_ANGLONA_VISITA_COMENTADA_-_panoramio_%287%29.jpg/960px-MADRID_A.V.U._JARDIN_PRINCIPE_ANGLONA_VISITA_COMENTADA_-_panoramio_%287%29.jpg",
+    "w": 800,
+    "h": 536,
+    "by": "Concepcion AMAT ORTA…",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:MADRID_A.V.U._JARDIN_PRINCIPE_ANGLONA_VISITA_COMENTADA_-_panoramio_(7).jpg"
+   }
+  },
+  {
+   "id": "w33457972",
+   "name": {
+    "de": "Plaza de la Villa de París",
+    "tr": "Plaza de la Villa de París",
+    "en": "plaza de la Villa de París"
+   },
+   "lat": 40.42513,
+   "lon": -3.6931,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 21,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6080233",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/%C2%AE_S.D._MADRID_PLAZA_DE_LA_VILLA_DE_PARIS_-_panoramio_%2813%29.jpg/960px-%C2%AE_S.D._MADRID_PLAZA_DE_LA_VILLA_DE_PARIS_-_panoramio_%2813%29.jpg",
+    "w": 800,
+    "h": 536,
+    "by": "Concepcion AMAT ORTA…",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C2%AE_S.D._MADRID_PLAZA_DE_LA_VILLA_DE_PARIS_-_panoramio_(13).jpg"
+   }
+  },
+  {
+   "id": "w81573230",
+   "name": {
+    "de": "Kristallpalast von Arganzuela",
+    "tr": "Invernadero del Palacio de Cristal de Arganzuela",
+    "en": "Crystal Palace of Arganzuela"
+   },
+   "lat": 40.39349,
+   "lon": -3.70024,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 21,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9054473",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Palacio_de_Cristal_de_la_Arganzuela.jpg",
+    "w": 800,
+    "h": 679,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palacio_de_Cristal_de_la_Arganzuela.jpg"
+   }
+  },
+  {
+   "id": "w146498993",
+   "name": {
+    "de": "Palacio del Marqués de Salamanca - Fundación BBVA",
+    "tr": "Palacio del Marqués de Salamanca - Fundación BBVA",
+    "en": "Palacio del Marqués de Salamanca, Madrid"
+   },
+   "lat": 40.42145,
+   "lon": -3.69096,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 21,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.fbbva.es/",
+   "wikidata": "Q9054715",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Palacio_del_Marqu%C3%A9s_de_Salamanca.jpg/960px-Palacio_del_Marqu%C3%A9s_de_Salamanca.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Thericote",
+    "lic": "CC BY-SA 3.0 es",
+    "page": "https://commons.wikimedia.org/wiki/File:Palacio_del_Marqu%C3%A9s_de_Salamanca.jpg"
+   }
+  },
+  {
+   "id": "r18372183",
+   "name": {
+    "de": "Puente Monumental Parque Arganzuela",
+    "tr": "Puente Monumental Parque Arganzuela",
+    "en": "Arganzuela Footbridge"
+   },
+   "lat": 40.398,
+   "lon": -3.71135,
+   "cats": [
+    "monument"
+   ],
+   "pop": 21,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6091341",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Puente_monumental_del_parque_de_Arganzuela.jpg/960px-Puente_monumental_del_parque_de_Arganzuela.jpg",
+    "w": 800,
+    "h": 715,
+    "by": "Rick Ligthelm from Rotterdam, The Netherlands",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Puente_monumental_del_parque_de_Arganzuela.jpg"
+   }
+  },
+  {
+   "id": "n6945347196",
+   "name": {
+    "de": "Real Armería",
+    "tr": "Real Armería",
+    "en": "Real Armería"
+   },
+   "lat": 40.41681,
+   "lon": -3.71521,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://museomadrid.com/real-armeria-de-madrid/",
+   "wikidata": "Q15845124",
+   "img": null
+  },
+  {
+   "id": "n902327030",
+   "name": {
+    "de": "Francisco de Quevedo y Villegas",
+    "tr": "Francisco de Quevedo y Villegas",
+    "en": "Monument to Quevedo"
+   },
+   "lat": 40.43363,
+   "lon": -3.70425,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 18,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q97386411",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Monumento_a_Quevedo_%28Madrid%29_05.jpg/960px-Monumento_a_Quevedo_%28Madrid%29_05.jpg",
+    "w": 800,
+    "h": 1082,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Monumento_a_Quevedo_(Madrid)_05.jpg"
+   }
+  },
+  {
+   "id": "n3863824883",
+   "name": {
+    "de": "Platea",
+    "tr": "Platea",
+    "en": "Platea Madrid"
+   },
+   "lat": 40.42606,
+   "lon": -3.68857,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 18,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://plateamadrid.com/",
+   "wikidata": "Q18166676",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Interiores_de_Platea.jpg/960px-Interiores_de_Platea.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Platea Madrid",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Interiores_de_Platea.jpg"
+   }
+  },
+  {
+   "id": "n4504504113",
+   "name": {
+    "de": "Horcher",
+    "tr": "Horcher",
+    "en": "Horcher"
+   },
+   "lat": 40.41868,
+   "lon": -3.68908,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 18,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://restaurantehorcher.com/",
+   "wikidata": "Q5902053",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Horcher_-_Madrid.JPG/960px-Horcher_-_Madrid.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Tamorlan",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Horcher_-_Madrid.JPG"
+   }
+  },
+  {
+   "id": "n4570042892",
+   "name": {
+    "de": "Estatua a Andrés Bello",
+    "tr": "Estatua a Andrés Bello",
+    "en": "Andrés Bello"
+   },
+   "lat": 40.45982,
+   "lon": -3.72159,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 18,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q24266691",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Andr%C3%A9sBello.jpg",
+    "w": 800,
+    "h": 1421,
+    "by": "Miguelazo84",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9sBello.jpg"
+   }
+  },
+  {
+   "id": "n8851242657",
+   "name": {
+    "de": "Palacio Viejo",
+    "tr": "Palacio Viejo",
+    "en": "Palacio Viejo"
+   },
+   "lat": 40.38357,
+   "lon": -3.73895,
+   "cats": [
+    "monument"
+   ],
+   "pop": 18,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6057823",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Madrid_-_Finca_de_Vista_Alegre%2C_Palacio_Viejo_de_la_Reina_Mar%C3%ADa_Cristina_06.jpg/960px-Madrid_-_Finca_de_Vista_Alegre%2C_Palacio_Viejo_de_la_Reina_Mar%C3%ADa_Cristina_06.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Zarateman",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Madrid_-_Finca_de_Vista_Alegre,_Palacio_Viejo_de_la_Reina_Mar%C3%ADa_Cristina_06.jpg"
+   }
+  },
+  {
+   "id": "w9941583",
+   "name": {
+    "de": "Plaza de Pablo Ruiz Picasso",
+    "tr": "Plaza de Pablo Ruiz Picasso",
+    "en": "Plaza de Pablo Ruiz Picasso"
+   },
+   "lat": 40.44935,
+   "lon": -3.69322,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q63229915",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Nuevos_Ministerios_%282%29.jpg/960px-Nuevos_Ministerios_%282%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Metro Centric",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nuevos_Ministerios_(2).jpg"
+   }
+  },
+  {
+   "id": "w27132863",
+   "name": {
+    "de": "Parque de Félix Rodríguez de la Fuente",
+    "tr": "Parque de Félix Rodríguez de la Fuente",
+    "en": "Felix Rodríguez de la Fuente Park"
+   },
+   "lat": 40.45231,
+   "lon": -3.66445,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6062214",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Parque_-_panoramio_-_Ricardo_Ricote_Rodr%C3%AD%E2%80%A6_%282%29.jpg/960px-Parque_-_panoramio_-_Ricardo_Ricote_Rodr%C3%AD%E2%80%A6_%282%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Ricardo Ricote Rodrí…",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parque_-_panoramio_-_Ricardo_Ricote_Rodr%C3%AD%E2%80%A6_(2).jpg"
+   }
+  },
+  {
+   "id": "w166827849",
+   "name": {
+    "de": "Palacio de la Música",
+    "tr": "Palacio de la Música",
+    "en": "Palacio de la Música"
+   },
+   "lat": 40.41984,
+   "lon": -3.70464,
+   "cats": [
+    "monument"
+   ],
+   "pop": 18,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6058318",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Palacio_de_la_M%C3%BAsica_%28Madrid%29_02.jpg/960px-Palacio_de_la_M%C3%BAsica_%28Madrid%29_02.jpg",
+    "w": 800,
+    "h": 610,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palacio_de_la_M%C3%BAsica_(Madrid)_02.jpg"
+   }
+  },
+  {
+   "id": "w551509929",
+   "name": {
+    "de": "Ermita de San Pelayo y San Isidoro de Ávila",
+    "tr": "Ermita de San Pelayo y San Isidoro de Ávila",
+    "en": "Ermita de San Pelayo y San Isidoro"
+   },
+   "lat": 40.42057,
+   "lon": -3.68038,
+   "cats": [
+    "history"
+   ],
+   "pop": 18,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5836186",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Madrid_-32_%2843059910175%29.jpg/960px-Madrid_-32_%2843059910175%29.jpg",
+    "w": 800,
+    "h": 468,
+    "by": "Fred PO",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Madrid_-32_(43059910175).jpg"
+   }
+  },
+  {
+   "id": "w1340037935",
+   "name": {
+    "de": "Puente del Principado de Andorra",
+    "tr": "Puente del Principado de Andorra",
+    "en": "Bridge of the Principality of Andorra"
+   },
+   "lat": 40.40522,
+   "lon": -3.72273,
+   "cats": [
+    "monument"
+   ],
+   "pop": 18,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q61986887",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Madrid_ahorra_25%2C7_millones_de_euros_al_a%C3%B1o_gracias_a_su_bosque_urbano_03.jpg/960px-Madrid_ahorra_25%2C7_millones_de_euros_al_a%C3%B1o_gracias_a_su_bosque_urbano_03.jpg",
+    "w": 800,
+    "h": 487,
+    "by": "Diario de Madrid",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Madrid_ahorra_25,7_millones_de_euros_al_a%C3%B1o_gracias_a_su_bosque_urbano_03.jpg"
+   }
+  },
+  {
+   "id": "w1577313246",
+   "name": {
+    "de": "Portada del Hospital de la Latina",
+    "tr": "Portada del Hospital de la Latina",
+    "en": "Hospital de la Latina"
+   },
+   "lat": 40.43942,
+   "lon": -3.73148,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 18,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5527030",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/-Madrid._Facade_of_the_Hospital_of_%22La_Latina%22-_MET_DT6340.jpg/960px--Madrid._Facade_of_the_Hospital_of_%22La_Latina%22-_MET_DT6340.jpg",
+    "w": 800,
+    "h": 1058,
+    "by": "Charles Clifford",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:-Madrid._Facade_of_the_Hospital_of_%22La_Latina%22-_MET_DT6340.jpg"
+   }
+  },
+  {
+   "id": "w24466754",
+   "name": {
+    "de": "Parque de San Isidro",
+    "tr": "Parque de San Isidro",
+    "en": "Parque de San Isidro"
+   },
+   "lat": 40.39789,
+   "lon": -3.72699,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11697870",
+   "img": null
+  },
+  {
+   "id": "w174819344",
+   "name": {
+    "de": "Fuente de Apolo",
+    "tr": "Fuente de Apolo",
+    "en": "Fuente de Apolo"
+   },
+   "lat": 40.41721,
+   "lon": -3.6939,
+   "cats": [
+    "history",
+    "monument",
+    "water"
+   ],
+   "pop": 17,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1647048",
+   "img": null
+  },
+  {
+   "id": "w4487669",
+   "name": {
+    "de": "Instituto Cervantes",
+    "tr": "Instituto Cervantes",
+    "en": "Instituto Cervantes"
+   },
+   "lat": 40.41956,
+   "lon": -3.69535,
+   "cats": [
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.cervantes.es/default.htm",
+   "wikidata": "Q7386456",
+   "img": null
+  },
+  {
+   "id": "n936505939",
+   "name": {
+    "de": "Andén Cero - Estación de Chamberí",
+    "tr": "Andén Cero - Estación de Chamberí",
+    "en": "Andén Cero - Estación de Chamberí"
+   },
+   "lat": 40.43226,
+   "lon": -3.69773,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "Fr 16:00-20:00; Sa 10:00-14:00,16:00-20:00; Su 10:00-14:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://museosmetromadrid.es",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1191046494",
+   "name": {
+    "de": "Taberna Antonio Sánchez",
+    "tr": "Taberna Antonio Sánchez",
+    "en": "Taberna Antonio Sánchez"
+   },
+   "lat": 40.41111,
+   "lon": -3.70486,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 15,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.tabernaantoniosanchez.com/?lang=es",
+   "wikidata": "Q6137752",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Taberna_de_Antonio-S%C3%A1nchez-2009.jpg/960px-Taberna_de_Antonio-S%C3%A1nchez-2009.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Tamorlan",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Taberna_de_Antonio-S%C3%A1nchez-2009.jpg"
+   }
+  },
+  {
+   "id": "n1474148142",
+   "name": {
+    "de": "Museo de Colecciones ICO",
+    "tr": "Museo de Colecciones ICO",
+    "en": "Museo de Colecciones ICO"
+   },
+   "lat": 40.41684,
+   "lon": -3.69777,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "Su 10:00-14:00; Tu-Sa 11:00-20:00; PH 10:00-14:00; Mo off; Jan 01,May 01,Dec 25 off; Dec 24,31: 10:00-14:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1645108302",
+   "name": {
+    "de": "Café Barbieri",
+    "tr": "Café de Barbieri",
+    "en": "Café Barbieri"
+   },
+   "lat": 40.40932,
+   "lon": -3.70086,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 15,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.cafebarbieri.com/",
+   "wikidata": "Q20908859",
+   "img": null
+  },
+  {
+   "id": "n2449728815",
+   "name": {
+    "de": "Casa Museo del Ratón Pérez",
+    "tr": "Casa Museo del Ratón Pérez",
+    "en": "Casa Museo del Ratón Pérez"
+   },
+   "lat": 40.4172,
+   "lon": -3.70549,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "Mo 17:00-20:00; Tu-Fr 11:00-14:00,17:00-20:00; Sa 11:00-15:00,16:00-20:00; Jan,Feb Su,PH 12:00-15:00,16:00-18:00",
+   "week": [
+    [
+     [
+      1020,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      840
+     ],
+     [
+      1020,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      840
+     ],
+     [
+      1020,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      840
+     ],
+     [
+      1020,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      840
+     ],
+     [
+      1020,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      900
+     ],
+     [
+      960,
+      1200
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.casamuseoratonperez.es/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2647379650",
+   "name": {
+    "de": "Villa Rosa",
+    "tr": "Villa Rosa",
+    "en": "Villa-Rosa, Madrid"
+   },
+   "lat": 40.41497,
+   "lon": -3.70144,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 15,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.tablaoflamencovillarosa.com/es/",
+   "wikidata": "Q30086996",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Restaurante-tablao_Villa-Rosa_%28Madrid%29_04.jpg/960px-Restaurante-tablao_Villa-Rosa_%28Madrid%29_04.jpg",
+    "w": 800,
+    "h": 435,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 3.0 es",
+    "page": "https://commons.wikimedia.org/wiki/File:Restaurante-tablao_Villa-Rosa_(Madrid)_04.jpg"
+   }
+  },
+  {
+   "id": "n2697521931",
+   "name": {
+    "de": "La Bola",
+    "tr": "La Bola",
+    "en": "Taberna La Bola"
+   },
+   "lat": 40.42,
+   "lon": -3.71051,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 15,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.labola.es/",
+   "wikidata": "Q5681555",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Portada_de_%22La_Bola%22-2009.jpg/960px-Portada_de_%22La_Bola%22-2009.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Tamorlan",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Portada_de_%22La_Bola%22-2009.jpg"
+   }
+  }
+ ],
+ "fingerprint": "46961ddc2e1f",
+ "updated": "2026-11-28"
+}

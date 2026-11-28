@@ -244,223 +244,478 @@
     },
     {
       "slug": "hamburg",
-      "ready": false,
+      "ready": true,
       "country": "DE",
       "name": {
         "de": "Hamburg",
         "tr": "Hamburg",
         "en": "Hamburg"
       },
-      "featured": false
+      "featured": false,
+      "count": 160,
+      "withHours": 75,
+      "withImg": 108,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Hamburg_view_St._Nikolai.jpg/1920px-Hamburg_view_St._Nikolai.jpg",
+        "w": 1920,
+        "h": 1270,
+        "by": "kallerna",
+        "lic": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Hamburg_view_St._Nikolai.jpg",
+        "file": "Hamburg view St. Nikolai.jpg"
+      }
     },
     {
       "slug": "muenchen",
-      "ready": false,
+      "ready": true,
       "country": "DE",
       "name": {
         "de": "München",
         "tr": "Münih",
         "en": "Munich"
       },
-      "featured": false
+      "featured": false,
+      "count": 160,
+      "withHours": 72,
+      "withImg": 146,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Stadtbild_M%C3%BCnchen.jpg/1920px-Stadtbild_M%C3%BCnchen.jpg",
+        "w": 1920,
+        "h": 1298,
+        "by": "Thomas Wolf, www.foto-tw.de",
+        "lic": "CC BY-SA 3.0 de",
+        "page": "https://commons.wikimedia.org/wiki/File:Stadtbild_M%C3%BCnchen.jpg",
+        "file": "Stadtbild München.jpg"
+      }
     },
     {
       "slug": "koeln",
-      "ready": false,
+      "ready": true,
       "country": "DE",
       "name": {
         "de": "Köln",
         "tr": "Köln",
         "en": "Cologne"
       },
-      "featured": false
+      "featured": false,
+      "count": 119,
+      "withHours": 40,
+      "withImg": 95,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Stadtbild_K%C3%B6ln_%2850MP%29.jpg/1920px-Stadtbild_K%C3%B6ln_%2850MP%29.jpg",
+        "w": 1920,
+        "h": 1395,
+        "by": "Thomas Wolf, www.foto-tw.de",
+        "lic": "CC BY-SA 3.0 de",
+        "page": "https://commons.wikimedia.org/wiki/File:Stadtbild_K%C3%B6ln_(50MP).jpg",
+        "file": "Stadtbild Köln (50MP).jpg"
+      }
     },
     {
       "slug": "frankfurt",
-      "ready": false,
+      "ready": true,
       "country": "DE",
       "name": {
         "de": "Frankfurt am Main",
         "tr": "Frankfurt",
         "en": "Frankfurt"
       },
-      "featured": false
+      "featured": false,
+      "count": 120,
+      "withHours": 50,
+      "withImg": 96,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Blick_vom_Kaiserdom_%C3%BCber_Frankfurt_zur_Skyline.jpg/1920px-Blick_vom_Kaiserdom_%C3%BCber_Frankfurt_zur_Skyline.jpg",
+        "w": 1920,
+        "h": 845,
+        "by": "Jörg Braukmann",
+        "lic": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Blick_vom_Kaiserdom_%C3%BCber_Frankfurt_zur_Skyline.jpg",
+        "file": "Blick vom Kaiserdom über Frankfurt zur Skyline.jpg"
+      }
     },
     {
       "slug": "dresden",
-      "ready": false,
+      "ready": true,
       "country": "DE",
       "name": {
         "de": "Dresden",
         "tr": "Dresden",
         "en": "Dresden"
       },
-      "featured": false
+      "featured": false,
+      "count": 131,
+      "withHours": 54,
+      "withImg": 105,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/DD-canaletto-blick.jpg/1920px-DD-canaletto-blick.jpg",
+        "w": 1920,
+        "h": 620,
+        "by": "Bgabel",
+        "lic": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:DD-canaletto-blick.jpg",
+        "file": "DD-canaletto-blick.jpg"
+      }
     },
     {
       "slug": "antalya",
-      "ready": false,
+      "ready": true,
       "country": "TR",
       "name": {
         "de": "Antalya",
         "tr": "Antalya",
         "en": "Antalya"
       },
-      "featured": false
+      "featured": false,
+      "count": 30,
+      "withHours": 5,
+      "withImg": 16,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Hadrian_Kap%C4%B1s%C4%B1_%284%29.JPG/1920px-Hadrian_Kap%C4%B1s%C4%B1_%284%29.JPG",
+        "w": 1920,
+        "h": 1440,
+        "by": "Cobija",
+        "lic": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Hadrian_Kap%C4%B1s%C4%B1_(4).JPG",
+        "file": "Hadrian Kapısı (4).JPG",
+        "caption": {
+          "de": "Hadrianstor",
+          "tr": "Üç kapılar",
+          "en": "Hadrian's Gate"
+        }
+      }
     },
     {
       "slug": "izmir",
-      "ready": false,
+      "ready": true,
       "country": "TR",
       "name": {
         "de": "Izmir",
         "tr": "İzmir",
         "en": "Izmir"
       },
-      "featured": false
+      "featured": false,
+      "count": 71,
+      "withHours": 5,
+      "withImg": 50,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Izmir_%2815383066346%29.jpg/1920px-Izmir_%2815383066346%29.jpg",
+        "w": 1920,
+        "h": 1230,
+        "by": "Rafaela Ely",
+        "lic": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Izmir_(15383066346).jpg",
+        "file": "Izmir (15383066346).jpg"
+      }
     },
     {
       "slug": "edirne",
-      "ready": false,
+      "ready": true,
       "country": "TR",
       "name": {
         "de": "Edirne",
         "tr": "Edirne",
         "en": "Edirne"
       },
-      "featured": false
+      "featured": false,
+      "count": 43,
+      "withHours": 1,
+      "withImg": 36,
+      "img": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Edirne_7333_Nevit.JPG",
+        "w": 1920,
+        "h": 1337,
+        "by": "Nevit Dilmen",
+        "lic": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Edirne_7333_Nevit.JPG",
+        "file": "Edirne 7333 Nevit.JPG",
+        "caption": {
+          "de": "Selimiye Moschee",
+          "tr": "Selimiye Camii",
+          "en": "Selimiye Mosque"
+        }
+      }
     },
     {
       "slug": "mailand",
-      "ready": false,
+      "ready": true,
       "country": "IT",
       "name": {
         "de": "Mailand",
         "tr": "Milano",
         "en": "Milan"
       },
-      "featured": false
+      "featured": false,
+      "count": 160,
+      "withHours": 47,
+      "withImg": 144,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Milano%2C_Duomo_with_Milan_Cathedral_and_Galleria_Vittorio_Emanuele_II%2C_2016.jpg/1920px-Milano%2C_Duomo_with_Milan_Cathedral_and_Galleria_Vittorio_Emanuele_II%2C_2016.jpg",
+        "w": 1920,
+        "h": 1125,
+        "by": "Steffen Schmitz",
+        "lic": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Milano,_Duomo_with_Milan_Cathedral_and_Galleria_Vittorio_Emanuele_II,_2016.jpg",
+        "file": "Milano, Duomo with Milan Cathedral and Galleria Vittorio Emanuele II, 2016.jpg"
+      }
     },
     {
       "slug": "venedig",
-      "ready": false,
+      "ready": true,
       "country": "IT",
       "name": {
         "de": "Venedig",
         "tr": "Venedik",
         "en": "Venice"
       },
-      "featured": false
+      "featured": false,
+      "count": 88,
+      "withHours": 32,
+      "withImg": 78,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Venizi_-_lanscape_from_San_Giorgio_Maggiore.jpg/1920px-Venizi_-_lanscape_from_San_Giorgio_Maggiore.jpg",
+        "w": 1920,
+        "h": 369,
+        "by": "Pierbou",
+        "lic": "CC BY 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Venizi_-_lanscape_from_San_Giorgio_Maggiore.jpg",
+        "file": "Venizi - lanscape from San Giorgio Maggiore.jpg"
+      }
     },
     {
       "slug": "florenz",
-      "ready": false,
+      "ready": true,
       "country": "IT",
       "name": {
         "de": "Florenz",
         "tr": "Floransa",
         "en": "Florence"
       },
-      "featured": false
+      "featured": false,
+      "count": 129,
+      "withHours": 37,
+      "withImg": 105,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Panoramica_Firenze.jpg/1920px-Panoramica_Firenze.jpg",
+        "w": 1920,
+        "h": 579,
+        "by": "Wikibusters",
+        "lic": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Panoramica_Firenze.jpg",
+        "file": "Panoramica Firenze.jpg"
+      }
     },
     {
       "slug": "neapel",
-      "ready": false,
+      "ready": true,
       "country": "IT",
       "name": {
         "de": "Neapel",
         "tr": "Napoli",
         "en": "Naples"
       },
-      "featured": false
+      "featured": false,
+      "count": 117,
+      "withHours": 27,
+      "withImg": 79,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Naples_from_the_Castello_Sant_Elmo_with_Abbazia_San_Martino_the_port_and_the_Vesuv.jpg/1920px-Naples_from_the_Castello_Sant_Elmo_with_Abbazia_San_Martino_the_port_and_the_Vesuv.jpg",
+        "w": 1920,
+        "h": 1281,
+        "by": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please",
+        "lic": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Naples_from_the_Castello_Sant_Elmo_with_Abbazia_San_Martino_the_port_and_the_Vesuv.jpg",
+        "file": "Naples from the Castello Sant Elmo with Abbazia San Martino the port and the Vesuv.jpg"
+      }
     },
     {
       "slug": "bologna",
-      "ready": false,
+      "ready": true,
       "country": "IT",
       "name": {
         "de": "Bologna",
         "tr": "Bologna",
         "en": "Bologna"
       },
-      "featured": false
+      "featured": false,
+      "count": 109,
+      "withHours": 13,
+      "withImg": 85,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Bologna_Panorama.jpg/1920px-Bologna_Panorama.jpg",
+        "w": 1920,
+        "h": 982,
+        "by": "Ввласенко",
+        "lic": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Bologna_Panorama.jpg",
+        "file": "Bologna Panorama.jpg"
+      }
     },
     {
       "slug": "verona",
-      "ready": false,
+      "ready": true,
       "country": "IT",
       "name": {
         "de": "Verona",
         "tr": "Verona",
         "en": "Verona"
       },
-      "featured": false
+      "featured": false,
+      "count": 77,
+      "withHours": 12,
+      "withImg": 69,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Arena-XE3F2406a.jpg/1920px-Arena-XE3F2406a.jpg",
+        "w": 1920,
+        "h": 1080,
+        "by": "Claconvr",
+        "lic": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Arena-XE3F2406a.jpg",
+        "file": "Arena-XE3F2406a.jpg",
+        "caption": {
+          "de": "Arena von Verona",
+          "tr": "Verona Arenası",
+          "en": "Verona Arena"
+        }
+      }
     },
     {
       "slug": "madrid",
-      "ready": false,
+      "ready": true,
       "country": "ES",
       "name": {
         "de": "Madrid",
         "tr": "Madrid",
         "en": "Madrid"
       },
-      "featured": false
+      "featured": false,
+      "count": 160,
+      "withHours": 48,
+      "withImg": 149,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Madrid_%2838624991251%29.jpg/1920px-Madrid_%2838624991251%29.jpg",
+        "w": 1920,
+        "h": 1440,
+        "by": "Dmitry Dzhus from London",
+        "lic": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Madrid_(38624991251).jpg",
+        "file": "Madrid (38624991251).jpg"
+      }
     },
     {
       "slug": "sevilla",
-      "ready": false,
+      "ready": true,
       "country": "ES",
       "name": {
         "de": "Sevilla",
         "tr": "Sevilla",
         "en": "Seville"
       },
-      "featured": false
+      "featured": false,
+      "count": 126,
+      "withHours": 21,
+      "withImg": 89,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Sevilla_Luft_120308.JPG/1920px-Sevilla_Luft_120308.JPG",
+        "w": 1920,
+        "h": 1440,
+        "by": "El-mejor",
+        "lic": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Sevilla_Luft_120308.JPG",
+        "file": "Sevilla Luft 120308.JPG"
+      }
     },
     {
       "slug": "valencia",
-      "ready": false,
+      "ready": true,
       "country": "ES",
       "name": {
         "de": "Valencia",
         "tr": "Valensiya",
         "en": "Valencia"
       },
-      "featured": false
+      "featured": false,
+      "count": 111,
+      "withHours": 32,
+      "withImg": 91,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Vue_sur_la_ville_depuis_la_Tour_du_Miguelete_%288277318710%29.jpg/1920px-Vue_sur_la_ville_depuis_la_Tour_du_Miguelete_%288277318710%29.jpg",
+        "w": 1920,
+        "h": 1280,
+        "by": "Nicolas Vollmer from Munich [Allemagne]",
+        "lic": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Vue_sur_la_ville_depuis_la_Tour_du_Miguelete_(8277318710).jpg",
+        "file": "Vue sur la ville depuis la Tour du Miguelete (8277318710).jpg"
+      }
     },
     {
       "slug": "malaga",
-      "ready": false,
+      "ready": true,
       "country": "ES",
       "name": {
         "de": "Málaga",
         "tr": "Malaga",
         "en": "Málaga"
       },
-      "featured": false
+      "featured": false,
+      "count": 123,
+      "withHours": 22,
+      "withImg": 91,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Malaga_2023.jpg/1920px-Malaga_2023.jpg",
+        "w": 1920,
+        "h": 1440,
+        "by": "Viktar Palstsiuk",
+        "lic": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Malaga_2023.jpg",
+        "file": "Malaga 2023.jpg"
+      }
     },
     {
       "slug": "granada",
-      "ready": false,
+      "ready": true,
       "country": "ES",
       "name": {
         "de": "Granada",
         "tr": "Granada",
         "en": "Granada"
       },
-      "featured": false
+      "featured": false,
+      "count": 100,
+      "withHours": 16,
+      "withImg": 65,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/%22Der_Blick_von_der_Alhambra_auf_Granada_ist_einfach_atemberaubend%22._01.jpg/1920px-%22Der_Blick_von_der_Alhambra_auf_Granada_ist_einfach_atemberaubend%22._01.jpg",
+        "w": 1920,
+        "h": 1235,
+        "by": "Holger Uwe Schmitt",
+        "lic": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:%22Der_Blick_von_der_Alhambra_auf_Granada_ist_einfach_atemberaubend%22._01.jpg",
+        "file": "\"Der Blick von der Alhambra auf Granada ist einfach atemberaubend\". 01.jpg"
+      }
     },
     {
       "slug": "palma",
-      "ready": false,
+      "ready": true,
       "country": "ES",
       "name": {
         "de": "Palma",
         "tr": "Palma",
         "en": "Palma"
       },
-      "featured": false
+      "featured": false,
+      "count": 69,
+      "withHours": 10,
+      "withImg": 53,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Palma_von_Castell_de_Bellver.jpg/1920px-Palma_von_Castell_de_Bellver.jpg",
+        "w": 1920,
+        "h": 510,
+        "by": "Thomas Wolf, www.foto-tw.de",
+        "lic": "CC BY-SA 3.0 de",
+        "page": "https://commons.wikimedia.org/wiki/File:Palma_von_Castell_de_Bellver.jpg",
+        "file": "Palma von Castell de Bellver.jpg"
+      }
     },
     {
       "slug": "nizza",
@@ -471,7 +726,16 @@
         "tr": "Nice",
         "en": "Nice"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Port_Of_Nice%2C_C%C3%B4te_d%27Azur.jpg/1920px-Port_Of_Nice%2C_C%C3%B4te_d%27Azur.jpg",
+        "w": 1920,
+        "h": 1440,
+        "by": "Moody Dreiza (Moody751 at English Wikipedia)",
+        "lic": "CC BY 2.5",
+        "page": "https://commons.wikimedia.org/wiki/File:Port_Of_Nice,_C%C3%B4te_d%27Azur.jpg",
+        "file": "Port Of Nice, Côte d'Azur.jpg"
+      }
     },
     {
       "slug": "lyon",
@@ -482,7 +746,16 @@
         "tr": "Lyon",
         "en": "Lyon"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/01._Panorama_de_Lyon_pris_depuis_le_toit_de_la_Basilique_de_Fourvi%C3%A8re.jpg/1920px-01._Panorama_de_Lyon_pris_depuis_le_toit_de_la_Basilique_de_Fourvi%C3%A8re.jpg",
+        "w": 1920,
+        "h": 689,
+        "by": "Otourly",
+        "lic": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:01._Panorama_de_Lyon_pris_depuis_le_toit_de_la_Basilique_de_Fourvi%C3%A8re.jpg",
+        "file": "01. Panorama de Lyon pris depuis le toit de la Basilique de Fourvière.jpg"
+      }
     },
     {
       "slug": "marseille",
@@ -493,7 +766,16 @@
         "tr": "Marsilya",
         "en": "Marseille"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/View_of_Marseille_from_Notre-Dame_de_la_Garde_4.jpg/1920px-View_of_Marseille_from_Notre-Dame_de_la_Garde_4.jpg",
+        "w": 1920,
+        "h": 585,
+        "by": "kallerna",
+        "lic": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:View_of_Marseille_from_Notre-Dame_de_la_Garde_4.jpg",
+        "file": "View of Marseille from Notre-Dame de la Garde 4.jpg"
+      }
     },
     {
       "slug": "bordeaux",
@@ -504,7 +786,16 @@
         "tr": "Bordeaux",
         "en": "Bordeaux"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/138_-_Place_de_la_Bourse_et_le_miroir_d%27eau_-_Bordeaux.jpg/1920px-138_-_Place_de_la_Bourse_et_le_miroir_d%27eau_-_Bordeaux.jpg",
+        "w": 1920,
+        "h": 1280,
+        "by": "Patrick Despoix",
+        "lic": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:138_-_Place_de_la_Bourse_et_le_miroir_d%27eau_-_Bordeaux.jpg",
+        "file": "138 - Place de la Bourse et le miroir d'eau - Bordeaux.jpg"
+      }
     },
     {
       "slug": "strassburg",
@@ -515,7 +806,16 @@
         "tr": "Strazburg",
         "en": "Strasbourg"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Strasburg.jpg/1920px-Strasburg.jpg",
+        "w": 1920,
+        "h": 1281,
+        "by": "Radek Kucharski",
+        "lic": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Strasburg.jpg",
+        "file": "Strasburg.jpg"
+      }
     },
     {
       "slug": "edinburgh",
@@ -526,7 +826,16 @@
         "tr": "Edinburgh",
         "en": "Edinburgh"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Edinburgh_cityscapes_-_aerial_-_2025-04-19_20.jpg/1920px-Edinburgh_cityscapes_-_aerial_-_2025-04-19_20.jpg",
+        "w": 1920,
+        "h": 1080,
+        "by": "瑞丽江的河水",
+        "lic": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Edinburgh_cityscapes_-_aerial_-_2025-04-19_20.jpg",
+        "file": "Edinburgh cityscapes - aerial - 2025-04-19 20.jpg"
+      }
     },
     {
       "slug": "dublin",
@@ -537,7 +846,16 @@
         "tr": "Dublin",
         "en": "Dublin"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Dublin_-_aerial_-_2025-07-07_01.jpg/1920px-Dublin_-_aerial_-_2025-07-07_01.jpg",
+        "w": 1920,
+        "h": 1080,
+        "by": "瑞丽江的河水",
+        "lic": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Dublin_-_aerial_-_2025-07-07_01.jpg",
+        "file": "Dublin - aerial - 2025-07-07 01.jpg"
+      }
     },
     {
       "slug": "bruessel",
@@ -548,7 +866,16 @@
         "tr": "Brüksel",
         "en": "Brussels"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Brussels_view_from_Mont_des_Arts%2C_Brussels%2C_Belgium_%28cropped%29.jpg/1920px-Brussels_view_from_Mont_des_Arts%2C_Brussels%2C_Belgium_%28cropped%29.jpg",
+        "w": 1920,
+        "h": 1153,
+        "by": "Ank Kumar",
+        "lic": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Brussels_view_from_Mont_des_Arts,_Brussels,_Belgium_(cropped).jpg",
+        "file": "Brussels view from Mont des Arts, Brussels, Belgium (cropped).jpg"
+      }
     },
     {
       "slug": "bruegge",
@@ -559,7 +886,16 @@
         "tr": "Brugge",
         "en": "Bruges"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Brugge-CanalRozenhoedkaai.JPG/1920px-Brugge-CanalRozenhoedkaai.JPG",
+        "w": 1920,
+        "h": 1440,
+        "by": "Jean-Christophe BENOIST",
+        "lic": "CC BY 2.5",
+        "page": "https://commons.wikimedia.org/wiki/File:Brugge-CanalRozenhoedkaai.JPG",
+        "file": "Brugge-CanalRozenhoedkaai.JPG"
+      }
     },
     {
       "slug": "rotterdam",
@@ -570,7 +906,16 @@
         "tr": "Rotterdam",
         "en": "Rotterdam"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/99/Rotterdam1.JPG",
+        "w": 1920,
+        "h": 1440,
+        "by": "Wikimedia Commons",
+        "lic": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Rotterdam1.JPG",
+        "file": "Rotterdam1.JPG"
+      }
     },
     {
       "slug": "zuerich",
@@ -581,7 +926,16 @@
         "tr": "Zürih",
         "en": "Zurich"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Zuerich_Fraumuenster_St_Peter.jpg/1920px-Zuerich_Fraumuenster_St_Peter.jpg",
+        "w": 1920,
+        "h": 1280,
+        "by": "Ikiwaner",
+        "lic": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Zuerich_Fraumuenster_St_Peter.jpg",
+        "file": "Zuerich Fraumuenster St Peter.jpg"
+      }
     },
     {
       "slug": "genf",
@@ -592,7 +946,16 @@
         "tr": "Cenevre",
         "en": "Geneva"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Geneva_from_Mount_Sal%C3%A8ve.jpg/1920px-Geneva_from_Mount_Sal%C3%A8ve.jpg",
+        "w": 1920,
+        "h": 525,
+        "by": "Yann (talk)",
+        "lic": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Geneva_from_Mount_Sal%C3%A8ve.jpg",
+        "file": "Geneva from Mount Salève.jpg"
+      }
     },
     {
       "slug": "luzern",
@@ -603,7 +966,16 @@
         "tr": "Luzern",
         "en": "Lucerne"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/00_0055_Buildings_in_Lucerne.jpg/1920px-00_0055_Buildings_in_Lucerne.jpg",
+        "w": 1920,
+        "h": 1280,
+        "by": "W. Bulach",
+        "lic": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:00_0055_Buildings_in_Lucerne.jpg",
+        "file": "00 0055 Buildings in Lucerne.jpg"
+      }
     },
     {
       "slug": "salzburg",
@@ -614,7 +986,16 @@
         "tr": "Salzburg",
         "en": "Salzburg"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Salzburg_Altstadt_vom_M%C3%B6nchsberg.jpg/1920px-Salzburg_Altstadt_vom_M%C3%B6nchsberg.jpg",
+        "w": 1920,
+        "h": 1440,
+        "by": "Photo: Andreas Praefcke",
+        "lic": "CC BY 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Salzburg_Altstadt_vom_M%C3%B6nchsberg.jpg",
+        "file": "Salzburg Altstadt vom Mönchsberg.jpg"
+      }
     },
     {
       "slug": "innsbruck",
@@ -625,7 +1006,16 @@
         "tr": "Innsbruck",
         "en": "Innsbruck"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Innsbruck_-_panoramio_%2845%29.jpg/1920px-Innsbruck_-_panoramio_%2845%29.jpg",
+        "w": 1920,
+        "h": 1280,
+        "by": "Michael aus Halle",
+        "lic": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Innsbruck_-_panoramio_(45).jpg",
+        "file": "Innsbruck - panoramio (45).jpg"
+      }
     },
     {
       "slug": "budapest",
@@ -636,7 +1026,16 @@
         "tr": "Budapeşte",
         "en": "Budapest"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Budapest%2C_Hungary_%28explored%29_%2814995308504%29.jpg/1920px-Budapest%2C_Hungary_%28explored%29_%2814995308504%29.jpg",
+        "w": 1920,
+        "h": 1280,
+        "by": "Thomas Depenbusch (Depi) from Cologne, Germany",
+        "lic": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Budapest,_Hungary_(explored)_(14995308504).jpg",
+        "file": "Budapest, Hungary (explored) (14995308504).jpg"
+      }
     },
     {
       "slug": "krakau",
@@ -647,7 +1046,16 @@
         "tr": "Krakov",
         "en": "Kraków"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Zamek_Kr%C3%B3lewski_na_Wawelu_%281%29.jpg/1920px-Zamek_Kr%C3%B3lewski_na_Wawelu_%281%29.jpg",
+        "w": 1920,
+        "h": 1080,
+        "by": "XEvansGambitx",
+        "lic": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Zamek_Kr%C3%B3lewski_na_Wawelu_(1).jpg",
+        "file": "Zamek Królewski na Wawelu (1).jpg"
+      }
     },
     {
       "slug": "warschau",
@@ -658,7 +1066,16 @@
         "tr": "Varşova",
         "en": "Warsaw"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Castle_Square_%2822346p%29.jpg/1920px-Castle_Square_%2822346p%29.jpg",
+        "w": 1920,
+        "h": 1512,
+        "by": "Rhododendrites",
+        "lic": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Castle_Square_(22346p).jpg",
+        "file": "Castle Square (22346p).jpg"
+      }
     },
     {
       "slug": "danzig",
@@ -669,7 +1086,16 @@
         "tr": "Gdańsk",
         "en": "Gdańsk"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Calle_Dlugie_Pobrzeze%2C_Gdansk%2C_Polonia%2C_2013-05-20%2C_DD_05.jpg/1920px-Calle_Dlugie_Pobrzeze%2C_Gdansk%2C_Polonia%2C_2013-05-20%2C_DD_05.jpg",
+        "w": 1920,
+        "h": 1165,
+        "by": "Diego Delso",
+        "lic": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Calle_Dlugie_Pobrzeze,_Gdansk,_Polonia,_2013-05-20,_DD_05.jpg",
+        "file": "Calle Dlugie Pobrzeze, Gdansk, Polonia, 2013-05-20, DD 05.jpg"
+      }
     },
     {
       "slug": "bratislava",
@@ -680,7 +1106,16 @@
         "tr": "Bratislava",
         "en": "Bratislava"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Hlavn%C3%A9_Namestie_%2835096533142%29.jpg/1920px-Hlavn%C3%A9_Namestie_%2835096533142%29.jpg",
+        "w": 1920,
+        "h": 1322,
+        "by": "Rob Hurson from Kentstown, Ireland",
+        "lic": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Hlavn%C3%A9_Namestie_(35096533142).jpg",
+        "file": "Hlavné Namestie (35096533142).jpg"
+      }
     },
     {
       "slug": "ljubljana",
@@ -691,7 +1126,16 @@
         "tr": "Ljubljana",
         "en": "Ljubljana"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/2021-07-28_Ljubljana-0881.jpg/1920px-2021-07-28_Ljubljana-0881.jpg",
+        "w": 1920,
+        "h": 1280,
+        "by": "Sieglinde Hankele",
+        "lic": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:2021-07-28_Ljubljana-0881.jpg",
+        "file": "2021-07-28 Ljubljana-0881.jpg"
+      }
     },
     {
       "slug": "zagreb",
@@ -702,7 +1146,16 @@
         "tr": "Zagreb",
         "en": "Zagreb"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Zagreb_%2829255640143%29.jpg/1920px-Zagreb_%2829255640143%29.jpg",
+        "w": 1920,
+        "h": 1282,
+        "by": "Nick Savchenko from Kiev, Ukraine",
+        "lic": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Zagreb_(29255640143).jpg",
+        "file": "Zagreb (29255640143).jpg"
+      }
     },
     {
       "slug": "dubrovnik",
@@ -713,7 +1166,16 @@
         "tr": "Dubrovnik",
         "en": "Dubrovnik"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/The_walls_of_the_fortress_and_View_of_the_old_city._panorama.jpg/1920px-The_walls_of_the_fortress_and_View_of_the_old_city._panorama.jpg",
+        "w": 1920,
+        "h": 1191,
+        "by": "Zysko serhii",
+        "lic": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:The_walls_of_the_fortress_and_View_of_the_old_city._panorama.jpg",
+        "file": "The walls of the fortress and View of the old city. panorama.jpg"
+      }
     },
     {
       "slug": "split",
@@ -724,7 +1186,16 @@
         "tr": "Split",
         "en": "Split"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Ferry_Port_of_Split%2C_Croatia_%2848693924822%29.jpg/1920px-Ferry_Port_of_Split%2C_Croatia_%2848693924822%29.jpg",
+        "w": 1920,
+        "h": 1280,
+        "by": "dronepicr",
+        "lic": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Ferry_Port_of_Split,_Croatia_(48693924822).jpg",
+        "file": "Ferry Port of Split, Croatia (48693924822).jpg"
+      }
     },
     {
       "slug": "belgrad",
@@ -735,7 +1206,16 @@
         "tr": "Belgrad",
         "en": "Belgrade"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Belgrade._National_Assembly_of_Serbia_building.jpg/1920px-Belgrade._National_Assembly_of_Serbia_building.jpg",
+        "w": 1920,
+        "h": 1333,
+        "by": "Bestalex",
+        "lic": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Belgrade._National_Assembly_of_Serbia_building.jpg",
+        "file": "Belgrade. National Assembly of Serbia building.jpg"
+      }
     },
     {
       "slug": "sarajevo",
@@ -746,7 +1226,16 @@
         "tr": "Saraybosna",
         "en": "Sarajevo"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Sarajevo_City_Panorama.JPG/1920px-Sarajevo_City_Panorama.JPG",
+        "w": 1920,
+        "h": 1147,
+        "by": "Julian Nyča",
+        "lic": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Sarajevo_City_Panorama.JPG",
+        "file": "Sarajevo City Panorama.JPG"
+      }
     },
     {
       "slug": "sofia",
@@ -757,7 +1246,16 @@
         "tr": "Sofya",
         "en": "Sofia"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Panoramic_view_over_central_Sofia_and_the_Vitosha_Mountain_2017-10-08.jpg/1920px-Panoramic_view_over_central_Sofia_and_the_Vitosha_Mountain_2017-10-08.jpg",
+        "w": 1920,
+        "h": 1533,
+        "by": "Deensel",
+        "lic": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Panoramic_view_over_central_Sofia_and_the_Vitosha_Mountain_2017-10-08.jpg",
+        "file": "Panoramic view over central Sofia and the Vitosha Mountain 2017-10-08.jpg"
+      }
     },
     {
       "slug": "bukarest",
@@ -768,7 +1266,16 @@
         "tr": "Bükreş",
         "en": "Bucharest"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Bucharest-Skyline-01.jpg/1920px-Bucharest-Skyline-01.jpg",
+        "w": 1920,
+        "h": 1080,
+        "by": "seisdeagosto",
+        "lic": "CC BY-SA 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Bucharest-Skyline-01.jpg",
+        "file": "Bucharest-Skyline-01.jpg"
+      }
     },
     {
       "slug": "athen",
@@ -779,7 +1286,16 @@
         "tr": "Atina",
         "en": "Athens"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Akropolis_2015.jpg/1920px-Akropolis_2015.jpg",
+        "w": 1920,
+        "h": 1112,
+        "by": "Thomas Wolf, www.foto-tw.de",
+        "lic": "CC BY-SA 3.0 de",
+        "page": "https://commons.wikimedia.org/wiki/File:Akropolis_2015.jpg",
+        "file": "Akropolis 2015.jpg"
+      }
     },
     {
       "slug": "thessaloniki",
@@ -801,7 +1317,16 @@
         "tr": "Porto",
         "en": "Porto"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/O_Porto_%28visto_da_Ponte_Dom_Luis_I%29.jpg/1920px-O_Porto_%28visto_da_Ponte_Dom_Luis_I%29.jpg",
+        "w": 1920,
+        "h": 1285,
+        "by": "Rititaneves",
+        "lic": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:O_Porto_(visto_da_Ponte_Dom_Luis_I).jpg",
+        "file": "O Porto (visto da Ponte Dom Luis I).jpg"
+      }
     },
     {
       "slug": "kopenhagen",
@@ -812,7 +1337,16 @@
         "tr": "Kopenhag",
         "en": "Copenhagen"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Copenhagen_-_view_from_Christiansborg_castle.jpg/1920px-Copenhagen_-_view_from_Christiansborg_castle.jpg",
+        "w": 1920,
+        "h": 1165,
+        "by": "Pudelek",
+        "lic": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Copenhagen_-_view_from_Christiansborg_castle.jpg",
+        "file": "Copenhagen - view from Christiansborg castle.jpg"
+      }
     },
     {
       "slug": "stockholm",
@@ -823,7 +1357,16 @@
         "tr": "Stokholm",
         "en": "Stockholm"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Stockholm_gamlastan_etc.jpg",
+        "w": 1920,
+        "h": 1349,
+        "by": "JZ",
+        "lic": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Stockholm_gamlastan_etc.jpg",
+        "file": "Stockholm gamlastan etc.jpg"
+      }
     },
     {
       "slug": "oslo",
@@ -834,7 +1377,16 @@
         "tr": "Oslo",
         "en": "Oslo"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/View_from_siloen.jpg/1920px-View_from_siloen.jpg",
+        "w": 1920,
+        "h": 1440,
+        "by": "Sean Hayford O'Leary",
+        "lic": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:View_from_siloen.jpg",
+        "file": "View from siloen.jpg"
+      }
     },
     {
       "slug": "helsinki",
@@ -845,7 +1397,16 @@
         "tr": "Helsinki",
         "en": "Helsinki"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Helsinki_Lutheran_Cathedral_%28panoraaman%C3%A4k%C3%B6ala%29-2_%28s%C3%A4%C3%A4t%C3%B6%29.jpg/1920px-Helsinki_Lutheran_Cathedral_%28panoraaman%C3%A4k%C3%B6ala%29-2_%28s%C3%A4%C3%A4t%C3%B6%29.jpg",
+        "w": 1920,
+        "h": 1260,
+        "by": "Old Pionear",
+        "lic": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Helsinki_Lutheran_Cathedral_(panoraaman%C3%A4k%C3%B6ala)-2_(s%C3%A4%C3%A4t%C3%B6).jpg",
+        "file": "Helsinki Lutheran Cathedral (panoraamanäköala)-2 (säätö).jpg"
+      }
     },
     {
       "slug": "reykjavik",
@@ -856,7 +1417,16 @@
         "tr": "Reykjavik",
         "en": "Reykjavík"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Reykjav%C3%ADk_5545_%28cropped%29.JPG/1920px-Reykjav%C3%ADk_5545_%28cropped%29.JPG",
+        "w": 1920,
+        "h": 956,
+        "by": "Hedwig Storch",
+        "lic": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk_5545_(cropped).JPG",
+        "file": "Reykjavík 5545 (cropped).JPG"
+      }
     },
     {
       "slug": "tallinn",
@@ -867,7 +1437,16 @@
         "tr": "Tallinn",
         "en": "Tallinn"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Tallinna_vanalinn_2015.jpg/1920px-Tallinna_vanalinn_2015.jpg",
+        "w": 1920,
+        "h": 1280,
+        "by": "Hiiumaamudeliklubi",
+        "lic": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Tallinna_vanalinn_2015.jpg",
+        "file": "Tallinna vanalinn 2015.jpg"
+      }
     },
     {
       "slug": "riga",
@@ -878,7 +1457,16 @@
         "tr": "Riga",
         "en": "Riga"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Vistas_desde_la_iglesia_de_San_Pedro%2C_Riga%2C_Letonia%2C_2012-08-07%2C_DD_12.JPG/1920px-Vistas_desde_la_iglesia_de_San_Pedro%2C_Riga%2C_Letonia%2C_2012-08-07%2C_DD_12.JPG",
+        "w": 1920,
+        "h": 1246,
+        "by": "Diego Delso",
+        "lic": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Vistas_desde_la_iglesia_de_San_Pedro,_Riga,_Letonia,_2012-08-07,_DD_12.JPG",
+        "file": "Vistas desde la iglesia de San Pedro, Riga, Letonia, 2012-08-07, DD 12.JPG"
+      }
     },
     {
       "slug": "vilnius",
@@ -889,7 +1477,16 @@
         "tr": "Vilnius",
         "en": "Vilnius"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Gedimino_pilis_by_Augustas_Didzgalvis.jpg",
+        "w": 1920,
+        "h": 1280,
+        "by": "BigHead",
+        "lic": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Gedimino_pilis_by_Augustas_Didzgalvis.jpg",
+        "file": "Gedimino pilis by Augustas Didzgalvis.jpg"
+      }
     },
     {
       "slug": "valletta",
@@ -900,7 +1497,162 @@
         "tr": "Valletta",
         "en": "Valletta"
       },
-      "featured": false
+      "featured": false,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Malta%2C_2010_-_panoramio_-_Bengt_Nyman_%2823%29.jpg/1920px-Malta%2C_2010_-_panoramio_-_Bengt_Nyman_%2823%29.jpg",
+        "w": 1920,
+        "h": 960,
+        "by": "Bengt Nyman",
+        "lic": "CC BY 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Malta,_2010_-_panoramio_-_Bengt_Nyman_(23).jpg",
+        "file": "Malta, 2010 - panoramio - Bengt Nyman (23).jpg"
+      }
     }
-  ]
+  ],
+  "showcase": {
+    "museums": {
+      "city": "london",
+      "name": {
+        "de": "Britisches Museum",
+        "tr": "British Museum",
+        "en": "British Museum"
+      },
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/British_Museum_from_NE_2_%28cropped%29.JPG/960px-British_Museum_from_NE_2_%28cropped%29.JPG",
+        "w": 800,
+        "h": 498,
+        "by": "Ham",
+        "lic": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:British_Museum_from_NE_2_(cropped).JPG"
+      }
+    },
+    "history": {
+      "city": "berlin",
+      "name": {
+        "de": "Brandenburger Tor",
+        "tr": "Brandenburg Kapısı",
+        "en": "Brandenburg Gate"
+      },
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Brandenburger_Tor_morgens.jpg/960px-Brandenburger_Tor_morgens.jpg",
+        "w": 800,
+        "h": 535,
+        "by": "Thomas Wolf, www.foto-tw.de",
+        "lic": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_morgens.jpg"
+      }
+    },
+    "cafes": {
+      "city": "wien",
+      "name": {
+        "de": "Café Central",
+        "tr": "Café Central",
+        "en": "Café Central"
+      },
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Palais_Ferstel_Cafe_Central.jpg/960px-Palais_Ferstel_Cafe_Central.jpg",
+        "w": 800,
+        "h": 600,
+        "by": "Thomas Ledl",
+        "lic": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Palais_Ferstel_Cafe_Central.jpg"
+      }
+    },
+    "restaurants": {
+      "city": "london",
+      "name": {
+        "de": "British Academy of Film and Television Arts",
+        "tr": "BAFTA",
+        "en": "British Academy of Film and Television Arts"
+      },
+      "img": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/6/61/BAFTA_Mask_at_Piccadilly_Circus_%282009%29_revised.jpg",
+        "w": 800,
+        "h": 1301,
+        "by": "BAFTA_Mask_at_Piccadilly_Circus_(2009).jpg: EG Focus derivative work: César (tal",
+        "lic": "CC BY 2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:BAFTA_Mask_at_Piccadilly_Circus_(2009)_revised.jpg"
+      }
+    },
+    "markets": {
+      "city": "frankfurt",
+      "name": {
+        "de": "Frankfurter Wertpapierbörse",
+        "tr": "Frankfurt Menkul Kıymetler Borsası",
+        "en": "Frankfurt Stock Exchange"
+      },
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Frankfurt_Am_Main-Neue_Boerse_von_Suedosten-20120222.jpg/960px-Frankfurt_Am_Main-Neue_Boerse_von_Suedosten-20120222.jpg",
+        "w": 800,
+        "h": 533,
+        "by": "Mylius",
+        "lic": "GFDL 1.2",
+        "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Neue_Boerse_von_Suedosten-20120222.jpg"
+      }
+    },
+    "nature": {
+      "city": "wien",
+      "name": {
+        "de": "Schloss Belvedere",
+        "tr": "Belvedere Sarayı",
+        "en": "Belvedere"
+      },
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Wien_-_Schloss_Belvedere%2C_oberes_%282%29.JPG/960px-Wien_-_Schloss_Belvedere%2C_oberes_%282%29.JPG",
+        "w": 800,
+        "h": 449,
+        "by": "C.Stadler/Bwag",
+        "lic": "CC BY-SA 4.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Schloss_Belvedere,_oberes_(2).JPG"
+      }
+    },
+    "views": {
+      "city": "prag",
+      "name": {
+        "de": "Pulverturm",
+        "tr": "Prašná brána",
+        "en": "Powder Gate Tower"
+      },
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Prague_07-2016_Powder_Tower_from_Republic_Square.jpg/960px-Prague_07-2016_Powder_Tower_from_Republic_Square.jpg",
+        "w": 800,
+        "h": 800,
+        "by": "A.Savin",
+        "lic": "FAL",
+        "page": "https://commons.wikimedia.org/wiki/File:Prague_07-2016_Powder_Tower_from_Republic_Square.jpg"
+      }
+    },
+    "neighbourhoods": {
+      "city": "london",
+      "name": {
+        "de": "Trafalgar Square",
+        "tr": "Trafalgar Meydanı",
+        "en": "Trafalgar Square"
+      },
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Trafalgar_Square%2C_London_2_-_Jun_2009.jpg/960px-Trafalgar_Square%2C_London_2_-_Jun_2009.jpg",
+        "w": 800,
+        "h": 529,
+        "by": "Diliff",
+        "lic": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Trafalgar_Square,_London_2_-_Jun_2009.jpg"
+      }
+    },
+    "religion": {
+      "city": "istanbul",
+      "name": {
+        "de": "Hagia Sophia",
+        "tr": "Ayasofya",
+        "en": "Hagia Sophia"
+      },
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Hagia_Sophia_Mars_2013.jpg/960px-Hagia_Sophia_Mars_2013.jpg",
+        "w": 800,
+        "h": 534,
+        "by": "Arild Vågen",
+        "lic": "CC BY-SA 3.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg"
+      }
+    }
+  }
 }

@@ -1,0 +1,4441 @@
+{
+ "slug": "valencia",
+ "country": "ES",
+ "tz": "Europe/Madrid",
+ "demo": false,
+ "name": {
+  "de": "Valencia",
+  "tr": "Valensiya",
+  "en": "Valencia"
+ },
+ "center": [
+  39.4739,
+  -0.3746
+ ],
+ "pois": [
+  {
+   "id": "w23377876",
+   "name": {
+    "de": "Seidenbörse",
+    "tr": "Llotja de la Seda",
+    "en": "Silk Exchange"
+   },
+   "lat": 39.47441,
+   "lon": -0.37843,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 94,
+   "visit": 40,
+   "hours": "Mo-Sa 10:00-19:00; Su,PH 10:00-14:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.comunitatvalenciana.com/es/valencia/valencia/monumentos/lonja-de-la-seda-1",
+   "wikidata": "Q588009",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Consulado_del_Mar_y_Lonja_de_la_Seda_en_Valencia.jpg/960px-Consulado_del_Mar_y_Lonja_de_la_Seda_en_Valencia.jpg",
+    "w": 800,
+    "h": 462,
+    "by": "Juan Mayordomo",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Consulado_del_Mar_y_Lonja_de_la_Seda_en_Valencia.jpg"
+   }
+  },
+  {
+   "id": "w513681817",
+   "name": {
+    "de": "Stadt der Künste und Wissenschaften",
+    "tr": "Ciutat de les Arts i les Ciències",
+    "en": "City of Arts and Sciences"
+   },
+   "lat": 39.45565,
+   "lon": -0.35162,
+   "cats": [
+    "monument"
+   ],
+   "pop": 100,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.cac.es/",
+   "wikidata": "Q239935",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Valencia%2C_Ciudad_de_las_Ciencias_y_de_las_Artes.jpg/960px-Valencia%2C_Ciudad_de_las_Ciencias_y_de_las_Artes.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "Jcca76",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Valencia,_Ciudad_de_las_Ciencias_y_de_las_Artes.jpg"
+   }
+  },
+  {
+   "id": "w135630267",
+   "name": {
+    "de": "Kathedrale von Valencia",
+    "tr": "Valensiya Katedrali",
+    "en": "Valencia Cathedral"
+   },
+   "lat": 39.47557,
+   "lon": -0.3751,
+   "cats": [
+    "religion"
+   ],
+   "pop": 91,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1466926",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Catedral_de_Valencia%2C_Valencia%2C_Espa%C3%B1a%2C_2014-06-30%2C_DD_160.JPG/960px-Catedral_de_Valencia%2C_Valencia%2C_Espa%C3%B1a%2C_2014-06-30%2C_DD_160.JPG",
+    "w": 800,
+    "h": 568,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Catedral_de_Valencia,_Valencia,_Espa%C3%B1a,_2014-06-30,_DD_160.JPG"
+   }
+  },
+  {
+   "id": "r11026210",
+   "name": {
+    "de": "Museum der Schönen Künste von Valencia",
+    "tr": "Museu de Belles Arts de València",
+    "en": "Museu de Belles Arts de València"
+   },
+   "lat": 39.47928,
+   "lon": -0.37086,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 76,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://museobellasartesvalencia.gva.es/",
+   "wikidata": "Q1748404",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Museu_belles_arts_val%C3%A8ncia2.jpg/960px-Museu_belles_arts_val%C3%A8ncia2.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Felivet",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Museu_belles_arts_val%C3%A8ncia2.jpg"
+   }
+  },
+  {
+   "id": "w23433776",
+   "name": {
+    "de": "L’Oceanogràfic",
+    "tr": "Oceanogràfic de València",
+    "en": "Oceanogràfic of Valencia"
+   },
+   "lat": 39.45308,
+   "lon": -0.34721,
+   "cats": [
+    "park"
+   ],
+   "pop": 82,
+   "visit": 45,
+   "hours": "Mo-Su 10:00-21:00",
+   "week": [
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.oceanografic.org",
+   "wikidata": "Q2447851",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/L%27Oceanografic%2C_Valencia%2C_Spain_1_-_Jan_07.jpg/960px-L%27Oceanografic%2C_Valencia%2C_Spain_1_-_Jan_07.jpg",
+    "w": 800,
+    "h": 553,
+    "by": "Diliff",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:L%27Oceanografic,_Valencia,_Spain_1_-_Jan_07.jpg"
+   }
+  },
+  {
+   "id": "w9281502",
+   "name": {
+    "de": "Serrano-Türme",
+    "tr": "Torres dels Serrans",
+    "en": "Torres dels Serrans"
+   },
+   "lat": 39.47927,
+   "lon": -0.376,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 79,
+   "visit": 40,
+   "hours": "Mo-Sa 10:00-18:00; Su 10:00-15:00; PH 10:00-15:00; Mar 15-Oct 15: Mo-Sa 10:00-19:00; Mar 15-Oct 15: Su 10:00-15:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2455550",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Torres_serrans_abril.jpg/960px-Torres_serrans_abril.jpg",
+    "w": 800,
+    "h": 627,
+    "by": "Felivet",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Torres_serrans_abril.jpg"
+   }
+  },
+  {
+   "id": "n4854372524",
+   "name": {
+    "de": "Valencianisches Museum für Ethnologie",
+    "tr": "L'ETNO - Museu Valencià d'Etnologia",
+    "en": "Valencian Museum of Ethnology"
+   },
+   "lat": 39.47835,
+   "lon": -0.38333,
+   "cats": [
+    "museum"
+   ],
+   "pop": 67,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-22:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://letno.dival.es",
+   "wikidata": "Q1577723",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Museu_Valenci%C3%A0_d%27Etnologia%2C_sala_Sec%C3%A0_i_Muntanya%2C_carro_de_televisions.JPG/960px-Museu_Valenci%C3%A0_d%27Etnologia%2C_sala_Sec%C3%A0_i_Muntanya%2C_carro_de_televisions.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museu_Valenci%C3%A0_d%27Etnologia,_sala_Sec%C3%A0_i_Muntanya,_carro_de_televisions.JPG"
+   }
+  },
+  {
+   "id": "w5007139",
+   "name": {
+    "de": "Zentralmarkt",
+    "tr": "Mercat Central",
+    "en": "Central Market"
+   },
+   "lat": 39.4735,
+   "lon": -0.37893,
+   "cats": [
+    "history",
+    "monument",
+    "market",
+    "food"
+   ],
+   "pop": 74,
+   "visit": 45,
+   "hours": "Mo-Sa 07:30-15:00; Su off",
+   "week": [
+    [
+     [
+      450,
+      900
+     ]
+    ],
+    [
+     [
+      450,
+      900
+     ]
+    ],
+    [
+     [
+      450,
+      900
+     ]
+    ],
+    [
+     [
+      450,
+      900
+     ]
+    ],
+    [
+     [
+      450,
+      900
+     ]
+    ],
+    [
+     [
+      450,
+      900
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.mercadocentralvalencia.es",
+   "wikidata": "Q2197068",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/45/%D0%A4%D0%B0%D1%81%D0%B0%D0%B4_%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE_%D1%80%D1%8B%D0%BD%D0%BA%D0%B0_%D0%92%D0%B0%D0%BB%D0%B5%D0%BD%D1%81%D0%B8%D0%B8.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Лука Флорио",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%B0%D1%81%D0%B0%D0%B4_%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE_%D1%80%D1%8B%D0%BD%D0%BA%D0%B0_%D0%92%D0%B0%D0%BB%D0%B5%D0%BD%D1%81%D0%B8%D0%B8.jpg"
+   }
+  },
+  {
+   "id": "w13073736",
+   "name": {
+    "de": "Quart-Türme",
+    "tr": "Torres de Quart",
+    "en": "Torres de Quart"
+   },
+   "lat": 39.4759,
+   "lon": -0.38393,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 73,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2343754",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Val%C3%A8ncia_torres_quart_muntatge.jpg/960px-Val%C3%A8ncia_torres_quart_muntatge.jpg",
+    "w": 800,
+    "h": 787,
+    "by": "Felivet",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Val%C3%A8ncia_torres_quart_muntatge.jpg"
+   }
+  },
+  {
+   "id": "n13198848139",
+   "name": {
+    "de": "Institut für moderne Kunst Valencia",
+    "tr": "Institut Valencià d'Art Modern",
+    "en": "Valencian Institute of Modern Art"
+   },
+   "lat": 39.47961,
+   "lon": -0.38287,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 66,
+   "visit": 90,
+   "hours": "Tu-Th,Sa,Su 10:00-19:00; Fr 10:00-20:00; Mo off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://ivam.es",
+   "wikidata": "Q1600831",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Fachada_del_IVAM_febrero_2018.jpg/960px-Fachada_del_IVAM_febrero_2018.jpg",
+    "w": 800,
+    "h": 629,
+    "by": "Juan García",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fachada_del_IVAM_febrero_2018.jpg"
+   }
+  },
+  {
+   "id": "n5126811958",
+   "name": {
+    "de": "Nationalmuseum für Keramik und Prunkkunst González Martí.",
+    "tr": "Museo Nacional de Cerámica y Artes Suntuarias González Martí",
+    "en": "National Museum of Ceramics and Sumptuary Arts González Martí"
+   },
+   "lat": 39.47252,
+   "lon": -0.37467,
+   "cats": [
+    "museum"
+   ],
+   "pop": 64,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-14:00, 16:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      840
+     ],
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      960,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9046886",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Valencia%2C_palazzo_de_marchese_di_Dos_Aig%C3%BCes%2C_esterno_01.jpg/960px-Valencia%2C_palazzo_de_marchese_di_Dos_Aig%C3%BCes%2C_esterno_01.jpg",
+    "w": 800,
+    "h": 678,
+    "by": "Francesco Bini",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Valencia,_palazzo_de_marchese_di_Dos_Aig%C3%BCes,_esterno_01.jpg"
+   }
+  },
+  {
+   "id": "w10120283",
+   "name": {
+    "de": "Kolumbusmarkt",
+    "tr": "Mercat de Colón",
+    "en": "Mercado de Colón"
+   },
+   "lat": 39.46895,
+   "lon": -0.36837,
+   "cats": [
+    "history",
+    "market",
+    "food"
+   ],
+   "pop": 65,
+   "visit": 45,
+   "hours": "Mo-Th,Su 07:30-02:00; Fr-Sa 07:30-03:00",
+   "week": [
+    [
+     [
+      0,
+      120
+     ],
+     [
+      450,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      450,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      450,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      450,
+      1440
+     ]
+    ],
+    [
+     [
+      450,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      180
+     ],
+     [
+      450,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      180
+     ],
+     [
+      450,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://mercadocolon.es/",
+   "wikidata": "Q3393246",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Mercado_de_Colon_106.JPG/960px-Mercado_de_Colon_106.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Dorieo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mercado_de_Colon_106.JPG"
+   }
+  },
+  {
+   "id": "w135638445",
+   "name": {
+    "de": "Katharinenkirche",
+    "tr": "Església de Santa Caterina",
+    "en": "Church of Santa Catalina, Valencia"
+   },
+   "lat": 39.47412,
+   "lon": -0.37639,
+   "cats": [
+    "religion"
+   ],
+   "pop": 63,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2839013",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Torre_Santa_Catalina_-_Francesco_Crippa.jpg/960px-Torre_Santa_Catalina_-_Francesco_Crippa.jpg",
+    "w": 800,
+    "h": 1204,
+    "by": "Francesco Crippa",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Torre_Santa_Catalina_-_Francesco_Crippa.jpg"
+   }
+  },
+  {
+   "id": "w514601809",
+   "name": {
+    "de": "St. Nikolaus und Petrus",
+    "tr": "Església de Sant Nicolau",
+    "en": "Church of Sant Nicolau de Bari and Sant Pere Màrtir"
+   },
+   "lat": 39.47619,
+   "lon": -0.37883,
+   "cats": [
+    "religion"
+   ],
+   "pop": 68,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9007252",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Esgl%C3%A9sia_de_Sant_Nicolau_de_Val%C3%A8ncia%2C_rosassa_i_campanar.JPG/960px-Esgl%C3%A9sia_de_Sant_Nicolau_de_Val%C3%A8ncia%2C_rosassa_i_campanar.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_de_Sant_Nicolau_de_Val%C3%A8ncia,_rosassa_i_campanar.JPG"
+   }
+  },
+  {
+   "id": "w512393709",
+   "name": {
+    "de": "Bioparc Valencia",
+    "tr": "Bioparc València",
+    "en": "Valencia Bioparc"
+   },
+   "lat": 39.47832,
+   "lon": -0.41006,
+   "cats": [
+    "park"
+   ],
+   "pop": 64,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1954263",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Bioparc_-_Jirafa_de_fondo_Valencia.JPG/960px-Bioparc_-_Jirafa_de_fondo_Valencia.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Googledance",
+    "lic": "CC BY-SA 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bioparc_-_Jirafa_de_fondo_Valencia.JPG"
+   }
+  },
+  {
+   "id": "w23807859",
+   "name": {
+    "de": "El Paleontològic",
+    "tr": "El Paleontològic",
+    "en": "Museu de Ciències Naturals de València"
+   },
+   "lat": 39.47927,
+   "lon": -0.36903,
+   "cats": [
+    "museum"
+   ],
+   "pop": 55,
+   "visit": 90,
+   "hours": "Tu-Su,PH 10:00-19:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9047012",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Val%C3%A8ncia%2C_exterior_del_Museu_de_Ci%C3%A8ncies_Naturals.JPG/960px-Val%C3%A8ncia%2C_exterior_del_Museu_de_Ci%C3%A8ncies_Naturals.JPG",
+    "w": 800,
+    "h": 488,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Val%C3%A8ncia,_exterior_del_Museu_de_Ci%C3%A8ncies_Naturals.JPG"
+   }
+  },
+  {
+   "id": "w514898814",
+   "name": {
+    "de": "Geschichtsmuseum Valencia",
+    "tr": "Museu d'Història de València",
+    "en": "Valencia History Museum"
+   },
+   "lat": 39.47251,
+   "lon": -0.40824,
+   "cats": [
+    "museum"
+   ],
+   "pop": 55,
+   "visit": 90,
+   "hours": "Tu-Sa 10:00-19:00; PH,Su 10:00-14:00; Mo off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.mhv.com.es",
+   "wikidata": "Q9047049",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Museu_d%27Hist%C3%B2ria_de_Val%C3%A8ncia.jpg/960px-Museu_d%27Hist%C3%B2ria_de_Val%C3%A8ncia.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "B25es",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museu_d%27Hist%C3%B2ria_de_Val%C3%A8ncia.jpg"
+   }
+  },
+  {
+   "id": "r11195454",
+   "name": {
+    "de": "Casa Museu Benlluire",
+    "tr": "Casa Museu Benlluire",
+    "en": "Casa Museu Benlluire"
+   },
+   "lat": 39.48077,
+   "lon": -0.37898,
+   "cats": [
+    "museum"
+   ],
+   "pop": 59,
+   "visit": 90,
+   "hours": "Tu-Sa 10:00-14:00, 15:00-19:00; Su,PH 10:00-14:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://valencia.es/ayuntamiento/infociudad_accesible.nsf/vDocumentosWebListadov/55BB0B184AACB248C125739B0043B748?OpenDocument&bdOrigen=ayuntamiento/laciudad.nsf&idapoyo=7A56E0AFD4368CBFC12571A900268CE5&nivel=5&lang=2",
+   "wikidata": "Q2402329",
+   "img": null
+  },
+  {
+   "id": "n1107977498",
+   "name": {
+    "de": "Ruzafa",
+    "tr": "Russafa",
+    "en": "Russafa"
+   },
+   "lat": 39.46228,
+   "lon": -0.37207,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 54,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9071485",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Mercat_de_Russafa.JPG/960px-Mercat_de_Russafa.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Joanbanjo",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Mercat_de_Russafa.JPG"
+   }
+  },
+  {
+   "id": "n12997141042",
+   "name": {
+    "de": "Patriarchenmuseum",
+    "tr": "Museu del Patriarca",
+    "en": "Museu del Patriarca"
+   },
+   "lat": 39.47237,
+   "lon": -0.37304,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 29,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://patriarcavalencia.es/",
+   "wikidata": "Q5484867",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Patriarca_darrere.jpg/960px-Patriarca_darrere.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Felivet",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Patriarca_darrere.jpg"
+   }
+  },
+  {
+   "id": "w150244048",
+   "name": {
+    "de": "Kloster San Miguel de los Reyes",
+    "tr": "Monestir de Sant Miquel dels Reis",
+    "en": "Monestir de Sant Miquel dels Reis"
+   },
+   "lat": 39.49939,
+   "lon": -0.36927,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 29,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4891102",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Monestir_de_Sant_Miquel_dels_Reis_Monasterio_de_San_Miguel_de_los_Reyes.jpg/960px-Monestir_de_Sant_Miquel_dels_Reis_Monasterio_de_San_Miguel_de_los_Reyes.jpg",
+    "w": 800,
+    "h": 892,
+    "by": "Sento",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Monestir_de_Sant_Miquel_dels_Reis_Monasterio_de_San_Miguel_de_los_Reyes.jpg"
+   }
+  },
+  {
+   "id": "w444067498",
+   "name": {
+    "de": "Museo Fallero de València",
+    "tr": "Museo Fallero de València",
+    "en": "Museu Faller de València"
+   },
+   "lat": 39.45884,
+   "lon": -0.35913,
+   "cats": [
+    "museum"
+   ],
+   "pop": 29,
+   "visit": 90,
+   "hours": "Tu-Sa 10:00-19:00; Su 10:00-14:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.valencia.es/-/infociudad-museo-fallero-de-valencia",
+   "wikidata": "Q27924428",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Sala_del_Museu_Faller_de_Val%C3%A8ncia.JPG/960px-Sala_del_Museu_Faller_de_Val%C3%A8ncia.JPG",
+    "w": 800,
+    "h": 530,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sala_del_Museu_Faller_de_Val%C3%A8ncia.JPG"
+   }
+  },
+  {
+   "id": "r7893046",
+   "name": {
+    "de": "Plaça de la Mare de Déu",
+    "tr": "Plaça de la Mare de Déu",
+    "en": "Plaça de la Mare de Déu"
+   },
+   "lat": 39.4764,
+   "lon": -0.37527,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 29,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1779244",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Pla%C3%A7a_marededeu.jpg/960px-Pla%C3%A7a_marededeu.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Felivet",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Pla%C3%A7a_marededeu.jpg"
+   }
+  },
+  {
+   "id": "r11150998",
+   "name": {
+    "de": "Museu de l'Almoina",
+    "tr": "Museu de l'Almoina",
+    "en": "Centre Arqueològic de l'Almoina"
+   },
+   "lat": 39.47625,
+   "lon": -0.37428,
+   "cats": [
+    "museum"
+   ],
+   "pop": 29,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3867999",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Centre_arqueol%C3%B2gic_de_l%27Almoina_de_Val%C3%A8ncia%2C_exterior.JPG/960px-Centre_arqueol%C3%B2gic_de_l%27Almoina_de_Val%C3%A8ncia%2C_exterior.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Centre_arqueol%C3%B2gic_de_l%27Almoina_de_Val%C3%A8ncia,_exterior.JPG"
+   }
+  },
+  {
+   "id": "n1107977525",
+   "name": {
+    "de": "el Grau",
+    "tr": "el Grau",
+    "en": "Grau"
+   },
+   "lat": 39.46087,
+   "lon": -0.33574,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 27,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3078478",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Esgl%C3%A9sia_de_Santa_Maria_del_Mar_del_Grau.JPG/960px-Esgl%C3%A9sia_de_Santa_Maria_del_Mar_del_Grau.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Joanbanjo",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_de_Santa_Maria_del_Mar_del_Grau.JPG"
+   }
+  },
+  {
+   "id": "n2508173010",
+   "name": {
+    "de": "Museo Taurino de Valencia",
+    "tr": "Museo Taurino",
+    "en": "Museo Taurino de Valencia"
+   },
+   "lat": 39.46628,
+   "lon": -0.37564,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Mo-Sa 10:00-19:00; PH,Su 10:00-14:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.museotaurinovalencia.es/",
+   "wikidata": "Q1431438",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Puertataurino.jpg/960px-Puertataurino.jpg",
+    "w": 800,
+    "h": 848,
+    "by": "Museo Taurino de Valencia",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Puertataurino.jpg"
+   }
+  },
+  {
+   "id": "n10127142008",
+   "name": {
+    "de": "Torrefiel",
+    "tr": "Torrefiel",
+    "en": "Torrefiel"
+   },
+   "lat": 39.49546,
+   "lon": -0.37637,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 50,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9089066",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Alqueria_de_Falc%C3%B3%2C_Val%C3%A8ncia.JPG/960px-Alqueria_de_Falc%C3%B3%2C_Val%C3%A8ncia.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alqueria_de_Falc%C3%B3,_Val%C3%A8ncia.JPG"
+   }
+  },
+  {
+   "id": "w10115902",
+   "name": {
+    "de": "Botanischer Garten der Universität Valencia",
+    "tr": "Jardí Botànic de la Universitat de València",
+    "en": "Botanic Garden of University of Valencia"
+   },
+   "lat": 39.47688,
+   "lon": -0.38685,
+   "cats": [
+    "monument",
+    "park",
+    "nature"
+   ],
+   "pop": 54,
+   "visit": 60,
+   "hours": "Nov-Feb: 10:00-18:00; May-Aug: 10:00-21:00; Mar: 10:00-19:00; Apr: 10:00-20:00; Sep: 10:00-20:00; Oct: 10:00-19:00; Dec 25: off; Jan 01: off",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.jardibotanic.org/",
+   "wikidata": "Q9010986",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Umbracle_del_Jard%C3%AD_Bot%C3%A0nic_de_Val%C3%A8ncia_zinc.JPG/960px-Umbracle_del_Jard%C3%AD_Bot%C3%A0nic_de_Val%C3%A8ncia_zinc.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Joanbanjo",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Umbracle_del_Jard%C3%AD_Bot%C3%A0nic_de_Val%C3%A8ncia_zinc.JPG"
+   }
+  },
+  {
+   "id": "w15218690",
+   "name": {
+    "de": "Museu Valencià de la Il·lustració i de la Modernitat",
+    "tr": "Museu Valencià de la Il·lustració i de la Modernitat",
+    "en": "Museu Valencià de la Il·lustració i de la Modernitat"
+   },
+   "lat": 39.46959,
+   "lon": -0.38123,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.muvim.es/",
+   "wikidata": "Q7883975",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Museu_Valenci%C3%A0_de_la_Il%C2%B7lustraci%C3%B3_i_de_la_Modernitat%2C_Val%C3%A8ncia%2C_Pa%C3%ADs_Valenci%C3%A0.JPG/960px-Museu_Valenci%C3%A0_de_la_Il%C2%B7lustraci%C3%B3_i_de_la_Modernitat%2C_Val%C3%A8ncia%2C_Pa%C3%ADs_Valenci%C3%A0.JPG",
+    "w": 800,
+    "h": 1057,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museu_Valenci%C3%A0_de_la_Il%C2%B7lustraci%C3%B3_i_de_la_Modernitat,_Val%C3%A8ncia,_Pa%C3%ADs_Valenci%C3%A0.JPG"
+   }
+  },
+  {
+   "id": "w18439297",
+   "name": {
+    "de": "Parc de Marxalenes",
+    "tr": "Parc de Marxalenes",
+    "en": "Parc de Marxalenes"
+   },
+   "lat": 39.4872,
+   "lon": -0.38186,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 27,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11940157",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Baixada_a_l%27alqueria_de_Barrinto.JPG/960px-Baixada_a_l%27alqueria_de_Barrinto.JPG",
+    "w": 800,
+    "h": 537,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Baixada_a_l%27alqueria_de_Barrinto.JPG"
+   }
+  },
+  {
+   "id": "w514894836",
+   "name": {
+    "de": "Col·legi de l'Art Major de la Seda",
+    "tr": "Col·legi de l'Art Major de la Seda",
+    "en": "Col·legi de l'Art Major de la Seda (València)"
+   },
+   "lat": 39.47069,
+   "lon": -0.38096,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q8347734",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Colegio_del_Arte_Mayor_de_la_Seda%2C_Valencia_02.jpg/960px-Colegio_del_Arte_Mayor_de_la_Seda%2C_Valencia_02.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Dorieo",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Colegio_del_Arte_Mayor_de_la_Seda,_Valencia_02.jpg"
+   }
+  },
+  {
+   "id": "n1107977527",
+   "name": {
+    "de": "Ciutat Jardí",
+    "tr": "Ciutat Jardí",
+    "en": "Ciutat Jardí"
+   },
+   "lat": 39.47191,
+   "lon": -0.34549,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q8346554",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Guarderias.JPG/960px-Guarderias.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Fujifilm Finepix HS10",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Guarderias.JPG"
+   }
+  },
+  {
+   "id": "n1780618705",
+   "name": {
+    "de": "Campanar",
+    "tr": "Campanar",
+    "en": "Campanar"
+   },
+   "lat": 39.48144,
+   "lon": -0.3947,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3393032",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Valencia.Iglesia_de_Nuestra_Se%C3%B1ora_de_la_Misericordia.jpg/960px-Valencia.Iglesia_de_Nuestra_Se%C3%B1ora_de_la_Misericordia.jpg",
+    "w": 800,
+    "h": 617,
+    "by": "Consellería de Cultura",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Valencia.Iglesia_de_Nuestra_Se%C3%B1ora_de_la_Misericordia.jpg"
+   }
+  },
+  {
+   "id": "n1780618712",
+   "name": {
+    "de": "el Carme",
+    "tr": "el Carme",
+    "en": "El Carme"
+   },
+   "lat": 39.47822,
+   "lon": -0.381,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5398029",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Torres_serrans_abril.jpg/960px-Torres_serrans_abril.jpg",
+    "w": 800,
+    "h": 627,
+    "by": "Felivet",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Torres_serrans_abril.jpg"
+   }
+  },
+  {
+   "id": "n1780618730",
+   "name": {
+    "de": "Sant Pau",
+    "tr": "Sant Pau",
+    "en": "Sant Pau"
+   },
+   "lat": 39.48831,
+   "lon": -0.40398,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9073969",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Avinguda_Tamarindes_VLC_b.jpg/960px-Avinguda_Tamarindes_VLC_b.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "B25es",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Avinguda_Tamarindes_VLC_b.jpg"
+   }
+  },
+  {
+   "id": "n1780637940",
+   "name": {
+    "de": "Beteró",
+    "tr": "Beteró",
+    "en": "Beteró"
+   },
+   "lat": 39.472,
+   "lon": -0.33585,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q8247202",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Carrers_del_barri_de_Beter%C3%B3%2C_Val%C3%A8ncia.JPG/960px-Carrers_del_barri_de_Beter%C3%B3%2C_Val%C3%A8ncia.JPG",
+    "w": 800,
+    "h": 539,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Carrers_del_barri_de_Beter%C3%B3,_Val%C3%A8ncia.JPG"
+   }
+  },
+  {
+   "id": "n5167202796",
+   "name": {
+    "de": "Museu de l'Arròs de València",
+    "tr": "Museu de l'Arròs de València",
+    "en": "Museu de l'arròs de València"
+   },
+   "lat": 39.46328,
+   "lon": -0.33192,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Mo off; Tu-Sa 10:00-14:00,15:00-19:00; Su 10:30-14:00; PH 10:00-14:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      630,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https:// museodelarrozdevalencia.com",
+   "wikidata": "Q107509424",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Museu_de_l%27arr%C3%B2s_de_la_ciutat_de_Val%C3%A8ncia.JPG/960px-Museu_de_l%27arr%C3%B2s_de_la_ciutat_de_Val%C3%A8ncia.JPG",
+    "w": 800,
+    "h": 591,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museu_de_l%27arr%C3%B2s_de_la_ciutat_de_Val%C3%A8ncia.JPG"
+   }
+  },
+  {
+   "id": "n10128645271",
+   "name": {
+    "de": "Mestalla",
+    "tr": "Mestalla",
+    "en": "Mestalla"
+   },
+   "lat": 39.47122,
+   "lon": -0.35856,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5645611",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Fa%C3%A7ana_principal_del_la_Tabacalera_de_Val%C3%A8ncia.JPG/960px-Fa%C3%A7ana_principal_del_la_Tabacalera_de_Val%C3%A8ncia.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ana_principal_del_la_Tabacalera_de_Val%C3%A8ncia.JPG"
+   }
+  },
+  {
+   "id": "n10186542481",
+   "name": {
+    "de": "Aiora",
+    "tr": "Aiora",
+    "en": "Aiora"
+   },
+   "lat": 39.46582,
+   "lon": -0.34332,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3815985",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/04/Palauet_d%27Aiora.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Espencat",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Palauet_d%27Aiora.jpg"
+   }
+  },
+  {
+   "id": "w8082828",
+   "name": {
+    "de": "Jardí de Monforte",
+    "tr": "Jardí de Monforte",
+    "en": "Jardín de Monforte"
+   },
+   "lat": 39.47765,
+   "lon": -0.36487,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 24,
+   "visit": 60,
+   "hours": "Mar 21-Sep 20 10:30-20:00; Sep 21-Mar 20 10:30-18:00",
+   "week": [
+    [
+     [
+      630,
+      1080
+     ]
+    ],
+    [
+     [
+      630,
+      1080
+     ]
+    ],
+    [
+     [
+      630,
+      1080
+     ]
+    ],
+    [
+     [
+      630,
+      1080
+     ]
+    ],
+    [
+     [
+      630,
+      1080
+     ]
+    ],
+    [
+     [
+      630,
+      1080
+     ]
+    ],
+    [
+     [
+      630,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2743957",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Jardines_de_Monforte_Valencia.JPG/960px-Jardines_de_Monforte_Valencia.JPG",
+    "w": 800,
+    "h": 531,
+    "by": "Onderwijsgek",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jardines_de_Monforte_Valencia.JPG"
+   }
+  },
+  {
+   "id": "w218841695",
+   "name": {
+    "de": "Bäder des Admirals",
+    "tr": "Banys de l'Almirall",
+    "en": "Banys de l'Almirall"
+   },
+   "lat": 39.47486,
+   "lon": -0.3734,
+   "cats": [
+    "history"
+   ],
+   "pop": 24,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.banysdelalmirall.org/",
+   "wikidata": "Q511925",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Banys_arabs3.jpg/960px-Banys_arabs3.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Felivet",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Banys_arabs3.jpg"
+   }
+  },
+  {
+   "id": "n1108388256",
+   "name": {
+    "de": "Ciutat Fallera",
+    "tr": "Ciutat Fallera",
+    "en": "Ciutat Fallera"
+   },
+   "lat": 39.49933,
+   "lon": -0.393,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 21,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q8346553",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Alqueria_de_la_torre_de_benicalap.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Alqueria_de_la_torre_de_benicalap.jpg"
+   }
+  },
+  {
+   "id": "n1780618704",
+   "name": {
+    "de": "Arrancapins",
+    "tr": "Arrancapins",
+    "en": "Arrancapins"
+   },
+   "lat": 39.46422,
+   "lon": -0.38426,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 21,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q8204897",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Finca_Roja_fa%C3%A7ana.JPG/960px-Finca_Roja_fa%C3%A7ana.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Joanbanjo",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Finca_Roja_fa%C3%A7ana.JPG"
+   }
+  },
+  {
+   "id": "n1780618709",
+   "name": {
+    "de": "Ciutat de les Art i les Ciències (Stadtviertel)",
+    "tr": "Ciutat de les Arts i de les Ciències",
+    "en": "Ciudad de las Artes y las Ciencias"
+   },
+   "lat": 39.45343,
+   "lon": -0.35904,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 21,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6411880",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Ciudad_de_las_Artes_y_las_Ciencias1-edit.jpg/960px-Ciudad_de_las_Artes_y_las_Ciencias1-edit.jpg",
+    "w": 800,
+    "h": 468,
+    "by": "Elemaki, modifications by Alvaro qc",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ciudad_de_las_Artes_y_las_Ciencias1-edit.jpg"
+   }
+  },
+  {
+   "id": "n1780618710",
+   "name": {
+    "de": "el Botànic",
+    "tr": "el Botànic",
+    "en": "El Botánico"
+   },
+   "lat": 39.47409,
+   "lon": -0.38581,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 21,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11004084",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Jardin_botanico_de_Valencia2.JPG/960px-Jardin_botanico_de_Valencia2.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jardin_botanico_de_Valencia2.JPG"
+   }
+  },
+  {
+   "id": "n1780618711",
+   "name": {
+    "de": "el Calvari",
+    "tr": "el Calvari",
+    "en": "El Calvari"
+   },
+   "lat": 39.48725,
+   "lon": -0.39035,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 21,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q8772877",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Doc_nicasio.jpg/960px-Doc_nicasio.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "B25es",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Doc_nicasio.jpg"
+   }
+  },
+  {
+   "id": "n1780618713",
+   "name": {
+    "de": "el Mercat",
+    "tr": "el Mercat",
+    "en": "El Mercat"
+   },
+   "lat": 39.47382,
+   "lon": -0.37785,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 21,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q8773164",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Valencia.Mercado_Central.jpg",
+    "w": 800,
+    "h": 612,
+    "by": "Consellería de Cultura",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Valencia.Mercado_Central.jpg"
+   }
+  },
+  {
+   "id": "n1780618714",
+   "name": {
+    "de": "el Pilar",
+    "tr": "el Pilar",
+    "en": "el Pilar"
+   },
+   "lat": 39.47397,
+   "lon": -0.38234,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 21,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q8773296",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Escola_pia.jpg/960px-Escola_pia.jpg",
+    "w": 800,
+    "h": 804,
+    "by": "Felivet",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Escola_pia.jpg"
+   }
+  },
+  {
+   "id": "n1780618716",
+   "name": {
+    "de": "En Corts",
+    "tr": "En Corts",
+    "en": "En Corts"
+   },
+   "lat": 39.45596,
+   "lon": -0.37114,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 21,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11681468",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Casas_de_la_calle_Tucuman.jpg/960px-Casas_de_la_calle_Tucuman.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "19Tarrestnom65",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Casas_de_la_calle_Tucuman.jpg"
+   }
+  },
+  {
+   "id": "n1780618720",
+   "name": {
+    "de": "La Punta",
+    "tr": "la Punta",
+    "en": "La Punta"
+   },
+   "lat": 39.44445,
+   "lon": -0.34384,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 21,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q585354",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Asentamiento_rural_de_La_Punta_03.jpg/960px-Asentamiento_rural_de_La_Punta_03.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "19Tarrestnom65",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Asentamiento_rural_de_La_Punta_03.jpg"
+   }
+  },
+  {
+   "id": "n3540456749",
+   "name": {
+    "de": "La Dama Ibèrica",
+    "tr": "La Dama Ibèrica",
+    "en": "La Dama Ibérica"
+   },
+   "lat": 39.49027,
+   "lon": -0.39932,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 21,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16745578",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Dama_de_Elche_Avenida_Cortes_Valencianas_Valencia.jpg/960px-Dama_de_Elche_Avenida_Cortes_Valencianas_Valencia.jpg",
+    "w": 800,
+    "h": 535,
+    "by": "Emilio García",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dama_de_Elche_Avenida_Cortes_Valencianas_Valencia.jpg"
+   }
+  },
+  {
+   "id": "w9289283",
+   "name": {
+    "de": "Jardins del Real",
+    "tr": "Jardins del Real",
+    "en": "Jardins del Real de València"
+   },
+   "lat": 39.4805,
+   "lon": -0.36765,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 21,
+   "visit": 60,
+   "hours": "Nov-Mar: Mo-Su,PH 07:30-20:30; Apr-Oct: Mo-Su,PH 07:30-21:30",
+   "week": [
+    [
+     [
+      450,
+      1230
+     ]
+    ],
+    [
+     [
+      450,
+      1230
+     ]
+    ],
+    [
+     [
+      450,
+      1230
+     ]
+    ],
+    [
+     [
+      450,
+      1230
+     ]
+    ],
+    [
+     [
+      450,
+      1230
+     ]
+    ],
+    [
+     [
+      450,
+      1230
+     ]
+    ],
+    [
+     [
+      450,
+      1230
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5926337",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Arbres_als_jardins_de_Vivers_de_Val%C3%A8ncia.JPG/960px-Arbres_als_jardins_de_Vivers_de_Val%C3%A8ncia.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arbres_als_jardins_de_Vivers_de_Val%C3%A8ncia.JPG"
+   }
+  },
+  {
+   "id": "w11823737",
+   "name": {
+    "de": "Parc de Benicalap",
+    "tr": "Parc de Benicalap",
+    "en": "Parc de Benicalap"
+   },
+   "lat": 39.49738,
+   "lon": -0.39641,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 21,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11940158",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Vista_del_parc_de_Benicalap.JPG/960px-Vista_del_parc_de_Benicalap.JPG",
+    "w": 800,
+    "h": 519,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vista_del_parc_de_Benicalap.JPG"
+   }
+  },
+  {
+   "id": "w15218699",
+   "name": {
+    "de": "Església del Pilar",
+    "tr": "Església del Pilar",
+    "en": "Església del Pilar de València"
+   },
+   "lat": 39.47147,
+   "lon": -0.38339,
+   "cats": [
+    "religion"
+   ],
+   "pop": 21,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9006935",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Esgl%C3%A9sia_del_Pilar_de_Val%C3%A8ncia%2C_vista_general.JPG/960px-Esgl%C3%A9sia_del_Pilar_de_Val%C3%A8ncia%2C_vista_general.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Joanbanjo",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_del_Pilar_de_Val%C3%A8ncia,_vista_general.JPG"
+   }
+  },
+  {
+   "id": "w23309513",
+   "name": {
+    "de": "Plaza de la Puerta del Mar",
+    "tr": "Porta de la Mar",
+    "en": "Porta de la Mar"
+   },
+   "lat": 39.47208,
+   "lon": -0.36845,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 21,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18005693",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Puerta_del_Mar_de_Javier_Goerlich_Lle%C3%B3_%281944-1946%29_en_Valencia.jpg/960px-Puerta_del_Mar_de_Javier_Goerlich_Lle%C3%B3_%281944-1946%29_en_Valencia.jpg",
+    "w": 800,
+    "h": 452,
+    "by": "Juan Mayordomo",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Puerta_del_Mar_de_Javier_Goerlich_Lle%C3%B3_(1944-1946)_en_Valencia.jpg"
+   }
+  },
+  {
+   "id": "w23413021",
+   "name": {
+    "de": "Palauet d'Aiora",
+    "tr": "Palauet d'Aiora",
+    "en": "Palauet d'Aiora"
+   },
+   "lat": 39.46837,
+   "lon": -0.34401,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 21,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9054302",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/04/Palauet_d%27Aiora.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Espencat",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Palauet_d%27Aiora.jpg"
+   }
+  },
+  {
+   "id": "w23455760",
+   "name": {
+    "de": "Mercat Municipal del Cabanyal",
+    "tr": "Mercat Municipal del Cabanyal",
+    "en": "Market Hall of El Cabanyal"
+   },
+   "lat": 39.46784,
+   "lon": -0.33324,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 21,
+   "visit": 45,
+   "hours": "Mo-Th, Sa 07:00-22:30; Fr 07:00-20:30",
+   "week": [
+    [
+     [
+      420,
+      1350
+     ]
+    ],
+    [
+     [
+      420,
+      1350
+     ]
+    ],
+    [
+     [
+      420,
+      1350
+     ]
+    ],
+    [
+     [
+      420,
+      1350
+     ]
+    ],
+    [
+     [
+      420,
+      1230
+     ]
+    ],
+    [
+     [
+      420,
+      1350
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.mercadocabanyal.com/",
+   "wikidata": "Q18004765",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Mercat_del_Cabanyal.JPG/960px-Mercat_del_Cabanyal.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mercat_del_Cabanyal.JPG"
+   }
+  },
+  {
+   "id": "w23793811",
+   "name": {
+    "de": "Parc d'Orriols",
+    "tr": "Parc d'Orriols",
+    "en": "Parc d'Orriols"
+   },
+   "lat": 39.49318,
+   "lon": -0.36533,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 21,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11940154",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Estany_del_jard%C3%AD_d%27Orriols%2C_Val%C3%A8ncia.JPG/960px-Estany_del_jard%C3%AD_d%27Orriols%2C_Val%C3%A8ncia.JPG",
+    "w": 800,
+    "h": 537,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Estany_del_jard%C3%AD_d%27Orriols,_Val%C3%A8ncia.JPG"
+   }
+  },
+  {
+   "id": "w23807910",
+   "name": {
+    "de": "Parc Central",
+    "tr": "Parc Central",
+    "en": "Parc Central"
+   },
+   "lat": 39.45761,
+   "lon": -0.37851,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 21,
+   "visit": 60,
+   "hours": "Mar-Oct: 08:00-21:00; Nov-Feb: 08:00-19:00",
+   "week": [
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11940150",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Parc_Central_de_Val%C3%A8ncia_%281%29.jpg/960px-Parc_Central_de_Val%C3%A8ncia_%281%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Francesc Fort",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parc_Central_de_Val%C3%A8ncia_(1).jpg"
+   }
+  },
+  {
+   "id": "w150277194",
+   "name": {
+    "de": "Palau de l'Exposició",
+    "tr": "Palau de l'Exposició",
+    "en": "Palau de l'Exposició"
+   },
+   "lat": 39.47347,
+   "lon": -0.36237,
+   "cats": [
+    "monument"
+   ],
+   "pop": 21,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q48975834",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Biblioteca_Municipal_Palau_de_l%27Exposicio_-_panoramio.jpg/960px-Biblioteca_Municipal_Palau_de_l%27Exposicio_-_panoramio.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Mister No",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Biblioteca_Municipal_Palau_de_l%27Exposicio_-_panoramio.jpg"
+   }
+  },
+  {
+   "id": "w239784943",
+   "name": {
+    "de": "Església de Sant Agustí i Santa Caterina",
+    "tr": "Església de Sant Agustí i Santa Caterina",
+    "en": "Church of Sant Agustí, Valencia"
+   },
+   "lat": 39.46875,
+   "lon": -0.38009,
+   "cats": [
+    "religion"
+   ],
+   "pop": 21,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.parroquiasanagustin.es/",
+   "wikidata": "Q9007399",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Esgl%C3%A9sia_de_Sant_Agust%C3%ADde_Val%C3%A8ncia.JPG/960px-Esgl%C3%A9sia_de_Sant_Agust%C3%ADde_Val%C3%A8ncia.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Joanbanjo",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_de_Sant_Agust%C3%ADde_Val%C3%A8ncia.JPG"
+   }
+  },
+  {
+   "id": "w290065016",
+   "name": {
+    "de": "Convent de Santa Clara",
+    "tr": "Convent de Santa Clara",
+    "en": "Convento de Santa Clara (Valencia)"
+   },
+   "lat": 39.47248,
+   "lon": -0.39448,
+   "cats": [
+    "religion"
+   ],
+   "pop": 21,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q42884383",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Convent_de_santa_Clara%2C_Val%C3%A8ncia.jpg/960px-Convent_de_santa_Clara%2C_Val%C3%A8ncia.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Convent_de_santa_Clara,_Val%C3%A8ncia.jpg"
+   }
+  },
+  {
+   "id": "w372352252",
+   "name": {
+    "de": "Mercat de Rojas Clemente",
+    "tr": "Mercat de Rojas Clemente",
+    "en": "Mercado de Rojas Clemente"
+   },
+   "lat": 39.47299,
+   "lon": -0.38551,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 21,
+   "visit": 45,
+   "hours": "Mo-Sa 07:30-14:30",
+   "week": [
+    [
+     [
+      450,
+      870
+     ]
+    ],
+    [
+     [
+      450,
+      870
+     ]
+    ],
+    [
+     [
+      450,
+      870
+     ]
+    ],
+    [
+     [
+      450,
+      870
+     ]
+    ],
+    [
+     [
+      450,
+      870
+     ]
+    ],
+    [
+     [
+      450,
+      870
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "http://rojasclemente.com",
+   "wikidata": "Q51879157",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Exterior_del_mercat_de_Rojas_Clemente_de_Val%C3%A8ncia.JPG/960px-Exterior_del_mercat_de_Rojas_Clemente_de_Val%C3%A8ncia.JPG",
+    "w": 800,
+    "h": 509,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Exterior_del_mercat_de_Rojas_Clemente_de_Val%C3%A8ncia.JPG"
+   }
+  },
+  {
+   "id": "w495038787",
+   "name": {
+    "de": "Església de Sant Tomàs i San Felip Neri",
+    "tr": "Església de Sant Tomàs i San Felip Neri",
+    "en": "Church of Saint Thomas and Saint Philip Neri"
+   },
+   "lat": 39.47417,
+   "lon": -0.37238,
+   "cats": [
+    "religion"
+   ],
+   "pop": 21,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q598219",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Esgl%C3%A9sia_de_Sant_Tom%C3%A0s_Ap%C3%B2stol_i_Sant_Felip_Neri_P1400059.JPG/960px-Esgl%C3%A9sia_de_Sant_Tom%C3%A0s_Ap%C3%B2stol_i_Sant_Felip_Neri_P1400059.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Pere López",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_de_Sant_Tom%C3%A0s_Ap%C3%B2stol_i_Sant_Felip_Neri_P1400059.JPG"
+   }
+  },
+  {
+   "id": "w512378878",
+   "name": {
+    "de": "les Drassanes del Grau",
+    "tr": "les Drassanes del Grau",
+    "en": "les Drassanes del Grau"
+   },
+   "lat": 39.46132,
+   "lon": -0.33356,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 21,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w623955259",
+   "name": {
+    "de": "Parc de Capçalera",
+    "tr": "Parc de Capçalera",
+    "en": "Parc de Capçalera"
+   },
+   "lat": 39.47727,
+   "lon": -0.4083,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 21,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11940173",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Parc_de_Cap%C3%A7alera_de_Val%C3%A8ncia_un_dia_de_pluja.JPG/960px-Parc_de_Cap%C3%A7alera_de_Val%C3%A8ncia_un_dia_de_pluja.JPG",
+    "w": 800,
+    "h": 529,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parc_de_Cap%C3%A7alera_de_Val%C3%A8ncia_un_dia_de_pluja.JPG"
+   }
+  },
+  {
+   "id": "w661320825",
+   "name": {
+    "de": "Església de Sant Martí",
+    "tr": "Església de Sant Martí",
+    "en": "Church of Sant Martí, València"
+   },
+   "lat": 39.47324,
+   "lon": -0.37568,
+   "cats": [
+    "religion"
+   ],
+   "pop": 21,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9007196",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Sant_Mart%C3%AD_Bisbe_DSCN2890.JPG/960px-Sant_Mart%C3%AD_Bisbe_DSCN2890.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Pere López",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sant_Mart%C3%AD_Bisbe_DSCN2890.JPG"
+   }
+  },
+  {
+   "id": "w807759872",
+   "name": {
+    "de": "Torre de Sant Bartomeu",
+    "tr": "Torre de Sant Bartomeu",
+    "en": "Torre de Sant Bartomeu"
+   },
+   "lat": 39.47721,
+   "lon": -0.37697,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 21,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6150461",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Torre_de_Sant_Bartomeu%2C_Val%C3%A8ncia.jpg/960px-Torre_de_Sant_Bartomeu%2C_Val%C3%A8ncia.jpg",
+    "w": 800,
+    "h": 1080,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Torre_de_Sant_Bartomeu,_Val%C3%A8ncia.jpg"
+   }
+  },
+  {
+   "id": "w1550827165",
+   "name": {
+    "de": "Bombas Gens Centre d'Art Digital",
+    "tr": "Bombas Gens Centre d'Art Digital",
+    "en": "Bombas Gens"
+   },
+   "lat": 39.48561,
+   "lon": -0.38501,
+   "cats": [
+    "art"
+   ],
+   "pop": 21,
+   "visit": 75,
+   "hours": "We 17:00-21:00; Th-Su 11:00-14:00,17:00-21:00; Mo,Tu off",
+   "week": [
+    [],
+    [],
+    [
+     [
+      1020,
+      1260
+     ]
+    ],
+    [
+     [
+      660,
+      840
+     ],
+     [
+      1020,
+      1260
+     ]
+    ],
+    [
+     [
+      660,
+      840
+     ],
+     [
+      1020,
+      1260
+     ]
+    ],
+    [
+     [
+      660,
+      840
+     ],
+     [
+      1020,
+      1260
+     ]
+    ],
+    [
+     [
+      660,
+      840
+     ],
+     [
+      1020,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.bombasgens.com/",
+   "wikidata": "Q16911704",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Bombas_Gens_16.JPG/960px-Bombas_Gens_16.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Dorieo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bombas_Gens_16.JPG"
+   }
+  },
+  {
+   "id": "r11289994",
+   "name": {
+    "de": "Reial Monestir de la Santíssima Trinitat",
+    "tr": "Reial Monestir de la Santíssima Trinitat",
+    "en": "Monestir de la Trinitat de València"
+   },
+   "lat": 39.48036,
+   "lon": -0.37208,
+   "cats": [
+    "religion"
+   ],
+   "pop": 21,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11702312",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Monestir_de_la_Trinitat_cap%C3%A7alera.JPG/960px-Monestir_de_la_Trinitat_cap%C3%A7alera.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Joanbanjo",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Monestir_de_la_Trinitat_cap%C3%A7alera.JPG"
+   }
+  },
+  {
+   "id": "w279478350",
+   "name": {
+    "de": "Església de Sant Esteve",
+    "tr": "Església de Sant Esteve",
+    "en": "Església de Sant Esteve"
+   },
+   "lat": 39.4761,
+   "lon": -0.37317,
+   "cats": [
+    "religion"
+   ],
+   "pop": 41,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9007046",
+   "img": null
+  },
+  {
+   "id": "n7600453744",
+   "name": {
+    "de": "Museu d'Informàtica",
+    "tr": "Museu d'Informàtica",
+    "en": "Museum of Informatics"
+   },
+   "lat": 39.48266,
+   "lon": -0.34842,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Fr 09:00-20:00; Sa 09:00-14:00",
+   "week": [
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://museo.inf.upv.es/",
+   "wikidata": "Q96657803",
+   "img": null
+  },
+  {
+   "id": "n9983879720",
+   "name": {
+    "de": "CaixaForum València",
+    "tr": "CaixaForum València",
+    "en": "CaixaForum València"
+   },
+   "lat": 39.454,
+   "lon": -0.34957,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://caixaforum.org/es/valencia",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n10559894250",
+   "name": {
+    "de": "Museu de l'Artista Faller",
+    "tr": "Museu de l'Artista Faller",
+    "en": "Museu de l'Artista Faller"
+   },
+   "lat": 39.4999,
+   "lon": -0.39243,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n11766650800",
+   "name": {
+    "de": "Ilusiones Entre Arte Y Ciencia",
+    "tr": "Ilusiones Entre Arte Y Ciencia",
+    "en": "Ilusiones Entre Arte Y Ciencia"
+   },
+   "lat": 39.47131,
+   "lon": -0.37847,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo off; Tu-Th 10:30-20:00; Fr-Su,PH 10:30-21:00",
+   "week": [
+    [],
+    [
+     [
+      630,
+      1200
+     ]
+    ],
+    [
+     [
+      630,
+      1200
+     ]
+    ],
+    [
+     [
+      630,
+      1200
+     ]
+    ],
+    [
+     [
+      630,
+      1260
+     ]
+    ],
+    [
+     [
+      630,
+      1260
+     ]
+    ],
+    [
+     [
+      630,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museomundodeilusionesvalencia.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12248484372",
+   "name": {
+    "de": "Centro de Arte Hortensia Herrero",
+    "tr": "Centro de Arte Hortensia Herrero",
+    "en": "Centro de Arte Hortensia Herrero"
+   },
+   "lat": 39.47397,
+   "lon": -0.37328,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo off; Tu-Sa 10:00-20:00; Su 10:00-14:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.cahh.es/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13179004052",
+   "name": {
+    "de": "Iluziona",
+    "tr": "Iluziona",
+    "en": "Iluziona"
+   },
+   "lat": 39.46476,
+   "lon": -0.37586,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://iluziona.com",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13993715351",
+   "name": {
+    "de": "Fundació Chirivella Soriano - Centre d'Art Contemporani",
+    "tr": "Fundació Chirivella Soriano - Centre d'Art Contemporani",
+    "en": "Fundació Chirivella Soriano - Centre d'Art Contemporani"
+   },
+   "lat": 39.4747,
+   "lon": -0.3804,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.chirivellasoriano.org/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w15218691",
+   "name": {
+    "de": "Ermita de Santa Llúcia",
+    "tr": "Ermita de Santa Llúcia",
+    "en": "Hermitage of Santa Llúcia, Valencia"
+   },
+   "lat": 39.47055,
+   "lon": -0.38306,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://santallucia.org/",
+   "wikidata": "Q5836321",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Ermita_de_santa_Ll%C3%BAcia_-_Val%C3%A8ncia.jpg/960px-Ermita_de_santa_Ll%C3%BAcia_-_Val%C3%A8ncia.jpg",
+    "w": 800,
+    "h": 1095,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ermita_de_santa_Ll%C3%BAcia_-_Val%C3%A8ncia.jpg"
+   }
+  },
+  {
+   "id": "w15881110",
+   "name": {
+    "de": "Jardí d'Albalat dels Tarongers",
+    "tr": "Jardí d'Albalat dels Tarongers",
+    "en": "Jardí d'Albalat dels Tarongers"
+   },
+   "lat": 39.47889,
+   "lon": -0.34972,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q17606973",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Jard%C3%AD_d%27Albalat_dels_Tarongers_de_Val%C3%A8ncia%2C_bardisses_i_arbre.JPG/960px-Jard%C3%AD_d%27Albalat_dels_Tarongers_de_Val%C3%A8ncia%2C_bardisses_i_arbre.JPG",
+    "w": 800,
+    "h": 537,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jard%C3%AD_d%27Albalat_dels_Tarongers_de_Val%C3%A8ncia,_bardisses_i_arbre.JPG"
+   }
+  },
+  {
+   "id": "w23548211",
+   "name": {
+    "de": "Parc de l'Oest",
+    "tr": "Parc de l'Oest",
+    "en": "Parc de l'Oest"
+   },
+   "lat": 39.46667,
+   "lon": -0.39613,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18005413",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/El_parc_de_l%27Oest_de_Val%C3%A8ncia.JPG/960px-El_parc_de_l%27Oest_de_Val%C3%A8ncia.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:El_parc_de_l%27Oest_de_Val%C3%A8ncia.JPG"
+   }
+  },
+  {
+   "id": "w23576268",
+   "name": {
+    "de": "Parc de la Rambleta",
+    "tr": "Parc de la Rambleta",
+    "en": "Parc de la Rambleta"
+   },
+   "lat": 39.44587,
+   "lon": -0.39449,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": "Mar-Oct: Mo-Su,PH 07:30-20:30; Nov-Feb: Mo-Su,PH 07:30-21:30",
+   "week": [
+    [
+     [
+      450,
+      1290
+     ]
+    ],
+    [
+     [
+      450,
+      1290
+     ]
+    ],
+    [
+     [
+      450,
+      1290
+     ]
+    ],
+    [
+     [
+      450,
+      1290
+     ]
+    ],
+    [
+     [
+      450,
+      1290
+     ]
+    ],
+    [
+     [
+      450,
+      1290
+     ]
+    ],
+    [
+     [
+      450,
+      1290
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11940177",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Parc_de_la_Rambleta_de_Val%C3%A8ncia%2C_llacuna_i_banc.JPG/960px-Parc_de_la_Rambleta_de_Val%C3%A8ncia%2C_llacuna_i_banc.JPG",
+    "w": 800,
+    "h": 530,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parc_de_la_Rambleta_de_Val%C3%A8ncia,_llacuna_i_banc.JPG"
+   }
+  },
+  {
+   "id": "w256966146",
+   "name": {
+    "de": "Mercat de Torrefiel",
+    "tr": "Mercat de Torrefiel",
+    "en": "Mercat de Torrefiel"
+   },
+   "lat": 39.49769,
+   "lon": -0.37554,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 17,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q21815350",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Mercat_de_Torrefiel_%28Val%C3%A8ncia%29.JPG/960px-Mercat_de_Torrefiel_%28Val%C3%A8ncia%29.JPG",
+    "w": 800,
+    "h": 599,
+    "by": "Desesser",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mercat_de_Torrefiel_(Val%C3%A8ncia).JPG"
+   }
+  },
+  {
+   "id": "w264453281",
+   "name": {
+    "de": "Església de la Santíssima Creu",
+    "tr": "Església de la Santíssima Creu",
+    "en": "Església del Convent del Carme"
+   },
+   "lat": 39.47946,
+   "lon": -0.37854,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q126111434",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Fa%C3%A7ana_del_Carme_abans_de_la_seua_restauraci%C3%B3.jpg/960px-Fa%C3%A7ana_del_Carme_abans_de_la_seua_restauraci%C3%B3.jpg",
+    "w": 800,
+    "h": 594,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ana_del_Carme_abans_de_la_seua_restauraci%C3%B3.jpg"
+   }
+  },
+  {
+   "id": "w514287755",
+   "name": {
+    "de": "Església parroquial de Nostra Senyora del Rosari",
+    "tr": "Església parroquial de Nostra Senyora del Rosari",
+    "en": "Church of Our Lady of the Rosary"
+   },
+   "lat": 39.46494,
+   "lon": -0.33214,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q42884486",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Esgl%C3%A9sia_del_Rosari%2C_Cabanyal-Canyamelar.JPG/960px-Esgl%C3%A9sia_del_Rosari%2C_Cabanyal-Canyamelar.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_del_Rosari,_Cabanyal-Canyamelar.JPG"
+   }
+  },
+  {
+   "id": "w514893106",
+   "name": {
+    "de": "Museo Concha Piquer",
+    "tr": "Museo Concha Piquer",
+    "en": "Museo Concha Piquer"
+   },
+   "lat": 39.48521,
+   "lon": -0.37645,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w566815489",
+   "name": {
+    "de": "Iglesia Parroquial de Nuestra Señora de los Ángeles",
+    "tr": "Iglesia Parroquial de Nuestra Señora de los Ángeles",
+    "en": "Church of Our Lady of Angels, Mislata"
+   },
+   "lat": 39.47566,
+   "lon": -0.41677,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q28088078",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Esgl%C3%A9sia_de_la_Mare_de_D%C3%A9u_dels_%C3%80ngels_de_Mislata.jpg/960px-Esgl%C3%A9sia_de_la_Mare_de_D%C3%A9u_dels_%C3%80ngels_de_Mislata.jpg",
+    "w": 800,
+    "h": 629,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_de_la_Mare_de_D%C3%A9u_dels_%C3%80ngels_de_Mislata.jpg"
+   }
+  },
+  {
+   "id": "w1550119971",
+   "name": {
+    "de": "Museu Casa Taller de Miquel Navarro",
+    "tr": "Museu Casa Taller de Miquel Navarro",
+    "en": "Museu Casa Taller de Miquel Navarro"
+   },
+   "lat": 39.47439,
+   "lon": -0.41432,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://fundaciomiquelnavarro.es",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "r17051090",
+   "name": {
+    "de": "Museo Histórico Militar de Valencia",
+    "tr": "Museo Histórico Militar de Valencia",
+    "en": "Museo Histórico Militar de Valencia"
+   },
+   "lat": 39.47196,
+   "lon": -0.36187,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu-Sa 10:00-14:00, 16:00-20:00; Su 10:00-14:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://ejercito.defensa.gob.es/unidades/Madrid/ihycm/Museos/valencia.html",
+   "wikidata": "Q61608450",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Museo_hist%C3%B3rico_militar%2C_Valencia%2C_Espa%C3%B1a%2C_2014-06-30%2C_DD_168.JPG/960px-Museo_hist%C3%B3rico_militar%2C_Valencia%2C_Espa%C3%B1a%2C_2014-06-30%2C_DD_168.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_hist%C3%B3rico_militar,_Valencia,_Espa%C3%B1a,_2014-06-30,_DD_168.JPG"
+   }
+  },
+  {
+   "id": "w686349139",
+   "name": {
+    "de": "Iglesia Parroquial de Cristo Rey",
+    "tr": "Iglesia Parroquial de Cristo Rey",
+    "en": "Iglesia Parroquial de Cristo Rey"
+   },
+   "lat": 39.46433,
+   "lon": -0.38215,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 14,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5560429",
+   "img": null
+  },
+  {
+   "id": "r7356910",
+   "name": {
+    "de": "Parroquia De Nuestra Señora De La Misericordia",
+    "tr": "Parroquia De Nuestra Señora De La Misericordia",
+    "en": "Parroquia De Nuestra Señora De La Misericordia"
+   },
+   "lat": 39.48204,
+   "lon": -0.39742,
+   "cats": [
+    "religion"
+   ],
+   "pop": 14,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.parroquiadecampanar.es/",
+   "wikidata": "Q5661486",
+   "img": null
+  },
+  {
+   "id": "w566781393",
+   "name": {
+    "de": "Mercat de Castella",
+    "tr": "Mercat de Castella",
+    "en": "Mercat de Castella"
+   },
+   "lat": 39.46549,
+   "lon": -0.40321,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 12,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q105725013",
+   "img": null
+  },
+  {
+   "id": "w23738747",
+   "name": {
+    "de": "Parc de la Canaleta",
+    "tr": "Parc de la Canaleta",
+    "en": "Parque de la Canaleta"
+   },
+   "lat": 39.48104,
+   "lon": -0.41476,
+   "cats": [
+    "monument",
+    "park",
+    "nature"
+   ],
+   "pop": 10,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q24024440",
+   "img": null
+  },
+  {
+   "id": "w414889062",
+   "name": {
+    "de": "Basílica San Vicente Ferrer",
+    "tr": "Basílica San Vicente Ferrer",
+    "en": "Basilica of Sant Vicent Ferrer"
+   },
+   "lat": 39.46783,
+   "lon": -0.36908,
+   "cats": [
+    "religion"
+   ],
+   "pop": 10,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q42884348",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Valencia%2C_chiesa_domenicana_di_san_vincenzo_ferrer%2C_01.jpg/960px-Valencia%2C_chiesa_domenicana_di_san_vincenzo_ferrer%2C_01.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Francesco Bini",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Valencia,_chiesa_domenicana_di_san_vincenzo_ferrer,_01.jpg"
+   }
+  },
+  {
+   "id": "w687557652",
+   "name": {
+    "de": "Església de Sant Roc",
+    "tr": "Església de Sant Roc",
+    "en": "Església de Sant Roc de Benicalap"
+   },
+   "lat": 39.4924,
+   "lon": -0.39121,
+   "cats": [
+    "religion"
+   ],
+   "pop": 10,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q42884511",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Parroquia_de_San_Roque_01.jpg/960px-Parroquia_de_San_Roque_01.jpg",
+    "w": 800,
+    "h": 1000,
+    "by": "Rafa Esteve",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parroquia_de_San_Roque_01.jpg"
+   }
+  },
+  {
+   "id": "r7365573",
+   "name": {
+    "de": "Parc Municipal La Granja",
+    "tr": "Parc Municipal La Granja",
+    "en": "Municipal La Granja Park"
+   },
+   "lat": 39.50584,
+   "lon": -0.41255,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 10,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q24024611",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Granja.jpg/960px-Granja.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Miquel del Caño i Ferrer",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Granja.jpg"
+   }
+  },
+  {
+   "id": "w514307766",
+   "name": {
+    "de": "Iglesia de Nuestra Señora de los Desamparados y San Isidro",
+    "tr": "Iglesia de Nuestra Señora de los Desamparados y San Isidro",
+    "en": "Iglesia de Nuestra Señora de los Desamparados y San Isidro"
+   },
+   "lat": 39.45335,
+   "lon": -0.4074,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q42884548",
+   "img": null
+  },
+  {
+   "id": "n6010229786",
+   "name": {
+    "de": "Alqueria De La Font D'En Corts",
+    "tr": "Alqueria De La Font D'En Corts",
+    "en": "Alqueria de la Font d'En Corts"
+   },
+   "lat": 39.44787,
+   "lon": -0.36014,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Tu-Su 09:00-19:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://alqueriadencorts.com",
+   "wikidata": "Q114095872",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Alqueria_de_la_Font_d%27En_Corts.jpg/960px-Alqueria_de_la_Font_d%27En_Corts.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "B25es",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alqueria_de_la_Font_d%27En_Corts.jpg"
+   }
+  },
+  {
+   "id": "n6660593039",
+   "name": {
+    "de": "Refugi Antiaeri de l'Ajuntament",
+    "tr": "Refugi Antiaeri de l'Ajuntament",
+    "en": "Refugi Antiaeri de l'Ajuntament"
+   },
+   "lat": 39.47014,
+   "lon": -0.37765,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://refugivalencia.webs.upv.es",
+   "wikidata": "Q68284046",
+   "img": null
+  },
+  {
+   "id": "n6822224308",
+   "name": {
+    "de": "Taj Mahal",
+    "tr": "Taj Mahal",
+    "en": "Taj Mahal"
+   },
+   "lat": 39.4671,
+   "lon": -0.3504,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q110820773",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Taj_Mahal_-_Pakora.jpg/960px-Taj_Mahal_-_Pakora.jpg",
+    "w": 800,
+    "h": 601,
+    "by": "Francesc Fort",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_-_Pakora.jpg"
+   }
+  },
+  {
+   "id": "w159176841",
+   "name": {
+    "de": "Valencia Center",
+    "tr": "Valencia Center",
+    "en": "Hotel Valencia Center"
+   },
+   "lat": 39.4602,
+   "lon": -0.34948,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.hotelescenter.es/hotel-valencia-center/",
+   "wikidata": "Q111388823",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Hotel_Valencia_Center%2C_Avenida_de_Francia%2C_Valencia_02.jpg/960px-Hotel_Valencia_Center%2C_Avenida_de_Francia%2C_Valencia_02.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "19Tarrestnom65",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hotel_Valencia_Center,_Avenida_de_Francia,_Valencia_02.jpg"
+   }
+  },
+  {
+   "id": "w217845184",
+   "name": {
+    "de": "Ermita de la Vera",
+    "tr": "Ermita de la Vera",
+    "en": "Ermita de Vera"
+   },
+   "lat": 39.48549,
+   "lon": -0.33784,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q91237552",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Camp_de_xufa_i_l%27ermita_de_Vera%2C_Val%C3%A8ncia.JPG/960px-Camp_de_xufa_i_l%27ermita_de_Vera%2C_Val%C3%A8ncia.JPG",
+    "w": 800,
+    "h": 557,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Camp_de_xufa_i_l%27ermita_de_Vera,_Val%C3%A8ncia.JPG"
+   }
+  },
+  {
+   "id": "w355115490",
+   "name": {
+    "de": "Mercardo de Burjassot",
+    "tr": "Mercardo de Burjassot",
+    "en": "Biblioteca Pública Municipal de Burjassot"
+   },
+   "lat": 39.50379,
+   "lon": -0.41132,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 45,
+   "hours": "Mo-Sa 07:00-14:00",
+   "week": [
+    [
+     [
+      420,
+      840
+     ]
+    ],
+    [
+     [
+      420,
+      840
+     ]
+    ],
+    [
+     [
+      420,
+      840
+     ]
+    ],
+    [
+     [
+      420,
+      840
+     ]
+    ],
+    [
+     [
+      420,
+      840
+     ]
+    ],
+    [
+     [
+      420,
+      840
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q85810941",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Casa_de_la_Cultura_i_Biblioteca_P%C3%BAblica_Municipal_de_Burjassot_08.jpg/960px-Casa_de_la_Cultura_i_Biblioteca_P%C3%BAblica_Municipal_de_Burjassot_08.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "19Tarrestnom65",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Casa_de_la_Cultura_i_Biblioteca_P%C3%BAblica_Municipal_de_Burjassot_08.jpg"
+   }
+  },
+  {
+   "id": "w413146304",
+   "name": {
+    "de": "Església de Sant Llorenç",
+    "tr": "Església de Sant Llorenç",
+    "en": "Església de Sant Llorenç"
+   },
+   "lat": 39.47784,
+   "lon": -0.37501,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q42884282",
+   "img": null
+  },
+  {
+   "id": "w419515257",
+   "name": {
+    "de": "Mercat municipal Algirós",
+    "tr": "Mercat municipal Algirós",
+    "en": "Algirós Market Hall"
+   },
+   "lat": 39.46979,
+   "lon": -0.35336,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 45,
+   "hours": "Mo-Sa 07:30-15:00; Fr 07:30-20:30",
+   "week": [
+    [
+     [
+      450,
+      900
+     ]
+    ],
+    [
+     [
+      450,
+      900
+     ]
+    ],
+    [
+     [
+      450,
+      900
+     ]
+    ],
+    [
+     [
+      450,
+      900
+     ]
+    ],
+    [
+     [
+      450,
+      1230
+     ]
+    ],
+    [
+     [
+      450,
+      900
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://mercadodealgiros.es/",
+   "wikidata": "Q111820078",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Mercat_d%27Algir%C3%B3s.JPG/960px-Mercat_d%27Algir%C3%B3s.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Desesser",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mercat_d%27Algir%C3%B3s.JPG"
+   }
+  },
+  {
+   "id": "w493034848",
+   "name": {
+    "de": "Església de Nostra Senyora del Puig",
+    "tr": "Església de Nostra Senyora del Puig",
+    "en": "Church of Our Lady of El Puig"
+   },
+   "lat": 39.47705,
+   "lon": -0.38111,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q42884521",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Esgl%C3%A9sia_Ntra_Sra_Puig_b.jpg/960px-Esgl%C3%A9sia_Ntra_Sra_Puig_b.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "B25es",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_Ntra_Sra_Puig_b.jpg"
+   }
+  },
+  {
+   "id": "w513975081",
+   "name": {
+    "de": "Parròquia de la Mare de Déu del Carme",
+    "tr": "Parròquia de la Mare de Déu del Carme",
+    "en": "Església de la Mare de Déu del Carme"
+   },
+   "lat": 39.48361,
+   "lon": -0.37055,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q42884295",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Esgl%C3%A9sia_parroquial_de_la_Mare_de_D%C3%A9u_del_Carme%2C_Val%C3%A8ncia.jpg/960px-Esgl%C3%A9sia_parroquial_de_la_Mare_de_D%C3%A9u_del_Carme%2C_Val%C3%A8ncia.jpg",
+    "w": 800,
+    "h": 626,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_parroquial_de_la_Mare_de_D%C3%A9u_del_Carme,_Val%C3%A8ncia.jpg"
+   }
+  },
+  {
+   "id": "w574199026",
+   "name": {
+    "de": "Mercat de Sant Pere Nolasc",
+    "tr": "Mercat de Sant Pere Nolasc",
+    "en": "Market Hall of Sant Pere Nolasc"
+   },
+   "lat": 39.48362,
+   "lon": -0.37427,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q108288039",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Mercat_de_sant_Pere_Nolasc%2C_Val%C3%A8ncia.JPG/960px-Mercat_de_sant_Pere_Nolasc%2C_Val%C3%A8ncia.JPG",
+    "w": 800,
+    "h": 559,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mercat_de_sant_Pere_Nolasc,_Val%C3%A8ncia.JPG"
+   }
+  },
+  {
+   "id": "w686866322",
+   "name": {
+    "de": "Iglesia Parroquial de Nuestra Señora del Socorro",
+    "tr": "Iglesia Parroquial de Nuestra Señora del Socorro",
+    "en": "Iglesia Parroquial de Nuestra Señora del Socorro"
+   },
+   "lat": 39.46539,
+   "lon": -0.38598,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q110288387",
+   "img": null
+  },
+  {
+   "id": "w688589848",
+   "name": {
+    "de": "Ermita del Fiscal",
+    "tr": "Ermita del Fiscal",
+    "en": "Ermita del Fiscal"
+   },
+   "lat": 39.44699,
+   "lon": -0.35118,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q94574284",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Ermita_del_Fiscal_de_La_Punta.jpg/960px-Ermita_del_Fiscal_de_La_Punta.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Linea14",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ermita_del_Fiscal_de_La_Punta.jpg"
+   }
+  },
+  {
+   "id": "r10846413",
+   "name": {
+    "de": "Mercat del Grau",
+    "tr": "Mercat del Grau",
+    "en": "El Grau Market Hall"
+   },
+   "lat": 39.46153,
+   "lon": -0.33477,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.valencia.es/ayuntamiento/infociudad_accesible.nsf/vDocumentosWebListado/EDCC0F4BB5C6F806C12572C20023FFD6?OpenDocument&bdOrigen=&idapoyo=&nivel=2&lang=1",
+   "wikidata": "Q108292907",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Exterior_del_mercat_del_Grau.JPG/960px-Exterior_del_mercat_del_Grau.JPG",
+    "w": 800,
+    "h": 500,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Exterior_del_mercat_del_Grau.JPG"
+   }
+  }
+ ],
+ "fingerprint": "e3f8ed404079",
+ "updated": "2026-11-28"
+}

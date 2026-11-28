@@ -1,0 +1,4523 @@
+{
+ "slug": "koeln",
+ "country": "DE",
+ "tz": "Europe/Berlin",
+ "demo": false,
+ "name": {
+  "de": "Köln",
+  "tr": "Köln",
+  "en": "Cologne"
+ },
+ "center": [
+  50.9364,
+  6.9509
+ ],
+ "pois": [
+  {
+   "id": "w4532022",
+   "name": {
+    "de": "Kölner Dom",
+    "tr": "Köln Katedrali",
+    "en": "Cologne Cathedral"
+   },
+   "lat": 50.94131,
+   "lon": 6.95811,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 100,
+   "visit": 30,
+   "hours": "06:00-20:00",
+   "week": [
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.koelner-dom.de/",
+   "wikidata": "Q4176",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/K%C3%B6lner_Dom_von_Osten.jpg/960px-K%C3%B6lner_Dom_von_Osten.jpg",
+    "w": 800,
+    "h": 1259,
+    "by": "Thomas Wolf, www.foto-tw.de",
+    "lic": "CC BY-SA 3.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_von_Osten.jpg"
+   }
+  },
+  {
+   "id": "w334084512",
+   "name": {
+    "de": "Wallraf-Richartz-Museum & Fondation Corboud",
+    "tr": "Wallraf-Richartz-Museum & Fondation Corboud",
+    "en": "Wallraf–Richartz Museum"
+   },
+   "lat": 50.93729,
+   "lon": 6.95837,
+   "cats": [
+    "museum"
+   ],
+   "pop": 68,
+   "visit": 90,
+   "hours": "off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.wallraf.museum",
+   "wikidata": "Q700959",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Koeln_wallraff_richartz_mus.jpg/960px-Koeln_wallraff_richartz_mus.jpg",
+    "w": 800,
+    "h": 485,
+    "by": "Hans Peter Schaefer - http://www.reserv-a-rt.de",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Koeln_wallraff_richartz_mus.jpg"
+   }
+  },
+  {
+   "id": "n633480736",
+   "name": {
+    "de": "Museum Ludwig",
+    "tr": "Ludwig Müzesi",
+    "en": "Museum Ludwig"
+   },
+   "lat": 50.94083,
+   "lon": 6.96002,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 70,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00; Mo off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museum-ludwig.de/",
+   "wikidata": "Q703640",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Museum_Ludwig_001.jpg/960px-Museum_Ludwig_001.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Thomas Robbin",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_Ludwig_001.jpg"
+   }
+  },
+  {
+   "id": "w151467218",
+   "name": {
+    "de": "DITIB-Zentralmoschee Köln",
+    "tr": "DİTİB Merkez Camii",
+    "en": "Cologne Central Mosque"
+   },
+   "lat": 50.94573,
+   "lon": 6.9283,
+   "cats": [
+    "religion"
+   ],
+   "pop": 69,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.zentralmoschee-koeln.de/",
+   "wikidata": "Q836059",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/DITIB-Zentralmoschee_K%C3%B6ln_-_April_2015-7489.jpg/960px-DITIB-Zentralmoschee_K%C3%B6ln_-_April_2015-7489.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DITIB-Zentralmoschee_K%C3%B6ln_-_April_2015-7489.jpg"
+   }
+  },
+  {
+   "id": "r965473",
+   "name": {
+    "de": "Römisch-Germanisches Museum",
+    "tr": "Römisch-Germanisches Museum",
+    "en": "Romano-Germanic Museum"
+   },
+   "lat": 50.9406,
+   "lon": 6.95891,
+   "cats": [
+    "museum"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": "Mo-Su off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.roemisch-germanisches-museum.de/",
+   "wikidata": "Q707955",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/R%C3%B6misch-Germanisches_Museum_K%C3%B6ln_%282514-16%29.jpg/960px-R%C3%B6misch-Germanisches_Museum_K%C3%B6ln_%282514-16%29.jpg",
+    "w": 800,
+    "h": 432,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:R%C3%B6misch-Germanisches_Museum_K%C3%B6ln_(2514-16).jpg"
+   }
+  },
+  {
+   "id": "w218771692",
+   "name": {
+    "de": "Synagoge Köln",
+    "tr": "Köln Sinagogu",
+    "en": "Roonstrasse Synagogue"
+   },
+   "lat": 50.93216,
+   "lon": 6.9366,
+   "cats": [
+    "religion"
+   ],
+   "pop": 60,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.sgk.de/",
+   "wikidata": "Q544285",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Synagoge_Roonstra%C3%9Fe%2C_K%C3%B6ln-7836.jpg/960px-Synagoge_Roonstra%C3%9Fe%2C_K%C3%B6ln-7836.jpg",
+    "w": 800,
+    "h": 461,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Synagoge_Roonstra%C3%9Fe,_K%C3%B6ln-7836.jpg"
+   }
+  },
+  {
+   "id": "w334606061",
+   "name": {
+    "de": "Schokoladenmuseum Köln",
+    "tr": "Schokoladenmuseum",
+    "en": "Chocolate Museum"
+   },
+   "lat": 50.93197,
+   "lon": 6.96439,
+   "cats": [
+    "museum"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00; Jan-Mar Mo off; Nov Mo off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.schokoladenmuseum.de/",
+   "wikidata": "Q55399",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Stollwerck-Imhoff-Schokoladenmuseum.JPG/960px-Stollwerck-Imhoff-Schokoladenmuseum.JPG",
+    "w": 800,
+    "h": 547,
+    "by": "Photo: Arminia, cropped by Elya,",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stollwerck-Imhoff-Schokoladenmuseum.JPG"
+   }
+  },
+  {
+   "id": "w38246033",
+   "name": {
+    "de": "St. Gereon",
+    "tr": "Aziz Gereon Basilikası",
+    "en": "St. Gereon's Basilica"
+   },
+   "lat": 50.94324,
+   "lon": 6.94591,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 64,
+   "visit": 40,
+   "hours": "Mo-Sa 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.stgereon.de/",
+   "wikidata": "Q682188",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/St._Gereon_K%C3%B6ln_-_Ostseite_%282520%29.jpg/960px-St._Gereon_K%C3%B6ln_-_Ostseite_%282520%29.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Gereon_K%C3%B6ln_-_Ostseite_(2520).jpg"
+   }
+  },
+  {
+   "id": "r2724073",
+   "name": {
+    "de": "Eifelwasserleitung",
+    "tr": "Eifelwasserleitung",
+    "en": "Eifel Aqueduct"
+   },
+   "lat": 50.72323,
+   "lon": 6.785,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 63,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q751092",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Mechernich-Vussem_Aqu%C3%A4duktbr%C3%BCcke.jpg/960px-Mechernich-Vussem_Aqu%C3%A4duktbr%C3%BCcke.jpg",
+    "w": 800,
+    "h": 1167,
+    "by": "Mediatus",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mechernich-Vussem_Aqu%C3%A4duktbr%C3%BCcke.jpg"
+   }
+  },
+  {
+   "id": "w10212387",
+   "name": {
+    "de": "St. Pantaleon",
+    "tr": "St. Pantaleon",
+    "en": "St. Pantaleon's Church"
+   },
+   "lat": 50.92855,
+   "lon": 6.94799,
+   "cats": [
+    "religion"
+   ],
+   "pop": 59,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q565187",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/K%C3%B6ln_Pantaleon_von_W3.jpg/960px-K%C3%B6ln_Pantaleon_von_W3.jpg",
+    "w": 800,
+    "h": 1334,
+    "by": "Beckstet at German Wikipedia",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_Pantaleon_von_W3.jpg"
+   }
+  },
+  {
+   "id": "w27780576",
+   "name": {
+    "de": "St. Ursula",
+    "tr": "St. Ursula",
+    "en": "Basilica of St. Ursula, Cologne"
+   },
+   "lat": 50.94571,
+   "lon": 6.95434,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 64,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q266866",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/St._Ursula_K%C3%B6ln_%285020-22%29.jpg/960px-St._Ursula_K%C3%B6ln_%285020-22%29.jpg",
+    "w": 800,
+    "h": 974,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Ursula_K%C3%B6ln_(5020-22).jpg"
+   }
+  },
+  {
+   "id": "w30079415",
+   "name": {
+    "de": "St. Maria im Kapitol",
+    "tr": "St. Maria im Kapitol",
+    "en": "St. Maria im Kapitol"
+   },
+   "lat": 50.9346,
+   "lon": 6.95841,
+   "cats": [
+    "religion"
+   ],
+   "pop": 59,
+   "visit": 30,
+   "hours": "Mo-Th 09:00-18:00; Fr,Sa 09:00-17:30; Su 12:00-18:00",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.maria-im-kapitol.de/",
+   "wikidata": "Q598352",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Mariaamkapitol_16-02-2009_15-36-21.JPG/960px-Mariaamkapitol_16-02-2009_15-36-21.JPG",
+    "w": 800,
+    "h": 537,
+    "by": "Paul Hermans",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mariaamkapitol_16-02-2009_15-36-21.JPG"
+   }
+  },
+  {
+   "id": "w282443595",
+   "name": {
+    "de": "St. Aposteln",
+    "tr": "St. Aposteln",
+    "en": "Basilica of the Holy Apostles"
+   },
+   "lat": 50.9366,
+   "lon": 6.94499,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 58,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.st-aposteln.de/",
+   "wikidata": "Q526047",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/St._Aposteln_K%C3%B6ln_-_Ostseite_%284539%29.jpg/960px-St._Aposteln_K%C3%B6ln_-_Ostseite_%284539%29.jpg",
+    "w": 800,
+    "h": 800,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Aposteln_K%C3%B6ln_-_Ostseite_(4539).jpg"
+   }
+  },
+  {
+   "id": "w25270980",
+   "name": {
+    "de": "Groß St. Martin",
+    "tr": "Groß Sankt Martin",
+    "en": "Great St. Martin Church"
+   },
+   "lat": 50.93857,
+   "lon": 6.96162,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 61,
+   "visit": 40,
+   "hours": "Mo off; Tu-Sa 09:30-19:39; Su 10:00-19:15",
+   "week": [
+    [],
+    [
+     [
+      570,
+      1179
+     ]
+    ],
+    [
+     [
+      570,
+      1179
+     ]
+    ],
+    [
+     [
+      570,
+      1179
+     ]
+    ],
+    [
+     [
+      570,
+      1179
+     ]
+    ],
+    [
+     [
+      570,
+      1179
+     ]
+    ],
+    [
+     [
+      600,
+      1155
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q564520",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Koeln_gross_st_martin_rheinseite.jpg",
+    "w": 800,
+    "h": 1195,
+    "by": "Hans Peter Schaefer Url: http://www.reserv-a-rt.de, saturation by User:elya",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Koeln_gross_st_martin_rheinseite.jpg"
+   }
+  },
+  {
+   "id": "w24463323",
+   "name": {
+    "de": "St. Cäcilien",
+    "tr": "St. Cäcilien",
+    "en": "St. Cecilia's Church"
+   },
+   "lat": 50.93469,
+   "lon": 6.9517,
+   "cats": [
+    "religion"
+   ],
+   "pop": 53,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.museum-schnuetgen.de/",
+   "wikidata": "Q1389",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/K%C3%B6ln_st_c%C3%A4cilien.jpg/960px-K%C3%B6ln_st_c%C3%A4cilien.jpg",
+    "w": 800,
+    "h": 466,
+    "by": "Hans Peter Schaefer http://www.reserv-a-rt.de",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_st_c%C3%A4cilien.jpg"
+   }
+  },
+  {
+   "id": "w25284355",
+   "name": {
+    "de": "St. Andreas",
+    "tr": "St.Andreas",
+    "en": "St. Andreas Church"
+   },
+   "lat": 50.94195,
+   "lon": 6.9549,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 56,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://dominikaner-koeln.de/",
+   "wikidata": "Q564898",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/St._Andreas_K%C3%B6ln_von_oben.jpg/960px-St._Andreas_K%C3%B6ln_von_oben.jpg",
+    "w": 800,
+    "h": 988,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Andreas_K%C3%B6ln_von_oben.jpg"
+   }
+  },
+  {
+   "id": "w316013323",
+   "name": {
+    "de": "St. Kunibert",
+    "tr": "St. Kunibert",
+    "en": "St. Kunibert's Church"
+   },
+   "lat": 50.94675,
+   "lon": 6.96267,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 58,
+   "visit": 40,
+   "hours": "10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://gemeinden.erzbistum-koeln.de/st-agnes-koeln/index.html",
+   "wikidata": "Q457665",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/17/K%C3%B6ln_St_kunibert_vomrheinaus.jpg",
+    "w": 800,
+    "h": 1019,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_St_kunibert_vomrheinaus.jpg"
+   }
+  },
+  {
+   "id": "n78605265",
+   "name": {
+    "de": "NS-Dokumentationszentrum der Stadt Köln",
+    "tr": "NS-Dokumentationszentrum",
+    "en": "NS Documentation Centre of the City of Cologne"
+   },
+   "lat": 50.94056,
+   "lon": 6.95024,
+   "cats": [
+    "museum"
+   ],
+   "pop": 55,
+   "visit": 90,
+   "hours": "Tu-Fr 10:00-18:00,Sa-Su 11:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://nsdok.de/Start",
+   "wikidata": "Q560033",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Cologne-EL-DE-House-UpperFloorMuseum.JPG/960px-Cologne-EL-DE-House-UpperFloorMuseum.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Bryan MacKinnon",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cologne-EL-DE-House-UpperFloorMuseum.JPG"
+   }
+  },
+  {
+   "id": "n5739097722",
+   "name": {
+    "de": "Kolumba",
+    "tr": "Kolumba Kunstmuseum",
+    "en": "Kolumba"
+   },
+   "lat": 50.93859,
+   "lon": 6.95399,
+   "cats": [
+    "museum"
+   ],
+   "pop": 59,
+   "visit": 90,
+   "hours": "Mo, We-Su, PH 12:00-17:00; Tu off; Aug 15-Sep 14, Dec 24-25, Dec 31-Jan 01 off",
+   "week": [
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.kolumba.de/",
+   "wikidata": "Q1621165",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/St._Kolumba_K%C3%B6ln_-_Di%C3%B6zesanmuseum_-_Ausgrabungen_1.jpg/960px-St._Kolumba_K%C3%B6ln_-_Di%C3%B6zesanmuseum_-_Ausgrabungen_1.jpg",
+    "w": 800,
+    "h": 320,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Kolumba_K%C3%B6ln_-_Di%C3%B6zesanmuseum_-_Ausgrabungen_1.jpg"
+   }
+  },
+  {
+   "id": "w4936527",
+   "name": {
+    "de": "Kölner Zoo",
+    "tr": "Kölner Zoo",
+    "en": "Cologne Zoological Garden"
+   },
+   "lat": 50.96116,
+   "lon": 6.97672,
+   "cats": [
+    "park"
+   ],
+   "pop": 56,
+   "visit": 45,
+   "hours": "Mar-Oct: 09:00-18:00; Nov,Dec,Jan,Feb: 09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.koelnerzoo.de/",
+   "wikidata": "Q529586",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/K%C3%B6lner_Zoo_%28Flight_over_Cologne%29.jpg/960px-K%C3%B6lner_Zoo_%28Flight_over_Cologne%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Neuwieser",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Zoo_(Flight_over_Cologne).jpg"
+   }
+  },
+  {
+   "id": "w36785191",
+   "name": {
+    "de": "St. Maria in Lyskirchen",
+    "tr": "St. Maria Lyskirchen",
+    "en": "St. Maria Lyskirchen, Cologne"
+   },
+   "lat": 50.93301,
+   "lon": 6.96261,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 51,
+   "visit": 40,
+   "hours": "Mo-Sa 09:00-18:00; Su,PH 10:00-18:00",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.lyskirchen.de/",
+   "wikidata": "Q323845",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Kirche_St._Maria_in_Lyskirchen_3.jpg/960px-Kirche_St._Maria_in_Lyskirchen_3.jpg",
+    "w": 800,
+    "h": 679,
+    "by": "Johan Bakker",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kirche_St._Maria_in_Lyskirchen_3.jpg"
+   }
+  },
+  {
+   "id": "w248656007",
+   "name": {
+    "de": "St. Severin",
+    "tr": "St. Severin",
+    "en": "Basilica of St. Severin"
+   },
+   "lat": 50.92352,
+   "lon": 6.95976,
+   "cats": [
+    "religion"
+   ],
+   "pop": 51,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q457659",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Severeinskirche_aus_Severinstorburg_2009.jpg/960px-Severeinskirche_aus_Severinstorburg_2009.jpg",
+    "w": 800,
+    "h": 718,
+    "by": "Elke Wetzig (Elya)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Severeinskirche_aus_Severinstorburg_2009.jpg"
+   }
+  },
+  {
+   "id": "r938988",
+   "name": {
+    "de": "Museum für Ostasiatische Kunst",
+    "tr": "Museum für Ostasiatische Kunst",
+    "en": "Museum of East-Asian Art"
+   },
+   "lat": 50.93515,
+   "lon": 6.92566,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 48,
+   "visit": 90,
+   "hours": "Tu-Su,PH 11:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museum-fuer-ostasiatische-kunst.de",
+   "wikidata": "Q884204",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Museum_f%C3%BCr_ostasiatische_Kunst_%280480-82%29.jpg/960px-Museum_f%C3%BCr_ostasiatische_Kunst_%280480-82%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_f%C3%BCr_ostasiatische_Kunst_(0480-82).jpg"
+   }
+  },
+  {
+   "id": "w31776681",
+   "name": {
+    "de": "St. Georg",
+    "tr": "St. Georg",
+    "en": "St. George's Church"
+   },
+   "lat": 50.9319,
+   "lon": 6.95685,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 45,
+   "visit": 40,
+   "hours": "Mo-Su,PH 08:30-18:00",
+   "week": [
+    [
+     [
+      510,
+      1080
+     ]
+    ],
+    [
+     [
+      510,
+      1080
+     ]
+    ],
+    [
+     [
+      510,
+      1080
+     ]
+    ],
+    [
+     [
+      510,
+      1080
+     ]
+    ],
+    [
+     [
+      510,
+      1080
+     ]
+    ],
+    [
+     [
+      510,
+      1080
+     ]
+    ],
+    [
+     [
+      510,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q316362",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/St._Georg_K%C3%B6ln%2C_Nordseite-0579.jpg/960px-St._Georg_K%C3%B6ln%2C_Nordseite-0579.jpg",
+    "w": 800,
+    "h": 570,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Georg_K%C3%B6ln,_Nordseite-0579.jpg"
+   }
+  },
+  {
+   "id": "r4595998",
+   "name": {
+    "de": "Museum für Angewandte Kunst Köln",
+    "tr": "Museum für Angewandte Kunst",
+    "en": "Museum für Angewandte Kunst"
+   },
+   "lat": 50.93976,
+   "lon": 6.95484,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 49,
+   "visit": 90,
+   "hours": "Mo off; Tu-Su,PH 10:00-18:00; Th[1] 10:00-22:00 \"Kölntag\"; Dec 24,25,31,Jan 01 off || \"Karneval (Weiberfastnacht bis Karnevalsdienstag) geschlossen\"",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://makk.de/",
+   "wikidata": "Q877567",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Museum_f%C3%BCr_Angewandte_Kunst_K%C3%B6ln_-_Minoritenkirche.jpg/960px-Museum_f%C3%BCr_Angewandte_Kunst_K%C3%B6ln_-_Minoritenkirche.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_f%C3%BCr_Angewandte_Kunst_K%C3%B6ln_-_Minoritenkirche.jpg"
+   }
+  },
+  {
+   "id": "w27007834",
+   "name": {
+    "de": "Benediktinerabtei St. Heribert, Deutz",
+    "tr": "Abtei Deutz",
+    "en": "Deutz Abbey"
+   },
+   "lat": 50.93796,
+   "lon": 6.96964,
+   "cats": [
+    "religion"
+   ],
+   "pop": 48,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.orthodoxie-koeln.de",
+   "wikidata": "Q333893",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Alt-Heribert_Koeln-Deutz.jpg/960px-Alt-Heribert_Koeln-Deutz.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Tohma (talk)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alt-Heribert_Koeln-Deutz.jpg"
+   }
+  },
+  {
+   "id": "n3364570531",
+   "name": {
+    "de": "Käthe Kollwitz Museum Köln",
+    "tr": "Käthe Kollwitz Museum",
+    "en": "Käthe Kollwitz Museum"
+   },
+   "lat": 50.93667,
+   "lon": 6.94616,
+   "cats": [
+    "museum"
+   ],
+   "pop": 48,
+   "visit": 90,
+   "hours": "Mo off; Tu-Fr 10:00-18:00; Sa,Su,PH 11:00-18:00; Dec 24-26,31,Jan 01 off; \"Während der Karnevalstage ist das Museum geschlossen\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.kollwitz.de/",
+   "wikidata": "Q319255",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/K%C3%A4the-Kollwitz-Museum_K%C3%B6ln.jpg/960px-K%C3%A4the-Kollwitz-Museum_K%C3%B6ln.jpg",
+    "w": 800,
+    "h": 655,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:K%C3%A4the-Kollwitz-Museum_K%C3%B6ln.jpg"
+   }
+  },
+  {
+   "id": "w142820042",
+   "name": {
+    "de": "Cölner Hofbräu",
+    "tr": "Brauhaus Früh am Dom",
+    "en": "Cölner Hofbräu Früh"
+   },
+   "lat": 50.93977,
+   "lon": 6.95695,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 53,
+   "visit": 75,
+   "hours": "Mo-Th 11:00-23:00; Fr 11:00-24:00; Sa 10:00-24:00; PH 10:00-23:00",
+   "week": [
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.frueh-am-dom.de",
+   "wikidata": "Q153852",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Fr%C3%BCh_Brauhaus_K%C3%B6ln_-_Am_Hof_12_und_14_%284626-28%29.jpg/960px-Fr%C3%BCh_Brauhaus_K%C3%B6ln_-_Am_Hof_12_und_14_%284626-28%29.jpg",
+    "w": 800,
+    "h": 1091,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fr%C3%BCh_Brauhaus_K%C3%B6ln_-_Am_Hof_12_und_14_(4626-28).jpg"
+   }
+  },
+  {
+   "id": "n643068699",
+   "name": {
+    "de": "Kölnischer Kunstverein",
+    "tr": "Kölnischer Kunstverein",
+    "en": "Kölnischer Kunstverein"
+   },
+   "lat": 50.93609,
+   "lon": 6.94395,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 42,
+   "visit": 90,
+   "hours": "Tu-Su 11:00-18:00; PH unknown; closed \"In den Ausstellungspausen\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.koelnischerkunstverein.de/",
+   "wikidata": "Q1559479",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/K%C3%B6lnischer_Kunstverein_-_Die_Br%C3%BCcke_%283279-81%29.jpg/960px-K%C3%B6lnischer_Kunstverein_-_Die_Br%C3%BCcke_%283279-81%29.jpg",
+    "w": 800,
+    "h": 558,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6lnischer_Kunstverein_-_Die_Br%C3%BCcke_(3279-81).jpg"
+   }
+  },
+  {
+   "id": "n1966869734",
+   "name": {
+    "de": "Jawne",
+    "tr": "Jawne",
+    "en": "Jawne"
+   },
+   "lat": 50.93988,
+   "lon": 6.94469,
+   "cats": [
+    "museum"
+   ],
+   "pop": 42,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q873517",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/K%C3%B6ln-Erich-Klibansky-Platz-034.JPG/960px-K%C3%B6ln-Erich-Klibansky-Platz-034.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Horsch, Willy",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln-Erich-Klibansky-Platz-034.JPG"
+   }
+  },
+  {
+   "id": "n3396039255",
+   "name": {
+    "de": "Rautenstrauch-Joest-Museum",
+    "tr": "Rautenstrauch-Joest-Museum",
+    "en": "Rautenstrauch-Joest Museum"
+   },
+   "lat": 50.9347,
+   "lon": 6.95044,
+   "cats": [
+    "museum"
+   ],
+   "pop": 46,
+   "visit": 90,
+   "hours": "Mo off; Tu-We 10:00-18:00; Th 10:00-20:00; Fr-Su,PH 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://rautenstrauch-joest-museum.de/Startseite",
+   "wikidata": "Q2133582",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Kulturquartier_K%C3%B6ln_-_Rautenstrauch-Joest-Museum_-_Vorderseite_%286904-06%29.jpg/960px-Kulturquartier_K%C3%B6ln_-_Rautenstrauch-Joest-Museum_-_Vorderseite_%286904-06%29.jpg",
+    "w": 800,
+    "h": 453,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kulturquartier_K%C3%B6ln_-_Rautenstrauch-Joest-Museum_-_Vorderseite_(6904-06).jpg"
+   }
+  },
+  {
+   "id": "w27274393",
+   "name": {
+    "de": "St. Mariä Himmelfahrt",
+    "tr": "Azize Meryem Ana Göğe Kabul Kilisesi",
+    "en": "St. Mariä Himmelfahrt"
+   },
+   "lat": 50.94306,
+   "lon": 6.95666,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q880674",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/K%C3%B6ln_st_mari%C3%A4_himmelfahrt_fassade.jpg",
+    "w": 800,
+    "h": 1138,
+    "by": "Hps-poll, Hans Peter Schaefer",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_st_mari%C3%A4_himmelfahrt_fassade.jpg"
+   }
+  },
+  {
+   "id": "w332472755",
+   "name": {
+    "de": "Antoniterkirche",
+    "tr": "AntoniterCityKirche",
+    "en": "Antoniterkirche"
+   },
+   "lat": 50.93628,
+   "lon": 6.95314,
+   "cats": [
+    "religion"
+   ],
+   "pop": 44,
+   "visit": 30,
+   "hours": "Mo-Fr 11:00-19:00; Sa 11:00-17:00; Su,PH 11:00-17:30",
+   "week": [
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.antonitercitykirche.de/",
+   "wikidata": "Q606488",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Antoniterkirche_%28K%C3%B6ln%29_%2804%29_a.jpg/960px-Antoniterkirche_%28K%C3%B6ln%29_%2804%29_a.jpg",
+    "w": 800,
+    "h": 772,
+    "by": "Chris06",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Antoniterkirche_(K%C3%B6ln)_(04)_a.jpg"
+   }
+  },
+  {
+   "id": "n1679641146",
+   "name": {
+    "de": "Kronleuchtersaal in der Kölner Kanalisation",
+    "tr": "Kronleuchtersaal",
+    "en": "Cologne sewerage system"
+   },
+   "lat": 50.95067,
+   "lon": 6.96344,
+   "cats": [
+    "monument"
+   ],
+   "pop": 46,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1399679",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Kronleuchtersaal06.jpg/960px-Kronleuchtersaal06.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "A.Savin",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kronleuchtersaal06.jpg"
+   }
+  },
+  {
+   "id": "n2865852452",
+   "name": {
+    "de": "Deutsches Tanzarchiv Köln",
+    "tr": "Deutsches Tanzarchiv",
+    "en": "German Dance Archives Cologne"
+   },
+   "lat": 50.94869,
+   "lon": 6.94339,
+   "cats": [
+    "museum"
+   ],
+   "pop": 38,
+   "visit": 90,
+   "hours": "Mo-Tu 14:00-19:00; Th-Su 14:00-19:00",
+   "week": [
+    [
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      840,
+      1140
+     ]
+    ],
+    [],
+    [
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      840,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.deutsches-tanzarchiv.de/",
+   "wikidata": "Q17623395",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/MediaPark_K%C3%B6ln%2C_Haus_7_%28Komed%29-0392.jpg/960px-MediaPark_K%C3%B6ln%2C_Haus_7_%28Komed%29-0392.jpg",
+    "w": 800,
+    "h": 997,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:MediaPark_K%C3%B6ln,_Haus_7_(Komed)-0392.jpg"
+   }
+  },
+  {
+   "id": "n4199955641",
+   "name": {
+    "de": "Barbarastollen",
+    "tr": "Barbarastollen",
+    "en": "Barbarastollen (Köln)"
+   },
+   "lat": 50.92829,
+   "lon": 6.9293,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "\"nach Vereinbarung\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q807729",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/K%C3%B6ln%2C_Barbarastollen_05.jpg/960px-K%C3%B6ln%2C_Barbarastollen_05.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Mich.kramer",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln,_Barbarastollen_05.jpg"
+   }
+  },
+  {
+   "id": "w4532738",
+   "name": {
+    "de": "Rheinpark",
+    "tr": "Rheinpark",
+    "en": "Rheinpark"
+   },
+   "lat": 50.94961,
+   "lon": 6.97599,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 42,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q879411",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Cologne_Rheinpark_view_to_SW.jpg/960px-Cologne_Rheinpark_view_to_SW.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Till Niermann",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cologne_Rheinpark_view_to_SW.jpg"
+   }
+  },
+  {
+   "id": "w23482434",
+   "name": {
+    "de": "Deutsches Sport & Olympia Museum",
+    "tr": "Deutsches Sport- und Olympiamuseum",
+    "en": "Deutsches Sport & Olympia Museum"
+   },
+   "lat": 50.93117,
+   "lon": 6.96466,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.sportmuseum.de/",
+   "wikidata": "Q55396",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Rheinauhafen_-_Sport-_und_Olympiamuseum_-_Rheinseite_%288722-24%29.jpg/960px-Rheinauhafen_-_Sport-_und_Olympiamuseum_-_Rheinseite_%288722-24%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rheinauhafen_-_Sport-_und_Olympiamuseum_-_Rheinseite_(8722-24).jpg"
+   }
+  },
+  {
+   "id": "w119555025",
+   "name": {
+    "de": "Christi Auferstehung",
+    "tr": "Christi Auferstehung",
+    "en": "Christi Auferstehung"
+   },
+   "lat": 50.93523,
+   "lon": 6.91653,
+   "cats": [
+    "religion"
+   ],
+   "pop": 38,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.kirche-im-leben.de/unsere-kirchengemeinde/kirchen/",
+   "wikidata": "Q1078598",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Christus_auferstehung_2009.jpg/960px-Christus_auferstehung_2009.jpg",
+    "w": 800,
+    "h": 597,
+    "by": "Elke Wetzig (Elya)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Christus_auferstehung_2009.jpg"
+   }
+  },
+  {
+   "id": "w155424472",
+   "name": {
+    "de": "St. Agnes",
+    "tr": "St. Agnes",
+    "en": "St. Agnes"
+   },
+   "lat": 50.9549,
+   "lon": 6.95741,
+   "cats": [
+    "religion"
+   ],
+   "pop": 41,
+   "visit": 30,
+   "hours": "09:00-19:00",
+   "week": [
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.katholisch-in-koeln.de/st-agnes/start/index.html",
+   "wikidata": "Q879297",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/St_agnes_koeln.jpg/960px-St_agnes_koeln.jpg",
+    "w": 800,
+    "h": 1050,
+    "by": "Harald Ernst",
+    "lic": "CC BY-SA 3.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:St_agnes_koeln.jpg"
+   }
+  },
+  {
+   "id": "n6227667062",
+   "name": {
+    "de": "DOMiD",
+    "tr": "DOMiD",
+    "en": "DOMiD"
+   },
+   "lat": 50.95165,
+   "lon": 6.91223,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.domid.org/",
+   "wikidata": "Q1154754",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/DOMiD%2C_K%C3%B6ln-2082.jpg/960px-DOMiD%2C_K%C3%B6ln-2082.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DOMiD,_K%C3%B6ln-2082.jpg"
+   }
+  },
+  {
+   "id": "w26207240",
+   "name": {
+    "de": "Blücherpark",
+    "tr": "Blücherpark",
+    "en": "Blücherpark"
+   },
+   "lat": 50.96341,
+   "lon": 6.92654,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q887167",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/See_bluecherpark_3.jpg/960px-See_bluecherpark_3.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Superbass",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:See_bluecherpark_3.jpg"
+   }
+  },
+  {
+   "id": "w29207390",
+   "name": {
+    "de": "St. Maria in der Kupfergasse",
+    "tr": "St. Maria in der Kupfergasse",
+    "en": "St. Maria in der Kupfergasse"
+   },
+   "lat": 50.93981,
+   "lon": 6.9502,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 38,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.kupfergasse.de/",
+   "wikidata": "Q2320737",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/St._Maria_in_der_Kupfergasse_K%C3%B6ln_-_S%C3%BCdostseite_%284281-83%29.jpg/960px-St._Maria_in_der_Kupfergasse_K%C3%B6ln_-_S%C3%BCdostseite_%284281-83%29.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Maria_in_der_Kupfergasse_K%C3%B6ln_-_S%C3%BCdostseite_(4281-83).jpg"
+   }
+  },
+  {
+   "id": "w45039136",
+   "name": {
+    "de": "St. Maria vom Frieden",
+    "tr": "St. Maria vom Frieden",
+    "en": "St. Maria vom Frieden"
+   },
+   "lat": 50.92695,
+   "lon": 6.9526,
+   "cats": [
+    "religion"
+   ],
+   "pop": 20,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2320759",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Stmaria_vom_frieden_20070916.jpg/960px-Stmaria_vom_frieden_20070916.jpg",
+    "w": 800,
+    "h": 800,
+    "by": "Elke Wetzig (Elya)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stmaria_vom_frieden_20070916.jpg"
+   }
+  },
+  {
+   "id": "w50997849",
+   "name": {
+    "de": "Hahnentorburg",
+    "tr": "Hahnentorburg",
+    "en": "Hahnentorburg"
+   },
+   "lat": 50.93642,
+   "lon": 6.94016,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 20,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q153145",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/K%C3%B6ln_Hahnentor_um_1900.jpg/960px-K%C3%B6ln_Hahnentor_um_1900.jpg",
+    "w": 800,
+    "h": 588,
+    "by": "Unknown authorUnknown author",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_Hahnentor_um_1900.jpg"
+   }
+  },
+  {
+   "id": "w51570458",
+   "name": {
+    "de": "Eigelsteintorburg",
+    "tr": "Eigelsteintorburg",
+    "en": "Eigelstein Gate"
+   },
+   "lat": 50.94931,
+   "lon": 6.95687,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 20,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.eigelsteintorburg.de/",
+   "wikidata": "Q153131",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/K%C3%B6ln_eigelsteintorburg.jpg/960px-K%C3%B6ln_eigelsteintorburg.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_eigelsteintorburg.jpg"
+   }
+  },
+  {
+   "id": "w150031301",
+   "name": {
+    "de": "Volksgarten",
+    "tr": "Volksgarten",
+    "en": "Volksgarten"
+   },
+   "lat": 50.92113,
+   "lon": 6.94669,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 35,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2531920",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/K%C3%B6ln-Volksgarten_Weiher.jpg/960px-K%C3%B6ln-Volksgarten_Weiher.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Schweinepeterle",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln-Volksgarten_Weiher.jpg"
+   }
+  },
+  {
+   "id": "w155328270",
+   "name": {
+    "de": "Skulpturenpark Köln",
+    "tr": "Skulpturenpark",
+    "en": "Cologne Sculpture Park"
+   },
+   "lat": 50.9555,
+   "lon": 6.97103,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 37,
+   "visit": 60,
+   "hours": "Apr-Sep: 11:00-19:00; Oct-Dec,Jan-Mar: 11:00-17:00",
+   "week": [
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://skulpturenparkkoeln.de/",
+   "wikidata": "Q833223",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/K%C3%B6ln-Neustadt-Nord_Elsa-Br%C3%A4ndstr%C3%B6m-Stra%C3%9Fe_9_R%C3%BCckseite.jpg/960px-K%C3%B6ln-Neustadt-Nord_Elsa-Br%C3%A4ndstr%C3%B6m-Stra%C3%9Fe_9_R%C3%BCckseite.jpg",
+    "w": 800,
+    "h": 511,
+    "by": "HOWI - Horsch, Willy",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln-Neustadt-Nord_Elsa-Br%C3%A4ndstr%C3%B6m-Stra%C3%9Fe_9_R%C3%BCckseite.jpg"
+   }
+  },
+  {
+   "id": "w236587293",
+   "name": {
+    "de": "Ursulinenkirche St. Corpus Christi",
+    "tr": "Ursulinenkirche St. Corpus Christi",
+    "en": "Ursulinenkirche St. Corpus Christi"
+   },
+   "lat": 50.94645,
+   "lon": 6.96029,
+   "cats": [
+    "religion"
+   ],
+   "pop": 20,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1246781",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Ursulinenkirche1.jpg/960px-Ursulinenkirche1.jpg",
+    "w": 800,
+    "h": 1093,
+    "by": "Dstern",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ursulinenkirche1.jpg"
+   }
+  },
+  {
+   "id": "n249537148",
+   "name": {
+    "de": "Herkulesberg",
+    "tr": "Herkulesberg",
+    "en": "Herkulesberg"
+   },
+   "lat": 50.95234,
+   "lon": 6.9407,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1610084",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Ballonfahrt_%C3%BCber_K%C3%B6ln_-_Colonius%2C_Herkulesberg_und_K%C3%B6lnTurm-RS-3950.jpg/960px-Ballonfahrt_%C3%BCber_K%C3%B6ln_-_Colonius%2C_Herkulesberg_und_K%C3%B6lnTurm-RS-3950.jpg",
+    "w": 800,
+    "h": 494,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ballonfahrt_%C3%BCber_K%C3%B6ln_-_Colonius,_Herkulesberg_und_K%C3%B6lnTurm-RS-3950.jpg"
+   }
+  },
+  {
+   "id": "n1380623441",
+   "name": {
+    "de": "Kalkberg",
+    "tr": "Kalkberg",
+    "en": "Kalkberg"
+   },
+   "lat": 50.94784,
+   "lon": 6.99868,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1722350",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Kalkberg_K%C3%B6ln_mit_abgetragener_Kuppe-0010.jpg/960px-Kalkberg_K%C3%B6ln_mit_abgetragener_Kuppe-0010.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kalkberg_K%C3%B6ln_mit_abgetragener_Kuppe-0010.jpg"
+   }
+  },
+  {
+   "id": "n2653533947",
+   "name": {
+    "de": "Belgisches Viertel",
+    "tr": "Belgisches Viertel",
+    "en": "Belgian Quarter"
+   },
+   "lat": 50.9385,
+   "lon": 6.93489,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 45,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q815546",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Belgisches_Viertel_Kreuzung_Bruesseler-_und_Luetticher_Strasse.jpg/960px-Belgisches_Viertel_Kreuzung_Bruesseler-_und_Luetticher_Strasse.jpg",
+    "w": 800,
+    "h": 506,
+    "by": "A.Savin",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Belgisches_Viertel_Kreuzung_Bruesseler-_und_Luetticher_Strasse.jpg"
+   }
+  },
+  {
+   "id": "n3692485277",
+   "name": {
+    "de": "D15",
+    "tr": "D15",
+    "en": "D15"
+   },
+   "lat": 50.95892,
+   "lon": 6.97351,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q19278143",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Mauer_Kerweumzug_2015_-_Deutz_D_15-003.JPG/960px-Mauer_Kerweumzug_2015_-_Deutz_D_15-003.JPG",
+    "w": 800,
+    "h": 663,
+    "by": "Photographs by Radosław Drożdżewski (User:Zwiadowca21)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mauer_Kerweumzug_2015_-_Deutz_D_15-003.JPG"
+   }
+  },
+  {
+   "id": "n6240480851",
+   "name": {
+    "de": "GeoMuseum",
+    "tr": "Geomuseum",
+    "en": "Geomuseum"
+   },
+   "lat": 50.92689,
+   "lon": 6.93466,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "We 14:00-20:00; Su[-1] 14:00-17:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      840,
+      1200
+     ]
+    ],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://geologie.uni-koeln.de/geomuseum",
+   "wikidata": "Q76634824",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/GeoMuseum_Koeln_%28V-0986-2017%29.jpg/960px-GeoMuseum_Koeln_%28V-0986-2017%29.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Velopilger",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:GeoMuseum_Koeln_(V-0986-2017).jpg"
+   }
+  },
+  {
+   "id": "w24464148",
+   "name": {
+    "de": "Klettenbergpark",
+    "tr": "Klettenbergpark",
+    "en": "Klettenbergpark"
+   },
+   "lat": 50.90855,
+   "lon": 6.92239,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1774214",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Klettenbergpark.jpg",
+    "w": 800,
+    "h": 624,
+    "by": "Gudrun Velten",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Klettenbergpark.jpg"
+   }
+  },
+  {
+   "id": "w24464463",
+   "name": {
+    "de": "Vorgebirgspark",
+    "tr": "Vorgebirgspark",
+    "en": "Vorgebirgspark"
+   },
+   "lat": 50.91064,
+   "lon": 6.95099,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2533950",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/K%C3%B6ln-Vorgebirgspark-P1010032.jpg/960px-K%C3%B6ln-Vorgebirgspark-P1010032.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Willy Horsch",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln-Vorgebirgspark-P1010032.jpg"
+   }
+  },
+  {
+   "id": "w26230282",
+   "name": {
+    "de": "Bayenturm",
+    "tr": "Bayenturm",
+    "en": "Bayenturm"
+   },
+   "lat": 50.92374,
+   "lon": 6.96694,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q812121",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Bayenturm_K%C3%B6ln.JPG/960px-Bayenturm_K%C3%B6ln.JPG",
+    "w": 800,
+    "h": 1144,
+    "by": "HOWI - Horsch, Willy",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bayenturm_K%C3%B6ln.JPG"
+   }
+  },
+  {
+   "id": "w31290799",
+   "name": {
+    "de": "St. Maria Ablass",
+    "tr": "Hl. Konstantin u. Helena",
+    "en": "Maria Ablass Kapelle"
+   },
+   "lat": 50.94314,
+   "lon": 6.95158,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2320635",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/St._Maria_Ablass%2C_Ansicht_von_Nordost%2C_K%C3%B6ln-8860.jpg/960px-St._Maria_Ablass%2C_Ansicht_von_Nordost%2C_K%C3%B6ln-8860.jpg",
+    "w": 800,
+    "h": 800,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Maria_Ablass,_Ansicht_von_Nordost,_K%C3%B6ln-8860.jpg"
+   }
+  },
+  {
+   "id": "w34999318",
+   "name": {
+    "de": "Kartäuserkirche",
+    "tr": "Kartäuserkirche",
+    "en": "Kartäuserkirche (Köln)"
+   },
+   "lat": 50.92465,
+   "lon": 6.95557,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://kartaeuserkirche-koeln.de/",
+   "wikidata": "Q1734671",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Kart%C3%A4user_K%C3%B6ln5.JPG/960px-Kart%C3%A4user_K%C3%B6ln5.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Chris06",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Kart%C3%A4user_K%C3%B6ln5.JPG"
+   }
+  },
+  {
+   "id": "w35006256",
+   "name": {
+    "de": "Ulrepforte",
+    "tr": "Ulrepforte",
+    "en": "Ulrepforte"
+   },
+   "lat": 50.92423,
+   "lon": 6.95311,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2475459",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/30/Koeln_stadtmauer_ulrepforte.jpg",
+    "w": 800,
+    "h": 1086,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Koeln_stadtmauer_ulrepforte.jpg"
+   }
+  },
+  {
+   "id": "w42693266",
+   "name": {
+    "de": "Severinstorburg",
+    "tr": "Severinstorburg",
+    "en": "Severinstorburg"
+   },
+   "lat": 50.92196,
+   "lon": 6.95923,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1650912",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Severinstorburg_K%C3%B6ln-0410.jpg/960px-Severinstorburg_K%C3%B6ln-0410.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Severinstorburg_K%C3%B6ln-0410.jpg"
+   }
+  },
+  {
+   "id": "w58412165",
+   "name": {
+    "de": "Neu St. Alban",
+    "tr": "Neu St. Alban",
+    "en": "Neu St. Alban"
+   },
+   "lat": 50.9458,
+   "lon": 6.93709,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.stgereon.de/Rundgang_st_alban/Startseite.html",
+   "wikidata": "Q1979182",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Neu_St._Alban_S%C3%BCdostseite%2C_K%C3%B6ln_-_9319.jpg/960px-Neu_St._Alban_S%C3%BCdostseite%2C_K%C3%B6ln_-_9319.jpg",
+    "w": 800,
+    "h": 811,
+    "by": "Elke Wetzig",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Neu_St._Alban_S%C3%BCdostseite,_K%C3%B6ln_-_9319.jpg"
+   }
+  },
+  {
+   "id": "w122628380",
+   "name": {
+    "de": "Römerturm",
+    "tr": "Römerturm",
+    "en": "Roman Tower"
+   },
+   "lat": 50.94093,
+   "lon": 6.94662,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2179667",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Roemerturm_Koeln2007.jpg/960px-Roemerturm_Koeln2007.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "VollwertBIT",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Roemerturm_Koeln2007.jpg"
+   }
+  },
+  {
+   "id": "w130165210",
+   "name": {
+    "de": "Hiroshima-Nagasaki-Park",
+    "tr": "Hiroshima-Nagasaki-Park",
+    "en": "Hiroshima-Nagasaki-Park"
+   },
+   "lat": 50.93376,
+   "lon": 6.92834,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q22100359",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Hiroshima-Nagasaki-Park_K%C3%B6ln%2C_Luftbild-0659.jpg/960px-Hiroshima-Nagasaki-Park_K%C3%B6ln%2C_Luftbild-0659.jpg",
+    "w": 800,
+    "h": 576,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hiroshima-Nagasaki-Park_K%C3%B6ln,_Luftbild-0659.jpg"
+   }
+  },
+  {
+   "id": "w221021510",
+   "name": {
+    "de": "St. Johann Baptist",
+    "tr": "St. Johann Baptist",
+    "en": "Johann-Baptist-Kirche Cologne"
+   },
+   "lat": 50.92897,
+   "lon": 6.95788,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q974399",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/St._Johann_Baptist_mit_Statue_Bischof_Severin_von_K%C3%B6ln%2C_Spielmannsgasse%2C_K%C3%B6ln-9517.jpg/960px-St._Johann_Baptist_mit_Statue_Bischof_Severin_von_K%C3%B6ln%2C_Spielmannsgasse%2C_K%C3%B6ln-9517.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Johann_Baptist_mit_Statue_Bischof_Severin_von_K%C3%B6ln,_Spielmannsgasse,_K%C3%B6ln-9517.jpg"
+   }
+  },
+  {
+   "id": "w249181383",
+   "name": {
+    "de": "Bottmühle",
+    "tr": "Bottmühle",
+    "en": "Bottmühle (Köln)"
+   },
+   "lat": 50.92281,
+   "lon": 6.96309,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q894898",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/2013-08-10_07-08-27_Ballonfahrt_%C3%BCber_K%C3%B6ln_EH_0574.jpg/960px-2013-08-10_07-08-27_Ballonfahrt_%C3%BCber_K%C3%B6ln_EH_0574.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Eckhard Henkel",
+    "lic": "CC BY-SA 3.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:2013-08-10_07-08-27_Ballonfahrt_%C3%BCber_K%C3%B6ln_EH_0574.jpg"
+   }
+  },
+  {
+   "id": "w258875335",
+   "name": {
+    "de": "Christuskirche",
+    "tr": "Christuskirche",
+    "en": "Christuskirche (Köln)"
+   },
+   "lat": 50.94362,
+   "lon": 6.93856,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.christuskirche-mitten-im-leben.de/",
+   "wikidata": "Q945757",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Christuskirche_Koeln_-_Testing_Sigma_8-16.jpg/960px-Christuskirche_Koeln_-_Testing_Sigma_8-16.jpg",
+    "w": 800,
+    "h": 1301,
+    "by": "A.Savin",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Christuskirche_Koeln_-_Testing_Sigma_8-16.jpg"
+   }
+  },
+  {
+   "id": "w285715949",
+   "name": {
+    "de": "Kölner Seilbahn",
+    "tr": "Rheinseilbahn",
+    "en": "Cologne Cable Car"
+   },
+   "lat": 50.95358,
+   "lon": 6.97705,
+   "cats": [
+    "monument"
+   ],
+   "pop": 39,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.koelner-seilbahn.de/",
+   "wikidata": "Q1685314",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Zoobr%C3%BCcke_%28Zoo_bridge%29_and_Rheinseilbahn_over_the_Rhine_in_Cologne%2C_Germany.jpg/960px-Zoobr%C3%BCcke_%28Zoo_bridge%29_and_Rheinseilbahn_over_the_Rhine_in_Cologne%2C_Germany.jpg",
+    "w": 800,
+    "h": 454,
+    "by": "Ebertplatz aka Gerd Franke, Cologne/Köln (www.ebertplatz.de)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zoobr%C3%BCcke_(Zoo_bridge)_and_Rheinseilbahn_over_the_Rhine_in_Cologne,_Germany.jpg"
+   }
+  },
+  {
+   "id": "n249318732",
+   "name": {
+    "de": "Wartesaal am Dom",
+    "tr": "Wartesaal am Dom",
+    "en": "Wartesaal am Dom"
+   },
+   "lat": 50.94211,
+   "lon": 6.95895,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 14,
+   "visit": 75,
+   "hours": "Mo 17:00-00:30; Tu-Sa 12:00-00:30; Su 17:00-00:30",
+   "week": [
+    [
+     [
+      0,
+      30
+     ],
+     [
+      1020,
+      1440
+     ]
+    ],
+    [
+     [
+      720,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      30
+     ],
+     [
+      720,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      30
+     ],
+     [
+      720,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      30
+     ],
+     [
+      720,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      30
+     ],
+     [
+      720,
+      1440
+     ]
+    ],
+    [
+     [
+      1020,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.wartesaalamdom.org/",
+   "wikidata": "Q438215",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Alter_Wartesaal.jpg/960px-Alter_Wartesaal.jpg",
+    "w": 800,
+    "h": 592,
+    "by": "Stefan Flöper",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alter_Wartesaal.jpg"
+   }
+  },
+  {
+   "id": "n552915764",
+   "name": {
+    "de": "Bierhaus en d’r Salzgass",
+    "tr": "Bierhaus en d'r Salzgass",
+    "en": "Bierhaus en d’r Salzgass"
+   },
+   "lat": 50.93765,
+   "lon": 6.96146,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 14,
+   "visit": 75,
+   "hours": "Mo-Su 12:00+",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.bierhaus-salzgass.de/",
+   "wikidata": "Q857850",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Bierhaus_Salzgasse_6.jpg/960px-Bierhaus_Salzgasse_6.jpg",
+    "w": 800,
+    "h": 579,
+    "by": "Gordito1869",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bierhaus_Salzgasse_6.jpg"
+   }
+  },
+  {
+   "id": "n661038993",
+   "name": {
+    "de": "Gilden im Zims",
+    "tr": "Gilden im Zims “Heimat kölscher Helden”",
+    "en": "Gilden im Zims"
+   },
+   "lat": 50.93727,
+   "lon": 6.96007,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 14,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.zims.de/",
+   "wikidata": "Q1524232",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Gilden_im_Zims_Heumarkt_77_K%C3%B6ln_%282373-75%29.jpg/960px-Gilden_im_Zims_Heumarkt_77_K%C3%B6ln_%282373-75%29.jpg",
+    "w": 800,
+    "h": 1511,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gilden_im_Zims_Heumarkt_77_K%C3%B6ln_(2373-75).jpg"
+   }
+  },
+  {
+   "id": "n1892805913",
+   "name": {
+    "de": "Haus Töller",
+    "tr": "Haus Töller",
+    "en": "Haus Töller"
+   },
+   "lat": 50.93033,
+   "lon": 6.94286,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 14,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://haus-toeller.de/",
+   "wikidata": "Q1387555",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/K%C3%B6ln_Weyerstra%C3%9Fe_96_Haus_T%C3%B6ller.JPG/960px-K%C3%B6ln_Weyerstra%C3%9Fe_96_Haus_T%C3%B6ller.JPG",
+    "w": 800,
+    "h": 1200,
+    "by": "HOWI - Horsch, Willy",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_Weyerstra%C3%9Fe_96_Haus_T%C3%B6ller.JPG"
+   }
+  },
+  {
+   "id": "n2378978906",
+   "name": {
+    "de": "Kriel",
+    "tr": "Kriel",
+    "en": "Kriel"
+   },
+   "lat": 50.91879,
+   "lon": 6.90605,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 14,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q19288345",
+   "img": null
+  },
+  {
+   "id": "n2653514927",
+   "name": {
+    "de": "Agnesviertel",
+    "tr": "Agnesviertel",
+    "en": "Agnesviertel"
+   },
+   "lat": 50.95332,
+   "lon": 6.95715,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 14,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q394833",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/K%C3%B6ln_Agnesviertel_I.JPG/960px-K%C3%B6ln_Agnesviertel_I.JPG",
+    "w": 800,
+    "h": 1200,
+    "by": "HOWI - Horsch, Willy",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_Agnesviertel_I.JPG"
+   }
+  },
+  {
+   "id": "n2653525876",
+   "name": {
+    "de": "Sechzigviertel",
+    "tr": "Sechzigviertel",
+    "en": "Sechzigviertel"
+   },
+   "lat": 50.95953,
+   "lon": 6.9456,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 14,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q102355253",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Koeln_Nippes_Sechzigviertel_Sechzigstrasse.jpg/960px-Koeln_Nippes_Sechzigviertel_Sechzigstrasse.jpg",
+    "w": 800,
+    "h": 416,
+    "by": "Mabit1",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Koeln_Nippes_Sechzigviertel_Sechzigstrasse.jpg"
+   }
+  },
+  {
+   "id": "n3006373720",
+   "name": {
+    "de": "Archiv für Stadtteilgeschichte Köln-Nippes e.V.",
+    "tr": "Archiv für Stadtteilgeschichte Köln-Nippes e.V.",
+    "en": "Archiv für Stadtteilgeschichte Köln-Nippes e.V."
+   },
+   "lat": 50.96854,
+   "lon": 6.9485,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.archiv-koeln-nippes.de/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4085306199",
+   "name": {
+    "de": "artothek - Raum für junge Kunst",
+    "tr": "artothek",
+    "en": "artothek"
+   },
+   "lat": 50.93975,
+   "lon": 6.95931,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": "Tu-Fr 13:00-19:00; Sa 13:00-16:00",
+   "week": [
+    [],
+    [
+     [
+      780,
+      1140
+     ]
+    ],
+    [
+     [
+      780,
+      1140
+     ]
+    ],
+    [
+     [
+      780,
+      1140
+     ]
+    ],
+    [
+     [
+      780,
+      1140
+     ]
+    ],
+    [
+     [
+      780,
+      960
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://museenkoeln.de/artothek/seite.aspx?s=542",
+   "wikidata": "Q76634814",
+   "img": null
+  },
+  {
+   "id": "n5892473515",
+   "name": {
+    "de": "Bunkermuseum RAW Nippes",
+    "tr": "Bunkermuseum RAW Nippes",
+    "en": "Bunkermuseum RAW Nippes"
+   },
+   "lat": 50.96369,
+   "lon": 6.94309,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": "Su[2] 10:00-16:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6960216315",
+   "name": {
+    "de": "The PhotoBookMuseum",
+    "tr": "The PhotoBookMuseum",
+    "en": "The PhotoBookMuseum"
+   },
+   "lat": 50.94819,
+   "lon": 6.92187,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.thephotobookmuseum.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6976716059",
+   "name": {
+    "de": "Römisch-Germanisches Museum im Belgischen Haus",
+    "tr": "Römisch-Germanisches Museum im Belgischen Haus",
+    "en": "Römisch-Germanisches Museum im Belgischen Haus"
+   },
+   "lat": 50.93563,
+   "lon": 6.95033,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": "We-Mo 10:00-22:00",
+   "week": [
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n9775190117",
+   "name": {
+    "de": "TimeRide",
+    "tr": "TimeRide",
+    "en": "TimeRide"
+   },
+   "lat": 50.93854,
+   "lon": 6.96041,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": "Mo-Sa 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.timeride.de/koeln",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n10039777337",
+   "name": {
+    "de": "Müllseum",
+    "tr": "Müllseum",
+    "en": "Müllseum"
+   },
+   "lat": 50.93222,
+   "lon": 6.99121,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": "Th 15:00-19:00",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13593899345",
+   "name": {
+    "de": "Keupstraße ist Überall",
+    "tr": "Keupstraße ist Überall",
+    "en": "Keupstraße ist Überall"
+   },
+   "lat": 50.96711,
+   "lon": 7.01058,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.keupstrasse-ist-ueberall.de",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n14064965334",
+   "name": {
+    "de": "Temporäres Museum für zeitgenössische Wandmalerei",
+    "tr": "Temporäres Museum für zeitgenössische Wandmalerei",
+    "en": "Temporäres Museum für zeitgenössische Wandmalerei"
+   },
+   "lat": 50.92119,
+   "lon": 6.98238,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://qah.koeln/tempo___k-temporaeres-museum-fuer-zeitgenoessische-wandmalerei",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n14129626721",
+   "name": {
+    "de": "SuperCandy Popup Museum",
+    "tr": "SuperCandy Popup Museum",
+    "en": "SuperCandy Popup Museum"
+   },
+   "lat": 50.94452,
+   "lon": 6.90642,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w26556167",
+   "name": {
+    "de": "Friedenspark",
+    "tr": "Friedenspark",
+    "en": "Friedenspark"
+   },
+   "lat": 50.91717,
+   "lon": 6.96782,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 14,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q19617123",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/K%C3%B6ln-Neustadt-S%C3%BCd_Fort_I_v_S%C3%BCden.jpg/960px-K%C3%B6ln-Neustadt-S%C3%BCd_Fort_I_v_S%C3%BCden.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "HOWI - Horsch, Willy",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln-Neustadt-S%C3%BCd_Fort_I_v_S%C3%BCden.jpg"
+   }
+  },
+  {
+   "id": "w26731834",
+   "name": {
+    "de": "Römerpark",
+    "tr": "Römerpark",
+    "en": "Römerpark"
+   },
+   "lat": 50.91946,
+   "lon": 6.96613,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 14,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q19588687",
+   "img": null
+  },
+  {
+   "id": "w27755145",
+   "name": {
+    "de": "Rosenzweigpark",
+    "tr": "Rosenzweigpark",
+    "en": "Rosenzweigpark"
+   },
+   "lat": 50.90885,
+   "lon": 6.94395,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 14,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q50385288",
+   "img": null
+  },
+  {
+   "id": "w28865730",
+   "name": {
+    "de": "Lortzingplatz (Köln)",
+    "tr": "Lortzingplatz",
+    "en": "Lortzingplatz"
+   },
+   "lat": 50.9311,
+   "lon": 6.91195,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 14,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q22222603",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Lortzingplatz_K%C3%B6ln_Lindenthal_02.jpg/960px-Lortzingplatz_K%C3%B6ln_Lindenthal_02.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Geolina163",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lortzingplatz_K%C3%B6ln_Lindenthal_02.jpg"
+   }
+  },
+  {
+   "id": "w33511760",
+   "name": {
+    "de": "Puszta-Hütte",
+    "tr": "Puszta Hütte",
+    "en": "Puszta-Hütte"
+   },
+   "lat": 50.93509,
+   "lon": 6.94871,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 14,
+   "visit": 75,
+   "hours": "Mo-Sa 10:00-20:00; easter -48 days,easter -46 days,easter +1 day,May 01,easter +39 days,easter +50 days,easter +51 days,easter +60 days,Oct 03,Dec 24-27,31,Jan 01, PH Su off",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.pusztahuette.de/",
+   "wikidata": "Q1261662",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Puszta-H%C3%BCtte_K%C3%B6ln_%280022-34%29.jpg/960px-Puszta-H%C3%BCtte_K%C3%B6ln_%280022-34%29.jpg",
+    "w": 800,
+    "h": 800,
+    "by": "Raymond - Raimond Spekking",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Puszta-H%C3%BCtte_K%C3%B6ln_(0022-34).jpg"
+   }
+  },
+  {
+   "id": "w38698578",
+   "name": {
+    "de": "Hansaplatz",
+    "tr": "Hansaplatz",
+    "en": "Hansaplatz"
+   },
+   "lat": 50.94651,
+   "lon": 6.94773,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 14,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q19835970",
+   "img": null
+  },
+  {
+   "id": "w44443729",
+   "name": {
+    "de": "Klingelpützpark",
+    "tr": "Klingelpützpark",
+    "en": "Klingelpützpark"
+   },
+   "lat": 50.94621,
+   "lon": 6.95035,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 14,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1774499",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Klingelpuetzpark-01.jpg/960px-Klingelpuetzpark-01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Gudozasa at German Wikipedia",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Klingelpuetzpark-01.jpg"
+   }
+  },
+  {
+   "id": "w52168965",
+   "name": {
+    "de": "Weinmuseum",
+    "tr": "Weinmuseum",
+    "en": "Weinmuseum"
+   },
+   "lat": 50.95641,
+   "lon": 6.9677,
+   "cats": [
+    "museum",
+    "restaurant",
+    "food"
+   ],
+   "pop": 14,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.weinmuseum.org/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w60358008",
+   "name": {
+    "de": "Pegel Köln",
+    "tr": "Pegel Köln",
+    "en": "Pegel Köln"
+   },
+   "lat": 50.93696,
+   "lon": 6.96328,
+   "cats": [
+    "monument"
+   ],
+   "pop": 14,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2067319",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/K%C3%B6ln%2C_Pegelturm_--_2014_--_1813.jpg/960px-K%C3%B6ln%2C_Pegelturm_--_2014_--_1813.jpg",
+    "w": 800,
+    "h": 797,
+    "by": "Dietmar Rabich",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln,_Pegelturm_--_2014_--_1813.jpg"
+   }
+  },
+  {
+   "id": "w60441765",
+   "name": {
+    "de": "Humboldtpark",
+    "tr": "Humboldtpark",
+    "en": "Humboldtpark"
+   },
+   "lat": 50.93216,
+   "lon": 6.99265,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 14,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1636989",
+   "img": null
+  },
+  {
+   "id": "w155422545",
+   "name": {
+    "de": "Fort X",
+    "tr": "Fort X",
+    "en": "Fort X"
+   },
+   "lat": 50.95737,
+   "lon": 6.96156,
+   "cats": [
+    "history"
+   ],
+   "pop": 14,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q17861898",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Fort_X_Pano_Innenhof.jpg/960px-Fort_X_Pano_Innenhof.jpg",
+    "w": 800,
+    "h": 215,
+    "by": "Pappnaas666",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fort_X_Pano_Innenhof.jpg"
+   }
+  },
+  {
+   "id": "w166521153",
+   "name": {
+    "de": "Westhovener Aue",
+    "tr": "Westhovener Aue",
+    "en": "Westhovener Aue"
+   },
+   "lat": 50.90065,
+   "lon": 7.00744,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 14,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1678720",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/See_in_der_Westhovener_Aue.jpg/960px-See_in_der_Westhovener_Aue.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Duhon",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:See_in_der_Westhovener_Aue.jpg"
+   }
+  },
+  {
+   "id": "w392792497",
+   "name": {
+    "de": "Karl-Schwering-Platz",
+    "tr": "Karl-Schwering-Platz",
+    "en": "Karl-Schwering-Platz"
+   },
+   "lat": 50.93318,
+   "lon": 6.91733,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 14,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q22177265",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/K%C3%B6ln_Lindenthal_Karl_Schwering_Platz_01.jpg/960px-K%C3%B6ln_Lindenthal_Karl_Schwering_Platz_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Geolina163",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:K%C3%B6ln_Lindenthal_Karl_Schwering_Platz_01.jpg"
+   }
+  },
+  {
+   "id": "w426316883",
+   "name": {
+    "de": "Kölner Stadtwald",
+    "tr": "Stadtwald",
+    "en": "Stadtwald"
+   },
+   "lat": 50.92963,
+   "lon": 6.8974,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 14,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1795869",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Koeln_Stadtwald_10-2017_img3.jpg/960px-Koeln_Stadtwald_10-2017_img3.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "A.Savin",
+    "lic": "FAL",
+    "page": "https://commons.wikimedia.org/wiki/File:Koeln_Stadtwald_10-2017_img3.jpg"
+   }
+  },
+  {
+   "id": "w491575883",
+   "name": {
+    "de": "Clouth Quartier",
+    "tr": "Clouth-Quartier",
+    "en": "Clouth quarter"
+   },
+   "lat": 50.96504,
+   "lon": 6.96152,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 14,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q47111777",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Clouth-3_und_Clouth-M.JPG/960px-Clouth-3_und_Clouth-M.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "≡c.w. @…",
+    "lic": "CC BY-SA 3.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Clouth-3_und_Clouth-M.JPG"
+   }
+  },
+  {
+   "id": "w1220332213",
+   "name": {
+    "de": "Ubiermonument",
+    "tr": "Ubiermonument",
+    "en": "Ubiermonument"
+   },
+   "lat": 50.93372,
+   "lon": 6.9592,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 14,
+   "visit": 40,
+   "hours": "Th[1] 14:00-17:00",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      840,
+      1020
+     ]
+    ],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://roemisch-germanisches-museum.de/Ubiermonument",
+   "wikidata": "Q23005613",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Ubiermonument_3.JPG/960px-Ubiermonument_3.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "© 1971markus",
+    "lic": "CC BY-SA 3.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Ubiermonument_3.JPG"
+   }
+  },
+  {
+   "id": "r1140573",
+   "name": {
+    "de": "Beethovenpark",
+    "tr": "Beethovenpark",
+    "en": "Beethovenpark"
+   },
+   "lat": 50.91123,
+   "lon": 6.9115,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 14,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q814136",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Beethovenpark_K%C3%B6ln-S%C3%BClz_Zugang_Neuenh%C3%B6fer_Allee.JPG/960px-Beethovenpark_K%C3%B6ln-S%C3%BClz_Zugang_Neuenh%C3%B6fer_Allee.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "HOWI - Horsch, Willy",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Beethovenpark_K%C3%B6ln-S%C3%BClz_Zugang_Neuenh%C3%B6fer_Allee.JPG"
+   }
+  },
+  {
+   "id": "r1151574",
+   "name": {
+    "de": "Stadtgarten",
+    "tr": "Stadtgarten",
+    "en": "Stadtgarten"
+   },
+   "lat": 50.94434,
+   "lon": 6.93655,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 14,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1523083",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Stadtgarten-K%C3%B6ln-G-Christuskirche-013.JPG/960px-Stadtgarten-K%C3%B6ln-G-Christuskirche-013.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Horsch, Willy",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Stadtgarten-K%C3%B6ln-G-Christuskirche-013.JPG"
+   }
+  },
+  {
+   "id": "r8704013",
+   "name": {
+    "de": "Rathenauplatz",
+    "tr": "Rathenauplatz",
+    "en": "Rathenauplatz"
+   },
+   "lat": 50.9314,
+   "lon": 6.93622,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 14,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1349710",
+   "img": null
+  },
+  {
+   "id": "n444111731",
+   "name": {
+    "de": "Bier-Esel",
+    "tr": "Bier-Esel",
+    "en": "Bier-Esel"
+   },
+   "lat": 50.93889,
+   "lon": 6.94618,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 9,
+   "visit": 75,
+   "hours": "Mo 16:00-21:30, Tu-Th 12:00-21:30, Fr-Sa 12:00-22:00, Su off",
+   "week": [
+    [
+     [
+      960,
+      1290
+     ]
+    ],
+    [
+     [
+      720,
+      1290
+     ]
+    ],
+    [
+     [
+      720,
+      1290
+     ]
+    ],
+    [
+     [
+      720,
+      1290
+     ]
+    ],
+    [
+     [
+      720,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      1320
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.bier-esel.com/",
+   "wikidata": "Q857712",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Bieresel_Frontansicht_4.jpg/960px-Bieresel_Frontansicht_4.jpg",
+    "w": 800,
+    "h": 780,
+    "by": "Neulich im Roxy Kino",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bieresel_Frontansicht_4.jpg"
+   }
+  },
+  {
+   "id": "n529807675",
+   "name": {
+    "de": "Praetorium",
+    "tr": "Praetorium",
+    "en": "Praetorium"
+   },
+   "lat": 50.93902,
+   "lon": 6.95895,
+   "cats": [
+    "history"
+   ],
+   "pop": 9,
+   "visit": 40,
+   "hours": "Mo-Su off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.museenkoeln.de/archaeologische-zone/default.asp?s=2979",
+   "wikidata": "Q111511952",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Praetorium_K%C3%B6ln-7138.jpg/960px-Praetorium_K%C3%B6ln-7138.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Praetorium_K%C3%B6ln-7138.jpg"
+   }
+  },
+  {
+   "id": "n8747723329",
+   "name": {
+    "de": "Komponistenviertel",
+    "tr": "Komponistenviertel",
+    "en": "Komponistenviertel"
+   },
+   "lat": 50.9337,
+   "lon": 6.93707,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 9,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q113509377",
+   "img": null
+  },
+  {
+   "id": "w23490607",
+   "name": {
+    "de": "Trude-Herr-Park",
+    "tr": "Trude-Herr-Park",
+    "en": "Trude-Herr-Park"
+   },
+   "lat": 50.92541,
+   "lon": 6.96347,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 9,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q110539721",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Trude-Herr-Park-9782-Pano.jpg/960px-Trude-Herr-Park-9782-Pano.jpg",
+    "w": 800,
+    "h": 400,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Trude-Herr-Park-9782-Pano.jpg"
+   }
+  },
+  {
+   "id": "n1214863295",
+   "name": {
+    "de": "Südbrücke",
+    "tr": "Südbrücke",
+    "en": "Südbrücke"
+   },
+   "lat": 50.91715,
+   "lon": 6.97358,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2286982628",
+   "name": {
+    "de": "Lysolphturm",
+    "tr": "Lysolphturm",
+    "en": "Lysolphturm"
+   },
+   "lat": 50.94142,
+   "lon": 6.95316,
+   "cats": [
+    "history"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q108154289",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Lysolphturm_K%C3%B6ln_%281%29.jpg/960px-Lysolphturm_K%C3%B6ln_%281%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Chris06",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lysolphturm_K%C3%B6ln_(1).jpg"
+   }
+  },
+  {
+   "id": "n3095621729",
+   "name": {
+    "de": "Hohenzollernbrücke",
+    "tr": "Hohenzollernbrücke",
+    "en": "Hohenzollern Bridge"
+   },
+   "lat": 50.94126,
+   "lon": 6.96672,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6557116487",
+   "name": {
+    "de": "Kriegerdenkmal und Soldaten-Grabmal von 1870/71 auf dem Kölner Melatenfriedhof",
+    "tr": "Gefallenendenkmal Deutsch-Französischer Krieg",
+    "en": "Gefallenendenkmal Deutsch-Französischer Krieg"
+   },
+   "lat": 50.94082,
+   "lon": 6.91909,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q125811685",
+   "img": null
+  },
+  {
+   "id": "n12555985784",
+   "name": {
+    "de": "Zoo-Fenster",
+    "tr": "Zoo-Fenster",
+    "en": "Zoo-Fenster"
+   },
+   "lat": 50.95778,
+   "lon": 6.97342,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13396033603",
+   "name": {
+    "de": "KölnTriangle Cologne View",
+    "tr": "KölnTriangle Cologne View",
+    "en": "KölnTriangle Cologne View"
+   },
+   "lat": 50.94038,
+   "lon": 6.97184,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": "Oct-Apr: Mo-Su 11:00-20:00; May-Sep: Mo-Th,Su 11:00-20:00; Fr,Sa 11:00-22:00; Dec 24: 11:00-15:00",
+   "week": [
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1320
+     ]
+    ],
+    [
+     [
+      660,
+      1320
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://koelntrianglepanorama.de/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w26718115",
+   "name": {
+    "de": "Fort IV",
+    "tr": "Fort IV",
+    "en": "Fort IV"
+   },
+   "lat": 50.92246,
+   "lon": 6.9437,
+   "cats": [
+    "history"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q96483997",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Festungsring-K%C3%B6ln_Fort_IV_Volksgarten.JPG/960px-Festungsring-K%C3%B6ln_Fort_IV_Volksgarten.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "HOWI - Horsch, Willy",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Festungsring-K%C3%B6ln_Fort_IV_Volksgarten.JPG"
+   }
+  },
+  {
+   "id": "w42139396",
+   "name": {
+    "de": "Reiterstandbild Friedrich Wilhelm III.",
+    "tr": "Reiterdenkmal Friedrich Wilhelm III.",
+    "en": "equestrian statue of Frederick William III"
+   },
+   "lat": 50.93626,
+   "lon": 6.96069,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15599673",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Fried._WilhelmIII.jpg",
+    "w": 800,
+    "h": 795,
+    "by": "Photo.Lithogr. v. Wilh.Schülz, Grossh. S. Hofbuchbinderei u. Albumfabrik Eisenac",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Fried._WilhelmIII.jpg"
+   }
+  },
+  {
+   "id": "w83266763",
+   "name": {
+    "de": "Geographie Rundbau",
+    "tr": "Geographie Rundbau",
+    "en": "Geographie Rundbau"
+   },
+   "lat": 50.92756,
+   "lon": 6.93641,
+   "cats": [
+    "history"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://geographie.uni-koeln.de/",
+   "wikidata": "Q96484076",
+   "img": null
+  },
+  {
+   "id": "w323641302",
+   "name": {
+    "de": "Luftschiff-Platz",
+    "tr": "Luftschiff-Platz",
+    "en": "Luftschiff-Platz"
+   },
+   "lat": 50.96577,
+   "lon": 6.96092,
+   "cats": [
+    "park",
+    "nature",
+    "quarter"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q106432506",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Luftschiffplatz_Nippes_Pflasterung.jpg",
+    "w": 800,
+    "h": 1246,
+    "by": "Dr. Schorsch (talk)",
+    "lic": "dl-de/by-2-0",
+    "page": "https://commons.wikimedia.org/wiki/File:Luftschiffplatz_Nippes_Pflasterung.jpg"
+   }
+  },
+  {
+   "id": "w773859973",
+   "name": {
+    "de": "EHF Ball of Fame",
+    "tr": "Ball of fame",
+    "en": "EHF Ball of Fame"
+   },
+   "lat": 50.93827,
+   "lon": 6.98115,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q110916798",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/EHF_Ball_of_Fame%2C_Lanxess_Arena%2C_Cologne-9271.jpg/960px-EHF_Ball_of_Fame%2C_Lanxess_Arena%2C_Cologne-9271.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Raimond Spekking",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:EHF_Ball_of_Fame,_Lanxess_Arena,_Cologne-9271.jpg"
+   }
+  }
+ ],
+ "fingerprint": "eb1734aafd0b",
+ "updated": "2026-11-28"
+}
