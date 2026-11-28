@@ -128,6 +128,38 @@ function weekOf(value, lat, lon, cc) {
   } catch { return null; }
 }
 
+// ---------- Bereinigung ----------
+const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ı/g, "i").replace(/[^a-z0-9 ]+/g, " ").trim();
+const tokens = (s) => norm(s).split(/\s+/).filter((w) => w.length >= 4);
+function labelMatches(t, labels) {
+  const osm = new Set([t.name, t["name:de"], t["name:en"], t["name:tr"], t.int_name, t.old_name].flatMap(tokens));
+  const wd = Object.values(labels || {}).flatMap(tokens);
+  if (!osm.size || !wd.length) return true;
+  return wd.some((w) => osm.has(w) || [...osm].some((o) => o.slice(0, 5) === w.slice(0, 5)));
+}
+const mainCat = (x) => ["quarter", "religion", "park", "museum", "market", "view", "palace", "monument", "history"].find((c) => x.cats.includes(c)) || x.cats[0];
+const CAT_MAX = { quarter: 20, religion: 28, park: 24, monument: 50 }; // Vielfalt: keine Kategorie dominiert
+function pickVaried(sorted) {
+  const out = [], names = new Set(), perCat = {};
+  for (const x of sorted) {
+    if (out.length >= MAX_POIS) break;
+    const n = norm(x.t["name:en"] || x.t.name);
+    if (names.has(n)) continue; // gleicher Name = Dublette
+    if (out.some((o) => kmBetween(o, x) < 0.04)) continue; // liegt in einem stärkeren Ort (z. B. Pendel im Panthéon)
+    const c = mainCat(x);
+    if ((perCat[c] || 0) >= (CAT_MAX[c] || MAX_POIS)) continue;
+    perCat[c] = (perCat[c] || 0) + 1;
+    names.add(n);
+    out.push(x);
+  }
+  return out;
+}
+function kmBetween(a, b) {
+  const r = Math.PI / 180, dLat = (b.lat - a.lat) * r, dLon = (b.lon - a.lon) * r;
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(dLon / 2) ** 2;
+  return 2 * 6371 * Math.asin(Math.sqrt(h));
+}
+
 // ---------- Ablauf je Stadt ----------
 async function syncCity(city) {
   console.log(`\n== ${city.slug}`);
@@ -138,6 +170,7 @@ async function syncCity(city) {
     const t = el.tags || {};
     const lat = el.lat ?? el.center?.lat, lon = el.lon ?? el.center?.lon;
     if (!t.name || lat == null) continue;
+    if (t.railway || t.public_transport || t.aeroway || t.amenity === "bus_station") continue; // Bahnhöfe, Flughäfen
     const key = t.wikidata || `${t.name}|${lat.toFixed(3)}|${lon.toFixed(3)}`;
     if (seen.has(key)) continue;
     seen.add(key);
@@ -148,9 +181,15 @@ async function syncCity(city) {
   console.log(`OSM: ${items.length} Kandidaten`);
 
   const wd = await wikidata([...new Set(items.map((x) => x.t.wikidata).filter(Boolean))]);
-  items.forEach((x) => { x.w = wd[x.t.wikidata] || null; x.raw = (x.w?.sitelinks || 0) + (x.t.tourism === "museum" ? 2 : 0) + (x.t.wikipedia ? 1 : 0); });
+  items.forEach((x) => {
+    x.w = wd[x.t.wikidata] || null;
+    // Zeigt der Wikidata-Eintrag auf etwas anderes (z. B. Grab → Person), Namen und Beliebtheit nicht übernehmen
+    x.wdMatch = !x.w || labelMatches(x.t, x.w.labels);
+    x.raw = (x.w?.sitelinks || 0) * (x.wdMatch ? 1 : 0.25) + (x.t.tourism === "museum" ? 2 : 0) + (x.t.wikipedia ? 1 : 0);
+  });
   // Ohne Wikidata-Eintrag nur Museen und Aussichtspunkte behalten
-  items = items.filter((x) => x.w || ["museum", "viewpoint"].includes(x.t.tourism)).sort((a, b) => b.raw - a.raw).slice(0, MAX_POIS);
+  items = items.filter((x) => x.w || ["museum", "viewpoint"].includes(x.t.tourism)).sort((a, b) => b.raw - a.raw);
+  items = pickVaried(items);
 
   for (const x of items.slice(0, 80)) {
     if (x.w?.enTitle) { x.views = await pageviews(x.w.enTitle); await sleep(120); }
@@ -169,7 +208,7 @@ async function syncCity(city) {
   const pois = items.map((x) => {
     const t = x.t;
     const name = {};
-    for (const l of LANGS) name[l] = t[`name:${l}`] || x.w?.labels?.[l] || t.name;
+    for (const l of LANGS) name[l] = t[`name:${l}`] || (x.wdMatch ? x.w?.labels?.[l] : null) || t.name;
     const o = ov[x.id] || {};
     const p = {
       id: x.id, name, lat: x.lat, lon: x.lon, cats: x.cats,
