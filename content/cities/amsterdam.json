@@ -1,0 +1,5607 @@
+{
+ "slug": "amsterdam",
+ "country": "NL",
+ "tz": "Europe/Amsterdam",
+ "demo": false,
+ "name": {
+  "de": "Amsterdam",
+  "tr": "Amsterdam",
+  "en": "Amsterdam"
+ },
+ "center": [
+  52.3685,
+  4.8958
+ ],
+ "pois": [
+  {
+   "id": "w29989787",
+   "name": {
+    "de": "Reichsmuseum",
+    "tr": "Rijksmuseum",
+    "en": "Rijksmuseum"
+   },
+   "lat": 52.35986,
+   "lon": 4.885,
+   "cats": [
+    "museum"
+   ],
+   "pop": 100,
+   "visit": 90,
+   "hours": "Mo-Su 09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.rijksmuseum.nl/",
+   "wikidata": "Q190804"
+  },
+  {
+   "id": "r6577680",
+   "name": {
+    "de": "Van-Gogh-Museum",
+    "tr": "Van Gogh Müzesi",
+    "en": "Van Gogh Museum"
+   },
+   "lat": 52.3582,
+   "lon": 4.88114,
+   "cats": [
+    "museum"
+   ],
+   "pop": 96,
+   "visit": 90,
+   "hours": "Sa-Th 09:00-18:00; Fr 09:00-22:00",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.vangoghmuseum.nl/",
+   "wikidata": "Q224124"
+  },
+  {
+   "id": "w601081859",
+   "name": {
+    "de": "Anne-Frank-Haus",
+    "tr": "Anne Frank Evi",
+    "en": "Anne Frank House"
+   },
+   "lat": 52.37515,
+   "lon": 4.8841,
+   "cats": [
+    "museum"
+   ],
+   "pop": 92,
+   "visit": 90,
+   "hours": "Mo-Su,PH 09:00-22:00 open \"Online tickets only\"; Jan 01 12:00-22:00; Apr 27 09:00-17:00; May 04 09:00-17:00; 2026 Sep 20 09:00-17:00; 2026 Sep 21 off; 2026 Nov 07 09:00-18:30; Dec 25 09:00-17:00; Dec 31 09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.annefrank.org/",
+   "wikidata": "Q165366"
+  },
+  {
+   "id": "r3580875",
+   "name": {
+    "de": "Königlicher Palast",
+    "tr": "Amsterdam Kraliyet Sarayı",
+    "en": "Royal Palace"
+   },
+   "lat": 52.37314,
+   "lon": 4.89134,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 89,
+   "visit": 120,
+   "hours": "10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.paleisamsterdam.nl/",
+   "wikidata": "Q1056152"
+  },
+  {
+   "id": "w266949472",
+   "name": {
+    "de": "De Wallen",
+    "tr": "De Wallen",
+    "en": "Red Light District"
+   },
+   "lat": 52.37346,
+   "lon": 4.89819,
+   "cats": [
+    "monument"
+   ],
+   "pop": 93,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q447664"
+  },
+  {
+   "id": "w94756489",
+   "name": {
+    "de": "Damplatz",
+    "tr": "Dam Meydanı",
+    "en": "Dam Square"
+   },
+   "lat": 52.37312,
+   "lon": 4.89261,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 85,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q839050"
+  },
+  {
+   "id": "n26611707",
+   "name": {
+    "de": "Wereldmuseum Amsterdam",
+    "tr": "Wereldmuseum Amsterdam",
+    "en": "Wereldmuseum Amsterdam"
+   },
+   "lat": 52.36269,
+   "lon": 4.92244,
+   "cats": [
+    "museum"
+   ],
+   "pop": 79,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://amsterdam.wereldmuseum.nl/",
+   "wikidata": "Q1131589"
+  },
+  {
+   "id": "n250624673",
+   "name": {
+    "de": "Rembrandthaus",
+    "tr": "Rembrandthuis",
+    "en": "Rembrandt House"
+   },
+   "lat": 52.36937,
+   "lon": 4.90125,
+   "cats": [
+    "museum"
+   ],
+   "pop": 78,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00; Nov 02-Dec 18 10:00-17:00; Dec 24, Dec 31 10:00-17:00; Dec 25 off; Jan 04-Feb 12 10:00-17:00; Jan 07, Apr 27 off",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.rembrandthuis.nl",
+   "wikidata": "Q277316"
+  },
+  {
+   "id": "w4366723",
+   "name": {
+    "de": "Artis",
+    "tr": "Artis",
+    "en": "Natura Artis Magistra"
+   },
+   "lat": 52.36605,
+   "lon": 4.91671,
+   "cats": [
+    "park"
+   ],
+   "pop": 77,
+   "visit": 45,
+   "hours": "Mar 01-Oct 31 09:00-18:00; Nov 01-Feb 28 09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.artis.nl/nl/",
+   "wikidata": "Q713124"
+  },
+  {
+   "id": "w99205257",
+   "name": {
+    "de": "Westerkerk",
+    "tr": "Westerkerk",
+    "en": "Westerkerk"
+   },
+   "lat": 52.37456,
+   "lon": 4.88392,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 80,
+   "visit": 30,
+   "hours": "Mo-Fr 11:00-15:00",
+   "week": [
+    [
+     [
+      660,
+      900
+     ]
+    ],
+    [
+     [
+      660,
+      900
+     ]
+    ],
+    [
+     [
+      660,
+      900
+     ]
+    ],
+    [
+     [
+      660,
+      900
+     ]
+    ],
+    [
+     [
+      660,
+      900
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.westerkerk.nl/",
+   "wikidata": "Q1130722"
+  },
+  {
+   "id": "n4672250949",
+   "name": {
+    "de": "Neue Kirche",
+    "tr": "Nieuwe Kerk",
+    "en": "New Church"
+   },
+   "lat": 52.37392,
+   "lon": 4.89169,
+   "cats": [
+    "museum"
+   ],
+   "pop": 77,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.nieuwekerk.nl/",
+   "wikidata": "Q1419675"
+  },
+  {
+   "id": "r17080648",
+   "name": {
+    "de": "Vondelpark",
+    "tr": "Vondelpark",
+    "en": "Vondelpark"
+   },
+   "lat": 52.35721,
+   "lon": 4.86858,
+   "cats": [
+    "park"
+   ],
+   "pop": 81,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1419691"
+  },
+  {
+   "id": "n2741083161",
+   "name": {
+    "de": "NEMO",
+    "tr": "NEMO",
+    "en": "NEMO Science Center"
+   },
+   "lat": 52.37385,
+   "lon": 4.91211,
+   "cats": [
+    "museum"
+   ],
+   "pop": 77,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:30",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.nemosciencemuseum.nl",
+   "wikidata": "Q1422000"
+  },
+  {
+   "id": "w57857592",
+   "name": {
+    "de": "Alte Kirche",
+    "tr": "Oude Kerk",
+    "en": "Old Church"
+   },
+   "lat": 52.37436,
+   "lon": 4.89807,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 79,
+   "visit": 90,
+   "hours": "Mo-Sa 10:00-18:00; Su 13:00-17:30",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      780,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.oudekerk.nl/",
+   "wikidata": "Q623558"
+  },
+  {
+   "id": "w25965389",
+   "name": {
+    "de": "Museumsplatz",
+    "tr": "Museumplein",
+    "en": "Museum Square"
+   },
+   "lat": 52.3574,
+   "lon": 4.88161,
+   "cats": [
+    "park"
+   ],
+   "pop": 74,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q639321"
+  },
+  {
+   "id": "n34050790",
+   "name": {
+    "de": "Amsterdam-Museum",
+    "tr": "Amsterdam Tarih Müzesi",
+    "en": "Amsterdam Museum"
+   },
+   "lat": 52.37043,
+   "lon": 4.89043,
+   "cats": [
+    "museum"
+   ],
+   "pop": 74,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.amsterdammuseum.nl/",
+   "wikidata": "Q1820897"
+  },
+  {
+   "id": "n2742811299",
+   "name": {
+    "de": "H’ART Museum",
+    "tr": "H'ART Museum",
+    "en": "H'Art Museum"
+   },
+   "lat": 52.36565,
+   "lon": 4.90221,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 73,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-17:00; Dec 25,Jan 1 12:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://hartmuseum.nl",
+   "wikidata": "Q1350009"
+  },
+  {
+   "id": "w601096321",
+   "name": {
+    "de": "Magere Brug",
+    "tr": "Magere Brug",
+    "en": "Magere Brug"
+   },
+   "lat": 52.36358,
+   "lon": 4.90236,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 74,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1344400"
+  },
+  {
+   "id": "w57857987",
+   "name": {
+    "de": "Jüdisches Museum",
+    "tr": "Joods Museum",
+    "en": "Jewish Museum"
+   },
+   "lat": 52.36715,
+   "lon": 4.90382,
+   "cats": [
+    "museum"
+   ],
+   "pop": 68,
+   "visit": 90,
+   "hours": "Mo-Su 11:00-17:00",
+   "week": [
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.jhm.nl",
+   "wikidata": "Q702726"
+  },
+  {
+   "id": "w57862728",
+   "name": {
+    "de": "Munttoren",
+    "tr": "Munttoren",
+    "en": "Mint Tower"
+   },
+   "lat": 52.36706,
+   "lon": 4.89322,
+   "cats": [
+    "monument"
+   ],
+   "pop": 71,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1429748"
+  },
+  {
+   "id": "w1287492683",
+   "name": {
+    "de": "Das Schifffahrtmuseum",
+    "tr": "Het Scheepvaartmuseum",
+    "en": "The National Maritime Museum"
+   },
+   "lat": 52.37201,
+   "lon": 4.91479,
+   "cats": [
+    "museum"
+   ],
+   "pop": 71,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00; SH Mo-Su 10:00-17:00; Jan 01,Apr 27,Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.hetscheepvaartmuseum.nl",
+   "wikidata": "Q1616123"
+  },
+  {
+   "id": "w31527079",
+   "name": {
+    "de": "Hortus Botanicus Amsterdam",
+    "tr": "Hortus Botanicus",
+    "en": "Hortus Botanicus Amsterdam"
+   },
+   "lat": 52.36664,
+   "lon": 4.90778,
+   "cats": [
+    "monument",
+    "park"
+   ],
+   "pop": 69,
+   "visit": 45,
+   "hours": "Mo-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.dehortus.nl/",
+   "wikidata": "Q1576733"
+  },
+  {
+   "id": "w57861363",
+   "name": {
+    "de": "Portugiesische Synagoge",
+    "tr": "Portekiz Sinagogu",
+    "en": "Portuguese Synagogue"
+   },
+   "lat": 52.36754,
+   "lon": 4.90534,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 74,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1853707"
+  },
+  {
+   "id": "n251147170",
+   "name": {
+    "de": "Sexmuseum",
+    "tr": "Venustempel Sexmuseum",
+    "en": "Sexmuseum"
+   },
+   "lat": 52.37658,
+   "lon": 4.89727,
+   "cats": [
+    "museum"
+   ],
+   "pop": 73,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://sexmuseumamsterdam.nl/",
+   "wikidata": "Q3329876"
+  },
+  {
+   "id": "n12837827701",
+   "name": {
+    "de": "Museum Ons’ Lieve Heer op Solder",
+    "tr": "Ons' Lieve Heer op Solder",
+    "en": "Our Lord in the Attic"
+   },
+   "lat": 52.37517,
+   "lon": 4.89937,
+   "cats": [
+    "museum"
+   ],
+   "pop": 71,
+   "visit": 90,
+   "hours": "Mo-Sa 10:00-17:00; Su 13:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.opsolder.nl/",
+   "wikidata": "Q493160"
+  },
+  {
+   "id": "w145953534",
+   "name": {
+    "de": "Blumenmarkt",
+    "tr": "Bloemenmarkt",
+    "en": "Flower Market"
+   },
+   "lat": 52.36695,
+   "lon": 4.8914,
+   "cats": [
+    "monument",
+    "market",
+    "food"
+   ],
+   "pop": 69,
+   "visit": 45,
+   "hours": "Mo-Sa 09:00-17:30; Su 11:30-17:30",
+   "week": [
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      690,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q643079"
+  },
+  {
+   "id": "r15419235",
+   "name": {
+    "de": "Amsterdam Noord",
+    "tr": "Noord",
+    "en": "Amsterdam-Noord"
+   },
+   "lat": 52.39945,
+   "lon": 4.96744,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 70,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q478607"
+  },
+  {
+   "id": "r17933488",
+   "name": {
+    "de": "Zuidas",
+    "tr": "Zuidas",
+    "en": "Zuidas"
+   },
+   "lat": 52.33829,
+   "lon": 4.87478,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 72,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2984693"
+  },
+  {
+   "id": "n1503919213",
+   "name": {
+    "de": "Neumarkt",
+    "tr": "Nieuwmarkt",
+    "en": "New Market"
+   },
+   "lat": 52.37255,
+   "lon": 4.90009,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 67,
+   "visit": 45,
+   "hours": "Mo-Fr 10:00-18:30; Sa 09:00-18:30; Su 09:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      540,
+      1110
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://amsterdamnieuwmarkt.nl/markt/",
+   "wikidata": "Q1568693"
+  },
+  {
+   "id": "n1864174167",
+   "name": {
+    "de": "Amsterdam-Centrum",
+    "tr": "Centrum",
+    "en": "Amsterdam-Centrum"
+   },
+   "lat": 52.36824,
+   "lon": 4.90066,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 70,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q478282"
+  },
+  {
+   "id": "n6693415585",
+   "name": {
+    "de": "Jordaan",
+    "tr": "Jordaan",
+    "en": "Jordaan"
+   },
+   "lat": 52.37542,
+   "lon": 4.8811,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 72,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1401387"
+  },
+  {
+   "id": "n12662916563",
+   "name": {
+    "de": "Eye Filmmuseum",
+    "tr": "Hollanda film müzesi",
+    "en": "Eye Filmmuseum"
+   },
+   "lat": 52.38434,
+   "lon": 4.90081,
+   "cats": [
+    "museum"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.eyefilm.nl/",
+   "wikidata": "Q1538389"
+  },
+  {
+   "id": "w174996833",
+   "name": {
+    "de": "Konkathedrale St. Nikolaus",
+    "tr": "Co-kathedrale Basiliek van Sint Nicolaas",
+    "en": "Church of St Nicholas"
+   },
+   "lat": 52.37643,
+   "lon": 4.90115,
+   "cats": [
+    "religion"
+   ],
+   "pop": 73,
+   "visit": 30,
+   "hours": "Su-Mo 12:00-15:00; Tu-Sa 11:00-16:00",
+   "week": [
+    [
+     [
+      720,
+      900
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://nicolaas-parochie.nl/",
+   "wikidata": "Q1350750"
+  },
+  {
+   "id": "n1310974825",
+   "name": {
+    "de": "Hash Marihuana & Hemp Museum",
+    "tr": "Marihuana Müzesi",
+    "en": "Hash Marihuana & Hemp Museum"
+   },
+   "lat": 52.37176,
+   "lon": 4.89696,
+   "cats": [
+    "museum"
+   ],
+   "pop": 64,
+   "visit": 90,
+   "hours": "10:00-22:00",
+   "week": [
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://hashmuseum.com/amsterdam",
+   "wikidata": "Q3783595"
+  },
+  {
+   "id": "n2725914421",
+   "name": {
+    "de": "Katzenmuseum",
+    "tr": "Kattenkabinet",
+    "en": "Cat Cabinet"
+   },
+   "lat": 52.36561,
+   "lon": 4.89155,
+   "cats": [
+    "museum"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": "Sa,Su 12:00-17:00; Mo-Fr 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.kattenkabinet.nl/",
+   "wikidata": "Q2916386"
+  },
+  {
+   "id": "n4189892857",
+   "name": {
+    "de": "Amsterdam West",
+    "tr": "West",
+    "en": "Amsterdam-West"
+   },
+   "lat": 52.36722,
+   "lon": 4.86873,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 65,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q478621"
+  },
+  {
+   "id": "w451443669",
+   "name": {
+    "de": "Blauwbrug",
+    "tr": "Blauwbrug",
+    "en": "Blauwbrug"
+   },
+   "lat": 52.36636,
+   "lon": 4.90088,
+   "cats": [
+    "view"
+   ],
+   "pop": 62,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q883126"
+  },
+  {
+   "id": "r15419239",
+   "name": {
+    "de": "Amsterdam Zuid",
+    "tr": "Zuid",
+    "en": "Amsterdam-Zuid"
+   },
+   "lat": 52.34173,
+   "lon": 4.86605,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 69,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q478636"
+  },
+  {
+   "id": "n34050744",
+   "name": {
+    "de": "Museum Willet-Holthuysen",
+    "tr": "Willet-Holthuysen",
+    "en": "Museum Willet-Holthuysen"
+   },
+   "lat": 52.3656,
+   "lon": 4.89902,
+   "cats": [
+    "museum"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-17:00; Sa-Su 11:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.willetholthuysen.nl/",
+   "wikidata": "Q1886176"
+  },
+  {
+   "id": "n2817515795",
+   "name": {
+    "de": "Heineken Experience",
+    "tr": "Heineken Experience",
+    "en": "Heineken Experience"
+   },
+   "lat": 52.35784,
+   "lon": 4.89178,
+   "cats": [
+    "museum"
+   ],
+   "pop": 67,
+   "visit": 90,
+   "hours": "Mo-Th 10:30-19:30; Fr-Su 10:30-21:00",
+   "week": [
+    [
+     [
+      630,
+      1170
+     ]
+    ],
+    [
+     [
+      630,
+      1170
+     ]
+    ],
+    [
+     [
+      630,
+      1170
+     ]
+    ],
+    [
+     [
+      630,
+      1170
+     ]
+    ],
+    [
+     [
+      630,
+      1260
+     ]
+    ],
+    [
+     [
+      630,
+      1260
+     ]
+    ],
+    [
+     [
+      630,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://heineken.com/Heineken-Experience",
+   "wikidata": "Q2087161"
+  },
+  {
+   "id": "n3609485550",
+   "name": {
+    "de": "Amsterdam-Oost",
+    "tr": "Oost",
+    "en": "Amsterdam-Oost"
+   },
+   "lat": 52.35181,
+   "lon": 4.93055,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 66,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q478608"
+  },
+  {
+   "id": "n4383681597",
+   "name": {
+    "de": "Micropia",
+    "tr": "Micropia",
+    "en": "Micropia"
+   },
+   "lat": 52.36689,
+   "lon": 4.91269,
+   "cats": [
+    "museum"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.micropia.nl/",
+   "wikidata": "Q18169481"
+  },
+  {
+   "id": "w168680619",
+   "name": {
+    "de": "Nationalmonument",
+    "tr": "Nationaal Monument",
+    "en": "National Monument"
+   },
+   "lat": 52.37282,
+   "lon": 4.89369,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 70,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q473851"
+  },
+  {
+   "id": "w220961710",
+   "name": {
+    "de": "Noorderkerk",
+    "tr": "Noorderkerk",
+    "en": "Noorderkerk"
+   },
+   "lat": 52.37964,
+   "lon": 4.88643,
+   "cats": [
+    "religion"
+   ],
+   "pop": 61,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.noorderkerk.org/diensten/algemene-informatie-over-de-diensten",
+   "wikidata": "Q613854"
+  },
+  {
+   "id": "w1231991755",
+   "name": {
+    "de": "Leidseplein",
+    "tr": "Leidseplein",
+    "en": "Leiden Square"
+   },
+   "lat": 52.36397,
+   "lon": 4.88233,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 70,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1409805"
+  },
+  {
+   "id": "n440419242",
+   "name": {
+    "de": "Verzetsmuseum Amsterdam",
+    "tr": "Verzetsmuseum",
+    "en": "Dutch Resistance Museum"
+   },
+   "lat": 52.36781,
+   "lon": 4.91273,
+   "cats": [
+    "museum"
+   ],
+   "pop": 63,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-17:00; Sa,Su 11:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.verzetsmuseum.org/",
+   "wikidata": "Q828307"
+  },
+  {
+   "id": "n441327444",
+   "name": {
+    "de": "Het Schip",
+    "tr": "Museum Het Schip",
+    "en": "Het Schip"
+   },
+   "lat": 52.39049,
+   "lon": 4.87373,
+   "cats": [
+    "museum"
+   ],
+   "pop": 64,
+   "visit": 90,
+   "hours": "Tu-Su 11:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.hetschip.nl",
+   "wikidata": "Q1616115"
+  },
+  {
+   "id": "w57857390",
+   "name": {
+    "de": "Stadtwaage (Antoniustor)",
+    "tr": "Waag",
+    "en": "Waag, Amsterdam"
+   },
+   "lat": 52.37279,
+   "lon": 4.9002,
+   "cats": [
+    "monument"
+   ],
+   "pop": 67,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2466999"
+  },
+  {
+   "id": "w114120359",
+   "name": {
+    "de": "Südkirche",
+    "tr": "Zuiderkerk",
+    "en": "Zuiderkerk"
+   },
+   "lat": 52.37029,
+   "lon": 4.89975,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 64,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q228629"
+  },
+  {
+   "id": "w267123478",
+   "name": {
+    "de": "De Krijtberg",
+    "tr": "Sint-Franciscus Xaveriuskerk",
+    "en": "De Krijtberg"
+   },
+   "lat": 52.36778,
+   "lon": 4.88807,
+   "cats": [
+    "religion"
+   ],
+   "pop": 63,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1180056"
+  },
+  {
+   "id": "r7112728",
+   "name": {
+    "de": "Albert Cuyp",
+    "tr": "Albert Cuyp-markt",
+    "en": "Albert Cuyp market"
+   },
+   "lat": 52.35605,
+   "lon": 4.89497,
+   "cats": [
+    "monument",
+    "market",
+    "food"
+   ],
+   "pop": 66,
+   "visit": 45,
+   "hours": "Mo-Sa 09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://albertcuyp-markt.amsterdam/",
+   "wikidata": "Q2342892"
+  },
+  {
+   "id": "r15419237",
+   "name": {
+    "de": "Westpoort",
+    "tr": "Westpoort",
+    "en": "Westpoort"
+   },
+   "lat": 52.41148,
+   "lon": 4.80732,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 60,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q175120"
+  },
+  {
+   "id": "r15419238",
+   "name": {
+    "de": "Amsterdam Nieuw-West",
+    "tr": "Nieuw-West",
+    "en": "Amsterdam Nieuw-West"
+   },
+   "lat": 52.3636,
+   "lon": 4.80266,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 64,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q478593"
+  },
+  {
+   "id": "n34050759",
+   "name": {
+    "de": "Museum Van Loon",
+    "tr": "Museum Van Loon",
+    "en": "Museum Van Loon"
+   },
+   "lat": 52.36346,
+   "lon": 4.89338,
+   "cats": [
+    "museum"
+   ],
+   "pop": 63,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-17:00; Dec 24,31 10:00-15:00; Apr 27,Dec 25,Jan 1 off",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museumvanloon.nl/",
+   "wikidata": "Q2191110"
+  },
+  {
+   "id": "w57858502",
+   "name": {
+    "de": "Alte Börse",
+    "tr": "Beurs van Berlage",
+    "en": "Berlage's Stock Market"
+   },
+   "lat": 52.37505,
+   "lon": 4.89628,
+   "cats": [
+    "monument"
+   ],
+   "pop": 67,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.beursvanberlage.com/",
+   "wikidata": "Q851200"
+  },
+  {
+   "id": "w57864086",
+   "name": {
+    "de": "Montelbaanstoren",
+    "tr": "Montelbaanstoren",
+    "en": "Montelbaanstoren"
+   },
+   "lat": 52.37204,
+   "lon": 4.90566,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 61,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1946061"
+  },
+  {
+   "id": "r17927799",
+   "name": {
+    "de": "Amsterdamer Grachtengürtel",
+    "tr": "Grachtengordel",
+    "en": "Grachtengordel"
+   },
+   "lat": 52.37102,
+   "lon": 4.89232,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 67,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q478707"
+  },
+  {
+   "id": "n432506873",
+   "name": {
+    "de": "Hollandsche Schouwburg",
+    "tr": "Hollandsche Schouwburg",
+    "en": "Hollandsche Schouwburg"
+   },
+   "lat": 52.36644,
+   "lon": 4.91115,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 59,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.hollandscheschouwburg.nl/en",
+   "wikidata": "Q2206529"
+  },
+  {
+   "id": "w215571711",
+   "name": {
+    "de": "Westermoskee",
+    "tr": "Ayasofya Camii",
+    "en": "Westermoskee"
+   },
+   "lat": 52.36621,
+   "lon": 4.86063,
+   "cats": [
+    "religion"
+   ],
+   "pop": 62,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://westermoskee.nl/",
+   "wikidata": "Q2187049"
+  },
+  {
+   "id": "n1611202845",
+   "name": {
+    "de": "Mozes en Aäronkerk",
+    "tr": "Mozes en Aäronkerk",
+    "en": "Mozes en Aäronkerk"
+   },
+   "lat": 52.36826,
+   "lon": 4.9032,
+   "cats": [
+    "religion"
+   ],
+   "pop": 60,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.santegidio.nl/amsterdam",
+   "wikidata": "Q1125814"
+  },
+  {
+   "id": "n2816504554",
+   "name": {
+    "de": "Moco Museum",
+    "tr": "Moco Museum",
+    "en": "Moco Museum"
+   },
+   "lat": 52.35872,
+   "lon": 4.88196,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": "Mo-Th, Su 09:00-19:00; Fr, Sa 09:00-20:00",
+   "week": [
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://mocomuseum.com/",
+   "wikidata": "Q26832671"
+  },
+  {
+   "id": "w26658363",
+   "name": {
+    "de": "Beginenhof",
+    "tr": "Begijnhof",
+    "en": "Begijnhof"
+   },
+   "lat": 52.36944,
+   "lon": 4.89007,
+   "cats": [
+    "monument"
+   ],
+   "pop": 68,
+   "visit": 25,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1629214"
+  },
+  {
+   "id": "n359758014",
+   "name": {
+    "de": "Watergraafsmeer",
+    "tr": "Watergraafsmeer",
+    "en": "Watergraafsmeer"
+   },
+   "lat": 52.34981,
+   "lon": 4.9383,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 58,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1936132"
+  },
+  {
+   "id": "n4734528821",
+   "name": {
+    "de": "Oost-Indisch Huis",
+    "tr": "Oost-Indisch Huis",
+    "en": "Dutch East Indian Company"
+   },
+   "lat": 52.371,
+   "lon": 4.89803,
+   "cats": [
+    "monument"
+   ],
+   "pop": 61,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2223310"
+  },
+  {
+   "id": "n10262832585",
+   "name": {
+    "de": "De Pijp",
+    "tr": "De Pijp",
+    "en": "De Pijp"
+   },
+   "lat": 52.35335,
+   "lon": 4.89696,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 65,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q163319"
+  },
+  {
+   "id": "w26341034",
+   "name": {
+    "de": "Spui",
+    "tr": "Spui",
+    "en": "Spui"
+   },
+   "lat": 52.36879,
+   "lon": 4.88985,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 60,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q281703"
+  },
+  {
+   "id": "w57859248",
+   "name": {
+    "de": "Schreierstoren",
+    "tr": "Schreierstoren",
+    "en": "Weepers' Tower"
+   },
+   "lat": 52.37636,
+   "lon": 4.90224,
+   "cats": [
+    "monument"
+   ],
+   "pop": 58,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q610402"
+  },
+  {
+   "id": "w455467181",
+   "name": {
+    "de": "Python-Brücke",
+    "tr": "Pythonbrug",
+    "en": "Python Bridge"
+   },
+   "lat": 52.37301,
+   "lon": 4.94889,
+   "cats": [
+    "monument"
+   ],
+   "pop": 59,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1912236"
+  },
+  {
+   "id": "n2720969403",
+   "name": {
+    "de": "Amsterdam Tulip Museum",
+    "tr": "Amsterdam Tulip Museum",
+    "en": "Amsterdam Tulip Museum"
+   },
+   "lat": 52.37632,
+   "lon": 4.88418,
+   "cats": [
+    "museum"
+   ],
+   "pop": 53,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://amsterdamtulipmuseum.com",
+   "wikidata": "Q2020907"
+  },
+  {
+   "id": "n2742884279",
+   "name": {
+    "de": "National Holocaust Museum",
+    "tr": "Nationaal Holocaustmuseum",
+    "en": "National Holocaust Museum"
+   },
+   "lat": 52.36687,
+   "lon": 4.91101,
+   "cats": [
+    "museum"
+   ],
+   "pop": 56,
+   "visit": 90,
+   "hours": "10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://jck.nl/locatie/nationaal-holocaustmuseum",
+   "wikidata": "Q26822174"
+  },
+  {
+   "id": "n8175901360",
+   "name": {
+    "de": "Plantagebuurt",
+    "tr": "Plantage",
+    "en": "Plantage"
+   },
+   "lat": 52.3657,
+   "lon": 4.91366,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 54,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q988087"
+  },
+  {
+   "id": "n8222700976",
+   "name": {
+    "de": "Java-eiland",
+    "tr": "Java-eiland",
+    "en": "Java-eiland"
+   },
+   "lat": 52.3784,
+   "lon": 4.92988,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 56,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q916990"
+  },
+  {
+   "id": "n11964914826",
+   "name": {
+    "de": "Madame Tussauds Amsterdam",
+    "tr": "Madame Tussauds Amsterdam",
+    "en": "Madame Tussauds Amsterdam"
+   },
+   "lat": 52.37259,
+   "lon": 4.89259,
+   "cats": [
+    "museum"
+   ],
+   "pop": 58,
+   "visit": 90,
+   "hours": "Mo-Su 09:30-19:30",
+   "week": [
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.madametussauds.com/amsterdam",
+   "wikidata": "Q3275333"
+  },
+  {
+   "id": "w4366722",
+   "name": {
+    "de": "Oosterpark",
+    "tr": "Oosterpark",
+    "en": "Oosterpark"
+   },
+   "lat": 52.36022,
+   "lon": 4.92042,
+   "cats": [
+    "park"
+   ],
+   "pop": 55,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2718912"
+  },
+  {
+   "id": "w6316270",
+   "name": {
+    "de": "Sarphatipark",
+    "tr": "Sarphatipark",
+    "en": "Sarphatipark"
+   },
+   "lat": 52.35442,
+   "lon": 4.89639,
+   "cats": [
+    "park"
+   ],
+   "pop": 55,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q645372"
+  },
+  {
+   "id": "w314540466",
+   "name": {
+    "de": "Dappermarkt",
+    "tr": "Dappermarkt",
+    "en": "Dappermarkt"
+   },
+   "lat": 52.36315,
+   "lon": 4.92729,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 50,
+   "visit": 45,
+   "hours": "Mo-Sa 09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.dappermarkt.nl",
+   "wikidata": "Q1165557"
+  },
+  {
+   "id": "n250624672",
+   "name": {
+    "de": "foam",
+    "tr": "foam",
+    "en": "Foam Fotografiemuseum Amsterdam"
+   },
+   "lat": 52.36399,
+   "lon": 4.89326,
+   "cats": [
+    "museum"
+   ],
+   "pop": 52,
+   "visit": 90,
+   "hours": "Sa-We 10:00-18:00; Th-Fr 10:00-21:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.foam.org/",
+   "wikidata": "Q5422840"
+  },
+  {
+   "id": "n419147448",
+   "name": {
+    "de": "De Baarsjes",
+    "tr": "De Baarsjes",
+    "en": "De Baarsjes"
+   },
+   "lat": 52.36893,
+   "lon": 4.85638,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 51,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1002859"
+  },
+  {
+   "id": "n4952719221",
+   "name": {
+    "de": "Ruiterstandbeeld van Koningin Wilhelmina",
+    "tr": "Ruiterstandbeeld van Koningin Wilhelmina",
+    "en": "Equestrian statue of Queen Wilhelmina"
+   },
+   "lat": 52.36918,
+   "lon": 4.89231,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 51,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1993531"
+  },
+  {
+   "id": "n8173258784",
+   "name": {
+    "de": "Lastage",
+    "tr": "Nieuwmarkt/Lastage",
+    "en": "Lastage"
+   },
+   "lat": 52.37218,
+   "lon": 4.90635,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 51,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q986054"
+  },
+  {
+   "id": "n8335928712",
+   "name": {
+    "de": "Pipe-Museum-Amsterdam",
+    "tr": "Pijpenkabinet",
+    "en": "Amsterdam Pipe Museum"
+   },
+   "lat": 52.36412,
+   "lon": 4.88534,
+   "cats": [
+    "museum"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": "Mo-Sa 12:00-18:00",
+   "week": [
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.pipemuseum.nl",
+   "wikidata": "Q2218690"
+  },
+  {
+   "id": "w7371675",
+   "name": {
+    "de": "Warmoesstraat",
+    "tr": "Warmoesstraat",
+    "en": "Warmoesstraat"
+   },
+   "lat": 52.37407,
+   "lon": 4.8963,
+   "cats": [
+    "monument"
+   ],
+   "pop": 28,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q389909"
+  },
+  {
+   "id": "w57862594",
+   "name": {
+    "de": "Amstelkerk",
+    "tr": "Christelijke Gereformeerde Kerk - Amstelkerk",
+    "en": "Amstelkerk"
+   },
+   "lat": 52.36232,
+   "lon": 4.89663,
+   "cats": [
+    "religion"
+   ],
+   "pop": 28,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.amstelgemeente.nl",
+   "wikidata": "Q478190"
+  },
+  {
+   "id": "w57863677",
+   "name": {
+    "de": "Scheepvaarthuis",
+    "tr": "Scheepvaarthuis",
+    "en": "The Shipping House"
+   },
+   "lat": 52.37432,
+   "lon": 4.90413,
+   "cats": [
+    "monument"
+   ],
+   "pop": 28,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2078885"
+  },
+  {
+   "id": "w177431282",
+   "name": {
+    "de": "NDSM",
+    "tr": "NDSM",
+    "en": "NDSM"
+   },
+   "lat": 52.40068,
+   "lon": 4.89254,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 28,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.ndsm.nl",
+   "wikidata": "Q16665958"
+  },
+  {
+   "id": "w266604553",
+   "name": {
+    "de": "Huis met de hoofden",
+    "tr": "Het Huis met den Hoofden",
+    "en": "Huis met de Hoofden"
+   },
+   "lat": 52.37638,
+   "lon": 4.88746,
+   "cats": [
+    "monument"
+   ],
+   "pop": 28,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q961901"
+  },
+  {
+   "id": "w266903909",
+   "name": {
+    "de": "De Papegaai",
+    "tr": "De Papegaai",
+    "en": "De Papegaai"
+   },
+   "lat": 52.37118,
+   "lon": 4.89152,
+   "cats": [
+    "religion"
+   ],
+   "pop": 28,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.nicolaas-parochie.nl/papegaai/",
+   "wikidata": "Q2102894"
+  },
+  {
+   "id": "w276303116",
+   "name": {
+    "de": "El Tawheed",
+    "tr": "El Tawheed",
+    "en": "El Tawheed Mosque"
+   },
+   "lat": 52.36777,
+   "lon": 4.8639,
+   "cats": [
+    "religion"
+   ],
+   "pop": 28,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q526708"
+  },
+  {
+   "id": "r17933468",
+   "name": {
+    "de": "Amsterdam Oud-Zuid",
+    "tr": "Oud-Zuid",
+    "en": "Amsterdam Oud-Zuid"
+   },
+   "lat": 52.35006,
+   "lon": 4.86444,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 28,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q478614"
+  },
+  {
+   "id": "n251528292",
+   "name": {
+    "de": "The Amsterdam Dungeon",
+    "tr": "The Amsterdam Dungeon",
+    "en": "The Amsterdam Dungeon"
+   },
+   "lat": 52.3702,
+   "lon": 4.89217,
+   "cats": [
+    "monument"
+   ],
+   "pop": 26,
+   "visit": 25,
+   "hours": "Su-Th 11:00-18:00; Fr-Sa 11:00-19:00",
+   "week": [
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.thedungeons.com/amsterdam/en/",
+   "wikidata": "Q2134254"
+  },
+  {
+   "id": "n1135509041",
+   "name": {
+    "de": "Torture Museum",
+    "tr": "Torture Museum",
+    "en": "Torture Museum"
+   },
+   "lat": 52.36729,
+   "lon": 4.89067,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": "10:00-23:00",
+   "week": [
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.torturemuseum.org",
+   "wikidata": "Q17146713"
+  },
+  {
+   "id": "n2737805178",
+   "name": {
+    "de": "Six Collection",
+    "tr": "Collectie Six",
+    "en": "Six Collection"
+   },
+   "lat": 52.36505,
+   "lon": 4.90068,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": "\"only after reservation\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://collectiesix.nl",
+   "wikidata": "Q2370540"
+  },
+  {
+   "id": "n2741083668",
+   "name": {
+    "de": "ARCAM",
+    "tr": "Arcam",
+    "en": "ARCAM"
+   },
+   "lat": 52.37151,
+   "lon": 4.91247,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": "Tu-Su 13:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.arcam.nl/",
+   "wikidata": "Q2098441"
+  },
+  {
+   "id": "n2839358054",
+   "name": {
+    "de": "Nederlands Uitvaart Museum Tot Zover",
+    "tr": "Tot Zover",
+    "en": "Funerary museum"
+   },
+   "lat": 52.34608,
+   "lon": 4.93831,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": "We-Su 11:00-17:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.totzover.nl/",
+   "wikidata": "Q2383603"
+  },
+  {
+   "id": "n6879975256",
+   "name": {
+    "de": "Betondorp",
+    "tr": "Betondorp",
+    "en": "Betondorp"
+   },
+   "lat": 52.34041,
+   "lon": 4.94317,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q582916"
+  },
+  {
+   "id": "n8174360194",
+   "name": {
+    "de": "Oostelijke Eilanden",
+    "tr": "Oostelijke Eilanden",
+    "en": "Oostelijke Eilanden"
+   },
+   "lat": 52.37155,
+   "lon": 4.92184,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q986118"
+  },
+  {
+   "id": "n8222700975",
+   "name": {
+    "de": "KNSM-eiland",
+    "tr": "KNSM-eiland",
+    "en": "KNSM Island"
+   },
+   "lat": 52.37711,
+   "lon": 4.94313,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q993131"
+  },
+  {
+   "id": "n8375552618",
+   "name": {
+    "de": "Kinkerbuurt",
+    "tr": "Kinkerbuurt",
+    "en": "Kinkerbuurt"
+   },
+   "lat": 52.36812,
+   "lon": 4.8662,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1742210"
+  },
+  {
+   "id": "n12232827856",
+   "name": {
+    "de": "Houthaven",
+    "tr": "Houthaven",
+    "en": "Houthaven"
+   },
+   "lat": 52.39353,
+   "lon": 4.87967,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1886567"
+  },
+  {
+   "id": "w23935953",
+   "name": {
+    "de": "Westerpark",
+    "tr": "Westerpark",
+    "en": "Westerpark"
+   },
+   "lat": 52.38727,
+   "lon": 4.87231,
+   "cats": [
+    "park"
+   ],
+   "pop": 26,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2187279"
+  },
+  {
+   "id": "w26037982",
+   "name": {
+    "de": "Beatrixpark",
+    "tr": "Beatrixpark",
+    "en": "Beatrixpark"
+   },
+   "lat": 52.34273,
+   "lon": 4.88179,
+   "cats": [
+    "park"
+   ],
+   "pop": 26,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1845531"
+  },
+  {
+   "id": "w26991959",
+   "name": {
+    "de": "Burgwallen Oude Zijde",
+    "tr": "Burgwallen-Oude Zijde",
+    "en": "Burgwallen Oude Zijde"
+   },
+   "lat": 52.37205,
+   "lon": 4.8972,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q986143"
+  },
+  {
+   "id": "w57858493",
+   "name": {
+    "de": "Engelse kerk",
+    "tr": "Engelse kerk",
+    "en": "English Reformed Church"
+   },
+   "lat": 52.36933,
+   "lon": 4.89013,
+   "cats": [
+    "religion"
+   ],
+   "pop": 26,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2906260"
+  },
+  {
+   "id": "w158206091",
+   "name": {
+    "de": "Wallonische Kirche",
+    "tr": "Waalse kerk",
+    "en": "Walloon Church"
+   },
+   "lat": 52.37103,
+   "lon": 4.89735,
+   "cats": [
+    "religion"
+   ],
+   "pop": 26,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2410708"
+  },
+  {
+   "id": "w174193863",
+   "name": {
+    "de": "Bartolottihaus",
+    "tr": "Huis Bartolotti",
+    "en": "Huis Bartolotti"
+   },
+   "lat": 52.37407,
+   "lon": 4.88672,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": "Th-Sa 10:00-16:00; Su 12:00-16:00",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museumhuizen.nl/nl/huis-bartolotti",
+   "wikidata": "Q2205055"
+  },
+  {
+   "id": "w219166975",
+   "name": {
+    "de": "Flevopark",
+    "tr": "Flevopark",
+    "en": "Flevopark"
+   },
+   "lat": 52.3619,
+   "lon": 4.95065,
+   "cats": [
+    "park"
+   ],
+   "pop": 26,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2335366"
+  },
+  {
+   "id": "r17927103",
+   "name": {
+    "de": "Rivierenbuurt",
+    "tr": "Rivierenbuurt",
+    "en": "Rivierenbuurt"
+   },
+   "lat": 52.34291,
+   "lon": 4.89936,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2155656"
+  },
+  {
+   "id": "n292367162",
+   "name": {
+    "de": "Begijnhofkapel",
+    "tr": "Begijnhofkapel",
+    "en": "Begijnhof Chapel"
+   },
+   "lat": 52.3693,
+   "lon": 4.88961,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://begijnhofkapelamsterdam.nl/",
+   "wikidata": "Q2740663"
+  },
+  {
+   "id": "n1293163366",
+   "name": {
+    "de": "Multatuli Museum",
+    "tr": "Multatuli Museum",
+    "en": "Multatuli Museum"
+   },
+   "lat": 52.37749,
+   "lon": 4.89113,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Fr 10:00-17:00, Sa-Su 12:00-17:00, PH off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.multatuli-museum.nl",
+   "wikidata": "Q18169482"
+  },
+  {
+   "id": "n1299850584",
+   "name": {
+    "de": "Max Euwe Centrum",
+    "tr": "Max Euwe Centrum",
+    "en": "Max Euwe Centrum"
+   },
+   "lat": 52.36272,
+   "lon": 4.88291,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Tu-Sa 12:00-16:00",
+   "week": [
+    [],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.maxeuwe.nl/",
+   "wikidata": "Q2533298"
+  },
+  {
+   "id": "n2506549948",
+   "name": {
+    "de": "Gerard Dou Synagoge",
+    "tr": "Gerard Dou Synagogue",
+    "en": "Gerard Dou Synagogue"
+   },
+   "lat": 52.35706,
+   "lon": 4.89786,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.gerard-dou.nl/",
+   "wikidata": "Q9349121"
+  },
+  {
+   "id": "n7800877214",
+   "name": {
+    "de": "Embassy of the Free Mind",
+    "tr": "Embassy of the Free Mind",
+    "en": "Embassy of the Free Mind"
+   },
+   "lat": 52.37634,
+   "lon": 4.88745,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "We-Su 10:00-17:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://embassyofthefreemind.com",
+   "wikidata": "Q56452182"
+  },
+  {
+   "id": "n8174088157",
+   "name": {
+    "de": "Rapenburg",
+    "tr": "Rapenburg",
+    "en": "Rapenburg"
+   },
+   "lat": 52.37168,
+   "lon": 4.90901,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q996935"
+  },
+  {
+   "id": "n8375516781",
+   "name": {
+    "de": "Frederik Hendrikbuurt",
+    "tr": "Frederik Hendrikbuurt",
+    "en": "Frederik Hendrikbuurt"
+   },
+   "lat": 52.37623,
+   "lon": 4.87374,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2102762"
+  },
+  {
+   "id": "n12094773064",
+   "name": {
+    "de": "Stadionbuurt",
+    "tr": "Stadionbuurt",
+    "en": "Stadionbuurt"
+   },
+   "lat": 52.3439,
+   "lon": 4.85772,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2326184"
+  },
+  {
+   "id": "n12094799933",
+   "name": {
+    "de": "Apollobuurt",
+    "tr": "Apollobuurt",
+    "en": "Apollobuurt"
+   },
+   "lat": 52.34696,
+   "lon": 4.87693,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q64586"
+  },
+  {
+   "id": "w23108728",
+   "name": {
+    "de": "Hollandsche Manege",
+    "tr": "Hollandsche Manege",
+    "en": "Dutch Equestrian School Museum Hollandsche Manege"
+   },
+   "lat": 52.36128,
+   "lon": 4.87187,
+   "cats": [
+    "monument"
+   ],
+   "pop": 24,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://dehollandschemanege.nl/",
+   "wikidata": "Q2191087"
+  },
+  {
+   "id": "w33202039",
+   "name": {
+    "de": "Haarlemmerpoort",
+    "tr": "Haarlemmerpoort",
+    "en": "Haarlemmerpoort"
+   },
+   "lat": 52.38497,
+   "lon": 4.88308,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 24,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2343931"
+  },
+  {
+   "id": "w219135653",
+   "name": {
+    "de": "Indisches Viertel",
+    "tr": "Indische Buurt",
+    "en": "Indische Buurt"
+   },
+   "lat": 52.36219,
+   "lon": 4.93963,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1661514"
+  },
+  {
+   "id": "w410270082",
+   "name": {
+    "de": "Amsterdam Oud-West",
+    "tr": "Oud-West",
+    "en": "Amsterdam Oud-West"
+   },
+   "lat": 52.36475,
+   "lon": 4.86797,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q478612"
+  },
+  {
+   "id": "w585781666",
+   "name": {
+    "de": "Chinatown",
+    "tr": "Chinatown",
+    "en": "Chinatown"
+   },
+   "lat": 52.37331,
+   "lon": 4.90062,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1073613"
+  },
+  {
+   "id": "w1304057167",
+   "name": {
+    "de": "Amsteldorp",
+    "tr": "Amsteldorp",
+    "en": "Amsteldorp"
+   },
+   "lat": 52.3436,
+   "lon": 4.92495,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q478185"
+  },
+  {
+   "id": "r14035050",
+   "name": {
+    "de": "Rembrandtpark",
+    "tr": "Rembrandtpark",
+    "en": "Rembrandtpark"
+   },
+   "lat": 52.36259,
+   "lon": 4.84683,
+   "cats": [
+    "park"
+   ],
+   "pop": 24,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3460619"
+  },
+  {
+   "id": "r17920099",
+   "name": {
+    "de": "Museumkwartier",
+    "tr": "Museumkwartier",
+    "en": "Museumkwartier"
+   },
+   "lat": 52.35526,
+   "lon": 4.87643,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2242438"
+  },
+  {
+   "id": "n34050787",
+   "name": {
+    "de": "Theo Thijssen Museum",
+    "tr": "Theo Thijssen Museum",
+    "en": "Theo Thijssen Museum"
+   },
+   "lat": 52.37552,
+   "lon": 4.88269,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Th-Su 12:00-17:00",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://theothijssenmuseum.nl",
+   "wikidata": "Q111154596"
+  },
+  {
+   "id": "n1588299492",
+   "name": {
+    "de": "Fatih-Moschee",
+    "tr": "Fatih Camii",
+    "en": "Fatih Mosque"
+   },
+   "lat": 52.37305,
+   "lon": 4.87848,
+   "cats": [
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q674125"
+  },
+  {
+   "id": "n1727571380",
+   "name": {
+    "de": "Woonboot-Museum",
+    "tr": "Houseboat Museum",
+    "en": "Houseboat Museum"
+   },
+   "lat": 52.37015,
+   "lon": 4.8826,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.houseboatmuseum.nl",
+   "wikidata": "Q14544962"
+  },
+  {
+   "id": "n1982750021",
+   "name": {
+    "de": "Pianola Museum",
+    "tr": "Pianola Museum",
+    "en": "Pianola Museum"
+   },
+   "lat": 52.37862,
+   "lon": 4.88364,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Fr,Sa 13:00-17:00; Su 13:00-16:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.pianola.nl",
+   "wikidata": "Q15124806"
+  },
+  {
+   "id": "n2506563644",
+   "name": {
+    "de": "Museum De Dageraad",
+    "tr": "Museum De Dageraad",
+    "en": "De Dageraad"
+   },
+   "lat": 52.34986,
+   "lon": 4.89904,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Th-Su 13:00-17:00",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.dedageraad.nl",
+   "wikidata": "Q17234586"
+  },
+  {
+   "id": "n2631625098",
+   "name": {
+    "de": "Electric Ladyland",
+    "tr": "Electric Ladyland",
+    "en": "Electric Ladyland"
+   },
+   "lat": 52.37562,
+   "lon": 4.8808,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Tu-Sa 14:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "http://electric-lady-land.com/",
+   "wikidata": "Q41574019"
+  },
+  {
+   "id": "n2721942970",
+   "name": {
+    "de": "Felix Meritis",
+    "tr": "Felix Meritis",
+    "en": "Felix Meritis"
+   },
+   "lat": 52.36999,
+   "lon": 4.88425,
+   "cats": [
+    "monument"
+   ],
+   "pop": 22,
+   "visit": 25,
+   "hours": "\"depends on the even\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://felixmeritis.nl",
+   "wikidata": "Q2920003"
+  },
+  {
+   "id": "n2724102309",
+   "name": {
+    "de": "UvA Bijzondere Collecties",
+    "tr": "UvA Bijzondere Collecties",
+    "en": "Bijzondere Collecties"
+   },
+   "lat": 52.36846,
+   "lon": 4.89324,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://bijzonderecollecties.uva.nl",
+   "wikidata": "Q2100495"
+  },
+  {
+   "id": "n2724283878",
+   "name": {
+    "de": "W139",
+    "tr": "W139",
+    "en": "W139"
+   },
+   "lat": 52.37375,
+   "lon": 4.89599,
+   "cats": [
+    "art"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://w139.nl",
+   "wikidata": "Q2429597"
+  },
+  {
+   "id": "n2742996045",
+   "name": {
+    "de": "Groote Museum",
+    "tr": "Groote Museum",
+    "en": "Groote Museum"
+   },
+   "lat": 52.36615,
+   "lon": 4.91313,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "10:00-17:00; Tu 10:00-22:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.grootemuseum.nl/",
+   "wikidata": "Q115172749"
+  },
+  {
+   "id": "n2848801798",
+   "name": {
+    "de": "Museum Amsterdam-Noord",
+    "tr": "Museum Amsterdam Noord",
+    "en": "Museum Amsterdam-Noord"
+   },
+   "lat": 52.38819,
+   "lon": 4.92601,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Th-Su 13:00-17:00; Mo-We off",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://museumamsterdamnoord.nl/",
+   "wikidata": "Q2787871"
+  },
+  {
+   "id": "n8174088167",
+   "name": {
+    "de": "Uilenburg",
+    "tr": "Uilenburg",
+    "en": "Uilenburg"
+   },
+   "lat": 52.37042,
+   "lon": 4.90474,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2695420"
+  },
+  {
+   "id": "n8175831983",
+   "name": {
+    "de": "Czaar Peterbuurt",
+    "tr": "Czaar Peterbuurt",
+    "en": "Czaar Peterbuurt"
+   },
+   "lat": 52.36907,
+   "lon": 4.9283,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1149184"
+  },
+  {
+   "id": "n8175901362",
+   "name": {
+    "de": "Kadijken",
+    "tr": "Kadijken",
+    "en": "Kadijken"
+   },
+   "lat": 52.36816,
+   "lon": 4.91859,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1156512"
+  },
+  {
+   "id": "n8188317080",
+   "name": {
+    "de": "Östliches Hafengebiet",
+    "tr": "Oostelijk Havengebied",
+    "en": "Eastern Docklands"
+   },
+   "lat": 52.37355,
+   "lon": 4.93847,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3070648"
+  },
+  {
+   "id": "n11229791447",
+   "name": {
+    "de": "Tuindorp Nieuwendam",
+    "tr": "Tuindorp Nieuwendam",
+    "en": "Tuindorp Nieuwendam"
+   },
+   "lat": 52.39115,
+   "lon": 4.94421,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2335442"
+  },
+  {
+   "id": "n11263344681",
+   "name": {
+    "de": "Floradorp",
+    "tr": "Floradorp",
+    "en": "Floradorp"
+   },
+   "lat": 52.39926,
+   "lon": 4.91621,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1429309"
+  },
+  {
+   "id": "n12094770658",
+   "name": {
+    "de": "Prinses Irenebuurt e.o.",
+    "tr": "Prinses Irenebuurt e.o.",
+    "en": "Prinses Irenebuurt"
+   },
+   "lat": 52.34281,
+   "lon": 4.87292,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2100783"
+  },
+  {
+   "id": "w4376560",
+   "name": {
+    "de": "Wertheimpark",
+    "tr": "Wertheimpark",
+    "en": "Wertheimpark"
+   },
+   "lat": 52.36787,
+   "lon": 4.90865,
+   "cats": [
+    "park"
+   ],
+   "pop": 22,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3149634"
+  },
+  {
+   "id": "w44508819",
+   "name": {
+    "de": "Stedelijk Museum",
+    "tr": "Stedelijk Museum Amsterdam",
+    "en": "Stedelijk Museum Amsterdam"
+   },
+   "lat": 52.35791,
+   "lon": 4.87984,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.stedelijk.nl/",
+   "wikidata": "Q42175133"
+  },
+  {
+   "id": "w45038672",
+   "name": {
+    "de": "Muiderpoort",
+    "tr": "Muiderpoort",
+    "en": "Muiderpoort"
+   },
+   "lat": 52.36373,
+   "lon": 4.91947,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 22,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1976404"
+  },
+  {
+   "id": "w184276223",
+   "name": {
+    "de": "Waterlandpleinbuurt",
+    "tr": "Waterlandpleinbuurt",
+    "en": "Waterlandpleinbuurt"
+   },
+   "lat": 52.39402,
+   "lon": 4.95477,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1613580"
+  },
+  {
+   "id": "w221101231",
+   "name": {
+    "de": "Frederik Hendrikplantsoen",
+    "tr": "Frederik Hendrikplantsoen",
+    "en": "Frederik Hendrikplantsoen"
+   },
+   "lat": 52.3794,
+   "lon": 4.87734,
+   "cats": [
+    "park"
+   ],
+   "pop": 22,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2550411"
+  },
+  {
+   "id": "w267091468",
+   "name": {
+    "de": "Fo Guang Shan He Hua Tempel",
+    "tr": "Fo Guang Shan He Hua Tempel",
+    "en": "He Hua Temple"
+   },
+   "lat": 52.37373,
+   "lon": 4.90008,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 30,
+   "hours": "Tu-Su 13:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://ibps.nl/he-hua-temple/",
+   "wikidata": "Q2780472"
+  },
+  {
+   "id": "w268782551",
+   "name": {
+    "de": "Uilenburger Synagoge",
+    "tr": "Uilenburger Synagoge",
+    "en": "Uilenburger synagogue"
+   },
+   "lat": 52.37018,
+   "lon": 4.90534,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.uilenburgersjoel.nl/",
+   "wikidata": "Q2802476"
+  },
+  {
+   "id": "w330724416",
+   "name": {
+    "de": "Deutzen Hofje",
+    "tr": "Deutzenhofje",
+    "en": "Deutzen Hofje"
+   },
+   "lat": 52.3628,
+   "lon": 4.89014,
+   "cats": [
+    "park"
+   ],
+   "pop": 22,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2609918"
+  },
+  {
+   "id": "w412959811",
+   "name": {
+    "de": "Tuindorp Buiksloot",
+    "tr": "Tuindorp Buiksloot",
+    "en": "Tuindorp Buiksloot"
+   },
+   "lat": 52.39282,
+   "lon": 4.92942,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1613561"
+  },
+  {
+   "id": "r12711771",
+   "name": {
+    "de": "Huis met de Kabouters",
+    "tr": "Huis met de Kabouters",
+    "en": "Huis met de Kabouters"
+   },
+   "lat": 52.356,
+   "lon": 4.90425,
+   "cats": [
+    "monument"
+   ],
+   "pop": 22,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2110563"
+  },
+  {
+   "id": "r17927142",
+   "name": {
+    "de": "Chassébuurt",
+    "tr": "Chassébuurt",
+    "en": "Chassébuurt"
+   },
+   "lat": 52.36761,
+   "lon": 4.86076,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2258555"
+  },
+  {
+   "id": "r17927147",
+   "name": {
+    "de": "Landlust",
+    "tr": "Landlust",
+    "en": "Landlust"
+   },
+   "lat": 52.37973,
+   "lon": 4.85407,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2378560"
+  },
+  {
+   "id": "n34050791",
+   "name": {
+    "de": "Allard Pierson Museum",
+    "tr": "Allard Pierson Müzesi",
+    "en": "Allard Pierson Museum"
+   },
+   "lat": 52.36881,
+   "lon": 4.89305,
+   "cats": [
+    "museum",
+    "water"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://allardpierson.nl/",
+   "wikidata": "Q1244372"
+  },
+  {
+   "id": "n280067059",
+   "name": {
+    "de": "Olympiahäuschen",
+    "tr": "Olympiahuis",
+    "en": "Noordelijk Olympisch Huisje"
+   },
+   "lat": 52.34489,
+   "lon": 4.85616,
+   "cats": [
+    "monument"
+   ],
+   "pop": 19,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q993056"
+  },
+  {
+   "id": "n561527110",
+   "name": {
+    "de": "Obrechtkerk",
+    "tr": "Obrechtkerk",
+    "en": "Obrecht church"
+   },
+   "lat": 52.35589,
+   "lon": 4.87511,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.obrechtkerk.nl/",
+   "wikidata": "Q2045005"
+  },
+  {
+   "id": "n725239190",
+   "name": {
+    "de": "Oude Lutherse Kerk",
+    "tr": "Oude Lutherse Kerk",
+    "en": "Oude Lutherse Kerk"
+   },
+   "lat": 52.36835,
+   "lon": 4.88919,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.luthersamsterdam.nl",
+   "wikidata": "Q2041637"
+  },
+  {
+   "id": "n1237228907",
+   "name": {
+    "de": "Haus Marseille, Museum für Fotografie",
+    "tr": "Huis Marseille",
+    "en": "Huis Marseille, Museum for Photography"
+   },
+   "lat": 52.36764,
+   "lon": 4.88484,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Fr-We 10:00-18:00, Th 10:00-09:00; PH off",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      540
+     ],
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.huismarseille.nl",
+   "wikidata": null
+  },
+  {
+   "id": "n2283620918",
+   "name": {
+    "de": "Oosterdokseiland",
+    "tr": "Oosterdokseiland",
+    "en": "Oosterdokseiland"
+   },
+   "lat": 52.37625,
+   "lon": 4.90731,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 19,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2538727"
+  }
+ ],
+ "fingerprint": "e628957a51df",
+ "updated": "2026-11-28"
+}

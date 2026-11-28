@@ -1,0 +1,6274 @@
+{
+ "slug": "rom",
+ "country": "IT",
+ "tz": "Europe/Rome",
+ "demo": false,
+ "name": {
+  "de": "Rom",
+  "tr": "Roma",
+  "en": "Rome"
+ },
+ "center": [
+  41.8966,
+  12.483
+ ],
+ "pois": [
+  {
+   "id": "n424311883",
+   "name": {
+    "de": "Vatikanstadt",
+    "tr": "Vatikan",
+    "en": "Vatican City"
+   },
+   "lat": 41.90349,
+   "lon": 12.45283,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 100,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q237"
+  },
+  {
+   "id": "r1834818",
+   "name": {
+    "de": "Kolosseum",
+    "tr": "Kolezyum",
+    "en": "Colosseum"
+   },
+   "lat": 41.89026,
+   "lon": 12.49237,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 93,
+   "visit": 40,
+   "hours": "Mar 29-Sep 30 08:30-19:15; Oct 01-Oct 24 08:30-18:30; Oct 25-Feb 28 08:30-16:30; Jan 01 off; Dec 25 off",
+   "week": [
+    [
+     [
+      510,
+      990
+     ]
+    ],
+    [
+     [
+      510,
+      990
+     ]
+    ],
+    [
+     [
+      510,
+      990
+     ]
+    ],
+    [
+     [
+      510,
+      990
+     ]
+    ],
+    [
+     [
+      510,
+      990
+     ]
+    ],
+    [
+     [
+      510,
+      990
+     ]
+    ],
+    [
+     [
+      510,
+      990
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://colosseo.it/",
+   "wikidata": "Q10285"
+  },
+  {
+   "id": "w244159210",
+   "name": {
+    "de": "Petersdom",
+    "tr": "San Pietro Bazilikası",
+    "en": "Saint Peter's Basilica"
+   },
+   "lat": 41.90216,
+   "lon": 12.45371,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 90,
+   "visit": 40,
+   "hours": "Mo-Su 07:00-20:00",
+   "week": [
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.basilicasanpietro.va/it/",
+   "wikidata": "Q12512"
+  },
+  {
+   "id": "w215289671",
+   "name": {
+    "de": "Sixtinische Kapelle",
+    "tr": "Sistina Şapeli",
+    "en": "Sistine Chapel"
+   },
+   "lat": 41.90293,
+   "lon": 12.4544,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 84,
+   "visit": 40,
+   "hours": "Mo-Sa 08:00-20:00",
+   "week": [
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://m.museivaticani.va/content/museivaticani-mobile/it/collezioni/musei/cappella-sistina/storia-cappella-sistina.html",
+   "wikidata": "Q2943"
+  },
+  {
+   "id": "r3374342",
+   "name": {
+    "de": "Pantheon",
+    "tr": "Panteon",
+    "en": "Pantheon"
+   },
+   "lat": 41.89863,
+   "lon": 12.47683,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 86,
+   "visit": 30,
+   "hours": "Mo-Sa 08:30-19:15; Su 09:00-17:45",
+   "week": [
+    [
+     [
+      510,
+      1155
+     ]
+    ],
+    [
+     [
+      510,
+      1155
+     ]
+    ],
+    [
+     [
+      510,
+      1155
+     ]
+    ],
+    [
+     [
+      510,
+      1155
+     ]
+    ],
+    [
+     [
+      510,
+      1155
+     ]
+    ],
+    [
+     [
+      510,
+      1155
+     ]
+    ],
+    [
+     [
+      540,
+      1065
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://pantheonroma.org/",
+   "wikidata": "Q99309"
+  },
+  {
+   "id": "r1841080",
+   "name": {
+    "de": "Forum Romanum",
+    "tr": "Roma Forumu",
+    "en": "Roman Forum"
+   },
+   "lat": 41.89168,
+   "lon": 12.48708,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 80,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q180212"
+  },
+  {
+   "id": "w112137587",
+   "name": {
+    "de": "Vatikanische Museen",
+    "tr": "Vatikan Müzeleri",
+    "en": "Vatican Museums"
+   },
+   "lat": 41.90627,
+   "lon": 12.45274,
+   "cats": [
+    "museum"
+   ],
+   "pop": 77,
+   "visit": 90,
+   "hours": "Mo-Sa 09:00-18:00; Su 09:00-14:00",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museivaticani.va/",
+   "wikidata": "Q182955"
+  },
+  {
+   "id": "r13448560",
+   "name": {
+    "de": "Trevi-Brunnen",
+    "tr": "Trevi Çeşmesi",
+    "en": "Trevi Fountain"
+   },
+   "lat": 41.90096,
+   "lon": 12.48328,
+   "cats": [
+    "monument"
+   ],
+   "pop": 82,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q185382"
+  },
+  {
+   "id": "r10044166",
+   "name": {
+    "de": "Petersplatz",
+    "tr": "San Pietro Meydanı",
+    "en": "Saint Peter's Square"
+   },
+   "lat": 41.90223,
+   "lon": 12.45736,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 75,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q83425"
+  },
+  {
+   "id": "n365475871",
+   "name": {
+    "de": "Palatin Gründungshügel Rom",
+    "tr": "Palatino Tepesi",
+    "en": "Palatine Hill"
+   },
+   "lat": 41.88931,
+   "lon": 12.48711,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 78,
+   "visit": 75,
+   "hours": "Jan 02-Feb 15,Oct 28-Dec 31 08:30-16:30; Jan 16-Mar 15 08:30-17:00; Mar 16-24 08:30-17:30; Mar 25-Aug 31 08:30-19:15; Sep 01-30 08:30-19:00",
+   "week": [
+    [
+     [
+      510,
+      990
+     ]
+    ],
+    [
+     [
+      510,
+      990
+     ]
+    ],
+    [
+     [
+      510,
+      990
+     ]
+    ],
+    [
+     [
+      510,
+      990
+     ]
+    ],
+    [
+     [
+      510,
+      990
+     ]
+    ],
+    [
+     [
+      510,
+      990
+     ]
+    ],
+    [
+     [
+      510,
+      990
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q200642"
+  },
+  {
+   "id": "r36444",
+   "name": {
+    "de": "Lateranbasilika",
+    "tr": "San Giovanni in Laterano Bazilikası",
+    "en": "Basilica of Saint John Lateran"
+   },
+   "lat": 41.88576,
+   "lon": 12.50559,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 78,
+   "visit": 30,
+   "hours": "Mo-Su 07:00-18:30",
+   "week": [
+    [
+     [
+      420,
+      1110
+     ]
+    ],
+    [
+     [
+      420,
+      1110
+     ]
+    ],
+    [
+     [
+      420,
+      1110
+     ]
+    ],
+    [
+     [
+      420,
+      1110
+     ]
+    ],
+    [
+     [
+      420,
+      1110
+     ]
+    ],
+    [
+     [
+      420,
+      1110
+     ]
+    ],
+    [
+     [
+      420,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.basilicasangiovanni.va/",
+   "wikidata": "Q84090"
+  },
+  {
+   "id": "r49690",
+   "name": {
+    "de": "Apostolischer Palast",
+    "tr": "Apostolik Sarayı",
+    "en": "Apostolic Palace"
+   },
+   "lat": 41.90325,
+   "lon": 12.45531,
+   "cats": [
+    "monument"
+   ],
+   "pop": 78,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q145093"
+  },
+  {
+   "id": "w8035487",
+   "name": {
+    "de": "Engelsburg",
+    "tr": "Sant'Angelo Kalesi",
+    "en": "Castle of the Holy Angel"
+   },
+   "lat": 41.90308,
+   "lon": 12.46633,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 78,
+   "visit": 120,
+   "hours": "Mo-Su 09:00-19:30",
+   "week": [
+    [
+     [
+      540,
+      1170
+     ]
+    ],
+    [
+     [
+      540,
+      1170
+     ]
+    ],
+    [
+     [
+      540,
+      1170
+     ]
+    ],
+    [
+     [
+      540,
+      1170
+     ]
+    ],
+    [
+     [
+      540,
+      1170
+     ]
+    ],
+    [
+     [
+      540,
+      1170
+     ]
+    ],
+    [
+     [
+      540,
+      1170
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q486382"
+  },
+  {
+   "id": "w131564482",
+   "name": {
+    "de": "Basilika Groß Sankt Marien",
+    "tr": "Santa Maria Maggiore Bazilikası",
+    "en": "Basilica of Saint Mary Major"
+   },
+   "lat": 41.89761,
+   "lon": 12.49846,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 77,
+   "visit": 30,
+   "hours": "Mo-Su 07:00-19:00",
+   "week": [
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.basilicasantamariamaggiore.va",
+   "wikidata": "Q186282"
+  },
+  {
+   "id": "r3376015",
+   "name": {
+    "de": "Trajanssäule",
+    "tr": "Traianus Sütunu",
+    "en": "Trajan's Column"
+   },
+   "lat": 41.89581,
+   "lon": 12.48427,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 76,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q192784"
+  },
+  {
+   "id": "r2707110",
+   "name": {
+    "de": "Quirinalspalast",
+    "tr": "Quirinal Sarayı",
+    "en": "Quirinal Palace"
+   },
+   "lat": 41.90066,
+   "lon": 12.48761,
+   "cats": [
+    "monument"
+   ],
+   "pop": 74,
+   "visit": 25,
+   "hours": "Tu-We, Fr-Su 09:30-14:30",
+   "week": [
+    [],
+    [
+     [
+      570,
+      870
+     ]
+    ],
+    [
+     [
+      570,
+      870
+     ]
+    ],
+    [],
+    [
+     [
+      570,
+      870
+     ]
+    ],
+    [
+     [
+      570,
+      870
+     ]
+    ],
+    [
+     [
+      570,
+      870
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://palazzo.quirinale.it",
+   "wikidata": "Q223079"
+  },
+  {
+   "id": "r11384819",
+   "name": {
+    "de": "Circus Maximus",
+    "tr": "Circus Maximus",
+    "en": "Circus Maximus"
+   },
+   "lat": 41.886,
+   "lon": 12.4857,
+   "cats": [
+    "history",
+    "park"
+   ],
+   "pop": 77,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q207808"
+  },
+  {
+   "id": "w23590989",
+   "name": {
+    "de": "Konstantinsbogen",
+    "tr": "Konstantin takı",
+    "en": "Arch of Constantine"
+   },
+   "lat": 41.88976,
+   "lon": 12.49067,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 74,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5786"
+  },
+  {
+   "id": "n1440405490",
+   "name": {
+    "de": "Galleria Borghese",
+    "tr": "Borghese Galerisi",
+    "en": "Galleria Borghese"
+   },
+   "lat": 41.91411,
+   "lon": 12.49211,
+   "cats": [
+    "museum"
+   ],
+   "pop": 73,
+   "visit": 90,
+   "hours": "Tu-Su 09:00-19:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://galleriaborghese.beniculturali.it/",
+   "wikidata": "Q841506"
+  },
+  {
+   "id": "r9909127",
+   "name": {
+    "de": "Kapitolinische Museen",
+    "tr": "Capitol Müzesi",
+    "en": "Capitoline Museums"
+   },
+   "lat": 41.89289,
+   "lon": 12.48276,
+   "cats": [
+    "museum"
+   ],
+   "pop": 72,
+   "visit": 90,
+   "hours": "Mo-Su 09:30-19:30; Dec 24,31 09:30-14:00; Jan 01 off; May 01 off; Dec 25 off",
+   "week": [
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museicapitolini.org/",
+   "wikidata": "Q333906"
+  },
+  {
+   "id": "w4247138",
+   "name": {
+    "de": "Piazza Navona",
+    "tr": "Navona Meydanı",
+    "en": "Piazza Navona"
+   },
+   "lat": 41.89893,
+   "lon": 12.4731,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 73,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q463400"
+  },
+  {
+   "id": "r1754380",
+   "name": {
+    "de": "Trajansforum",
+    "tr": "Foro di Traiano",
+    "en": "Forum of Trajan"
+   },
+   "lat": 41.89516,
+   "lon": 12.48515,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 69,
+   "visit": 40,
+   "hours": "09:30-19:30",
+   "week": [
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mercatiditraiano.it/",
+   "wikidata": "Q211295"
+  },
+  {
+   "id": "w23913953",
+   "name": {
+    "de": "Titusbogen",
+    "tr": "Arco di Tito",
+    "en": "Arch of Titus"
+   },
+   "lat": 41.89067,
+   "lon": 12.48858,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 74,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q723887"
+  },
+  {
+   "id": "r1849830",
+   "name": {
+    "de": "Nationaldenkmal für Viktor Emanuel II.",
+    "tr": "Vittorio Emanuele II Abidesi",
+    "en": "Monument to Vittorio Emanuele II"
+   },
+   "lat": 41.8947,
+   "lon": 12.48318,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 74,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q506234"
+  },
+  {
+   "id": "w25610962",
+   "name": {
+    "de": "Il Gesù",
+    "tr": "Gesù Kilisesi",
+    "en": "Church of the Gesù"
+   },
+   "lat": 41.89592,
+   "lon": 12.47981,
+   "cats": [
+    "religion"
+   ],
+   "pop": 70,
+   "visit": 30,
+   "hours": "Oct-Jun Mo-Fr 07:30-12:30,16:30-19:30; Oct-Jun Sa 07:30-12:30,16:30-20:00; Oct-Jun Su 08:30-13:30,16:30-20:00; Jul-Sep Mo-Fr 07:30-12:00,17:00-19:30; Jul-Sep Sa 07:30-12:00,17:00-20:00; Jul-Sep Su 08:30-12:00,17:00-20:00",
+   "week": [
+    [
+     [
+      450,
+      750
+     ],
+     [
+      990,
+      1170
+     ]
+    ],
+    [
+     [
+      450,
+      750
+     ],
+     [
+      990,
+      1170
+     ]
+    ],
+    [
+     [
+      450,
+      750
+     ],
+     [
+      990,
+      1170
+     ]
+    ],
+    [
+     [
+      450,
+      750
+     ],
+     [
+      990,
+      1170
+     ]
+    ],
+    [
+     [
+      450,
+      750
+     ],
+     [
+      990,
+      1170
+     ]
+    ],
+    [
+     [
+      450,
+      750
+     ],
+     [
+      990,
+      1200
+     ]
+    ],
+    [
+     [
+      510,
+      810
+     ],
+     [
+      990,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.chiesadelgesu.org/",
+   "wikidata": "Q719794"
+  },
+  {
+   "id": "w201882369",
+   "name": {
+    "de": "San Pietro in Vincoli",
+    "tr": "San Pietro in Vincoli Bazilikası",
+    "en": "Saint Peter in Chains"
+   },
+   "lat": 41.89386,
+   "lon": 12.49316,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 69,
+   "visit": 30,
+   "hours": "08:00-12:30,15:00-18:00; Mar Su[-1]-Oct Su[-1] -1 day 08:00-12:30,15:00-19:00",
+   "week": [
+    [
+     [
+      480,
+      750
+     ],
+     [
+      900,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      750
+     ],
+     [
+      900,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      750
+     ],
+     [
+      900,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      750
+     ],
+     [
+      900,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      750
+     ],
+     [
+      900,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      750
+     ],
+     [
+      900,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      750
+     ],
+     [
+      900,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.lateranensi.org/sanpietroinvincoli/",
+   "wikidata": "Q542070"
+  },
+  {
+   "id": "r13476232",
+   "name": {
+    "de": "Caracalla-Thermen",
+    "tr": "Caracalla Hamamları",
+    "en": "Baths of Caracalla"
+   },
+   "lat": 41.87891,
+   "lon": 12.49239,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 72,
+   "visit": 40,
+   "hours": "Tu-Su 10:00-19:15",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1155
+     ]
+    ],
+    [
+     [
+      600,
+      1155
+     ]
+    ],
+    [
+     [
+      600,
+      1155
+     ]
+    ],
+    [
+     [
+      600,
+      1155
+     ]
+    ],
+    [
+     [
+      600,
+      1155
+     ]
+    ],
+    [
+     [
+      600,
+      1155
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.coopculture.it/heritage.cfm?id=6",
+   "wikidata": "Q502098"
+  },
+  {
+   "id": "w134400816",
+   "name": {
+    "de": "Spanische Treppe",
+    "tr": "Ispanyol merdivenleri",
+    "en": "Spanish Steps"
+   },
+   "lat": 41.90607,
+   "lon": 12.48281,
+   "cats": [
+    "monument"
+   ],
+   "pop": 75,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q848072"
+  },
+  {
+   "id": "w201291264",
+   "name": {
+    "de": "Ara Pacis",
+    "tr": "Ara Pacis",
+    "en": "Ara Pacis"
+   },
+   "lat": 41.90615,
+   "lon": 12.4755,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 70,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q623612"
+  },
+  {
+   "id": "r1842062",
+   "name": {
+    "de": "Tempel der Vesta",
+    "tr": "Vesta Tapınağı",
+    "en": "Temple of Vesta"
+   },
+   "lat": 41.89169,
+   "lon": 12.4862,
+   "cats": [
+    "history"
+   ],
+   "pop": 68,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q753791"
+  },
+  {
+   "id": "r2752093",
+   "name": {
+    "de": "Lateranpalast",
+    "tr": "Lateran Sarayı",
+    "en": "Lateran Palace"
+   },
+   "lat": 41.88656,
+   "lon": 12.50574,
+   "cats": [
+    "monument"
+   ],
+   "pop": 70,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.palazzolateranense.com/",
+   "wikidata": "Q848394"
+  },
+  {
+   "id": "r13474926",
+   "name": {
+    "de": "Spanischer Platz",
+    "tr": "Spagna Meydanı",
+    "en": "Spanish Square"
+   },
+   "lat": 41.90567,
+   "lon": 12.48228,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 67,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15124814"
+  },
+  {
+   "id": "w49824161",
+   "name": {
+    "de": "Septimius-Severus-Bogen",
+    "tr": "Septimius Severus Kemeri",
+    "en": "Arch of Septimius Severus"
+   },
+   "lat": 41.89283,
+   "lon": 12.48474,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 67,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q162353"
+  },
+  {
+   "id": "w105281826",
+   "name": {
+    "de": "Servianische Mauer",
+    "tr": "Servius Surları",
+    "en": "Servian Wall"
+   },
+   "lat": 41.89793,
+   "lon": 12.50228,
+   "cats": [
+    "history"
+   ],
+   "pop": 68,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q281330"
+  },
+  {
+   "id": "w201735339",
+   "name": {
+    "de": "Mark-Aurel-Säule",
+    "tr": "Marcus Aurelius Sütunu",
+    "en": "Column of Marcus Aurelius"
+   },
+   "lat": 41.90085,
+   "lon": 12.47999,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 69,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q265384"
+  },
+  {
+   "id": "n10774102107",
+   "name": {
+    "de": "Stanzen des Raffael",
+    "tr": "Raffaello Odaları",
+    "en": "Raphael Rooms"
+   },
+   "lat": 41.9033,
+   "lon": 12.45454,
+   "cats": [
+    "museum"
+   ],
+   "pop": 69,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.museivaticani.va/content/museivaticani/es/collezioni/musei/stanze-di-raffaello.html",
+   "wikidata": "Q249449"
+  },
+  {
+   "id": "w131451776",
+   "name": {
+    "de": "Phokas-Säule",
+    "tr": "Fokas Sütunu",
+    "en": "Column of Phoca"
+   },
+   "lat": 41.89245,
+   "lon": 12.48485,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 64,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q369075"
+  },
+  {
+   "id": "w134399943",
+   "name": {
+    "de": "Engelsbrücke",
+    "tr": "Sant'Angelo Köprüsü",
+    "en": "Ponte Sant'Angelo"
+   },
+   "lat": 41.90189,
+   "lon": 12.46643,
+   "cats": [
+    "monument"
+   ],
+   "pop": 67,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q870476"
+  },
+  {
+   "id": "r22289",
+   "name": {
+    "de": "Palazzo Farnese",
+    "tr": "Farnese Sarayı",
+    "en": "Palazzo Farnese"
+   },
+   "lat": 41.89465,
+   "lon": 12.47068,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 66,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.farnese-rome.it/",
+   "wikidata": "Q848386"
+  },
+  {
+   "id": "r422911",
+   "name": {
+    "de": "Basilika Sankt Laurentius vor den Mauern",
+    "tr": "San Lorenzo fuori le mura Bazilikası",
+    "en": "Basilica of Saint Lawrence outside the Walls"
+   },
+   "lat": 41.90255,
+   "lon": 12.52097,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 66,
+   "visit": 30,
+   "hours": "07:00-12:00,16:00-19:00",
+   "week": [
+    [
+     [
+      420,
+      720
+     ],
+     [
+      960,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      720
+     ],
+     [
+      960,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      720
+     ],
+     [
+      960,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      720
+     ],
+     [
+      960,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      720
+     ],
+     [
+      960,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      720
+     ],
+     [
+      960,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      720
+     ],
+     [
+      960,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.basilicasanlorenzofuorilemura.it/",
+   "wikidata": "Q738214"
+  },
+  {
+   "id": "n4754734734",
+   "name": {
+    "de": "Cloaca Maxima",
+    "tr": "Cloaca Maxima",
+    "en": "Cloaca Maxima"
+   },
+   "lat": 41.88883,
+   "lon": 12.48024,
+   "cats": [
+    "monument"
+   ],
+   "pop": 69,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q746102"
+  },
+  {
+   "id": "n13119048948",
+   "name": {
+    "de": "Domus Aurea",
+    "tr": "Domus Aurea",
+    "en": "Domus Aurea"
+   },
+   "lat": 41.89126,
+   "lon": 12.49511,
+   "cats": [
+    "history"
+   ],
+   "pop": 70,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://colosseo.it/area/domus-aurea/",
+   "wikidata": "Q622438"
+  },
+  {
+   "id": "w25640152",
+   "name": {
+    "de": "Heilige Maria vom Himmelsaltar",
+    "tr": "Santa Maria in Aracoeli Bazilikası",
+    "en": "Santa Maria in Aracoeli"
+   },
+   "lat": 41.89397,
+   "lon": 12.48319,
+   "cats": [
+    "religion"
+   ],
+   "pop": 66,
+   "visit": 30,
+   "hours": "09:00-18:30",
+   "week": [
+    [
+     [
+      540,
+      1110
+     ]
+    ],
+    [
+     [
+      540,
+      1110
+     ]
+    ],
+    [
+     [
+      540,
+      1110
+     ]
+    ],
+    [
+     [
+      540,
+      1110
+     ]
+    ],
+    [
+     [
+      540,
+      1110
+     ]
+    ],
+    [
+     [
+      540,
+      1110
+     ]
+    ],
+    [
+     [
+      540,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q318660"
+  },
+  {
+   "id": "w52332687",
+   "name": {
+    "de": "Vierströmebrunnen",
+    "tr": "Quattro Fiumi Çeşmesi",
+    "en": "Fountain of the Four Rivers"
+   },
+   "lat": 41.89895,
+   "lon": 12.47308,
+   "cats": [
+    "monument",
+    "water"
+   ],
+   "pop": 70,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q655470"
+  },
+  {
+   "id": "w52457969",
+   "name": {
+    "de": "Santa Maria della Vittoria",
+    "tr": "Santa Maria della Vittoria Kilisesi",
+    "en": "Santa Maria della Vittoria"
+   },
+   "lat": 41.90472,
+   "lon": 12.49418,
+   "cats": [
+    "religion"
+   ],
+   "pop": 67,
+   "visit": 30,
+   "hours": "Mo-Sa 08:00-12:00,16:00-18:00; Su 09:00-12:00,16:00-18:00",
+   "week": [
+    [
+     [
+      480,
+      720
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      720
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      720
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      720
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      720
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      720
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      720
+     ],
+     [
+      960,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.carmelitanicentroitalia.it/dove-siamo/conventi-della-provincia/s-maria-della-vittoria-roma",
+   "wikidata": "Q863593"
+  },
+  {
+   "id": "r1849835",
+   "name": {
+    "de": "Tempel des Saturn",
+    "tr": "Saturno Tapınağı",
+    "en": "Temple of Saturn"
+   },
+   "lat": 41.8924,
+   "lon": 12.48408,
+   "cats": [
+    "history"
+   ],
+   "pop": 67,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q746721"
+  },
+  {
+   "id": "n6404538385",
+   "name": {
+    "de": "Theater des Pompeius",
+    "tr": "Pompey Tiyatrosu",
+    "en": "Theatre of Pompey"
+   },
+   "lat": 41.89548,
+   "lon": 12.47398,
+   "cats": [
+    "history"
+   ],
+   "pop": 70,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q944814"
+  },
+  {
+   "id": "w23442671",
+   "name": {
+    "de": "Villa Medici",
+    "tr": "Medici Villası",
+    "en": "Villa Medici"
+   },
+   "lat": 41.90827,
+   "lon": 12.48267,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 66,
+   "visit": 120,
+   "hours": "Tu-Su 09:30-17:30",
+   "week": [
+    [],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.villamedici.it/",
+   "wikidata": "Q1362663"
+  },
+  {
+   "id": "w25400176",
+   "name": {
+    "de": "Santa Maria sopra Minerva",
+    "tr": "Santa Maria sopra Minerva Bazilikası",
+    "en": "Santa Maria sopra Minerva"
+   },
+   "lat": 41.89799,
+   "lon": 12.47837,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 67,
+   "visit": 30,
+   "hours": "Mo-Fr 08:00-20:00; Sa,Su,PH 10:30-13:00,14:00-19:30",
+   "week": [
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      630,
+      780
+     ],
+     [
+      840,
+      1170
+     ]
+    ],
+    [
+     [
+      630,
+      780
+     ],
+     [
+      840,
+      1170
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.santamariasopraminerva.it",
+   "wikidata": "Q823685"
+  },
+  {
+   "id": "w52430153",
+   "name": {
+    "de": "Santa Maria del Popolo",
+    "tr": "Santa Maria del Popolo Bazilikası",
+    "en": "Basilica of Santa Maria del Popolo"
+   },
+   "lat": 41.91146,
+   "lon": 12.47655,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 66,
+   "visit": 40,
+   "hours": "Mo-Fr 07:30-12:30,16:00-19:00; Sa 07:30-19:00; Su 07:30-13:30,16:30-19:00",
+   "week": [
+    [
+     [
+      450,
+      750
+     ],
+     [
+      960,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      750
+     ],
+     [
+      960,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      750
+     ],
+     [
+      960,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      750
+     ],
+     [
+      960,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      750
+     ],
+     [
+      960,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      810
+     ],
+     [
+      990,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.agostiniani.it/comunita-agostiniane-provincia/parrocchia-santa-maria-popolo/",
+   "wikidata": "Q869513"
+  },
+  {
+   "id": "w86217821",
+   "name": {
+    "de": "Marcellustheater",
+    "tr": "Marcello Tiyatrosu",
+    "en": "Theatre of Marcellus"
+   },
+   "lat": 41.89195,
+   "lon": 12.47968,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 66,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q659138"
+  },
+  {
+   "id": "w86249135",
+   "name": {
+    "de": "Villa Farnesina",
+    "tr": "Farnesina Villası",
+    "en": "Villa Farnesina"
+   },
+   "lat": 41.89364,
+   "lon": 12.46733,
+   "cats": [
+    "monument"
+   ],
+   "pop": 65,
+   "visit": 25,
+   "hours": "Mo-Sa 09:00-14:00",
+   "week": [
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.villafarnesina.it/",
+   "wikidata": "Q1126723"
+  },
+  {
+   "id": "w201374573",
+   "name": {
+    "de": "San Carlo bei den vier Brunnen",
+    "tr": "San Carlo alle Quattro Fontane Kilisesi",
+    "en": "Saint Charles at the Four Fountains"
+   },
+   "lat": 41.90179,
+   "lon": 12.49077,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 66,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://sancarlino.org/",
+   "wikidata": "Q867329"
+  },
+  {
+   "id": "w224999187",
+   "name": {
+    "de": "Milvische Brücke",
+    "tr": "Milvio Köprüsü",
+    "en": "Milvian Bridge"
+   },
+   "lat": 41.9355,
+   "lon": 12.46699,
+   "cats": [
+    "monument"
+   ],
+   "pop": 66,
+   "visit": 25,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1127325"
+  },
+  {
+   "id": "w432946457",
+   "name": {
+    "de": "Cestius-Pyramide",
+    "tr": "Cestius Piramidi",
+    "en": "Pyramid of Cestius"
+   },
+   "lat": 41.87645,
+   "lon": 12.48085,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 69,
+   "visit": 40,
+   "hours": "Mo-Fr 09:00-13:00,14:00-17:00; Sa 09:00-14:00",
+   "week": [
+    [
+     [
+      540,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.coopculture.it/heritage.cfm?id=59#",
+   "wikidata": "Q725404"
+  },
+  {
+   "id": "r1842061",
+   "name": {
+    "de": "Tempel der Dioskuren",
+    "tr": "Dioscuri Tapınağı",
+    "en": "Temple of Castor and Pollux"
+   },
+   "lat": 41.89168,
+   "lon": 12.48563,
+   "cats": [
+    "history"
+   ],
+   "pop": 64,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q380530"
+  },
+  {
+   "id": "r2985896",
+   "name": {
+    "de": "Villa Borghese",
+    "tr": "Villa Borghese",
+    "en": "Villa Borghese Park"
+   },
+   "lat": 41.91289,
+   "lon": 12.48466,
+   "cats": [
+    "park"
+   ],
+   "pop": 68,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q678313"
+  },
+  {
+   "id": "w52335646",
+   "name": {
+    "de": "San Luigi dei Francesi",
+    "tr": "San Luigi de' Francesi Kilisesi",
+    "en": "Church of Saint Louis the French"
+   },
+   "lat": 41.89957,
+   "lon": 12.47455,
+   "cats": [
+    "religion"
+   ],
+   "pop": 66,
+   "visit": 30,
+   "hours": "Mo-Fr 09:30-12:45,14:30-18:30; Sa 09:30-12:15,14:30-18:30; Su 11:30-12:45,14:30-18:30",
+   "week": [
+    [
+     [
+      570,
+      765
+     ],
+     [
+      870,
+      1110
+     ]
+    ],
+    [
+     [
+      570,
+      765
+     ],
+     [
+      870,
+      1110
+     ]
+    ],
+    [
+     [
+      570,
+      765
+     ],
+     [
+      870,
+      1110
+     ]
+    ],
+    [
+     [
+      570,
+      765
+     ],
+     [
+      870,
+      1110
+     ]
+    ],
+    [
+     [
+      570,
+      765
+     ],
+     [
+      870,
+      1110
+     ]
+    ],
+    [
+     [
+      570,
+      735
+     ],
+     [
+      870,
+      1110
+     ]
+    ],
+    [
+     [
+      690,
+      765
+     ],
+     [
+      870,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://saintlouis-rome.net/",
+   "wikidata": "Q638283"
+  },
+  {
+   "id": "w998191514",
+   "name": {
+    "de": "Basilika des Heiligen Kreuzes in Jerusalem",
+    "tr": "Santa Croce in Gerusalemme Bazilikası",
+    "en": "Basilica of the Holy Cross in Jerusalem"
+   },
+   "lat": 41.88823,
+   "lon": 12.51586,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 66,
+   "visit": 30,
+   "hours": "07:30-19:00",
+   "week": [
+    [
+     [
+      450,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.santacroceroma.it",
+   "wikidata": "Q685940"
+  },
+  {
+   "id": "r2529081",
+   "name": {
+    "de": "Trastevere",
+    "tr": "Trastevere",
+    "en": "Trastevere"
+   },
+   "lat": 41.8912,
+   "lon": 12.46874,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 67,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q914255"
+  },
+  {
+   "id": "r8437973",
+   "name": {
+    "de": "Basilika Santa Sabina",
+    "tr": "Santa Sabina Bazilikası",
+    "en": "Basilica of Saint Sabina"
+   },
+   "lat": 41.88451,
+   "lon": 12.47974,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 66,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://basilicasantasabina.it/",
+   "wikidata": "Q592244"
+  },
+  {
+   "id": "w23949600",
+   "name": {
+    "de": "Große Moschee",
+    "tr": "Roma Camii",
+    "en": "Grand Mosque"
+   },
+   "lat": 41.93537,
+   "lon": 12.49487,
+   "cats": [
+    "religion"
+   ],
+   "pop": 64,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1789776"
+  },
+  {
+   "id": "w51368975",
+   "name": {
+    "de": "Santa Maria in Trastevere",
+    "tr": "Santa Maria in Trastevere Bazilikası",
+    "en": "Santa Maria in Trastevere"
+   },
+   "lat": 41.88943,
+   "lon": 12.46949,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 67,
+   "visit": 30,
+   "hours": "Mo-Su 07:30-20:30",
+   "week": [
+    [
+     [
+      450,
+      1230
+     ]
+    ],
+    [
+     [
+      450,
+      1230
+     ]
+    ],
+    [
+     [
+      450,
+      1230
+     ]
+    ],
+    [
+     [
+      450,
+      1230
+     ]
+    ],
+    [
+     [
+      450,
+      1230
+     ]
+    ],
+    [
+     [
+      450,
+      1230
+     ]
+    ],
+    [
+     [
+      450,
+      1230
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.santamariaintrastevere.it/",
+   "wikidata": "Q1137391"
+  },
+  {
+   "id": "w201482365",
+   "name": {
+    "de": "Santa Maria degli Angeli e dei Martiri",
+    "tr": "Santa Maria degli Angeli e dei Martiri Bazilikası",
+    "en": "Santa Maria degli Angeli e dei Martiri"
+   },
+   "lat": 41.90344,
+   "lon": 12.49734,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 66,
+   "visit": 30,
+   "hours": "Mo-Fr 08:00-13:00,16:00-19:00; Sa-Su 10:00-13:00,16:00-19:00",
+   "week": [
+    [
+     [
+      480,
+      780
+     ],
+     [
+      960,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      780
+     ],
+     [
+      960,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      780
+     ],
+     [
+      960,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      780
+     ],
+     [
+      960,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      780
+     ],
+     [
+      960,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      960,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      960,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.santamariadegliangeliroma.com/",
+   "wikidata": "Q569253"
+  },
+  {
+   "id": "w251331418",
+   "name": {
+    "de": "Tempel des Portunus",
+    "tr": "Portuno Tapınağı",
+    "en": "Temple of Portunus"
+   },
+   "lat": 41.88925,
+   "lon": 12.48091,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 64,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://archeoroma.beniculturali.it/en/archaeological-site/temple-portunus-forum-boarium",
+   "wikidata": "Q849241"
+  },
+  {
+   "id": "r1841078",
+   "name": {
+    "de": "Maxentiusbasilika",
+    "tr": "Massenzio Bazilikası",
+    "en": "Basilica of Maxentius"
+   },
+   "lat": 41.89182,
+   "lon": 12.48833,
+   "cats": [
+    "history"
+   ],
+   "pop": 67,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q371921"
+  },
+  {
+   "id": "r1899638",
+   "name": {
+    "de": "Augustusforum",
+    "tr": "Augustus Forumu",
+    "en": "Forum of Augustus"
+   },
+   "lat": 41.89426,
+   "lon": 12.48665,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 63,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q770797"
+  },
+  {
+   "id": "w140186882",
+   "name": {
+    "de": "Palazzo Venezia",
+    "tr": "Venezia Sarayı",
+    "en": "Palazzo Venezia"
+   },
+   "lat": 41.89606,
+   "lon": 12.48118,
+   "cats": [
+    "monument"
+   ],
+   "pop": 66,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1123879"
+  },
+  {
+   "id": "w201568922",
+   "name": {
+    "de": "Diokletiansthermen",
+    "tr": "Diocletianus Hamamları",
+    "en": "Baths of Diocletian"
+   },
+   "lat": 41.90368,
+   "lon": 12.49798,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 66,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q836108"
+  },
+  {
+   "id": "w54044477",
+   "name": {
+    "de": "Heilige Dreifaltigkeit vom Berge",
+    "tr": "Trinità dei Monti Kilisesi",
+    "en": "Trinità dei Monti"
+   },
+   "lat": 41.90628,
+   "lon": 12.48371,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 64,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://trinitadeimonti.net/",
+   "wikidata": "Q1229008"
+  },
+  {
+   "id": "w131451819",
+   "name": {
+    "de": "Tempel des Divus Iulius",
+    "tr": "Divo Giulio Tapınağı",
+    "en": "Temple of Divus Iulius"
+   },
+   "lat": 41.89205,
+   "lon": 12.486,
+   "cats": [
+    "history"
+   ],
+   "pop": 66,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1133288"
+  },
+  {
+   "id": "r1841081",
+   "name": {
+    "de": "Cäsarforum",
+    "tr": "Foro di Cesare",
+    "en": "Forum of Caesar"
+   },
+   "lat": 41.89369,
+   "lon": 12.4853,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 62,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q856968"
+  },
+  {
+   "id": "r13357829",
+   "name": {
+    "de": "Rostra",
+    "tr": "Rostra",
+    "en": "rostra"
+   },
+   "lat": 41.89259,
+   "lon": 12.48464,
+   "cats": [
+    "history"
+   ],
+   "pop": 65,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q426372"
+  },
+  {
+   "id": "n2122709063",
+   "name": {
+    "de": "Nationalgalerie Antiker Kunst",
+    "tr": "Roma Antik Sanat Galerisi",
+    "en": "National Gallery of Ancient Art"
+   },
+   "lat": 41.90333,
+   "lon": 12.48987,
+   "cats": [
+    "museum"
+   ],
+   "pop": 63,
+   "visit": 90,
+   "hours": "Tu-Su 08:30-19:00; Mo off; Jan 1 off; Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      510,
+      1140
+     ]
+    ],
+    [
+     [
+      510,
+      1140
+     ]
+    ],
+    [
+     [
+      510,
+      1140
+     ]
+    ],
+    [
+     [
+      510,
+      1140
+     ]
+    ],
+    [
+     [
+      510,
+      1140
+     ]
+    ],
+    [
+     [
+      510,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.barberinicorsini.org",
+   "wikidata": "Q2266081"
+  },
+  {
+   "id": "w23840659",
+   "name": {
+    "de": "Sant’Ignazio",
+    "tr": "Sant'Ignazio di Loyola in Campo Marzio Kilisesi",
+    "en": "Church of St. Ignatius of Loyola at Campus Martius"
+   },
+   "lat": 41.8988,
+   "lon": 12.47978,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 65,
+   "visit": 30,
+   "hours": "Mo-Sa 07:30-19:00; Su 11:30-18:00",
+   "week": [
+    [
+     [
+      450,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      1140
+     ]
+    ],
+    [
+     [
+      690,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://santignazio.gesuiti.it/",
+   "wikidata": "Q1465674"
+  },
+  {
+   "id": "r1841091",
+   "name": {
+    "de": "Tempel der Venus und der Roma",
+    "tr": "Venere ve Roma Tapınağı",
+    "en": "Temple of Venus and Roma"
+   },
+   "lat": 41.89083,
+   "lon": 12.48964,
+   "cats": [
+    "history"
+   ],
+   "pop": 66,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q430792"
+  },
+  {
+   "id": "r2980622",
+   "name": {
+    "de": "Nationalgalerie für Moderne Kunst",
+    "tr": "Roma Modern ve Çağdaş Sanat Galerisi",
+    "en": "National Gallery of Modern Art"
+   },
+   "lat": 41.91724,
+   "lon": 12.48232,
+   "cats": [
+    "museum"
+   ],
+   "pop": 61,
+   "visit": 90,
+   "hours": "Tu-Su 08:30-19:30; Mo off; Jan 01 off; Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      510,
+      1170
+     ]
+    ],
+    [
+     [
+      510,
+      1170
+     ]
+    ],
+    [
+     [
+      510,
+      1170
+     ]
+    ],
+    [
+     [
+      510,
+      1170
+     ]
+    ],
+    [
+     [
+      510,
+      1170
+     ]
+    ],
+    [
+     [
+      510,
+      1170
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://lagallerianazionale.com/",
+   "wikidata": "Q1492387"
+  },
+  {
+   "id": "w27350575",
+   "name": {
+    "de": "Forum Boarium",
+    "tr": "Forum Boarium",
+    "en": "Forum Boarium"
+   },
+   "lat": 41.88885,
+   "lon": 12.48089,
+   "cats": [
+    "history",
+    "park"
+   ],
+   "pop": 63,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q283650"
+  },
+  {
+   "id": "w86250354",
+   "name": {
+    "de": "Santa Cecilia in Trastevere",
+    "tr": "Santa Cecilia in Trastevere Bazilikası",
+    "en": "Santa Cecilia in Trastevere"
+   },
+   "lat": 41.88756,
+   "lon": 12.47586,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 64,
+   "visit": 30,
+   "hours": "Mo-Sa 10:00-12:30,16:30-18:00; Su,PH 11:30-12:30",
+   "week": [
+    [
+     [
+      600,
+      750
+     ],
+     [
+      990,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      750
+     ],
+     [
+      990,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      750
+     ],
+     [
+      990,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      750
+     ],
+     [
+      990,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      750
+     ],
+     [
+      990,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      750
+     ],
+     [
+      990,
+      1080
+     ]
+    ],
+    [
+     [
+      690,
+      750
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.benedettinesantacecilia.it/",
+   "wikidata": "Q1479873"
+  },
+  {
+   "id": "w120854225",
+   "name": {
+    "de": "Santa Maria in Cosmedin",
+    "tr": "Santa Maria in Cosmedin Bazilikası",
+    "en": "Santa Maria in Cosmedin"
+   },
+   "lat": 41.88813,
+   "lon": 12.48172,
+   "cats": [
+    "religion"
+   ],
+   "pop": 63,
+   "visit": 30,
+   "hours": "Mo-Su 09:30-17:50",
+   "week": [
+    [
+     [
+      570,
+      1070
+     ]
+    ],
+    [
+     [
+      570,
+      1070
+     ]
+    ],
+    [
+     [
+      570,
+      1070
+     ]
+    ],
+    [
+     [
+      570,
+      1070
+     ]
+    ],
+    [
+     [
+      570,
+      1070
+     ]
+    ],
+    [
+     [
+      570,
+      1070
+     ]
+    ],
+    [
+     [
+      570,
+      1070
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://cosmedin.org/",
+   "wikidata": "Q609293"
+  },
+  {
+   "id": "r1766532",
+   "name": {
+    "de": "Basilica Aemilia",
+    "tr": "Emilia Bazilikası",
+    "en": "Basilica Aemilia"
+   },
+   "lat": 41.89262,
+   "lon": 12.48609,
+   "cats": [
+    "history"
+   ],
+   "pop": 36,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q522924"
+  },
+  {
+   "id": "r1841079",
+   "name": {
+    "de": "Curia Iulia",
+    "tr": "Curia Iulia",
+    "en": "Curia Julia"
+   },
+   "lat": 41.89296,
+   "lon": 12.4854,
+   "cats": [
+    "history"
+   ],
+   "pop": 36,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1144514"
+  },
+  {
+   "id": "r6890532",
+   "name": {
+    "de": "Via del Corso",
+    "tr": "Corso Sokağı",
+    "en": "via del Corso"
+   },
+   "lat": 41.90338,
+   "lon": 12.4794,
+   "cats": [
+    "monument"
+   ],
+   "pop": 36,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q958299"
+  },
+  {
+   "id": "r13353039",
+   "name": {
+    "de": "Trajansmärkte",
+    "tr": "Trajan Marketi",
+    "en": "Trajan's Market"
+   },
+   "lat": 41.89556,
+   "lon": 12.48604,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 36,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q478642"
+  },
+  {
+   "id": "n706793341",
+   "name": {
+    "de": "Galleria Doria Pamphilj",
+    "tr": "Doria Pamphilj Galerisi",
+    "en": "Galleria Doria Pamphilj"
+   },
+   "lat": 41.89782,
+   "lon": 12.48156,
+   "cats": [
+    "museum"
+   ],
+   "pop": 36,
+   "visit": 90,
+   "hours": "Mo-Th 09:00-19:00; Fr-Su 10:00-20:00",
+   "week": [
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.dopart.it/",
+   "wikidata": "Q1203458"
+  },
+  {
+   "id": "w25625603",
+   "name": {
+    "de": "Sant’Andrea della Valle",
+    "tr": "Sant'Andrea della Valle Bazilikası",
+    "en": "Sant'Andrea della Valle"
+   },
+   "lat": 41.896,
+   "lon": 12.47433,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 36,
+   "visit": 30,
+   "hours": "Mo-Fr 08:30-20:00; Sa 11:45-20:00; Su 08:45-20:00",
+   "week": [
+    [
+     [
+      510,
+      1200
+     ]
+    ],
+    [
+     [
+      510,
+      1200
+     ]
+    ],
+    [
+     [
+      510,
+      1200
+     ]
+    ],
+    [
+     [
+      510,
+      1200
+     ]
+    ],
+    [
+     [
+      510,
+      1200
+     ]
+    ],
+    [
+     [
+      705,
+      1200
+     ]
+    ],
+    [
+     [
+      525,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://santandrea.teatinos.org/",
+   "wikidata": "Q1631593"
+  },
+  {
+   "id": "w67115328",
+   "name": {
+    "de": "Kirche von San Pietro in Montorio",
+    "tr": "San Pietro in Montorio Kilisesi",
+    "en": "Church of San Pietro in Montorio"
+   },
+   "lat": 41.88856,
+   "lon": 12.46641,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 36,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1258576"
+  },
+  {
+   "id": "w200347639",
+   "name": {
+    "de": "Heilige Treppe",
+    "tr": "Scala Santa",
+    "en": "Scala Sancta"
+   },
+   "lat": 41.88717,
+   "lon": 12.50688,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 36,
+   "visit": 30,
+   "hours": "Oct-Mar Mo-Fr 06:00-14:00,15:00-18:30; Oct-Mar Sa,Su 07:00-14:00,15:00-18:30; Apr-Sep Mo-Fr 06:00-14:00,15:00-18:30; Apr-Sep Sa,Su 07:00-14:00,15:00-19:00",
+   "week": [
+    [
+     [
+      360,
+      840
+     ],
+     [
+      900,
+      1110
+     ]
+    ],
+    [
+     [
+      360,
+      840
+     ],
+     [
+      900,
+      1110
+     ]
+    ],
+    [
+     [
+      360,
+      840
+     ],
+     [
+      900,
+      1110
+     ]
+    ],
+    [
+     [
+      360,
+      840
+     ],
+     [
+      900,
+      1110
+     ]
+    ],
+    [
+     [
+      360,
+      840
+     ],
+     [
+      900,
+      1110
+     ]
+    ],
+    [
+     [
+      420,
+      840
+     ],
+     [
+      900,
+      1110
+     ]
+    ],
+    [
+     [
+      420,
+      840
+     ],
+     [
+      900,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.scala-santa.com/",
+   "wikidata": "Q1768461"
+  },
+  {
+   "id": "w201942840",
+   "name": {
+    "de": "Trajansthermen",
+    "tr": "Trajan Hamamı",
+    "en": "Baths of Trajan"
+   },
+   "lat": 41.89254,
+   "lon": 12.49394,
+   "cats": [
+    "history"
+   ],
+   "pop": 36,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q599035"
+  },
+  {
+   "id": "w251342364",
+   "name": {
+    "de": "Tempel des Hercules Victor",
+    "tr": "Ercole Vincitore Tapınağı",
+    "en": "Temple of Hercules Victor"
+   },
+   "lat": 41.88874,
+   "lon": 12.48077,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 36,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q576929"
+  },
+  {
+   "id": "r326080",
+   "name": {
+    "de": "San Clemente",
+    "tr": "San Clemente al Laterano Bazilikası",
+    "en": "Basilica of St.Clement"
+   },
+   "lat": 41.88932,
+   "lon": 12.49762,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 36,
+   "visit": 40,
+   "hours": "Mo-Sa 09:00-12:00,14:00-17:30; Su 12:00-17:30",
+   "week": [
+    [
+     [
+      540,
+      720
+     ],
+     [
+      840,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      720
+     ],
+     [
+      840,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      720
+     ],
+     [
+      840,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      720
+     ],
+     [
+      840,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      720
+     ],
+     [
+      840,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      720
+     ],
+     [
+      840,
+      1050
+     ]
+    ],
+    [
+     [
+      720,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.basilicasanclemente.com/",
+   "wikidata": "Q385910"
+  },
+  {
+   "id": "r1767601",
+   "name": {
+    "de": "Concordia-Tempel",
+    "tr": "Concordia Tapınağı",
+    "en": "Temple of Concord"
+   },
+   "lat": 41.89294,
+   "lon": 12.4842,
+   "cats": [
+    "history"
+   ],
+   "pop": 36,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q828143"
+  },
+  {
+   "id": "r1841167",
+   "name": {
+    "de": "Friedenstempel",
+    "tr": "Pace Tapınağı",
+    "en": "Temple of Peace"
+   },
+   "lat": 41.89264,
+   "lon": 12.48732,
+   "cats": [
+    "history"
+   ],
+   "pop": 36,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1456939"
+  },
+  {
+   "id": "n2140602057",
+   "name": {
+    "de": "Porta Pia",
+    "tr": "Porta Pia",
+    "en": "Porta Pia"
+   },
+   "lat": 41.90932,
+   "lon": 12.50132,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 35,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1338582"
+  },
+  {
+   "id": "w44448525",
+   "name": {
+    "de": "Santa Prassede",
+    "tr": "Santa Prassede Bazilikası",
+    "en": "Santa Prassede"
+   },
+   "lat": 41.89624,
+   "lon": 12.49869,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 35,
+   "visit": 30,
+   "hours": "Mo-Sa 10:00-12:00,16:00-18:00; Su 10:00-11:00,16:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      720
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      660
+     ],
+     [
+      960,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://santaprassede.wordpress.com",
+   "wikidata": "Q733890"
+  },
+  {
+   "id": "w52333460",
+   "name": {
+    "de": "Sant’Agnese in Agone",
+    "tr": "Sant'Agnese in Agone Kilisesi",
+    "en": "Sant'Agnese in Agone"
+   },
+   "lat": 41.89874,
+   "lon": 12.47258,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 35,
+   "visit": 30,
+   "hours": "Tu-Fr 09:00-13:00, 15:00-19:00; Sa, Su 09:00-13:00, 15:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      780
+     ],
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ],
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ],
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ],
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ],
+     [
+      900,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ],
+     [
+      900,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.santagneseinagone.org/",
+   "wikidata": "Q1192577"
+  },
+  {
+   "id": "w123530471",
+   "name": {
+    "de": "Portikus der Octavia",
+    "tr": "Octavia Portikosu",
+    "en": "Porticus Octaviae"
+   },
+   "lat": 41.89252,
+   "lon": 12.47857,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 35,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1241207"
+  },
+  {
+   "id": "w131451564",
+   "name": {
+    "de": "Basilica Iulia",
+    "tr": "Giulia Bazilikası",
+    "en": "Basilica Julia"
+   },
+   "lat": 41.89195,
+   "lon": 12.48478,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 35,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q616271"
+  },
+  {
+   "id": "w1390965274",
+   "name": {
+    "de": "Aqua Virgo",
+    "tr": "Acquedotto Vergine",
+    "en": "Aqueduct Ruins"
+   },
+   "lat": 41.90261,
+   "lon": 12.48371,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 35,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q600139"
+  },
+  {
+   "id": "r1849827",
+   "name": {
+    "de": "Carcer Tullianus",
+    "tr": "Carcere Mamertino",
+    "en": "The Carcer Tullianum"
+   },
+   "lat": 41.89314,
+   "lon": 12.48458,
+   "cats": [
+    "museum"
+   ],
+   "pop": 35,
+   "visit": 90,
+   "hours": "09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1035634"
+  },
+  {
+   "id": "r14026944",
+   "name": {
+    "de": "Pincio",
+    "tr": "Pincio",
+    "en": "Pincian Hill"
+   },
+   "lat": 41.91118,
+   "lon": 12.47933,
+   "cats": [
+    "park"
+   ],
+   "pop": 35,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q550215"
+  },
+  {
+   "id": "w50884075",
+   "name": {
+    "de": "Santa Maria della Pace",
+    "tr": "Santa Maria della Pace Kilisesi",
+    "en": "Santa Maria della Pace"
+   },
+   "lat": 41.89984,
+   "lon": 12.47165,
+   "cats": [
+    "religion"
+   ],
+   "pop": 35,
+   "visit": 30,
+   "hours": "09:30-18:00",
+   "week": [
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1514683"
+  },
+  {
+   "id": "w798082894",
+   "name": {
+    "de": "Sant’Agostino in Campo Marzio",
+    "tr": "Sant'Agostino in Campo Marzio Bazilikası",
+    "en": "Basilica of Saint Augustine in Campo Marzio"
+   },
+   "lat": 41.90106,
+   "lon": 12.47427,
+   "cats": [
+    "religion"
+   ],
+   "pop": 35,
+   "visit": 30,
+   "hours": "Mo-Sa 07:30-12:30,16:00-19:30; Su 08:00-12:45,16:00-19:30",
+   "week": [
+    [
+     [
+      450,
+      750
+     ],
+     [
+      960,
+      1170
+     ]
+    ],
+    [
+     [
+      450,
+      750
+     ],
+     [
+      960,
+      1170
+     ]
+    ],
+    [
+     [
+      450,
+      750
+     ],
+     [
+      960,
+      1170
+     ]
+    ],
+    [
+     [
+      450,
+      750
+     ],
+     [
+      960,
+      1170
+     ]
+    ],
+    [
+     [
+      450,
+      750
+     ],
+     [
+      960,
+      1170
+     ]
+    ],
+    [
+     [
+      450,
+      750
+     ],
+     [
+      960,
+      1170
+     ]
+    ],
+    [
+     [
+      480,
+      765
+     ],
+     [
+      960,
+      1170
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.agostiniani.it/comunita-agostiniane-provincia/basilica-s-agostino-roma/",
+   "wikidata": "Q1424095"
+  },
+  {
+   "id": "r1826131",
+   "name": {
+    "de": "Sankt Cosmas und Damian",
+    "tr": "Santi Cosma e Damiano Bazilikası",
+    "en": "Santi Cosma e Damiano"
+   },
+   "lat": 41.89205,
+   "lon": 12.4875,
+   "cats": [
+    "religion"
+   ],
+   "pop": 35,
+   "visit": 30,
+   "hours": "10:00-13:00,15:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      780
+     ],
+     [
+      900,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      900,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      900,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      900,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      900,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      900,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      900,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.cosmadamiano.com/",
+   "wikidata": "Q675513"
+  },
+  {
+   "id": "r1899639",
+   "name": {
+    "de": "Nerva-Forum",
+    "tr": "Foro di Nerva",
+    "en": "Forum of Nerva"
+   },
+   "lat": 41.8933,
+   "lon": 12.48659,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 35,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q686911"
+  },
+  {
+   "id": "r6596512",
+   "name": {
+    "de": "Terme di Agrippa",
+    "tr": "Agrippa Hamamları",
+    "en": "Baths of Agrippa"
+   },
+   "lat": 41.89693,
+   "lon": 12.477,
+   "cats": [
+    "history"
+   ],
+   "pop": 35,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q518832"
+  },
+  {
+   "id": "r8748353",
+   "name": {
+    "de": "MAXXI - Museo nazionale delle arti del XXI secolo",
+    "tr": "MAXXI Müzesi",
+    "en": "MAXXI"
+   },
+   "lat": 41.92884,
+   "lon": 12.46569,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 35,
+   "visit": 90,
+   "hours": "Tu-Fr, Su 11:00-19:00; Sa 11:00-22:00; May 1 off; Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1320
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.fondazionemaxxi.it",
+   "wikidata": "Q1881229"
+  },
+  {
+   "id": "w23921018",
+   "name": {
+    "de": "Monte Testaccio",
+    "tr": "Monte Testaccio",
+    "en": "Monte Testaccio"
+   },
+   "lat": 41.87595,
+   "lon": 12.47519,
+   "cats": [
+    "history"
+   ],
+   "pop": 34,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.sovraintendenzaroma.it/i_luoghi/roma_antica/monumenti/monte_testaccio",
+   "wikidata": "Q781595"
+  },
+  {
+   "id": "w35306502",
+   "name": {
+    "de": "Santa Costanza",
+    "tr": "Mausoleo di Costanza",
+    "en": "Santa Costanza"
+   },
+   "lat": 41.92261,
+   "lon": 12.51737,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 34,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q831361"
+  },
+  {
+   "id": "w112820613",
+   "name": {
+    "de": "Sant’Andrea al Quirinale",
+    "tr": "Sant'Andrea al Quirinale Kilisesi",
+    "en": "Sant'Andrea al Quirinale"
+   },
+   "lat": 41.90068,
+   "lon": 12.48935,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 34,
+   "visit": 40,
+   "hours": "Tu-Su 09:00-12:00, 15:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      720
+     ],
+     [
+      900,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      720
+     ],
+     [
+      900,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      720
+     ],
+     [
+      900,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      720
+     ],
+     [
+      900,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      720
+     ],
+     [
+      900,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      720
+     ],
+     [
+      900,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://santandrea.gesuiti.it",
+   "wikidata": "Q1354667"
+  },
+  {
+   "id": "w127942183",
+   "name": {
+    "de": "San Giovanni dei Fiorentini",
+    "tr": "San Giovanni Battista dei Fiorentini Bazilikası",
+    "en": "Basilica of San Giovanni dei Fiorentini"
+   },
+   "lat": 41.89946,
+   "lon": 12.46477,
+   "cats": [
+    "religion"
+   ],
+   "pop": 34,
+   "visit": 30,
+   "hours": "Sep-Jun Mo-Sa 08:30-12:00,17:00-19:00; Sep-Jun Su 08:30-13:00,17:30-20:00; Jul-Aug Mo-Sa 08:30-11:30,17:30-19:00; Jul-Aug Su 08:30-13:00,17:30-19:00",
+   "week": [
+    [
+     [
+      510,
+      720
+     ],
+     [
+      1020,
+      1140
+     ]
+    ],
+    [
+     [
+      510,
+      720
+     ],
+     [
+      1020,
+      1140
+     ]
+    ],
+    [
+     [
+      510,
+      720
+     ],
+     [
+      1020,
+      1140
+     ]
+    ],
+    [
+     [
+      510,
+      720
+     ],
+     [
+      1020,
+      1140
+     ]
+    ],
+    [
+     [
+      510,
+      720
+     ],
+     [
+      1020,
+      1140
+     ]
+    ],
+    [
+     [
+      510,
+      720
+     ],
+     [
+      1020,
+      1140
+     ]
+    ],
+    [
+     [
+      510,
+      780
+     ],
+     [
+      1050,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://sangiovannibattistadeifiorentini.it/",
+   "wikidata": "Q1629700"
+  },
+  {
+   "id": "w128740194",
+   "name": {
+    "de": "Sant’Ivo alla Sapienza",
+    "tr": "Sant'Ivo alla Sapienza Kilisesi",
+    "en": "Sant'Ivo alla Sapienza"
+   },
+   "lat": 41.89819,
+   "lon": 12.47485,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 34,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.sivoallasapienza.eu/",
+   "wikidata": "Q1324617"
+  },
+  {
+   "id": "w140031952",
+   "name": {
+    "de": "San Marco",
+    "tr": "San Marco Evangelista al Campidoglio Bazilikası",
+    "en": "Basilica of St. Mark the Evangelist"
+   },
+   "lat": 41.89604,
+   "lon": 12.48155,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 34,
+   "visit": 40,
+   "hours": "Sep-Jul Tu-Sa 10:00-13:00,16:00-18:00; Sep-Jul Su 10:00-13:00,16:00-20:00; Aug 16:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      960,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      960,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.sanmarcoevangelista.it/",
+   "wikidata": "Q1479910"
+  },
+  {
+   "id": "w203947126",
+   "name": {
+    "de": "San Bernardo alle Terme",
+    "tr": "San Bernardo alle Terme in piazza di San Bernardo Kilisesi",
+    "en": "San Bernardo alle Terme"
+   },
+   "lat": 41.90359,
+   "lon": 12.4945,
+   "cats": [
+    "religion"
+   ],
+   "pop": 34,
+   "visit": 30,
+   "hours": "Mo-Fr 06:00-12:00,16:00-18:15; Sa-Su 09:00-12:30,16:00-18:15",
+   "week": [
+    [
+     [
+      360,
+      720
+     ],
+     [
+      960,
+      1095
+     ]
+    ],
+    [
+     [
+      360,
+      720
+     ],
+     [
+      960,
+      1095
+     ]
+    ],
+    [
+     [
+      360,
+      720
+     ],
+     [
+      960,
+      1095
+     ]
+    ],
+    [
+     [
+      360,
+      720
+     ],
+     [
+      960,
+      1095
+     ]
+    ],
+    [
+     [
+      360,
+      720
+     ],
+     [
+      960,
+      1095
+     ]
+    ],
+    [
+     [
+      540,
+      750
+     ],
+     [
+      960,
+      1095
+     ]
+    ],
+    [
+     [
+      540,
+      750
+     ],
+     [
+      960,
+      1095
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1568136"
+  },
+  {
+   "id": "r1767603",
+   "name": {
+    "de": "Tempel des Vespasian und des Titus",
+    "tr": "Vespasiano Tapınağı",
+    "en": "Temple of Vespasian and Titus"
+   },
+   "lat": 41.89273,
+   "lon": 12.48392,
+   "cats": [
+    "history"
+   ],
+   "pop": 34,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q731284"
+  },
+  {
+   "id": "r5451988",
+   "name": {
+    "de": "Monti",
+    "tr": "Monti",
+    "en": "Monti"
+   },
+   "lat": 41.89204,
+   "lon": 12.49636,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 34,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1419959"
+  },
+  {
+   "id": "n13460785710",
+   "name": {
+    "de": "Museo Nazionale Etrusco di Villa Giulia",
+    "tr": "Villa Giulia Ulusal Etrüsk Müzesi",
+    "en": "National Etruscan Museum"
+   },
+   "lat": 41.91823,
+   "lon": 12.4781,
+   "cats": [
+    "museum"
+   ],
+   "pop": 34,
+   "visit": 90,
+   "hours": "Tu-Su 09:00-20:00; Mo off; Jan 01 off; Dec 25 off; easter +1 day open",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museoetru.it",
+   "wikidata": "Q15055388"
+  },
+  {
+   "id": "w28273705",
+   "name": {
+    "de": "Lateranischer Obelisk",
+    "tr": "Laterano Dikilitaşı",
+    "en": "Lateran Obelisk"
+   },
+   "lat": 41.88684,
+   "lon": 12.50481,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 34,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q645181"
+  },
+  {
+   "id": "w709011412",
+   "name": {
+    "de": "Sockel des Koloss des Nero",
+    "tr": "Base del Colosso di Nerone",
+    "en": "pedestal of colossus of Nero"
+   },
+   "lat": 41.89087,
+   "lon": 12.49099,
+   "cats": [
+    "history"
+   ],
+   "pop": 34,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.info.roma.it/monumenti_dettaglio.asp?ID_schede=538",
+   "wikidata": "Q1570519"
+  },
+  {
+   "id": "r1765429",
+   "name": {
+    "de": "Regia",
+    "tr": "Regia",
+    "en": "Regia"
+   },
+   "lat": 41.89191,
+   "lon": 12.48643,
+   "cats": [
+    "history"
+   ],
+   "pop": 34,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q786489"
+  },
+  {
+   "id": "w52924046",
+   "name": {
+    "de": "Janusbogen",
+    "tr": "Janus Kemeri",
+    "en": "Arch of Janus"
+   },
+   "lat": 41.88935,
+   "lon": 12.48277,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 34,
+   "visit": 40,
+   "hours": "Sa 10:00-14:00; 2022 Mar: Su[-1] 16:00-20:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q580555"
+  },
+  {
+   "id": "w130807533",
+   "name": {
+    "de": "Santa Maria in Via Lata",
+    "tr": "Santa Maria in Via Lata Bazilikası",
+    "en": "Santa Maria in Via Lata"
+   },
+   "lat": 41.89812,
+   "lon": 12.48131,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 34,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.cryptavialata.it/",
+   "wikidata": "Q846559"
+  },
+  {
+   "id": "w202880841",
+   "name": {
+    "de": "Santi Quattro Coronati",
+    "tr": "Santi Quattro Coronati Bazilikası",
+    "en": "Santi Quattro Coronati"
+   },
+   "lat": 41.88824,
+   "lon": 12.4981,
+   "cats": [
+    "religion"
+   ],
+   "pop": 34,
+   "visit": 30,
+   "hours": "Mo,We-Sa 06:30-12:45,15:15-19:30; Tu 06:30-12:45,15:15-15:30,17:00-19:30; Su 06:45-12:00,15:30-19:30",
+   "week": [
+    [
+     [
+      390,
+      765
+     ],
+     [
+      915,
+      1170
+     ]
+    ],
+    [
+     [
+      390,
+      765
+     ],
+     [
+      915,
+      930
+     ],
+     [
+      1020,
+      1170
+     ]
+    ],
+    [
+     [
+      390,
+      765
+     ],
+     [
+      915,
+      1170
+     ]
+    ],
+    [
+     [
+      390,
+      765
+     ],
+     [
+      915,
+      1170
+     ]
+    ],
+    [
+     [
+      390,
+      765
+     ],
+     [
+      915,
+      1170
+     ]
+    ],
+    [
+     [
+      390,
+      765
+     ],
+     [
+      915,
+      1170
+     ]
+    ],
+    [
+     [
+      405,
+      720
+     ],
+     [
+      930,
+      1170
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://monacheagostinianesantiquattrocoronati.it/",
+   "wikidata": "Q1536044"
+  },
+  {
+   "id": "w204049099",
+   "name": {
+    "de": "Horti Sallustiani",
+    "tr": "Horti Sallustiani",
+    "en": "Gardens of Sallust"
+   },
+   "lat": 41.90809,
+   "lon": 12.49693,
+   "cats": [
+    "history",
+    "park"
+   ],
+   "pop": 34,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.horti-sallustiani.it",
+   "wikidata": "Q1241278"
+  },
+  {
+   "id": "w205704488",
+   "name": {
+    "de": "Sant’Agnese fuori le mura",
+    "tr": "Sant'Agnese fuori le mura Bazilikası",
+    "en": "Sant'Agnese fuori le mura"
+   },
+   "lat": 41.92293,
+   "lon": 12.51888,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 34,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1636696"
+  },
+  {
+   "id": "r1576101",
+   "name": {
+    "de": "Santo Stefano Rotondo",
+    "tr": "Santo Stefano Rotondo al Celio Bazilikası",
+    "en": "Santo Stefano Rotondo"
+   },
+   "lat": 41.88467,
+   "lon": 12.49672,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 34,
+   "visit": 30,
+   "hours": "Mar Su[-1]-Oct Su[-1] -1 day: Tu-Su 10:00-13:00,15:30-18:30; Oct Su[-1]-Mar Su[-1] -1 day: Tu-Su 10:00-13:00,14:00-17:00; Dec 25,Jan 01 off; easter off; 2025 Jan 06-20 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.cgu.it/it/santo-stefano-rotondo/",
+   "wikidata": "Q919456"
+  },
+  {
+   "id": "r1841087",
+   "name": {
+    "de": "Franziska-von-Rom-Kirche",
+    "tr": "Santa Francesca Romana Bazilikası",
+    "en": "Santa Francesca Romana"
+   },
+   "lat": 41.89117,
+   "lon": 12.48879,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 34,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1091640"
+  },
+  {
+   "id": "r2051623",
+   "name": {
+    "de": "Basilica Ulpia",
+    "tr": "Ulpia Bazilikası",
+    "en": "Basilica Ulpia"
+   },
+   "lat": 41.89553,
+   "lon": 12.48458,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 34,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1266234"
+  },
+  {
+   "id": "r2054912",
+   "name": {
+    "de": "Santi Apostoli",
+    "tr": "Santi XII Apostoli Bazilikası",
+    "en": "Santi Apostoli"
+   },
+   "lat": 41.89808,
+   "lon": 12.48347,
+   "cats": [
+    "religion"
+   ],
+   "pop": 34,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.santiapostoli.it/",
+   "wikidata": "Q1515300"
+  },
+  {
+   "id": "r3078796",
+   "name": {
+    "de": "Santi Ambrogio e Carlo",
+    "tr": "Santi Ambrogio e Carlo al Corso Bazilikası",
+    "en": "San Carlo al Corso"
+   },
+   "lat": 41.9053,
+   "lon": 12.47792,
+   "cats": [
+    "religion"
+   ],
+   "pop": 34,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.arciconfraternitasantiambrogioecarlo.it/",
+   "wikidata": "Q1631620"
+  },
+  {
+   "id": "r5452746",
+   "name": {
+    "de": "Sant’Eustachio",
+    "tr": "Sant'Eustachio",
+    "en": "Sant'Eustachio"
+   },
+   "lat": 41.89757,
+   "lon": 12.4753,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 34,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2223960"
+  },
+  {
+   "id": "r13357828",
+   "name": {
+    "de": "Umbilicus urbis",
+    "tr": "Umbilicus Urbis Romae",
+    "en": "Umbilicus urbis Romae"
+   },
+   "lat": 41.89272,
+   "lon": 12.48459,
+   "cats": [
+    "history"
+   ],
+   "pop": 34,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q205840"
+  },
+  {
+   "id": "n4891858022",
+   "name": {
+    "de": "Académie de France à Rome",
+    "tr": "Accademia di Francia a Roma",
+    "en": "Villa Medici"
+   },
+   "lat": 41.90827,
+   "lon": 12.48272,
+   "cats": [
+    "art"
+   ],
+   "pop": 33,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.villamedici.it/",
+   "wikidata": "Q337494"
+  },
+  {
+   "id": "n6861495871",
+   "name": {
+    "de": "Porta San Paolo",
+    "tr": "Porta San Paolo",
+    "en": "Porta San Paolo"
+   },
+   "lat": 41.87665,
+   "lon": 12.48143,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 33,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1636207"
+  },
+  {
+   "id": "w23055100",
+   "name": {
+    "de": "Kapitolsplatz",
+    "tr": "Campidoglio Meydanı",
+    "en": "Capitol Square"
+   },
+   "lat": 41.89323,
+   "lon": 12.48297,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 33,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q34921"
+  },
+  {
+   "id": "w49591745",
+   "name": {
+    "de": "Basilika von St. Bartholomäus auf der Insel",
+    "tr": "San Bartolomeo all'Isola Bazilikası",
+    "en": "Basilica of St. Bartholomew on the Island"
+   },
+   "lat": 41.89027,
+   "lon": 12.47831,
+   "cats": [
+    "religion"
+   ],
+   "pop": 33,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1755418"
+  },
+  {
+   "id": "w112796242",
+   "name": {
+    "de": "Santa Pudenziana",
+    "tr": "Santa Pudenziana Bazilikası",
+    "en": "Basilica of St. Pudentiana"
+   },
+   "lat": 41.89846,
+   "lon": 12.49543,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 33,
+   "visit": 30,
+   "hours": "Mo-Sa 09:00-11:30",
+   "week": [
+    [
+     [
+      540,
+      690
+     ]
+    ],
+    [
+     [
+      540,
+      690
+     ]
+    ],
+    [
+     [
+      540,
+      690
+     ]
+    ],
+    [
+     [
+      540,
+      690
+     ]
+    ],
+    [
+     [
+      540,
+      690
+     ]
+    ],
+    [
+     [
+      540,
+      690
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.stpudenziana.org/",
+   "wikidata": "Q1526417"
+  },
+  {
+   "id": "w130920782",
+   "name": {
+    "de": "Hadrianeum",
+    "tr": "Adriano Tapınağı",
+    "en": "Temple of Hadrian"
+   },
+   "lat": 41.89974,
+   "lon": 12.47943,
+   "cats": [
+    "monument"
+   ],
+   "pop": 33,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q431062"
+  },
+  {
+   "id": "w135189103",
+   "name": {
+    "de": "San Pancrazio",
+    "tr": "San Pancrazio Bazilikası",
+    "en": "San Pancrazio"
+   },
+   "lat": 41.88494,
+   "lon": 12.45397,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 33,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1515307"
+  },
+  {
+   "id": "w139900092",
+   "name": {
+    "de": "San Crisogono",
+    "tr": "San Crisogono Bazilikası",
+    "en": "San Crisogono"
+   },
+   "lat": 41.88911,
+   "lon": 12.47351,
+   "cats": [
+    "religion"
+   ],
+   "pop": 33,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://parrocchiasancrisogono.com/",
+   "wikidata": "Q1631638"
+  },
+  {
+   "id": "w202339987",
+   "name": {
+    "de": "Sant’Andrea delle Fratte",
+    "tr": "Sant'Andrea delle Fratte Bazilikası",
+    "en": "Sant'Andrea delle Fratte"
+   },
+   "lat": 41.90364,
+   "lon": 12.48385,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 33,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.madonnadelmiracolo.it/",
+   "wikidata": "Q1809794"
+  },
+  {
+   "id": "w204936887",
+   "name": {
+    "de": "Tempietto di Bramante",
+    "tr": "Tempietto di S. Pietro in Montorio",
+    "en": "Tempietto"
+   },
+   "lat": 41.88874,
+   "lon": 12.46639,
+   "cats": [
+    "monument"
+   ],
+   "pop": 33,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12960184"
+  },
+  {
+   "id": "w375936632",
+   "name": {
+    "de": "Basilika Hl. Johannes und Paulus",
+    "tr": "Santi Giovanni e Paolo Bazilikası",
+    "en": "Basilica of Saints John and Paul on the Caelian Hill"
+   },
+   "lat": 41.88655,
+   "lon": 12.49209,
+   "cats": [
+    "religion"
+   ],
+   "pop": 33,
+   "visit": 30,
+   "hours": "08:30-12:45,14:00-17:00",
+   "week": [
+    [
+     [
+      510,
+      765
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      510,
+      765
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      510,
+      765
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      510,
+      765
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      510,
+      765
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      510,
+      765
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      510,
+      765
+     ],
+     [
+      840,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://basilicassgiovanniepaolo.it/",
+   "wikidata": "Q1586946"
+  },
+  {
+   "id": "w406627457",
+   "name": {
+    "de": "Porta Capena",
+    "tr": "Porta Capena",
+    "en": "Porta Capena"
+   },
+   "lat": 41.88394,
+   "lon": 12.4905,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 33,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1632777"
+  },
+  {
+   "id": "r1283512",
+   "name": {
+    "de": "Palazzo Corsini",
+    "tr": "Corsini Sarayı",
+    "en": "Palazzo Corsini"
+   },
+   "lat": 41.89315,
+   "lon": 12.46669,
+   "cats": [
+    "monument"
+   ],
+   "pop": 33,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2517648"
+  },
+  {
+   "id": "r1709797",
+   "name": {
+    "de": "Palazzo della Cancelleria",
+    "tr": "Cancelleria Sarayı",
+    "en": "Palazzo della Cancelleria"
+   },
+   "lat": 41.89663,
+   "lon": 12.47154,
+   "cats": [
+    "monument"
+   ],
+   "pop": 33,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2031943"
+  },
+  {
+   "id": "r1809171",
+   "name": {
+    "de": "Tempel der Venus Genetrix",
+    "tr": "Venere Genitrice Tapınağı",
+    "en": "Temple of Venus Genetrix"
+   },
+   "lat": 41.89414,
+   "lon": 12.48486,
+   "cats": [
+    "history"
+   ],
+   "pop": 33,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2459870"
+  },
+  {
+   "id": "r1840091",
+   "name": {
+    "de": "Große Synagoge von Rom",
+    "tr": "Tempio Maggiore di Roma",
+    "en": "Great Synagogue of Rome"
+   },
+   "lat": 41.89195,
+   "lon": 12.478,
+   "cats": [
+    "religion"
+   ],
+   "pop": 33,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://romaebraica.it/",
+   "wikidata": "Q1548485"
+  },
+  {
+   "id": "r2529127",
+   "name": {
+    "de": "Ponte",
+    "tr": "Ponte",
+    "en": "Ponte"
+   },
+   "lat": 41.90002,
+   "lon": 12.46893,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 33,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1814200"
+  },
+  {
+   "id": "r5452710",
+   "name": {
+    "de": "Trevi",
+    "tr": "Trevi",
+    "en": "Trevi"
+   },
+   "lat": 41.90067,
+   "lon": 12.48754,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 33,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1584104"
+  },
+  {
+   "id": "r5454309",
+   "name": {
+    "de": "Esquilino",
+    "tr": "Esquilino",
+    "en": "Esquilino"
+   },
+   "lat": 41.89468,
+   "lon": 12.50873,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 33,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1368481"
+  },
+  {
+   "id": "n1510795500",
+   "name": {
+    "de": "Kryptoportikus des Nero",
+    "tr": "Kriptoportik",
+    "en": "cryptoporticus"
+   },
+   "lat": 41.89002,
+   "lon": 12.48717,
+   "cats": [
+    "history"
+   ],
+   "pop": 33,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q660398"
+  },
+  {
+   "id": "n1649776329",
+   "name": {
+    "de": "Palazzo Colonna",
+    "tr": "Palazzo Colonna",
+    "en": "Palazzo Colonna"
+   },
+   "lat": 41.89745,
+   "lon": 12.48484,
+   "cats": [
+    "art"
+   ],
+   "pop": 33,
+   "visit": 75,
+   "hours": "Sa 09:00-13:15",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      540,
+      795
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.galleriacolonna.it/",
+   "wikidata": "Q1971299"
+  },
+  {
+   "id": "n2296913458",
+   "name": {
+    "de": "Stadio di Domiziano",
+    "tr": "Stadio di Domiziano",
+    "en": "Stadium of Domitian"
+   },
+   "lat": 41.9002,
+   "lon": 12.47256,
+   "cats": [
+    "museum"
+   ],
+   "pop": 33,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-19:00, Su 10:00-19:00; Sa 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://stadiodomiziano.com/",
+   "wikidata": "Q963671"
+  },
+  {
+   "id": "n13551425998",
+   "name": {
+    "de": "Testaccio",
+    "tr": "Testaccio",
+    "en": "Testaccio"
+   },
+   "lat": 41.87951,
+   "lon": 12.47448,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 33,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1751443"
+  },
+  {
+   "id": "w23955329",
+   "name": {
+    "de": "Largo di Torre Argentina",
+    "tr": "Largo di Torre Argentina",
+    "en": "largo di Torre Argentina"
+   },
+   "lat": 41.8954,
+   "lon": 12.47689,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 33,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1541068"
+  },
+  {
+   "id": "w27519297",
+   "name": {
+    "de": "Porta San Sebastiano",
+    "tr": "Porta San Sebastiano",
+    "en": "Porta San Sebastiano"
+   },
+   "lat": 41.87348,
+   "lon": 12.50153,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 33,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1234193"
+  },
+  {
+   "id": "w29181216",
+   "name": {
+    "de": "Neue Kirche",
+    "tr": "Santa Maria in Vallicella Kilisesi",
+    "en": "Santa Maria in Vallicella"
+   },
+   "lat": 41.89848,
+   "lon": 12.4692,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 33,
+   "visit": 30,
+   "hours": "Mo-Sa 07:30-12:00, 17:00-19:45; Su 08:00-12:00, 17:00-20:00",
+   "week": [
+    [
+     [
+      450,
+      720
+     ],
+     [
+      1020,
+      1185
+     ]
+    ],
+    [
+     [
+      450,
+      720
+     ],
+     [
+      1020,
+      1185
+     ]
+    ],
+    [
+     [
+      450,
+      720
+     ],
+     [
+      1020,
+      1185
+     ]
+    ],
+    [
+     [
+      450,
+      720
+     ],
+     [
+      1020,
+      1185
+     ]
+    ],
+    [
+     [
+      450,
+      720
+     ],
+     [
+      1020,
+      1185
+     ]
+    ],
+    [
+     [
+      450,
+      720
+     ],
+     [
+      1020,
+      1185
+     ]
+    ],
+    [
+     [
+      480,
+      720
+     ],
+     [
+      1020,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.vallicella.org/",
+   "wikidata": "Q2031901"
+  },
+  {
+   "id": "w123817455",
+   "name": {
+    "de": "Konservatorenpalast",
+    "tr": "Palazzo dei Conservatori",
+    "en": "Palazzo dei Conservatori"
+   },
+   "lat": 41.89296,
+   "lon": 12.48265,
+   "cats": [
+    "monument"
+   ],
+   "pop": 33,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://en.museicapitolini.org/",
+   "wikidata": "Q64103"
+  },
+  {
+   "id": "w125915784",
+   "name": {
+    "de": "San Lorenzo in Damaso",
+    "tr": "San Lorenzo in Damaso Bazilikası",
+    "en": "San Lorenzo in Damaso"
+   },
+   "lat": 41.89686,
+   "lon": 12.4718,
+   "cats": [
+    "religion"
+   ],
+   "pop": 33,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.sanlorenzoindamaso.it/",
+   "wikidata": "Q1886229"
+  }
+ ],
+ "fingerprint": "9a154c7c0c8d",
+ "updated": "2026-11-28"
+}

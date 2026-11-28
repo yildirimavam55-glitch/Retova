@@ -1,0 +1,6034 @@
+{
+ "slug": "paris",
+ "country": "FR",
+ "tz": "Europe/Paris",
+ "demo": false,
+ "name": {
+  "de": "Paris",
+  "tr": "Paris",
+  "en": "Paris"
+ },
+ "center": [
+  48.8605,
+  2.3348
+ ],
+ "pois": [
+  {
+   "id": "w5013364",
+   "name": {
+    "de": "Eiffelturm",
+    "tr": "Eyfel Kulesi",
+    "en": "Eiffel Tower"
+   },
+   "lat": 48.85826,
+   "lon": 2.2945,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 100,
+   "visit": 40,
+   "hours": "09:30-23:45; Jun 21-Sep 02: 09:00-00:45; Jul 14,Jul 15 off",
+   "week": [
+    [
+     [
+      570,
+      1425
+     ]
+    ],
+    [
+     [
+      570,
+      1425
+     ]
+    ],
+    [
+     [
+      570,
+      1425
+     ]
+    ],
+    [
+     [
+      570,
+      1425
+     ]
+    ],
+    [
+     [
+      570,
+      1425
+     ]
+    ],
+    [
+     [
+      570,
+      1425
+     ]
+    ],
+    [
+     [
+      570,
+      1425
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.toureiffel.paris/",
+   "wikidata": "Q243"
+  },
+  {
+   "id": "r7515426",
+   "name": {
+    "de": "Museum des Louvre",
+    "tr": "Louvre Müzesi",
+    "en": "Louvre Museum"
+   },
+   "lat": 48.86115,
+   "lon": 2.33586,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 95,
+   "visit": 90,
+   "hours": "Mo,Th,Sa-Su 09:00-18:00; Tu off; We,Fr 09:00-21:00; Jan 01,May 01,Dec 25 off",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.louvre.fr",
+   "wikidata": "Q19675"
+  },
+  {
+   "id": "w63178753",
+   "name": {
+    "de": "Musée d’Orsay",
+    "tr": "Musée d'Orsay",
+    "en": "Museum of Orsay"
+   },
+   "lat": 48.85992,
+   "lon": 2.32653,
+   "cats": [
+    "museum"
+   ],
+   "pop": 89,
+   "visit": 90,
+   "hours": "Tu-Su 09:30-18:00; Th 09:30-21:45",
+   "week": [
+    [],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1305
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.musee-orsay.fr/",
+   "wikidata": "Q23402"
+  },
+  {
+   "id": "w201611261",
+   "name": {
+    "de": "Kathedrale Notre-Dame",
+    "tr": "Notre Dame Katedrali",
+    "en": "Cathedral of Notre Dame"
+   },
+   "lat": 48.85294,
+   "lon": 2.34987,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 92,
+   "visit": 40,
+   "hours": "Mo,Tu,We,Fr 07:50-19:00; Th 07:50-22:00; Sa,Su 08:15-19:30",
+   "week": [
+    [
+     [
+      470,
+      1140
+     ]
+    ],
+    [
+     [
+      470,
+      1140
+     ]
+    ],
+    [
+     [
+      470,
+      1140
+     ]
+    ],
+    [
+     [
+      470,
+      1320
+     ]
+    ],
+    [
+     [
+      470,
+      1140
+     ]
+    ],
+    [
+     [
+      495,
+      1170
+     ]
+    ],
+    [
+     [
+      495,
+      1170
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.notredamedeparis.fr/",
+   "wikidata": "Q2981"
+  },
+  {
+   "id": "n4533627787",
+   "name": {
+    "de": "Avenue des Champs-Élysées",
+    "tr": "Champs-Élysées Caddesi",
+    "en": "avenue des Champs-Élysées"
+   },
+   "lat": 48.87076,
+   "lon": 2.30533,
+   "cats": [
+    "monument"
+   ],
+   "pop": 88,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://en.parisinfo.com/transport/73130/Avenue-des-Champs-Elysees",
+   "wikidata": "Q550"
+  },
+  {
+   "id": "w226413508",
+   "name": {
+    "de": "Triumphbogen",
+    "tr": "Zafer Takı",
+    "en": "Arc de Triomphe"
+   },
+   "lat": 48.87378,
+   "lon": 2.29504,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 89,
+   "visit": 40,
+   "hours": "Apr 02-Jan 31: Mo-Su 10:00-22:30; Apr 01,Sep 30: Mo-Su 10:00-23:00; Oct 01,Dec 31: Mo-Su 10:00-22:30; Jan 01,May 01,May 08,Jul 14,Nov 11,Dec 25: off",
+   "week": [
+    [
+     [
+      600,
+      1350
+     ]
+    ],
+    [
+     [
+      600,
+      1350
+     ]
+    ],
+    [
+     [
+      600,
+      1350
+     ]
+    ],
+    [
+     [
+      600,
+      1350
+     ]
+    ],
+    [
+     [
+      600,
+      1350
+     ]
+    ],
+    [
+     [
+      600,
+      1350
+     ]
+    ],
+    [
+     [
+      600,
+      1350
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.paris-arc-de-triomphe.fr/",
+   "wikidata": "Q64436"
+  },
+  {
+   "id": "n13411401985",
+   "name": {
+    "de": "Bastille",
+    "tr": "Bastille Hapishanesi",
+    "en": "Ruins of Bastille"
+   },
+   "lat": 48.8527,
+   "lon": 2.36878,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 85,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1865480"
+  },
+  {
+   "id": "w13859706",
+   "name": {
+    "de": "Cimetière du Père-Lachaise",
+    "tr": "Père Lachaise Mezarlığı",
+    "en": "Père Lachaise Cemetery"
+   },
+   "lat": 48.86114,
+   "lon": 2.39418,
+   "cats": [
+    "monument"
+   ],
+   "pop": 84,
+   "visit": 25,
+   "hours": "Mo-Fr 08:00-17:30; Sa 08:30-17:30; Su 09:00-17:30",
+   "week": [
+    [
+     [
+      480,
+      1050
+     ]
+    ],
+    [
+     [
+      480,
+      1050
+     ]
+    ],
+    [
+     [
+      480,
+      1050
+     ]
+    ],
+    [
+     [
+      480,
+      1050
+     ]
+    ],
+    [
+     [
+      480,
+      1050
+     ]
+    ],
+    [
+     [
+      510,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.paris.fr/equipements/cimetiere-du-pere-lachaise-4080",
+   "wikidata": "Q311"
+  },
+  {
+   "id": "n10844713782",
+   "name": {
+    "de": "Foucaultsches Pendel",
+    "tr": "Foucault sarkacı",
+    "en": "Foucault pendulum"
+   },
+   "lat": 48.84619,
+   "lon": 2.34614,
+   "cats": [
+    "monument"
+   ],
+   "pop": 83,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q178841"
+  },
+  {
+   "id": "w55503397",
+   "name": {
+    "de": "Centre Georges Pompidou",
+    "tr": "Pompidou Merkezi",
+    "en": "Centre Pompidou"
+   },
+   "lat": 48.86052,
+   "lon": 2.35244,
+   "cats": [
+    "museum"
+   ],
+   "pop": 80,
+   "visit": 90,
+   "hours": "closed",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.centrepompidou.fr",
+   "wikidata": "Q178065"
+  },
+  {
+   "id": "r1060803",
+   "name": {
+    "de": "Élysée-Palast",
+    "tr": "Élysée Sarayı",
+    "en": "Élysée Palace"
+   },
+   "lat": 48.87038,
+   "lon": 2.31661,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 81,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.elysee.fr",
+   "wikidata": "Q188190"
+  },
+  {
+   "id": "w21999403",
+   "name": {
+    "de": "Herbarium",
+    "tr": "Herbaryum",
+    "en": "herbarium"
+   },
+   "lat": 48.84244,
+   "lon": 2.36016,
+   "cats": [
+    "museum"
+   ],
+   "pop": 76,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.mnhn.fr/fr/visitez/lieux/galerie-botanique",
+   "wikidata": "Q181916"
+  },
+  {
+   "id": "w54667456",
+   "name": {
+    "de": "Opéra Garnier",
+    "tr": "Palais Garnier",
+    "en": "Palais Garnier"
+   },
+   "lat": 48.87203,
+   "lon": 2.33173,
+   "cats": [
+    "monument"
+   ],
+   "pop": 81,
+   "visit": 25,
+   "hours": "10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.operadeparis.fr",
+   "wikidata": "Q187840"
+  },
+  {
+   "id": "n1863664714",
+   "name": {
+    "de": "Montmartre",
+    "tr": "Montmartre",
+    "en": "Montmartre"
+   },
+   "lat": 48.88671,
+   "lon": 2.34157,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 82,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q186115"
+  },
+  {
+   "id": "w16407465",
+   "name": {
+    "de": "Panthéon",
+    "tr": "Panthéon",
+    "en": "Pantheon"
+   },
+   "lat": 48.84619,
+   "lon": 2.34607,
+   "cats": [
+    "monument"
+   ],
+   "pop": 83,
+   "visit": 25,
+   "hours": "Mo-Su 10:00-18:00; Apr 1-Sep 30: Mo-Su 10:00-18:30; Jan 1,May 1,Dec 25: off",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.paris-pantheon.fr/",
+   "wikidata": "Q188856"
+  },
+  {
+   "id": "w432819047",
+   "name": {
+    "de": "Place de la Concorde",
+    "tr": "Concorde Meydanı",
+    "en": "Concorde Square"
+   },
+   "lat": 48.86549,
+   "lon": 2.32119,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 82,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q189503"
+  },
+  {
+   "id": "w23762981",
+   "name": {
+    "de": "Sacré-Cœur de Montmartre",
+    "tr": "Sacré-cœur Bazilikası",
+    "en": "Basilica of the Sacred Heart of Paris"
+   },
+   "lat": 48.8868,
+   "lon": 2.34303,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 83,
+   "visit": 30,
+   "hours": "06:00-22:30",
+   "week": [
+    [
+     [
+      360,
+      1350
+     ]
+    ],
+    [
+     [
+      360,
+      1350
+     ]
+    ],
+    [
+     [
+      360,
+      1350
+     ]
+    ],
+    [
+     [
+      360,
+      1350
+     ]
+    ],
+    [
+     [
+      360,
+      1350
+     ]
+    ],
+    [
+     [
+      360,
+      1350
+     ]
+    ],
+    [
+     [
+      360,
+      1350
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.sacre-coeur-montmartre.com/",
+   "wikidata": "Q28785"
+  },
+  {
+   "id": "w175448742",
+   "name": {
+    "de": "Nationalversammlung",
+    "tr": "Fransa Ulusal Meclisi",
+    "en": "National Assembly"
+   },
+   "lat": 48.86175,
+   "lon": 2.31796,
+   "cats": [
+    "monument"
+   ],
+   "pop": 83,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.assemblee-nationale.fr/",
+   "wikidata": "Q193582"
+  },
+  {
+   "id": "r3344870",
+   "name": {
+    "de": "Sainte-Chapelle",
+    "tr": "Sainte Chapelle",
+    "en": "Sainte Chapelle"
+   },
+   "lat": 48.8554,
+   "lon": 2.34501,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 81,
+   "visit": 30,
+   "hours": "Jan-Mar 09:00-17:00; Apr-Sep 09:00-19:00; Oct-Dec 09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.sainte-chapelle.fr/",
+   "wikidata": "Q193193"
+  },
+  {
+   "id": "w4208595",
+   "name": {
+    "de": "Marsfeld",
+    "tr": "Champ de Mars",
+    "en": "Champ-de-Mars"
+   },
+   "lat": 48.85616,
+   "lon": 2.29783,
+   "cats": [
+    "monument",
+    "park"
+   ],
+   "pop": 76,
+   "visit": 45,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.paris.fr/lieux/parc-du-champ-de-mars-1807",
+   "wikidata": "Q217925"
+  },
+  {
+   "id": "r1463538",
+   "name": {
+    "de": "Invalidenheim",
+    "tr": "Les Invalides",
+    "en": "Les Invalides"
+   },
+   "lat": 48.85595,
+   "lon": 2.31255,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 82,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://parisjetaime.com/culture/hotel-national-des-invalides-p1014",
+   "wikidata": "Q188977"
+  },
+  {
+   "id": "n247618453",
+   "name": {
+    "de": "Musée des Arts et Métiers",
+    "tr": "Musée des Arts et Métiers",
+    "en": "Museum of Arts et Métiers"
+   },
+   "lat": 48.8661,
+   "lon": 2.35541,
+   "cats": [
+    "museum"
+   ],
+   "pop": 72,
+   "visit": 90,
+   "hours": "Tu-Th 10:00-18:00; Fr 10:00-21:00; Sa-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.arts-et-metiers.net",
+   "wikidata": "Q1538826"
+  },
+  {
+   "id": "w4433289",
+   "name": {
+    "de": "Université Paris 1 Panthéon-Sorbonne",
+    "tr": "Panthéon-Sorbonne Üniversitesi",
+    "en": "University of Paris 1 Pantheon-Sorbonne"
+   },
+   "lat": 48.84864,
+   "lon": 2.34361,
+   "cats": [
+    "monument"
+   ],
+   "pop": 75,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.pantheonsorbonne.fr/",
+   "wikidata": "Q999763"
+  },
+  {
+   "id": "n253456008",
+   "name": {
+    "de": "1. Arrondissement von Paris",
+    "tr": "Paris 1. bölge",
+    "en": "1st Arrondissement"
+   },
+   "lat": 48.86461,
+   "lon": 2.3344,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 74,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://mairiepariscentre.paris.fr",
+   "wikidata": "Q161741"
+  },
+  {
+   "id": "w56185523",
+   "name": {
+    "de": "Grand Palais",
+    "tr": "Grand Palais",
+    "en": "Great Palace"
+   },
+   "lat": 48.86615,
+   "lon": 2.31227,
+   "cats": [
+    "museum"
+   ],
+   "pop": 77,
+   "visit": 90,
+   "hours": "Tu-Th, Sa-Su 09:30-20:00; Fr 09:30-22:30",
+   "week": [
+    [],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1350
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.grandpalais.fr/",
+   "wikidata": "Q457318"
+  },
+  {
+   "id": "r975955",
+   "name": {
+    "de": "Palais Luxemburg",
+    "tr": "Lüksemburg Sarayı",
+    "en": "Luxembourg Palace"
+   },
+   "lat": 48.84855,
+   "lon": 2.33714,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 77,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q329852"
+  },
+  {
+   "id": "w128206209",
+   "name": {
+    "de": "Luxemburggarten",
+    "tr": "Lüksemburg Bahçesi",
+    "en": "Luxembourg Garden"
+   },
+   "lat": 48.84671,
+   "lon": 2.33636,
+   "cats": [
+    "monument",
+    "park"
+   ],
+   "pop": 78,
+   "visit": 45,
+   "hours": "open \"check website https://www.senat.fr/visite/jardin/horaires.html\"; (sunset-00:30)-(sunrise-00:15) closed; Mar01-Sep30 (sunset-00:30)-07:30 closed",
+   "week": [
+    [
+     [
+      345,
+      1050
+     ]
+    ],
+    [
+     [
+      345,
+      1050
+     ]
+    ],
+    [
+     [
+      345,
+      1050
+     ]
+    ],
+    [
+     [
+      345,
+      1050
+     ]
+    ],
+    [
+     [
+      345,
+      1050
+     ]
+    ],
+    [
+     [
+      345,
+      1050
+     ]
+    ],
+    [
+     [
+      345,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.senat.fr/visite/jardin/",
+   "wikidata": "Q309458"
+  },
+  {
+   "id": "r2778854",
+   "name": {
+    "de": "Museum im Kleinen Palast",
+    "tr": "Petit Palais",
+    "en": "Museum of Fine Arts of the City of Paris"
+   },
+   "lat": 48.86604,
+   "lon": 2.31497,
+   "cats": [
+    "museum"
+   ],
+   "pop": 74,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.petitpalais.paris.fr/",
+   "wikidata": "Q820892"
+  },
+  {
+   "id": "r16731685",
+   "name": {
+    "de": "Bois de Boulogne",
+    "tr": "Boulogne Ormanı",
+    "en": "bois de Boulogne"
+   },
+   "lat": 48.86418,
+   "lon": 2.25219,
+   "cats": [
+    "park"
+   ],
+   "pop": 76,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.paris.fr/lieux/bois-de-boulogne-2779",
+   "wikidata": "Q209626"
+  },
+  {
+   "id": "n493870538",
+   "name": {
+    "de": "Katakomben von Paris",
+    "tr": "Paris Yeraltı Mezarlığı",
+    "en": "Catacombs of Paris"
+   },
+   "lat": 48.83374,
+   "lon": 2.33229,
+   "cats": [
+    "museum"
+   ],
+   "pop": 84,
+   "visit": 90,
+   "hours": "Tu-Su 09:45-20:30",
+   "week": [
+    [],
+    [
+     [
+      585,
+      1230
+     ]
+    ],
+    [
+     [
+      585,
+      1230
+     ]
+    ],
+    [
+     [
+      585,
+      1230
+     ]
+    ],
+    [
+     [
+      585,
+      1230
+     ]
+    ],
+    [
+     [
+      585,
+      1230
+     ]
+    ],
+    [
+     [
+      585,
+      1230
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.catacombes.paris.fr",
+   "wikidata": "Q28924"
+  },
+  {
+   "id": "n248177663",
+   "name": {
+    "de": "7. Arrondissement von Paris",
+    "tr": "Paris'in 7. bölgesi",
+    "en": "7th Arrondissement"
+   },
+   "lat": 48.85649,
+   "lon": 2.3128,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 74,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://mairie07.paris.fr",
+   "wikidata": "Q259463"
+  },
+  {
+   "id": "n938320028",
+   "name": {
+    "de": "2. Arrondissement von Paris",
+    "tr": "Paris 2. bölge",
+    "en": "2nd Arrondissement"
+   },
+   "lat": 48.86874,
+   "lon": 2.34169,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 71,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://mairiepariscentre.paris.fr",
+   "wikidata": "Q209549"
+  },
+  {
+   "id": "n938321858",
+   "name": {
+    "de": "3. Arrondissement von Paris",
+    "tr": "Paris 3. bölge",
+    "en": "3rd Arrondissement"
+   },
+   "lat": 48.86421,
+   "lon": 2.36094,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 71,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://mairiepariscentre.paris.fr",
+   "wikidata": "Q223140"
+  },
+  {
+   "id": "n938334959",
+   "name": {
+    "de": "9. Arrondissement von Paris",
+    "tr": "9. arrondissement",
+    "en": "9th Arrondissement"
+   },
+   "lat": 48.87602,
+   "lon": 2.33996,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 73,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://mairie09.paris.fr",
+   "wikidata": "Q275118"
+  },
+  {
+   "id": "w16406633",
+   "name": {
+    "de": "Tour Montparnasse",
+    "tr": "Tour Montparnasse",
+    "en": "Montparnasse Tower"
+   },
+   "lat": 48.84211,
+   "lon": 2.32198,
+   "cats": [
+    "monument"
+   ],
+   "pop": 77,
+   "visit": 25,
+   "hours": "Mo-Su 09:30-23:30",
+   "week": [
+    [
+     [
+      570,
+      1410
+     ]
+    ],
+    [
+     [
+      570,
+      1410
+     ]
+    ],
+    [
+     [
+      570,
+      1410
+     ]
+    ],
+    [
+     [
+      570,
+      1410
+     ]
+    ],
+    [
+     [
+      570,
+      1410
+     ]
+    ],
+    [
+     [
+      570,
+      1410
+     ]
+    ],
+    [
+     [
+      570,
+      1410
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q323767"
+  },
+  {
+   "id": "w53820452",
+   "name": {
+    "de": "Tuileriengarten",
+    "tr": "Tuileries Bahçesi",
+    "en": "Tuileries Garden"
+   },
+   "lat": 48.86367,
+   "lon": 2.32669,
+   "cats": [
+    "park"
+   ],
+   "pop": 75,
+   "visit": 45,
+   "hours": "Mo-Su 07:30-21:00",
+   "week": [
+    [
+     [
+      450,
+      1260
+     ]
+    ],
+    [
+     [
+      450,
+      1260
+     ]
+    ],
+    [
+     [
+      450,
+      1260
+     ]
+    ],
+    [
+     [
+      450,
+      1260
+     ]
+    ],
+    [
+     [
+      450,
+      1260
+     ]
+    ],
+    [
+     [
+      450,
+      1260
+     ]
+    ],
+    [
+     [
+      450,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.parisinfo.com/musee-monument-paris/71304/Jardin-des-Tuileries",
+   "wikidata": "Q818517"
+  },
+  {
+   "id": "r3300400",
+   "name": {
+    "de": "Palais-Royal",
+    "tr": "Palais-Royal",
+    "en": "Royal Palace"
+   },
+   "lat": 48.86352,
+   "lon": 2.33692,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 76,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q329948"
+  },
+  {
+   "id": "n237417884",
+   "name": {
+    "de": "5. Arrondissement von Paris",
+    "tr": "Paris 5. bölge",
+    "en": "5th Arrondissement"
+   },
+   "lat": 48.84597,
+   "lon": 2.34435,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 73,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://mairie05.paris.fr",
+   "wikidata": "Q238723"
+  },
+  {
+   "id": "n241099674",
+   "name": {
+    "de": "8. Arrondissement von Paris",
+    "tr": "Paris'in 8. bölgesi",
+    "en": "8th Arrondissement"
+   },
+   "lat": 48.87373,
+   "lon": 2.31039,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 74,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://mairie08.paris.fr",
+   "wikidata": "Q270230"
+  },
+  {
+   "id": "n938323516",
+   "name": {
+    "de": "4. Arrondissement von Paris",
+    "tr": "Paris 4. bölge",
+    "en": "4th Arrondissement"
+   },
+   "lat": 48.8562,
+   "lon": 2.35562,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 72,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://mairiepariscentre.paris.fr",
+   "wikidata": "Q230127"
+  },
+  {
+   "id": "w54180046",
+   "name": {
+    "de": "La Madeleine",
+    "tr": "Église de la Madeleine",
+    "en": "La Madeleine"
+   },
+   "lat": 48.87003,
+   "lon": 2.32447,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 75,
+   "visit": 30,
+   "hours": "Mo-Su 09:30-19:00",
+   "week": [
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q330564"
+  },
+  {
+   "id": "w437812893",
+   "name": {
+    "de": "Große Pariser Moschee",
+    "tr": "Paris Büyük Camii",
+    "en": "Grand Mosque of Paris"
+   },
+   "lat": 48.84207,
+   "lon": 2.35512,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 73,
+   "visit": 30,
+   "hours": "Sa-Th 09:00-18:00",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.grandemosqueedeparis.fr/",
+   "wikidata": "Q392564"
+  },
+  {
+   "id": "r18047835",
+   "name": {
+    "de": "Bois de Vincennes",
+    "tr": "Vincennes Ormanı",
+    "en": "Bois de Vincennes"
+   },
+   "lat": 48.8315,
+   "lon": 2.43472,
+   "cats": [
+    "park"
+   ],
+   "pop": 72,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q271639"
+  },
+  {
+   "id": "n161608370",
+   "name": {
+    "de": "6. Arrondissement von Paris",
+    "tr": "Paris 6. bölge",
+    "en": "6th Arrondissement"
+   },
+   "lat": 48.85043,
+   "lon": 2.33295,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 73,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://mairie06.paris.fr",
+   "wikidata": "Q245546"
+  },
+  {
+   "id": "n910390736",
+   "name": {
+    "de": "Conciergerie",
+    "tr": "Conciergerie",
+    "en": "Conciergerie"
+   },
+   "lat": 48.85595,
+   "lon": 2.34603,
+   "cats": [
+    "museum",
+    "history",
+    "palace"
+   ],
+   "pop": 75,
+   "visit": 120,
+   "hours": "Mo-Su 09:30-18:00",
+   "week": [
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.paris-conciergerie.fr",
+   "wikidata": "Q138101"
+  },
+  {
+   "id": "n938336881",
+   "name": {
+    "de": "10. Arrondissement von Paris",
+    "tr": "10. arrondissement",
+    "en": "10th Arrondissement"
+   },
+   "lat": 48.87622,
+   "lon": 2.35952,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 71,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://mairie10.paris.fr",
+   "wikidata": "Q163948"
+  },
+  {
+   "id": "n938338196",
+   "name": {
+    "de": "11. Arrondissement von Paris",
+    "tr": "11. arrondissement",
+    "en": "11th Arrondissement"
+   },
+   "lat": 48.85842,
+   "lon": 2.3797,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 73,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q169293"
+  },
+  {
+   "id": "n938387959",
+   "name": {
+    "de": "12. Arrondissement von Paris",
+    "tr": "12. arrondissement",
+    "en": "12th Arrondissement"
+   },
+   "lat": 48.83962,
+   "lon": 2.39575,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 71,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://mairie12.paris.fr",
+   "wikidata": "Q171689"
+  },
+  {
+   "id": "n1863664715",
+   "name": {
+    "de": "Montparnasse",
+    "tr": "Montparnasse",
+    "en": "Montparnasse"
+   },
+   "lat": 48.84348,
+   "lon": 2.3283,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 74,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q211604"
+  },
+  {
+   "id": "n148950780",
+   "name": {
+    "de": "15. Arrondissement von Paris",
+    "tr": "15. arrondissement",
+    "en": "15th Arrondissement"
+   },
+   "lat": 48.84112,
+   "lon": 2.29277,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 72,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://mairie15.paris.fr",
+   "wikidata": "Q191066"
+  },
+  {
+   "id": "n175517170",
+   "name": {
+    "de": "14. Arrondissement von Paris",
+    "tr": "14. arrondissement",
+    "en": "14th Arrondissement"
+   },
+   "lat": 48.83285,
+   "lon": 2.32672,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 73,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://mairie14.paris.fr",
+   "wikidata": "Q187153"
+  },
+  {
+   "id": "n237422047",
+   "name": {
+    "de": "13. Arrondissement von Paris",
+    "tr": "13. arrondissement",
+    "en": "13th Arrondissement"
+   },
+   "lat": 48.82901,
+   "lon": 2.36361,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 72,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://mairie13.paris.fr",
+   "wikidata": "Q175129"
+  },
+  {
+   "id": "n241092821",
+   "name": {
+    "de": "17. Arrondissement von Paris",
+    "tr": "17. arrondissement",
+    "en": "17th Arrondissement"
+   },
+   "lat": 48.88693,
+   "lon": 2.30655,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 71,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://mairie17.paris.fr",
+   "wikidata": "Q197297"
+  },
+  {
+   "id": "n938396405",
+   "name": {
+    "de": "20. Arrondissement von Paris",
+    "tr": "20. arrondissement",
+    "en": "20th Arrondissement"
+   },
+   "lat": 48.86504,
+   "lon": 2.39893,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 71,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://mairie20.paris.fr",
+   "wikidata": "Q210720"
+  },
+  {
+   "id": "n2038017580",
+   "name": {
+    "de": "Lateinisches Viertel",
+    "tr": "Quartier Latin",
+    "en": "Latin Quarter"
+   },
+   "lat": 48.8486,
+   "lon": 2.34252,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 73,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q321621"
+  },
+  {
+   "id": "n317476952",
+   "name": {
+    "de": "18. Arrondissement von Paris",
+    "tr": "18. arrondissement",
+    "en": "18th Arrondissement"
+   },
+   "lat": 48.89001,
+   "lon": 2.34647,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 72,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://mairie18.paris.fr",
+   "wikidata": "Q200126"
+  },
+  {
+   "id": "w53574149",
+   "name": {
+    "de": "Pont Neuf",
+    "tr": "Pont Neuf",
+    "en": "Pont Neuf"
+   },
+   "lat": 48.85652,
+   "lon": 2.34081,
+   "cats": [
+    "monument"
+   ],
+   "pop": 74,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q335277"
+  },
+  {
+   "id": "w375076234",
+   "name": {
+    "de": "Pyramide im Louvre",
+    "tr": "Louvre Piramidi",
+    "en": "Louvre Pyramid"
+   },
+   "lat": 48.86101,
+   "lon": 2.33585,
+   "cats": [
+    "monument"
+   ],
+   "pop": 76,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q13397"
+  },
+  {
+   "id": "n517969463",
+   "name": {
+    "de": "16. Arrondissement von Paris",
+    "tr": "16. arrondissement",
+    "en": "16th Arrondissement"
+   },
+   "lat": 48.86363,
+   "lon": 2.27649,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 75,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://mairie16.paris.fr",
+   "wikidata": "Q194420"
+  },
+  {
+   "id": "n938394241",
+   "name": {
+    "de": "19. Arrondissement von Paris",
+    "tr": "19. arrondissement",
+    "en": "19th Arrondissement"
+   },
+   "lat": 48.88934,
+   "lon": 2.38436,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 72,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://mairie19.paris.fr",
+   "wikidata": "Q204622"
+  },
+  {
+   "id": "w79219308",
+   "name": {
+    "de": "Musée d’art moderne de Paris",
+    "tr": "Musée d'Art Moderne de Paris",
+    "en": "Modern Art Museum of Paris"
+   },
+   "lat": 48.86431,
+   "lon": 2.29779,
+   "cats": [
+    "museum"
+   ],
+   "pop": 68,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mam.paris.fr/",
+   "wikidata": "Q857276"
+  },
+  {
+   "id": "r1019368",
+   "name": {
+    "de": "Palais Bourbon",
+    "tr": "Bourbon Sarayı",
+    "en": "Palais Bourbon"
+   },
+   "lat": 48.86161,
+   "lon": 2.31825,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 73,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q936633"
+  },
+  {
+   "id": "w54175774",
+   "name": {
+    "de": "Place Vendôme",
+    "tr": "Vendôme Meydanı",
+    "en": "Place Vendôme"
+   },
+   "lat": 48.86747,
+   "lon": 2.32944,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 75,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q643520"
+  },
+  {
+   "id": "w83422695",
+   "name": {
+    "de": "Musée Marmottan Monet",
+    "tr": "Musée Marmottan Monet",
+    "en": "Musée Marmottan Monet"
+   },
+   "lat": 48.8594,
+   "lon": 2.26726,
+   "cats": [
+    "museum"
+   ],
+   "pop": 72,
+   "visit": 90,
+   "hours": "Tu-We 10:00-18:00; Th 10:00-21:00; Fr-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.marmottan.fr/",
+   "wikidata": "Q1327886"
+  },
+  {
+   "id": "r13611998",
+   "name": {
+    "de": "Muséum national d’histoire naturelle",
+    "tr": "Ulusal Doğa Tarihi Müzesi (Paris)",
+    "en": "Muséum national d'histoire naturelle"
+   },
+   "lat": 48.84325,
+   "lon": 2.35951,
+   "cats": [
+    "museum"
+   ],
+   "pop": 69,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.mnhn.fr",
+   "wikidata": "Q838691"
+  },
+  {
+   "id": "n253065826",
+   "name": {
+    "de": "Cité des sciences et de l’industrie",
+    "tr": "Bilim ve Endüstri Şehri",
+    "en": "Cité des Sciences et de l'Industrie"
+   },
+   "lat": 48.89575,
+   "lon": 2.38798,
+   "cats": [
+    "museum"
+   ],
+   "pop": 68,
+   "visit": 90,
+   "hours": "Tu-Sa 10:00-18:00; Su 10:00-19:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.cite-sciences.fr/",
+   "wikidata": "Q1094338"
+  },
+  {
+   "id": "w57745741",
+   "name": {
+    "de": "Musée Picasso",
+    "tr": "Musée Picasso",
+    "en": "Musée Picasso"
+   },
+   "lat": 48.85988,
+   "lon": 2.36209,
+   "cats": [
+    "museum"
+   ],
+   "pop": 67,
+   "visit": 90,
+   "hours": "Tu-Fr 10:30-18:00; Sa,Su 09:30-18:00",
+   "week": [
+    [],
+    [
+     [
+      630,
+      1080
+     ]
+    ],
+    [
+     [
+      630,
+      1080
+     ]
+    ],
+    [
+     [
+      630,
+      1080
+     ]
+    ],
+    [
+     [
+      630,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museepicassoparis.fr/",
+   "wikidata": "Q743206"
+  },
+  {
+   "id": "w472159547",
+   "name": {
+    "de": "Musée Rodin",
+    "tr": "Rodin Müzesi",
+    "en": "Rodin Museum"
+   },
+   "lat": 48.85465,
+   "lon": 2.31592,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 71,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:30",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.musee-rodin.fr/",
+   "wikidata": "Q650519"
+  },
+  {
+   "id": "w227483542",
+   "name": {
+    "de": "Arc de Triomphe du Carrousel",
+    "tr": "Arc de Triomphe du Carrousel",
+    "en": "Triumphal Arch of the Carousel"
+   },
+   "lat": 48.86173,
+   "lon": 2.33291,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 72,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q631104"
+  },
+  {
+   "id": "r3262297",
+   "name": {
+    "de": "Louvre",
+    "tr": "Louvre Sarayı",
+    "en": "Louvre Palace"
+   },
+   "lat": 48.86148,
+   "lon": 2.33517,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 75,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.louvre.fr/",
+   "wikidata": "Q1075988"
+  },
+  {
+   "id": "w17954721",
+   "name": {
+    "de": "Musée du quai Branly",
+    "tr": "Musée du Quai Branly",
+    "en": "Quai Branly Museum"
+   },
+   "lat": 48.86098,
+   "lon": 2.2978,
+   "cats": [
+    "museum"
+   ],
+   "pop": 68,
+   "visit": 90,
+   "hours": "Tu-We, Fr-Su 10:30-19:00; Th 10:30-22:00",
+   "week": [
+    [],
+    [
+     [
+      630,
+      1140
+     ]
+    ],
+    [
+     [
+      630,
+      1140
+     ]
+    ],
+    [
+     [
+      630,
+      1320
+     ]
+    ],
+    [
+     [
+      630,
+      1140
+     ]
+    ],
+    [
+     [
+      630,
+      1140
+     ]
+    ],
+    [
+     [
+      630,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.quaibranly.fr/",
+   "wikidata": "Q167863"
+  },
+  {
+   "id": "w309626332",
+   "name": {
+    "de": "Fondation Louis-Vuitton",
+    "tr": "Louis Vuitton Vakfı",
+    "en": "Louis Vuitton Foundation"
+   },
+   "lat": 48.87665,
+   "lon": 2.26333,
+   "cats": [
+    "museum"
+   ],
+   "pop": 71,
+   "visit": 90,
+   "hours": "Mo, We-Th 11:00-20:00; Fr 11:00-21:00; Sa-Su 10:00-20:00",
+   "week": [
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.fondationlouisvuitton.fr/",
+   "wikidata": "Q3075489"
+  },
+  {
+   "id": "w54188996",
+   "name": {
+    "de": "Orangerie-Museum",
+    "tr": "Musée de l'Orangerie",
+    "en": "Orangerie Museum"
+   },
+   "lat": 48.86377,
+   "lon": 2.32266,
+   "cats": [
+    "museum"
+   ],
+   "pop": 71,
+   "visit": 90,
+   "hours": "Mo-Su 09:00-18:00; Tu off",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.musee-orangerie.fr/",
+   "wikidata": "Q726781"
+  },
+  {
+   "id": "w79641993",
+   "name": {
+    "de": "Museum Guimet",
+    "tr": "Guimet Müzesi",
+    "en": "Guimet Museum"
+   },
+   "lat": 48.86539,
+   "lon": 2.29356,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 67,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00; Tu off; Dec 25 off; Jan 01 off; May 01 off; Dec 24 10:00-16:45; Dec 31 10:00-16:45; easter -1 day 10:00-16:45; easter +49 days 10:00-16:45",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.guimet.fr/",
+   "wikidata": "Q860994"
+  },
+  {
+   "id": "r2826933",
+   "name": {
+    "de": "Parc Monceau",
+    "tr": "Parc Monceau",
+    "en": "parc Monceau"
+   },
+   "lat": 48.87937,
+   "lon": 2.30889,
+   "cats": [
+    "park"
+   ],
+   "pop": 68,
+   "visit": 45,
+   "hours": "Oct-Apr 07:00-20:00; May-Aug 07:00-22:00; Sep 07:00-21:00",
+   "week": [
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1414059"
+  },
+  {
+   "id": "n1863573689",
+   "name": {
+    "de": "Marais",
+    "tr": "Le Marais",
+    "en": "Le Marais"
+   },
+   "lat": 48.86038,
+   "lon": 2.36074,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 72,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q749573"
+  },
+  {
+   "id": "w16077204",
+   "name": {
+    "de": "St-Sulpice de Paris",
+    "tr": "Église Saint-Sulpice",
+    "en": "Church of Saint-Sulpice"
+   },
+   "lat": 48.85098,
+   "lon": 2.33487,
+   "cats": [
+    "religion"
+   ],
+   "pop": 72,
+   "visit": 30,
+   "hours": "08:00-19:45",
+   "week": [
+    [
+     [
+      480,
+      1185
+     ]
+    ],
+    [
+     [
+      480,
+      1185
+     ]
+    ],
+    [
+     [
+      480,
+      1185
+     ]
+    ],
+    [
+     [
+      480,
+      1185
+     ]
+    ],
+    [
+     [
+      480,
+      1185
+     ]
+    ],
+    [
+     [
+      480,
+      1185
+     ]
+    ],
+    [
+     [
+      480,
+      1185
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.paroissesaintsulpice.paris/",
+   "wikidata": "Q295844"
+  },
+  {
+   "id": "w79219351",
+   "name": {
+    "de": "Palais de Tokyo",
+    "tr": "Palais de Tokyo",
+    "en": "Palace of Tokyo"
+   },
+   "lat": 48.86411,
+   "lon": 2.29641,
+   "cats": [
+    "museum"
+   ],
+   "pop": 68,
+   "visit": 90,
+   "hours": "Mo-Su 12:00-24:00; Tu off; Jan 01 off; May 01 off; Dec 25 off; Dec 24 12:00- 18:00; Dec 31 12:00- 18:00",
+   "week": [
+    [
+     [
+      720,
+      1440
+     ]
+    ],
+    [],
+    [
+     [
+      720,
+      1440
+     ]
+    ],
+    [
+     [
+      720,
+      1440
+     ]
+    ],
+    [
+     [
+      720,
+      1440
+     ]
+    ],
+    [
+     [
+      720,
+      1440
+     ]
+    ],
+    [
+     [
+      720,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.palaisdetokyo.com/",
+   "wikidata": "Q1535247"
+  },
+  {
+   "id": "r284089",
+   "name": {
+    "de": "Hôtel de Ville",
+    "tr": "Hôtel de Ville, Paris",
+    "en": "Hôtel de Ville"
+   },
+   "lat": 48.85643,
+   "lon": 2.35253,
+   "cats": [
+    "monument"
+   ],
+   "pop": 74,
+   "visit": 25,
+   "hours": "Mo-Sa 10:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.paris.fr",
+   "wikidata": "Q640968"
+  },
+  {
+   "id": "w4221369",
+   "name": {
+    "de": "Jardin des Plantes",
+    "tr": "Jardin des Plantes",
+    "en": "Garden of the Plants"
+   },
+   "lat": 48.84404,
+   "lon": 2.35969,
+   "cats": [
+    "monument",
+    "park"
+   ],
+   "pop": 68,
+   "visit": 45,
+   "hours": "Mar 01-Mar 30 08:00-18:30; Mar 31-Sep 30 07:30-20:00; Oct 01-Oct 26 08:00-18:30; Oct 27-Feb 28 08:00-17:30",
+   "week": [
+    [
+     [
+      480,
+      1050
+     ]
+    ],
+    [
+     [
+      480,
+      1050
+     ]
+    ],
+    [
+     [
+      480,
+      1050
+     ]
+    ],
+    [
+     [
+      480,
+      1050
+     ]
+    ],
+    [
+     [
+      480,
+      1050
+     ]
+    ],
+    [
+     [
+      480,
+      1050
+     ]
+    ],
+    [
+     [
+      480,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.jardindesplantesdeparis.fr/fr",
+   "wikidata": "Q730948"
+  },
+  {
+   "id": "r6826569",
+   "name": {
+    "de": "Palais de Chaillot",
+    "tr": "Chaillot Sarayı",
+    "en": "Chaillot Palace"
+   },
+   "lat": 48.86187,
+   "lon": 2.28886,
+   "cats": [
+    "monument"
+   ],
+   "pop": 40,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q13360213"
+  },
+  {
+   "id": "r7574623",
+   "name": {
+    "de": "Parc de la Villette",
+    "tr": "Parc de la Villette",
+    "en": "parc de la Villette"
+   },
+   "lat": 48.89348,
+   "lon": 2.38933,
+   "cats": [
+    "park"
+   ],
+   "pop": 40,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://lavillette.com/",
+   "wikidata": "Q246448"
+  },
+  {
+   "id": "w53762963",
+   "name": {
+    "de": "St-Eustache",
+    "tr": "Saint-Eustache, Paris",
+    "en": "Church of Saint Eustache"
+   },
+   "lat": 48.8634,
+   "lon": 2.34518,
+   "cats": [
+    "religion"
+   ],
+   "pop": 39,
+   "visit": 30,
+   "hours": "Mo-Fr 09:30-19:00; Sa 10:00-19:00; Su 09:00-19:00",
+   "week": [
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.saint-eustache.org/",
+   "wikidata": "Q1338207"
+  },
+  {
+   "id": "w56640163",
+   "name": {
+    "de": "Musée national du Moyen Âge",
+    "tr": "Cluny Müzesi",
+    "en": "The Cluny Museum"
+   },
+   "lat": 48.85066,
+   "lon": 2.34374,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 39,
+   "visit": 90,
+   "hours": "Jan 1 off; May 1 off; Dec 25 off; Tu-Su 09:30-18:15",
+   "week": [
+    [],
+    [
+     [
+      570,
+      1095
+     ]
+    ],
+    [
+     [
+      570,
+      1095
+     ]
+    ],
+    [
+     [
+      570,
+      1095
+     ]
+    ],
+    [
+     [
+      570,
+      1095
+     ]
+    ],
+    [
+     [
+      570,
+      1095
+     ]
+    ],
+    [
+     [
+      570,
+      1095
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.musee-moyenage.fr/",
+   "wikidata": "Q1124095"
+  },
+  {
+   "id": "r2405955",
+   "name": {
+    "de": "Musée Carnavalet",
+    "tr": "Carnavalet Müzesi",
+    "en": "Carnavalet Museum"
+   },
+   "lat": 48.85768,
+   "lon": 2.36272,
+   "cats": [
+    "museum"
+   ],
+   "pop": 39,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00 \"Final admission 17:15\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://carnavalet.paris.fr",
+   "wikidata": "Q640447"
+  },
+  {
+   "id": "w339016618",
+   "name": {
+    "de": "Grabmal des unbekannten Soldaten",
+    "tr": "Meçhul Asker Mezarı (Paris)",
+    "en": "Tomb of the Unknown Soldier"
+   },
+   "lat": 48.87375,
+   "lon": 2.29513,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 39,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q523312"
+  },
+  {
+   "id": "n130102845",
+   "name": {
+    "de": "Armeemuseum",
+    "tr": "Musée de l'Armée (Paris)",
+    "en": "The Army Museum"
+   },
+   "lat": 48.85704,
+   "lon": 2.31188,
+   "cats": [
+    "museum"
+   ],
+   "pop": 39,
+   "visit": 90,
+   "hours": "Nov-Mar: Mo-Su 10:00-17:00; Apr-Oct: Mo-Su 10:00-18:00; Apr-Sep: Tu 21:00+; Jan 1 off; May 1 off; Dec 25 off",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.musee-armee.fr/",
+   "wikidata": "Q1996069"
+  },
+  {
+   "id": "w22870791",
+   "name": {
+    "de": "Institut du Monde Arabe",
+    "tr": "Arap Dünyası Enstitüsü",
+    "en": "Arab World Institute"
+   },
+   "lat": 48.84892,
+   "lon": 2.35722,
+   "cats": [
+    "museum"
+   ],
+   "pop": 39,
+   "visit": 90,
+   "hours": "Mo off; Tu-Fr 10:00-18:00; Sa-Su,PH 10:00-19:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.imarabe.org/",
+   "wikidata": "Q860166"
+  },
+  {
+   "id": "w450130138",
+   "name": {
+    "de": "Platz der Republik",
+    "tr": "République Meydanı",
+    "en": "place de la République"
+   },
+   "lat": 48.86754,
+   "lon": 2.36399,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 39,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q175055"
+  },
+  {
+   "id": "w72937686",
+   "name": {
+    "de": "Obelisk von Luxor",
+    "tr": "Obélisque de Louxor",
+    "en": "Luxor Obelisk"
+   },
+   "lat": 48.86548,
+   "lon": 2.32113,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 38,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1503331"
+  },
+  {
+   "id": "w106312008",
+   "name": {
+    "de": "Militärschule",
+    "tr": "Fransız Askeri Okulu",
+    "en": "Military School"
+   },
+   "lat": 48.85185,
+   "lon": 2.30485,
+   "cats": [
+    "monument"
+   ],
+   "pop": 38,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q273480"
+  },
+  {
+   "id": "r3075632",
+   "name": {
+    "de": "La Samaritaine",
+    "tr": "La Samaritaine",
+    "en": "La Samaritaine"
+   },
+   "lat": 48.85927,
+   "lon": 2.34243,
+   "cats": [
+    "monument"
+   ],
+   "pop": 38,
+   "visit": 25,
+   "hours": "Mo-Su 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.dfs.com/",
+   "wikidata": "Q1583780"
+  },
+  {
+   "id": "n251851363",
+   "name": {
+    "de": "Musée Grévin",
+    "tr": "Musée Grévin",
+    "en": "Musée Grévin"
+   },
+   "lat": 48.87184,
+   "lon": 2.3421,
+   "cats": [
+    "museum"
+   ],
+   "pop": 38,
+   "visit": 90,
+   "hours": "Mo-Fr 09:30-18:30; Sa,Su 09:30-19:00",
+   "week": [
+    [
+     [
+      570,
+      1110
+     ]
+    ],
+    [
+     [
+      570,
+      1110
+     ]
+    ],
+    [
+     [
+      570,
+      1110
+     ]
+    ],
+    [
+     [
+      570,
+      1110
+     ]
+    ],
+    [
+     [
+      570,
+      1110
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.grevin.com/",
+   "wikidata": "Q1265070"
+  },
+  {
+   "id": "n2137503425",
+   "name": {
+    "de": "Saint-Germain-des-Prés",
+    "tr": "Saint-Germain-des-Prés",
+    "en": "Saint-Germain-des-Prés"
+   },
+   "lat": 48.85443,
+   "lon": 2.33371,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 38,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q604717"
+  },
+  {
+   "id": "w68804399",
+   "name": {
+    "de": "Musée Jacquemart-André",
+    "tr": "Musée Jacquemart-André",
+    "en": "Musée Jacquemart-André"
+   },
+   "lat": 48.87552,
+   "lon": 2.31055,
+   "cats": [
+    "museum"
+   ],
+   "pop": 38,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.musee-jacquemart-andre.com/",
+   "wikidata": "Q1165526"
+  },
+  {
+   "id": "n3787532339",
+   "name": {
+    "de": "Musée de l’Homme",
+    "tr": "Musée de l'Homme",
+    "en": "Museum of Mankind"
+   },
+   "lat": 48.86205,
+   "lon": 2.28765,
+   "cats": [
+    "museum"
+   ],
+   "pop": 37,
+   "visit": 90,
+   "hours": "We-Mo,PH 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.museedelhomme.fr/",
+   "wikidata": "Q670268"
+  },
+  {
+   "id": "w20326709",
+   "name": {
+    "de": "Turm Saint-Jacques",
+    "tr": "Saint-Jacques Kulesi 2",
+    "en": "Saint-Jacques Tower"
+   },
+   "lat": 48.858,
+   "lon": 2.34892,
+   "cats": [
+    "monument"
+   ],
+   "pop": 37,
+   "visit": 25,
+   "hours": "May 15-Nov 15: We-Su 10:00-18:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.toursaintjacques.fr/",
+   "wikidata": "Q1431547"
+  },
+  {
+   "id": "w53770908",
+   "name": {
+    "de": "St-Germain-l’Auxerrois",
+    "tr": "Saint-Germain l'Auxerrois",
+    "en": "Saint-Germain l'Auxerrois"
+   },
+   "lat": 48.8595,
+   "lon": 2.34134,
+   "cats": [
+    "religion"
+   ],
+   "pop": 37,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.saintgermainauxerrois.cef.fr/",
+   "wikidata": "Q1429394"
+  },
+  {
+   "id": "w54188994",
+   "name": {
+    "de": "Galerie nationale du Jeu de Paume",
+    "tr": "Jeu de Paume",
+    "en": "Galerie nationale du Jeu de Paume"
+   },
+   "lat": 48.86582,
+   "lon": 2.32408,
+   "cats": [
+    "museum"
+   ],
+   "pop": 37,
+   "visit": 90,
+   "hours": "Tu 11:00-21:00; We-Su 11:00-19:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1260
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://jeudepaume.org/",
+   "wikidata": "Q656296"
+  },
+  {
+   "id": "w170226810",
+   "name": {
+    "de": "Luxemburgmuseum",
+    "tr": "Luxembourg Müzesi",
+    "en": "Luxembourg Museum"
+   },
+   "lat": 48.8486,
+   "lon": 2.33402,
+   "cats": [
+    "museum"
+   ],
+   "pop": 37,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-19:00; Mo, Fr 10:00-21:30; Dec 24 10:00-18:00; Dec 31 10:00-18:00; Jan 01 10:00-18:00; Dec 25 off",
+   "week": [
+    [
+     [
+      600,
+      1290
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1290
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://museeduluxembourg.fr/",
+   "wikidata": "Q1411180"
+  },
+  {
+   "id": "w406229046",
+   "name": {
+    "de": "Arena von Lutetia",
+    "tr": "Arènes de Lutèce",
+    "en": "Arènes de Lutèce"
+   },
+   "lat": 48.84508,
+   "lon": 2.35291,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 37,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q641548"
+  },
+  {
+   "id": "w55343672",
+   "name": {
+    "de": "St-Étienne-du-Mont",
+    "tr": "Saint-Étienne-du-Mont",
+    "en": "Saint-Étienne-du-Mont"
+   },
+   "lat": 48.84655,
+   "lon": 2.34806,
+   "cats": [
+    "religion"
+   ],
+   "pop": 37,
+   "visit": 30,
+   "hours": "Mo 06:30-19:30; Tu-Fr 08:45-19:45; We 08:45-22:00; Sa 08:45-12:00,14:00-19:45; Su 08:45-12:15,14:30-19:45",
+   "week": [
+    [
+     [
+      390,
+      1170
+     ]
+    ],
+    [
+     [
+      525,
+      1185
+     ]
+    ],
+    [
+     [
+      525,
+      1320
+     ]
+    ],
+    [
+     [
+      525,
+      1185
+     ]
+    ],
+    [
+     [
+      525,
+      1185
+     ]
+    ],
+    [
+     [
+      525,
+      720
+     ],
+     [
+      840,
+      1185
+     ]
+    ],
+    [
+     [
+      525,
+      735
+     ],
+     [
+      870,
+      1185
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.saintetiennedumont.fr/",
+   "wikidata": "Q583251"
+  },
+  {
+   "id": "w78271385",
+   "name": {
+    "de": "Cinémathèque française",
+    "tr": "Cinémathèque Française",
+    "en": "Cinémathèque Française"
+   },
+   "lat": 48.837,
+   "lon": 2.38265,
+   "cats": [
+    "art"
+   ],
+   "pop": 37,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.cinematheque.fr",
+   "wikidata": "Q174274"
+  },
+  {
+   "id": "w173204460",
+   "name": {
+    "de": "Parc des Buttes-Chaumont",
+    "tr": "Buttes Chaumont Parkı",
+    "en": "Parc des Buttes Chaumont"
+   },
+   "lat": 48.87954,
+   "lon": 2.3838,
+   "cats": [
+    "park"
+   ],
+   "pop": 37,
+   "visit": 45,
+   "hours": "Apr,Sep 07:00-21:00; Oct-Mar 07:00-20:00; May-Aug 07:00-22:00",
+   "week": [
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.paris.fr/lieux/parc-des-buttes-chaumont-1757",
+   "wikidata": "Q532113"
+  },
+  {
+   "id": "w227757683",
+   "name": {
+    "de": "Julisäule",
+    "tr": "Temmuz Sütunu",
+    "en": "July Column"
+   },
+   "lat": 48.85317,
+   "lon": 2.36914,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 37,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.colonne-de-juillet.fr/",
+   "wikidata": "Q269641"
+  },
+  {
+   "id": "r536982",
+   "name": {
+    "de": "Justizpalast",
+    "tr": "Adalet Sarayı (Paris)",
+    "en": "Palace of Justice"
+   },
+   "lat": 48.85565,
+   "lon": 2.34461,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 37,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q143080"
+  },
+  {
+   "id": "r3170072",
+   "name": {
+    "de": "Porte Saint-Denis",
+    "tr": "Saint-Denis Şehir Kapısı",
+    "en": "Porte Saint-Denis"
+   },
+   "lat": 48.86979,
+   "lon": 2.35269,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 37,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q684594"
+  },
+  {
+   "id": "n1426215340",
+   "name": {
+    "de": "Musée Maillol",
+    "tr": "Musée Maillol",
+    "en": "Musée Maillol"
+   },
+   "lat": 48.85477,
+   "lon": 2.3249,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 36,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.museemaillol.com",
+   "wikidata": "Q946883"
+  },
+  {
+   "id": "w53567907",
+   "name": {
+    "de": "Place Dauphine",
+    "tr": "Dauphine Meydanı",
+    "en": "place Dauphine"
+   },
+   "lat": 48.85648,
+   "lon": 2.34252,
+   "cats": [
+    "park"
+   ],
+   "pop": 36,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1810430"
+  },
+  {
+   "id": "w56687783",
+   "name": {
+    "de": "Musée d’art et d’histoire du Judaïsme",
+    "tr": "Musée d'Art et d'Histoire du Judaïsme",
+    "en": "Musée d'Art et d'Histoire du Judaïsme"
+   },
+   "lat": 48.86127,
+   "lon": 2.35542,
+   "cats": [
+    "museum"
+   ],
+   "pop": 36,
+   "visit": 90,
+   "hours": "Tu-Fr 11:00-18:00; Sa-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mahj.org/",
+   "wikidata": "Q977732"
+  },
+  {
+   "id": "w64952290",
+   "name": {
+    "de": "Ste-Clotilde",
+    "tr": "Basilique Sainte-Clotilde",
+    "en": "Sainte-Clotilde Church"
+   },
+   "lat": 48.85832,
+   "lon": 2.3192,
+   "cats": [
+    "religion"
+   ],
+   "pop": 36,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.sainte-clotilde.com/",
+   "wikidata": "Q1514062"
+  },
+  {
+   "id": "w227762241",
+   "name": {
+    "de": "Colonne Vendôme",
+    "tr": "Vendôme Sütunu",
+    "en": "Colonne Vendôme"
+   },
+   "lat": 48.86747,
+   "lon": 2.32944,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 36,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1111051"
+  },
+  {
+   "id": "n247584452",
+   "name": {
+    "de": "Musée des Arts décoratifs",
+    "tr": "Musée des arts décoratifs",
+    "en": "Musée des Arts Décoratifs"
+   },
+   "lat": 48.86317,
+   "lon": 2.33295,
+   "cats": [
+    "museum"
+   ],
+   "pop": 36,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://madparis.fr/musee-des-arts-decoratifs",
+   "wikidata": "Q1319378"
+  },
+  {
+   "id": "n2140578004",
+   "name": {
+    "de": "Belleville",
+    "tr": "Belleville",
+    "en": "Belleville"
+   },
+   "lat": 48.87173,
+   "lon": 2.38509,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 36,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q815949"
+  },
+  {
+   "id": "n2142394338",
+   "name": {
+    "de": "Quartier d’Auteuil",
+    "tr": "Auteuil",
+    "en": "Auteuil"
+   },
+   "lat": 48.84772,
+   "lon": 2.26674,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 36,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q784536"
+  },
+  {
+   "id": "w53582123",
+   "name": {
+    "de": "Pont au Change (1860)",
+    "tr": "Au Change Köprüsü",
+    "en": "pont au Change"
+   },
+   "lat": 48.85671,
+   "lon": 2.34684,
+   "cats": [
+    "monument"
+   ],
+   "pop": 36,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1327827"
+  },
+  {
+   "id": "r4050160",
+   "name": {
+    "de": "Parc Montsouris",
+    "tr": "Montsouris Parkı",
+    "en": "parc Montsouris"
+   },
+   "lat": 48.82224,
+   "lon": 2.33801,
+   "cats": [
+    "monument",
+    "park"
+   ],
+   "pop": 36,
+   "visit": 45,
+   "hours": "Sep PH,Mo-Su 07:00-20:30; Oct 01-Oct Su[-1] PH,Mo-Su 07:00-19:30; Oct Su[-1]-Oct 31,Nov-Feb PH,Mo-Su 07:00-17:45; Mar 01-Mar Su[-1] PH,Mo-Su 07:00-19:00; Mar Su[-1]-Apr 30 PH,Mo-Su 07:00-20:30; May-Jun PH,Mo-Su 07:00-20:30; Jul-Aug PH,Mo-Su 07:00-24:00",
+   "week": [
+    [
+     [
+      420,
+      1065
+     ]
+    ],
+    [
+     [
+      420,
+      1065
+     ]
+    ],
+    [
+     [
+      420,
+      1065
+     ]
+    ],
+    [
+     [
+      420,
+      1065
+     ]
+    ],
+    [
+     [
+      420,
+      1065
+     ]
+    ],
+    [
+     [
+      420,
+      1065
+     ]
+    ],
+    [
+     [
+      420,
+      1065
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.paris.fr/lieux/parc-montsouris-1810",
+   "wikidata": "Q1538929"
+  },
+  {
+   "id": "w26008116",
+   "name": {
+    "de": "Parc zoologique de Paris",
+    "tr": "Paris Zooloji Parkı",
+    "en": "Paris Zoological Park"
+   },
+   "lat": 48.83182,
+   "lon": 2.41729,
+   "cats": [
+    "park"
+   ],
+   "pop": 35,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.parczoologiquedeparis.fr/",
+   "wikidata": "Q1969385"
+  },
+  {
+   "id": "w55477164",
+   "name": {
+    "de": "St-Gervais-St-Protais",
+    "tr": "Saint-Gervais-Saint-Protais Kilisesi",
+    "en": "Saint-Gervais-Saint-Protais"
+   },
+   "lat": 48.85551,
+   "lon": 2.35474,
+   "cats": [
+    "religion"
+   ],
+   "pop": 35,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://jerusalem.cef.fr/paris-saint-gervais",
+   "wikidata": "Q427340"
+  },
+  {
+   "id": "w23884336",
+   "name": {
+    "de": "St-Pierre de Montmartre",
+    "tr": "Saint-Pierre de Montmartre Kilisesi",
+    "en": "Saint-Pierre de Montmartre"
+   },
+   "lat": 48.88672,
+   "lon": 2.34206,
+   "cats": [
+    "religion",
+    "water"
+   ],
+   "pop": 35,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2300245"
+  },
+  {
+   "id": "w67501490",
+   "name": {
+    "de": "St-Augustin",
+    "tr": "Église Saint-Augustin",
+    "en": "Saint-Augustin, Paris"
+   },
+   "lat": 48.87619,
+   "lon": 2.31888,
+   "cats": [
+    "religion"
+   ],
+   "pop": 35,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q550157"
+  },
+  {
+   "id": "w77780940",
+   "name": {
+    "de": "Moulin de la Galette",
+    "tr": "Galette Değirmeni",
+    "en": "Moulin de la Galette"
+   },
+   "lat": 48.88765,
+   "lon": 2.3363,
+   "cats": [
+    "monument"
+   ],
+   "pop": 35,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q924480"
+  },
+  {
+   "id": "r3985957",
+   "name": {
+    "de": "Coulée verte René-Dumont",
+    "tr": "Coulée verte René-Dumont",
+    "en": "Coulée verte René-Dumont"
+   },
+   "lat": 48.84325,
+   "lon": 2.38877,
+   "cats": [
+    "park"
+   ],
+   "pop": 35,
+   "visit": 45,
+   "hours": "May 1-Aug: 31 07:00-21:30; Sep 1-Sep 30: 07:00-20:30; Oct 1-Oct 31: Mo-Fr 08:19:30; Sa-Di 09:00-19:30",
+   "week": null,
+   "desc": null,
+   "web": "https://www.paris.fr/lieux/coulee-verte-rene-dumont-1772",
+   "wikidata": "Q2060889"
+  },
+  {
+   "id": "r13716106",
+   "name": {
+    "de": "Jardins du Trocadéro",
+    "tr": "Trocadéro Bahçesi",
+    "en": "Trocadéro Gardens"
+   },
+   "lat": 48.86131,
+   "lon": 2.28951,
+   "cats": [
+    "park"
+   ],
+   "pop": 35,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.paris.fr/lieux/jardins-du-trocadero-1789",
+   "wikidata": "Q1683459"
+  },
+  {
+   "id": "w49872150",
+   "name": {
+    "de": "La Trinité (Paris)",
+    "tr": "Église de la Sainte-Trinité",
+    "en": "Église de la Sainte-Trinité"
+   },
+   "lat": 48.8773,
+   "lon": 2.33139,
+   "cats": [
+    "religion"
+   ],
+   "pop": 34,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://latriniteparis.com/",
+   "wikidata": "Q586142"
+  },
+  {
+   "id": "w70192893",
+   "name": {
+    "de": "Alexander-Newski-Kathedrale",
+    "tr": "Alexander Nevsky Katedrali, Paris",
+    "en": "Alexander Nevsky Cathedral, Paris"
+   },
+   "lat": 48.87762,
+   "lon": 2.30199,
+   "cats": [
+    "religion"
+   ],
+   "pop": 34,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1493222"
+  },
+  {
+   "id": "w84511129",
+   "name": {
+    "de": "Maison de Balzac",
+    "tr": "Maison de Balzac",
+    "en": "Maison de Balzac"
+   },
+   "lat": 48.85521,
+   "lon": 2.28088,
+   "cats": [
+    "museum"
+   ],
+   "pop": 34,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.maisondebalzac.paris.fr",
+   "wikidata": "Q547789"
+  },
+  {
+   "id": "w395785603",
+   "name": {
+    "de": "Musée national Eugène Delacroix",
+    "tr": "Musée national Eugène-Delacroix",
+    "en": "Eugène-Delacroix National Museum"
+   },
+   "lat": 48.85467,
+   "lon": 2.33538,
+   "cats": [
+    "museum"
+   ],
+   "pop": 34,
+   "visit": 90,
+   "hours": "Mo-Su 09:30-17:30; Tu off; Jan 01 off; May 01 off; Dec 25 off",
+   "week": [
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.musee-delacroix.fr",
+   "wikidata": "Q1782606"
+  },
+  {
+   "id": "n251318666",
+   "name": {
+    "de": "Musée Gustave Moreau",
+    "tr": "Musée Gustave Moreau",
+    "en": "Musée Gustave Moreau"
+   },
+   "lat": 48.8779,
+   "lon": 2.33455,
+   "cats": [
+    "museum"
+   ],
+   "pop": 34,
+   "visit": 90,
+   "hours": "We-Mo 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://musee-moreau.fr",
+   "wikidata": "Q2296362"
+  },
+  {
+   "id": "n1863666222",
+   "name": {
+    "de": "Pigalle",
+    "tr": "Quartier Pigalle",
+    "en": "Quartier Pigalle"
+   },
+   "lat": 48.88218,
+   "lon": 2.33709,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 34,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q576507"
+  },
+  {
+   "id": "n5504190026",
+   "name": {
+    "de": "Pont du Carrousel",
+    "tr": "Le Carrousel Köprüsü",
+    "en": "Pont du Carrousel"
+   },
+   "lat": 48.8593,
+   "lon": 2.33289,
+   "cats": [
+    "monument"
+   ],
+   "pop": 34,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q589000"
+  },
+  {
+   "id": "w4083189",
+   "name": {
+    "de": "Park von Bercy",
+    "tr": "Parc de Bercy",
+    "en": "parc de Bercy"
+   },
+   "lat": 48.83541,
+   "lon": 2.38212,
+   "cats": [
+    "park"
+   ],
+   "pop": 34,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.paris.fr/lieux/parc-de-bercy-grandes-pelouses-5",
+   "wikidata": "Q945251"
+  },
+  {
+   "id": "w55742120",
+   "name": {
+    "de": "St-Merry",
+    "tr": "Église Saint-Merri",
+    "en": "Saint-Merri"
+   },
+   "lat": 48.85908,
+   "lon": 2.35085,
+   "cats": [
+    "religion"
+   ],
+   "pop": 34,
+   "visit": 30,
+   "hours": "09:00-18:00",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.saintmerry.org/",
+   "wikidata": "Q525891"
+  },
+  {
+   "id": "w154679327",
+   "name": {
+    "de": "Musée de Montmartre",
+    "tr": "Musée de Montmartre",
+    "en": "Musée de Montmartre"
+   },
+   "lat": 48.88805,
+   "lon": 2.34076,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 34,
+   "visit": 90,
+   "hours": "10:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museedemontmartre.fr/",
+   "wikidata": "Q2919066"
+  },
+  {
+   "id": "r3178897",
+   "name": {
+    "de": "Porte Saint-Martin",
+    "tr": "Saint-Martin Şehir Kapısı",
+    "en": "Porte Saint-Martin"
+   },
+   "lat": 48.86915,
+   "lon": 2.35565,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 34,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q950217"
+  },
+  {
+   "id": "n252970813",
+   "name": {
+    "de": "Espace Dali",
+    "tr": "Espace Dali",
+    "en": "Dalí Paris"
+   },
+   "lat": 48.88648,
+   "lon": 2.3399,
+   "cats": [
+    "museum"
+   ],
+   "pop": 33,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.daliparis.com",
+   "wikidata": "Q973216"
+  },
+  {
+   "id": "n2142377353",
+   "name": {
+    "de": "Bercy",
+    "tr": "Quartier de Bercy",
+    "en": "Quartier de Bercy"
+   },
+   "lat": 48.8368,
+   "lon": 2.38085,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 33,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q773318"
+  },
+  {
+   "id": "n2142401571",
+   "name": {
+    "de": "Passy",
+    "tr": "Passy",
+    "en": "Passy"
+   },
+   "lat": 48.8575,
+   "lon": 2.28098,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 33,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1241308"
+  },
+  {
+   "id": "w19741083",
+   "name": {
+    "de": "St-Julien-le-Pauvre",
+    "tr": "Église Saint-Julien-le-Pauvre",
+    "en": "Saint-Julien-le-Pauvre"
+   },
+   "lat": 48.85205,
+   "lon": 2.34712,
+   "cats": [
+    "religion"
+   ],
+   "pop": 33,
+   "visit": 30,
+   "hours": "Mo-Fr 10:30-13:00,14:30-17:00; Sa 10:30-14:00; Su 09:45-13:00",
+   "week": [
+    [
+     [
+      630,
+      780
+     ],
+     [
+      870,
+      1020
+     ]
+    ],
+    [
+     [
+      630,
+      780
+     ],
+     [
+      870,
+      1020
+     ]
+    ],
+    [
+     [
+      630,
+      780
+     ],
+     [
+      870,
+      1020
+     ]
+    ],
+    [
+     [
+      630,
+      780
+     ],
+     [
+      870,
+      1020
+     ]
+    ],
+    [
+     [
+      630,
+      780
+     ],
+     [
+      870,
+      1020
+     ]
+    ],
+    [
+     [
+      630,
+      840
+     ]
+    ],
+    [
+     [
+      585,
+      780
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.sjlp-paris.org",
+   "wikidata": "Q1243760"
+  },
+  {
+   "id": "w42722202",
+   "name": {
+    "de": "St-Roch",
+    "tr": "Église Saint-Roch",
+    "en": "Saint-Roch, Paris"
+   },
+   "lat": 48.86538,
+   "lon": 2.33267,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 33,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.saintrochparis.cef.fr/",
+   "wikidata": "Q1436962"
+  },
+  {
+   "id": "w57781649",
+   "name": {
+    "de": "Musée Cognacq-Jay",
+    "tr": "Musée Cognacq-Jay",
+    "en": "Musée Cognacq-Jay"
+   },
+   "lat": 48.85812,
+   "lon": 2.36166,
+   "cats": [
+    "museum"
+   ],
+   "pop": 33,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museecognacqjay.paris.fr/",
+   "wikidata": "Q1572452"
+  },
+  {
+   "id": "w63197162",
+   "name": {
+    "de": "St-Vincent-de-Paul",
+    "tr": "Église Saint-Vincent-de-Paul",
+    "en": "Saint-Vincent-de-Paul church"
+   },
+   "lat": 48.87898,
+   "lon": 2.35192,
+   "cats": [
+    "religion"
+   ],
+   "pop": 33,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://paroissesvp.fr/",
+   "wikidata": "Q1710383"
+  },
+  {
+   "id": "w151567211",
+   "name": {
+    "de": "Parc André-Citroën",
+    "tr": "André Citroën Parkı",
+    "en": "André Citroën Park"
+   },
+   "lat": 48.84131,
+   "lon": 2.27464,
+   "cats": [
+    "park"
+   ],
+   "pop": 33,
+   "visit": 45,
+   "hours": "May-Aug Mo-Fr 08:00-21:30; May-Aug Sa,Su 09:00-21:30; Sep Mo-Fr 08:00-20:30; Sep Sa,Su 09:00-20:30; Oct Mo-Fr 08:00-19:30; Oct Sa 09:00-19:30; Oct Su 09:15-19:30; Nov-Apr Mo-Fr 08:00-17:45; Nov-Apr Sa,Su 09:00-17:45",
+   "week": [
+    [
+     [
+      480,
+      1065
+     ]
+    ],
+    [
+     [
+      480,
+      1065
+     ]
+    ],
+    [
+     [
+      480,
+      1065
+     ]
+    ],
+    [
+     [
+      480,
+      1065
+     ]
+    ],
+    [
+     [
+      480,
+      1065
+     ]
+    ],
+    [
+     [
+      540,
+      1065
+     ]
+    ],
+    [
+     [
+      540,
+      1065
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.paris.fr/lieux/parc-andre-citroen-1791",
+   "wikidata": "Q2051953"
+  },
+  {
+   "id": "r403146",
+   "name": {
+    "de": "Hôtel de Sully",
+    "tr": "Sully Konağı",
+    "en": "Hôtel de Sully"
+   },
+   "lat": 48.85464,
+   "lon": 2.36381,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 33,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.hotel-de-sully.fr/",
+   "wikidata": "Q1643144"
+  },
+  {
+   "id": "r21041407",
+   "name": {
+    "de": "Musée Bourdelle",
+    "tr": "Musée Bourdelle",
+    "en": "Musée Bourdelle"
+   },
+   "lat": 48.84332,
+   "lon": 2.31845,
+   "cats": [
+    "museum"
+   ],
+   "pop": 33,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.bourdelle.paris.fr/",
+   "wikidata": "Q2715373"
+  },
+  {
+   "id": "n254033221",
+   "name": {
+    "de": "Maison de Victor Hugo",
+    "tr": "Maison de Victor Hugo",
+    "en": "Maison de Victor Hugo"
+   },
+   "lat": 48.8548,
+   "lon": 2.36614,
+   "cats": [
+    "museum"
+   ],
+   "pop": 33,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.maisonsvictorhugo.paris.fr/paris",
+   "wikidata": "Q2599177"
+  },
+  {
+   "id": "w19740659",
+   "name": {
+    "de": "St-Séverin",
+    "tr": "Église Saint-Séverin",
+    "en": "Saint-Séverin"
+   },
+   "lat": 48.85209,
+   "lon": 2.34572,
+   "cats": [
+    "religion"
+   ],
+   "pop": 33,
+   "visit": 30,
+   "hours": "Mo-Sa 09:30-13:00,14:00-19:30; Su 09:00-13:00,15:00-20:00",
+   "week": [
+    [
+     [
+      570,
+      780
+     ],
+     [
+      840,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      780
+     ],
+     [
+      840,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      780
+     ],
+     [
+      840,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      780
+     ],
+     [
+      840,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      780
+     ],
+     [
+      840,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      780
+     ],
+     [
+      840,
+      1170
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ],
+     [
+      900,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1710376"
+  },
+  {
+   "id": "w43877261",
+   "name": {
+    "de": "St-Nicolas-du-Chardonnet",
+    "tr": "Église Saint-Nicolas du Chardonnet",
+    "en": "Saint-Nicolas-du-Chardonnet"
+   },
+   "lat": 48.84916,
+   "lon": 2.35032,
+   "cats": [
+    "religion"
+   ],
+   "pop": 33,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.saintnicolasduchardonnet.org/",
+   "wikidata": "Q1577630"
+  },
+  {
+   "id": "w52469222",
+   "name": {
+    "de": "Fontaine des Innocents",
+    "tr": "Masumlar Çeşmesi",
+    "en": "fontaine des Innocents"
+   },
+   "lat": 48.86064,
+   "lon": 2.34802,
+   "cats": [
+    "history",
+    "monument",
+    "water"
+   ],
+   "pop": 33,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1435791"
+  },
+  {
+   "id": "w68353844",
+   "name": {
+    "de": "Museum Nissim de Camondo",
+    "tr": "Musée Nissim-de-Camondo",
+    "en": "Musée Nissim de Camondo"
+   },
+   "lat": 48.87917,
+   "lon": 2.31244,
+   "cats": [
+    "museum"
+   ],
+   "pop": 33,
+   "visit": 90,
+   "hours": "We-Su 10:00-17:30",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.lesartsdecoratifs.fr/",
+   "wikidata": "Q1954498"
+  },
+  {
+   "id": "w83203039",
+   "name": {
+    "de": "Schloss La Muette",
+    "tr": "Château de la Muette",
+    "en": "Château de la Muette"
+   },
+   "lat": 48.86145,
+   "lon": 2.26935,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 33,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2971342"
+  },
+  {
+   "id": "w84511123",
+   "name": {
+    "de": "Musée de la Vie romantique",
+    "tr": "Musée de la Vie Romantique",
+    "en": "Musée de la Vie romantique"
+   },
+   "lat": 48.88134,
+   "lon": 2.33352,
+   "cats": [
+    "museum"
+   ],
+   "pop": 33,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00, Mo off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://vie-romantique.paris.fr",
+   "wikidata": "Q2714932"
+  },
+  {
+   "id": "w182821008",
+   "name": {
+    "de": "Compagnie des Bateaux Mouches",
+    "tr": "Bateaux-Mouches",
+    "en": "Bateau Mouche"
+   },
+   "lat": 48.86398,
+   "lon": 2.30583,
+   "cats": [
+    "monument"
+   ],
+   "pop": 33,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.bateaux-mouches.fr/",
+   "wikidata": "Q8405"
+  },
+  {
+   "id": "w188108997",
+   "name": {
+    "de": "Palast der Entdeckungen",
+    "tr": "Palais de la découverte",
+    "en": "Discovery Palace"
+   },
+   "lat": 48.86621,
+   "lon": 2.31086,
+   "cats": [
+    "museum"
+   ],
+   "pop": 33,
+   "visit": 90,
+   "hours": "Tu-Sa 09:30-18:00; Su,PH 10:00-19:00; Jan 01,May 01,Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.palais-decouverte.fr/",
+   "wikidata": "Q614450"
+  },
+  {
+   "id": "w489240050",
+   "name": {
+    "de": "Parc de Bagatelle",
+    "tr": "Parc de Bagatelle Parkı",
+    "en": "Parc de Bagatelle"
+   },
+   "lat": 48.87033,
+   "lon": 2.2474,
+   "cats": [
+    "park"
+   ],
+   "pop": 33,
+   "visit": 45,
+   "hours": "Mo-Su 09:30-20:00",
+   "week": [
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.paris.fr/pages/le-jardin-botanique-de-paris-3539#le-parc-de-bagatelle",
+   "wikidata": "Q956826"
+  },
+  {
+   "id": "r2191005",
+   "name": {
+    "de": "Quartier de Chaillot",
+    "tr": "Chaillot",
+    "en": "Chaillot"
+   },
+   "lat": 48.8687,
+   "lon": 2.29247,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 33,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3413160"
+  },
+  {
+   "id": "n252815182",
+   "name": {
+    "de": "Butte aux Cailles",
+    "tr": "Butte-aux-Cailles",
+    "en": "Butte-aux-Cailles"
+   },
+   "lat": 48.82771,
+   "lon": 2.34968,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 32,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1018039"
+  },
+  {
+   "id": "n1336873192",
+   "name": {
+    "de": "Musée de la Franc-Maçonnerie",
+    "tr": "Musée de la Franc-Maçonnerie",
+    "en": "Musée de la Franc-Maçonnerie"
+   },
+   "lat": 48.87492,
+   "lon": 2.34315,
+   "cats": [
+    "museum"
+   ],
+   "pop": 32,
+   "visit": 90,
+   "hours": "Tu-Fr 10:00-12:30,14:00-18:00; Sa 10:00-13:00,14:00-19:00; Su 10:00-12:30,14:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      750
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      750
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      750
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      750
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      750
+     ],
+     [
+      840,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.museefm.org",
+   "wikidata": "Q2597719"
+  },
+  {
+   "id": "n1986745614",
+   "name": {
+    "de": "Lido",
+    "tr": "Le Lido",
+    "en": "Cabaret Lido"
+   },
+   "lat": 48.87243,
+   "lon": 2.30087,
+   "cats": [
+    "monument"
+   ],
+   "pop": 32,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.lido.fr",
+   "wikidata": "Q1810868"
+  },
+  {
+   "id": "n13260353506",
+   "name": {
+    "de": "Fondation Cartier",
+    "tr": "Fondation Cartier pour l'art contemporain",
+    "en": "Fondation Cartier pour l'art contemporain"
+   },
+   "lat": 48.86212,
+   "lon": 2.33823,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 32,
+   "visit": 90,
+   "hours": "Mo off; Tu-Th 11:00-19:00; Fr 11:00-22:00; Sa,Su 11:00-19:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1320
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.fondationcartier.com",
+   "wikidata": "Q1284688"
+  }
+ ],
+ "fingerprint": "90bde9562440",
+ "updated": "2026-11-28"
+}

@@ -1,0 +1,6110 @@
+{
+ "slug": "berlin",
+ "country": "DE",
+ "tz": "Europe/Berlin",
+ "demo": false,
+ "name": {
+  "de": "Berlin",
+  "tr": "Berlin",
+  "en": "Berlin"
+ },
+ "center": [
+  52.5148,
+  13.3849
+ ],
+ "pois": [
+  {
+   "id": "w518071791",
+   "name": {
+    "de": "Brandenburger Tor",
+    "tr": "Brandenburg Kapısı",
+    "en": "Brandenburg Gate"
+   },
+   "lat": 52.51627,
+   "lon": 13.3777,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 100,
+   "visit": 40,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q82425"
+  },
+  {
+   "id": "r2201742",
+   "name": {
+    "de": "Reichstagsgebäude",
+    "tr": "Reichstag",
+    "en": "Reichstag Building"
+   },
+   "lat": 52.5186,
+   "lon": 13.3761,
+   "cats": [
+    "monument"
+   ],
+   "pop": 97,
+   "visit": 25,
+   "hours": "Mo-Su 08:00-24:00",
+   "week": [
+    [
+     [
+      480,
+      1440
+     ]
+    ],
+    [
+     [
+      480,
+      1440
+     ]
+    ],
+    [
+     [
+      480,
+      1440
+     ]
+    ],
+    [
+     [
+      480,
+      1440
+     ]
+    ],
+    [
+     [
+      480,
+      1440
+     ]
+    ],
+    [
+     [
+      480,
+      1440
+     ]
+    ],
+    [
+     [
+      480,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q151897"
+  },
+  {
+   "id": "w313659704",
+   "name": {
+    "de": "Pergamonmuseum",
+    "tr": "Bergama Müzesi",
+    "en": "Pergamon Museum"
+   },
+   "lat": 52.52091,
+   "lon": 13.39647,
+   "cats": [
+    "museum"
+   ],
+   "pop": 91,
+   "visit": 90,
+   "hours": "off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.smb.museum/museen-einrichtungen/pergamonmuseum/",
+   "wikidata": "Q157298"
+  },
+  {
+   "id": "w330840129",
+   "name": {
+    "de": "Museumsinsel",
+    "tr": "Müzeler Adası",
+    "en": "Museum Island"
+   },
+   "lat": 52.52,
+   "lon": 13.39718,
+   "cats": [
+    "monument"
+   ],
+   "pop": 88,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.museumsinsel-berlin.de/",
+   "wikidata": "Q151963"
+  },
+  {
+   "id": "w556435241",
+   "name": {
+    "de": "Berliner Fernsehturm",
+    "tr": "Berliner Fernsehturm",
+    "en": "Fernsehturm Berlin"
+   },
+   "lat": 52.52082,
+   "lon": 13.40942,
+   "cats": [
+    "monument"
+   ],
+   "pop": 91,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.tv-turm.de/",
+   "wikidata": "Q151356"
+  },
+  {
+   "id": "w313670734",
+   "name": {
+    "de": "Berliner Dom",
+    "tr": "Berlin Katedrali",
+    "en": "Berlin Cathedral"
+   },
+   "lat": 52.51909,
+   "lon": 13.40103,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 88,
+   "visit": 30,
+   "hours": "Mo-Fr 09:00-18:00; Sa 09:00-17:00; Su,PH 12:00-17:00; Jun-Aug Mo-Sa 09:00-19:00; Jun-Aug Su,PH 12:00-19:00",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.berlinerdom.de/",
+   "wikidata": "Q154563"
+  },
+  {
+   "id": "n417346627",
+   "name": {
+    "de": "Checkpoint Charlie",
+    "tr": "Çarli Kontrol Noktası",
+    "en": "Checkpoint Charlie"
+   },
+   "lat": 52.50743,
+   "lon": 13.39038,
+   "cats": [
+    "monument"
+   ],
+   "pop": 91,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.berlin.de/en/attractions-and-sights/3560059-3104052-checkpoint-charlie.en.html",
+   "wikidata": "Q68689"
+  },
+  {
+   "id": "w9393789",
+   "name": {
+    "de": "Zoo Berlin",
+    "tr": "Berlin Zoolojik Bahçesi",
+    "en": "Berlin Zoo"
+   },
+   "lat": 52.50844,
+   "lon": 13.33943,
+   "cats": [
+    "park"
+   ],
+   "pop": 83,
+   "visit": 45,
+   "hours": "Oct 28-Feb 25 Mo-Su,PH 09:00-16:30; Feb 26-Mar 24 Mo-Su,PH 09:00-18:00; Mar 26-Sep 22 Mo-Su,PH 09:00-18:30; Sep 23-Oct 27 Mo-Su,PH 09:00-18:00",
+   "week": [
+    [
+     [
+      540,
+      990
+     ]
+    ],
+    [
+     [
+      540,
+      990
+     ]
+    ],
+    [
+     [
+      540,
+      990
+     ]
+    ],
+    [
+     [
+      540,
+      990
+     ]
+    ],
+    [
+     [
+      540,
+      990
+     ]
+    ],
+    [
+     [
+      540,
+      990
+     ]
+    ],
+    [
+     [
+      540,
+      990
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.zoo-berlin.de/",
+   "wikidata": "Q154828"
+  },
+  {
+   "id": "w18578139",
+   "name": {
+    "de": "Neues Museum",
+    "tr": "Neues Museum",
+    "en": "New Museum"
+   },
+   "lat": 52.52018,
+   "lon": 13.39774,
+   "cats": [
+    "museum"
+   ],
+   "pop": 85,
+   "visit": 90,
+   "hours": "Mo off; Tu-Su 10:00-18:00; PH 10:00-18:00; Dec 24 off; Dec 31 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.smb.museum/museen-einrichtungen/neues-museum/",
+   "wikidata": "Q157316"
+  },
+  {
+   "id": "r3200536",
+   "name": {
+    "de": "Potsdamer Platz",
+    "tr": "Potsdamer Platz",
+    "en": "Potsdamer Platz"
+   },
+   "lat": 52.5092,
+   "lon": 13.37599,
+   "cats": [
+    "monument"
+   ],
+   "pop": 86,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q152252"
+  },
+  {
+   "id": "w186517395",
+   "name": {
+    "de": "Schloss Charlottenburg",
+    "tr": "Charlottenburg Sarayı",
+    "en": "Charlottenburg Palace"
+   },
+   "lat": 52.52065,
+   "lon": 13.29534,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 85,
+   "visit": 120,
+   "hours": "Apr-Oct Tu-Su 10:00-17:30; Nov-Mar Tu-Su 10:00-16:30",
+   "week": [
+    [],
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      990
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q154996"
+  },
+  {
+   "id": "r3619",
+   "name": {
+    "de": "Altes Museum",
+    "tr": "Altes Museum",
+    "en": "Old Museum"
+   },
+   "lat": 52.51945,
+   "lon": 13.39879,
+   "cats": [
+    "museum"
+   ],
+   "pop": 84,
+   "visit": 90,
+   "hours": "Mo off; Tu-Fr 10:00-17:00; Sa-Su 10:00-18:00; PH 10:00-18:00; Dec 24 off; Dec 31 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.smb.museum/museen-einrichtungen/altes-museum/home/",
+   "wikidata": "Q156722"
+  },
+  {
+   "id": "r4211594",
+   "name": {
+    "de": "Bode-Museum",
+    "tr": "Bode Müzesi",
+    "en": "Bode Museum"
+   },
+   "lat": 52.52165,
+   "lon": 13.39502,
+   "cats": [
+    "museum"
+   ],
+   "pop": 82,
+   "visit": 90,
+   "hours": "Mo off; Tu-Fr 10:00-17:00; Sa-Su 10:00-18:00; PH 10:00-18:00; Dec 24 off; Dec 31 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.smb.museum/museen-und-einrichtungen/bode-museum/home.html",
+   "wikidata": "Q157825"
+  },
+  {
+   "id": "w718035022",
+   "name": {
+    "de": "Berliner Siegessäule",
+    "tr": "Berlin Zafer Sütunu",
+    "en": "Victory Column"
+   },
+   "lat": 52.51451,
+   "lon": 13.35011,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 86,
+   "visit": 40,
+   "hours": "Nov-Mar: Mo-Fr 10:00-17:00; Sa,Su 10:00-17:30; Apr-Oct: Mo-Fr 09:30-18:30; Sa,Su 09:30-19:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q154987"
+  },
+  {
+   "id": "r910651",
+   "name": {
+    "de": "Berlin Hauptbahnhof",
+    "tr": "Berlin Merkez Tren İstasyonu",
+    "en": "Berlin Central Station"
+   },
+   "lat": 52.52501,
+   "lon": 13.36895,
+   "cats": [
+    "monument"
+   ],
+   "pop": 85,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.bahnhof.de/en/berlin-hauptbahnhof",
+   "wikidata": "Q1097"
+  },
+  {
+   "id": "r3007958",
+   "name": {
+    "de": "Berliner Schloss",
+    "tr": "Berlin Kent Sarayı",
+    "en": "Berlin Palace"
+   },
+   "lat": 52.51722,
+   "lon": 13.40161,
+   "cats": [
+    "monument"
+   ],
+   "pop": 88,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://berliner-schloss.de/",
+   "wikidata": "Q170119"
+  },
+  {
+   "id": "w15218371",
+   "name": {
+    "de": "Neue Kaiser-Wilhelm-Gedächtniskirche",
+    "tr": "Kaiser-Wilhelm-Gedächtniskirche",
+    "en": "New Kaiser Wilhelm Memorial Church"
+   },
+   "lat": 52.50491,
+   "lon": 13.33462,
+   "cats": [
+    "religion"
+   ],
+   "pop": 85,
+   "visit": 30,
+   "hours": "Mo-Su,PH 09:00-19:00",
+   "week": [
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.gedaechtniskirche-berlin.de/",
+   "wikidata": "Q153951"
+  },
+  {
+   "id": "w172234733",
+   "name": {
+    "de": "Denkmal für die ermordeten Juden Europas",
+    "tr": "Katledilen Avrupalı Yahudiler Anıtı",
+    "en": "Memorial to the Murdered Jews of Europe"
+   },
+   "lat": 52.5139,
+   "lon": 13.37871,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 88,
+   "visit": 40,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.stiftung-denkmal.de",
+   "wikidata": "Q160700"
+  },
+  {
+   "id": "r3626233",
+   "name": {
+    "de": "Gemäldegalerie Berlin",
+    "tr": "Gemäldegalerie, Berlin",
+    "en": "Gemäldegalerie Berlin"
+   },
+   "lat": 52.50851,
+   "lon": 13.36493,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 81,
+   "visit": 90,
+   "hours": "Mo off; Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.smb.museum/museen-einrichtungen/gemaeldegalerie/home/",
+   "wikidata": "Q165631"
+  },
+  {
+   "id": "w302942554",
+   "name": {
+    "de": "Jüdisches Museum Berlin",
+    "tr": "Berlin Yahudi Müzesi",
+    "en": "Jewish Museum"
+   },
+   "lat": 52.50194,
+   "lon": 13.39624,
+   "cats": [
+    "museum"
+   ],
+   "pop": 80,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.jmberlin.de/",
+   "wikidata": "Q157003"
+  },
+  {
+   "id": "w313670733",
+   "name": {
+    "de": "Alte Nationalgalerie",
+    "tr": "Alte Nationalgalerie",
+    "en": "Old National Gallery"
+   },
+   "lat": 52.52083,
+   "lon": 13.39832,
+   "cats": [
+    "museum"
+   ],
+   "pop": 81,
+   "visit": 90,
+   "hours": "Mo off; Tu-Su 10:00-18:00; PH 10:00-18:00; Dec 24 off; Dec 31 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.smb.museum/en/museums-institutions/alte-nationalgalerie/home/",
+   "wikidata": "Q162111"
+  },
+  {
+   "id": "r4211905",
+   "name": {
+    "de": "Rotes Rathaus",
+    "tr": "Rotes Rathaus",
+    "en": "Red City Hall"
+   },
+   "lat": 52.51827,
+   "lon": 13.40856,
+   "cats": [
+    "monument"
+   ],
+   "pop": 77,
+   "visit": 25,
+   "hours": "Mo-Fr 09:00-18:00",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.berlin.de/rbmskzl/",
+   "wikidata": "Q155210"
+  },
+  {
+   "id": "w159230368",
+   "name": {
+    "de": "Flughafen Berlin-Tempelhof",
+    "tr": "Berlin Tempelhof Havalimanı",
+    "en": "Berlin-Tempelhof Airport"
+   },
+   "lat": 52.48026,
+   "lon": 13.39297,
+   "cats": [
+    "monument"
+   ],
+   "pop": 88,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9686"
+  },
+  {
+   "id": "w1034456118",
+   "name": {
+    "de": "Schloss Bellevue",
+    "tr": "Bellevue Sarayı",
+    "en": "Bellevue Palace"
+   },
+   "lat": 52.51725,
+   "lon": 13.35315,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 78,
+   "visit": 120,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.bundespraesident.de/DE/Die-Amtssitze/Schloss-Bellevue/schloss-bellevue-node.html",
+   "wikidata": "Q317091"
+  },
+  {
+   "id": "w58608090",
+   "name": {
+    "de": "St. Hedwigs-Kathedrale Berlin",
+    "tr": "Aziz Hedwigs Katedrali",
+    "en": "St. Hedwig's Cathedral"
+   },
+   "lat": 52.51576,
+   "lon": 13.39484,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 78,
+   "visit": 40,
+   "hours": "Mo-Sa 10:00-17:00; Su 13:00-17:00; PH off",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.hedwigs-kathedrale.de/",
+   "wikidata": "Q170123"
+  },
+  {
+   "id": "r7643526",
+   "name": {
+    "de": "Großer Tiergarten",
+    "tr": "Großer Tiergarten",
+    "en": "Großer Tiergarten"
+   },
+   "lat": 52.51446,
+   "lon": 13.35438,
+   "cats": [
+    "park"
+   ],
+   "pop": 80,
+   "visit": 45,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q694020"
+  },
+  {
+   "id": "n538692583",
+   "name": {
+    "de": "Museum für Naturkunde",
+    "tr": "Ulusal Doğa Tarihi Müzesi, Berlin",
+    "en": "Natural History Museum"
+   },
+   "lat": 52.53049,
+   "lon": 13.37912,
+   "cats": [
+    "museum"
+   ],
+   "pop": 74,
+   "visit": 90,
+   "hours": "Tu-Fr 09:30-18:00; Sa,Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museumfuernaturkunde.berlin/",
+   "wikidata": "Q233098"
+  },
+  {
+   "id": "n162012321",
+   "name": {
+    "de": "Mitte",
+    "tr": "Mitte",
+    "en": "Berlin-Mitte"
+   },
+   "lat": 52.51789,
+   "lon": 13.40406,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 78,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2013767"
+  },
+  {
+   "id": "n160330614",
+   "name": {
+    "de": "Tiergarten",
+    "tr": "Tiergarten",
+    "en": "Tiergarten"
+   },
+   "lat": 52.50978,
+   "lon": 13.35726,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 75,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q328672"
+  },
+  {
+   "id": "n3203167561",
+   "name": {
+    "de": "Deutsches Historisches Museum",
+    "tr": "Deutsches Historisches Museum",
+    "en": "German Historical Museum"
+   },
+   "lat": 52.51775,
+   "lon": 13.39702,
+   "cats": [
+    "museum"
+   ],
+   "pop": 74,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00; Dec 24 off",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.dhm.de/",
+   "wikidata": "Q688335"
+  },
+  {
+   "id": "w24054915",
+   "name": {
+    "de": "Neue Synagoge",
+    "tr": "Yeni Sinagog",
+    "en": "New Synagogue"
+   },
+   "lat": 52.52499,
+   "lon": 13.39432,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 75,
+   "visit": 30,
+   "hours": "Apr-Sep: Mo-Fr 10:00-18:00; Su 10:00-19:00; Oct-Mar: Su-Th 10:00-18:00; Fr 10:00-15:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://centrumjudaicum.de/",
+   "wikidata": "Q246474"
+  },
+  {
+   "id": "w442879072",
+   "name": {
+    "de": "Sowjetisches Ehrenmal",
+    "tr": "Sovyet Savaş Anıtı",
+    "en": "Soviet War Memorial"
+   },
+   "lat": 52.48774,
+   "lon": 13.46912,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 81,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q48441"
+  },
+  {
+   "id": "w23813200",
+   "name": {
+    "de": "Nikolaikirche",
+    "tr": "Nikolaikirche",
+    "en": "St. Nicholas Church"
+   },
+   "lat": 52.51682,
+   "lon": 13.40751,
+   "cats": [
+    "museum",
+    "religion"
+   ],
+   "pop": 73,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.stadtmuseum.de/nikolaikirche",
+   "wikidata": "Q679052"
+  },
+  {
+   "id": "w31622818",
+   "name": {
+    "de": "Deutsches Technikmuseum",
+    "tr": "Alman Teknoloji Müzesi",
+    "en": "German Museum of Technology"
+   },
+   "lat": 52.49721,
+   "lon": 13.3765,
+   "cats": [
+    "museum"
+   ],
+   "pop": 73,
+   "visit": 90,
+   "hours": "Tu-Fr 09:00-17:30; Sa-Su 10:00-18:00; PH 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://technikmuseum.berlin",
+   "wikidata": "Q706530"
+  },
+  {
+   "id": "w474111581",
+   "name": {
+    "de": "St. Marienkirche",
+    "tr": "Marienkirche",
+    "en": "Saint Mary's Church"
+   },
+   "lat": 52.52055,
+   "lon": 13.40722,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 74,
+   "visit": 30,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://marienkirche-berlin.de",
+   "wikidata": "Q679101"
+  },
+  {
+   "id": "w844740667",
+   "name": {
+    "de": "Gendarmenmarkt",
+    "tr": "Gendarmenmarkt",
+    "en": "Gendarmenmarkt"
+   },
+   "lat": 52.51361,
+   "lon": 13.39229,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 77,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q170103"
+  },
+  {
+   "id": "n8413352835",
+   "name": {
+    "de": "Humboldt Forum",
+    "tr": "Humboldt Forumu",
+    "en": "Humboldt Forum"
+   },
+   "lat": 52.51703,
+   "lon": 13.40123,
+   "cats": [
+    "museum"
+   ],
+   "pop": 77,
+   "visit": 90,
+   "hours": "Mo,We-Su 10:30-18:30; Tu off",
+   "week": [
+    [
+     [
+      630,
+      1110
+     ]
+    ],
+    [],
+    [
+     [
+      630,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.humboldtforum.org",
+   "wikidata": "Q20196262"
+  },
+  {
+   "id": "w25652321",
+   "name": {
+    "de": "Neue Nationalgalerie",
+    "tr": "Neue Nationalgalerie",
+    "en": "Neue Nationalgalerie"
+   },
+   "lat": 52.50698,
+   "lon": 13.36758,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 76,
+   "visit": 90,
+   "hours": "Tu,We,Fr-Su 10:00-18:00; Th 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.smb.museum/museen-einrichtungen/neue-nationalgalerie/",
+   "wikidata": "Q32659772"
+  },
+  {
+   "id": "w157390075",
+   "name": {
+    "de": "Bundeskanzleramt",
+    "tr": "Federal Şansölye Ofisi (Almanya)",
+    "en": "Federal Chancellery"
+   },
+   "lat": 52.52016,
+   "lon": 13.36816,
+   "cats": [
+    "monument"
+   ],
+   "pop": 74,
+   "visit": 25,
+   "hours": "\"Nur mit Termin\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.bundesregierung.de/Webs/Breg/DE/Bundesregierung/Bundeskanzleramt/bundeskanzleramt.html",
+   "wikidata": "Q317027"
+  },
+  {
+   "id": "n159769182",
+   "name": {
+    "de": "Berlin-Wedding",
+    "tr": "Wedding",
+    "en": "Wedding"
+   },
+   "lat": 52.54895,
+   "lon": 13.34817,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 76,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q675187"
+  },
+  {
+   "id": "w28248283",
+   "name": {
+    "de": "Französischer Dom",
+    "tr": "Französischer Dom",
+    "en": "French Cathedral"
+   },
+   "lat": 52.5144,
+   "lon": 13.39236,
+   "cats": [
+    "monument"
+   ],
+   "pop": 71,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://franzoesischer-dom.berlin",
+   "wikidata": "Q315694"
+  },
+  {
+   "id": "w217512230",
+   "name": {
+    "de": "Konzerthaus Berlin",
+    "tr": "Konzerthaus Berlin",
+    "en": "Konzerthaus Berlin"
+   },
+   "lat": 52.51358,
+   "lon": 13.39185,
+   "cats": [
+    "monument"
+   ],
+   "pop": 73,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.konzerthaus.de/",
+   "wikidata": "Q702548"
+  },
+  {
+   "id": "r6807791",
+   "name": {
+    "de": "East Side Gallery",
+    "tr": "East Side Gallery",
+    "en": "East Side Gallery"
+   },
+   "lat": 52.50552,
+   "lon": 13.44033,
+   "cats": [
+    "art"
+   ],
+   "pop": 77,
+   "visit": 75,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.eastsidegallery-berlin.de",
+   "wikidata": "Q313746"
+  },
+  {
+   "id": "w288514442",
+   "name": {
+    "de": "Oberbaumbrücke",
+    "tr": "Oberbaum Köprüsü",
+    "en": "Oberbaum Bridge"
+   },
+   "lat": 52.50173,
+   "lon": 13.44566,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 74,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q695082"
+  },
+  {
+   "id": "r3626485",
+   "name": {
+    "de": "Berliner Philharmonie",
+    "tr": "Berlin Filarmonisi",
+    "en": "Berliner Philharmonie"
+   },
+   "lat": 52.50999,
+   "lon": 13.36959,
+   "cats": [
+    "monument"
+   ],
+   "pop": 74,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.berliner-philharmoniker.de/",
+   "wikidata": "Q32653910"
+  },
+  {
+   "id": "w16000014",
+   "name": {
+    "de": "Lustgarten",
+    "tr": "Lustgarten",
+    "en": "Lustgarten"
+   },
+   "lat": 52.51861,
+   "lon": 13.39919,
+   "cats": [
+    "park"
+   ],
+   "pop": 71,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q702512"
+  },
+  {
+   "id": "w24240381",
+   "name": {
+    "de": "Neue Wache",
+    "tr": "Neue Wache",
+    "en": "New Guard House"
+   },
+   "lat": 52.51789,
+   "lon": 13.39554,
+   "cats": [
+    "monument"
+   ],
+   "pop": 74,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q152341"
+  },
+  {
+   "id": "w43347270",
+   "name": {
+    "de": "Deutscher Dom",
+    "tr": "Deutscher Dom",
+    "en": "New Church"
+   },
+   "lat": 52.51275,
+   "lon": 13.3927,
+   "cats": [
+    "monument"
+   ],
+   "pop": 69,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q315644"
+  },
+  {
+   "id": "n2818117012",
+   "name": {
+    "de": "Schwules Museum",
+    "tr": "Schwules Müzesi",
+    "en": "Gay Museum *"
+   },
+   "lat": 52.50425,
+   "lon": 13.35822,
+   "cats": [
+    "museum"
+   ],
+   "pop": 67,
+   "visit": 90,
+   "hours": "Mo, We, Fr 12:00-18:00; Th 12:00-20:00; Sa 14:00-19:00; Su 14:00-18:00",
+   "week": [
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.schwulesmuseum.de",
+   "wikidata": "Q685162"
+  },
+  {
+   "id": "w24368681",
+   "name": {
+    "de": "Topographie des Terrors",
+    "tr": "Terörün Topografyası",
+    "en": "Topography of Terror"
+   },
+   "lat": 52.50619,
+   "lon": 13.38434,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 77,
+   "visit": 90,
+   "hours": "Mo-Su,PH 10:00-20:00; Jan 01,Dec 24,Dec 31 off",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.topographie.de/",
+   "wikidata": "Q819081"
+  },
+  {
+   "id": "w1065864180",
+   "name": {
+    "de": "Haus der Kulturen der Welt",
+    "tr": "Dünya Kültürleri Evi",
+    "en": "House of the Cultures of the World"
+   },
+   "lat": 52.51874,
+   "lon": 13.36485,
+   "cats": [
+    "museum"
+   ],
+   "pop": 70,
+   "visit": 90,
+   "hours": "We-Mo 11:00-19:00",
+   "week": [
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.hkw.de/",
+   "wikidata": "Q704933"
+  },
+  {
+   "id": "n1860480265",
+   "name": {
+    "de": "Hamburger Bahnhof – Nationalgalerie der Gegenwart",
+    "tr": "Hamburger Bahnhof",
+    "en": "Hamburger Bahnhof - Museum for Contemporary Art"
+   },
+   "lat": 52.52844,
+   "lon": 13.37204,
+   "cats": [
+    "art"
+   ],
+   "pop": 69,
+   "visit": 75,
+   "hours": "Tu-We,Fr 10:00-18:00; Th 10:00-20:00; Sa-Su 11:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.smb.museum/museen-einrichtungen/hamburger-bahnhof/home/",
+   "wikidata": "Q584756"
+  },
+  {
+   "id": "w30098331",
+   "name": {
+    "de": "Wilmersdorfer Moschee",
+    "tr": "Berlin Camii",
+    "en": "Berlin Mosque"
+   },
+   "lat": 52.48751,
+   "lon": 13.31154,
+   "cats": [
+    "religion"
+   ],
+   "pop": 69,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q238528"
+  },
+  {
+   "id": "w33743630",
+   "name": {
+    "de": "Berlinische Galerie",
+    "tr": "Berlinische Galerie",
+    "en": "Berlinische Galerie"
+   },
+   "lat": 52.5039,
+   "lon": 13.39823,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": "Mo,We-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://berlinischegalerie.de/",
+   "wikidata": "Q700222"
+  },
+  {
+   "id": "w41368167",
+   "name": {
+    "de": "Sowjetisches Ehrenmal Tiergarten",
+    "tr": "Sovyet Savaş Anıtı",
+    "en": "Soviet War Memorial Tiergarten"
+   },
+   "lat": 52.51664,
+   "lon": 13.37195,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 74,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q32660126"
+  },
+  {
+   "id": "w183272253",
+   "name": {
+    "de": "Center am Potsdamer Platz",
+    "tr": "Sony Center",
+    "en": "Sony Center"
+   },
+   "lat": 52.51018,
+   "lon": 13.37352,
+   "cats": [
+    "monument"
+   ],
+   "pop": 71,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.das-center-am-potsdamer-platz.de/",
+   "wikidata": "Q641108"
+  },
+  {
+   "id": "w4685998",
+   "name": {
+    "de": "Treptower Park",
+    "tr": "Treptower Parkı",
+    "en": "Treptower Park"
+   },
+   "lat": 52.48835,
+   "lon": 13.47105,
+   "cats": [
+    "park"
+   ],
+   "pop": 70,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q666937"
+  },
+  {
+   "id": "w23813204",
+   "name": {
+    "de": "Neptunbrunnen",
+    "tr": "Neptün Çeşmesi (Berlin)",
+    "en": "Neptunbrunnen"
+   },
+   "lat": 52.5196,
+   "lon": 13.40684,
+   "cats": [
+    "monument",
+    "water"
+   ],
+   "pop": 64,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q650657"
+  },
+  {
+   "id": "w312391532",
+   "name": {
+    "de": "Nikolaiviertel",
+    "tr": "Nikolaiviertel",
+    "en": "Nikolaiviertel"
+   },
+   "lat": 52.51688,
+   "lon": 13.40651,
+   "cats": [
+    "monument"
+   ],
+   "pop": 70,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://berlin-nikolaiviertel.com",
+   "wikidata": "Q703927"
+  },
+  {
+   "id": "r5684271",
+   "name": {
+    "de": "Rathaus Schöneberg",
+    "tr": "Schöneberg Belediye Binası",
+    "en": "Rathaus Schöneberg"
+   },
+   "lat": 52.48483,
+   "lon": 13.3436,
+   "cats": [
+    "monument"
+   ],
+   "pop": 46,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.berlin.de/ba-tempelhof-schoeneberg/",
+   "wikidata": "Q695194"
+  },
+  {
+   "id": "n160332579",
+   "name": {
+    "de": "Hansaviertel",
+    "tr": "Hansaviertel",
+    "en": "Hansa quarter"
+   },
+   "lat": 52.51912,
+   "lon": 13.34187,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 67,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q427582"
+  },
+  {
+   "id": "w27695497",
+   "name": {
+    "de": "Portikus des zerstörten Anhalter Bahnhofs",
+    "tr": "Berlin Anhalter Garı",
+    "en": "Portico of the destroyed Anhalter Station"
+   },
+   "lat": 52.50368,
+   "lon": 13.38252,
+   "cats": [
+    "monument"
+   ],
+   "pop": 73,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q695244"
+  },
+  {
+   "id": "w43723722",
+   "name": {
+    "de": "Kulturforum",
+    "tr": "Kulturforum",
+    "en": "Kulturforum"
+   },
+   "lat": 52.50846,
+   "lon": 13.36774,
+   "cats": [
+    "monument"
+   ],
+   "pop": 64,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q386482"
+  },
+  {
+   "id": "w87646457",
+   "name": {
+    "de": "Museum Berggruen",
+    "tr": "Berggruen Müzesi",
+    "en": "Museum Berggruen"
+   },
+   "lat": 52.5191,
+   "lon": 13.295,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 66,
+   "visit": 90,
+   "hours": "Temporär geschlossen; Temporarily closed",
+   "week": null,
+   "desc": null,
+   "web": "https://www.smb.museum/museen-und-einrichtungen/museum-berggruen/home.html",
+   "wikidata": "Q641630"
+  },
+  {
+   "id": "w417529567",
+   "name": {
+    "de": "Urania-Weltzeituhr",
+    "tr": "Dünya Saati (Berlin)",
+    "en": "World Clock"
+   },
+   "lat": 52.52116,
+   "lon": 13.41331,
+   "cats": [
+    "monument"
+   ],
+   "pop": 72,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q186173"
+  },
+  {
+   "id": "n2401869345",
+   "name": {
+    "de": "Mauermuseum",
+    "tr": "Checkpoint Charlie Müzesi",
+    "en": "Wall Museum"
+   },
+   "lat": 52.50719,
+   "lon": 13.39068,
+   "cats": [
+    "museum"
+   ],
+   "pop": 66,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mauermuseum.de/",
+   "wikidata": "Q382575"
+  },
+  {
+   "id": "w16872940",
+   "name": {
+    "de": "Marx-Engels-Forum",
+    "tr": "Marx-Engels Forum",
+    "en": "Marx-Engels Forum"
+   },
+   "lat": 52.51849,
+   "lon": 13.4047,
+   "cats": [
+    "park"
+   ],
+   "pop": 67,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q31752"
+  },
+  {
+   "id": "w175149971",
+   "name": {
+    "de": "DDR-Museum Berlin",
+    "tr": "DDR Müzesi",
+    "en": "DDR Museum"
+   },
+   "lat": 52.51942,
+   "lon": 13.40226,
+   "cats": [
+    "museum"
+   ],
+   "pop": 70,
+   "visit": 90,
+   "hours": "Mo-Su 09:00-21:00",
+   "week": [
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.ddr-museum.de",
+   "wikidata": "Q573322"
+  },
+  {
+   "id": "w337201828",
+   "name": {
+    "de": "Hackesche Höfe",
+    "tr": "Hackesche Höfe",
+    "en": "Hackesche Höfe"
+   },
+   "lat": 52.52454,
+   "lon": 13.40164,
+   "cats": [
+    "monument"
+   ],
+   "pop": 66,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q736425"
+  },
+  {
+   "id": "w22990151",
+   "name": {
+    "de": "Musikinstrumenten-Museum",
+    "tr": "Musikinstrumenten-Museum",
+    "en": "Berlin Musical Instrument Museum"
+   },
+   "lat": 52.51049,
+   "lon": 13.37084,
+   "cats": [
+    "museum"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "Tu,We,Fr 09:00-17:00; Th 09:00-22:00; Sa,Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.simpk.de/museum/besuch.html",
+   "wikidata": "Q567069"
+  },
+  {
+   "id": "r4284350",
+   "name": {
+    "de": "Kronprinzenpalais",
+    "tr": "Kronprinz Sarayı",
+    "en": "Kronprinzenpalais"
+   },
+   "lat": 52.51707,
+   "lon": 13.39695,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 72,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q530930"
+  },
+  {
+   "id": "r6137529",
+   "name": {
+    "de": "Hackescher Markt",
+    "tr": "Hackescher Markt",
+    "en": "Hackescher Markt"
+   },
+   "lat": 52.52304,
+   "lon": 13.40221,
+   "cats": [
+    "monument"
+   ],
+   "pop": 65,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q648165"
+  },
+  {
+   "id": "r14375945",
+   "name": {
+    "de": "Gedenkstätte Berliner Mauer",
+    "tr": "Berlin Duvarı Anıtı",
+    "en": "Berlin Wall Memorial"
+   },
+   "lat": 52.53663,
+   "lon": 13.39618,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 66,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.stiftung-berliner-mauer.de/",
+   "wikidata": "Q95517"
+  },
+  {
+   "id": "w30900412",
+   "name": {
+    "de": "Şehitlik-Moschee",
+    "tr": "Berlin Türk Şehitlik Camii",
+    "en": "Şehitlik Mosque"
+   },
+   "lat": 52.48147,
+   "lon": 13.40958,
+   "cats": [
+    "religion"
+   ],
+   "pop": 64,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.sehitlik-camii.de/",
+   "wikidata": "Q388677"
+  },
+  {
+   "id": "r28134",
+   "name": {
+    "de": "Kunstgewerbemuseum Berlin",
+    "tr": "Berlin Dekoratif Sanatlar Müzesi",
+    "en": "Kunstgewerbemuseum Berlin"
+   },
+   "lat": 52.5097,
+   "lon": 13.36739,
+   "cats": [
+    "museum"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "Mo-Tu off; We-Fr 10:00-17:00; Sa-Su 11:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.smb.museum/museen-einrichtungen/kunstgewerbemuseum/home/",
+   "wikidata": "Q477503"
+  },
+  {
+   "id": "r2309788",
+   "name": {
+    "de": "Archenhold-Sternwarte",
+    "tr": "Archenhold-Sternwarte",
+    "en": "Archenhold Observatory"
+   },
+   "lat": 52.48585,
+   "lon": 13.47633,
+   "cats": [
+    "museum"
+   ],
+   "pop": 60,
+   "visit": 90,
+   "hours": "We-Su 14:00-16:30 \"museum\" || Th 20:00+; Sa-Su 15:00+ \"guided tour\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.planetarium.berlin/archenhold-sternwarte",
+   "wikidata": "Q632629"
+  },
+  {
+   "id": "r11516702",
+   "name": {
+    "de": "Martin-Gropius-Bau",
+    "tr": "Gropius-Bau",
+    "en": "Martin-Gropius-Bau"
+   },
+   "lat": 52.50672,
+   "lon": 13.38193,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 64,
+   "visit": 90,
+   "hours": "Sa-Su 10:00-19:00; Mo, We-Fr 12:00-19:00",
+   "week": [
+    [
+     [
+      720,
+      1140
+     ]
+    ],
+    [],
+    [
+     [
+      720,
+      1140
+     ]
+    ],
+    [
+     [
+      720,
+      1140
+     ]
+    ],
+    [
+     [
+      720,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.gropiusbau.de",
+   "wikidata": "Q569445"
+  },
+  {
+   "id": "w22990276",
+   "name": {
+    "de": "Kupferstichkabinett Berlin",
+    "tr": "Kupferstichkabinett",
+    "en": "Kupferstichkabinett Berlin"
+   },
+   "lat": 52.50841,
+   "lon": 13.36666,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 61,
+   "visit": 90,
+   "hours": "Mo-Tu off; We-Fr 10:00-17:00; Sa-Su,PH 11:00-18:00; Jan 01 12:00-18:00; Dec 24,Dec 31 off",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.smb.museum/museen-einrichtungen/kupferstichkabinett/home/",
+   "wikidata": "Q555946"
+  },
+  {
+   "id": "w93942770",
+   "name": {
+    "de": "Bröhan-Museum",
+    "tr": "Bröhan Müzesi",
+    "en": "Bröhan Museum"
+   },
+   "lat": 52.51865,
+   "lon": 13.29535,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 60,
+   "visit": 90,
+   "hours": "Tu-Su,PH 10:00-18:00; Dec 24,Dec 31 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.broehan-museum.de/",
+   "wikidata": "Q568767"
+  },
+  {
+   "id": "w194422265",
+   "name": {
+    "de": "James-Simon-Galerie",
+    "tr": "James-Simon-Galerie",
+    "en": "James Simon Gallery"
+   },
+   "lat": 52.51993,
+   "lon": 13.39701,
+   "cats": [
+    "museum"
+   ],
+   "pop": 64,
+   "visit": 90,
+   "hours": "Mo off; Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museumsinsel-berlin.de/",
+   "wikidata": "Q664484"
+  },
+  {
+   "id": "r1652105",
+   "name": {
+    "de": "Märkisches Museum",
+    "tr": "Märkisch Müzesi",
+    "en": "Märkisches Museum"
+   },
+   "lat": 52.51354,
+   "lon": 13.4147,
+   "cats": [
+    "museum"
+   ],
+   "pop": 36,
+   "visit": 90,
+   "hours": "closed",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.stadtmuseum.de/maerkisches-museum",
+   "wikidata": "Q573672"
+  },
+  {
+   "id": "n1270188822",
+   "name": {
+    "de": "Computerspielemuseum",
+    "tr": "Computerspielemuseum",
+    "en": "Video Games Museum"
+   },
+   "lat": 52.51758,
+   "lon": 13.44195,
+   "cats": [
+    "museum"
+   ],
+   "pop": 34,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.computerspielemuseum.de/",
+   "wikidata": "Q825232"
+  },
+  {
+   "id": "w4638994",
+   "name": {
+    "de": "Viktoriapark",
+    "tr": "Viktoriapark",
+    "en": "Viktoriapark"
+   },
+   "lat": 52.48747,
+   "lon": 13.38081,
+   "cats": [
+    "park"
+   ],
+   "pop": 34,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q566495"
+  },
+  {
+   "id": "w23175400",
+   "name": {
+    "de": "Synagoge Rykestraße (Berlin)",
+    "tr": "Synagoge Rykestraße",
+    "en": "Rykestrasse Synagogue"
+   },
+   "lat": 52.53536,
+   "lon": 13.41859,
+   "cats": [
+    "religion"
+   ],
+   "pop": 34,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.jg-berlin.org/judentum/synagogen/rykestrasse.html",
+   "wikidata": "Q246314"
+  },
+  {
+   "id": "n73696610",
+   "name": {
+    "de": "Gedenkstätte Deutscher Widerstand",
+    "tr": "Gedenkstätte Deutscher Widerstand",
+    "en": "Memorial to the German Resistance"
+   },
+   "lat": 52.50761,
+   "lon": 13.36299,
+   "cats": [
+    "museum"
+   ],
+   "pop": 34,
+   "visit": 90,
+   "hours": "Mo-Fr 09:00-18:00; Sa,Su,PH 10:00-18:00",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.gdw-berlin.de/",
+   "wikidata": "Q880798"
+  },
+  {
+   "id": "n539360863",
+   "name": {
+    "de": "Berlin-Dorotheenstadt",
+    "tr": "Dorotheenstadt",
+    "en": "Dorotheenstadt"
+   },
+   "lat": 52.51866,
+   "lon": 13.38845,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 34,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q677514"
+  },
+  {
+   "id": "n2164030082",
+   "name": {
+    "de": "Anne Frank Zentrum",
+    "tr": "Anne Frank Zentrum",
+    "en": "Anne Frank Zentrum"
+   },
+   "lat": 52.52449,
+   "lon": 13.40192,
+   "cats": [
+    "museum"
+   ],
+   "pop": 34,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.annefrank.de/",
+   "wikidata": "Q565296"
+  },
+  {
+   "id": "w233994267",
+   "name": {
+    "de": "Mauerpark",
+    "tr": "Mauerpark",
+    "en": "Mauerpark"
+   },
+   "lat": 52.54377,
+   "lon": 13.40227,
+   "cats": [
+    "park"
+   ],
+   "pop": 34,
+   "visit": 45,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q639887"
+  },
+  {
+   "id": "r3099987",
+   "name": {
+    "de": "Volkspark Friedrichshain",
+    "tr": "Volkspark Friedrichshain",
+    "en": "Volkspark Friedrichshain"
+   },
+   "lat": 52.52716,
+   "lon": 13.43519,
+   "cats": [
+    "park"
+   ],
+   "pop": 34,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q648023"
+  },
+  {
+   "id": "n3749451170",
+   "name": {
+    "de": "Deutsches Spionagemuseum",
+    "tr": "Deutsches Spionagemuseum",
+    "en": "German Spy Museum"
+   },
+   "lat": 52.50901,
+   "lon": 13.37929,
+   "cats": [
+    "museum"
+   ],
+   "pop": 33,
+   "visit": 90,
+   "hours": "10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.deutsches-spionagemuseum.de/",
+   "wikidata": "Q20971579"
+  },
+  {
+   "id": "w7997184",
+   "name": {
+    "de": "Velodrom",
+    "tr": "Velodrom",
+    "en": "Velodrom"
+   },
+   "lat": 52.53074,
+   "lon": 13.45111,
+   "cats": [
+    "monument"
+   ],
+   "pop": 33,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.velodrom.de/",
+   "wikidata": "Q464179"
+  },
+  {
+   "id": "w10737255",
+   "name": {
+    "de": "Viktoria-Luise-Platz",
+    "tr": "Viktoria-Luise-Platz",
+    "en": "Viktoria-Luise-Platz"
+   },
+   "lat": 52.49574,
+   "lon": 13.34186,
+   "cats": [
+    "park"
+   ],
+   "pop": 33,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q566828"
+  },
+  {
+   "id": "w26247891",
+   "name": {
+    "de": "Museum für Fotografie",
+    "tr": "Museum für Fotografie",
+    "en": "Museum of Photography"
+   },
+   "lat": 52.50814,
+   "lon": 13.33207,
+   "cats": [
+    "museum"
+   ],
+   "pop": 33,
+   "visit": 90,
+   "hours": "Tu-We,Fr-Su 11:00-19:00; Th 11:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.smb.museum/museen-einrichtungen/museum-fuer-fotografie/home/",
+   "wikidata": "Q564747"
+  },
+  {
+   "id": "w35467228",
+   "name": {
+    "de": "AEG-Turbinenfabrik",
+    "tr": "AEG Turbinenfabrik",
+    "en": "AEG’s Turbine factory"
+   },
+   "lat": 52.52857,
+   "lon": 13.32452,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 33,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q291123"
+  },
+  {
+   "id": "r7378121",
+   "name": {
+    "de": "Fischerinsel",
+    "tr": "Fischerinsel",
+    "en": "Fischerinsel"
+   },
+   "lat": 52.51314,
+   "lon": 13.40706,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 33,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q322337"
+  },
+  {
+   "id": "n539362369",
+   "name": {
+    "de": "Friedrichstadt",
+    "tr": "Friedrichstadt",
+    "en": "Friedrichstadt"
+   },
+   "lat": 52.50975,
+   "lon": 13.3899,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 32,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q706005"
+  },
+  {
+   "id": "n4838662169",
+   "name": {
+    "de": "Hanf Museum",
+    "tr": "Hanf Museum Berlin",
+    "en": "Hemp Museum"
+   },
+   "lat": 52.51637,
+   "lon": 13.40799,
+   "cats": [
+    "museum"
+   ],
+   "pop": 32,
+   "visit": 90,
+   "hours": "Tu-Fr 10:00-20:00; Sa,Su 12:00-20:00; Mo off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.hanfmuseum.de/",
+   "wikidata": "Q1575394"
+  },
+  {
+   "id": "w18330093",
+   "name": {
+    "de": "Aquarium Berlin",
+    "tr": "Zoo-Aquarium Berlin",
+    "en": "Aquarium Berlin"
+   },
+   "lat": 52.50599,
+   "lon": 13.34081,
+   "cats": [
+    "park"
+   ],
+   "pop": 32,
+   "visit": 45,
+   "hours": "Mo-Su,PH 09:00-18:00; Dec 24 09:00-14:00",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.aquarium-berlin.de/",
+   "wikidata": "Q317985"
+  },
+  {
+   "id": "w23816415",
+   "name": {
+    "de": "Sophienkirche",
+    "tr": "Sophien Kilisesi",
+    "en": "Sophienkirche"
+   },
+   "lat": 52.52556,
+   "lon": 13.40017,
+   "cats": [
+    "religion"
+   ],
+   "pop": 32,
+   "visit": 30,
+   "hours": "13:00-18:00",
+   "week": [
+    [
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      780,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://gemeinde-am-weinberg.de/kirchen-und-orte/",
+   "wikidata": "Q470667"
+  },
+  {
+   "id": "w24247420",
+   "name": {
+    "de": "Altes Palais",
+    "tr": "Eski Saray, Berlin",
+    "en": "Altes Palais"
+   },
+   "lat": 52.51689,
+   "lon": 13.3928,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 32,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q439297"
+  },
+  {
+   "id": "w52097013",
+   "name": {
+    "de": "Johannes-Basilika",
+    "tr": "Sankt Johannes Basilika",
+    "en": "Basilica of St. John the Baptist, Berlin"
+   },
+   "lat": 52.48762,
+   "lon": 13.40903,
+   "cats": [
+    "religion"
+   ],
+   "pop": 32,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.bernhard-lichtenberg.berlin/",
+   "wikidata": "Q877416"
+  },
+  {
+   "id": "w285972948",
+   "name": {
+    "de": "Ephraim-Palais",
+    "tr": "Ephraim-Palais",
+    "en": "Ephraim-Palais"
+   },
+   "lat": 52.51587,
+   "lon": 13.40714,
+   "cats": [
+    "museum",
+    "history",
+    "palace"
+   ],
+   "pop": 32,
+   "visit": 120,
+   "hours": "Tu-Su 10:00-18:00; We 12:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.stadtmuseum.de/ephraim-palais/",
+   "wikidata": "Q878325"
+  },
+  {
+   "id": "r14395502",
+   "name": {
+    "de": "Ernst-Thälmann-Park",
+    "tr": "Ernst-Thälmann-Park",
+    "en": "Ernst-Thälmann-Park"
+   },
+   "lat": 52.54024,
+   "lon": 13.43172,
+   "cats": [
+    "park"
+   ],
+   "pop": 32,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://cityplot.org/stadtpflanzen",
+   "wikidata": "Q689324"
+  },
+  {
+   "id": "n292738889",
+   "name": {
+    "de": "Museum für Kommunikation",
+    "tr": "Museum für Kommunikation",
+    "en": "Communication Museum Berlin"
+   },
+   "lat": 52.50993,
+   "lon": 13.38726,
+   "cats": [
+    "museum"
+   ],
+   "pop": 31,
+   "visit": 90,
+   "hours": "Tu 09:00-20:00; We-Fr 09:00-17:00; Sa-Su 10:00-18:00; PH 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mfk-berlin.de/",
+   "wikidata": "Q1271054"
+  },
+  {
+   "id": "n539359809",
+   "name": {
+    "de": "Friedrichswerder",
+    "tr": "Friedrichswerder",
+    "en": "Friedrichswerder"
+   },
+   "lat": 52.5145,
+   "lon": 13.39815,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 31,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q523623"
+  },
+  {
+   "id": "n539369165",
+   "name": {
+    "de": "Scheunenviertel",
+    "tr": "Scheunenviertel",
+    "en": "Scheunenviertel"
+   },
+   "lat": 52.52581,
+   "lon": 13.40787,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 31,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q896209"
+  },
+  {
+   "id": "w15740772",
+   "name": {
+    "de": "Görlitzer Park",
+    "tr": "Görlitzer Park",
+    "en": "Görlitzer Park"
+   },
+   "lat": 52.4966,
+   "lon": 13.43812,
+   "cats": [
+    "park"
+   ],
+   "pop": 31,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q896816"
+  },
+  {
+   "id": "w24247322",
+   "name": {
+    "de": "Prinzessinnenpalais",
+    "tr": "Prinzessinnenpalais",
+    "en": "Prinzessinnenpalais"
+   },
+   "lat": 52.51683,
+   "lon": 13.39621,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 31,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2110747"
+  },
+  {
+   "id": "w329262981",
+   "name": {
+    "de": "Zeiss-Großplanetarium",
+    "tr": "Zeiss-Großplanetarium",
+    "en": "Zeiss Major Planetarium"
+   },
+   "lat": 52.54305,
+   "lon": 13.42806,
+   "cats": [
+    "monument"
+   ],
+   "pop": 31,
+   "visit": 25,
+   "hours": "Tu 09:00-14:00; We,Th 09:00-14:00,15:00-20:00; Fr 09:00-12:30,15:00-22:00; Sa 11:30-22:00; Su 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ],
+     [
+      900,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ],
+     [
+      900,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      750
+     ],
+     [
+      900,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.planetarium.berlin/zeiss-grossplanetarium",
+   "wikidata": "Q184985"
+  },
+  {
+   "id": "r8436062",
+   "name": {
+    "de": "Sankt-Michael-Kirche",
+    "tr": "Sankt Michael",
+    "en": "St. Michael's Church"
+   },
+   "lat": 52.50722,
+   "lon": 13.41934,
+   "cats": [
+    "religion"
+   ],
+   "pop": 31,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.hedwigs-kathedrale.de/",
+   "wikidata": "Q455042"
+  },
+  {
+   "id": "r14524667",
+   "name": {
+    "de": "Volkspark Humboldthain",
+    "tr": "Volkspark Humboldthain",
+    "en": "Humboldthain"
+   },
+   "lat": 52.54521,
+   "lon": 13.38564,
+   "cats": [
+    "park"
+   ],
+   "pop": 31,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2532125"
+  },
+  {
+   "id": "n1578634748",
+   "name": {
+    "de": "Kreuzberg",
+    "tr": "Kreuzberg",
+    "en": "Kreuzberg"
+   },
+   "lat": 52.48774,
+   "lon": 13.38152,
+   "cats": [
+    "view"
+   ],
+   "pop": 29,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q523663"
+  },
+  {
+   "id": "n2971387933",
+   "name": {
+    "de": "Ramones-Museum Berlin",
+    "tr": "Ramones Museum",
+    "en": "Ramones Museum"
+   },
+   "lat": 52.48248,
+   "lon": 13.44309,
+   "cats": [
+    "museum"
+   ],
+   "pop": 29,
+   "visit": 90,
+   "hours": "Mo-Fr 16:00+; Sa-Su 12:00+",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.ramonesmuseum.com/",
+   "wikidata": "Q2130301"
+  },
+  {
+   "id": "n7063453003",
+   "name": {
+    "de": "Sammlung Scharf-Gerstenberg",
+    "tr": "Sammlung Scharf-Gerstenberg",
+    "en": "Scharf-Gerstenberg Collection"
+   },
+   "lat": 52.51912,
+   "lon": 13.29671,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 29,
+   "visit": 90,
+   "hours": "We-Su 11:00-18:00; Mo,Tu off",
+   "week": [
+    [],
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.smb.museum/museen-einrichtungen/sammlung-scharf-gerstenberg/home/",
+   "wikidata": "Q322010"
+  },
+  {
+   "id": "n9979815161",
+   "name": {
+    "de": "Käthe-Kollwitz-Museum Berlin",
+    "tr": "Käthe-Kollwitz-Museum Berlin",
+    "en": "Käthe Kollwitz Museum"
+   },
+   "lat": 52.52054,
+   "lon": 13.29209,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 29,
+   "visit": 90,
+   "hours": "PH,Mo-Su 11:00-18:00",
+   "week": [
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.kaethe-kollwitz.berlin/",
+   "wikidata": "Q20892625"
+  },
+  {
+   "id": "w29319916",
+   "name": {
+    "de": "Denkmal des polnischen Soldaten und deutschen Antifaschisten",
+    "tr": "Denkmal des polnischen Soldaten und deutschen Antifaschisten",
+    "en": "Memorial to Polish Soldiers and German Anti-Fascists"
+   },
+   "lat": 52.5288,
+   "lon": 13.43765,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 29,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4343570"
+  },
+  {
+   "id": "w43000923",
+   "name": {
+    "de": "Parochialkirche",
+    "tr": "Parochialkirche",
+    "en": "Parochialkirche"
+   },
+   "lat": 52.51703,
+   "lon": 13.413,
+   "cats": [
+    "religion"
+   ],
+   "pop": 29,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://marienkirche-berlin.de/kirchen-standorte/#Parochialkirche",
+   "wikidata": "Q1447091"
+  },
+  {
+   "id": "w171938176",
+   "name": {
+    "de": "Platz der Luftbrücke",
+    "tr": "Platz der Luftbrücke",
+    "en": "Platz der Luftbrücke"
+   },
+   "lat": 52.48414,
+   "lon": 13.38697,
+   "cats": [
+    "park"
+   ],
+   "pop": 29,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q319779"
+  },
+  {
+   "id": "r13918836",
+   "name": {
+    "de": "Charlottenburger Tor",
+    "tr": "Charlottenburger Tor",
+    "en": "Charlottenburg Gate"
+   },
+   "lat": 52.51323,
+   "lon": 13.33142,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 29,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q876120"
+  },
+  {
+   "id": "r18936012",
+   "name": {
+    "de": "Volkspark Hasenheide",
+    "tr": "Volkspark Hasenheide",
+    "en": "Volkspark Hasenheide"
+   },
+   "lat": 52.48433,
+   "lon": 13.4155,
+   "cats": [
+    "park"
+   ],
+   "pop": 29,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2027549"
+  },
+  {
+   "id": "n2033362563",
+   "name": {
+    "de": "Berliner Medizinhistorisches Museum der Charité",
+    "tr": "Berliner Medizinhistorisches Museum der Charité",
+    "en": "Berlin Museum of Medical History at the Charité"
+   },
+   "lat": 52.52614,
+   "lon": 13.37452,
+   "cats": [
+    "museum"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": "Mo off; Tu,Th-Fr,Su 10:00-17:00; We,Sa 10:00-19:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.bmm-charite.de/",
+   "wikidata": "Q821643"
+  },
+  {
+   "id": "n5517068913",
+   "name": {
+    "de": "Böhmisch-Rixdorf",
+    "tr": "Böhmisches Dorf",
+    "en": "Böhmisch-Rixdorf"
+   },
+   "lat": 52.47598,
+   "lon": 13.44462,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 28,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q325748"
+  },
+  {
+   "id": "w23484395",
+   "name": {
+    "de": "Natur-Park Südgelände",
+    "tr": "Naturpark Schöneberger Südgelände",
+    "en": "Natur-Park Südgelände"
+   },
+   "lat": 52.46464,
+   "lon": 13.3599,
+   "cats": [
+    "park"
+   ],
+   "pop": 28,
+   "visit": 45,
+   "hours": "Jan-Feb: 09:00-16:00; Mar,Oct: Mo-Su 09:00-18:00; Apr,Sep: 09:00-20:00; May-Aug: 09:00-21:00; Nov-Dec: 09:00-16:00",
+   "week": [
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.natur-park-suedgelaende.de/",
+   "wikidata": "Q1422089"
+  },
+  {
+   "id": "w23495060",
+   "name": {
+    "de": "Gethsemanekirche",
+    "tr": "Gethsemane-Kirche",
+    "en": "Gethsemane Church"
+   },
+   "lat": 52.54772,
+   "lon": 13.41611,
+   "cats": [
+    "religion"
+   ],
+   "pop": 28,
+   "visit": 30,
+   "hours": "Mo-Fr 11:00-18:00",
+   "week": [
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://ekpn.de/vier-kirchen/gethsemane/",
+   "wikidata": "Q32664282"
+  },
+  {
+   "id": "w24478438",
+   "name": {
+    "de": "Mausoleum im Schlosspark Charlottenburg",
+    "tr": "Mausoleum Charlottenburg",
+    "en": "mausoleum of Charlottenburg Park"
+   },
+   "lat": 52.52426,
+   "lon": 13.2918,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": "Apr-Oct Tu-Su 10:00-17:30",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.spsg.de/schloesser-gaerten/objekt/mausoleum-charlottenburg",
+   "wikidata": "Q1732343"
+  },
+  {
+   "id": "w27214404",
+   "name": {
+    "de": "St. Elisabeth",
+    "tr": "Elisabeth Kilisesi",
+    "en": "Elisabethkirche, Berlin-Mitte"
+   },
+   "lat": 52.53312,
+   "lon": 13.3972,
+   "cats": [
+    "religion"
+   ],
+   "pop": 28,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.elisabeth.berlin/",
+   "wikidata": "Q321105"
+  },
+  {
+   "id": "w43173495",
+   "name": {
+    "de": "Tränenpalast",
+    "tr": "Tränenpalast",
+    "en": "Palace of Tears"
+   },
+   "lat": 52.52085,
+   "lon": 13.38708,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 28,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q314446"
+  },
+  {
+   "id": "w45664095",
+   "name": {
+    "de": "Kapelle der Versöhnung",
+    "tr": "Kapelle der Versöhnung",
+    "en": "Chapel of Reconciliation"
+   },
+   "lat": 52.53581,
+   "lon": 13.39191,
+   "cats": [
+    "religion"
+   ],
+   "pop": 28,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://gemeinde-versoehnung.de/",
+   "wikidata": "Q1728467"
+  },
+  {
+   "id": "w132555271",
+   "name": {
+    "de": "Museum in der Kulturbrauerei",
+    "tr": "Museum in der Kulturbrauerei",
+    "en": "Museum in the Kulturbrauerei"
+   },
+   "lat": 52.54029,
+   "lon": 13.41374,
+   "cats": [
+    "museum"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": "Tu-Fr 09:00-18:00; Sa-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.hdg.de/berlin/museum-in-der-kulturbrauerei",
+   "wikidata": "Q19963744"
+  },
+  {
+   "id": "w184592746",
+   "name": {
+    "de": "Museum für Architekturzeichnung",
+    "tr": "Museum für Architekturzeichnung",
+    "en": "Museum for Architectural Drawing"
+   },
+   "lat": 52.53207,
+   "lon": 13.41002,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": "Mo-Fr 14:00-19:00; Sa-Su 13:00-17:00",
+   "week": [
+    [
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.tchoban-foundation.de/",
+   "wikidata": "Q17353861"
+  },
+  {
+   "id": "r3349",
+   "name": {
+    "de": "Paul-Löbe-Haus",
+    "tr": "Paul-Löbe-Haus",
+    "en": "Paul-Löbe-Haus"
+   },
+   "lat": 52.52015,
+   "lon": 13.37498,
+   "cats": [
+    "monument"
+   ],
+   "pop": 28,
+   "visit": 25,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.bundestag.de/besuche/architektur/loebehaus/",
+   "wikidata": "Q318183"
+  },
+  {
+   "id": "n369037135",
+   "name": {
+    "de": "Anti-Kriegs-Museum",
+    "tr": "Anti-Kriegs-Museum",
+    "en": "Anti War Museum"
+   },
+   "lat": 52.54602,
+   "lon": 13.34795,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": "Mo-Su,PH 16:00-20:00",
+   "week": [
+    [
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      960,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://anti-kriegs-museum.de/",
+   "wikidata": "Q574690"
+  },
+  {
+   "id": "n539368274",
+   "name": {
+    "de": "Spandauer Vorstadt",
+    "tr": "Spandauer Vorstadt",
+    "en": "Spandauer Vorstadt"
+   },
+   "lat": 52.52575,
+   "lon": 13.39954,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q321016"
+  },
+  {
+   "id": "n2432753840",
+   "name": {
+    "de": "Reichstagskuppel",
+    "tr": "Reichstag Kubbesi",
+    "en": "Reichstag dome"
+   },
+   "lat": 52.51859,
+   "lon": 13.37611,
+   "cats": [
+    "view"
+   ],
+   "pop": 26,
+   "visit": 25,
+   "hours": "08:00-21:45; Dec 24 off; Dec 31 08:00-13:00",
+   "week": [
+    [
+     [
+      480,
+      1305
+     ]
+    ],
+    [
+     [
+      480,
+      1305
+     ]
+    ],
+    [
+     [
+      480,
+      1305
+     ]
+    ],
+    [
+     [
+      480,
+      1305
+     ]
+    ],
+    [
+     [
+      480,
+      1305
+     ]
+    ],
+    [
+     [
+      480,
+      1305
+     ]
+    ],
+    [
+     [
+      480,
+      1305
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.bundestag.de/besuche/architektur/reichstag/kuppel",
+   "wikidata": "Q4809837"
+  },
+  {
+   "id": "n2959465154",
+   "name": {
+    "de": "C/O Berlin",
+    "tr": "C/O Berlin",
+    "en": "C/O Berlin"
+   },
+   "lat": 52.50659,
+   "lon": 13.33063,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": "Mo-Su 11:00-20:00; PH 11:00-20:00",
+   "week": [
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.co-berlin.org",
+   "wikidata": "Q1022620"
+  },
+  {
+   "id": "n3652643275",
+   "name": {
+    "de": "Afrikanisches Viertel",
+    "tr": "Afrikanisches Viertel",
+    "en": "Afrikanisches Viertel"
+   },
+   "lat": 52.55428,
+   "lon": 13.33933,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q387659"
+  },
+  {
+   "id": "n13088029998",
+   "name": {
+    "de": "City West",
+    "tr": "City West",
+    "en": "City West"
+   },
+   "lat": 52.50424,
+   "lon": 13.33532,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q320676"
+  },
+  {
+   "id": "w24345422",
+   "name": {
+    "de": "Kleistpark",
+    "tr": "Heinrich-von-Kleist-Park",
+    "en": "Heinrich-von-Kleist-Park"
+   },
+   "lat": 52.49211,
+   "lon": 13.35861,
+   "cats": [
+    "park"
+   ],
+   "pop": 26,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q873246"
+  },
+  {
+   "id": "w24638848",
+   "name": {
+    "de": "Kollwitzplatz",
+    "tr": "Kollwitzplatz",
+    "en": "Kollwitzplatz"
+   },
+   "lat": 52.53614,
+   "lon": 13.41708,
+   "cats": [
+    "park"
+   ],
+   "pop": 26,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q872494"
+  },
+  {
+   "id": "w24964784",
+   "name": {
+    "de": "Alte Nazarethkirche",
+    "tr": "Eski Nasıra Kilisesi",
+    "en": "Alte Nazarethkirche (Berlin-Wedding)"
+   },
+   "lat": 52.54726,
+   "lon": 13.35977,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 26,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q320323"
+  },
+  {
+   "id": "w51688847",
+   "name": {
+    "de": "St. Thomas-Kirche",
+    "tr": "St.-Thomas-Kirche",
+    "en": "St. Thomas church"
+   },
+   "lat": 52.50536,
+   "lon": 13.42655,
+   "cats": [
+    "religion"
+   ],
+   "pop": 26,
+   "visit": 30,
+   "hours": "Mo,We,Th,Fr 10:00-14:00; Tu 10:00-13:00",
+   "week": [
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.evkgk.de/st-thomas-kirche",
+   "wikidata": "Q1573508"
+  },
+  {
+   "id": "w59876748",
+   "name": {
+    "de": "Omar-Ibn-Al-Khattab-Moschee",
+    "tr": "Ömer İbnu’l Hattâb Camii",
+    "en": "Umar Ibn Al Khattab Mosque"
+   },
+   "lat": 52.49881,
+   "lon": 13.42683,
+   "cats": [
+    "religion"
+   ],
+   "pop": 26,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.ivwp.de",
+   "wikidata": "Q1430748"
+  },
+  {
+   "id": "w104954713",
+   "name": {
+    "de": "Volkspark am Weinbergsweg",
+    "tr": "Volkspark am Weinberg",
+    "en": "Volkspark am Weinbergsweg"
+   },
+   "lat": 52.53238,
+   "lon": 13.40162,
+   "cats": [
+    "park"
+   ],
+   "pop": 26,
+   "visit": 45,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1648437"
+  },
+  {
+   "id": "w115704664",
+   "name": {
+    "de": "Volkspark Prenzlauer Berg",
+    "tr": "Volkspark Prenzlauer Berg",
+    "en": "Volkspark Prenzlauer Berg"
+   },
+   "lat": 52.53579,
+   "lon": 13.46303,
+   "cats": [
+    "park"
+   ],
+   "pop": 26,
+   "visit": 45,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q877341"
+  },
+  {
+   "id": "w340138573",
+   "name": {
+    "de": "Monbijoupark",
+    "tr": "Monbijoupark",
+    "en": "Monbijou Park"
+   },
+   "lat": 52.52318,
+   "lon": 13.39682,
+   "cats": [
+    "park"
+   ],
+   "pop": 26,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q320525"
+  },
+  {
+   "id": "w450882982",
+   "name": {
+    "de": "Märchenbrunnen im Volkspark Friedrichshain",
+    "tr": "Märchenbrunnen",
+    "en": "Märchenbrunnen"
+   },
+   "lat": 52.52793,
+   "lon": 13.42652,
+   "cats": [
+    "monument"
+   ],
+   "pop": 26,
+   "visit": 25,
+   "hours": "Mo-Fr 08:00-22:00; Sa,Su,PH 09:00-22:00",
+   "week": [
+    [
+     [
+      480,
+      1320
+     ]
+    ],
+    [
+     [
+      480,
+      1320
+     ]
+    ],
+    [
+     [
+      480,
+      1320
+     ]
+    ],
+    [
+     [
+      480,
+      1320
+     ]
+    ],
+    [
+     [
+      480,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.berlin.de/sehenswuerdigkeiten/3559814-3558930-maerchenbrunnen.html",
+   "wikidata": "Q871941"
+  },
+  {
+   "id": "w564133064",
+   "name": {
+    "de": "Bayerischer Platz",
+    "tr": "Bayerischer Platz",
+    "en": "Bayerischer Platz"
+   },
+   "lat": 52.4891,
+   "lon": 13.33983,
+   "cats": [
+    "park"
+   ],
+   "pop": 26,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q318796"
+  },
+  {
+   "id": "r1099654",
+   "name": {
+    "de": "Volkspark Jungfernheide",
+    "tr": "Volkspark Jungfernheide",
+    "en": "Jungfernheide"
+   },
+   "lat": 52.54414,
+   "lon": 13.28427,
+   "cats": [
+    "park"
+   ],
+   "pop": 26,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1713427"
+  },
+  {
+   "id": "r8027588",
+   "name": {
+    "de": "Volkspark Rehberge",
+    "tr": "Volkspark Rehberge",
+    "en": "Volkspark Rehberge"
+   },
+   "lat": 52.55338,
+   "lon": 13.3302,
+   "cats": [
+    "park"
+   ],
+   "pop": 26,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2532119"
+  },
+  {
+   "id": "n241490725",
+   "name": {
+    "de": "Nationaldenkmal für die Befreiungskriege",
+    "tr": "Nationaldenkmal für die Befreiungskriege",
+    "en": "Prussian National Monument for the Liberation Wars"
+   },
+   "lat": 52.48765,
+   "lon": 13.38148,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 25,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q819820"
+  },
+  {
+   "id": "n340388625",
+   "name": {
+    "de": "Deutschlandmuseum",
+    "tr": "Deutschlandmuseum",
+    "en": "Deutschlandmuseum"
+   },
+   "lat": 52.50879,
+   "lon": 13.37843,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.deutschlandmuseum.de/",
+   "wikidata": "Q120122369"
+  },
+  {
+   "id": "n7775729029",
+   "name": {
+    "de": "Rote Insel",
+    "tr": "Rote Insel",
+    "en": "Rote Insel"
+   },
+   "lat": 52.48307,
+   "lon": 13.36178,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 25,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q464401"
+  },
+  {
+   "id": "w13853629",
+   "name": {
+    "de": "Körnerpark",
+    "tr": "Körnerpark",
+    "en": "Körnerpark"
+   },
+   "lat": 52.47138,
+   "lon": 13.4379,
+   "cats": [
+    "park"
+   ],
+   "pop": 25,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.körnerpark.de/",
+   "wikidata": "Q31226"
+  },
+  {
+   "id": "w14035315",
+   "name": {
+    "de": "Maria Regina Martyrum",
+    "tr": "Maria Regina Martyrum",
+    "en": "Maria Regina Martyrum"
+   },
+   "lat": 52.54039,
+   "lon": 13.29848,
+   "cats": [
+    "religion"
+   ],
+   "pop": 25,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.karmel-berlin.de/gedenkkirche/index.html",
+   "wikidata": "Q1896259"
+  },
+  {
+   "id": "w26382664",
+   "name": {
+    "de": "Knoblauchhaus",
+    "tr": "Knoblauch Evi",
+    "en": "Knoblauchhaus"
+   },
+   "lat": 52.51644,
+   "lon": 13.40699,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Th-Su 10:00-18:00",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.stadtmuseum.de/knoblauchhaus",
+   "wikidata": "Q1777246"
+  },
+  {
+   "id": "w34992752",
+   "name": {
+    "de": "Christi-Auferstehungs-Kathedrale",
+    "tr": "Christi-Auferstehungs-Kathedrale",
+    "en": "Cathedral of the Resurrection"
+   },
+   "lat": 52.48803,
+   "lon": 13.30782,
+   "cats": [
+    "religion"
+   ],
+   "pop": 25,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q833695"
+  },
+  {
+   "id": "w43906847",
+   "name": {
+    "de": "St. Sebastian",
+    "tr": "St. Sebastian",
+    "en": "St. Sebastian, Berlin"
+   },
+   "lat": 52.5379,
+   "lon": 13.38361,
+   "cats": [
+    "religion"
+   ],
+   "pop": 25,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2323088"
+  },
+  {
+   "id": "w137353386",
+   "name": {
+    "de": "Wasserturm Prenzlauer Berg",
+    "tr": "Wasserturm Prenzlauer Berg",
+    "en": "Wasserturm Prenzlauer Berg"
+   },
+   "lat": 52.53418,
+   "lon": 13.4186,
+   "cats": [
+    "monument"
+   ],
+   "pop": 25,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q32662967"
+  },
+  {
+   "id": "w161887384",
+   "name": {
+    "de": "Kirche am Hohenzollernplatz",
+    "tr": "Kirche am Hohenzollernplatz",
+    "en": "Kirche am Hohenzollernplatz"
+   },
+   "lat": 52.49423,
+   "lon": 13.32706,
+   "cats": [
+    "religion"
+   ],
+   "pop": 25,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.hohenzollerngemeinde.de/",
+   "wikidata": "Q1742773"
+  },
+  {
+   "id": "w500735910",
+   "name": {
+    "de": "Futurium",
+    "tr": "Futurium",
+    "en": "Futurium"
+   },
+   "lat": 52.52401,
+   "lon": 13.37445,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Th 10:00-20:00; We,Fr-Mo 10:00-18:00; Tu off",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.futurium.de/",
+   "wikidata": "Q20829682"
+  }
+ ],
+ "fingerprint": "eda7a048c414",
+ "updated": "2026-11-28"
+}

@@ -2,15 +2,114 @@
   "_hinweis": "Wird vom Daten-Job (tools/sync-pois.mjs) überschrieben. ready=false → Stadt erscheint als 'bald verfügbar'.",
   "updated": "2026-11-28",
   "cities": [
-    { "slug": "istanbul", "country": "TR", "ready": true, "count": 32, "name": { "de": "Istanbul", "tr": "İstanbul", "en": "Istanbul" } },
-    { "slug": "berlin", "country": "DE", "ready": false, "name": { "de": "Berlin", "tr": "Berlin", "en": "Berlin" } },
-    { "slug": "rom", "country": "IT", "ready": false, "name": { "de": "Rom", "tr": "Roma", "en": "Rome" } },
-    { "slug": "paris", "country": "FR", "ready": false, "name": { "de": "Paris", "tr": "Paris", "en": "Paris" } },
-    { "slug": "barcelona", "country": "ES", "ready": false, "name": { "de": "Barcelona", "tr": "Barselona", "en": "Barcelona" } },
-    { "slug": "london", "country": "GB", "ready": false, "name": { "de": "London", "tr": "Londra", "en": "London" } },
-    { "slug": "amsterdam", "country": "NL", "ready": false, "name": { "de": "Amsterdam", "tr": "Amsterdam", "en": "Amsterdam" } },
-    { "slug": "wien", "country": "AT", "ready": false, "name": { "de": "Wien", "tr": "Viyana", "en": "Vienna" } },
-    { "slug": "prag", "country": "CZ", "ready": false, "name": { "de": "Prag", "tr": "Prag", "en": "Prague" } },
-    { "slug": "lissabon", "country": "PT", "ready": false, "name": { "de": "Lissabon", "tr": "Lizbon", "en": "Lisbon" } }
+    {
+      "slug": "istanbul",
+      "country": "TR",
+      "ready": true,
+      "count": 160,
+      "name": {
+        "de": "Istanbul",
+        "tr": "İstanbul",
+        "en": "Istanbul"
+      }
+    },
+    {
+      "slug": "berlin",
+      "country": "DE",
+      "ready": true,
+      "name": {
+        "de": "Berlin",
+        "tr": "Berlin",
+        "en": "Berlin"
+      },
+      "count": 160
+    },
+    {
+      "slug": "rom",
+      "country": "IT",
+      "ready": true,
+      "name": {
+        "de": "Rom",
+        "tr": "Roma",
+        "en": "Rome"
+      },
+      "count": 160
+    },
+    {
+      "slug": "paris",
+      "country": "FR",
+      "ready": true,
+      "name": {
+        "de": "Paris",
+        "tr": "Paris",
+        "en": "Paris"
+      },
+      "count": 160
+    },
+    {
+      "slug": "barcelona",
+      "country": "ES",
+      "ready": true,
+      "name": {
+        "de": "Barcelona",
+        "tr": "Barselona",
+        "en": "Barcelona"
+      },
+      "count": 160
+    },
+    {
+      "slug": "london",
+      "country": "GB",
+      "ready": true,
+      "name": {
+        "de": "London",
+        "tr": "Londra",
+        "en": "London"
+      },
+      "count": 160
+    },
+    {
+      "slug": "amsterdam",
+      "country": "NL",
+      "ready": true,
+      "name": {
+        "de": "Amsterdam",
+        "tr": "Amsterdam",
+        "en": "Amsterdam"
+      },
+      "count": 160
+    },
+    {
+      "slug": "wien",
+      "country": "AT",
+      "ready": true,
+      "name": {
+        "de": "Wien",
+        "tr": "Viyana",
+        "en": "Vienna"
+      },
+      "count": 160
+    },
+    {
+      "slug": "prag",
+      "country": "CZ",
+      "ready": false,
+      "name": {
+        "de": "Prag",
+        "tr": "Prag",
+        "en": "Prague"
+      }
+    },
+    {
+      "slug": "lissabon",
+      "country": "PT",
+      "ready": true,
+      "name": {
+        "de": "Lissabon",
+        "tr": "Lizbon",
+        "en": "Lisbon"
+      },
+      "count": 160
+    }
   ]
 }

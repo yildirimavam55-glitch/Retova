@@ -1,768 +1,4647 @@
 {
- "_hinweis": "DEMO-DATEN von Hand angelegt: Koordinaten ungefähr, keine Öffnungszeiten. Der erste Lauf von tools/sync-pois.mjs ersetzt diese Datei.",
  "slug": "istanbul",
  "country": "TR",
  "tz": "Europe/Istanbul",
- "demo": true,
- "updated": "2026-11-28",
+ "demo": false,
  "name": {
   "de": "Istanbul",
   "tr": "İstanbul",
   "en": "Istanbul"
  },
  "center": [
-  41.02,
-  28.98
+  41.0301,
+  28.9834
  ],
  "pois": [
   {
-   "id": "demo-ayasofya",
+   "id": "w109862851",
    "name": {
     "de": "Hagia Sophia",
     "tr": "Ayasofya",
     "en": "Hagia Sophia"
    },
-   "lat": 41.0086,
-   "lon": 28.9802,
+   "lat": 41.00851,
+   "lon": 28.98,
    "cats": [
-    "religion",
     "history",
-    "monument"
+    "monument",
+    "religion"
    ],
    "pop": 100,
-   "visit": 60,
-   "week": null,
-   "hours": null,
-   "desc": {
-    "de": "Fast 1.500 Jahre alter Kuppelbau, heute wieder Moschee.",
-    "tr": "Yaklaşık 1.500 yıllık kubbeli yapı, bugün yeniden cami.",
-    "en": "A domed landmark almost 1,500 years old, a mosque again today."
-   }
+   "visit": 40,
+   "hours": "Mo-Su 09:00-19:30",
+   "week": [
+    [
+     [
+      540,
+      1170
+     ]
+    ],
+    [
+     [
+      540,
+      1170
+     ]
+    ],
+    [
+     [
+      540,
+      1170
+     ]
+    ],
+    [
+     [
+      540,
+      1170
+     ]
+    ],
+    [
+     [
+      540,
+      1170
+     ]
+    ],
+    [
+     [
+      540,
+      1170
+     ]
+    ],
+    [
+     [
+      540,
+      1170
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://muze.gen.tr/muze-detay/ayasofya",
+   "wikidata": "Q12506"
   },
   {
-   "id": "demo-sultanahmet",
+   "id": "r18055570",
    "name": {
     "de": "Blaue Moschee",
-    "tr": "Sultanahmet Camii",
+    "tr": "Sultan Ahmet Camii",
     "en": "Blue Mosque"
    },
-   "lat": 41.0054,
-   "lon": 28.9768,
+   "lat": 41.00541,
+   "lon": 28.97665,
    "cats": [
-    "religion",
-    "history"
+    "history",
+    "monument",
+    "religion"
    ],
-   "pop": 98,
+   "pop": 89,
    "visit": 40,
-   "week": null,
-   "hours": null,
-   "desc": {
-    "de": "Sechs Minarette und blaue Iznik-Fliesen im Inneren.",
-    "tr": "Altı minare ve içeride mavi İznik çinileri.",
-    "en": "Six minarets and blue Iznik tiles inside."
-   }
+   "hours": "Mo-Su 08:30-12:15, 14:00-16:45, 17:45-18:30",
+   "week": [
+    [
+     [
+      510,
+      735
+     ],
+     [
+      840,
+      1005
+     ],
+     [
+      1065,
+      1110
+     ]
+    ],
+    [
+     [
+      510,
+      735
+     ],
+     [
+      840,
+      1005
+     ],
+     [
+      1065,
+      1110
+     ]
+    ],
+    [
+     [
+      510,
+      735
+     ],
+     [
+      840,
+      1005
+     ],
+     [
+      1065,
+      1110
+     ]
+    ],
+    [
+     [
+      510,
+      735
+     ],
+     [
+      840,
+      1005
+     ],
+     [
+      1065,
+      1110
+     ]
+    ],
+    [
+     [
+      510,
+      735
+     ],
+     [
+      840,
+      1005
+     ],
+     [
+      1065,
+      1110
+     ]
+    ],
+    [
+     [
+      510,
+      735
+     ],
+     [
+      840,
+      1005
+     ],
+     [
+      1065,
+      1110
+     ]
+    ],
+    [
+     [
+      510,
+      735
+     ],
+     [
+      840,
+      1005
+     ],
+     [
+      1065,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.geziyerler.com/sultan-ahmet-camii",
+   "wikidata": "Q80541"
   },
   {
-   "id": "demo-topkapi",
+   "id": "n10284696709",
    "name": {
     "de": "Topkapı-Palast",
     "tr": "Topkapı Sarayı",
-    "en": "Topkapı Palace"
+    "en": "Topkapi Palace"
    },
-   "lat": 41.0115,
-   "lon": 28.9834,
+   "lat": 41.01134,
+   "lon": 28.9832,
    "cats": [
-    "palace",
-    "history",
     "museum"
    ],
-   "pop": 97,
-   "visit": 150,
-   "week": null,
-   "hours": null,
-   "desc": {
-    "de": "Jahrhundertelang Sitz der Sultane, mit Blick auf den Bosporus.",
-    "tr": "Yüzyıllarca padişahların sarayı, Boğaz manzaralı.",
-    "en": "Seat of the sultans for centuries, overlooking the Bosphorus."
-   }
+   "pop": 89,
+   "visit": 90,
+   "hours": "Mo, We-Su 09:00-18:00",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://muze.gen.tr/muze-detay/topkapi",
+   "wikidata": "Q170495"
   },
   {
-   "id": "demo-yerebatan",
+   "id": "w103953125",
    "name": {
-    "de": "Basilika-Zisterne",
-    "tr": "Yerebatan Sarnıcı",
-    "en": "Basilica Cistern"
+    "de": "Ahmed I.",
+    "tr": "I. Ahmed",
+    "en": "Tomb of Sultan Ahmed I"
    },
-   "lat": 41.0084,
-   "lon": 28.9779,
+   "lat": 41.00679,
+   "lon": 28.97699,
    "cats": [
     "history",
     "monument"
    ],
-   "pop": 92,
-   "visit": 45,
-   "week": null,
-   "hours": null,
-   "desc": {
-    "de": "Unterirdische Zisterne mit Hunderten Säulen.",
-    "tr": "Yüzlerce sütunlu yeraltı sarnıcı.",
-    "en": "An underground cistern with hundreds of columns."
-   }
-  },
-  {
-   "id": "demo-kapalicarsi",
-   "name": {
-    "de": "Großer Basar",
-    "tr": "Kapalıçarşı",
-    "en": "Grand Bazaar"
-   },
-   "lat": 41.0107,
-   "lon": 28.9681,
-   "cats": [
-    "shopping",
-    "market",
-    "history"
-   ],
-   "pop": 95,
-   "visit": 90,
-   "week": null,
-   "hours": null,
-   "desc": {
-    "de": "Überdachter Basar mit Tausenden Läden und Gassen.",
-    "tr": "Binlerce dükkan ve sokaktan oluşan kapalı çarşı.",
-    "en": "A covered bazaar with thousands of shops and lanes."
-   }
-  },
-  {
-   "id": "demo-misircarsisi",
-   "name": {
-    "de": "Gewürzbasar",
-    "tr": "Mısır Çarşısı",
-    "en": "Spice Bazaar"
-   },
-   "lat": 41.0166,
-   "lon": 28.9706,
-   "cats": [
-    "food",
-    "market",
-    "shopping"
-   ],
    "pop": 88,
-   "visit": 45,
-   "week": null,
+   "visit": 40,
    "hours": null,
-   "desc": {
-    "de": "Gewürze, Tee, Lokum und Trockenfrüchte direkt am Wasser.",
-    "tr": "Baharat, çay, lokum ve kuru meyve, denize yakın.",
-    "en": "Spices, tea, Turkish delight and dried fruit by the water."
-   }
+   "week": null,
+   "desc": null,
+   "web": "https://www.voyageturquie.info/sultan-ahmet-turbesi-istanbul/",
+   "wikidata": "Q114749"
   },
   {
-   "id": "demo-suleymaniye",
+   "id": "r1564032",
    "name": {
-    "de": "Süleymaniye-Moschee",
+    "de": "Süleymaniye Moschee",
     "tr": "Süleymaniye Camii",
     "en": "Süleymaniye Mosque"
    },
-   "lat": 41.0162,
-   "lon": 28.9639,
+   "lat": 41.01624,
+   "lon": 28.96382,
    "cats": [
-    "religion",
-    "history",
-    "view"
+    "religion"
    ],
-   "pop": 85,
-   "visit": 45,
-   "week": null,
+   "pop": 84,
+   "visit": 30,
    "hours": null,
-   "desc": {
-    "de": "Werk des Baumeisters Sinan, Terrasse mit Blick aufs Goldene Horn.",
-    "tr": "Mimar Sinan eseri, Haliç manzaralı teras.",
-    "en": "Built by the architect Sinan, with a terrace over the Golden Horn."
-   }
+   "week": null,
+   "desc": null,
+   "web": "https://www.geziyerler.com/suleymaniye-camii",
+   "wikidata": "Q178643"
   },
   {
-   "id": "demo-galata",
+   "id": "w23236783",
    "name": {
     "de": "Galataturm",
     "tr": "Galata Kulesi",
     "en": "Galata Tower"
    },
-   "lat": 41.0256,
-   "lon": 28.9742,
+   "lat": 41.02563,
+   "lon": 28.97421,
    "cats": [
-    "view",
     "history",
     "monument"
    ],
-   "pop": 93,
-   "visit": 45,
-   "week": null,
-   "hours": null,
-   "desc": {
-    "de": "Mittelalterlicher Turm mit Rundumblick über die Altstadt.",
-    "tr": "Tarihi yarımadaya panoramik bakan Orta Çağ kulesi.",
-    "en": "A medieval tower with a 360° view over the old city."
-   }
-  },
-  {
-   "id": "demo-istiklal",
-   "name": {
-    "de": "İstiklal-Straße",
-    "tr": "İstiklal Caddesi",
-    "en": "İstiklal Avenue"
-   },
-   "lat": 41.034,
-   "lon": 28.977,
-   "cats": [
-    "shopping",
-    "quarter",
-    "nightlife"
+   "pop": 82,
+   "visit": 40,
+   "hours": "09:00-20:30",
+   "week": [
+    [
+     [
+      540,
+      1230
+     ]
+    ],
+    [
+     [
+      540,
+      1230
+     ]
+    ],
+    [
+     [
+      540,
+      1230
+     ]
+    ],
+    [
+     [
+      540,
+      1230
+     ]
+    ],
+    [
+     [
+      540,
+      1230
+     ]
+    ],
+    [
+     [
+      540,
+      1230
+     ]
+    ],
+    [
+     [
+      540,
+      1230
+     ]
+    ]
    ],
-   "pop": 90,
-   "visit": 60,
-   "week": null,
-   "hours": null,
-   "desc": {
-    "de": "Fußgängerstraße mit der historischen Straßenbahn.",
-    "tr": "Nostaljik tramvaylı yaya caddesi.",
-    "en": "A pedestrian street with the historic tram."
-   }
+   "desc": null,
+   "web": "https://muze.gen.tr/muze-detay/galatakulesi",
+   "wikidata": "Q91274"
   },
   {
-   "id": "demo-taksim",
-   "name": {
-    "de": "Taksim-Platz",
-    "tr": "Taksim Meydanı",
-    "en": "Taksim Square"
-   },
-   "lat": 41.0369,
-   "lon": 28.985,
-   "cats": [
-    "quarter"
-   ],
-   "pop": 70,
-   "visit": 20,
-   "week": null,
-   "hours": null,
-   "desc": {
-    "de": "Zentraler Platz am Ende der İstiklal.",
-    "tr": "İstiklal'in ucundaki merkez meydan.",
-    "en": "The central square at the end of İstiklal."
-   }
-  },
-  {
-   "id": "demo-dolmabahce",
+   "id": "w24826707",
    "name": {
     "de": "Dolmabahçe-Palast",
     "tr": "Dolmabahçe Sarayı",
     "en": "Dolmabahçe Palace"
    },
-   "lat": 41.0391,
-   "lon": 29.0004,
-   "cats": [
-    "palace",
-    "history",
-    "museum"
-   ],
-   "pop": 88,
-   "visit": 120,
-   "week": null,
-   "hours": null,
-   "desc": {
-    "de": "Prunkvoller Palast aus dem 19. Jahrhundert am Bosporus.",
-    "tr": "Boğaz kıyısında 19. yüzyıldan görkemli saray.",
-    "en": "An opulent 19th-century palace on the Bosphorus."
-   }
-  },
-  {
-   "id": "demo-ortakoy",
-   "name": {
-    "de": "Ortaköy-Moschee",
-    "tr": "Ortaköy Camii",
-    "en": "Ortaköy Mosque"
-   },
-   "lat": 41.0473,
-   "lon": 29.027,
-   "cats": [
-    "religion",
-    "view",
-    "water"
-   ],
-   "pop": 80,
-   "visit": 40,
-   "week": null,
-   "hours": null,
-   "desc": {
-    "de": "Kleine Moschee direkt unter der Bosporus-Brücke.",
-    "tr": "Boğaz Köprüsü'nün hemen altında küçük cami.",
-    "en": "A small mosque right below the Bosphorus Bridge."
-   }
-  },
-  {
-   "id": "demo-bogaz",
-   "name": {
-    "de": "Bosporus-Fähre ab Eminönü",
-    "tr": "Eminönü'nden Boğaz vapuru",
-    "en": "Bosphorus ferry from Eminönü"
-   },
-   "lat": 41.0175,
-   "lon": 28.974,
-   "cats": [
-    "water",
-    "view"
-   ],
-   "pop": 85,
-   "visit": 90,
-   "week": null,
-   "hours": null,
-   "desc": {
-    "de": "Mit der Fähre zwischen Europa und Asien pendeln.",
-    "tr": "Vapurla Avrupa ile Asya arasında gezinti.",
-    "en": "Cross between Europe and Asia by ferry."
-   }
-  },
-  {
-   "id": "demo-arkeoloji",
-   "name": {
-    "de": "Archäologische Museen",
-    "tr": "İstanbul Arkeoloji Müzeleri",
-    "en": "Istanbul Archaeology Museums"
-   },
-   "lat": 41.0117,
-   "lon": 28.9814,
-   "cats": [
-    "museum",
-    "history"
-   ],
-   "pop": 75,
-   "visit": 90,
-   "week": null,
-   "hours": null,
-   "desc": {
-    "de": "Funde aus Antike und Orient, gleich neben dem Topkapı.",
-    "tr": "Topkapı'nın yanında antik ve doğu eserleri.",
-    "en": "Ancient and Near Eastern finds, next to Topkapı."
-   }
-  },
-  {
-   "id": "demo-gulhane",
-   "name": {
-    "de": "Gülhane-Park",
-    "tr": "Gülhane Parkı",
-    "en": "Gülhane Park"
-   },
-   "lat": 41.013,
-   "lon": 28.9813,
+   "lat": 41.03902,
+   "lon": 28.99965,
    "cats": [
     "park"
    ],
-   "pop": 72,
-   "visit": 40,
-   "week": null,
+   "pop": 82,
+   "visit": 45,
    "hours": null,
-   "desc": {
-    "de": "Grüne Pause unterhalb der Palastmauern.",
-    "tr": "Saray surlarının altında yeşil mola.",
-    "en": "A green break below the palace walls."
-   }
+   "week": null,
+   "desc": null,
+   "web": "http://www.millisaraylar.gov.tr/saraylar/dolmabahce-sarayi",
+   "wikidata": "Q274141"
   },
   {
-   "id": "demo-karakoy",
+   "id": "r4473230",
    "name": {
-    "de": "Karaköy",
-    "tr": "Karaköy",
-    "en": "Karaköy"
+    "de": "Taksim-Platz",
+    "tr": "Taksim Meydanı",
+    "en": "Istanbul Taksim Square"
    },
-   "lat": 41.023,
-   "lon": 28.977,
+   "lat": 41.03782,
+   "lon": 28.98561,
    "cats": [
-    "food",
+    "monument",
     "quarter"
    ],
-   "pop": 70,
-   "visit": 60,
-   "week": null,
+   "pop": 77,
+   "visit": 75,
    "hours": null,
-   "desc": {
-    "de": "Cafés, Fischlokale und Baklava am Hafen.",
-    "tr": "Liman kenarında kafeler, balıkçılar ve baklava.",
-    "en": "Cafés, fish restaurants and baklava by the port."
-   }
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q736072"
   },
   {
-   "id": "demo-balat",
+   "id": "w25512790",
    "name": {
-    "de": "Balat",
-    "tr": "Balat",
-    "en": "Balat"
+    "de": "Sultan-Ahmed-Platz",
+    "tr": "Sultanahmet Meydanı",
+    "en": "Sultan Ahmed Square"
    },
-   "lat": 41.0294,
-   "lon": 28.9488,
+   "lat": 41.00652,
+   "lon": 28.97605,
    "cats": [
-    "quarter",
-    "history"
+    "history",
+    "monument",
+    "quarter"
    ],
    "pop": 80,
-   "visit": 90,
-   "week": null,
+   "visit": 75,
    "hours": null,
-   "desc": {
-    "de": "Bunte Häuser und steile Gassen am Goldenen Horn.",
-    "tr": "Haliç kıyısında renkli evler ve yokuşlu sokaklar.",
-    "en": "Colourful houses and steep lanes on the Golden Horn."
-   }
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q387548"
   },
   {
-   "id": "demo-kariye",
+   "id": "w303807317",
    "name": {
-    "de": "Chora-Kirche (Kariye)",
-    "tr": "Kariye Camii",
-    "en": "Chora Church (Kariye)"
+    "de": "Großer Basar",
+    "tr": "Kapalı Çarşı",
+    "en": "Grand Bazaar"
    },
-   "lat": 41.0312,
-   "lon": 28.939,
+   "lat": 41.01097,
+   "lon": 28.96825,
    "cats": [
-    "religion",
-    "art",
-    "history"
-   ],
-   "pop": 74,
-   "visit": 60,
-   "week": null,
-   "hours": null,
-   "desc": {
-    "de": "Berühmt für byzantinische Mosaike.",
-    "tr": "Bizans mozaikleriyle ünlü.",
-    "en": "Famous for its Byzantine mosaics."
-   }
-  },
-  {
-   "id": "demo-pierreloti",
-   "name": {
-    "de": "Pierre-Loti-Hügel",
-    "tr": "Piyer Loti Tepesi",
-    "en": "Pierre Loti Hill"
-   },
-   "lat": 41.0533,
-   "lon": 28.9339,
-   "cats": [
-    "view"
-   ],
-   "pop": 70,
-   "visit": 45,
-   "week": null,
-   "hours": null,
-   "desc": {
-    "de": "Tee mit Blick über das Goldene Horn.",
-    "tr": "Haliç manzarasıyla çay keyfi.",
-    "en": "Tea with a view over the Golden Horn."
-   }
-  },
-  {
-   "id": "demo-kadikoy",
-   "name": {
-    "de": "Markt von Kadıköy",
-    "tr": "Kadıköy Çarşısı",
-    "en": "Kadıköy market"
-   },
-   "lat": 40.9905,
-   "lon": 29.0257,
-   "cats": [
-    "food",
+    "history",
+    "monument",
     "market",
-    "quarter"
+    "food"
    ],
-   "pop": 78,
-   "visit": 90,
-   "week": null,
-   "hours": null,
-   "desc": {
-    "de": "Lebhafter Markt auf der asiatischen Seite.",
-    "tr": "Anadolu yakasında hareketli çarşı.",
-    "en": "A lively market on the Asian side."
-   }
+   "pop": 79,
+   "visit": 45,
+   "hours": "Mo-Sa 09:00-19:00",
+   "week": [
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q505954"
   },
   {
-   "id": "demo-moda",
+   "id": "r7614527",
    "name": {
-    "de": "Uferweg Moda",
-    "tr": "Moda Sahili",
-    "en": "Moda seafront"
+    "de": "Chora-Kirche",
+    "tr": "Kariye Camii",
+    "en": "The Chora"
    },
-   "lat": 40.98,
-   "lon": 29.025,
+   "lat": 41.03121,
+   "lon": 28.93904,
    "cats": [
-    "water",
-    "park",
-    "nightlife"
+    "history",
+    "religion"
    ],
-   "pop": 68,
-   "visit": 60,
-   "week": null,
-   "hours": null,
-   "desc": {
-    "de": "Uferpromenade zum Sonnenuntergang.",
-    "tr": "Gün batımı için sahil yürüyüşü.",
-    "en": "A seafront walk for sunset."
-   }
+   "pop": 77,
+   "visit": 40,
+   "hours": "09:00-18:00",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://muze.gen.tr/muze-detay/kariye",
+   "wikidata": "Q849489"
   },
   {
-   "id": "demo-kizkulesi",
+   "id": "w103821246",
    "name": {
     "de": "Leanderturm",
     "tr": "Kız Kulesi",
     "en": "Maiden's Tower"
    },
-   "lat": 41.0211,
-   "lon": 29.0041,
+   "lat": 41.02109,
+   "lon": 29.00414,
    "cats": [
-    "view",
-    "monument",
-    "water"
+    "monument"
    ],
-   "pop": 82,
-   "visit": 60,
-   "week": null,
+   "pop": 76,
+   "visit": 25,
    "hours": null,
-   "desc": {
-    "de": "Kleiner Turm auf einer Insel vor Üsküdar.",
-    "tr": "Üsküdar açıklarında adacıkta küçük kule.",
-    "en": "A small tower on an islet off Üsküdar."
-   }
+   "week": null,
+   "desc": null,
+   "web": "https://kizkulesi.gov.tr/",
+   "wikidata": "Q848397"
   },
   {
-   "id": "demo-uskudar",
+   "id": "n1620494633",
    "name": {
-    "de": "Ufer von Üsküdar",
-    "tr": "Üsküdar Sahili",
-    "en": "Üsküdar waterfront"
+    "de": "Turhan Hatice",
+    "tr": "Turhan Sultan",
+    "en": "Tomb of Hatice Turhan Sultan"
    },
-   "lat": 41.026,
-   "lon": 29.015,
+   "lat": 41.0162,
+   "lon": 28.9719,
    "cats": [
-    "water",
-    "view",
+    "history",
+    "monument"
+   ],
+   "pop": 78,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q621548"
+  },
+  {
+   "id": "n13313649957",
+   "name": {
+    "de": "Proteste in der Türkei 2013",
+    "tr": "2013 Taksim Gezi Parkı protestoları",
+    "en": "Site of Gezi Park protests"
+   },
+   "lat": 41.03725,
+   "lon": 28.98627,
+   "cats": [
+    "monument"
+   ],
+   "pop": 75,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q13410316"
+  },
+  {
+   "id": "r7656706",
+   "name": {
+    "de": "Prinzenmoschee",
+    "tr": "Şehzade Camii",
+    "en": "The Şehzade Mosque"
+   },
+   "lat": 41.01388,
+   "lon": 28.95708,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 74,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q644677"
+  },
+  {
+   "id": "n6263066077",
+   "name": {
+    "de": "Galata",
+    "tr": "Galata",
+    "en": "Galata"
+   },
+   "lat": 41.02529,
+   "lon": 28.97279,
+   "cats": [
     "quarter"
    ],
-   "pop": 65,
-   "visit": 45,
-   "week": null,
+   "pop": 76,
+   "visit": 75,
    "hours": null,
-   "desc": {
-    "de": "Blick zurück auf die Altstadt von der asiatischen Seite.",
-    "tr": "Anadolu yakasından tarihi yarımadaya bakış.",
-    "en": "Look back at the old city from the Asian side."
-   }
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q501817"
   },
   {
-   "id": "demo-istanbulmodern",
+   "id": "r151874",
    "name": {
-    "de": "Istanbul Modern",
-    "tr": "İstanbul Modern",
-    "en": "Istanbul Modern"
+    "de": "Theodosianische Landmauer",
+    "tr": "Konstantinopolis Surları",
+    "en": "Theodosian Walls"
    },
-   "lat": 41.0263,
-   "lon": 28.9832,
+   "lat": 41.01421,
+   "lon": 28.93127,
+   "cats": [
+    "monument"
+   ],
+   "pop": 80,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q89917"
+  },
+  {
+   "id": "r4742554",
+   "name": {
+    "de": "Hagia Irene",
+    "tr": "Aya İrini Kilisesi",
+    "en": "Hagia Irene"
+   },
+   "lat": 41.00983,
+   "lon": 28.98095,
    "cats": [
     "museum",
-    "art"
+    "history"
    ],
    "pop": 76,
    "visit": 90,
-   "week": null,
    "hours": null,
-   "desc": {
-    "de": "Museum für moderne und zeitgenössische Kunst am Wasser.",
-    "tr": "Deniz kenarında modern ve çağdaş sanat müzesi.",
-    "en": "Modern and contemporary art by the water."
-   }
+   "week": null,
+   "desc": null,
+   "web": "https://muze.gen.tr/",
+   "wikidata": "Q736676"
   },
   {
-   "id": "demo-pera",
+   "id": "n11006008339",
    "name": {
-    "de": "Pera Museum",
+    "de": "Cisterna Basilica",
+    "tr": "Yerebatan Sarnıcı",
+    "en": "Basilica Cistern (Exit)"
+   },
+   "lat": 41.00848,
+   "lon": 28.97838,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 81,
+   "visit": 40,
+   "hours": "Mo-Su 09:00-19:00",
+   "week": [
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://yerebatansarnici.com/",
+   "wikidata": "Q216511"
+  },
+  {
+   "id": "r1661399",
+   "name": {
+    "de": "Fatih-Moschee",
+    "tr": "Fatih Camii",
+    "en": "Fatih Mosque"
+   },
+   "lat": 41.01975,
+   "lon": 28.94976,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 76,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q756189"
+  },
+  {
+   "id": "r7574356",
+   "name": {
+    "de": "Neue Moschee",
+    "tr": "Yeni Cami",
+    "en": "New Mosque"
+   },
+   "lat": 41.01695,
+   "lon": 28.97208,
+   "cats": [
+    "religion"
+   ],
+   "pop": 72,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.geziyerler.com/yeni-camii",
+   "wikidata": "Q911720"
+  },
+  {
+   "id": "w335374188",
+   "name": {
+    "de": "Archäologisches Museum Istanbul",
+    "tr": "İstanbul Arkeoloji Müzeleri",
+    "en": "Istanbul Archaeology Museums"
+   },
+   "lat": 41.01169,
+   "lon": 28.98121,
+   "cats": [
+    "museum"
+   ],
+   "pop": 73,
+   "visit": 90,
+   "hours": "09:00-21:00",
+   "week": [
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://muze.gen.tr/",
+   "wikidata": "Q636978"
+  },
+  {
+   "id": "w498861735",
+   "name": {
+    "de": "Ortaköy-Moschee",
+    "tr": "Ortaköy Camii",
+    "en": "Ortaköy Mosque"
+   },
+   "lat": 41.04731,
+   "lon": 29.02679,
+   "cats": [
+    "religion"
+   ],
+   "pop": 73,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q176380"
+  },
+  {
+   "id": "r7318154",
+   "name": {
+    "de": "Rumeli Hisarı",
+    "tr": "Rumeli Hisarı",
+    "en": "Rumeli Fortress"
+   },
+   "lat": 41.08492,
+   "lon": 29.05609,
+   "cats": [
+    "museum",
+    "history",
+    "palace"
+   ],
+   "pop": 73,
+   "visit": 120,
+   "hours": "Th-Tu 09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://muze.gen.tr/muze-detay/rumeli",
+   "wikidata": "Q90801"
+  },
+  {
+   "id": "w61736367",
+   "name": {
+    "de": "Beylerbeyi-Palast",
+    "tr": "Beylerbeyi Sarayı",
+    "en": "Beylerbeyi Palace"
+   },
+   "lat": 41.04272,
+   "lon": 29.04004,
+   "cats": [
+    "museum"
+   ],
+   "pop": 72,
+   "visit": 90,
+   "hours": "Tu-Su 09:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.millisaraylar.gov.tr/en/saray-kosk-ve-kasirlar/beylerbeyi-sarayi",
+   "wikidata": "Q794349"
+  },
+  {
+   "id": "w303179753",
+   "name": {
+    "de": "Kleine Hagia Sophia",
+    "tr": "Küçük Ayasofya Camii",
+    "en": "Little Hagia Sophia"
+   },
+   "lat": 41.00274,
+   "lon": 28.9722,
+   "cats": [
+    "religion"
+   ],
+   "pop": 72,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1144576"
+  },
+  {
+   "id": "n4477143891",
+   "name": {
+    "de": "Yıldız-Palast",
+    "tr": "Yıldız Sarayı",
+    "en": "Yıldız Palace"
+   },
+   "lat": 41.05071,
+   "lon": 29.0117,
+   "cats": [
+    "monument"
+   ],
+   "pop": 73,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://muze.gen.tr/",
+   "wikidata": "Q911734"
+  },
+  {
+   "id": "n6310508017",
+   "name": {
+    "de": "Eminönü",
+    "tr": "Eminönü",
+    "en": "Eminönü"
+   },
+   "lat": 41.01754,
+   "lon": 28.97101,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 70,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1767191"
+  },
+  {
+   "id": "w23276526",
+   "name": {
+    "de": "Valens-Aquädukt",
+    "tr": "Bozdoğan Kemeri",
+    "en": "Valens Aqueduct"
+   },
+   "lat": 41.01616,
+   "lon": 28.95517,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 71,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q952924"
+  },
+  {
+   "id": "w24234971",
+   "name": {
+    "de": "Ägyptischer Basar",
+    "tr": "Mısır Çarşısı",
+    "en": "Egyptian (Spice) Bazaar"
+   },
+   "lat": 41.01646,
+   "lon": 28.9711,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 71,
+   "visit": 45,
+   "hours": "Mo-Sa 08:00-19:00; Su 09:30-19:00",
+   "week": [
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.misircarsisi.net/",
+   "wikidata": "Q668641"
+  },
+  {
+   "id": "w498861861",
+   "name": {
+    "de": "Ciragan-Palast",
+    "tr": "Çırağan Sarayı",
+    "en": "Ciragan Palace"
+   },
+   "lat": 41.04347,
+   "lon": 29.01531,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 72,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q273225"
+  },
+  {
+   "id": "n8582643114",
+   "name": {
+    "de": "Anadolu Hisarı",
+    "tr": "Anadolu Hisarı",
+    "en": "Anadoluhisarı"
+   },
+   "lat": 41.08409,
+   "lon": 29.06837,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 68,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q81650"
+  },
+  {
+   "id": "w175518494",
+   "name": {
+    "de": "Rüstem Pascha Moschee",
+    "tr": "Rüstem Paşa Camii",
+    "en": "Rüstem Pasha Mosque"
+   },
+   "lat": 41.01768,
+   "lon": 28.96872,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 70,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1137511"
+  },
+  {
+   "id": "r4567928",
+   "name": {
+    "de": "Sokollu-Mehmed-Pascha-Moschee",
+    "tr": "Sokollu Mehmed Paşa Camii",
+    "en": "Sokullu Mehmed Pasa Mosque"
+   },
+   "lat": 41.00484,
+   "lon": 28.97204,
+   "cats": [
+    "religion"
+   ],
+   "pop": 65,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1572472"
+  },
+  {
+   "id": "r12342892",
+   "name": {
+    "de": "Bayezid II Moschee",
+    "tr": "Beyazıt Camii",
+    "en": "Bayezid II Mosque"
+   },
+   "lat": 41.01028,
+   "lon": 28.96528,
+   "cats": [
+    "religion"
+   ],
+   "pop": 68,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q853064"
+  },
+  {
+   "id": "n4996585371",
+   "name": {
+    "de": "Ortaköy",
+    "tr": "Ortaköy",
+    "en": "Ortaköy"
+   },
+   "lat": 41.05463,
+   "lon": 29.02819,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 67,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2249546"
+  },
+  {
+   "id": "n5113500256",
+   "name": {
+    "de": "Museum für türkische und islamische Kunst",
+    "tr": "Türk ve İslam Eserleri Müzesi",
+    "en": "Turkish and Islamic Arts Museum"
+   },
+   "lat": 41.00628,
+   "lon": 28.97491,
+   "cats": [
+    "museum"
+   ],
+   "pop": 66,
+   "visit": 90,
+   "hours": "Mo-Su 09:00-18:30",
+   "week": [
+    [
+     [
+      540,
+      1110
+     ]
+    ],
+    [
+     [
+      540,
+      1110
+     ]
+    ],
+    [
+     [
+      540,
+      1110
+     ]
+    ],
+    [
+     [
+      540,
+      1110
+     ]
+    ],
+    [
+     [
+      540,
+      1110
+     ]
+    ],
+    [
+     [
+      540,
+      1110
+     ]
+    ],
+    [
+     [
+      540,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://muze.gen.tr/",
+   "wikidata": "Q525939"
+  },
+  {
+   "id": "w136456159",
+   "name": {
+    "de": "Pammakaristos-Kirche",
+    "tr": "Fethiye Camii",
+    "en": "Pammakaristos Church"
+   },
+   "lat": 41.02908,
+   "lon": 28.9464,
+   "cats": [
+    "religion"
+   ],
+   "pop": 70,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1420984"
+  },
+  {
+   "id": "w137519649",
+   "name": {
+    "de": "Pantokrator-Kloster",
+    "tr": "Zeyrek Camii",
+    "en": "Molla Zeyrek Mosque"
+   },
+   "lat": 41.0197,
+   "lon": 28.95718,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 68,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q197094"
+  },
+  {
+   "id": "w1120852417",
+   "name": {
+    "de": "Obelisk des Theodosius",
+    "tr": "Theodosius Dikilitaşı",
+    "en": "Obelisk of Theodosius"
+   },
+   "lat": 41.00593,
+   "lon": 28.9754,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 73,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q763854"
+  },
+  {
+   "id": "r7318379",
+   "name": {
+    "de": "Mihrimah-Sultan-Moschee",
+    "tr": "Mihrimah Sultan Camii",
+    "en": "Mihrimah Edirnekapı Mosque"
+   },
+   "lat": 41.02936,
+   "lon": 28.9357,
+   "cats": [
+    "religion"
+   ],
+   "pop": 65,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1581190"
+  },
+  {
+   "id": "r7328116",
+   "name": {
+    "de": "Tulpenmoschee (Laleli)",
+    "tr": "Laleli Camii",
+    "en": "Laleli Mosque"
+   },
+   "lat": 41.01007,
+   "lon": 28.95657,
+   "cats": [
+    "religion"
+   ],
+   "pop": 65,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q590900"
+  },
+  {
+   "id": "w526875901",
+   "name": {
+    "de": "Georgskathedrale",
+    "tr": "Aya Yorgi Patrikhane Kilisesi",
+    "en": "Church of St. George"
+   },
+   "lat": 41.02912,
+   "lon": 28.95189,
+   "cats": [
+    "religion"
+   ],
+   "pop": 73,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1346546"
+  },
+  {
+   "id": "r18161438",
+   "name": {
+    "de": "Nuruosmaniye-Moschee",
+    "tr": "Nuruosmaniye Camii",
+    "en": "Nuruosmaniye Mosque"
+   },
+   "lat": 41.01034,
+   "lon": 28.97041,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 68,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1430090"
+  },
+  {
+   "id": "n3279398393",
+   "name": {
+    "de": "Das Museum der Unschuld in Istanbul",
+    "tr": "Masumiyet Müzesi",
+    "en": "The Museum of Innocence"
+   },
+   "lat": 41.03087,
+   "lon": 28.9798,
+   "cats": [
+    "museum"
+   ],
+   "pop": 70,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.masumiyetmuzesi.org/",
+   "wikidata": "Q15961492"
+  },
+  {
+   "id": "w261821356",
+   "name": {
+    "de": "Eyüp-Sultan-Moschee",
+    "tr": "Eyüp Sultan Camii",
+    "en": "Eyüp Sultan Mosque"
+   },
+   "lat": 41.04801,
+   "lon": 28.93374,
+   "cats": [
+    "religion"
+   ],
+   "pop": 69,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.geziyerler.com/eyup-sultan-camii-ve-turbesi",
+   "wikidata": "Q956677"
+  },
+  {
+   "id": "w498861874",
+   "name": {
+    "de": "Bezmialem Valide Sultan Camii",
+    "tr": "Dolmabahçe Camii",
+    "en": "Dolmabahçe Mosque"
+   },
+   "lat": 41.03676,
+   "lon": 28.99515,
+   "cats": [
+    "religion"
+   ],
+   "pop": 64,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2086068"
+  },
+  {
+   "id": "n415157636",
+   "name": {
+    "de": "Schlangensäule",
+    "tr": "Yılanlı Sütun",
+    "en": "Serpent Column"
+   },
+   "lat": 41.00566,
+   "lon": 28.97511,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 70,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q588892"
+  },
+  {
+   "id": "w1153684927",
+   "name": {
+    "de": "Konstantinssäule",
+    "tr": "Çemberlitaş Sütunu",
+    "en": "Column of Constantine"
+   },
+   "lat": 41.00855,
+   "lon": 28.97128,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 70,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1247287"
+  },
+  {
+   "id": "r7534888",
+   "name": {
+    "de": "Çamlıca-Moschee",
+    "tr": "Büyük Çamlıca Camii",
+    "en": "Grand Çamlıca Mosque"
+   },
+   "lat": 41.03443,
+   "lon": 29.07031,
+   "cats": [
+    "religion"
+   ],
+   "pop": 72,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18341384"
+  },
+  {
+   "id": "w25542618",
+   "name": {
+    "de": "Gülhane-Park",
+    "tr": "Gülhane Parkı",
+    "en": "Gülhane Park"
+   },
+   "lat": 41.01312,
+   "lon": 28.98231,
+   "cats": [
+    "park"
+   ],
+   "pop": 65,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1560106"
+  },
+  {
+   "id": "w112676117",
+   "name": {
+    "de": "Pera-Museum",
     "tr": "Pera Müzesi",
     "en": "Pera Museum"
    },
    "lat": 41.0318,
-   "lon": 28.975,
+   "lon": 28.9752,
+   "cats": [
+    "museum"
+   ],
+   "pop": 63,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-19:00, Su 12:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.peramuzesi.org.tr",
+   "wikidata": "Q1662392"
+  },
+  {
+   "id": "w1035943038",
+   "name": {
+    "de": "Yedikule",
+    "tr": "Yedikule Hisarı",
+    "en": "Yedikule Fortress"
+   },
+   "lat": 40.99304,
+   "lon": 28.92321,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 69,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q632795"
+  },
+  {
+   "id": "n269427560",
+   "name": {
+    "de": "Levent",
+    "tr": "Levent",
+    "en": "Levent"
+   },
+   "lat": 41.08157,
+   "lon": 29.01695,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 68,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q48898"
+  },
+  {
+   "id": "n5640069827",
+   "name": {
+    "de": "Istanbul Modern",
+    "tr": "İstanbul Modern Sanat Müzesi",
+    "en": "Istanbul Museum of Modern Art"
+   },
+   "lat": 41.02591,
+   "lon": 28.98281,
    "cats": [
     "museum",
     "art"
    ],
-   "pop": 70,
-   "visit": 75,
-   "week": null,
-   "hours": null,
-   "desc": {
-    "de": "Orientalistische Malerei und wechselnde Ausstellungen.",
-    "tr": "Oryantalist resimler ve değişen sergiler.",
-    "en": "Orientalist painting and changing exhibitions."
-   }
+   "pop": 63,
+   "visit": 90,
+   "hours": "Tu-Th, Sa-Su 10:00-18:00; Fr 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.istanbulmodern.org/",
+   "wikidata": "Q1463961"
   },
   {
-   "id": "demo-rumelihisari",
+   "id": "w198768798",
    "name": {
-    "de": "Festung Rumeli Hisarı",
-    "tr": "Rumeli Hisarı",
-    "en": "Rumeli Fortress"
+    "de": "Myrelaion",
+    "tr": "Bodrum Camii",
+    "en": "Myrelaion (Bodrum Mosque)"
    },
-   "lat": 41.0846,
-   "lon": 29.0563,
+   "lat": 41.0085,
+   "lon": 28.95571,
+   "cats": [
+    "religion"
+   ],
+   "pop": 63,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2305473"
+  },
+  {
+   "id": "r21597522",
+   "name": {
+    "de": "Porphyrogennetos-Palast",
+    "tr": "Tekfur Sarayı",
+    "en": "Palace of the Porphyrogenitus"
+   },
+   "lat": 41.03395,
+   "lon": 28.94054,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 67,
+   "visit": 90,
+   "hours": "Tu-Su 09:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1472490"
+  },
+  {
+   "id": "n6093191297",
+   "name": {
+    "de": "Fener",
+    "tr": "Fener",
+    "en": "Fener"
+   },
+   "lat": 41.02982,
+   "lon": 28.95092,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 68,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q985842"
+  },
+  {
+   "id": "w112619334",
+   "name": {
+    "de": "Basilika St. Antonius von Padua",
+    "tr": "St. Antuan Katolik Kilisesi",
+    "en": "Church of Saint Anthony of Padua"
+   },
+   "lat": 41.03227,
+   "lon": 28.97712,
+   "cats": [
+    "religion"
+   ],
+   "pop": 66,
+   "visit": 30,
+   "hours": "08:00-19:30",
+   "week": [
+    [
+     [
+      480,
+      1170
+     ]
+    ],
+    [
+     [
+      480,
+      1170
+     ]
+    ],
+    [
+     [
+      480,
+      1170
+     ]
+    ],
+    [
+     [
+      480,
+      1170
+     ]
+    ],
+    [
+     [
+      480,
+      1170
+     ]
+    ],
+    [
+     [
+      480,
+      1170
+     ]
+    ],
+    [
+     [
+      480,
+      1170
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q810122"
+  },
+  {
+   "id": "w175518809",
+   "name": {
+    "de": "Arap Camii",
+    "tr": "Arap Camii",
+    "en": "Arap Mosque"
+   },
+   "lat": 41.02434,
+   "lon": 28.97107,
+   "cats": [
+    "religion"
+   ],
+   "pop": 63,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q642478"
+  },
+  {
+   "id": "w329095050",
+   "name": {
+    "de": "Fenârî-Îsâ-Moschee",
+    "tr": "Fenari İsa Camii",
+    "en": "Fenari Isa Mosque"
+   },
+   "lat": 41.01507,
+   "lon": 28.94383,
+   "cats": [
+    "religion"
+   ],
+   "pop": 62,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2424612"
+  },
+  {
+   "id": "w525963959",
+   "name": {
+    "de": "Eski-İmaret-Moschee",
+    "tr": "Eski İmaret Camii",
+    "en": "Eski Imaret Mosque"
+   },
+   "lat": 41.02162,
+   "lon": 28.95501,
+   "cats": [
+    "religion"
+   ],
+   "pop": 61,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2410449"
+  },
+  {
+   "id": "n2472730735",
+   "name": {
+    "de": "Zisterne des Philoxenos",
+    "tr": "Binbirdirek Sarnıcı",
+    "en": "Cistern of Philoxenos"
+   },
+   "lat": 41.00761,
+   "lon": 28.97442,
+   "cats": [
+    "museum"
+   ],
+   "pop": 66,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2728644"
+  },
+  {
+   "id": "w4471925",
+   "name": {
+    "de": "Gezi-Park",
+    "tr": "Taksim Gezi Parkı",
+    "en": "Taksim Gezi Park"
+   },
+   "lat": 41.03886,
+   "lon": 28.9869,
+   "cats": [
+    "park"
+   ],
+   "pop": 64,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6048634"
+  },
+  {
+   "id": "w437709811",
+   "name": {
+    "de": "Hamidiye-Moschee",
+    "tr": "Yıldız Camii",
+    "en": "Yıldız Hamidiye Mosque"
+   },
+   "lat": 41.04941,
+   "lon": 29.00998,
+   "cats": [
+    "religion"
+   ],
+   "pop": 62,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1573438"
+  },
+  {
+   "id": "r7321116",
+   "name": {
+    "de": "Yeni-Valide-Moschee",
+    "tr": "Yeni Valide Camii",
+    "en": "Yeni Üsküdar Mosque"
+   },
+   "lat": 41.02478,
+   "lon": 29.01504,
    "cats": [
     "history",
-    "view",
-    "monument"
+    "religion"
    ],
-   "pop": 72,
-   "visit": 60,
-   "week": null,
+   "pop": 61,
+   "visit": 40,
    "hours": null,
-   "desc": {
-    "de": "Festung aus dem 15. Jahrhundert an der engsten Stelle des Bosporus.",
-    "tr": "Boğaz'ın en dar yerinde 15. yüzyıl kalesi.",
-    "en": "A 15th-century fortress at the Bosphorus' narrowest point."
-   }
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2334567"
   },
   {
-   "id": "demo-bebek",
+   "id": "r7328115",
+   "name": {
+    "de": "Yavuz Sultan Selim Câmi",
+    "tr": "Yavuz Sultan Selim Camii",
+    "en": "Yavuz Sultan Selim Mosque"
+   },
+   "lat": 41.02661,
+   "lon": 28.9513,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 65,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2565329"
+  },
+  {
+   "id": "n1352425761",
+   "name": {
+    "de": "Miniatürk",
+    "tr": "Miniatürk Müzesi",
+    "en": "Miniature Park"
+   },
+   "lat": 41.059,
+   "lon": 28.94907,
+   "cats": [
+    "museum"
+   ],
+   "pop": 63,
+   "visit": 90,
+   "hours": "Mo-Su 09:00-19:00",
+   "week": [
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.miniaturk.com.tr/",
+   "wikidata": "Q1085952"
+  },
+  {
+   "id": "w110314231",
+   "name": {
+    "de": "Theotokos Kyriotissa",
+    "tr": "Kalenderhane Camii",
+    "en": "Theotokos Kyriotissa (Kalenderhane)"
+   },
+   "lat": 41.01315,
+   "lon": 28.96037,
+   "cats": [
+    "religion"
+   ],
+   "pop": 61,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1758501"
+  },
+  {
+   "id": "w230687140",
+   "name": {
+    "de": "Küçüksu-Palast",
+    "tr": "Küçüksu Kasrı",
+    "en": "Kucuksu Pavilion"
+   },
+   "lat": 41.07841,
+   "lon": 29.06488,
+   "cats": [
+    "museum"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "Tu-Su 09:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.millisaraylar.gov.tr/Lokasyon/6/kucuksu-kasri",
+   "wikidata": "Q1755906"
+  },
+  {
+   "id": "w316903985",
+   "name": {
+    "de": "Aksaray Valide Sultan Camii",
+    "tr": "Pertevniyal Valide Sultan Camii",
+    "en": "Pertevniyal Valide Sultan Mosque"
+   },
+   "lat": 41.01003,
+   "lon": 28.95289,
+   "cats": [
+    "religion"
+   ],
+   "pop": 61,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2719785"
+  },
+  {
+   "id": "w330645373",
+   "name": {
+    "de": "Gül-Moschee",
+    "tr": "Gül Camii",
+    "en": "Gül Mosque"
+   },
+   "lat": 41.02677,
+   "lon": 28.95638,
+   "cats": [
+    "religion"
+   ],
+   "pop": 61,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2334536"
+  },
+  {
+   "id": "r7317847",
+   "name": {
+    "de": "Sinan-Pascha-Moschee",
+    "tr": "Sinan Paşa Camii",
+    "en": "Sinan Pasha Mosque"
+   },
+   "lat": 41.04237,
+   "lon": 29.00615,
+   "cats": [
+    "religion"
+   ],
+   "pop": 57,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1572395"
+  },
+  {
+   "id": "n5602054323",
+   "name": {
+    "de": "Çiçek Pasajı",
+    "tr": "Çiçek Pasajı",
+    "en": "Çiçek Pasajı"
+   },
+   "lat": 41.0341,
+   "lon": 28.97792,
+   "cats": [
+    "monument"
+   ],
+   "pop": 61,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q595289"
+  },
+  {
+   "id": "n6263071172",
+   "name": {
+    "de": "Karaköy",
+    "tr": "Karaköy",
+    "en": "Karaköy"
+   },
+   "lat": 41.02344,
+   "lon": 28.97722,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 66,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2706262"
+  },
+  {
+   "id": "w329087345",
+   "name": {
+    "de": "Koca-Mustafa-Pascha-Moschee",
+    "tr": "Kocamustafapaşa Sümbül Efendi Camii",
+    "en": "Koça Mustafa Pasha Mosque"
+   },
+   "lat": 41.00336,
+   "lon": 28.92868,
+   "cats": [
+    "religion"
+   ],
+   "pop": 59,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q608787"
+  },
+  {
+   "id": "w329233993",
+   "name": {
+    "de": "Sankt Maria von Blachernae",
+    "tr": "Meryem Ana Kilisesi",
+    "en": "Church of St. Mary of Blachernae"
+   },
+   "lat": 41.03843,
+   "lon": 28.94259,
+   "cats": [
+    "religion"
+   ],
+   "pop": 62,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1069807"
+  },
+  {
+   "id": "w329234516",
+   "name": {
+    "de": "Hırami-Ahmet-Pascha-Moschee (St. Johannes in Trullo)",
+    "tr": "Hırami Ahmet Paşa Mescidi",
+    "en": "Hirami Ahmed Pasha Mosque"
+   },
+   "lat": 41.02796,
+   "lon": 28.9459,
+   "cats": [
+    "religion"
+   ],
+   "pop": 58,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1572506"
+  },
+  {
+   "id": "w333931123",
+   "name": {
+    "de": "Mihrimah-Sultan-Moschee",
+    "tr": "Mihrimah Sultan Camii",
+    "en": "Mihrimah Sultan Mosque"
+   },
+   "lat": 41.02682,
+   "lon": 29.01597,
+   "cats": [
+    "religion"
+   ],
+   "pop": 60,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2537376"
+  },
+  {
+   "id": "w1120852418",
+   "name": {
+    "de": "Obelisk",
+    "tr": "Örme Dikilitaş",
+    "en": "The Walled Obelisk"
+   },
+   "lat": 41.00541,
+   "lon": 28.97484,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 63,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q742474"
+  },
+  {
+   "id": "n1758441314",
+   "name": {
+    "de": "Maslak",
+    "tr": "Maslak",
+    "en": "Maslak"
+   },
+   "lat": 41.11,
+   "lon": 29.02059,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 36,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1050148"
+  },
+  {
+   "id": "n1908677124",
+   "name": {
+    "de": "Milion",
+    "tr": "Milyon Taşı",
+    "en": "Milion"
+   },
+   "lat": 41.00807,
+   "lon": 28.97802,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 36,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1187329"
+  },
+  {
+   "id": "n4999339820",
+   "name": {
+    "de": "Aksaray",
+    "tr": "Aksaray",
+    "en": "Aksaray"
+   },
+   "lat": 41.00831,
+   "lon": 28.95028,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 36,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q123751"
+  },
+  {
+   "id": "w165574748",
+   "name": {
+    "de": "Kılıç Ali Paşa Camii",
+    "tr": "Kılıç Ali Paşa Camii",
+    "en": "Kılıç Ali Pasha Mosque"
+   },
+   "lat": 41.02642,
+   "lon": 28.98095,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 36,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q862848"
+  },
+  {
+   "id": "w1154702450",
+   "name": {
+    "de": "Theodosius Zisterne",
+    "tr": "Şerefiye Sarnıcı",
+    "en": "Theodosius Cistern"
+   },
+   "lat": 41.00741,
+   "lon": 28.9724,
+   "cats": [
+    "museum"
+   ],
+   "pop": 36,
+   "visit": 90,
+   "hours": "Mo-Su 09:00-18:00",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.facebook.com/serefiyesarnici/",
+   "wikidata": "Q3150393"
+  },
+  {
+   "id": "n251358471",
    "name": {
     "de": "Bebek",
     "tr": "Bebek",
     "en": "Bebek"
    },
-   "lat": 41.077,
-   "lon": 29.043,
+   "lat": 41.07902,
+   "lon": 29.04396,
    "cats": [
-    "water",
-    "food",
     "quarter"
    ],
-   "pop": 65,
-   "visit": 45,
-   "week": null,
+   "pop": 35,
+   "visit": 75,
    "hours": null,
-   "desc": {
-    "de": "Uferviertel mit Cafés am Bosporus.",
-    "tr": "Boğaz kıyısında kafeli semt.",
-    "en": "A waterside district with cafés on the Bosphorus."
-   }
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q813531"
   },
   {
-   "id": "demo-cihangir",
+   "id": "n269491733",
    "name": {
-    "de": "Cihangir",
-    "tr": "Cihangir",
-    "en": "Cihangir"
+    "de": "Nişantaşı",
+    "tr": "Nişantaşı",
+    "en": "Nişantaşı"
    },
-   "lat": 41.0315,
-   "lon": 28.983,
+   "lat": 41.05169,
+   "lon": 28.9917,
    "cats": [
-    "quarter",
-    "food"
+    "quarter"
    ],
-   "pop": 60,
-   "visit": 45,
-   "week": null,
+   "pop": 35,
+   "visit": 75,
    "hours": null,
-   "desc": {
-    "de": "Ruhiges Viertel mit Cafés und Katzen.",
-    "tr": "Kafeleri ve kedileriyle sakin semt.",
-    "en": "A quiet district of cafés and cats."
-   }
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q251601"
   },
   {
-   "id": "demo-nevizade",
+   "id": "n554083364",
    "name": {
-    "de": "Nevizade-Gasse",
-    "tr": "Nevizade Sokağı",
-    "en": "Nevizade Street"
+    "de": "Sakıp Sabancı Müzesi",
+    "tr": "Sabancı Üniversitesi Sakıp Sabancı Müzesi",
+    "en": "Sakıp Sabancı Museum"
    },
-   "lat": 41.036,
-   "lon": 28.976,
+   "lat": 41.10602,
+   "lon": 29.05563,
    "cats": [
-    "nightlife",
-    "food"
+    "museum"
    ],
-   "pop": 66,
+   "pop": 35,
    "visit": 90,
-   "week": null,
-   "hours": null,
-   "desc": {
-    "de": "Meyhane an Meyhane, abends am lebendigsten.",
-    "tr": "Meyhane meyhane, akşamları en canlı hali.",
-    "en": "Taverns side by side, liveliest in the evening."
-   }
+   "hours": "Tu, Th, Fr, Su 10:00-18:00; We, Sa 10:00-22:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.sakipsabancimuzesi.org/en/",
+   "wikidata": "Q3395851"
   },
   {
-   "id": "demo-hipodrom",
+   "id": "n768706518",
    "name": {
-    "de": "Hippodrom",
-    "tr": "Sultanahmet Meydanı (Hipodrom)",
-    "en": "Hippodrome"
+    "de": "Neve-Schalom-Synagoge",
+    "tr": "Neve Şalom Sinagogu",
+    "en": "Neve Shalom Synagogue"
    },
-   "lat": 41.0063,
-   "lon": 28.9753,
+   "lat": 41.0267,
+   "lon": 28.97247,
+   "cats": [
+    "religion"
+   ],
+   "pop": 35,
+   "visit": 30,
+   "hours": "Mo-Th 10:00-16:00; Fr 10:00-13:00; Su 10:00-14:00",
+   "week": [
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.nevesalom.org/",
+   "wikidata": "Q747244"
+  },
+  {
+   "id": "w104061375",
+   "name": {
+    "de": "Zeynep Sultan Camii",
+    "tr": "Zeynep Sultan Camii",
+    "en": "Zeynep Sultan Mosque"
+   },
+   "lat": 41.01008,
+   "lon": 28.9784,
+   "cats": [
+    "religion"
+   ],
+   "pop": 35,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1153320"
+  },
+  {
+   "id": "w329350072",
+   "name": {
+    "de": "Sancaktar-Hayrettin-Moschee",
+    "tr": "Sancaktar Hayrettin Camii",
+    "en": "Sancaktar Hayrettin Mosque"
+   },
+   "lat": 41.00277,
+   "lon": 28.93465,
+   "cats": [
+    "religion"
+   ],
+   "pop": 35,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q514563"
+  },
+  {
+   "id": "w499172486",
+   "name": {
+    "de": "Şakirin-Moschee",
+    "tr": "Şakirin Camii",
+    "en": "Şakirin Mosque"
+   },
+   "lat": 41.01304,
+   "lon": 29.02428,
+   "cats": [
+    "religion"
+   ],
+   "pop": 35,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2705343"
+  },
+  {
+   "id": "w664978669",
+   "name": {
+    "de": "Kathedrale des Heiligen Geistes",
+    "tr": "Saint Esprit Kilisesi",
+    "en": "Cathedral of the Holy Spirit"
+   },
+   "lat": 41.04467,
+   "lon": 28.98573,
+   "cats": [
+    "religion"
+   ],
+   "pop": 35,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q79154"
+  },
+  {
+   "id": "n251358479",
+   "name": {
+    "de": "Arnavutköy",
+    "tr": "Arnavutköy",
+    "en": "Arnavutköy"
+   },
+   "lat": 41.06723,
+   "lon": 29.04325,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 35,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1095321"
+  },
+  {
+   "id": "n5506396363",
+   "name": {
+    "de": "Jüdisches Museum der Türkei",
+    "tr": "500. Yıl Vakfı Türk Musevileri Müzesi",
+    "en": "The Jewish Museum of Turkey"
+   },
+   "lat": 41.02679,
+   "lon": 28.97273,
+   "cats": [
+    "museum"
+   ],
+   "pop": 35,
+   "visit": 90,
+   "hours": "10:00-16:00; Fr 10:00-13:00; Su 10:00-14:00",
+   "week": [
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.muze500.com/",
+   "wikidata": "Q1059699"
+  },
+  {
+   "id": "n12382547352",
+   "name": {
+    "de": "Arkadiossäule",
+    "tr": "Arkadyos Sütunu",
+    "en": "Column of Arcadius"
+   },
+   "lat": 41.00774,
+   "lon": 28.94306,
+   "cats": [
+    "history"
+   ],
+   "pop": 35,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q776353"
+  },
+  {
+   "id": "w103339339",
+   "name": {
+    "de": "Çinili Köşk",
+    "tr": "Çinili Köşk",
+    "en": "Tiled Kiosk"
+   },
+   "lat": 41.01202,
+   "lon": 28.98124,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 35,
+   "visit": 90,
+   "hours": "Tu-Su 09:00-19:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3294735"
+  },
+  {
+   "id": "w111002508",
+   "name": {
+    "de": "Gazi Atik Ali Paşa Camii",
+    "tr": "Gazi Atik Ali Paşa Camii",
+    "en": "Gazi Atik Ali Pasha Mosque"
+   },
+   "lat": 41.00874,
+   "lon": 28.97054,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 35,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1572481"
+  },
+  {
+   "id": "w329233909",
+   "name": {
+    "de": "Atik-Mustafa-Pascha-Moschee",
+    "tr": "Atik Mustafa Paşa Camii",
+    "en": "Atik Mustafa Pasha Mosque"
+   },
+   "lat": 41.03859,
+   "lon": 28.94412,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 35,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2706762"
+  },
+  {
+   "id": "w498861869",
+   "name": {
+    "de": "Deniz Müzesi",
+    "tr": "İstanbul Deniz Müzesi",
+    "en": "Naval Museum"
+   },
+   "lat": 41.04107,
+   "lon": 29.00568,
+   "cats": [
+    "museum"
+   ],
+   "pop": 35,
+   "visit": 90,
+   "hours": "Tu-Fr 09:00-17:00; Sa-Su 09:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://denizmuzesi.dzkk.tsk.tr/tr",
+   "wikidata": "Q11787082"
+  },
+  {
+   "id": "w498861882",
+   "name": {
+    "de": "Nusretiye Camii",
+    "tr": "Nusretiye Camii",
+    "en": "Nusretiye Mosque"
+   },
+   "lat": 41.0274,
+   "lon": 28.9831,
+   "cats": [
+    "religion"
+   ],
+   "pop": 35,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q614237"
+  },
+  {
+   "id": "n4504319791",
+   "name": {
+    "de": "Kirche der Muttergottes von der lebensspendenden Quelle",
+    "tr": "Balıklı Meryem Ana Rum Manastırı",
+    "en": "Balikli Meryem Ana Rum Manastiri"
+   },
+   "lat": 41.00676,
+   "lon": 28.91552,
+   "cats": [
+    "religion"
+   ],
+   "pop": 34,
+   "visit": 30,
+   "hours": "Mo-Su 08:30-16:30",
+   "week": [
+    [
+     [
+      510,
+      990
+     ]
+    ],
+    [
+     [
+      510,
+      990
+     ]
+    ],
+    [
+     [
+      510,
+      990
+     ]
+    ],
+    [
+     [
+      510,
+      990
+     ]
+    ],
+    [
+     [
+      510,
+      990
+     ]
+    ],
+    [
+     [
+      510,
+      990
+     ]
+    ],
+    [
+     [
+      510,
+      990
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3020134"
+  },
+  {
+   "id": "w111002436",
+   "name": {
+    "de": "Vefa Kirchenmoschee",
+    "tr": "Vefa Kilise Camii",
+    "en": "Molla Gürani Mosque"
+   },
+   "lat": 41.01628,
+   "lon": 28.96033,
+   "cats": [
+    "religion"
+   ],
+   "pop": 34,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q246275"
+  },
+  {
+   "id": "r6606776",
+   "name": {
+    "de": "Yıldız-Park",
+    "tr": "Yıldız Parkı",
+    "en": "Yıldız Park"
+   },
+   "lat": 41.04831,
+   "lon": 29.01689,
+   "cats": [
+    "park"
+   ],
+   "pop": 34,
+   "visit": 45,
+   "hours": "Mo-Su 08:00-22:00",
+   "week": [
+    [
+     [
+      480,
+      1320
+     ]
+    ],
+    [
+     [
+      480,
+      1320
+     ]
+    ],
+    [
+     [
+      480,
+      1320
+     ]
+    ],
+    [
+     [
+      480,
+      1320
+     ]
+    ],
+    [
+     [
+      480,
+      1320
+     ]
+    ],
+    [
+     [
+      480,
+      1320
+     ]
+    ],
+    [
+     [
+      480,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1818005"
+  },
+  {
+   "id": "n2437930520",
+   "name": {
+    "de": "Fenerbahçe",
+    "tr": "Fenerbahçe",
+    "en": "Fenerbahçe"
+   },
+   "lat": 40.96955,
+   "lon": 29.03755,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 33,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q726288"
+  },
+  {
+   "id": "n6315573196",
+   "name": {
+    "de": "Kumkapı",
+    "tr": "Kumkapı",
+    "en": "Kumkapı"
+   },
+   "lat": 41.00421,
+   "lon": 28.96469,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 33,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2152551"
+  },
+  {
+   "id": "w175519383",
+   "name": {
+    "de": "Sankt Stefan",
+    "tr": "Sveti Stefan Kilisesi",
+    "en": "Bulgarian Church of St. Stephen"
+   },
+   "lat": 41.03178,
+   "lon": 28.94969,
+   "cats": [
+    "religion"
+   ],
+   "pop": 33,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2094950"
+  },
+  {
+   "id": "w237833983",
+   "name": {
+    "de": "Şemsi-Pascha-Moschee",
+    "tr": "Şemsi Paşa Camii",
+    "en": "The Şemsi Pasha Mosque"
+   },
+   "lat": 41.02594,
+   "lon": 29.01136,
+   "cats": [
+    "religion"
+   ],
+   "pop": 33,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1572431"
+  },
+  {
+   "id": "w261825033",
+   "name": {
+    "de": "Mouchliotissa",
+    "tr": "Kanlı Kilise",
+    "en": "Church of St. Mary of the Mongols"
+   },
+   "lat": 41.02961,
+   "lon": 28.94904,
+   "cats": [
+    "religion"
+   ],
+   "pop": 33,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1950180"
+  },
+  {
+   "id": "w265741308",
+   "name": {
+    "de": "Şişli Merkez Camii",
+    "tr": "Şişli Camii",
+    "en": "Şişli Mosque"
+   },
+   "lat": 41.06143,
+   "lon": 28.98774,
+   "cats": [
+    "religion"
+   ],
+   "pop": 33,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6061170"
+  },
+  {
+   "id": "w312484207",
+   "name": {
+    "de": "Ihlamur Kasrı (Merasim Köşkü)",
+    "tr": "Ihlamur Kasrı",
+    "en": "Ceremony Pavilion"
+   },
+   "lat": 41.05073,
+   "lon": 29.0012,
+   "cats": [
+    "museum"
+   ],
+   "pop": 33,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2330055"
+  },
+  {
+   "id": "w1033333873",
+   "name": {
+    "de": "Atatürk-Kulturzentrum",
+    "tr": "Atatürk Kültür Merkezi",
+    "en": "Ataturk Cultural Center"
+   },
+   "lat": 41.03657,
+   "lon": 28.98825,
+   "cats": [
+    "monument"
+   ],
+   "pop": 33,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://akmistanbul.gov.tr/tr/iletisim",
+   "wikidata": "Q551685"
+  },
+  {
+   "id": "w1153966162",
+   "name": {
+    "de": "Großer Palast (Mosaikenmuseum)",
+    "tr": "Büyük Saray Mozaikleri Müzesi",
+    "en": "Great Palace Mosaic Museum"
+   },
+   "lat": 41.00429,
+   "lon": 28.97743,
+   "cats": [
+    "museum"
+   ],
+   "pop": 33,
+   "visit": 90,
+   "hours": "closed",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://muze.gen.tr/",
+   "wikidata": "Q2719230"
+  },
+  {
+   "id": "w746788646",
+   "name": {
+    "de": "Aşiyan Müzesi",
+    "tr": "Aşiyan Müzesi",
+    "en": "Aşiyan Museum"
+   },
+   "lat": 41.08266,
+   "lon": 29.05345,
+   "cats": [
+    "museum"
+   ],
+   "pop": 33,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4833521"
+  },
+  {
+   "id": "w865322627",
+   "name": {
+    "de": "Taksim-Moschee",
+    "tr": "Taksim Camii",
+    "en": "Taksim Mosque"
+   },
+   "lat": 41.03693,
+   "lon": 28.98401,
+   "cats": [
+    "religion"
+   ],
+   "pop": 33,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q31190329"
+  },
+  {
+   "id": "w1323107762",
+   "name": {
+    "de": "Kefeli-Moschee",
+    "tr": "Kefeli Camii",
+    "en": "Kefeli Mosque"
+   },
+   "lat": 41.02953,
+   "lon": 28.94158,
+   "cats": [
+    "religion"
+   ],
+   "pop": 33,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2565343"
+  },
+  {
+   "id": "r4297527",
+   "name": {
+    "de": "Rahmi M. Koç Müzesi",
+    "tr": "Rahmi M. Koç Müzesi",
+    "en": "Rahmi M. Koç Museum"
+   },
+   "lat": 41.04208,
+   "lon": 28.94848,
+   "cats": [
+    "museum"
+   ],
+   "pop": 33,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.rmk-museum.org.tr/default.aspx",
+   "wikidata": "Q3404565"
+  },
+  {
+   "id": "r15977901",
+   "name": {
+    "de": "Atik-Valide-Moschee",
+    "tr": "Eski Valide Camii",
+    "en": "Atik Valide Mosque"
+   },
+   "lat": 41.01891,
+   "lon": 29.02363,
+   "cats": [
+    "religion"
+   ],
+   "pop": 33,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2483550"
+  },
+  {
+   "id": "n1346157990",
+   "name": {
+    "de": "Askerî Müze",
+    "tr": "Askeri Müze",
+    "en": "Military Museum"
+   },
+   "lat": 41.04888,
+   "lon": 28.98824,
+   "cats": [
+    "museum"
+   ],
+   "pop": 32,
+   "visit": 90,
+   "hours": "We-Su 09:00-17:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.askerimuze.tsk.tr/INGILIZCE/military_museum.htm",
+   "wikidata": "Q12808583"
+  },
+  {
+   "id": "n3386270532",
+   "name": {
+    "de": "Galatasaray-Museum",
+    "tr": "Galatasaray Müzesi",
+    "en": "Galatasaray Museum"
+   },
+   "lat": 41.03348,
+   "lon": 28.97694,
+   "cats": [
+    "museum"
+   ],
+   "pop": 32,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://gsmuze.com/",
+   "wikidata": "Q3329724"
+  },
+  {
+   "id": "n4695996389",
+   "name": {
+    "de": "Gotensäule",
+    "tr": "Gotlar Sütunu",
+    "en": "Column of the Goths"
+   },
+   "lat": 41.01464,
+   "lon": 28.98568,
    "cats": [
     "history",
     "monument"
    ],
-   "pop": 70,
-   "visit": 20,
-   "week": null,
+   "pop": 32,
+   "visit": 40,
    "hours": null,
-   "desc": {
-    "de": "Ehemalige Rennbahn mit ägyptischem Obelisken.",
-    "tr": "Mısır dikilitaşlı eski at yarışı alanı.",
-    "en": "The former racetrack with an Egyptian obelisk."
-   }
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2887370"
   },
   {
-   "id": "demo-rustempasa",
+   "id": "w32396432",
    "name": {
-    "de": "Rüstem-Pascha-Moschee",
-    "tr": "Rüstem Paşa Camii",
-    "en": "Rüstem Pasha Mosque"
+    "de": "Brunnen Ahmets III.",
+    "tr": "III. Ahmed Çeşmesi",
+    "en": "Sultan Ahmed III Fountain"
    },
-   "lat": 41.0174,
-   "lon": 28.969,
+   "lat": 41.00825,
+   "lon": 28.98126,
    "cats": [
-    "religion",
-    "art"
+    "history",
+    "monument"
    ],
-   "pop": 68,
-   "visit": 30,
-   "week": null,
+   "pop": 32,
+   "visit": 40,
    "hours": null,
-   "desc": {
-    "de": "Kleine Moschee, innen fast ganz mit Fliesen bedeckt.",
-    "tr": "İçi neredeyse tamamen çiniyle kaplı küçük cami.",
-    "en": "A small mosque almost entirely tiled inside."
-   }
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3076126"
   },
   {
-   "id": "demo-eminonu",
+   "id": "w151790453",
    "name": {
-    "de": "Fischbrot in Eminönü",
-    "tr": "Eminönü'nde balık ekmek",
-    "en": "Fish sandwich in Eminönü"
+    "de": "Haseki Hürrem Sultan Hamamı",
+    "tr": "Haseki Hamamı",
+    "en": "Haseki Hürrem Hammam"
    },
-   "lat": 41.0172,
-   "lon": 28.9727,
+   "lat": 41.00694,
+   "lon": 28.97887,
    "cats": [
-    "food",
+    "history",
+    "monument"
+   ],
+   "pop": 32,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.ayasofyahamami.com",
+   "wikidata": "Q2712287"
+  },
+  {
+   "id": "w165517351",
+   "name": {
+    "de": "Aschkenasische Synagoge",
+    "tr": "İstanbul Aşkenaz Sinagogu",
+    "en": "Ashkenazi Synagogue"
+   },
+   "lat": 41.0245,
+   "lon": 28.97508,
+   "cats": [
+    "religion"
+   ],
+   "pop": 32,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2079847"
+  },
+  {
+   "id": "w498861770",
+   "name": {
+    "de": "Küçük Mecidiye Camii",
+    "tr": "Küçük Mecidiye Camii",
+    "en": "Küçük Mecidi Mosque"
+   },
+   "lat": 41.04536,
+   "lon": 29.01691,
+   "cats": [
+    "religion"
+   ],
+   "pop": 32,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2719794"
+  },
+  {
+   "id": "w533352553",
+   "name": {
+    "de": "Defterdar-Moschee",
+    "tr": "Defterdar Camii",
+    "en": "Defterdar Mosque"
+   },
+   "lat": 41.04197,
+   "lon": 28.93764,
+   "cats": [
+    "religion"
+   ],
+   "pop": 32,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2058733"
+  },
+  {
+   "id": "w697224044",
+   "name": {
+    "de": "Teşvikiye-Moschee",
+    "tr": "Teşvikiye Camii",
+    "en": "Teşviki Mosque"
+   },
+   "lat": 41.04938,
+   "lon": 28.9943,
+   "cats": [
+    "religion"
+   ],
+   "pop": 32,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2719784"
+  },
+  {
+   "id": "r7318631",
+   "name": {
+    "de": "Kara-Ahmed-Pascha-Moschee",
+    "tr": "Gazi Ahmet Paşa Camii",
+    "en": "Kara Ahmed Pasha Mosque"
+   },
+   "lat": 41.02124,
+   "lon": 28.92912,
+   "cats": [
+    "religion"
+   ],
+   "pop": 32,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1572049"
+  },
+  {
+   "id": "n6274372382",
+   "name": {
+    "de": "Hasköy",
+    "tr": "Hasköy",
+    "en": "Hasköy"
+   },
+   "lat": 41.04309,
+   "lon": 28.9539,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 31,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3302981"
+  },
+  {
+   "id": "w48733129",
+   "name": {
+    "de": "Maslak Kasrı",
+    "tr": "Maslak Kasrı",
+    "en": "Maslak Pavilion"
+   },
+   "lat": 41.11918,
+   "lon": 29.02613,
+   "cats": [
+    "museum",
+    "history",
+    "palace"
+   ],
+   "pop": 31,
+   "visit": 120,
+   "hours": "Tu-Su 09:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://millisaraylar.gov.tr/Lokasyon/10/maslak-kasri",
+   "wikidata": "Q6783457"
+  },
+  {
+   "id": "w175520628",
+   "name": {
+    "de": "Ahrida-Synagoge",
+    "tr": "Ahrida Sinagogu",
+    "en": "Ahrida Synagogue"
+   },
+   "lat": 41.03291,
+   "lon": 28.94552,
+   "cats": [
+    "religion"
+   ],
+   "pop": 31,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3393562"
+  },
+  {
+   "id": "w286321642",
+   "name": {
+    "de": "Müze Gazhane",
+    "tr": "Gazhane Müzesi",
+    "en": "Museum Gazhane"
+   },
+   "lat": 40.99672,
+   "lon": 29.04291,
+   "cats": [
+    "museum"
+   ],
+   "pop": 31,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://muzegazhane.istanbul/",
+   "wikidata": "Q107475211"
+  },
+  {
+   "id": "w331196574",
+   "name": {
+    "de": "Burmalı Mescid",
+    "tr": "Burmalı Mescit",
+    "en": "Burmalı Mosque"
+   },
+   "lat": 41.01452,
+   "lon": 28.95636,
+   "cats": [
+    "religion"
+   ],
+   "pop": 31,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1590626"
+  },
+  {
+   "id": "w573564519",
+   "name": {
+    "de": "Spielzeugmuseum Istanbul",
+    "tr": "İstanbul Oyuncak Müzesi",
+    "en": "İstanbul Toy Museum"
+   },
+   "lat": 40.97595,
+   "lon": 29.07071,
+   "cats": [
+    "museum"
+   ],
+   "pop": 31,
+   "visit": 90,
+   "hours": "Tu-Fr 10:00-18:00; Sa-Su 10:00-18:30",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://istanbuloyuncakmuzesi.com/",
+   "wikidata": "Q2743371"
+  },
+  {
+   "id": "w1322131348",
+   "name": {
+    "de": "Bebek Cami",
+    "tr": "Bebek Camii",
+    "en": "Bebek Mosque"
+   },
+   "lat": 41.07681,
+   "lon": 29.04405,
+   "cats": [
+    "religion"
+   ],
+   "pop": 31,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6049880"
+  },
+  {
+   "id": "n251358370",
+   "name": {
+    "de": "Yıldız",
+    "tr": "Yıldız",
+    "en": "Yıldız"
+   },
+   "lat": 41.04797,
+   "lon": 29.01452,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 30,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3100907"
+  },
+  {
+   "id": "n251358397",
+   "name": {
+    "de": "Kuzguncuk",
+    "tr": "Kuzguncuk",
+    "en": "Kuzguncuk"
+   },
+   "lat": 41.03216,
+   "lon": 29.03603,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 30,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2555555"
+  },
+  {
+   "id": "n251358448",
+   "name": {
+    "de": "İstinye",
+    "tr": "İstinye",
+    "en": "İstinye"
+   },
+   "lat": 41.11505,
+   "lon": 29.05549,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 30,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3298451"
+  },
+  {
+   "id": "n251358459",
+   "name": {
+    "de": "Çengelköy",
+    "tr": "Çengelköy",
+    "en": "Çengelköy"
+   },
+   "lat": 41.05092,
+   "lon": 29.0538,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 30,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2921300"
+  },
+  {
+   "id": "n6373152085",
+   "name": {
+    "de": "Gefängnis des Anemas",
+    "tr": "Anemas Zindanları",
+    "en": "Prison of Anemas"
+   },
+   "lat": 41.03841,
+   "lon": 28.9408,
+   "cats": [
+    "monument"
+   ],
+   "pop": 30,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3081830"
+  },
+  {
+   "id": "w109874498",
+   "name": {
+    "de": "Deutscher Brunnen",
+    "tr": "Alman Çeşmesi",
+    "en": "German Fountain"
+   },
+   "lat": 41.00711,
+   "lon": 28.97668,
+   "cats": [
+    "history",
+    "monument",
     "water"
    ],
-   "pop": 72,
-   "visit": 30,
-   "week": null,
+   "pop": 30,
+   "visit": 45,
    "hours": null,
-   "desc": {
-    "de": "Balık ekmek direkt von den Booten am Kai.",
-    "tr": "Rıhtımdaki teknelerden balık ekmek.",
-    "en": "Balık ekmek straight from the boats at the quay."
-   }
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q322920"
+  },
+  {
+   "id": "w112659195",
+   "name": {
+    "de": "Tahtakale Hamamı",
+    "tr": "Tahtakale Hamamı",
+    "en": "Tahtakale Hamam"
+   },
+   "lat": 41.01762,
+   "lon": 28.96797,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 30,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q100320010"
+  },
+  {
+   "id": "w206855035",
+   "name": {
+    "de": "Dreifaltigkeitskirche (Hagia Triada)",
+    "tr": "Aya Triada Rum Ortodoks Kilisesi",
+    "en": "Hagia Triada Greek Orthodox Church"
+   },
+   "lat": 41.03558,
+   "lon": 28.98422,
+   "cats": [
+    "religion"
+   ],
+   "pop": 30,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5638730"
+  },
+  {
+   "id": "w698165879",
+   "name": {
+    "de": "Atatürk-Museum",
+    "tr": "Atatürk Müzesi",
+    "en": "Atatürk Museum, Şişli"
+   },
+   "lat": 41.0564,
+   "lon": 28.98721,
+   "cats": [
+    "museum"
+   ],
+   "pop": 30,
+   "visit": 90,
+   "hours": "Mo-We,Fr-Sa 09:00-16:00",
+   "week": [
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3701681"
+  },
+  {
+   "id": "n251355449",
+   "name": {
+    "de": "Moda",
+    "tr": "Moda",
+    "en": "Moda"
+   },
+   "lat": 40.98117,
+   "lon": 29.02547,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 30,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2700998"
+  },
+  {
+   "id": "n251358427",
+   "name": {
+    "de": "Kanlıca",
+    "tr": "Kanlıca",
+    "en": "Kanlıca"
+   },
+   "lat": 41.09972,
+   "lon": 29.06608,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 30,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6645927"
+  },
+  {
+   "id": "n4977947521",
+   "name": {
+    "de": "Polyeuktoskirche",
+    "tr": "Ayios Polieuktos Kilisesi",
+    "en": "Church of St. Polyeuktos"
+   },
+   "lat": 41.01423,
+   "lon": 28.95296,
+   "cats": [
+    "history"
+   ],
+   "pop": 30,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1578614"
+  },
+  {
+   "id": "n4997279667",
+   "name": {
+    "de": "Mecidiyeköy",
+    "tr": "Mecidiyeköy",
+    "en": "Mecidiyeköy"
+   },
+   "lat": 41.07004,
+   "lon": 28.99625,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 30,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3132368"
+  },
+  {
+   "id": "n5108828680",
+   "name": {
+    "de": "İstanbul Demiryolu Müzesi",
+    "tr": "İstanbul Demiryolu Müzesi",
+    "en": "İstanbul Railway Museum"
+   },
+   "lat": 41.0152,
+   "lon": 28.97668,
+   "cats": [
+    "museum"
+   ],
+   "pop": 30,
+   "visit": 90,
+   "hours": "Mo,PH off; Tu-Su 09:30-17:00",
+   "week": [
+    [],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15228897"
+  },
+  {
+   "id": "n6274100359",
+   "name": {
+    "de": "Kabataş",
+    "tr": "Kabataş",
+    "en": "Kabataş"
+   },
+   "lat": 41.03554,
+   "lon": 28.99335,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 30,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1775810"
+  },
+  {
+   "id": "n6274112545",
+   "name": {
+    "de": "Tophane",
+    "tr": "Tophane",
+    "en": "Tophane"
+   },
+   "lat": 41.02732,
+   "lon": 28.98085,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 30,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2443264"
+  },
+  {
+   "id": "n7863036212",
+   "name": {
+    "de": "Yenikapı",
+    "tr": "Yenikapı",
+    "en": "Yenikapı"
+   },
+   "lat": 41.00432,
+   "lon": 28.95023,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 30,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4824801"
+  },
+  {
+   "id": "w90845402",
+   "name": {
+    "de": "Manastır-Moschee",
+    "tr": "Manastır Mescidi",
+    "en": "Manastır Mosque"
+   },
+   "lat": 41.01737,
+   "lon": 28.92841,
+   "cats": [
+    "religion"
+   ],
+   "pop": 30,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3561109"
+  },
+  {
+   "id": "w165502587",
+   "name": {
+    "de": "Saint Benoît Latin Katolik Kilisesi",
+    "tr": "Saint Benoît Latin Katolik Kilisesi",
+    "en": "Church of Saint Benoît"
+   },
+   "lat": 41.02508,
+   "lon": 28.97678,
+   "cats": [
+    "religion"
+   ],
+   "pop": 30,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5117030"
+  },
+  {
+   "id": "w333931792",
+   "name": {
+    "de": "Rum Mehmet Paşa Camii",
+    "tr": "Rum Mehmet Paşa Camii",
+    "en": "Rum Mehmed Pasha Mosque"
+   },
+   "lat": 41.02464,
+   "lon": 29.01084,
+   "cats": [
+    "religion"
+   ],
+   "pop": 30,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1572444"
+  },
+  {
+   "id": "w333931795",
+   "name": {
+    "de": "Ayazma Cami",
+    "tr": "Ayazma Camii",
+    "en": "Ayazma Mosque"
+   },
+   "lat": 41.0226,
+   "lon": 29.00885,
+   "cats": [
+    "religion"
+   ],
+   "pop": 30,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3324894"
+  },
+  {
+   "id": "w569310851",
+   "name": {
+    "de": "Emirgan-Park",
+    "tr": "Emirgân Korusu",
+    "en": "Emirgan Park"
+   },
+   "lat": 41.109,
+   "lon": 29.05282,
+   "cats": [
+    "park"
+   ],
+   "pop": 30,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.geziyerler.com/emirgan-korusu",
+   "wikidata": "Q5185642"
+  },
+  {
+   "id": "w815893478",
+   "name": {
+    "de": "Emirgan Hamid-i Evvel Camii",
+    "tr": "Emirgan Hamid-i Evvel Camii",
+    "en": "Emirgan Mosque"
+   },
+   "lat": 41.10455,
+   "lon": 29.05626,
+   "cats": [
+    "religion"
+   ],
+   "pop": 30,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6063292"
+  },
+  {
+   "id": "w1382271689",
+   "name": {
+    "de": "Ese-Kapı-Moschee",
+    "tr": "Esekapı Mescidi",
+    "en": "Ese Kapi Mosque"
+   },
+   "lat": 41.0048,
+   "lon": 28.93667,
+   "cats": [
+    "religion"
+   ],
+   "pop": 30,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5397556"
+  },
+  {
+   "id": "n1905364824",
+   "name": {
+    "de": "Feriköy SK",
+    "tr": "Feriköy SK",
+    "en": "Feriköy SK"
+   },
+   "lat": 41.04908,
+   "lon": 28.97941,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 29,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1406334"
   }
- ]
+ ],
+ "fingerprint": "cdd75ef1bea5",
+ "updated": "2026-11-28"
 }

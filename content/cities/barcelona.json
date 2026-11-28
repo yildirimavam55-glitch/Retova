@@ -1,0 +1,5103 @@
+{
+ "slug": "barcelona",
+ "country": "ES",
+ "tz": "Europe/Madrid",
+ "demo": false,
+ "name": {
+  "de": "Barcelona",
+  "tr": "Barselona",
+  "en": "Barcelona"
+ },
+ "center": [
+  41.3909,
+  2.1615
+ ],
+ "pois": [
+  {
+   "id": "r9194723",
+   "name": {
+    "de": "Sagrada Família",
+    "tr": "Sagrada Família",
+    "en": "Basilica of the Holy Family"
+   },
+   "lat": 41.4035,
+   "lon": 2.17428,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 100,
+   "visit": 40,
+   "hours": "Nov-Feb: Mo-Sa 09:00-18:00, Su 10:30-18:00; Mar-Oct: Mo-Fr 09:00-19:00, Sa 09:00-18:00, Su 10:30-19:00; Apr-Sep: Mo-Fr 09:00-20:00, Sa 09:00-18:00, Su 10:30-20:00; Dec 25,Dec 26,Jan 01,Jan 06 09:00-14:00; PH off",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      630,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://sagradafamilia.org/",
+   "wikidata": "Q48435"
+  },
+  {
+   "id": "w34607291",
+   "name": {
+    "de": "Camp Nou",
+    "tr": "Camp Nou",
+    "en": "Camp Nou"
+   },
+   "lat": 41.38089,
+   "lon": 2.12281,
+   "cats": [
+    "monument"
+   ],
+   "pop": 94,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q159848"
+  },
+  {
+   "id": "w66713401",
+   "name": {
+    "de": "Park Güell",
+    "tr": "Güell Parkı",
+    "en": "Park Guell"
+   },
+   "lat": 41.4142,
+   "lon": 2.1516,
+   "cats": [
+    "history",
+    "monument",
+    "park"
+   ],
+   "pop": 84,
+   "visit": 45,
+   "hours": "Jan 01-Mar 24,Oct 28-Dec 31: 08:30-18:15; Mar 25-Apr 29: 08:00-20:30; Apr 30-Aug 26: 08:00-21:30",
+   "week": [
+    [
+     [
+      510,
+      1095
+     ]
+    ],
+    [
+     [
+      510,
+      1095
+     ]
+    ],
+    [
+     [
+      510,
+      1095
+     ]
+    ],
+    [
+     [
+      510,
+      1095
+     ]
+    ],
+    [
+     [
+      510,
+      1095
+     ]
+    ],
+    [
+     [
+      510,
+      1095
+     ]
+    ],
+    [
+     [
+      510,
+      1095
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.parkguell.cat/",
+   "wikidata": "Q212867"
+  },
+  {
+   "id": "w377216661",
+   "name": {
+    "de": "Palau de la Música Catalana",
+    "tr": "Música Catalana Sarayı",
+    "en": "Palau de la Música Catalana"
+   },
+   "lat": 41.38758,
+   "lon": 2.17522,
+   "cats": [
+    "monument"
+   ],
+   "pop": 77,
+   "visit": 25,
+   "hours": "Mo-Su 09:00-15:30",
+   "week": [
+    [
+     [
+      540,
+      930
+     ]
+    ],
+    [
+     [
+      540,
+      930
+     ]
+    ],
+    [
+     [
+      540,
+      930
+     ]
+    ],
+    [
+     [
+      540,
+      930
+     ]
+    ],
+    [
+     [
+      540,
+      930
+     ]
+    ],
+    [
+     [
+      540,
+      930
+     ]
+    ],
+    [
+     [
+      540,
+      930
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.palaumusica.cat/",
+   "wikidata": "Q327940"
+  },
+  {
+   "id": "r3298476",
+   "name": {
+    "de": "Kathedrale von Barcelona",
+    "tr": "Barselona Katedrali",
+    "en": "Cathedral of Santa Eulalia"
+   },
+   "lat": 41.38393,
+   "lon": 2.17635,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 80,
+   "visit": 30,
+   "hours": "Mo-Fr 09:30-18:30; Sa 09:30-17:15; Su,PH 14:00-17:00",
+   "week": [
+    [
+     [
+      570,
+      1110
+     ]
+    ],
+    [
+     [
+      570,
+      1110
+     ]
+    ],
+    [
+     [
+      570,
+      1110
+     ]
+    ],
+    [
+     [
+      570,
+      1110
+     ]
+    ],
+    [
+     [
+      570,
+      1110
+     ]
+    ],
+    [
+     [
+      570,
+      1035
+     ]
+    ],
+    [
+     [
+      840,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.catedralbcn.org/",
+   "wikidata": "Q17155"
+  },
+  {
+   "id": "w126336685",
+   "name": {
+    "de": "La Rambla",
+    "tr": "La Rambla, Barselona",
+    "en": "La Rambla"
+   },
+   "lat": 41.3791,
+   "lon": 2.17508,
+   "cats": [
+    "monument"
+   ],
+   "pop": 77,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q850593"
+  },
+  {
+   "id": "r7422813",
+   "name": {
+    "de": "Hospital de la Santa Creu i Sant Pau",
+    "tr": "Sant Pau Hastanesi",
+    "en": "Hospital de Sant Pau"
+   },
+   "lat": 41.41398,
+   "lon": 2.17422,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 75,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q507282"
+  },
+  {
+   "id": "n14075577293",
+   "name": {
+    "de": "Museu Nacional d’Art de Catalunya",
+    "tr": "Katalonya Ulusal Sanat Müzesi",
+    "en": "National Art Museum of Catalonia"
+   },
+   "lat": 41.3686,
+   "lon": 2.15346,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 72,
+   "visit": 90,
+   "hours": "Tu-Sa 10:00-18:00; Su 10:00-15:00; May-Sep: Tu-Sa 10:00-20:00; PH off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museunacional.cat/",
+   "wikidata": "Q861252"
+  },
+  {
+   "id": "w132514125",
+   "name": {
+    "de": "Casa Vicens",
+    "tr": "Casa Vicens",
+    "en": "Casa Vicens"
+   },
+   "lat": 41.4035,
+   "lon": 2.15063,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 73,
+   "visit": 40,
+   "hours": "PH,Mo-Su 10:00-20:00; Dec 25,Jan 01,Jan 06: off",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://casavicens.org/",
+   "wikidata": "Q746333"
+  },
+  {
+   "id": "w188938001",
+   "name": {
+    "de": "Museu Picasso",
+    "tr": "Barselona Picasso Müzesi",
+    "en": "Picasso Museum"
+   },
+   "lat": 41.3851,
+   "lon": 2.18124,
+   "cats": [
+    "museum"
+   ],
+   "pop": 71,
+   "visit": 90,
+   "hours": "Jan 1, May 1, Jun 24, Dec 25 off; Tu, We, Su 09:00-20:00; Th-Sa 09:00-21:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://museupicassobcn.cat",
+   "wikidata": "Q1050032"
+  },
+  {
+   "id": "n1711549185",
+   "name": {
+    "de": "Eixample",
+    "tr": "Eixample",
+    "en": "Eixample"
+   },
+   "lat": 41.39369,
+   "lon": 2.16366,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 74,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/eixample/ca",
+   "wikidata": "Q64124"
+  },
+  {
+   "id": "w166565579",
+   "name": {
+    "de": "Palau Güell",
+    "tr": "Güell Sarayı",
+    "en": "Palau Güell"
+   },
+   "lat": 41.37881,
+   "lon": 2.17423,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 73,
+   "visit": 120,
+   "hours": "Apr-Oct: 10:00-20:00; Nov-Mar: 10:00-17:30",
+   "week": [
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://inici.palauguell.cat/",
+   "wikidata": "Q597051"
+  },
+  {
+   "id": "n1712867645",
+   "name": {
+    "de": "Tibidabo",
+    "tr": "el Tibidabo",
+    "en": "Tibidabo"
+   },
+   "lat": 41.42237,
+   "lon": 2.11926,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 73,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q658271"
+  },
+  {
+   "id": "n10925234224",
+   "name": {
+    "de": "Ciutat Vella",
+    "tr": "Ciutat Vella",
+    "en": "Ciutat Vella"
+   },
+   "lat": 41.38198,
+   "lon": 2.18042,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 69,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/ciutatvella/ca",
+   "wikidata": "Q941385"
+  },
+  {
+   "id": "w51260215",
+   "name": {
+    "de": "Santa Maria del Mar",
+    "tr": "Santa Maria del Mar, Barselona",
+    "en": "Santa Maria del Mar"
+   },
+   "lat": 41.3838,
+   "lon": 2.182,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 71,
+   "visit": 30,
+   "hours": "Mo-Su 10:00-20:30",
+   "week": [
+    [
+     [
+      600,
+      1230
+     ]
+    ],
+    [
+     [
+      600,
+      1230
+     ]
+    ],
+    [
+     [
+      600,
+      1230
+     ]
+    ],
+    [
+     [
+      600,
+      1230
+     ]
+    ],
+    [
+     [
+      600,
+      1230
+     ]
+    ],
+    [
+     [
+      600,
+      1230
+     ]
+    ],
+    [
+     [
+      600,
+      1230
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.santamariadelmarbarcelona.org/",
+   "wikidata": "Q908802"
+  },
+  {
+   "id": "w67917935",
+   "name": {
+    "de": "Barcelona-Pavillon",
+    "tr": "Barselona Pavyonu",
+    "en": "German Pavilion, Barcelona"
+   },
+   "lat": 41.37055,
+   "lon": 2.14996,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 73,
+   "visit": 40,
+   "hours": "Mar-Oct 10:00-20:00; Nov-Feb 10:00-18:00; Dec 25 off",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://miesbcn.com/ca/el-pavello/",
+   "wikidata": "Q807915"
+  },
+  {
+   "id": "n1433947776",
+   "name": {
+    "de": "Gotisches Viertel",
+    "tr": "Gothic Quarter",
+    "en": "Gothic Quarter"
+   },
+   "lat": 41.38384,
+   "lon": 2.17451,
+   "cats": [
+    "history",
+    "quarter"
+   ],
+   "pop": 73,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/ciutatvella/ca/el-districte-i-els-seus-barris/el-gotic",
+   "wikidata": "Q17154"
+  },
+  {
+   "id": "n1710349120",
+   "name": {
+    "de": "Montjuïc",
+    "tr": "Montjuïc",
+    "en": "Montjuïc"
+   },
+   "lat": 41.36476,
+   "lon": 2.15423,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 74,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1122701"
+  },
+  {
+   "id": "n5337055959",
+   "name": {
+    "de": "FC Barcelona Museum",
+    "tr": "FC Barcelona Müzesi",
+    "en": "FC Barcelona Museum"
+   },
+   "lat": 41.38039,
+   "lon": 2.12064,
+   "cats": [
+    "museum"
+   ],
+   "pop": 63,
+   "visit": 90,
+   "hours": "09:00-19:00; Dec 25,Jan 01 off",
+   "week": [
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.fcbarcelona.com/tour/buy-tickets",
+   "wikidata": "Q616238"
+  },
+  {
+   "id": "n10921904365",
+   "name": {
+    "de": "Barcelona/Gràcia",
+    "tr": "Gracia",
+    "en": "Gràcia"
+   },
+   "lat": 41.40658,
+   "lon": 2.15828,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 66,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/gracia/ca",
+   "wikidata": "Q852697"
+  },
+  {
+   "id": "n11022309564",
+   "name": {
+    "de": "Sants-Montjuïc",
+    "tr": "Sants-Montjuic",
+    "en": "Sants-Montjuïc"
+   },
+   "lat": 41.36727,
+   "lon": 2.14376,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 63,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/sants-montjuic/ca",
+   "wikidata": "Q753075"
+  },
+  {
+   "id": "w377875377",
+   "name": {
+    "de": "Triumpfbogen",
+    "tr": "Zafer Takı, Barselona",
+    "en": "Triumphal Arch"
+   },
+   "lat": 41.39104,
+   "lon": 2.18064,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 73,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q631075"
+  },
+  {
+   "id": "n11022315595",
+   "name": {
+    "de": "Sarrià-Sant Gervasi",
+    "tr": "Sarria-Sant Gervasi",
+    "en": "Sarrià-Sant Gervasi"
+   },
+   "lat": 41.40226,
+   "lon": 2.13046,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 65,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/sarria-santgervasi/ca",
+   "wikidata": "Q1765582"
+  },
+  {
+   "id": "w10426929",
+   "name": {
+    "de": "Gran Teatre del Liceu",
+    "tr": "Gran Teatre del Liceu",
+    "en": "Gran Teatre del Liceu"
+   },
+   "lat": 41.38013,
+   "lon": 2.17341,
+   "cats": [
+    "monument"
+   ],
+   "pop": 66,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.liceubarcelona.cat/",
+   "wikidata": "Q1130050"
+  },
+  {
+   "id": "w36930946",
+   "name": {
+    "de": "Museu d’Art Contemporani de Barcelona",
+    "tr": "Barselona Çağdaş Sanat Müzesi",
+    "en": "Barcelona Museum of Contemporary Art"
+   },
+   "lat": 41.3831,
+   "lon": 2.16675,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": "Mo,We-Fr 11:00-19:30; Sa 10:00-20:00; Su,PH 10:00-15:00",
+   "week": [
+    [
+     [
+      660,
+      1170
+     ]
+    ],
+    [],
+    [
+     [
+      660,
+      1170
+     ]
+    ],
+    [
+     [
+      660,
+      1170
+     ]
+    ],
+    [
+     [
+      660,
+      1170
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.macba.cat/",
+   "wikidata": "Q1067140"
+  },
+  {
+   "id": "n1711838540",
+   "name": {
+    "de": "Les Corts",
+    "tr": "Les Corts",
+    "en": "Les Corts"
+   },
+   "lat": 41.38725,
+   "lon": 2.12054,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 64,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/lescorts/ca",
+   "wikidata": "Q959944"
+  },
+  {
+   "id": "r6288735",
+   "name": {
+    "de": "Mercat de la Boqueria",
+    "tr": "La Boqueria",
+    "en": "La Boqueria"
+   },
+   "lat": 41.38173,
+   "lon": 2.17158,
+   "cats": [
+    "monument",
+    "market",
+    "food"
+   ],
+   "pop": 67,
+   "visit": 45,
+   "hours": "Mo-Sa 08:00-20:30",
+   "week": [
+    [
+     [
+      480,
+      1230
+     ]
+    ],
+    [
+     [
+      480,
+      1230
+     ]
+    ],
+    [
+     [
+      480,
+      1230
+     ]
+    ],
+    [
+     [
+      480,
+      1230
+     ]
+    ],
+    [
+     [
+      480,
+      1230
+     ]
+    ],
+    [
+     [
+      480,
+      1230
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.boqueria.barcelona/",
+   "wikidata": "Q1334899"
+  },
+  {
+   "id": "n11022239709",
+   "name": {
+    "de": "Horta-Guinardó",
+    "tr": "Horta-Guinardo",
+    "en": "Horta-Guinardó"
+   },
+   "lat": 41.42588,
+   "lon": 2.15328,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 60,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/horta-guinardo/ca",
+   "wikidata": "Q1771488"
+  },
+  {
+   "id": "n1433947858",
+   "name": {
+    "de": "El Raval",
+    "tr": "El Raval",
+    "en": "El Raval"
+   },
+   "lat": 41.37985,
+   "lon": 2.16868,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 68,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/ciutatvella/ca/el-districte-i-els-seus-barris/el-raval",
+   "wikidata": "Q1758503"
+  },
+  {
+   "id": "n10937094653",
+   "name": {
+    "de": "Sant Martí",
+    "tr": "Sant Marti",
+    "en": "Sant Martí"
+   },
+   "lat": 41.40841,
+   "lon": 2.20319,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 62,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/santmarti/ca",
+   "wikidata": "Q250935"
+  },
+  {
+   "id": "w35816134",
+   "name": {
+    "de": "Font Màgica",
+    "tr": "Montjuïc Büyülü Çeşmesi",
+    "en": "Magic Fountain of Montjuïc"
+   },
+   "lat": 41.37116,
+   "lon": 2.15174,
+   "cats": [
+    "history",
+    "monument",
+    "water"
+   ],
+   "pop": 65,
+   "visit": 45,
+   "hours": "Apr 01-May 31: Fr,Sa 21:00-22:00; Jun 01-Sep 30: We-Su 21:30-22:30; Oct 01-31: Th-Sa 21:00-22:00; Nov 01-Jan 06,Mar 01-31: Th-Sa 20:00-21:00; PH off",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      1200,
+      1260
+     ]
+    ],
+    [
+     [
+      1200,
+      1260
+     ]
+    ],
+    [
+     [
+      1200,
+      1260
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1414600"
+  },
+  {
+   "id": "r271463",
+   "name": {
+    "de": "Parc de la Ciutadella",
+    "tr": "Ciutadella Parkı",
+    "en": "Parc de la Ciutadella"
+   },
+   "lat": 41.38826,
+   "lon": 2.18638,
+   "cats": [
+    "park"
+   ],
+   "pop": 69,
+   "visit": 45,
+   "hours": "Mo-Su,PH 10:00-22:30",
+   "week": [
+    [
+     [
+      600,
+      1350
+     ]
+    ],
+    [
+     [
+      600,
+      1350
+     ]
+    ],
+    [
+     [
+      600,
+      1350
+     ]
+    ],
+    [
+     [
+      600,
+      1350
+     ]
+    ],
+    [
+     [
+      600,
+      1350
+     ]
+    ],
+    [
+     [
+      600,
+      1350
+     ]
+    ],
+    [
+     [
+      600,
+      1350
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.barcelona.cat/ca/que-pots-fer-a-bcn/parcs-i-jardins/parc-de-la-ciutadella-92086011921",
+   "wikidata": "Q301135"
+  },
+  {
+   "id": "w126451774",
+   "name": {
+    "de": "Monument a Colom",
+    "tr": "Columbus Anıtı",
+    "en": "Columbus Monument"
+   },
+   "lat": 41.3758,
+   "lon": 2.17777,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 68,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://thisisbarcelona.com/ca/tickets/monumento-mirador-colom",
+   "wikidata": "Q2288815"
+  },
+  {
+   "id": "w652514118",
+   "name": {
+    "de": "Fabra-Observatorium",
+    "tr": "Observatori Fabra",
+    "en": "Fabra Observatory"
+   },
+   "lat": 41.4184,
+   "lon": 2.12408,
+   "cats": [
+    "monument"
+   ],
+   "pop": 59,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://observatorifabra.cat",
+   "wikidata": "Q1373728"
+  },
+  {
+   "id": "r271464",
+   "name": {
+    "de": "Zoo Barcelona",
+    "tr": "Parc Zoològic de Barcelona",
+    "en": "Barcelona Zoo"
+   },
+   "lat": 41.38802,
+   "lon": 2.18937,
+   "cats": [
+    "park"
+   ],
+   "pop": 62,
+   "visit": 45,
+   "hours": "Mo-Su,PH 10:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.zoobarcelona.cat/",
+   "wikidata": "Q220013"
+  },
+  {
+   "id": "n1433944928",
+   "name": {
+    "de": "La Barceloneta",
+    "tr": "La Barceloneta",
+    "en": "La Barceloneta"
+   },
+   "lat": 41.38065,
+   "lon": 2.18993,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 66,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/ciutatvella/ca/el-districte-i-els-seus-barris/la-barceloneta",
+   "wikidata": "Q377070"
+  },
+  {
+   "id": "n1643199193",
+   "name": {
+    "de": "Historisches Museum der Stadt Barcelona",
+    "tr": "Barselona Tarihi Müzesi",
+    "en": "Museu d'Història de Barcelona"
+   },
+   "lat": 41.38392,
+   "lon": 2.17768,
+   "cats": [
+    "museum"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "Mo-Sa 10:00-19:00; Su 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.barcelona.cat/museuhistoria/",
+   "wikidata": "Q3571337"
+  },
+  {
+   "id": "w40547571",
+   "name": {
+    "de": "Poble Espanyol",
+    "tr": "Poble Espanyol",
+    "en": "Poble Espanyol"
+   },
+   "lat": 41.36865,
+   "lon": 2.1485,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 64,
+   "visit": 90,
+   "hours": "Mo 10:00-20:00; Tu-Su,PH 10:00-24:00; Jan 07-Feb 05 Tu-Th 10:00-20:00; Dec 25 10:00-14:00; Dec 26 10:00-24:00; Jan 01 13:00-24:00; Jan 06 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://poble-espanyol.com/",
+   "wikidata": "Q1062480"
+  },
+  {
+   "id": "w646565236",
+   "name": {
+    "de": "Aquarium Barcelona",
+    "tr": "l'Aquàrium de Barcelona",
+    "en": "Aquarium Barcelona"
+   },
+   "lat": 41.37684,
+   "lon": 2.18442,
+   "cats": [
+    "park"
+   ],
+   "pop": 60,
+   "visit": 45,
+   "hours": "Mo-Fr 10:00-19:00; Sa,Su,PH 10:00-20:00; Jul 01-Sep 06 10:00-21:00; Sep 07-Oct 31,Dec 25-Jan 02,Jan 06,Jan 07,Mar 30,Mar 31,Apr 01-Jun 30 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.aquariumbcn.com/",
+   "wikidata": "Q1200948"
+  },
+  {
+   "id": "w163393541",
+   "name": {
+    "de": "Torre de comunicacions de Montjuïc",
+    "tr": "Torre de Comunicacions de Montjuïc",
+    "en": "Montjuïc Communications Tower"
+   },
+   "lat": 41.36428,
+   "lon": 2.15061,
+   "cats": [
+    "monument"
+   ],
+   "pop": 62,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q202530"
+  },
+  {
+   "id": "w167056918",
+   "name": {
+    "de": "Museu de la Xocolata",
+    "tr": "Barselona Çikolata Müzesi",
+    "en": "Museu de la Xocolata"
+   },
+   "lat": 41.38711,
+   "lon": 2.18173,
+   "cats": [
+    "museum"
+   ],
+   "pop": 53,
+   "visit": 90,
+   "hours": "Mo-Sa 10:00-19:00; Su 10:00-15:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.museuxocolata.cat/",
+   "wikidata": "Q2890127"
+  },
+  {
+   "id": "n1711593053",
+   "name": {
+    "de": "Poblenou",
+    "tr": "El Poblenou",
+    "en": "El Poblenou"
+   },
+   "lat": 41.40053,
+   "lon": 2.20173,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 60,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/santmarti/ca/el-districte-i-els-seus-barris/el-poblenou",
+   "wikidata": "Q1404773"
+  },
+  {
+   "id": "w625295824",
+   "name": {
+    "de": "Parròquia Basílica de Santa Maria del Pi",
+    "tr": "Santa Maria del Pi Bazilikası, Barselona",
+    "en": "Basilica of Our Lady of the Pine Tree"
+   },
+   "lat": 41.38204,
+   "lon": 2.17392,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 61,
+   "visit": 30,
+   "hours": "Mo-Th 18:00-20:00; Fr,Sa 09:30-11:00, 18:00-20:00; Su,PH 11:00-13:00",
+   "week": [
+    [
+     [
+      1080,
+      1200
+     ]
+    ],
+    [
+     [
+      1080,
+      1200
+     ]
+    ],
+    [
+     [
+      1080,
+      1200
+     ]
+    ],
+    [
+     [
+      1080,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      660
+     ],
+     [
+      1080,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      660
+     ],
+     [
+      1080,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      780
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.basilicadelpi.cat",
+   "wikidata": "Q2293331"
+  },
+  {
+   "id": "n14080861534",
+   "name": {
+    "de": "Museu Marítim de Barcelona",
+    "tr": "Barselona Denizcilik Müzesi",
+    "en": "Maritime Museum of Barcelona"
+   },
+   "lat": 41.3755,
+   "lon": 2.17643,
+   "cats": [
+    "museum"
+   ],
+   "pop": 57,
+   "visit": 90,
+   "hours": "Mo-Su,PH 10:00-20:00; Dec 24,Dec 31 10:00-15:00; Dec 25,Dec 26,Jan 01,Jan 06 off",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mmb.cat/",
+   "wikidata": "Q1286354"
+  },
+  {
+   "id": "w106403806",
+   "name": {
+    "de": "Bellesguard",
+    "tr": "Torre Bellesguard",
+    "en": "Bellesguard"
+   },
+   "lat": 41.40957,
+   "lon": 2.12684,
+   "cats": [
+    "monument"
+   ],
+   "pop": 59,
+   "visit": 25,
+   "hours": "PH,Tu-Su 10:00-15:00; Dec 25,Dec 26,Jan 01,Jan 06: closed",
+   "week": [
+    [],
+    [
+     [
+      600,
+      900
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://bellesguardgaudi.com/",
+   "wikidata": "Q815935"
+  },
+  {
+   "id": "w126856515",
+   "name": {
+    "de": "Casa-Museu Gaudí",
+    "tr": "Casa Museu Gaudí",
+    "en": "Gaudi House Museum"
+   },
+   "lat": 41.41442,
+   "lon": 2.15357,
+   "cats": [
+    "museum"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "Oct-Mar: 10:00-18:00; Apr-Sep: 09:00-20:00; Jan 01,Jan 06,Dec 25,Dec 26: 10:00-14:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1968399"
+  },
+  {
+   "id": "w248742203",
+   "name": {
+    "de": "Cosmocaixa",
+    "tr": "CosmoCaixa Barcelona",
+    "en": "CosmoCaixa Barcelona"
+   },
+   "lat": 41.41253,
+   "lon": 2.13156,
+   "cats": [
+    "museum"
+   ],
+   "pop": 59,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-20:00; Dec 24,Dec 31,Jan 05: 10:00-18:00; Dec 25,Jan 01,Jan 06: off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://cosmocaixa.es",
+   "wikidata": "Q2625747"
+  },
+  {
+   "id": "w486759610",
+   "name": {
+    "de": "Temple Expiatori del Sagrat Cor",
+    "tr": "Expiatori del Sagrat Cor Kilisesi",
+    "en": "National Expiatory Basilica of the Sacred Heart of Jesus"
+   },
+   "lat": 41.42209,
+   "lon": 2.11875,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 65,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://tibidabo.salesianos.edu/",
+   "wikidata": "Q1189293"
+  },
+  {
+   "id": "w679019157",
+   "name": {
+    "de": "Casa Lleó Morera",
+    "tr": "Casa Lleó Morera",
+    "en": "Casa Lleó Morera"
+   },
+   "lat": 41.39112,
+   "lon": 2.16523,
+   "cats": [
+    "monument"
+   ],
+   "pop": 60,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.casalleomorera.com/en/",
+   "wikidata": "Q2330791"
+  },
+  {
+   "id": "r19658818",
+   "name": {
+    "de": "Castell de Montjuïc",
+    "tr": "Montjuïc Kalesi",
+    "en": "Montjuïc Castle"
+   },
+   "lat": 41.3627,
+   "lon": 2.16478,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 65,
+   "visit": 120,
+   "hours": "Nov 01-Feb 28 10:00-18:00; Mar 01-Oct 31 10:00-20:00; Dec 25,Jan 01 off; PH off",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/castelldemontjuic/ca",
+   "wikidata": "Q2500125"
+  },
+  {
+   "id": "w541071062",
+   "name": {
+    "de": "Königlicher Platz",
+    "tr": "Reial Meydanı",
+    "en": "Royal Square"
+   },
+   "lat": 41.38009,
+   "lon": 2.17527,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 60,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1519964"
+  },
+  {
+   "id": "r18708616",
+   "name": {
+    "de": "Plaça del Rei",
+    "tr": "Rei Meydanı",
+    "en": "plaça del Rei"
+   },
+   "lat": 41.38413,
+   "lon": 2.17741,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 58,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2067174"
+  },
+  {
+   "id": "n13705862681",
+   "name": {
+    "de": "Sant Pere, Santa Caterina i la Ribera",
+    "tr": "Sant Pere, Santa Caterina i la Ribera",
+    "en": "Sant Pere, Santa Caterina i la Ribera"
+   },
+   "lat": 41.38691,
+   "lon": 2.18061,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 52,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/ciutatvella/ca/el-districte-i-els-seus-barris/sant-pere-santa-caterina-i-la-ribera",
+   "wikidata": "Q2442135"
+  },
+  {
+   "id": "w132533806",
+   "name": {
+    "de": "Palau de la Virreina",
+    "tr": "Virreina Sarayı",
+    "en": "Virreina Palace"
+   },
+   "lat": 41.38235,
+   "lon": 2.17153,
+   "cats": [
+    "museum"
+   ],
+   "pop": 52,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1798216"
+  },
+  {
+   "id": "w311546101",
+   "name": {
+    "de": "Basílica de la Mercè",
+    "tr": "Basílica de la Mercè",
+    "en": "Basilica of Our Lady of Mercy"
+   },
+   "lat": 41.3796,
+   "lon": 2.1797,
+   "cats": [
+    "religion"
+   ],
+   "pop": 56,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2037732"
+  },
+  {
+   "id": "w1091176334",
+   "name": {
+    "de": "Drassanes Reials de Barcelona",
+    "tr": "Drassanes Reials de Barcelona",
+    "en": "Barcelona Royal Shipyard"
+   },
+   "lat": 41.37531,
+   "lon": 2.17586,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 56,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q263924"
+  },
+  {
+   "id": "r2874767",
+   "name": {
+    "de": "Palau de la Generalitat de Catalunya",
+    "tr": "Generalitat Sarayı",
+    "en": "Palau de la Generalitat"
+   },
+   "lat": 41.38311,
+   "lon": 2.17632,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 58,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q599118"
+  },
+  {
+   "id": "n1711851640",
+   "name": {
+    "de": "Pedralbes",
+    "tr": "Pedralbes",
+    "en": "Pedralbes"
+   },
+   "lat": 41.39014,
+   "lon": 2.11222,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 55,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/lescorts/ca/el-districte-i-els-seus-barris/pedralbes",
+   "wikidata": "Q2562684"
+  },
+  {
+   "id": "n2136227451",
+   "name": {
+    "de": "Hemp Museum Gallery",
+    "tr": "Museu de la Marihuana",
+    "en": "Hash Marihuana & Hemp Museum"
+   },
+   "lat": 41.38081,
+   "lon": 2.18012,
+   "cats": [
+    "museum"
+   ],
+   "pop": 48,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://hempmuseumgallery.com/",
+   "wikidata": "Q11682430"
+  },
+  {
+   "id": "w217475661",
+   "name": {
+    "de": "CaixaForum Barcelona",
+    "tr": "CaixaForum Barcelona",
+    "en": "CaixaForum Barcelona"
+   },
+   "lat": 41.37148,
+   "lon": 2.14936,
+   "cats": [
+    "museum"
+   ],
+   "pop": 54,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-20:00; Jul-Aug: We 10:00-23:00; Dec 24,Dec 31,Jan 05: 10:00-18:00; Dec 25,Jan 01,Jan 06: off",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://caixaforum.es/barcelona",
+   "wikidata": "Q960115"
+  },
+  {
+   "id": "n1375988907",
+   "name": {
+    "de": "Vila de Gràcia",
+    "tr": "Vila de Gràcia",
+    "en": "Vila de Gràcia"
+   },
+   "lat": 41.40318,
+   "lon": 2.15717,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 55,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/gracia/ca/el-districte-i-els-seus-barris/vila-de-gracia",
+   "wikidata": "Q2741611"
+  },
+  {
+   "id": "n1483892443",
+   "name": {
+    "de": "Güell Pavillons",
+    "tr": "Porta Gaudí de la Facultat de Farmàcia i Ciències de l'Alimentació",
+    "en": "Güell Pavilions"
+   },
+   "lat": 41.38597,
+   "lon": 2.12238,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 56,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://museuvirtual.ub.edu/objecte/arqub-002/",
+   "wikidata": "Q595553"
+  },
+  {
+   "id": "n1620534920",
+   "name": {
+    "de": "L''Antiga Esquerra de l'Eixample",
+    "tr": "L'Antiga Esquerra de l'Eixample",
+    "en": "L'Antiga Esquerra de l'Eixample"
+   },
+   "lat": 41.39,
+   "lon": 2.155,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 51,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/eixample/ca/el-districte-i-els-seus-barris/lantiga-esquerra-de-leixample",
+   "wikidata": "Q3291762"
+  },
+  {
+   "id": "n1710349124",
+   "name": {
+    "de": "Sant Antoni",
+    "tr": "Sant Antoni",
+    "en": "Sant Antoni"
+   },
+   "lat": 41.37841,
+   "lon": 2.16177,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 54,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/eixample/ca/el-districte-i-els-seus-barris/sant-antoni",
+   "wikidata": "Q720994"
+  },
+  {
+   "id": "n1710349125",
+   "name": {
+    "de": "Sants",
+    "tr": "Sants",
+    "en": "Sants"
+   },
+   "lat": 41.37533,
+   "lon": 2.13491,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 55,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/sants-montjuic/ca/el-districte-i-els-seus-barris/sants",
+   "wikidata": "Q2476184"
+  },
+  {
+   "id": "n1711549186",
+   "name": {
+    "de": "el Fort Pienc",
+    "tr": "Fort Pienc",
+    "en": "Fort Pienc"
+   },
+   "lat": 41.39592,
+   "lon": 2.18232,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 54,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/eixample/ca/el-districte-i-els-seus-barris/el-fort-pienc",
+   "wikidata": "Q2107762"
+  },
+  {
+   "id": "n1711795080",
+   "name": {
+    "de": "Sarrià",
+    "tr": "Sarrià",
+    "en": "Sarrià"
+   },
+   "lat": 41.39939,
+   "lon": 2.11838,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 53,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/sarria-santgervasi/ca/el-districte-i-els-seus-barris/sarria",
+   "wikidata": "Q3043699"
+  },
+  {
+   "id": "n1962723905",
+   "name": {
+    "de": "Museu Tàpies",
+    "tr": "Tàpies Müzesi",
+    "en": "Tàpies Museum"
+   },
+   "lat": 41.39162,
+   "lon": 2.16366,
+   "cats": [
+    "museum"
+   ],
+   "pop": 50,
+   "visit": 90,
+   "hours": "Tu-Sa 10:00-19:00; Su 10:00-15:00; Jan 1 off; Jan 6 off; Dec 25 off; Dec 26 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://museutapies.org/",
+   "wikidata": "Q2447148"
+  },
+  {
+   "id": "n2875927736",
+   "name": {
+    "de": "la Sagrera",
+    "tr": "La Sagrera",
+    "en": "La Sagrera"
+   },
+   "lat": 41.42375,
+   "lon": 2.18958,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 50,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/santandreu/ca/el-districte-i-els-seus-barris/la-sagrera",
+   "wikidata": "Q3773462"
+  },
+  {
+   "id": "n3170159038",
+   "name": {
+    "de": "la Dreta de l'Eixample",
+    "tr": "Dreta de l'Eixample",
+    "en": "Dreta de l'Eixample"
+   },
+   "lat": 41.39684,
+   "lon": 2.16875,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 52,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/eixample/ca/el-districte-i-els-seus-barris/la-dreta-de-leixample",
+   "wikidata": "Q1904302"
+  },
+  {
+   "id": "n13705862675",
+   "name": {
+    "de": "Les Corts",
+    "tr": "Les Corts",
+    "en": "Les Corts"
+   },
+   "lat": 41.38676,
+   "lon": 2.13429,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 47,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/lescorts/ca/el-districte-i-els-seus-barris/les-corts",
+   "wikidata": "Q3296693"
+  },
+  {
+   "id": "r1819559",
+   "name": {
+    "de": "Quatre Columnes",
+    "tr": "Dört Sütun",
+    "en": "The Four Columns"
+   },
+   "lat": 41.37065,
+   "lon": 2.15208,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 53,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1518215"
+  },
+  {
+   "id": "n1620538384",
+   "name": {
+    "de": "La Nova Esquerra de l'Eixample",
+    "tr": "La Nova Esquerra de l'Eixample",
+    "en": "La Nova Esquerra de l'Eixample"
+   },
+   "lat": 41.38339,
+   "lon": 2.149,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 49,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/eixample/ca/el-districte-i-els-seus-barris/la-nova-esquerra-de-leixample",
+   "wikidata": "Q1026658"
+  },
+  {
+   "id": "n1711539774",
+   "name": {
+    "de": "La Ribera",
+    "tr": "la Ribera",
+    "en": "La Ribera"
+   },
+   "lat": 41.38484,
+   "lon": 2.18287,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 52,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q612854"
+  },
+  {
+   "id": "n1711551976",
+   "name": {
+    "de": "la Sagrada Família",
+    "tr": "Sagrada Família",
+    "en": "Sagrada Família"
+   },
+   "lat": 41.40444,
+   "lon": 2.17486,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 53,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/eixample/ca/el-districte-i-els-seus-barris/la-sagrada-familia",
+   "wikidata": "Q2470217"
+  },
+  {
+   "id": "n1711759440",
+   "name": {
+    "de": "el Besòs i el Maresme",
+    "tr": "El Besòs i el Maresme",
+    "en": "El Besòs i el Maresme"
+   },
+   "lat": 41.41508,
+   "lon": 2.2123,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 47,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/santmarti/ca/el-districte-i-els-seus-barris/el-besos-i-el-maresme",
+   "wikidata": "Q2390761"
+  },
+  {
+   "id": "n1711772437",
+   "name": {
+    "de": "El Clot",
+    "tr": "El Clot",
+    "en": "El Clot"
+   },
+   "lat": 41.40995,
+   "lon": 2.19082,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 52,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/santmarti/ca/el-districte-i-els-seus-barris/el-clot",
+   "wikidata": "Q2979686"
+  },
+  {
+   "id": "n1711844725",
+   "name": {
+    "de": "la Maternitat i Sant Ramon",
+    "tr": "La Maternitat i Sant Ramon",
+    "en": "La Maternitat i Sant Ramon"
+   },
+   "lat": 41.38126,
+   "lon": 2.12085,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 47,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/lescorts/ca/el-districte-i-els-seus-barris/la-maternitat-i-sant-ramon",
+   "wikidata": "Q3297056"
+  },
+  {
+   "id": "n1375988902",
+   "name": {
+    "de": "el Carmel",
+    "tr": "El Carmel",
+    "en": "El Carmel"
+   },
+   "lat": 41.42157,
+   "lon": 2.1558,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 51,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/horta-guinardo/ca/el-districte-i-els-seus-barris/el-carmel",
+   "wikidata": "Q3319498"
+  },
+  {
+   "id": "n1710349123",
+   "name": {
+    "de": "el Poble-sec",
+    "tr": "El Poble-sec",
+    "en": "El Poble-sec"
+   },
+   "lat": 41.37281,
+   "lon": 2.16197,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 51,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/sants-montjuic/ca/el-districte-i-els-seus-barris/el-poble-sec",
+   "wikidata": "Q980253"
+  },
+  {
+   "id": "n1710758988",
+   "name": {
+    "de": "Diagonal Mar i el Front Marítim del Poblenou",
+    "tr": "Diagonal Mar i el Front Marítim del Poblenou",
+    "en": "Diagonal Mar i el Front Marítim del Poblenou"
+   },
+   "lat": 41.40523,
+   "lon": 2.21335,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 28,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/santmarti/ca/el-districte-i-els-seus-barris/diagonal-mar-i-el-front-maritim-del-poblenou",
+   "wikidata": "Q2736444"
+  },
+  {
+   "id": "n1711578889",
+   "name": {
+    "de": "Olympisches Dorf",
+    "tr": "La Vila Olímpica del Poblenou",
+    "en": "La Vila Olímpica del Poblenou"
+   },
+   "lat": 41.38987,
+   "lon": 2.19685,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 28,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/santmarti/ca/el-districte-i-els-seus-barris/la-vila-olimpica-del-poblenou",
+   "wikidata": "Q1167101"
+  },
+  {
+   "id": "n2456223233",
+   "name": {
+    "de": "Augustus-Tempel",
+    "tr": "Temple d'August",
+    "en": "Temple of Augustus in Barcelona"
+   },
+   "lat": 41.38337,
+   "lon": 2.17723,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": "Mo 10:00-14:00; Tu-Sa 10:00-19:00; Su 10:00-20:00; Jan 01,May 01,Jun 24,Dec 25 off; PH off",
+   "week": [
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.barcelona.cat/museuhistoria/ca/patrimonis-i-recerca/els-espais-del-museu/temple-daugust",
+   "wikidata": "Q3819019"
+  },
+  {
+   "id": "n6742154244",
+   "name": {
+    "de": "Museum der Geschichte Kataloniens",
+    "tr": "Katalonya Tarihi Müzesi",
+    "en": "Museum of the History of Catalonia"
+   },
+   "lat": 41.38082,
+   "lon": 2.18587,
+   "cats": [
+    "museum"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": "Tu,Th-Sa 10:00-19:00; We 10:00-20:00; Su,PH 10:00-14:30; Jan 01,Jan 06,May 01,Jun 06,Dec 25,Dec 26 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      870
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://mhcat.cat",
+   "wikidata": "Q1753029"
+  },
+  {
+   "id": "n13705862677",
+   "name": {
+    "de": "el Camp d'en Grassot i Gràcia Nova",
+    "tr": "Camp d'en Grassot i Gràcia Nova",
+    "en": "Camp d'en Grassot i Gràcia Nova"
+   },
+   "lat": 41.40689,
+   "lon": 2.16496,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 28,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/gracia/ca/el-districte-i-els-seus-barris/el-camp-den-grassot-i-gracia-nova",
+   "wikidata": "Q2994821"
+  },
+  {
+   "id": "w36305535",
+   "name": {
+    "de": "Parc de Joan Miró",
+    "tr": "Joan Miró Parkı",
+    "en": "Parc de Joan Miró"
+   },
+   "lat": 41.37796,
+   "lon": 2.14835,
+   "cats": [
+    "park"
+   ],
+   "pop": 28,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.barcelona.cat/ca/que-pots-fer-a-bcn/parcs-i-jardins/parque-de-joan-miro-92086012013",
+   "wikidata": "Q3363840"
+  },
+  {
+   "id": "w61892111",
+   "name": {
+    "de": "Jardí Botànic de Barcelona",
+    "tr": "Barselona Botanik Bahçesi",
+    "en": "Botanical Garden of Barcelona"
+   },
+   "lat": 41.36227,
+   "lon": 2.15805,
+   "cats": [
+    "park"
+   ],
+   "pop": 28,
+   "visit": 45,
+   "hours": "Nov-Mar: 10:00-18:00; Apr-May,Sep-Oct: 10:00-19:00; Jun-Aug: 10:00-20:00; Dec 25,Jan 01,May 01,Jun 24 off; PH off",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://museuciencies.cat/el-nat/les-seus/jardi-botanic-de-barcelona/",
+   "wikidata": "Q2605209"
+  },
+  {
+   "id": "w166566543",
+   "name": {
+    "de": "Museu de Cera",
+    "tr": "Museu de Cera",
+    "en": "Barcelona Wax Museum"
+   },
+   "lat": 41.37742,
+   "lon": 2.17728,
+   "cats": [
+    "museum"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.museocerabcn.com/",
+   "wikidata": "Q876794"
+  },
+  {
+   "id": "w338750145",
+   "name": {
+    "de": "Hauptsynagoge",
+    "tr": "Barselona Büyük Sinagog",
+    "en": "Synagogue Shlomo ben Adret"
+   },
+   "lat": 41.38258,
+   "lon": 2.17578,
+   "cats": [
+    "religion"
+   ],
+   "pop": 28,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2916029"
+  },
+  {
+   "id": "w454488169",
+   "name": {
+    "de": "Museu Frederic Marès",
+    "tr": "Frederic Marès Müzesi",
+    "en": "Museu Frederic Marès"
+   },
+   "lat": 41.38438,
+   "lon": 2.17677,
+   "cats": [
+    "museum"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": "Tu-Sa 10:00-19:00; Su 11:00-20:00; Jan 01,May 01,Dec 25-26, PH off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.museumares.bcn.cat/",
+   "wikidata": "Q1630272"
+  },
+  {
+   "id": "w1533889825",
+   "name": {
+    "de": "Palau Reial Major",
+    "tr": "Büyük Kraliyet Sarayı",
+    "en": "Palau Reial Major"
+   },
+   "lat": 41.38416,
+   "lon": 2.17741,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 28,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1116546"
+  },
+  {
+   "id": "r2873579",
+   "name": {
+    "de": "Centre de Cultura Contemporània de Barcelona",
+    "tr": "Centre de Cultura Contemporània de Barcelona",
+    "en": "Centre de Cultura Contemporània de Barcelona"
+   },
+   "lat": 41.38372,
+   "lon": 2.16658,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": "Tu-Su,PH 10:00-20:00; Dec 24,Dec 26,Dec 31,Jan 05,Jan 06: 10:00-15:00; Jan 01,Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.cccb.org/",
+   "wikidata": "Q2945260"
+  },
+  {
+   "id": "n673264230",
+   "name": {
+    "de": "Museu de la Música",
+    "tr": "Barselona Müzik Müzesi",
+    "en": "Museu de la Música de Barcelona"
+   },
+   "lat": 41.39889,
+   "lon": 2.18558,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Tu-We,Fr 10:00-18:00; Th 10:00-23:15; Sa,Su 10:00-19:00; Dec 24; Dec 31; Jan 05 10:00-15:00; PH,Mo off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1395
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.bcn.cat/museumusica/",
+   "wikidata": "Q5016197"
+  },
+  {
+   "id": "n1710349115",
+   "name": {
+    "de": "Hostafrancs",
+    "tr": "Hostafrancs",
+    "en": "Hostafrancs"
+   },
+   "lat": 41.37509,
+   "lon": 2.14293,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 27,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/sants-montjuic/ca/el-districte-i-els-seus-barris/hostafrancs",
+   "wikidata": "Q3750929"
+  },
+  {
+   "id": "n1711777314",
+   "name": {
+    "de": "el Camp de l'Arpa del Clot",
+    "tr": "El Camp de l'Arpa del Clot",
+    "en": "El Camp de l'Arpa del Clot"
+   },
+   "lat": 41.41075,
+   "lon": 2.18282,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 27,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/santmarti/ca/el-districte-i-els-seus-barris/el-camp-de-larpa-del-clot",
+   "wikidata": "Q3294602"
+  },
+  {
+   "id": "n1711783688",
+   "name": {
+    "de": "Sant Martí de Provençals",
+    "tr": "Sant Martí de Provençals",
+    "en": "Sant Martí de Provençals"
+   },
+   "lat": 41.41652,
+   "lon": 2.19897,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 27,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/santmarti/ca/el-districte-i-els-seus-barris/sant-marti-de-provencals",
+   "wikidata": "Q3773169"
+  },
+  {
+   "id": "n1712880493",
+   "name": {
+    "de": "les Tres Torres",
+    "tr": "Les Tres Torres",
+    "en": "Les Tres Torres"
+   },
+   "lat": 41.39705,
+   "lon": 2.12996,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 27,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/sarria-santgervasi/ca/el-districte-i-els-seus-barris/les-tres-torres",
+   "wikidata": "Q3297896"
+  },
+  {
+   "id": "n1713235702",
+   "name": {
+    "de": "Sant Gervasi",
+    "tr": "Sant Gervasi",
+    "en": "Sant Gervasi de Cassoles"
+   },
+   "lat": 41.40298,
+   "lon": 2.1382,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 27,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2244380"
+  },
+  {
+   "id": "n2920136631",
+   "name": {
+    "de": "el Guinardó",
+    "tr": "El Guinardó",
+    "en": "El Guinardó"
+   },
+   "lat": 41.41773,
+   "lon": 2.17363,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 27,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/horta-guinardo/ca/el-districte-i-els-seus-barris/el-guinardo",
+   "wikidata": "Q3045547"
+  },
+  {
+   "id": "n3647299861",
+   "name": {
+    "de": "Museu Europeu d’Art Modern",
+    "tr": "Museu Europeu d'Art Modern",
+    "en": "European Museum of Modern Art"
+   },
+   "lat": 41.38501,
+   "lon": 2.18047,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Tu-Th,Su 11:00-19:00; Fr,Sa 11:00-20:00; Dec 25 off; Dec 26 off",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.meam.es/ca/",
+   "wikidata": "Q1872977"
+  },
+  {
+   "id": "n13705862668",
+   "name": {
+    "de": "Vilapicina i la Torre Llobeta",
+    "tr": "Vilapicina i la Torre Llobeta",
+    "en": "Vilapicina i la Torre Llobeta"
+   },
+   "lat": 41.42835,
+   "lon": 2.17459,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 27,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/noubarris/ca/el-districte-i-els-seus-barris/vilapicina-i-la-torre-llobeta",
+   "wikidata": "Q3320806"
+  },
+  {
+   "id": "n13705862680",
+   "name": {
+    "de": "la Verneda i la Pau",
+    "tr": "La Verneda i la Pau",
+    "en": "La Verneda i la Pau"
+   },
+   "lat": 41.42403,
+   "lon": 2.20409,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 27,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/santmarti/ca/el-districte-i-els-seus-barris/la-verneda-i-la-pau",
+   "wikidata": "Q542473"
+  },
+  {
+   "id": "n13753609888",
+   "name": {
+    "de": "Call de Barcelona",
+    "tr": "el Call",
+    "en": "Jewish quarter of Barcelona"
+   },
+   "lat": 41.3829,
+   "lon": 2.17579,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 27,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3756831"
+  },
+  {
+   "id": "w192944873",
+   "name": {
+    "de": "Can Framis",
+    "tr": "Can Framis",
+    "en": "Can Framis Museum"
+   },
+   "lat": 41.40315,
+   "lon": 2.19498,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Tu-Sa 11:00-18:00; Jan 05,Mar 29: Su 11:00-14:00; PH closed",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.fundaciovilacasas.com/ca/museu/museu-can-framis-barcelona",
+   "wikidata": "Q15623912"
+  },
+  {
+   "id": "w643162805",
+   "name": {
+    "de": "Capella de Santa Àgata",
+    "tr": "Santa Agata Şapeli",
+    "en": "Chapel of Santa Àgata"
+   },
+   "lat": 41.38427,
+   "lon": 2.1775,
+   "cats": [
+    "monument"
+   ],
+   "pop": 27,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3896289"
+  },
+  {
+   "id": "w646004637",
+   "name": {
+    "de": "Palau del Baró de Quadras",
+    "tr": "Baró de Quadras Sarayı",
+    "en": "Baron of Quadras Palace"
+   },
+   "lat": 41.39666,
+   "lon": 2.1614,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 27,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.llull.cat/monografics/palaubaroquadras/catala/palau.cfm",
+   "wikidata": "Q2362262"
+  },
+  {
+   "id": "r118402",
+   "name": {
+    "de": "Palau del Parlament de Catalunya",
+    "tr": "Palau del Parlament de Catalunya",
+    "en": "Palace of the Parliament of Catalonia"
+   },
+   "lat": 41.3881,
+   "lon": 2.18899,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 27,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18005324"
+  },
+  {
+   "id": "r166399",
+   "name": {
+    "de": "Sant Pau del Camp",
+    "tr": "Sant Pau del Camp",
+    "en": "Sant Pau del Camp"
+   },
+   "lat": 41.37632,
+   "lon": 2.16952,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2101038"
+  },
+  {
+   "id": "r2873443",
+   "name": {
+    "de": "Parròquia Major de Santa Anna",
+    "tr": "Parròquia Major de Santa Anna",
+    "en": "Church of Santa Ana"
+   },
+   "lat": 41.38587,
+   "lon": 2.17149,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5117140"
+  },
+  {
+   "id": "r7364282",
+   "name": {
+    "de": "Casa de l'Ardiaca",
+    "tr": "Casa de l' Ardiaca",
+    "en": "Casa de l'Ardiaca"
+   },
+   "lat": 41.38414,
+   "lon": 2.17569,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 27,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3751457"
+  },
+  {
+   "id": "r8906532",
+   "name": {
+    "de": "Palau Reial de Pedralbes",
+    "tr": "Reial de Pedralbes Sarayı",
+    "en": "Royal Palace of Pedralbes"
+   },
+   "lat": 41.38855,
+   "lon": 2.11712,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 27,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://web.gencat.cat/ca/generalitat/qui-som/seus-govern/palau-pedralbes",
+   "wikidata": "Q1815135"
+  },
+  {
+   "id": "r9589229",
+   "name": {
+    "de": "Katalanisches Archäologisches Museum",
+    "tr": "Museu d'Arqueologia de Catalunya",
+    "en": "Archaeology Museum of Catalonia"
+   },
+   "lat": 41.36977,
+   "lon": 2.15766,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Tu-Sa 09:30-19:00; Su,PH 10:00-14:30; Dec 24,Dec 31: 10:00-15:00; Dec 25,Dec 26,Jan 01,Jan 06 off",
+   "week": [
+    [],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      870
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mac.cat/ca/Visita-ns-Portada/Barcelona-Portada-Seu",
+   "wikidata": "Q3366823"
+  },
+  {
+   "id": "n1375988897",
+   "name": {
+    "de": "la Salut",
+    "tr": "La Salut",
+    "en": "La Salut"
+   },
+   "lat": 41.41187,
+   "lon": 2.15396,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/gracia/ca/el-districte-i-els-seus-barris/la-salut",
+   "wikidata": "Q3320699"
+  },
+  {
+   "id": "n1375988904",
+   "name": {
+    "de": "el Coll",
+    "tr": "el Coll",
+    "en": "El Coll"
+   },
+   "lat": 41.41791,
+   "lon": 2.14808,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/gracia/ca/el-districte-i-els-seus-barris/el-coll",
+   "wikidata": "Q1932090"
+  },
+  {
+   "id": "n1433950832",
+   "name": {
+    "de": "Sant Genís dels Agudells",
+    "tr": "Sant Genís dels Agudells",
+    "en": "Sant Genís dels Agudells"
+   },
+   "lat": 41.42646,
+   "lon": 2.13749,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/horta-guinardo/ca/el-districte-i-els-seus-barris/sant-genis-dels-agudells",
+   "wikidata": "Q3298510"
+  },
+  {
+   "id": "n1710349118",
+   "name": {
+    "de": "la Bordeta",
+    "tr": "La Bordeta",
+    "en": "La Bordeta"
+   },
+   "lat": 41.36941,
+   "lon": 2.13735,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/sants-montjuic/ca/el-districte-i-els-seus-barris/la-bordeta",
+   "wikidata": "Q3753110"
+  },
+  {
+   "id": "n1710383403",
+   "name": {
+    "de": "la Marina de Port",
+    "tr": "La Marina de Port",
+    "en": "La Marina de Port"
+   },
+   "lat": 41.3603,
+   "lon": 2.13758,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/sants-montjuic/ca/el-districte-i-els-seus-barris/la-marina-de-port",
+   "wikidata": "Q3751076"
+  },
+  {
+   "id": "n1710383406",
+   "name": {
+    "de": "la Marina del Prat Vermell",
+    "tr": "La Marina del Prat Vermell",
+    "en": "La Marina del Prat Vermell"
+   },
+   "lat": 41.35384,
+   "lon": 2.14232,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/sants-montjuic/ca/el-districte-i-els-seus-barris/la-marina-del-prat-vermell",
+   "wikidata": "Q3596095"
+  },
+  {
+   "id": "n1711753778",
+   "name": {
+    "de": "el Parc i la Llacuna del Poblenou",
+    "tr": "El Parc i la Llacuna del Poblenou",
+    "en": "El Parc i la Llacuna del Poblenou"
+   },
+   "lat": 41.40073,
+   "lon": 2.19134,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/santmarti/ca/el-districte-i-els-seus-barris/el-parc-i-la-llacuna-del-poblenou",
+   "wikidata": "Q3294440"
+  },
+  {
+   "id": "n1711762971",
+   "name": {
+    "de": "Provençals del Poblenou",
+    "tr": "Provençals del Poblenou",
+    "en": "Provençals del Poblenou"
+   },
+   "lat": 41.41195,
+   "lon": 2.20412,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/santmarti/ca/el-districte-i-els-seus-barris/provencals-del-poblenou",
+   "wikidata": "Q6273541"
+  },
+  {
+   "id": "n2621394345",
+   "name": {
+    "de": "Navas",
+    "tr": "Navas",
+    "en": "Navas"
+   },
+   "lat": 41.41614,
+   "lon": 2.18638,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/santandreu/ca/el-districte-i-els-seus-barris/navas",
+   "wikidata": "Q3813816"
+  },
+  {
+   "id": "n3170159048",
+   "name": {
+    "de": "el Baix Guinardó",
+    "tr": "El Baix Guinardó",
+    "en": "El Baix Guinardó"
+   },
+   "lat": 41.41144,
+   "lon": 2.16865,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/horta-guinardo/ca/el-districte-i-els-seus-barris/el-baix-guinardo",
+   "wikidata": "Q3297875"
+  },
+  {
+   "id": "n3170159050",
+   "name": {
+    "de": "la Font d'en Fargues",
+    "tr": "La Font d'en Fargues",
+    "en": "La Font d'en Fargues"
+   },
+   "lat": 41.42579,
+   "lon": 2.16592,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/horta-guinardo/ca/el-districte-i-els-seus-barris/la-font-den-fargues",
+   "wikidata": "Q3297889"
+  },
+  {
+   "id": "n4675623720",
+   "name": {
+    "de": "Sants-Badal",
+    "tr": "Sants-Badal",
+    "en": "Sants-Badal"
+   },
+   "lat": 41.37547,
+   "lon": 2.12771,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/sants-montjuic/ca/el-districte-i-els-seus-barris/sants-badal",
+   "wikidata": "Q3596096"
+  },
+  {
+   "id": "n4724329201",
+   "name": {
+    "de": "Museu Eròtic de Barcelona",
+    "tr": "Museu Eròtic de Barcelona",
+    "en": "Erotic Museum"
+   },
+   "lat": 41.38224,
+   "lon": 2.17257,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.erotica-museum.com/",
+   "wikidata": "Q3329871"
+  },
+  {
+   "id": "n4724895518",
+   "name": {
+    "de": "Museu i Centre d'Estudis de l'Esport Doctor Melcior Colet",
+    "tr": "Doctor Melcior Colet Müzesi",
+    "en": "Museum and Study Center of Sport Doctor Melcior Colet"
+   },
+   "lat": 41.39309,
+   "lon": 2.14819,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://esport.gencat.cat/ca/secretaria_general_de_lesport/museu-i-centre-destudis-de-lesport-melcior-colet/",
+   "wikidata": "Q3064861"
+  },
+  {
+   "id": "n6357834157",
+   "name": {
+    "de": "Museu Egipci",
+    "tr": "Barselona Mısır Müzesi",
+    "en": "Egyptian Museum of Barcelona"
+   },
+   "lat": 41.39362,
+   "lon": 2.16474,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-14:00,16:00-19:30; Sa 10:00-15:00,16:00-19:30; Su 10:00-14:00; PH off",
+   "week": [
+    [
+     [
+      600,
+      840
+     ],
+     [
+      960,
+      1170
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      960,
+      1170
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      960,
+      1170
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      960,
+      1170
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      960,
+      1170
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ],
+     [
+      960,
+      1170
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museuegipci.com/",
+   "wikidata": "Q11694517"
+  },
+  {
+   "id": "n8731194994",
+   "name": {
+    "de": "Centre de Documentació i Museu de les Arts Escèniques",
+    "tr": "Museu de les Arts Escèniques",
+    "en": "Centre de Documentació i Museu de les Arts Escèniques"
+   },
+   "lat": 41.37178,
+   "lon": 2.15762,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": "Mo-Fr 09:30-18:30",
+   "week": [
+    [
+     [
+      570,
+      1110
+     ]
+    ],
+    [
+     [
+      570,
+      1110
+     ]
+    ],
+    [
+     [
+      570,
+      1110
+     ]
+    ],
+    [
+     [
+      570,
+      1110
+     ]
+    ],
+    [
+     [
+      570,
+      1110
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.cdmae.cat/",
+   "wikidata": "Q634421"
+  },
+  {
+   "id": "n13705862667",
+   "name": {
+    "de": "el Congrés i els Indians",
+    "tr": "El Congrés i els Indians",
+    "en": "El Congrés i els Indians"
+   },
+   "lat": 41.4245,
+   "lon": 2.18135,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/santandreu/ca/el-districte-i-els-seus-barris/el-congres-i-els-indians",
+   "wikidata": "Q3813818"
+  },
+  {
+   "id": "n13705862669",
+   "name": {
+    "de": "Vallvidrera, el Tibidabo i les Planes",
+    "tr": "Vallvidrera, el Tibidabo i les Planes",
+    "en": "Vallvidrera, el Tibidabo i les Planes"
+   },
+   "lat": 41.42439,
+   "lon": 2.10782,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/sarria-santgervasi/ca/el-districte-i-els-seus-barris/vallvidrera-el-tibidabo-i-les-planes",
+   "wikidata": "Q3310216"
+  },
+  {
+   "id": "n13705862672",
+   "name": {
+    "de": "Sant Gervasi – la Bonanova",
+    "tr": "Sant Gervasi-la Bonanova",
+    "en": "Sant Gervasi-la Bonanova"
+   },
+   "lat": 41.40614,
+   "lon": 2.13291,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/sarria-santgervasi/ca/el-districte-i-els-seus-barris/sant-gervasi-la-bonanova",
+   "wikidata": "Q3321657"
+  },
+  {
+   "id": "n13705862673",
+   "name": {
+    "de": "Sant Gervasi - Galvany",
+    "tr": "Sant Gervasi-Galvany",
+    "en": "Sant Gervasi-Galvany"
+   },
+   "lat": 41.39919,
+   "lon": 2.14195,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/sarria-santgervasi/ca/el-districte-i-els-seus-barris/sant-gervasi-galvany",
+   "wikidata": "Q3389521"
+  },
+  {
+   "id": "n13705862674",
+   "name": {
+    "de": "el Putxet i el Farró",
+    "tr": "El Putxet i el Farró",
+    "en": "El Putxet i el Farró"
+   },
+   "lat": 41.40537,
+   "lon": 2.14615,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/sarria-santgervasi/ca/el-districte-i-els-seus-barris/el-putxet-i-el-farro",
+   "wikidata": "Q3321805"
+  },
+  {
+   "id": "w132513667",
+   "name": {
+    "de": "Escoles de la Sagrada Família",
+    "tr": "Escoles de la Sagrada Família",
+    "en": "Sagrada Família Schools"
+   },
+   "lat": 41.403,
+   "lon": 2.1742,
+   "cats": [
+    "monument"
+   ],
+   "pop": 26,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4891653"
+  },
+  {
+   "id": "w214435557",
+   "name": {
+    "de": "Museu Olímpic i de l'Esport Joan Antoni Samaranch",
+    "tr": "Museu Olímpic i de l'Esport Joan Antoni Samaranch",
+    "en": "Juan Antonio Samaranch Olympic and Sports Museum"
+   },
+   "lat": 41.36603,
+   "lon": 2.15771,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": "Tu-Sa 10:00-18:00; Su,PH 10:00-14:30; Apr-Sep Tu-Sa 10:00-19:00; Jan 01 off; May 01 off; Dec 25 off; Dec 26 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      870
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museuolimpicbcn.cat/ca/",
+   "wikidata": "Q3820447"
+  },
+  {
+   "id": "w646563774",
+   "name": {
+    "de": "Torre Jaume I",
+    "tr": "Torre de Jaume I",
+    "en": "Torre Jaume I"
+   },
+   "lat": 41.37208,
+   "lon": 2.18011,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 26,
+   "visit": 40,
+   "hours": "PH off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2736529"
+  },
+  {
+   "id": "r8911400",
+   "name": {
+    "de": "Cases dels Canonges",
+    "tr": "Cases dels Canonges",
+    "en": "Cases dels Canonges"
+   },
+   "lat": 41.38341,
+   "lon": 2.17663,
+   "cats": [
+    "monument"
+   ],
+   "pop": 26,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3753100"
+  },
+  {
+   "id": "r9050189",
+   "name": {
+    "de": "Fundació Suñol",
+    "tr": "Fundació Suñol",
+    "en": "Fundació Suñol"
+   },
+   "lat": 41.38266,
+   "lon": 2.12658,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.fundaciosunol.org/ca/",
+   "wikidata": "Q1171015"
+  },
+  {
+   "id": "r9056446",
+   "name": {
+    "de": "Kapuzinerkloster von Sarrià",
+    "tr": "Caputxins de Sarrià",
+    "en": "Sarrià Capuchins"
+   },
+   "lat": 41.39363,
+   "lon": 2.12007,
+   "cats": [
+    "religion"
+   ],
+   "pop": 26,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q17593024"
+  },
+  {
+   "id": "r21193576",
+   "name": {
+    "de": "Torres Venecianes",
+    "tr": "Venedik Kuleleri",
+    "en": "Venetian Towers"
+   },
+   "lat": 41.37404,
+   "lon": 2.1498,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 26,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7919738"
+  },
+  {
+   "id": "n968355544",
+   "name": {
+    "de": "Pubilla Cases",
+    "tr": "Pubilla Cases",
+    "en": "la Pubilla Cases"
+   },
+   "lat": 41.3727,
+   "lon": 2.10316,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1117846"
+  },
+  {
+   "id": "n968356248",
+   "name": {
+    "de": "Bellvitge",
+    "tr": "Bellvitge",
+    "en": "Bellvitge"
+   },
+   "lat": 41.35094,
+   "lon": 2.1076,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3406469"
+  },
+  {
+   "id": "n968356710",
+   "name": {
+    "de": "el Gornal",
+    "tr": "el Gornal",
+    "en": "Gornal"
+   },
+   "lat": 41.35685,
+   "lon": 2.11765,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2033102"
+  },
+  {
+   "id": "n1375988900",
+   "name": {
+    "de": "la Teixonera",
+    "tr": "La Teixonera",
+    "en": "La Teixonera"
+   },
+   "lat": 41.42317,
+   "lon": 2.14597,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/horta-guinardo/ca/el-districte-i-els-seus-barris/la-teixonera",
+   "wikidata": "Q3320705"
+  },
+  {
+   "id": "n1710383398",
+   "name": {
+    "de": "la Font de la Guatlla",
+    "tr": "La Font de la Guatlla",
+    "en": "La Font de la Guatlla"
+   },
+   "lat": 41.37078,
+   "lon": 2.14468,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/sants-montjuic/ca/el-districte-i-els-seus-barris/la-font-de-la-guatlla",
+   "wikidata": "Q3750859"
+  },
+  {
+   "id": "n1712858070",
+   "name": {
+    "de": "Vallvidrera",
+    "tr": "Vallvidrera",
+    "en": "Vallvidrera"
+   },
+   "lat": 41.41474,
+   "lon": 2.10651,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2297480"
+  },
+  {
+   "id": "n1962720907",
+   "name": {
+    "de": "Museu del Modernisme Català",
+    "tr": "Katalan Modernizmi Müzesi",
+    "en": "Museu del Modernisme Català"
+   },
+   "lat": 41.38885,
+   "lon": 2.1634,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Mo-Fr 10:30-14:00,16:00-19:00; Sa 10:30-14:00",
+   "week": [
+    [
+     [
+      630,
+      840
+     ],
+     [
+      960,
+      1140
+     ]
+    ],
+    [
+     [
+      630,
+      840
+     ],
+     [
+      960,
+      1140
+     ]
+    ],
+    [
+     [
+      630,
+      840
+     ],
+     [
+      960,
+      1140
+     ]
+    ],
+    [
+     [
+      630,
+      840
+     ],
+     [
+      960,
+      1140
+     ]
+    ],
+    [
+     [
+      630,
+      840
+     ],
+     [
+      960,
+      1140
+     ]
+    ],
+    [
+     [
+      630,
+      840
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.mmbcn.cat/",
+   "wikidata": "Q15735772"
+  },
+  {
+   "id": "n3047640914",
+   "name": {
+    "de": "la Puríssima Concepció",
+    "tr": "Església Parroquial de la Concepció",
+    "en": "Basilica of the Immaculate Conception"
+   },
+   "lat": 41.39467,
+   "lon": 2.16769,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q19256590"
+  },
+  {
+   "id": "n3170159049",
+   "name": {
+    "de": "Can Baró",
+    "tr": "Can Baró",
+    "en": "Can Baró"
+   },
+   "lat": 41.41609,
+   "lon": 2.1624,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/horta-guinardo/ca/el-districte-i-els-seus-barris/can-baro",
+   "wikidata": "Q3321797"
+  },
+  {
+   "id": "n13705862670",
+   "name": {
+    "de": "Vallcarca i els Penitents",
+    "tr": "Vallcarca i els Penitents",
+    "en": "Vallcarca i els Penitents"
+   },
+   "lat": 41.41704,
+   "lon": 2.14007,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/gracia/ca/el-districte-i-els-seus-barris/vallcarca-i-els-penitents",
+   "wikidata": "Q2057331"
+  },
+  {
+   "id": "w18593605",
+   "name": {
+    "de": "Parc de l'Espanya Industrial",
+    "tr": "Espanya Industrial Parkı",
+    "en": "Parc de l'Espanya Industrial"
+   },
+   "lat": 41.37775,
+   "lon": 2.14079,
+   "cats": [
+    "park"
+   ],
+   "pop": 24,
+   "visit": 45,
+   "hours": "Mo-Su,PH 08:00-23:00",
+   "week": [
+    [
+     [
+      480,
+      1380
+     ]
+    ],
+    [
+     [
+      480,
+      1380
+     ]
+    ],
+    [
+     [
+      480,
+      1380
+     ]
+    ],
+    [
+     [
+      480,
+      1380
+     ]
+    ],
+    [
+     [
+      480,
+      1380
+     ]
+    ],
+    [
+     [
+      480,
+      1380
+     ]
+    ],
+    [
+     [
+      480,
+      1380
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.barcelona.cat/ca/que-pots-fer-a-bcn/parcs-i-jardins/parc-de-l-espanya-industrial-92086015836",
+   "wikidata": "Q4581526"
+  },
+  {
+   "id": "w35710383",
+   "name": {
+    "de": "Parc de les Aigües",
+    "tr": "Aigües Parkı",
+    "en": "Parc de les Aigües"
+   },
+   "lat": 41.41312,
+   "lon": 2.16498,
+   "cats": [
+    "park"
+   ],
+   "pop": 24,
+   "visit": 45,
+   "hours": "Nov-Mar: 10:00-19:00; Apr-Oct: 10:00-21:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3327967"
+  },
+  {
+   "id": "w123194561",
+   "name": {
+    "de": "Sant Josep Oriol",
+    "tr": "Sant Josep Oriol",
+    "en": "Basilica of Saint Joseph Oriol"
+   },
+   "lat": 41.38378,
+   "lon": 2.15762,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5487409"
+  },
+  {
+   "id": "w126760606",
+   "name": {
+    "de": "Torre Sant Sebastia",
+    "tr": "Torre de Sant Sebastià",
+    "en": "Torre Sant Sebastià"
+   },
+   "lat": 41.37316,
+   "lon": 2.18781,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 24,
+   "visit": 40,
+   "hours": "Jan 01-Feb 28,Oct 31-Dec 31 11:00-17:30; Mar 01-May 31,Sep 12-Oct 30 10:30-19:00; Jun 01-Sep 11 10:30-20:00; Dec 25 off; PH off",
+   "week": [
+    [
+     [
+      660,
+      1050
+     ]
+    ],
+    [
+     [
+      660,
+      1050
+     ]
+    ],
+    [
+     [
+      660,
+      1050
+     ]
+    ],
+    [
+     [
+      660,
+      1050
+     ]
+    ],
+    [
+     [
+      660,
+      1050
+     ]
+    ],
+    [
+     [
+      660,
+      1050
+     ]
+    ],
+    [
+     [
+      660,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1798626"
+  },
+  {
+   "id": "w142987526",
+   "name": {
+    "de": "Parc i Roserar de Cervantes",
+    "tr": "Cervantes Parkı",
+    "en": "Parc de Cervantes"
+   },
+   "lat": 41.38402,
+   "lon": 2.10563,
+   "cats": [
+    "park"
+   ],
+   "pop": 24,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q13416036"
+  },
+  {
+   "id": "w249404907",
+   "name": {
+    "de": "Editorial Montaner i Simón",
+    "tr": "Editorial Montaner i Simón",
+    "en": "Editorial Montaner y Simón"
+   },
+   "lat": 41.39169,
+   "lon": 2.16361,
+   "cats": [
+    "monument"
+   ],
+   "pop": 24,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q50895561"
+  },
+  {
+   "id": "w549925916",
+   "name": {
+    "de": "Claustre de l'església de la Concepció",
+    "tr": "Claustre de l'església de la Concepció",
+    "en": "Monestir de Jonqueres"
+   },
+   "lat": 41.39461,
+   "lon": 2.16733,
+   "cats": [
+    "monument"
+   ],
+   "pop": 24,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3354707"
+  },
+  {
+   "id": "r7363116",
+   "name": {
+    "de": "Saló del Tinell",
+    "tr": "Saló del Tinell",
+    "en": "Saló del Tinell"
+   },
+   "lat": 41.38431,
+   "lon": 2.17711,
+   "cats": [
+    "museum",
+    "history",
+    "palace"
+   ],
+   "pop": 24,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9073184"
+  },
+  {
+   "id": "r8908328",
+   "name": {
+    "de": "Sant Just",
+    "tr": "Aziz Justus ve Pastor Bazilikası",
+    "en": "Basilica of Sts. Just and Pastor"
+   },
+   "lat": 41.38268,
+   "lon": 2.17805,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.basilicasantjust.cat/",
+   "wikidata": "Q6430822"
+  },
+  {
+   "id": "r9811351",
+   "name": {
+    "de": "Parc de Diagonal Mar",
+    "tr": "Diagonal Mar Parkı",
+    "en": "Parc de Diagonal Mar"
+   },
+   "lat": 41.40719,
+   "lon": 2.21468,
+   "cats": [
+    "park"
+   ],
+   "pop": 24,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6062641"
+  }
+ ],
+ "fingerprint": "75f53d34fee1",
+ "updated": "2026-11-28"
+}

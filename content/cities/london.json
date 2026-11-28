@@ -1,0 +1,5141 @@
+{
+ "slug": "london",
+ "country": "GB",
+ "tz": "Europe/London",
+ "demo": false,
+ "name": {
+  "de": "London",
+  "tr": "Londra",
+  "en": "London"
+ },
+ "center": [
+  51.5085,
+  -0.1268
+ ],
+ "pois": [
+  {
+   "id": "r177044",
+   "name": {
+    "de": "Britisches Museum",
+    "tr": "British Museum",
+    "en": "British Museum"
+   },
+   "lat": 51.51931,
+   "lon": -0.12688,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 100,
+   "visit": 90,
+   "hours": "Sa-Th 10:00-17:00; Fr 10:00-20:30",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1230
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.britishmuseum.org",
+   "wikidata": "Q6373"
+  },
+  {
+   "id": "r5208404",
+   "name": {
+    "de": "Buckingham-Palast",
+    "tr": "Buckingham Sarayı",
+    "en": "Buckingham Palace"
+   },
+   "lat": 51.50083,
+   "lon": -0.14266,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 99,
+   "visit": 120,
+   "hours": "Mo-Su 10:00-17:30",
+   "week": [
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.royalcollection.org.uk/visit/the-state-rooms-buckingham-palace",
+   "wikidata": "Q42182"
+  },
+  {
+   "id": "w123557148",
+   "name": {
+    "de": "Big Ben",
+    "tr": "Big Ben",
+    "en": "Elizabeth Tower"
+   },
+   "lat": 51.5007,
+   "lon": -0.12457,
+   "cats": [
+    "monument"
+   ],
+   "pop": 99,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q41225"
+  },
+  {
+   "id": "n1802652184",
+   "name": {
+    "de": "Big Ben",
+    "tr": "Big Ben",
+    "en": "Big Ben"
+   },
+   "lat": 51.5007,
+   "lon": -0.12457,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 99,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q37733713"
+  },
+  {
+   "id": "w364313092",
+   "name": {
+    "de": "Westminsterabtei",
+    "tr": "Westminster Abbey",
+    "en": "Westminster Abbey"
+   },
+   "lat": 51.4994,
+   "lon": -0.12739,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 99,
+   "visit": 40,
+   "hours": "Mo-Sa 09:30-16:00",
+   "week": [
+    [
+     [
+      570,
+      960
+     ]
+    ],
+    [
+     [
+      570,
+      960
+     ]
+    ],
+    [
+     [
+      570,
+      960
+     ]
+    ],
+    [
+     [
+      570,
+      960
+     ]
+    ],
+    [
+     [
+      570,
+      960
+     ]
+    ],
+    [
+     [
+      570,
+      960
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.westminster-abbey.org/",
+   "wikidata": "Q5933"
+  },
+  {
+   "id": "w370870741",
+   "name": {
+    "de": "Tower of London",
+    "tr": "Londra Kalesi",
+    "en": "Tower of London"
+   },
+   "lat": 51.50813,
+   "lon": -0.07629,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 99,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.hrp.org.uk/toweroflondon",
+   "wikidata": "Q62378"
+  },
+  {
+   "id": "n2079674503",
+   "name": {
+    "de": "Tower Bridge",
+    "tr": "Tower Köprüsü",
+    "en": "Tower Bridge"
+   },
+   "lat": 51.50552,
+   "lon": -0.07537,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 96,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.towerbridge.org.uk/",
+   "wikidata": "Q83125"
+  },
+  {
+   "id": "r1567699",
+   "name": {
+    "de": "Westminsterpalast",
+    "tr": "Westminster Sarayı",
+    "en": "Palace of Westminster"
+   },
+   "lat": 51.49939,
+   "lon": -0.12457,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 97,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.parliament.uk/",
+   "wikidata": "Q62408"
+  },
+  {
+   "id": "w204068874",
+   "name": {
+    "de": "London Eye",
+    "tr": "London Eye",
+    "en": "London Eye"
+   },
+   "lat": 51.50334,
+   "lon": -0.11968,
+   "cats": [
+    "monument"
+   ],
+   "pop": 96,
+   "visit": 25,
+   "hours": "Mo-Su 11:00-18:00",
+   "week": [
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.londoneye.com/",
+   "wikidata": "Q160659"
+  },
+  {
+   "id": "w378493707",
+   "name": {
+    "de": "London Bridge",
+    "tr": "Londra Köprüsü",
+    "en": "London Bridge"
+   },
+   "lat": 51.50802,
+   "lon": -0.08768,
+   "cats": [
+    "monument"
+   ],
+   "pop": 95,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q130206"
+  },
+  {
+   "id": "w4680891",
+   "name": {
+    "de": "British Library",
+    "tr": "British Library",
+    "en": "British Library"
+   },
+   "lat": 51.53,
+   "lon": -0.12771,
+   "cats": [
+    "monument"
+   ],
+   "pop": 91,
+   "visit": 25,
+   "hours": "Mo-Th 09:30-20:00; Sa 09:30-17:00; Su 11:00-17:00; Fr 09:30-18:00",
+   "week": [
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.bl.uk/",
+   "wikidata": "Q23308"
+  },
+  {
+   "id": "r553472",
+   "name": {
+    "de": "Bank von England",
+    "tr": "İngiltere Bankası",
+    "en": "Bank of England"
+   },
+   "lat": 51.51411,
+   "lon": -0.08856,
+   "cats": [
+    "monument"
+   ],
+   "pop": 93,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.bankofengland.co.uk",
+   "wikidata": "Q183231"
+  },
+  {
+   "id": "w369161987",
+   "name": {
+    "de": "St Paul’s Cathedral",
+    "tr": "St Paul Katedrali",
+    "en": "St Paul's Cathedral"
+   },
+   "lat": 51.51378,
+   "lon": -0.09844,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 96,
+   "visit": 40,
+   "hours": "Mo-Sa 08:30-16:00",
+   "week": [
+    [
+     [
+      510,
+      960
+     ]
+    ],
+    [
+     [
+      510,
+      960
+     ]
+    ],
+    [
+     [
+      510,
+      960
+     ]
+    ],
+    [
+     [
+      510,
+      960
+     ]
+    ],
+    [
+     [
+      510,
+      960
+     ]
+    ],
+    [
+     [
+      510,
+      960
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.stpauls.co.uk/",
+   "wikidata": "Q173882"
+  },
+  {
+   "id": "r3962877",
+   "name": {
+    "de": "Trafalgar Square",
+    "tr": "Trafalgar Meydanı",
+    "en": "Trafalgar Square"
+   },
+   "lat": 51.50817,
+   "lon": -0.12827,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 94,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q129143"
+  },
+  {
+   "id": "w4372002",
+   "name": {
+    "de": "Nationalgalerie",
+    "tr": "National Gallery",
+    "en": "National Gallery"
+   },
+   "lat": 51.50889,
+   "lon": -0.12875,
+   "cats": [
+    "art"
+   ],
+   "pop": 90,
+   "visit": 75,
+   "hours": "Sa-Th 10:00-18:00; Fr 10:00-21:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.nationalgallery.org.uk/",
+   "wikidata": "Q180788"
+  },
+  {
+   "id": "w684695074",
+   "name": {
+    "de": "Madame Tussauds",
+    "tr": "Madame Tussauds",
+    "en": "Madame Tussauds"
+   },
+   "lat": 51.5229,
+   "lon": -0.15487,
+   "cats": [
+    "museum"
+   ],
+   "pop": 92,
+   "visit": 90,
+   "hours": "Mo-Fr 09:30-17:30; Sa-Su 09:00-18:00",
+   "week": [
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.madametussauds.com/london/en/plan-your-visit/which-entrance/",
+   "wikidata": "Q186309"
+  },
+  {
+   "id": "n7646215719",
+   "name": {
+    "de": "Westminster",
+    "tr": "Westminster",
+    "en": "Westminster"
+   },
+   "lat": 51.50044,
+   "lon": -0.12654,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 91,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q189960"
+  },
+  {
+   "id": "r1879842",
+   "name": {
+    "de": "10 Downing Street",
+    "tr": "Downing Sokağı 10 Numara",
+    "en": "10 Downing Street"
+   },
+   "lat": 51.5035,
+   "lon": -0.12755,
+   "cats": [
+    "monument"
+   ],
+   "pop": 92,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.gov.uk/government/organisations/prime-ministers-office-10-downing-street",
+   "wikidata": "Q169101"
+  },
+  {
+   "id": "r29795",
+   "name": {
+    "de": "Victoria and Albert Museum",
+    "tr": "Victoria ve Albert Müzesi",
+    "en": "Victoria and Albert Museum"
+   },
+   "lat": 51.49691,
+   "lon": -0.17212,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 91,
+   "visit": 90,
+   "hours": "Sa-Th 10:00-17:45; Fr 10:00-22:00; Dec 24-26 off",
+   "week": [
+    [
+     [
+      600,
+      1065
+     ]
+    ],
+    [
+     [
+      600,
+      1065
+     ]
+    ],
+    [
+     [
+      600,
+      1065
+     ]
+    ],
+    [
+     [
+      600,
+      1065
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1065
+     ]
+    ],
+    [
+     [
+      600,
+      1065
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.vam.ac.uk/",
+   "wikidata": "Q213322"
+  },
+  {
+   "id": "w372975520",
+   "name": {
+    "de": "Hyde Park",
+    "tr": "Hyde Park",
+    "en": "Hyde Park"
+   },
+   "lat": 51.50741,
+   "lon": -0.16305,
+   "cats": [
+    "history",
+    "monument",
+    "park"
+   ],
+   "pop": 89,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q123738"
+  },
+  {
+   "id": "w31110737",
+   "name": {
+    "de": "The Shard",
+    "tr": "The Shard",
+    "en": "The Shard"
+   },
+   "lat": 51.50437,
+   "lon": -0.08648,
+   "cats": [
+    "monument"
+   ],
+   "pop": 92,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.the-shard.com/",
+   "wikidata": "Q18536"
+  },
+  {
+   "id": "w24642569",
+   "name": {
+    "de": "Tate Gallery of Modern Art",
+    "tr": "Tate Modern",
+    "en": "Tate Modern"
+   },
+   "lat": 51.50743,
+   "lon": -0.09939,
+   "cats": [
+    "art"
+   ],
+   "pop": 88,
+   "visit": 75,
+   "hours": "Su-Th 10:00-18:00; Fr-Sa 10:00-21:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.tate.org.uk/visit/tate-modern",
+   "wikidata": "Q193375"
+  },
+  {
+   "id": "w24436446",
+   "name": {
+    "de": "Naturhistorisches Museum",
+    "tr": "Doğa Tarihi Müzesi",
+    "en": "Natural History Museum"
+   },
+   "lat": 51.49646,
+   "lon": -0.17602,
+   "cats": [
+    "museum"
+   ],
+   "pop": 88,
+   "visit": 90,
+   "hours": "10:00-17:30",
+   "week": [
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.nhm.ac.uk/",
+   "wikidata": "Q309388"
+  },
+  {
+   "id": "w33721672",
+   "name": {
+    "de": "Königliches Opernhaus",
+    "tr": "Royal Opera House",
+    "en": "Royal Opera House"
+   },
+   "lat": 51.51288,
+   "lon": -0.1225,
+   "cats": [
+    "monument"
+   ],
+   "pop": 85,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.rbo.org.uk/",
+   "wikidata": "Q55018"
+  },
+  {
+   "id": "r904705",
+   "name": {
+    "de": "Kensington Palast",
+    "tr": "Kensington Sarayı",
+    "en": "Kensington Palace"
+   },
+   "lat": 51.50509,
+   "lon": -0.18805,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 90,
+   "visit": 120,
+   "hours": "Mo-Su 09:00-16:00",
+   "week": [
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q207385"
+  },
+  {
+   "id": "r8250949",
+   "name": {
+    "de": "Piccadilly Circus",
+    "tr": "Piccadilly Circus",
+    "en": "Piccadilly Circus"
+   },
+   "lat": 51.5099,
+   "lon": -0.13438,
+   "cats": [
+    "monument"
+   ],
+   "pop": 88,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q215255"
+  },
+  {
+   "id": "n2290086954",
+   "name": {
+    "de": "Covent Garden",
+    "tr": "Covent Garden",
+    "en": "Covent Garden"
+   },
+   "lat": 51.51174,
+   "lon": -0.12268,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 87,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q55019"
+  },
+  {
+   "id": "w372860405",
+   "name": {
+    "de": "Royal Albert Hall",
+    "tr": "Royal Albert Hall",
+    "en": "Royal Albert Hall"
+   },
+   "lat": 51.50101,
+   "lon": -0.17741,
+   "cats": [
+    "monument"
+   ],
+   "pop": 90,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.royalalberthall.com/",
+   "wikidata": "Q193639"
+  },
+  {
+   "id": "r545040",
+   "name": {
+    "de": "St. James’s Palace",
+    "tr": "Saint James Sarayı",
+    "en": "Saint James's Palace"
+   },
+   "lat": 51.50455,
+   "lon": -0.13797,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 88,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q272162"
+  },
+  {
+   "id": "n27467067",
+   "name": {
+    "de": "Chelsea",
+    "tr": "Chelsea",
+    "en": "Chelsea"
+   },
+   "lat": 51.48886,
+   "lon": -0.16538,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 87,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q743535"
+  },
+  {
+   "id": "w27765411",
+   "name": {
+    "de": "Wissenschaftsmuseum",
+    "tr": "Londra Bilim Müzesi",
+    "en": "Science Museum"
+   },
+   "lat": 51.4974,
+   "lon": -0.17623,
+   "cats": [
+    "museum"
+   ],
+   "pop": 82,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.sciencemuseum.org.uk/",
+   "wikidata": "Q674773"
+  },
+  {
+   "id": "n26745366",
+   "name": {
+    "de": "Mayfair",
+    "tr": "Mayfair",
+    "en": "Mayfair"
+   },
+   "lat": 51.51109,
+   "lon": -0.14706,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 87,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q124184"
+  },
+  {
+   "id": "w216998718",
+   "name": {
+    "de": "Westminster Bridge",
+    "tr": "Westminster Köprüsü",
+    "en": "Westminster Bridge"
+   },
+   "lat": 51.50083,
+   "lon": -0.12099,
+   "cats": [
+    "monument"
+   ],
+   "pop": 81,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q456960"
+  },
+  {
+   "id": "w59161723",
+   "name": {
+    "de": "National Portrait Gallery",
+    "tr": "Ulusal Portre Galerisi",
+    "en": "National Portrait Gallery"
+   },
+   "lat": 51.5093,
+   "lon": -0.12821,
+   "cats": [
+    "art"
+   ],
+   "pop": 83,
+   "visit": 75,
+   "hours": "Su-Th 10:30-18:00; Fr-Sa 10:30-21:00",
+   "week": [
+    [
+     [
+      630,
+      1080
+     ]
+    ],
+    [
+     [
+      630,
+      1080
+     ]
+    ],
+    [
+     [
+      630,
+      1080
+     ]
+    ],
+    [
+     [
+      630,
+      1080
+     ]
+    ],
+    [
+     [
+      630,
+      1260
+     ]
+    ],
+    [
+     [
+      630,
+      1260
+     ]
+    ],
+    [
+     [
+      630,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.npg.org.uk/",
+   "wikidata": "Q238587"
+  },
+  {
+   "id": "w25739565",
+   "name": {
+    "de": "Harrods",
+    "tr": "Harrods",
+    "en": "Harrods"
+   },
+   "lat": 51.49924,
+   "lon": -0.16301,
+   "cats": [
+    "monument"
+   ],
+   "pop": 88,
+   "visit": 25,
+   "hours": "Mo-Sa 10:00-21:00; Su 11:30-18:00",
+   "week": [
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      690,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.harrods.com/",
+   "wikidata": "Q332474"
+  },
+  {
+   "id": "n1948210427",
+   "name": {
+    "de": "Globe Theatre",
+    "tr": "Globe Tiyatrosu",
+    "en": "Globe Theatre"
+   },
+   "lat": 51.50684,
+   "lon": -0.09474,
+   "cats": [
+    "monument"
+   ],
+   "pop": 87,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q272434"
+  },
+  {
+   "id": "n2268352172",
+   "name": {
+    "de": "Notting Hill",
+    "tr": "Notting Hill",
+    "en": "Notting Hill"
+   },
+   "lat": 51.511,
+   "lon": -0.20553,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 86,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q215354"
+  },
+  {
+   "id": "w10810446",
+   "name": {
+    "de": "Westminster Cathedral",
+    "tr": "Westminster Katedrali",
+    "en": "Westminster Cathedral"
+   },
+   "lat": 51.49582,
+   "lon": -0.13952,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 84,
+   "visit": 30,
+   "hours": "Mo-Fr 09:30-17:00; Sa-Su 09:00-18:00",
+   "week": [
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://westminstercathedral.org.uk/",
+   "wikidata": "Q739364"
+  },
+  {
+   "id": "n27467182",
+   "name": {
+    "de": "Kensington",
+    "tr": "Kensington",
+    "en": "Kensington"
+   },
+   "lat": 51.49899,
+   "lon": -0.19912,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 85,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q288781"
+  },
+  {
+   "id": "n3937580110",
+   "name": {
+    "de": "Soho",
+    "tr": "Soho",
+    "en": "Soho"
+   },
+   "lat": 51.51407,
+   "lon": -0.13505,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 87,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q124010"
+  },
+  {
+   "id": "n11899012453",
+   "name": {
+    "de": "Palace of Whitehall",
+    "tr": "Whitehall Sarayı",
+    "en": "Palace of Whitehall"
+   },
+   "lat": 51.50456,
+   "lon": -0.12403,
+   "cats": [
+    "history"
+   ],
+   "pop": 87,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q391620"
+  },
+  {
+   "id": "r231792",
+   "name": {
+    "de": "Londoner Zoo",
+    "tr": "Londra Hayvanat Bahçesi",
+    "en": "London Zoo"
+   },
+   "lat": 51.5353,
+   "lon": -0.15524,
+   "cats": [
+    "park"
+   ],
+   "pop": 83,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.zsl.org/zsl-london-zoo/",
+   "wikidata": "Q270263"
+  },
+  {
+   "id": "w31510288",
+   "name": {
+    "de": "Royal Academy of Arts",
+    "tr": "Royal Academy of Arts",
+    "en": "Royal Academy of Arts"
+   },
+   "lat": 51.50926,
+   "lon": -0.1397,
+   "cats": [
+    "museum"
+   ],
+   "pop": 81,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.royalacademy.org.uk",
+   "wikidata": "Q270920"
+  },
+  {
+   "id": "w374960368",
+   "name": {
+    "de": "St. James’s Park",
+    "tr": "St. James's Park",
+    "en": "St. James's Park"
+   },
+   "lat": 51.50311,
+   "lon": -0.13442,
+   "cats": [
+    "history",
+    "park"
+   ],
+   "pop": 80,
+   "visit": 45,
+   "hours": "Mo-Su 05:00-00:00",
+   "week": [
+    [
+     [
+      300,
+      1440
+     ]
+    ],
+    [
+     [
+      300,
+      1440
+     ]
+    ],
+    [
+     [
+      300,
+      1440
+     ]
+    ],
+    [
+     [
+      300,
+      1440
+     ]
+    ],
+    [
+     [
+      300,
+      1440
+     ]
+    ],
+    [
+     [
+      300,
+      1440
+     ]
+    ],
+    [
+     [
+      300,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q216914"
+  },
+  {
+   "id": "n27365033",
+   "name": {
+    "de": "Bloomsbury",
+    "tr": "Bloomsbury",
+    "en": "Bloomsbury"
+   },
+   "lat": 51.5211,
+   "lon": -0.12896,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 83,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q150120"
+  },
+  {
+   "id": "r1384127",
+   "name": {
+    "de": "Regent’s Park",
+    "tr": "Regent's Park",
+    "en": "The Regent's Park"
+   },
+   "lat": 51.53015,
+   "lon": -0.15555,
+   "cats": [
+    "park"
+   ],
+   "pop": 82,
+   "visit": 45,
+   "hours": "05:00-dusk",
+   "week": [
+    [
+     [
+      300,
+      1110
+     ]
+    ],
+    [
+     [
+      300,
+      1110
+     ]
+    ],
+    [
+     [
+      300,
+      1110
+     ]
+    ],
+    [
+     [
+      300,
+      1110
+     ]
+    ],
+    [
+     [
+      300,
+      1110
+     ]
+    ],
+    [
+     [
+      300,
+      1110
+     ]
+    ],
+    [
+     [
+      300,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q739341"
+  },
+  {
+   "id": "w54486345",
+   "name": {
+    "de": "St Margaret’s Church",
+    "tr": "Azize Margaret Kilisesi",
+    "en": "St Margaret's Church"
+   },
+   "lat": 51.49989,
+   "lon": -0.12672,
+   "cats": [
+    "religion"
+   ],
+   "pop": 78,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q823412"
+  },
+  {
+   "id": "w863554956",
+   "name": {
+    "de": "Green Park",
+    "tr": "Green Park",
+    "en": "The Green Park"
+   },
+   "lat": 51.50452,
+   "lon": -0.14417,
+   "cats": [
+    "history",
+    "park"
+   ],
+   "pop": 76,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.royalparks.org.uk/parks/green-park",
+   "wikidata": "Q119892"
+  },
+  {
+   "id": "n1639959450",
+   "name": {
+    "de": "Fulham",
+    "tr": "Fulham",
+    "en": "Fulham"
+   },
+   "lat": 51.47441,
+   "lon": -0.20681,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 83,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3367868"
+  },
+  {
+   "id": "n3939328592",
+   "name": {
+    "de": "Whitechapel",
+    "tr": "Whitechapel",
+    "en": "Whitechapel"
+   },
+   "lat": 51.51749,
+   "lon": -0.06597,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 85,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q124539"
+  },
+  {
+   "id": "w8614496",
+   "name": {
+    "de": "Imperial War Museum",
+    "tr": "İmparatorluk Savaş Müzesi",
+    "en": "Imperial War Museum London"
+   },
+   "lat": 51.4958,
+   "lon": -0.10859,
+   "cats": [
+    "museum"
+   ],
+   "pop": 82,
+   "visit": 90,
+   "hours": "10:00-18:00; Dec 24-26 off",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.iwm.org.uk/visits/iwm-london",
+   "wikidata": "Q749808"
+  },
+  {
+   "id": "w150920358",
+   "name": {
+    "de": "Nelsonsäule",
+    "tr": "Nelson Sütunu",
+    "en": "Nelson's Column"
+   },
+   "lat": 51.50776,
+   "lon": -0.12793,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 83,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q842089"
+  },
+  {
+   "id": "n2288027626",
+   "name": {
+    "de": "Belgravia",
+    "tr": "Belgravia",
+    "en": "Belgravia"
+   },
+   "lat": 51.49821,
+   "lon": -0.1535,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 86,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q123024"
+  },
+  {
+   "id": "w396544249",
+   "name": {
+    "de": "Abbey Road Studios",
+    "tr": "Abbey Road Studios",
+    "en": "Abbey Road Studios"
+   },
+   "lat": 51.532,
+   "lon": -0.17822,
+   "cats": [
+    "monument"
+   ],
+   "pop": 84,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.abbeyroad.com",
+   "wikidata": "Q209651"
+  },
+  {
+   "id": "n27467184",
+   "name": {
+    "de": "Paddington",
+    "tr": "Paddington",
+    "en": "Paddington"
+   },
+   "lat": 51.51616,
+   "lon": -0.17449,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 82,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q124230"
+  },
+  {
+   "id": "n4800377221",
+   "name": {
+    "de": "The Mall",
+    "tr": "The Mall",
+    "en": "The Mall"
+   },
+   "lat": 51.50427,
+   "lon": -0.13473,
+   "cats": [
+    "monument"
+   ],
+   "pop": 79,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q842930"
+  },
+  {
+   "id": "w30734422",
+   "name": {
+    "de": "St. Martin-in-the-Fields",
+    "tr": "St Martin-in-the-Fields",
+    "en": "St Martin-in-the-Fields"
+   },
+   "lat": 51.50883,
+   "lon": -0.12668,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 80,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.stmartin-in-the-fields.org/",
+   "wikidata": "Q1335201"
+  },
+  {
+   "id": "n27467066",
+   "name": {
+    "de": "Marylebone",
+    "tr": "Marylebone",
+    "en": "Marylebone"
+   },
+   "lat": 51.51964,
+   "lon": -0.15196,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 83,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q123634"
+  },
+  {
+   "id": "w3986346",
+   "name": {
+    "de": "Kensington Gardens",
+    "tr": "Kensington Gardens",
+    "en": "Kensington Gardens"
+   },
+   "lat": 51.50665,
+   "lon": -0.1802,
+   "cats": [
+    "history",
+    "park"
+   ],
+   "pop": 78,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.royalparks.org.uk/visit/parks/kensington-gardens",
+   "wikidata": "Q822607"
+  },
+  {
+   "id": "w4082589",
+   "name": {
+    "de": "Leicester Square",
+    "tr": "Leicester Meydanı",
+    "en": "Leicester Square"
+   },
+   "lat": 51.51044,
+   "lon": -0.13013,
+   "cats": [
+    "monument",
+    "park"
+   ],
+   "pop": 80,
+   "visit": 45,
+   "hours": "sunrise-sunset",
+   "week": [
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q848912"
+  },
+  {
+   "id": "w24553580",
+   "name": {
+    "de": "Tate Britain",
+    "tr": "Tate Britain",
+    "en": "Tate Britain"
+   },
+   "lat": 51.49114,
+   "lon": -0.12759,
+   "cats": [
+    "art"
+   ],
+   "pop": 80,
+   "visit": 75,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.tate.org.uk/visit/tate-britain",
+   "wikidata": "Q195436"
+  },
+  {
+   "id": "w54478457",
+   "name": {
+    "de": "Clarence House",
+    "tr": "Clarence House",
+    "en": "Clarence House"
+   },
+   "lat": 51.50398,
+   "lon": -0.13844,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 85,
+   "visit": 120,
+   "hours": "Aug",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.rct.uk/visit/clarence-house",
+   "wikidata": "Q565521"
+  },
+  {
+   "id": "w41772567",
+   "name": {
+    "de": "Marble Arch",
+    "tr": "Mermer Kemer",
+    "en": "Marble Arch"
+   },
+   "lat": 51.51318,
+   "lon": -0.15891,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 81,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q845529"
+  },
+  {
+   "id": "r1403938",
+   "name": {
+    "de": "Lambeth Palace",
+    "tr": "Lambeth Sarayı",
+    "en": "Lambeth Palace"
+   },
+   "lat": 51.49553,
+   "lon": -0.11973,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 80,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.archbishopofcanterbury.org/about-lambeth-palace",
+   "wikidata": "Q1130266"
+  },
+  {
+   "id": "n27396436",
+   "name": {
+    "de": "South Kensington",
+    "tr": "South Kensington",
+    "en": "South Kensington"
+   },
+   "lat": 51.49558,
+   "lon": -0.18314,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 78,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1045096"
+  },
+  {
+   "id": "w5006061",
+   "name": {
+    "de": "HMS Belfast",
+    "tr": "HMS Belfast",
+    "en": "HMS Belfast"
+   },
+   "lat": 51.50656,
+   "lon": -0.08131,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 84,
+   "visit": 40,
+   "hours": "Mo-Su 10:00-17:00; Dec 24-26 off",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.iwm.org.uk/visits/hms-belfast",
+   "wikidata": "Q757178"
+  },
+  {
+   "id": "r2023676",
+   "name": {
+    "de": "Nationaltheater",
+    "tr": "Kraliyet Ulusal Tiyatrosu",
+    "en": "National Theatre"
+   },
+   "lat": 51.50703,
+   "lon": -0.114,
+   "cats": [
+    "monument"
+   ],
+   "pop": 82,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.nationaltheatre.org.uk/",
+   "wikidata": "Q511108"
+  },
+  {
+   "id": "n1868669482",
+   "name": {
+    "de": "Holborn",
+    "tr": "Holborn",
+    "en": "Holborn"
+   },
+   "lat": 51.5196,
+   "lon": -0.11373,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 77,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q123624"
+  },
+  {
+   "id": "n12715964344",
+   "name": {
+    "de": "Southwark",
+    "tr": "Southwark",
+    "en": "Southwark"
+   },
+   "lat": 51.50565,
+   "lon": -0.09956,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 80,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5273898"
+  },
+  {
+   "id": "n27365020",
+   "name": {
+    "de": "Islington",
+    "tr": "Islington",
+    "en": "Islington"
+   },
+   "lat": 51.53843,
+   "lon": -0.09991,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 81,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q125163"
+  },
+  {
+   "id": "n27365029",
+   "name": {
+    "de": "Shoreditch",
+    "tr": "Shoreditch",
+    "en": "Shoreditch"
+   },
+   "lat": 51.52667,
+   "lon": -0.07989,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 80,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1027127"
+  },
+  {
+   "id": "n3453930443",
+   "name": {
+    "de": "Britische Kronjuwelen",
+    "tr": "Crown Jewels",
+    "en": "Crown Jewels of the United Kingdom"
+   },
+   "lat": 51.50859,
+   "lon": -0.07584,
+   "cats": [
+    "monument"
+   ],
+   "pop": 82,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.hrp.org.uk/tower-of-london/whats-on/the-crown-jewels/",
+   "wikidata": "Q918264"
+  },
+  {
+   "id": "n27365038",
+   "name": {
+    "de": "Stepney",
+    "tr": "Stepney",
+    "en": "Stepney"
+   },
+   "lat": 51.5174,
+   "lon": -0.04622,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 78,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q123627"
+  },
+  {
+   "id": "n27553719",
+   "name": {
+    "de": "Lambeth",
+    "tr": "Lambeth",
+    "en": "Lambeth"
+   },
+   "lat": 51.49521,
+   "lon": -0.11634,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 78,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q148349"
+  },
+  {
+   "id": "n27554266",
+   "name": {
+    "de": "Battersea",
+    "tr": "Battersea",
+    "en": "Battersea"
+   },
+   "lat": 51.47079,
+   "lon": -0.17221,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 82,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1138912"
+  },
+  {
+   "id": "w26183417",
+   "name": {
+    "de": "Southwark Cathedral",
+    "tr": "Southwark Katedrali",
+    "en": "Southwark Cathedral"
+   },
+   "lat": 51.50613,
+   "lon": -0.08958,
+   "cats": [
+    "religion"
+   ],
+   "pop": 77,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://cathedral.southwark.anglican.org/",
+   "wikidata": "Q922967"
+  },
+  {
+   "id": "w372965954",
+   "name": {
+    "de": "Albert Memorial",
+    "tr": "Albert Anıtı",
+    "en": "Albert Memorial"
+   },
+   "lat": 51.50238,
+   "lon": -0.17767,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 78,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q281465"
+  },
+  {
+   "id": "n27396490",
+   "name": {
+    "de": "Knightsbridge",
+    "tr": "Knightsbridge",
+    "en": "Knightsbridge"
+   },
+   "lat": 51.50084,
+   "lon": -0.16697,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 77,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q26328"
+  },
+  {
+   "id": "n3916613190",
+   "name": {
+    "de": "Sherlock Holmes Museum",
+    "tr": "Sherlock Holmes Müzesi",
+    "en": "Sherlock Holmes Museum"
+   },
+   "lat": 51.52376,
+   "lon": -0.15847,
+   "cats": [
+    "museum"
+   ],
+   "pop": 72,
+   "visit": 90,
+   "hours": "Mo-Su 09:30-18:00",
+   "week": [
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.sherlock-holmes.co.uk/",
+   "wikidata": "Q1990172"
+  },
+  {
+   "id": "w128454313",
+   "name": {
+    "de": "Temple Church",
+    "tr": "Temple Kilisesi",
+    "en": "Temple Church"
+   },
+   "lat": 51.51326,
+   "lon": -0.11026,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 78,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.templechurch.com/",
+   "wikidata": "Q1429312"
+  },
+  {
+   "id": "w140470549",
+   "name": {
+    "de": "Banqueting House",
+    "tr": "Banqueting House, Whitehall",
+    "en": "Banqueting House"
+   },
+   "lat": 51.50458,
+   "lon": -0.12592,
+   "cats": [
+    "monument"
+   ],
+   "pop": 42,
+   "visit": 25,
+   "hours": "Tu-Th, Sa-Su 10:00-17:00; Mo 10:00-13:00; Fr 10:00-16:00",
+   "week": [
+    [
+     [
+      600,
+      780
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.hrp.org.uk/banqueting-house/#gs.4m8l6l",
+   "wikidata": "Q642039"
+  },
+  {
+   "id": "w27703085",
+   "name": {
+    "de": "Petrie Museum of Egyptian Archaeology",
+    "tr": "Petrie Mısır Arkeoloji Müzesi",
+    "en": "Petrie Museum of Egyptian Archaeology"
+   },
+   "lat": 51.52358,
+   "lon": -0.13298,
+   "cats": [
+    "museum"
+   ],
+   "pop": 41,
+   "visit": 90,
+   "hours": "Tu-Sa 13:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.ucl.ac.uk/museums/petrie",
+   "wikidata": "Q2002512"
+  },
+  {
+   "id": "w83488820",
+   "name": {
+    "de": "The Wallace Collection",
+    "tr": "Wallace Koleksiyonu",
+    "en": "Wallace Collection"
+   },
+   "lat": 51.51751,
+   "lon": -0.15304,
+   "cats": [
+    "art"
+   ],
+   "pop": 41,
+   "visit": 75,
+   "hours": "Mo-Su 10:00-17:00; Fr,Sa 10:00-23:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1327919"
+  },
+  {
+   "id": "w110753809",
+   "name": {
+    "de": "Royal Institute of British Architects",
+    "tr": "Britanya Kraliyet Mimarlık Enstitüsü",
+    "en": "Royal Institute of British Architects"
+   },
+   "lat": 51.52127,
+   "lon": -0.14486,
+   "cats": [
+    "art"
+   ],
+   "pop": 41,
+   "visit": 75,
+   "hours": "Mo 08:00-17:30; Tu 08:00-20:00; We-Fr 08:00-17:45; Sa 10:00-17:00",
+   "week": [
+    [
+     [
+      480,
+      1050
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1065
+     ]
+    ],
+    [
+     [
+      480,
+      1065
+     ]
+    ],
+    [
+     [
+      480,
+      1065
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.architecture.com/",
+   "wikidata": "Q1067943"
+  },
+  {
+   "id": "w120316250",
+   "name": {
+    "de": "Apsley House",
+    "tr": "Apsley House",
+    "en": "Apsley House"
+   },
+   "lat": 51.50349,
+   "lon": -0.15171,
+   "cats": [
+    "museum"
+   ],
+   "pop": 41,
+   "visit": 90,
+   "hours": "We-Su 11:00-17:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.wellingtoncollection.co.uk/",
+   "wikidata": "Q622206"
+  },
+  {
+   "id": "w256427111",
+   "name": {
+    "de": "Parliament Square",
+    "tr": "Parlamento Meydanı",
+    "en": "Parliament Square"
+   },
+   "lat": 51.50063,
+   "lon": -0.12683,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 41,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1368556"
+  },
+  {
+   "id": "n21042294",
+   "name": {
+    "de": "Pimlico",
+    "tr": "Pimlico",
+    "en": "Pimlico"
+   },
+   "lat": 51.489,
+   "lon": -0.13988,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 41,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q123306"
+  },
+  {
+   "id": "n27365024",
+   "name": {
+    "de": "Bethnal Green",
+    "tr": "Bethnal Green",
+    "en": "Bethnal Green"
+   },
+   "lat": 51.53035,
+   "lon": -0.05616,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 41,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q124204"
+  },
+  {
+   "id": "n5568763423",
+   "name": {
+    "de": "Baker Street 221B",
+    "tr": "221B Baker Sokağı",
+    "en": "221B Baker Street"
+   },
+   "lat": 51.52339,
+   "lon": -0.15824,
+   "cats": [
+    "monument"
+   ],
+   "pop": 41,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1992196"
+  },
+  {
+   "id": "w161800467",
+   "name": {
+    "de": "Marlborough House",
+    "tr": "Marlborough House",
+    "en": "Marlborough House"
+   },
+   "lat": 51.50497,
+   "lon": -0.13603,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 41,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q565532"
+  },
+  {
+   "id": "w223926841",
+   "name": {
+    "de": "Speakers’ Corner",
+    "tr": "Speakers' Corner",
+    "en": "Speakers' Corner"
+   },
+   "lat": 51.51185,
+   "lon": -0.16007,
+   "cats": [
+    "monument"
+   ],
+   "pop": 41,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.speakerscorner.net/",
+   "wikidata": "Q510323"
+  },
+  {
+   "id": "w374945234",
+   "name": {
+    "de": "Victoria Memorial",
+    "tr": "Viktorya Anıtı",
+    "en": "Victoria Memorial"
+   },
+   "lat": 51.50184,
+   "lon": -0.14059,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 41,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1333411"
+  },
+  {
+   "id": "r3374550",
+   "name": {
+    "de": "Monument",
+    "tr": "The Monument",
+    "en": "The Monument to the Great Fire of London"
+   },
+   "lat": 51.51014,
+   "lon": -0.08595,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 41,
+   "visit": 40,
+   "hours": "Mo-Su 09:30-13:00,14:00-18:00 \"last admission 12:30 and 17:30\"; Dec 24-26 off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.themonument.org.uk/",
+   "wikidata": "Q607700"
+  },
+  {
+   "id": "n27553702",
+   "name": {
+    "de": "Kennington",
+    "tr": "Kennington",
+    "en": "Kennington"
+   },
+   "lat": 51.48845,
+   "lon": -0.10925,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 40,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q146696"
+  },
+  {
+   "id": "n27553707",
+   "name": {
+    "de": "Vauxhall",
+    "tr": "Vauxhall",
+    "en": "Vauxhall"
+   },
+   "lat": 51.48748,
+   "lon": -0.12293,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 40,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q146747"
+  },
+  {
+   "id": "w4075108",
+   "name": {
+    "de": "Lincoln’s Inn",
+    "tr": "Lincoln's Inn",
+    "en": "Lincoln's Inn"
+   },
+   "lat": 51.51701,
+   "lon": -0.11445,
+   "cats": [
+    "park"
+   ],
+   "pop": 40,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q69482"
+  },
+  {
+   "id": "w4082666",
+   "name": {
+    "de": "Primrose Hill",
+    "tr": "Primrose Hill",
+    "en": "Primrose Hill"
+   },
+   "lat": 51.53906,
+   "lon": -0.16164,
+   "cats": [
+    "park"
+   ],
+   "pop": 40,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q149942"
+  },
+  {
+   "id": "w61453261",
+   "name": {
+    "de": "Sir John Soane’s Museum",
+    "tr": "Sir John Soane's Müzesi",
+    "en": "Sir John Soane's Museum"
+   },
+   "lat": 51.51708,
+   "lon": -0.11747,
+   "cats": [
+    "museum"
+   ],
+   "pop": 40,
+   "visit": 90,
+   "hours": "Tu-Sa 10:00-16:30",
+   "week": [
+    [],
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.soane.org/",
+   "wikidata": "Q2060860"
+  },
+  {
+   "id": "n27365031",
+   "name": {
+    "de": "Clerkenwell",
+    "tr": "Clerkenwell",
+    "en": "Clerkenwell"
+   },
+   "lat": 51.52373,
+   "lon": -0.10556,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 40,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q124129"
+  },
+  {
+   "id": "n27553734",
+   "name": {
+    "de": "Camberwell",
+    "tr": "Camberwell",
+    "en": "Camberwell"
+   },
+   "lat": 51.47457,
+   "lon": -0.09254,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 40,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q385060"
+  },
+  {
+   "id": "n7628489779",
+   "name": {
+    "de": "Gray’s Inn",
+    "tr": "Gray's Inn",
+    "en": "Gray's Inn"
+   },
+   "lat": 51.52041,
+   "lon": -0.11384,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 40,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q157412"
+  },
+  {
+   "id": "n7628489780",
+   "name": {
+    "de": "Barbican Estate",
+    "tr": "Barbican Estate",
+    "en": "Barbican"
+   },
+   "lat": 51.51946,
+   "lon": -0.09238,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 40,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2319878"
+  },
+  {
+   "id": "w4256958",
+   "name": {
+    "de": "Horse Guards Parade",
+    "tr": "Horse Guards Parade",
+    "en": "Horse Guards Parade"
+   },
+   "lat": 51.50466,
+   "lon": -0.1283,
+   "cats": [
+    "monument"
+   ],
+   "pop": 40,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1254964"
+  },
+  {
+   "id": "w5022282",
+   "name": {
+    "de": "BT Tower",
+    "tr": "BT Tower, Londra",
+    "en": "BT Tower"
+   },
+   "lat": 51.52144,
+   "lon": -0.1388,
+   "cats": [
+    "monument"
+   ],
+   "pop": 40,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q797085"
+  },
+  {
+   "id": "w5987419",
+   "name": {
+    "de": "Royal Festival Hall",
+    "tr": "Royal Festival Hall",
+    "en": "Royal Festival Hall"
+   },
+   "lat": 51.50582,
+   "lon": -0.11678,
+   "cats": [
+    "monument"
+   ],
+   "pop": 40,
+   "visit": 25,
+   "hours": "Mo-Tu 10:00-18:00; We-Su 10:00-23:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.southbankcentre.co.uk/venues/royal-festival-hall",
+   "wikidata": "Q647390"
+  },
+  {
+   "id": "w24923117",
+   "name": {
+    "de": "Wellington Arch",
+    "tr": "Wellington Kemeri",
+    "en": "Wellington Arch"
+   },
+   "lat": 51.50254,
+   "lon": -0.15082,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 40,
+   "visit": 40,
+   "hours": "Apr-Oct We-Su 10:00-17:00; Nov-Mar We-Su 10:00-16:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q526804"
+  },
+  {
+   "id": "n27365028",
+   "name": {
+    "de": "Wapping",
+    "tr": "Wapping",
+    "en": "Wapping"
+   },
+   "lat": 51.50713,
+   "lon": -0.06202,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 39,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q124046"
+  },
+  {
+   "id": "n27365035",
+   "name": {
+    "de": "Bermondsey",
+    "tr": "Bermondsey",
+    "en": "Bermondsey"
+   },
+   "lat": 51.49701,
+   "lon": -0.06327,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 39,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q822040"
+  },
+  {
+   "id": "n2272513642",
+   "name": {
+    "de": "Bayswater",
+    "tr": "Bayswater",
+    "en": "Bayswater"
+   },
+   "lat": 51.51241,
+   "lon": -0.18763,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 39,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q41890"
+  },
+  {
+   "id": "w5983916",
+   "name": {
+    "de": "London Central Mosque",
+    "tr": "Londra Merkez Camii",
+    "en": "London Central Mosque"
+   },
+   "lat": 51.52899,
+   "lon": -0.16507,
+   "cats": [
+    "religion"
+   ],
+   "pop": 39,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1811339"
+  },
+  {
+   "id": "w44599803",
+   "name": {
+    "de": "London Transport Museum",
+    "tr": "Londra Ulaşım Müzesi",
+    "en": "London Transport Museum"
+   },
+   "lat": 51.51199,
+   "lon": -0.12122,
+   "cats": [
+    "museum"
+   ],
+   "pop": 39,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.ltmuseum.co.uk",
+   "wikidata": "Q1541098"
+  },
+  {
+   "id": "n5657364621",
+   "name": {
+    "de": "Carnaby Street",
+    "tr": "Carnaby Caddesi",
+    "en": "Carnaby Street"
+   },
+   "lat": 51.51312,
+   "lon": -0.13877,
+   "cats": [
+    "monument"
+   ],
+   "pop": 39,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://en.wikipedia.org/wiki/Carnaby_Street",
+   "wikidata": "Q38778"
+  },
+  {
+   "id": "w5317958",
+   "name": {
+    "de": "Saatchi Gallery",
+    "tr": "Saatchi Gallery",
+    "en": "Saatchi Gallery"
+   },
+   "lat": 51.49065,
+   "lon": -0.15876,
+   "cats": [
+    "art"
+   ],
+   "pop": 39,
+   "visit": 75,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.saatchigallery.com",
+   "wikidata": "Q1311497"
+  },
+  {
+   "id": "w24282400",
+   "name": {
+    "de": "Borough Market",
+    "tr": "Borough Market",
+    "en": "Borough Market"
+   },
+   "lat": 51.50559,
+   "lon": -0.09031,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 39,
+   "visit": 45,
+   "hours": "Mo-Th 10:00-17:00; Fr 10:00-18:00; Sa 08:00-17:00; Su 10:00-14:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://boroughmarket.org.uk",
+   "wikidata": "Q894072"
+  },
+  {
+   "id": "w189773715",
+   "name": {
+    "de": "Chinatown",
+    "tr": "Chinatown",
+    "en": "Chinatown"
+   },
+   "lat": 51.51167,
+   "lon": -0.13058,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 39,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1988417"
+  },
+  {
+   "id": "n27365037",
+   "name": {
+    "de": "Rotherhithe",
+    "tr": "Rotherhithe",
+    "en": "Rotherhithe"
+   },
+   "lat": 51.50029,
+   "lon": -0.04363,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 38,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2886632"
+  },
+  {
+   "id": "n450524790",
+   "name": {
+    "de": "South Bank",
+    "tr": "South Bank",
+    "en": "South Bank"
+   },
+   "lat": 51.50653,
+   "lon": -0.11342,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 38,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q154322"
+  },
+  {
+   "id": "n3976263603",
+   "name": {
+    "de": "Portobello Road",
+    "tr": "Portobello Road",
+    "en": "Portobello Road"
+   },
+   "lat": 51.51609,
+   "lon": -0.20512,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 38,
+   "visit": 45,
+   "hours": "Mo-We 09:00-18:00; Th 09:00-13:00; Fr,Sa 09:00-19:00",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.portobelloroad.co.uk/",
+   "wikidata": "Q1813941"
+  },
+  {
+   "id": "w3241371",
+   "name": {
+    "de": "Russell Square",
+    "tr": "Russell Meydanı",
+    "en": "Russell Square"
+   },
+   "lat": 51.52169,
+   "lon": -0.12607,
+   "cats": [
+    "park"
+   ],
+   "pop": 38,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1346906"
+  },
+  {
+   "id": "w8137262",
+   "name": {
+    "de": "Holland Park",
+    "tr": "Holland Park",
+    "en": "Holland Park"
+   },
+   "lat": 51.50278,
+   "lon": -0.20313,
+   "cats": [
+    "park"
+   ],
+   "pop": 38,
+   "visit": 45,
+   "hours": "Mo-Su 07:30-(dusk-00:30)",
+   "week": [
+    [
+     [
+      450,
+      1080
+     ]
+    ],
+    [
+     [
+      450,
+      1080
+     ]
+    ],
+    [
+     [
+      450,
+      1080
+     ]
+    ],
+    [
+     [
+      450,
+      1080
+     ]
+    ],
+    [
+     [
+      450,
+      1080
+     ]
+    ],
+    [
+     [
+      450,
+      1080
+     ]
+    ],
+    [
+     [
+      450,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.rbkc.gov.uk/parks-leisure-and-culture/parks/holland-park",
+   "wikidata": "Q251630"
+  },
+  {
+   "id": "w10806964",
+   "name": {
+    "de": "Chelsea Physic Garden",
+    "tr": "Chelsea Botanik Bahçesi",
+    "en": "Chelsea Physic Garden"
+   },
+   "lat": 51.48465,
+   "lon": -0.16216,
+   "cats": [
+    "monument",
+    "park"
+   ],
+   "pop": 38,
+   "visit": 45,
+   "hours": "Mo-Su 09:30-16:00",
+   "week": [
+    [
+     [
+      570,
+      960
+     ]
+    ],
+    [
+     [
+      570,
+      960
+     ]
+    ],
+    [
+     [
+      570,
+      960
+     ]
+    ],
+    [
+     [
+      570,
+      960
+     ]
+    ],
+    [
+     [
+      570,
+      960
+     ]
+    ],
+    [
+     [
+      570,
+      960
+     ]
+    ],
+    [
+     [
+      570,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.chelseaphysicgarden.co.uk/",
+   "wikidata": "Q1069148"
+  },
+  {
+   "id": "w143113935",
+   "name": {
+    "de": "Leadenhall Market",
+    "tr": "Leadenhall Market",
+    "en": "Leadenhall Market"
+   },
+   "lat": 51.51273,
+   "lon": -0.08357,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 38,
+   "visit": 45,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://leadenhallmarket.co.uk/",
+   "wikidata": "Q961148"
+  },
+  {
+   "id": "w539317283",
+   "name": {
+    "de": "Guildhall",
+    "tr": "Guildhall",
+    "en": "Guildhall"
+   },
+   "lat": 51.51586,
+   "lon": -0.09193,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 38,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.guildhall.cityoflondon.gov.uk/",
+   "wikidata": "Q81279"
+  },
+  {
+   "id": "w640554759",
+   "name": {
+    "de": "Design Museum London",
+    "tr": "Tasarım Müzesi",
+    "en": "Design Museum"
+   },
+   "lat": 51.49989,
+   "lon": -0.20017,
+   "cats": [
+    "museum"
+   ],
+   "pop": 38,
+   "visit": 90,
+   "hours": "Mo-Th 10:00-17:00; Fr-Su 10:00-18:00; Sep 16-Dec 31 Sa 10:00-20:45; Dec 24-27 off",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1245
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://designmuseum.org/",
+   "wikidata": "Q571249"
+  },
+  {
+   "id": "n26545978",
+   "name": {
+    "de": "Walworth",
+    "tr": "Walworth",
+    "en": "Walworth"
+   },
+   "lat": 51.49011,
+   "lon": -0.09066,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 38,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1231883"
+  },
+  {
+   "id": "n207141595",
+   "name": {
+    "de": "Peckham",
+    "tr": "Peckham",
+    "en": "Peckham"
+   },
+   "lat": 51.47341,
+   "lon": -0.06993,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 38,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2690524"
+  },
+  {
+   "id": "n243814259",
+   "name": {
+    "de": "Hoxton",
+    "tr": "Hoxton",
+    "en": "Hoxton"
+   },
+   "lat": 51.53239,
+   "lon": -0.08608,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 38,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1998354"
+  },
+  {
+   "id": "n3932310842",
+   "name": {
+    "de": "Brick Lane",
+    "tr": "Brick Lane",
+    "en": "Brick Lane"
+   },
+   "lat": 51.51746,
+   "lon": -0.07066,
+   "cats": [
+    "monument"
+   ],
+   "pop": 38,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1194528"
+  },
+  {
+   "id": "n7646215721",
+   "name": {
+    "de": "Bishopsgate",
+    "tr": "Bishopsgate",
+    "en": "Bishopsgate"
+   },
+   "lat": 51.51621,
+   "lon": -0.08171,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 38,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q779444"
+  },
+  {
+   "id": "w128200292",
+   "name": {
+    "de": "Middle Temple",
+    "tr": "Middle Temple",
+    "en": "Middle Temple"
+   },
+   "lat": 51.5118,
+   "lon": -0.11136,
+   "cats": [
+    "park"
+   ],
+   "pop": 38,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q925942"
+  },
+  {
+   "id": "w197206542",
+   "name": {
+    "de": "Cabinet War Rooms",
+    "tr": "Churchill War Rooms",
+    "en": "Churchill War Rooms"
+   },
+   "lat": 51.50221,
+   "lon": -0.12925,
+   "cats": [
+    "museum"
+   ],
+   "pop": 38,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.iwm.org.uk/visits/churchill-war-rooms",
+   "wikidata": "Q1024854"
+  },
+  {
+   "id": "n26546003",
+   "name": {
+    "de": "Elephant and Castle",
+    "tr": "Elephant and Castle",
+    "en": "Elephant and Castle"
+   },
+   "lat": 51.49501,
+   "lon": -0.10033,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 37,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2716414"
+  },
+  {
+   "id": "n27365300",
+   "name": {
+    "de": "Barnsbury",
+    "tr": "Barnsbury",
+    "en": "Barnsbury"
+   },
+   "lat": 51.53894,
+   "lon": -0.11474,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 37,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q122776"
+  },
+  {
+   "id": "n3933858663",
+   "name": {
+    "de": "Earls Court",
+    "tr": "Earl's Court",
+    "en": "Earl's Court"
+   },
+   "lat": 51.49197,
+   "lon": -0.1954,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 37,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q597906"
+  },
+  {
+   "id": "n3939325033",
+   "name": {
+    "de": "Spitalfields",
+    "tr": "Spitalfields",
+    "en": "Spitalfields"
+   },
+   "lat": 51.51953,
+   "lon": -0.07517,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 37,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q123219"
+  },
+  {
+   "id": "n7625922283",
+   "name": {
+    "de": "Smithfield",
+    "tr": "Smithfield",
+    "en": "West Smithfield"
+   },
+   "lat": 51.51783,
+   "lon": -0.10218,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 37,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3182018"
+  },
+  {
+   "id": "w4256264",
+   "name": {
+    "de": "Vauxhall Gardens",
+    "tr": "Vauxhall Bahçeleri",
+    "en": "Vauxhall Gardens"
+   },
+   "lat": 51.48747,
+   "lon": -0.12072,
+   "cats": [
+    "park"
+   ],
+   "pop": 37,
+   "visit": 45,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://beta.lambeth.gov.uk/parks/vauxhall-pleasure-gardens",
+   "wikidata": "Q977947"
+  },
+  {
+   "id": "n27365039",
+   "name": {
+    "de": "Limehouse",
+    "tr": "Limehouse",
+    "en": "Limehouse"
+   },
+   "lat": 51.51331,
+   "lon": -0.03515,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 37,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q123741"
+  },
+  {
+   "id": "n27467185",
+   "name": {
+    "de": "Maida Vale",
+    "tr": "Maida Vale",
+    "en": "Maida Vale"
+   },
+   "lat": 51.52759,
+   "lon": -0.19059,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 37,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q122744"
+  },
+  {
+   "id": "n1653239257",
+   "name": {
+    "de": "St. James’s",
+    "tr": "St James’s",
+    "en": "St James's"
+   },
+   "lat": 51.50791,
+   "lon": -0.13657,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 37,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q124234"
+  },
+  {
+   "id": "n2250396691",
+   "name": {
+    "de": "London Dungeon",
+    "tr": "London Dungeon",
+    "en": "London Dungeon"
+   },
+   "lat": 51.5026,
+   "lon": -0.11922,
+   "cats": [
+    "monument"
+   ],
+   "pop": 37,
+   "visit": 25,
+   "hours": "10:00-17:00; Th 11:00-17:00; Sa 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.thedungeons.com/london/",
+   "wikidata": "Q1513107"
+  },
+  {
+   "id": "n3936968792",
+   "name": {
+    "de": "St. John’s Wood",
+    "tr": "St John's Wood",
+    "en": "St John's Wood"
+   },
+   "lat": 51.53173,
+   "lon": -0.17419,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 37,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2153758"
+  },
+  {
+   "id": "n3939364338",
+   "name": {
+    "de": "Mile End",
+    "tr": "Mile End",
+    "en": "Mile End"
+   },
+   "lat": 51.52509,
+   "lon": -0.03505,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 37,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q124004"
+  },
+  {
+   "id": "w90244113",
+   "name": {
+    "de": "St Mary-le-Bow",
+    "tr": "St Mary-le-Bow",
+    "en": "St. Mary-Le-Bow"
+   },
+   "lat": 51.51375,
+   "lon": -0.09355,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 37,
+   "visit": 30,
+   "hours": "We 07:30-18:00; Th 07:30-18:30; Fr 07:30-16:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      450,
+      1080
+     ]
+    ],
+    [
+     [
+      450,
+      1110
+     ]
+    ],
+    [
+     [
+      450,
+      960
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.stmarylebow.co.uk",
+   "wikidata": "Q2301992"
+  },
+  {
+   "id": "w369135772",
+   "name": {
+    "de": "White Tower",
+    "tr": "Beyaz Kale (Londra Kalesi)",
+    "en": "White Tower"
+   },
+   "lat": 51.50808,
+   "lon": -0.07608,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 37,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1528473"
+  },
+  {
+   "id": "w652441797",
+   "name": {
+    "de": "Burlington Arcade",
+    "tr": "Burlington Arcade",
+    "en": "Burlington Arcade"
+   },
+   "lat": 51.50901,
+   "lon": -0.1402,
+   "cats": [
+    "monument"
+   ],
+   "pop": 37,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2928520"
+  },
+  {
+   "id": "w840130236",
+   "name": {
+    "de": "Battersea Park",
+    "tr": "Battersea Park",
+    "en": "Battersea Park"
+   },
+   "lat": 51.47922,
+   "lon": -0.15741,
+   "cats": [
+    "history",
+    "park"
+   ],
+   "pop": 37,
+   "visit": 45,
+   "hours": "08:00-dusk",
+   "week": [
+    [
+     [
+      480,
+      1110
+     ]
+    ],
+    [
+     [
+      480,
+      1110
+     ]
+    ],
+    [
+     [
+      480,
+      1110
+     ]
+    ],
+    [
+     [
+      480,
+      1110
+     ]
+    ],
+    [
+     [
+      480,
+      1110
+     ]
+    ],
+    [
+     [
+      480,
+      1110
+     ]
+    ],
+    [
+     [
+      480,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.wandsworth.gov.uk/batterseapark",
+   "wikidata": "Q810947"
+  },
+  {
+   "id": "r2335557",
+   "name": {
+    "de": "Königliche Gerichtshöfe",
+    "tr": "Kraliyet Adalet Mahkemeleri",
+    "en": "Royal Courts of Justice"
+   },
+   "lat": 51.51422,
+   "lon": -0.11304,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 37,
+   "visit": 40,
+   "hours": "Mo-Fr 09:00-16:30",
+   "week": [
+    [
+     [
+      540,
+      990
+     ]
+    ],
+    [
+     [
+      540,
+      990
+     ]
+    ],
+    [
+     [
+      540,
+      990
+     ]
+    ],
+    [
+     [
+      540,
+      990
+     ]
+    ],
+    [
+     [
+      540,
+      990
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.justice.gov.uk/courts/rcj-rolls-building/rcj",
+   "wikidata": "Q609835"
+  },
+  {
+   "id": "n3936965089",
+   "name": {
+    "de": "King’s Cross (London)",
+    "tr": "Kings Cross",
+    "en": "Kings Cross"
+   },
+   "lat": 51.52911,
+   "lon": -0.12241,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 36,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2153507"
+  },
+  {
+   "id": "w89825007",
+   "name": {
+    "de": "St.-Georgs-Kathedrale",
+    "tr": "Aziz George Katedrali (Southwark)",
+    "en": "St George's Cathedral, Southwark"
+   },
+   "lat": 51.49782,
+   "lon": -0.10793,
+   "cats": [
+    "religion"
+   ],
+   "pop": 36,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1451262"
+  },
+  {
+   "id": "w174458597",
+   "name": {
+    "de": "The Rolling Bridge",
+    "tr": "The Rolling Bridge",
+    "en": "The Rolling Bridge"
+   },
+   "lat": 51.51839,
+   "lon": -0.17472,
+   "cats": [
+    "monument"
+   ],
+   "pop": 36,
+   "visit": 25,
+   "hours": "We,Fr 12:00-12:10; Sa 14:00-14:10",
+   "week": [
+    [],
+    [],
+    [
+     [
+      720,
+      730
+     ]
+    ],
+    [],
+    [
+     [
+      720,
+      730
+     ]
+    ],
+    [
+     [
+      840,
+      850
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2001686"
+  },
+  {
+   "id": "w369136658",
+   "name": {
+    "de": "St. Peter ad Vincula",
+    "tr": "Aziz Peter ad Vincula Kilisesi",
+    "en": "Church of St Peter ad Vincula, Tower Hamlets"
+   },
+   "lat": 51.50855,
+   "lon": -0.0769,
+   "cats": [
+    "religion"
+   ],
+   "pop": 36,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1938714"
+  },
+  {
+   "id": "r3848545",
+   "name": {
+    "de": "Burlington House",
+    "tr": "Burlington House",
+    "en": "Burlington House"
+   },
+   "lat": 51.509,
+   "lon": -0.13941,
+   "cats": [
+    "monument"
+   ],
+   "pop": 36,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q225471"
+  },
+  {
+   "id": "n27467065",
+   "name": {
+    "de": "Fitzrovia",
+    "tr": "Fitzrovia",
+    "en": "Fitzrovia"
+   },
+   "lat": 51.52294,
+   "lon": -0.13836,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 35,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q121663"
+  },
+  {
+   "id": "n334631276",
+   "name": {
+    "de": "Charles-Dickens-Museum",
+    "tr": "Charles Dickens Müzesi",
+    "en": "Charles Dickens Museum"
+   },
+   "lat": 51.52359,
+   "lon": -0.11632,
+   "cats": [
+    "museum"
+   ],
+   "pop": 35,
+   "visit": 90,
+   "hours": "We-Su 10:00-17:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://dickensmuseum.com/",
+   "wikidata": "Q2723633"
+  },
+  {
+   "id": "n1716927288",
+   "name": {
+    "de": "Finsbury",
+    "tr": "Finsbury",
+    "en": "Finsbury"
+   },
+   "lat": 51.5218,
+   "lon": -0.09142,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 35,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1817328"
+  },
+  {
+   "id": "n2288030397",
+   "name": {
+    "de": "Millbank",
+    "tr": "Millbank",
+    "en": "Millbank"
+   },
+   "lat": 51.49261,
+   "lon": -0.12904,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 35,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q124233"
+  },
+  {
+   "id": "n3937591763",
+   "name": {
+    "de": "Temple",
+    "tr": "Temple",
+    "en": "Temple"
+   },
+   "lat": 51.513,
+   "lon": -0.11005,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 35,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3624241"
+  },
+  {
+   "id": "n7628655056",
+   "name": {
+    "de": "Bankside",
+    "tr": "Bankside",
+    "en": "Bankside"
+   },
+   "lat": 51.50818,
+   "lon": -0.09913,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 35,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2660320"
+  },
+  {
+   "id": "n7646215720",
+   "name": {
+    "de": "Blackfriars",
+    "tr": "Blackfriars",
+    "en": "Blackfriars"
+   },
+   "lat": 51.51225,
+   "lon": -0.10257,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 35,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q880829"
+  }
+ ],
+ "fingerprint": "8de8c800f56e",
+ "updated": "2026-11-28"
+}

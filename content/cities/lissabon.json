@@ -1,0 +1,5565 @@
+{
+ "slug": "lissabon",
+ "country": "PT",
+ "tz": "Europe/Lisbon",
+ "demo": false,
+ "name": {
+  "de": "Lissabon",
+  "tr": "Lizbon",
+  "en": "Lisbon"
+ },
+ "center": [
+  38.7149,
+  -9.1563
+ ],
+ "pois": [
+  {
+   "id": "w24341353",
+   "name": {
+    "de": "Turm von Belém",
+    "tr": "Belém Kulesi",
+    "en": "Tower of Belém"
+   },
+   "lat": 38.6916,
+   "lon": -9.21592,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 100,
+   "visit": 40,
+   "hours": "Oct-Apr: Tu-Su 10:00-17:30; May-Sep: Tu-Su 10:00-18:30",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q215003"
+  },
+  {
+   "id": "r11318514",
+   "name": {
+    "de": "Hieronymitenkloster",
+    "tr": "Jerónimos Manastırı",
+    "en": "Jerónimos Monastery"
+   },
+   "lat": 38.698,
+   "lon": -9.2056,
+   "cats": [
+    "museum"
+   ],
+   "pop": 98,
+   "visit": 90,
+   "hours": "Oct-Apr 10:00-17:30; May-Sep 10:00-18:30; Mo off; Jan 1 off; May 1 off; Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.mosteirojeronimos.pt",
+   "wikidata": "Q272781"
+  },
+  {
+   "id": "w485215103",
+   "name": {
+    "de": "Ponte 25 de Abril",
+    "tr": "25 Nisan Köprüsü",
+    "en": "25th of April Bridge"
+   },
+   "lat": 38.69411,
+   "lon": -9.17734,
+   "cats": [
+    "monument"
+   ],
+   "pop": 91,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.lusoponte.pt/25-de-abril/informacoes-gerais",
+   "wikidata": "Q721152"
+  },
+  {
+   "id": "n207597971",
+   "name": {
+    "de": "Alfama",
+    "tr": "Alfama",
+    "en": "Alfama"
+   },
+   "lat": 38.71177,
+   "lon": -9.12838,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 87,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q985517"
+  },
+  {
+   "id": "w152327819",
+   "name": {
+    "de": "Denkmal der Entdeckungen",
+    "tr": "Padrão dos Descobrimentos",
+    "en": "Monument to the Discoveries"
+   },
+   "lat": 38.69359,
+   "lon": -9.20572,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 90,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.cm-lisboa.pt/equipamentos/equipamento/info/padrao-dos-descobrimentos",
+   "wikidata": "Q1133712"
+  },
+  {
+   "id": "w677181958",
+   "name": {
+    "de": "Handelsplatz",
+    "tr": "Ticaret Meydanı",
+    "en": "Comércio Square"
+   },
+   "lat": 38.70761,
+   "lon": -9.13655,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 87,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q999002"
+  },
+  {
+   "id": "r19372558",
+   "name": {
+    "de": "Kathedrale von Lissabon",
+    "tr": "Lizbon Katedrali",
+    "en": "Lisbon Cathedral"
+   },
+   "lat": 38.70982,
+   "lon": -9.13259,
+   "cats": [
+    "religion"
+   ],
+   "pop": 87,
+   "visit": 30,
+   "hours": "Mo-Sa 09:30-19:00",
+   "week": [
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q432290"
+  },
+  {
+   "id": "w1382432568",
+   "name": {
+    "de": "Castelo de São Jorge",
+    "tr": "São Jorge Kalesi",
+    "en": "São Jorge Castle"
+   },
+   "lat": 38.71393,
+   "lon": -9.13349,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 88,
+   "visit": 120,
+   "hours": "Mo-Su 09:00-21:00",
+   "week": [
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.castelodesaojorge.pt/",
+   "wikidata": "Q636780"
+  },
+  {
+   "id": "r17036063",
+   "name": {
+    "de": "Calouste-Gulbenkian-Museum",
+    "tr": "Gülbenkyan Müzesi",
+    "en": "Calouste Gulbenkian Museum"
+   },
+   "lat": 38.73781,
+   "lon": -9.15351,
+   "cats": [
+    "museum"
+   ],
+   "pop": 83,
+   "visit": 90,
+   "hours": "We-Mo 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://gulbenkian.pt/museu/",
+   "wikidata": "Q211262"
+  },
+  {
+   "id": "r22231079",
+   "name": {
+    "de": "Nationalmuseum für alte Kunst",
+    "tr": "Arte Antiga Müzesi",
+    "en": "National Museum of Ancient Art"
+   },
+   "lat": 38.70479,
+   "lon": -9.16144,
+   "cats": [
+    "museum",
+    "art",
+    "history",
+    "palace"
+   ],
+   "pop": 79,
+   "visit": 120,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://museudearteantiga.pt",
+   "wikidata": "Q212459"
+  },
+  {
+   "id": "w394631209",
+   "name": {
+    "de": "Baixa von Lissabon",
+    "tr": "Baixa Pombalina",
+    "en": "Lisbon Baixa"
+   },
+   "lat": 38.7108,
+   "lon": -9.13708,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 79,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q804032"
+  },
+  {
+   "id": "w115238861",
+   "name": {
+    "de": "Aufzug Santa Justa",
+    "tr": "Elevador de Santa Justa",
+    "en": "Santa Justa Lift"
+   },
+   "lat": 38.71212,
+   "lon": -9.13938,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 84,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q168001"
+  },
+  {
+   "id": "w9253917",
+   "name": {
+    "de": "Igreja de Santa Engrácia",
+    "tr": "Santa Engrácia Kilisesi",
+    "en": "Church of Santa Engrácia"
+   },
+   "lat": 38.71498,
+   "lon": -9.12468,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 78,
+   "visit": 40,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.panteaonacional.gov.pt/",
+   "wikidata": "Q1601019"
+  },
+  {
+   "id": "n1493246250",
+   "name": {
+    "de": "Benfica",
+    "tr": "Benfica",
+    "en": "Benfica"
+   },
+   "lat": 38.74817,
+   "lon": -9.19948,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 72,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q534230"
+  },
+  {
+   "id": "r15475183",
+   "name": {
+    "de": "Nationalpalast zu Belém",
+    "tr": "Palácio Nacional de Belém",
+    "en": "Belém National Palace"
+   },
+   "lat": 38.6982,
+   "lon": -9.20067,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 79,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.presidencia.pt/",
+   "wikidata": "Q1144592"
+  },
+  {
+   "id": "n13950436040",
+   "name": {
+    "de": "Aqueduto das Águas Livres",
+    "tr": "Águas Livres su kemeri",
+    "en": "Águas Livres Aqueduct"
+   },
+   "lat": 38.72657,
+   "lon": -9.1663,
+   "cats": [
+    "museum"
+   ],
+   "pop": 78,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00; PH off",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.epal.pt/EPAL/menu/museu-da-%C3%A1gua/exposi%C3%A7%C3%A3o-permanente-patrim%C3%B3nio-associado/aqueduto-das-%C3%A1guas-livres",
+   "wikidata": "Q623228"
+  },
+  {
+   "id": "n2491785179",
+   "name": {
+    "de": "Nationalmuseum für Archäologie",
+    "tr": "Lizbon Arkeoloji Müzesi",
+    "en": "National Archaeology Museum"
+   },
+   "lat": 38.69737,
+   "lon": -9.20708,
+   "cats": [
+    "museum"
+   ],
+   "pop": 68,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00; Jan 01,May 01,Jun 13,Dec 25 off;easter off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mnarqueologia-ipmuseus.pt/",
+   "wikidata": "Q1954384"
+  },
+  {
+   "id": "w1317749306",
+   "name": {
+    "de": "Rossio",
+    "tr": "Rossio",
+    "en": "Dom Pedro IV Square"
+   },
+   "lat": 38.71377,
+   "lon": -9.13934,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 77,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1549270"
+  },
+  {
+   "id": "w1451054092",
+   "name": {
+    "de": "Museu Nacional do Azulejo",
+    "tr": "Azulejo Müzesi",
+    "en": "National Ceramic Tile Museum"
+   },
+   "lat": 38.72476,
+   "lon": -9.11395,
+   "cats": [
+    "museum",
+    "art",
+    "history"
+   ],
+   "pop": 71,
+   "visit": 90,
+   "hours": "closed",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://museunacionaldoazulejo.gov.pt/",
+   "wikidata": "Q2313815"
+  },
+  {
+   "id": "r3310877",
+   "name": {
+    "de": "Kloster São Vicente de Fora",
+    "tr": "São Vicente de Fora Kilisesi",
+    "en": "Monastery of São Vicente de Fora"
+   },
+   "lat": 38.71473,
+   "lon": -9.12748,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 75,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1776168"
+  },
+  {
+   "id": "r12687531",
+   "name": {
+    "de": "Zentralmoschee Lissabon",
+    "tr": "Mesquita Central de Lisboa",
+    "en": "Lisbon Central Mosque"
+   },
+   "lat": 38.73559,
+   "lon": -9.15853,
+   "cats": [
+    "religion"
+   ],
+   "pop": 69,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "cil.org.pt",
+   "wikidata": "Q3115759"
+  },
+  {
+   "id": "n5150663698",
+   "name": {
+    "de": "Elektrizitätsmuseum",
+    "tr": "Lizbon Elektrik Müzesi",
+    "en": "MAAT - Tejo Power Station"
+   },
+   "lat": 38.69574,
+   "lon": -9.1954,
+   "cats": [
+    "museum"
+   ],
+   "pop": 60,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.maat.pt/pt/event/fabrica-da-eletricidade",
+   "wikidata": "Q1262183"
+  },
+  {
+   "id": "w41683195",
+   "name": {
+    "de": "Arco da Rua Augusta",
+    "tr": "Rua Augusta Takı",
+    "en": "Rua Augusta Arch"
+   },
+   "lat": 38.70844,
+   "lon": -9.13682,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 78,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q637590"
+  },
+  {
+   "id": "w96359439",
+   "name": {
+    "de": "Basílica da Estrela",
+    "tr": "Basílica da Estrela",
+    "en": "Estrela Basilica of the Sacred Heart"
+   },
+   "lat": 38.71317,
+   "lon": -9.16055,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 72,
+   "visit": 30,
+   "hours": "Mo-Su 09:00-11:30, 15:00-16:00",
+   "week": [
+    [
+     [
+      540,
+      690
+     ],
+     [
+      900,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      690
+     ],
+     [
+      900,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      690
+     ],
+     [
+      900,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      690
+     ],
+     [
+      900,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      690
+     ],
+     [
+      900,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      690
+     ],
+     [
+      900,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      690
+     ],
+     [
+      900,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2657972"
+  },
+  {
+   "id": "w945072679",
+   "name": {
+    "de": "Oberstadt",
+    "tr": "Bairro Alto",
+    "en": "Bairro Alto"
+   },
+   "lat": 38.71346,
+   "lon": -9.14542,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 74,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q652613"
+  },
+  {
+   "id": "r6053715",
+   "name": {
+    "de": "Palácio Nacional da Ajuda",
+    "tr": "Ajuda Sarayı",
+    "en": "Palace of Ajuda"
+   },
+   "lat": 38.70764,
+   "lon": -9.1982,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 76,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1478288"
+  },
+  {
+   "id": "r11318402",
+   "name": {
+    "de": "Hieronymitenkirche",
+    "tr": "Santa Maria de Belém",
+    "en": "Santa Maria de Belém"
+   },
+   "lat": 38.69777,
+   "lon": -9.20543,
+   "cats": [
+    "religion"
+   ],
+   "pop": 41,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q33852278"
+  },
+  {
+   "id": "n4360243210",
+   "name": {
+    "de": "Freguesia de São Vicente de Fora",
+    "tr": "São Vicente de Fora",
+    "en": "São Vicente de Fora"
+   },
+   "lat": 38.71617,
+   "lon": -9.12602,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 65,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1026664"
+  },
+  {
+   "id": "n6216727635",
+   "name": {
+    "de": "Marinemuseum",
+    "tr": "Marinha Müzesi",
+    "en": "Navy Museum"
+   },
+   "lat": 38.69712,
+   "lon": -9.20803,
+   "cats": [
+    "museum"
+   ],
+   "pop": 69,
+   "visit": 90,
+   "hours": "May 01-Sep 30 10:00-18:00; Oct 01-Apr 30 10:00-17:00; easter off; Jan 01,May 01,Dec 25 off",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://ccm.marinha.pt/pt/museu",
+   "wikidata": "Q1540177"
+  },
+  {
+   "id": "w1350027072",
+   "name": {
+    "de": "St.-Rochus-Kirche",
+    "tr": "São Roque Kilisesi",
+    "en": "Igreja de São Roque"
+   },
+   "lat": 38.7136,
+   "lon": -9.14344,
+   "cats": [
+    "religion"
+   ],
+   "pop": 72,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1078864"
+  },
+  {
+   "id": "n1148841905",
+   "name": {
+    "de": "Campolide",
+    "tr": "Campolide",
+    "en": "Campolide"
+   },
+   "lat": 38.72789,
+   "lon": -9.16461,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 66,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1031527"
+  },
+  {
+   "id": "n3304314985",
+   "name": {
+    "de": "Freguesia de Santos-o-Velho",
+    "tr": "Santos-o-Velho",
+    "en": "Santos-o-Velho"
+   },
+   "lat": 38.70732,
+   "lon": -9.15738,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 63,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1890230"
+  },
+  {
+   "id": "w731805097",
+   "name": {
+    "de": "Sternwarte Lissabon",
+    "tr": "Observatório Astronómico de Lisboa",
+    "en": "Astronomical Observatory of Lisbon"
+   },
+   "lat": 38.71052,
+   "lon": -9.18743,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://oal.ul.pt/",
+   "wikidata": "Q2065139"
+  },
+  {
+   "id": "n1148841919",
+   "name": {
+    "de": "Freguesia da Graça",
+    "tr": "Graça",
+    "en": "Graça"
+   },
+   "lat": 38.71827,
+   "lon": -9.12949,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 64,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1520260"
+  },
+  {
+   "id": "n1493262317",
+   "name": {
+    "de": "Alfragide",
+    "tr": "Alfragide",
+    "en": "Alfragide"
+   },
+   "lat": 38.73183,
+   "lon": -9.2157,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 64,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.jf-alfragide.pt/",
+   "wikidata": "Q1982948"
+  },
+  {
+   "id": "n4360243190",
+   "name": {
+    "de": "Freguesia de Santa Catarina",
+    "tr": "Santa Catarina",
+    "en": "Santa Catarina"
+   },
+   "lat": 38.71174,
+   "lon": -9.14759,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 60,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1817021"
+  },
+  {
+   "id": "n4360243200",
+   "name": {
+    "de": "Freguesia de São Francisco Xavier",
+    "tr": "São Francisco Xavier",
+    "en": "São Francisco Xavier"
+   },
+   "lat": 38.7105,
+   "lon": -9.21381,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 55,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q972747"
+  },
+  {
+   "id": "r10093261",
+   "name": {
+    "de": "Centro Cultural de Belém",
+    "tr": "Centro Cultural de Belém",
+    "en": "Belém Cultural Center"
+   },
+   "lat": 38.69543,
+   "lon": -9.20853,
+   "cats": [
+    "museum"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1054277"
+  },
+  {
+   "id": "r13137361",
+   "name": {
+    "de": "Parque Eduardo VII",
+    "tr": "Parque Eduardo VII",
+    "en": "Edward VII Park"
+   },
+   "lat": 38.7283,
+   "lon": -9.15314,
+   "cats": [
+    "park"
+   ],
+   "pop": 71,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2034183"
+  },
+  {
+   "id": "n1148841793",
+   "name": {
+    "de": "Chiado",
+    "tr": "Chiado",
+    "en": "Chiado"
+   },
+   "lat": 38.71033,
+   "lon": -9.14052,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 71,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q601430"
+  },
+  {
+   "id": "w96715411",
+   "name": {
+    "de": "Synagoge",
+    "tr": "Sinagoga Shaaré Tikva",
+    "en": "Lisbon Synagogue"
+   },
+   "lat": 38.72034,
+   "lon": -9.15318,
+   "cats": [
+    "religion"
+   ],
+   "pop": 65,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3113484"
+  },
+  {
+   "id": "w1378977865",
+   "name": {
+    "de": "Elevador da Bica",
+    "tr": "Elevador da Bica",
+    "en": "Ascensor da Bica"
+   },
+   "lat": 38.70978,
+   "lon": -9.14624,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 67,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q99630"
+  },
+  {
+   "id": "r11381632",
+   "name": {
+    "de": "Museu de Arte, Arquitetura e Tecnologia",
+    "tr": "Arte, Arquitetura e Tecnologia Müzesi",
+    "en": "Museum of Art, Architecture and Technology"
+   },
+   "lat": 38.69594,
+   "lon": -9.19362,
+   "cats": [
+    "museum"
+   ],
+   "pop": 69,
+   "visit": 90,
+   "hours": "Mo-Su 12:00-20:00; Tu off; Jan 01,May 01,Dec 25",
+   "week": [
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "www.maat.pt",
+   "wikidata": "Q27522479"
+  },
+  {
+   "id": "n1204384734",
+   "name": {
+    "de": "Museu Coleção Berardo",
+    "tr": "Berardo Koleksiyonu Müzesi",
+    "en": "Berardo Collection Museum"
+   },
+   "lat": 38.69565,
+   "lon": -9.20931,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 63,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.ccb.pt/macccb/",
+   "wikidata": "Q2191491"
+  },
+  {
+   "id": "n5470684978",
+   "name": {
+    "de": "Tipuana",
+    "tr": "Tipuana",
+    "en": "Tipuana"
+   },
+   "lat": 38.7069,
+   "lon": -9.15456,
+   "cats": [
+    "monument"
+   ],
+   "pop": 71,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q732394"
+  },
+  {
+   "id": "w30104081",
+   "name": {
+    "de": "Zoologischer Garten von Lissabon",
+    "tr": "Jardim Zoológico de Lisboa",
+    "en": "Lisbon Zoo"
+   },
+   "lat": 38.74536,
+   "lon": -9.17148,
+   "cats": [
+    "park"
+   ],
+   "pop": 64,
+   "visit": 45,
+   "hours": "10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.zoo.pt/",
+   "wikidata": "Q220063"
+  },
+  {
+   "id": "w1378960265",
+   "name": {
+    "de": "Ascensor do Lavra",
+    "tr": "Elevador do Lavra",
+    "en": "Ascensor do Lavra"
+   },
+   "lat": 38.71824,
+   "lon": -9.14099,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 65,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q99642"
+  },
+  {
+   "id": "r5363219",
+   "name": {
+    "de": "Nationales Kutschenmuseum",
+    "tr": "Coches Müzesi",
+    "en": "National Coach Museum"
+   },
+   "lat": 38.69728,
+   "lon": -9.19871,
+   "cats": [
+    "museum"
+   ],
+   "pop": 63,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00; Jan 01,May 01,Dec 25; easter off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "www.museudoscoches.pt",
+   "wikidata": "Q1659559"
+  },
+  {
+   "id": "n4359845883",
+   "name": {
+    "de": "Buraca",
+    "tr": "Buraca",
+    "en": "Buraca"
+   },
+   "lat": 38.74308,
+   "lon": -9.20857,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 57,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.jf-aguaslivres.pt/",
+   "wikidata": "Q1010176"
+  },
+  {
+   "id": "n9227672524",
+   "name": {
+    "de": "Damaia",
+    "tr": "Damaia",
+    "en": "Damaia"
+   },
+   "lat": 38.74577,
+   "lon": -9.21895,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 36,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.jf-aguaslivres.pt/",
+   "wikidata": "Q377919"
+  },
+  {
+   "id": "w95408993",
+   "name": {
+    "de": "Dominikanerkirche",
+    "tr": "São Domingos Kilisesi",
+    "en": "Igreja de São Domingos"
+   },
+   "lat": 38.71464,
+   "lon": -9.13823,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 69,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1977280"
+  },
+  {
+   "id": "w96319696",
+   "name": {
+    "de": "Igreja de Santo António de Lisboa",
+    "tr": "Santo António de Lisboa Kilisesi",
+    "en": "Saint Anthony's Church"
+   },
+   "lat": 38.70997,
+   "lon": -9.13366,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 69,
+   "visit": 30,
+   "hours": "Mo-Su 08:00-17:00",
+   "week": [
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2976487"
+  },
+  {
+   "id": "w96321716",
+   "name": {
+    "de": "Museum für Moderne Kunst",
+    "tr": "Chiado Çağdaş Sanat Müzesi",
+    "en": "National Museum of Contemporary Art - Chiado Museum"
+   },
+   "lat": 38.70887,
+   "lon": -9.14111,
+   "cats": [
+    "museum"
+   ],
+   "pop": 60,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00; Jan 01,May 01,Jun 13,Dec 25 off; easter off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museuartecontemporanea.pt",
+   "wikidata": "Q2745620"
+  },
+  {
+   "id": "w145116279",
+   "name": {
+    "de": "Palácio dos Marqueses de Fronteira",
+    "tr": "Marqueses de Fronteira Sarayı",
+    "en": "Palace of the Marquises of Fronteira"
+   },
+   "lat": 38.73909,
+   "lon": -9.17995,
+   "cats": [
+    "park"
+   ],
+   "pop": 64,
+   "visit": 45,
+   "hours": "Mo-Fr 10:00-16:30; Sa 10:00-12:30",
+   "week": [
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      750
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1161724"
+  },
+  {
+   "id": "n9297574853",
+   "name": {
+    "de": "Santa Maria Maior",
+    "tr": "Santa Maria Maior",
+    "en": "Santa Maria Maior"
+   },
+   "lat": 38.71224,
+   "lon": -9.13574,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 64,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10367953"
+  },
+  {
+   "id": "w1101604733",
+   "name": {
+    "de": "Museu do Fado",
+    "tr": "Fado Müzesi",
+    "en": "Fado Museum"
+   },
+   "lat": 38.71104,
+   "lon": -9.12771,
+   "cats": [
+    "museum"
+   ],
+   "pop": 57,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00; Jan 01,May 01,Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museudofado.pt/",
+   "wikidata": "Q1954395"
+  },
+  {
+   "id": "r8872281",
+   "name": {
+    "de": "Praça de Touros do Campo Pequeno",
+    "tr": "Praça de Touros do Campo Pequeno",
+    "en": "Campo Pequeno Bullring"
+   },
+   "lat": 38.74258,
+   "lon": -9.14521,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 66,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q784174"
+  },
+  {
+   "id": "r9227991",
+   "name": {
+    "de": "Platz des Império",
+    "tr": "Jardim da Praça do Império",
+    "en": "Império Square"
+   },
+   "lat": 38.69606,
+   "lon": -9.20602,
+   "cats": [
+    "park"
+   ],
+   "pop": 62,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1483993"
+  },
+  {
+   "id": "r3327251",
+   "name": {
+    "de": "Estufa Fria de Lisboa",
+    "tr": "Estufa Fria",
+    "en": "Estufa Fria de Lisboa"
+   },
+   "lat": 38.72932,
+   "lon": -9.15536,
+   "cats": [
+    "park"
+   ],
+   "pop": 60,
+   "visit": 45,
+   "hours": "Mo-Su 10:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://informacoeseservicos.lisboa.pt/contactos/diretorio-da-cidade/estufa-fria-de-lisboa",
+   "wikidata": "Q8843624"
+  },
+  {
+   "id": "n4419041593",
+   "name": {
+    "de": "Gefängnis Aljube",
+    "tr": "Museu do Aljube - Resistência e Liberdade",
+    "en": "Cadeia do Aljube"
+   },
+   "lat": 38.71018,
+   "lon": -9.13255,
+   "cats": [
+    "museum"
+   ],
+   "pop": 70,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-19:00; Jan 01,May 01,Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.museudoaljube.pt",
+   "wikidata": "Q17389986"
+  },
+  {
+   "id": "n9297465269",
+   "name": {
+    "de": "Areeiro",
+    "tr": "Areeiro",
+    "en": "Areeiro"
+   },
+   "lat": 38.74138,
+   "lon": -9.13218,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 56,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q501847"
+  },
+  {
+   "id": "n9297574852",
+   "name": {
+    "de": "Santo António",
+    "tr": "Santo António",
+    "en": "Santo António"
+   },
+   "lat": 38.72206,
+   "lon": -9.15143,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 60,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10368164"
+  },
+  {
+   "id": "w40705510",
+   "name": {
+    "de": "Botanischer Garten von Lissabon",
+    "tr": "Jardim Botânico de Lisboa",
+    "en": "Jardim Botânico de Lisboa"
+   },
+   "lat": 38.71851,
+   "lon": -9.14889,
+   "cats": [
+    "park"
+   ],
+   "pop": 32,
+   "visit": 45,
+   "hours": "09:00-20:00; Oct 01-Mar 31: 09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://museus.ulisboa.pt/",
+   "wikidata": "Q943407"
+  },
+  {
+   "id": "w96758903",
+   "name": {
+    "de": "Igreja de São Brás e de Santa Luzia",
+    "tr": "Santa Luzia Kilisesi",
+    "en": "Igreja de Santa Luzia"
+   },
+   "lat": 38.71188,
+   "lon": -9.13031,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 54,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5994160"
+  },
+  {
+   "id": "w141123677",
+   "name": {
+    "de": "Nationalmuseum für Völkerkunde",
+    "tr": "Lizbon Etnoloji Müzesi",
+    "en": "National Museum of Ethnology"
+   },
+   "lat": 38.70483,
+   "lon": -9.20845,
+   "cats": [
+    "museum"
+   ],
+   "pop": 54,
+   "visit": 90,
+   "hours": "Tu 14:00-18:00; We-Su 10:00-18:00; Jan 01,May 01,Jun 13,Dec 25 off;easter off",
+   "week": [
+    [],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://mnetnologia.wordpress.com",
+   "wikidata": "Q6974467"
+  },
+  {
+   "id": "w142915549",
+   "name": {
+    "de": "Igreja de Santo Estêvão",
+    "tr": "Santo Estêvão Kilisesi",
+    "en": "St. Stephen's Church"
+   },
+   "lat": 38.71222,
+   "lon": -9.12784,
+   "cats": [
+    "religion"
+   ],
+   "pop": 53,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.monumentos.gov.pt/Site/APP_PagesUser/SIPA.aspx?id=2619",
+   "wikidata": "Q5994220"
+  },
+  {
+   "id": "w237926937",
+   "name": {
+    "de": "Wassermuseum",
+    "tr": "Água Müzesi",
+    "en": "Museu da Água"
+   },
+   "lat": 38.72008,
+   "lon": -9.11966,
+   "cats": [
+    "museum"
+   ],
+   "pop": 55,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00; PH off",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.epal.pt/EPAL/menu/museu-da-%C3%A1gua",
+   "wikidata": "Q6940623"
+  },
+  {
+   "id": "r19438496",
+   "name": {
+    "de": "Palácio da Bemposta",
+    "tr": "Palácio da Bemposta",
+    "en": "Palácio da Bemposta"
+   },
+   "lat": 38.72346,
+   "lon": -9.13829,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 63,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4885138"
+  },
+  {
+   "id": "n5068486965",
+   "name": {
+    "de": "Archäologisches Museum Carmo",
+    "tr": "Carmo Arkeoloji Müzesi",
+    "en": "Carmo Archaeological Museum"
+   },
+   "lat": 38.71201,
+   "lon": -9.14059,
+   "cats": [
+    "museum"
+   ],
+   "pop": 30,
+   "visit": 90,
+   "hours": "Oct-May: Tu-Su 10:00-18:00; Jun-Sep: Tu-Su 10:00-19:00; Jan 01,May 01,Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museuarqueologicodocarmo.pt/",
+   "wikidata": "Q1146790"
+  },
+  {
+   "id": "n5446794770",
+   "name": {
+    "de": "Miradouro de Santa Luzia",
+    "tr": "Miradouro de Santa Luzia",
+    "en": "Miradouro de Santa Luzia"
+   },
+   "lat": 38.71174,
+   "lon": -9.13013,
+   "cats": [
+    "view"
+   ],
+   "pop": 30,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.visitlisboa.com/pt-pt/locais/miradouro-de-santa-luzia",
+   "wikidata": "Q6837314"
+  },
+  {
+   "id": "w96322177",
+   "name": {
+    "de": "Basílica de Nossa Senhora dos Mártires",
+    "tr": "Igreja de Nossa Senhora dos Mártires",
+    "en": "Basilica of Our Lady of the Martyrs"
+   },
+   "lat": 38.71034,
+   "lon": -9.14138,
+   "cats": [
+    "religion"
+   ],
+   "pop": 56,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q25421369"
+  },
+  {
+   "id": "w160122832",
+   "name": {
+    "de": "Jardim do Príncipe Real",
+    "tr": "Jardim do Príncipe Real",
+    "en": "Jardim do Príncipe Real"
+   },
+   "lat": 38.71629,
+   "lon": -9.14865,
+   "cats": [
+    "park"
+   ],
+   "pop": 30,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1107447"
+  },
+  {
+   "id": "w188143627",
+   "name": {
+    "de": "Zentrum für Moderne Kunst",
+    "tr": "Museu Calouste Gulbenkian - Centro de Arte Moderna",
+    "en": "Centro de Arte Moderna Gulbenkian"
+   },
+   "lat": 38.73594,
+   "lon": -9.15367,
+   "cats": [
+    "museum"
+   ],
+   "pop": 55,
+   "visit": 90,
+   "hours": "Su-Mo, We-Fr 10:00-18:00; Sa 10:00-21:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://gulbenkian.pt/cam/colecao-moderna/",
+   "wikidata": "Q1054339"
+  },
+  {
+   "id": "w375312003",
+   "name": {
+    "de": "Igreja da Memória",
+    "tr": "Memória Kilisesi",
+    "en": "Igreja da Memória"
+   },
+   "lat": 38.70299,
+   "lon": -9.20198,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 53,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://informacoeseservicos.lisboa.pt/contactos/diretorio-da-cidade/igreja-da-memoria",
+   "wikidata": "Q10300252"
+  },
+  {
+   "id": "r7554558",
+   "name": {
+    "de": "Museu da Carris",
+    "tr": "Carris Müzesi",
+    "en": "Carris Museum"
+   },
+   "lat": 38.70156,
+   "lon": -9.18,
+   "cats": [
+    "museum"
+   ],
+   "pop": 54,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-18:00; Sa 10:00-13:00,14:00-18:00; PH off",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "http://museu.carris.pt",
+   "wikidata": "Q5046467"
+  },
+  {
+   "id": "r12988834",
+   "name": {
+    "de": "Palácio das Necessidades",
+    "tr": "Palácio das Necessidades",
+    "en": "Necessidades Palace"
+   },
+   "lat": 38.707,
+   "lon": -9.17036,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 62,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11336481"
+  },
+  {
+   "id": "n419313189",
+   "name": {
+    "de": "Miradouro de São Pedro de Alcântara",
+    "tr": "Miradouro de São Pedro de Alcântara",
+    "en": "Jardim de São Pedro de Alcântara"
+   },
+   "lat": 38.71546,
+   "lon": -9.14404,
+   "cats": [
+    "view"
+   ],
+   "pop": 29,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6672039"
+  },
+  {
+   "id": "n1148841899",
+   "name": {
+    "de": "Mouraria",
+    "tr": "Mouraria",
+    "en": "Mouraria"
+   },
+   "lat": 38.71499,
+   "lon": -9.13484,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 29,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q987548"
+  },
+  {
+   "id": "n5089643622",
+   "name": {
+    "de": "Apothekenmuseum",
+    "tr": "Farmácia Müzesi",
+    "en": "Museu da Farmácia"
+   },
+   "lat": 38.71007,
+   "lon": -9.14725,
+   "cats": [
+    "museum"
+   ],
+   "pop": 48,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-19:00; Sa 14:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      840,
+      1140
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.museudafarmacia.pt",
+   "wikidata": "Q9299839"
+  },
+  {
+   "id": "w96319788",
+   "name": {
+    "de": "Igreja da Conceição Velha",
+    "tr": "Nossa Senhora da Conceição Velha Kilisesi",
+    "en": "Church of Nossa Senhora da Conceição Velha"
+   },
+   "lat": 38.70889,
+   "lon": -9.1342,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 56,
+   "visit": 40,
+   "hours": "Mo-Fr 09:15-17:00; Su 10:00-13:00",
+   "week": [
+    [
+     [
+      555,
+      1020
+     ]
+    ],
+    [
+     [
+      555,
+      1020
+     ]
+    ],
+    [
+     [
+      555,
+      1020
+     ]
+    ],
+    [
+     [
+      555,
+      1020
+     ]
+    ],
+    [
+     [
+      555,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      780
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5116936"
+  },
+  {
+   "id": "w150216146",
+   "name": {
+    "de": "Imprensa Nacional-Casa da Moeda",
+    "tr": "Imprensa Nacional - Casa da Moeda",
+    "en": "Imprensa Nacional-Casa da Moeda"
+   },
+   "lat": 38.71769,
+   "lon": -9.15207,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 29,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.incm.pt",
+   "wikidata": "Q592584"
+  },
+  {
+   "id": "r1396247",
+   "name": {
+    "de": "Museum für Naturgeschichte und Wissenschaft",
+    "tr": "Lizbon Doğa Tarihi Müzesi",
+    "en": "Museum of Natural History and Science"
+   },
+   "lat": 38.71804,
+   "lon": -9.15064,
+   "cats": [
+    "museum"
+   ],
+   "pop": 29,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.museus.ulisboa.pt/museu-nacional-de-historia-natural-e-da-ciencia",
+   "wikidata": "Q10333586"
+  },
+  {
+   "id": "r3258277",
+   "name": {
+    "de": "Cordoaria Nacional",
+    "tr": "Cordoaria Nacional",
+    "en": "Cordoaria Nacional"
+   },
+   "lat": 38.69765,
+   "lon": -9.19023,
+   "cats": [
+    "museum"
+   ],
+   "pop": 29,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10260557"
+  },
+  {
+   "id": "r11699003",
+   "name": {
+    "de": "Teatro Romano in Lissabon",
+    "tr": "Santa Maria Maior Antik Roma Tiyatrosu",
+    "en": "Roman Theatre Museum"
+   },
+   "lat": 38.71052,
+   "lon": -9.13239,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 29,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00; Jan 01 off; May 01 off; Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://museudelisboa.pt/pt/about/venues/teatro-romano/",
+   "wikidata": "Q11780"
+  },
+  {
+   "id": "r18302021",
+   "name": {
+    "de": "Volkskundemuseum",
+    "tr": "Arte Popular Müzesi",
+    "en": "Museum of Popular Art"
+   },
+   "lat": 38.69364,
+   "lon": -9.2085,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 29,
+   "visit": 90,
+   "hours": "We-Fr 10:00-18:00; Sa,Su 10:00-13:00,14:00-18:00; Jan 01,May 01,Jun 13,Dec 25 off; easter off",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://museuartepopular.wordpress.com",
+   "wikidata": "Q10333771"
+  },
+  {
+   "id": "n3128158245",
+   "name": {
+    "de": "Museu da Marioneta",
+    "tr": "Marioneta Müzesi",
+    "en": "Museu da Marioneta"
+   },
+   "lat": 38.708,
+   "lon": -9.15579,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://museudamarioneta.pt",
+   "wikidata": "Q10333706"
+  },
+  {
+   "id": "n4788155560",
+   "name": {
+    "de": "Museu do Centro Científico e Cultural de Macau",
+    "tr": "Lizbon Makao Müzesi",
+    "en": "Scientific and Cultural Macao Museum"
+   },
+   "lat": 38.70085,
+   "lon": -9.18244,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.cccm.pt/",
+   "wikidata": "Q17167651"
+  },
+  {
+   "id": "n5088757633",
+   "name": {
+    "de": "Casa Fernando Pessoa",
+    "tr": "Casa Fernando Pessoa",
+    "en": "Casa Fernando Pessoa"
+   },
+   "lat": 38.71667,
+   "lon": -9.16252,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Mo-Sa 10:00-18:00; Jan 01,May 01,Dec 25 off",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "http://casafernandopessoa.cm-lisboa.pt",
+   "wikidata": "Q5047821"
+  },
+  {
+   "id": "n5090471910",
+   "name": {
+    "de": "Casa-Museu Medeiros e Almeida",
+    "tr": "Museu Medeiros e Almeida",
+    "en": "Medeiros e Almeida House-Museum"
+   },
+   "lat": 38.72168,
+   "lon": -9.14915,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Mo-Fr 13:00-17:30; Sa 10:00-17:30; Jan 01,May 01,Dec 24-25 off; easter off",
+   "week": [
+    [
+     [
+      780,
+      1050
+     ]
+    ],
+    [
+     [
+      780,
+      1050
+     ]
+    ],
+    [
+     [
+      780,
+      1050
+     ]
+    ],
+    [
+     [
+      780,
+      1050
+     ]
+    ],
+    [
+     [
+      780,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.museumedeirosealmeida.pt",
+   "wikidata": "Q10333395"
+  },
+  {
+   "id": "w23697561",
+   "name": {
+    "de": "Jardim da Estrela",
+    "tr": "Jardim da Estrela",
+    "en": "Jardim da Estrela"
+   },
+   "lat": 38.71463,
+   "lon": -9.15905,
+   "cats": [
+    "park"
+   ],
+   "pop": 27,
+   "visit": 45,
+   "hours": "Mo-Su 07:00-24:00",
+   "week": [
+    [
+     [
+      420,
+      1440
+     ]
+    ],
+    [
+     [
+      420,
+      1440
+     ]
+    ],
+    [
+     [
+      420,
+      1440
+     ]
+    ],
+    [
+     [
+      420,
+      1440
+     ]
+    ],
+    [
+     [
+      420,
+      1440
+     ]
+    ],
+    [
+     [
+      420,
+      1440
+     ]
+    ],
+    [
+     [
+      420,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10306236"
+  },
+  {
+   "id": "w39729235",
+   "name": {
+    "de": "Mercado da Ribeira",
+    "tr": "Mercado da Ribeira",
+    "en": "Mercado da Ribeira"
+   },
+   "lat": 38.70706,
+   "lon": -9.14569,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 27,
+   "visit": 45,
+   "hours": "Mo-We 10:00-00:00; Th-Sa 10:00-02:00; Su 10:00-24:00",
+   "week": [
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1517035"
+  },
+  {
+   "id": "w95408856",
+   "name": {
+    "de": "Reservatório da Mãe d'Água das Amoreiras",
+    "tr": "Reservatório da Mãe d'Água das Amoreiras",
+    "en": "Reservatório da Mãe d'Água das Amoreiras"
+   },
+   "lat": 38.72127,
+   "lon": -9.15569,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "10:00-12:30; 13:30-17:30",
+   "week": [
+    [
+     [
+      810,
+      1050
+     ]
+    ],
+    [
+     [
+      810,
+      1050
+     ]
+    ],
+    [
+     [
+      810,
+      1050
+     ]
+    ],
+    [
+     [
+      810,
+      1050
+     ]
+    ],
+    [
+     [
+      810,
+      1050
+     ]
+    ],
+    [
+     [
+      810,
+      1050
+     ]
+    ],
+    [
+     [
+      810,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://museudaagua.epal.pt",
+   "wikidata": "Q10359790"
+  },
+  {
+   "id": "w96497160",
+   "name": {
+    "de": "Museu Militar de Lisboa",
+    "tr": "Lizbon Askeri Müzesi",
+    "en": "Museu Militar de Lisboa"
+   },
+   "lat": 38.71305,
+   "lon": -9.12429,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00; easter off; Jan 01,May 01,Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.exercito.pt/pt/quem-somos/organizacao/ceme/vceme/dhcm/lisboa",
+   "wikidata": "Q10333544"
+  },
+  {
+   "id": "w241997731",
+   "name": {
+    "de": "Fonte Luminosa",
+    "tr": "Fonte Monumental da Alameda",
+    "en": "Fonte Luminosa"
+   },
+   "lat": 38.7373,
+   "lon": -9.13031,
+   "cats": [
+    "monument"
+   ],
+   "pop": 27,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1435854"
+  },
+  {
+   "id": "w1321540227",
+   "name": {
+    "de": "Casa-Museu Doutor Anastácio Gonçalves",
+    "tr": "Casa-Museu Doutor Anastácio Gonçalves",
+    "en": "Dr. Anastácio Gonçalves House-Museum"
+   },
+   "lat": 38.73255,
+   "lon": -9.14631,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://blogdacmag.blogspot.pt/",
+   "wikidata": "Q5047773"
+  },
+  {
+   "id": "w1413022125",
+   "name": {
+    "de": "Cinemateca Portuguesa",
+    "tr": "Cinemateca Portuguesa - Museu do Cinema",
+    "en": "Cinemateca Portuguesa"
+   },
+   "lat": 38.72074,
+   "lon": -9.1486,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 27,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.cinemateca.pt",
+   "wikidata": "Q1092464"
+  },
+  {
+   "id": "r1396217",
+   "name": {
+    "de": "Museu do Design e da Moda",
+    "tr": "Lizbon Moda ve Tasarım Müzesi",
+    "en": "Design Museum"
+   },
+   "lat": 38.70914,
+   "lon": -9.13665,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00; Dec 24, Dec 31 10:00-14:00; Jan 01,May 01,Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mude.pt/",
+   "wikidata": "Q1954392"
+  },
+  {
+   "id": "r1402729",
+   "name": {
+    "de": "Palacete Mayer",
+    "tr": "Mayer Sarayı",
+    "en": "Palacete Mayer"
+   },
+   "lat": 38.71932,
+   "lon": -9.14569,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 27,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q959578"
+  },
+  {
+   "id": "r7117482",
+   "name": {
+    "de": "Parque da Bela Vista",
+    "tr": "Bela Vista Parkı",
+    "en": "Bela Vista Park"
+   },
+   "lat": 38.74904,
+   "lon": -9.12527,
+   "cats": [
+    "park"
+   ],
+   "pop": 27,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2054026"
+  },
+  {
+   "id": "r8797676",
+   "name": {
+    "de": "Tropischer Botanischer Garten",
+    "tr": "Jardim Botânico Tropical",
+    "en": "Tropical Botanical Garden"
+   },
+   "lat": 38.69976,
+   "lon": -9.20217,
+   "cats": [
+    "park"
+   ],
+   "pop": 27,
+   "visit": 45,
+   "hours": "Apr-Sep Mo-Su 09:00-20:00; Oct-Mar Mo-Su 10:00-17:00; PH; Jan 01,Dec 25 off",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museus.ulisboa.pt/pt-pt/jardim-botanico-tropical",
+   "wikidata": "Q2249320"
+  },
+  {
+   "id": "r8800175",
+   "name": {
+    "de": "Jardim Botânico da Ajuda",
+    "tr": "Jardim Botânico da Ajuda",
+    "en": "Ajuda Botanical Garden"
+   },
+   "lat": 38.70622,
+   "lon": -9.20081,
+   "cats": [
+    "monument",
+    "park"
+   ],
+   "pop": 27,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://jba.isa.ulisboa.pt/",
+   "wikidata": "Q107183486"
+  },
+  {
+   "id": "r12867796",
+   "name": {
+    "de": "Garten des großen Feldes",
+    "tr": "Jardim Mário Soares",
+    "en": "Mário Soares Garden"
+   },
+   "lat": 38.75388,
+   "lon": -9.15203,
+   "cats": [
+    "park"
+   ],
+   "pop": 27,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1591291"
+  },
+  {
+   "id": "r19112367",
+   "name": {
+    "de": "Sophia de Mello Breyner Andresen Belvedere",
+    "tr": "Miradouro Sophia de Mello Breyner Andresen",
+    "en": "Sophia de Mello Breyner Andersen Belvedere"
+   },
+   "lat": 38.71637,
+   "lon": -9.13146,
+   "cats": [
+    "view"
+   ],
+   "pop": 27,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://revelar.lisboa.pt/explorar/toponimia/detalhe?tx_toponimia_pi1%5Baction%5D=show&tx_toponimia_pi1%5Bcontroller%5D=Toponimia&tx_toponimia_pi1%5Btopid%5D=4186",
+   "wikidata": "Q2744066"
+  },
+  {
+   "id": "n1120633222",
+   "name": {
+    "de": "Pelourinho de Lisboa",
+    "tr": "Pelourinho de Lisboa",
+    "en": "Pillory of Lisbon"
+   },
+   "lat": 38.70804,
+   "lon": -9.1392,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 25,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10348128"
+  },
+  {
+   "id": "n1623055925",
+   "name": {
+    "de": "Museu Geológico",
+    "tr": "Lizbon Yerbilim Müzesi",
+    "en": "Museu Geológico"
+   },
+   "lat": 38.71311,
+   "lon": -9.14975,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Mo-Sa 10:00-18:00; PH off",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.lneg.pt/museugeologico/",
+   "wikidata": "Q10333493"
+  },
+  {
+   "id": "w19647687",
+   "name": {
+    "de": "Vasco-da-Gama-Garten",
+    "tr": "Jardim Vasco da Gama",
+    "en": "Vasco da Gama Garden"
+   },
+   "lat": 38.69628,
+   "lon": -9.20319,
+   "cats": [
+    "park"
+   ],
+   "pop": 25,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://informacoeseservicos.lisboa.pt/contactos/diretorio-da-cidade/jardim-vasco-da-gama",
+   "wikidata": "Q10306190"
+  },
+  {
+   "id": "w96319771",
+   "name": {
+    "de": "Igreja da Madalena",
+    "tr": "Madalena Kilisesi",
+    "en": "Igreja da Madalena"
+   },
+   "lat": 38.71011,
+   "lon": -9.13482,
+   "cats": [
+    "religion"
+   ],
+   "pop": 25,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5994073"
+  },
+  {
+   "id": "w96359446",
+   "name": {
+    "de": "Igreja de Nossa Senhora do Loreto",
+    "tr": "Nossa Senhora do Loreto Kilisesi",
+    "en": "Igreja de Nossa Senhora do Loreto"
+   },
+   "lat": 38.71086,
+   "lon": -9.14276,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 25,
+   "visit": 30,
+   "hours": "Mo-Fr 10:00-20:00; Sa-Su 10:00-21:00",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.igrejadoloreto.pt",
+   "wikidata": "Q1657876"
+  },
+  {
+   "id": "w96758909",
+   "name": {
+    "de": "Igreja do Menino Deus",
+    "tr": "Menino Deus Kilisesi",
+    "en": "Igreja do Menino Deus"
+   },
+   "lat": 38.71364,
+   "lon": -9.13146,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 25,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5994334"
+  },
+  {
+   "id": "w98388394",
+   "name": {
+    "de": "Igreja de Nossa Senhora dos Anjos",
+    "tr": "Anjos Kilisesi",
+    "en": "Igreja dos Anjos"
+   },
+   "lat": 38.72448,
+   "lon": -9.1345,
+   "cats": [
+    "religion"
+   ],
+   "pop": 25,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q55757646"
+  },
+  {
+   "id": "w115238860",
+   "name": {
+    "de": "Palacete de São Bento",
+    "tr": "Palacete de São Bento",
+    "en": "São Bento Mansion"
+   },
+   "lat": 38.71284,
+   "lon": -9.15534,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 25,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q52242934"
+  },
+  {
+   "id": "w160122854",
+   "name": {
+    "de": "Reservatório da Patriarcal",
+    "tr": "Reservatório da Patriarcal",
+    "en": "Reservatório da Patriarcal"
+   },
+   "lat": 38.71618,
+   "lon": -9.14872,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.visitlisboa.com/pt-pt/locais/museu-da-agua-reservatorio-da-patriarcal",
+   "wikidata": "Q2145587"
+  },
+  {
+   "id": "w175173974",
+   "name": {
+    "de": "Gärten der Calouste-Gulbenkian-Stiftung",
+    "tr": "Jardim Gulbenkian",
+    "en": "Gulbenkian Park"
+   },
+   "lat": 38.73683,
+   "lon": -9.15413,
+   "cats": [
+    "park"
+   ],
+   "pop": 25,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10306238"
+  },
+  {
+   "id": "w272545758",
+   "name": {
+    "de": "Atelier-Museu Júlio Pomar",
+    "tr": "Atelier-Museu Júlio Pomar",
+    "en": "Atelier-Museu Júlio Pomar"
+   },
+   "lat": 38.71128,
+   "lon": -9.15045,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-13:00,14:00-18:00; Jan 01,May 01,Dec 24-25 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.ateliermuseujuliopomar.pt/",
+   "wikidata": "Q16495045"
+  },
+  {
+   "id": "r3174204",
+   "name": {
+    "de": "Convento de Santos-o-Novo",
+    "tr": "Convento de Santos-o-Novo",
+    "en": "Convento de Santos-o-Novo"
+   },
+   "lat": 38.72108,
+   "lon": -9.11777,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 25,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1129406"
+  },
+  {
+   "id": "n2503411074",
+   "name": {
+    "de": "Lisboa Story Centre – Memórias da Cidade",
+    "tr": "Lisboa Story Center",
+    "en": "Lisboa Story Centre – Memórias da Cidade"
+   },
+   "lat": 38.70773,
+   "lon": -9.13529,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://lisboastorycentre.pt/en/content/reduced-mobility",
+   "wikidata": "Q1827867"
+  },
+  {
+   "id": "n4822780021",
+   "name": {
+    "de": "Museu Maçónico Português",
+    "tr": "Maçónico Português Müzesi",
+    "en": "Museu Maçónico Português"
+   },
+   "lat": 38.71319,
+   "lon": -9.14472,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Mo-Fr 14:30-17:30",
+   "week": [
+    [
+     [
+      870,
+      1050
+     ]
+    ],
+    [
+     [
+      870,
+      1050
+     ]
+    ],
+    [
+     [
+      870,
+      1050
+     ]
+    ],
+    [
+     [
+      870,
+      1050
+     ]
+    ],
+    [
+     [
+      870,
+      1050
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.gremiolusitano.pt/museum",
+   "wikidata": "Q10333537"
+  },
+  {
+   "id": "n5068486966",
+   "name": {
+    "de": "Museu Nacional do Desporto",
+    "tr": "Desporto Müzesi",
+    "en": "Museu Nacional do Desporto"
+   },
+   "lat": 38.71556,
+   "lon": -9.14217,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00; Jan 01,May 01,Dec 24-25 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.ipdj.pt/museu.html",
+   "wikidata": "Q17167656"
+  },
+  {
+   "id": "n5089643629",
+   "name": {
+    "de": "Museu das Comunicações",
+    "tr": "Comunicações Müzesi",
+    "en": "Museu das Comunicações"
+   },
+   "lat": 38.70783,
+   "lon": -9.15037,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Tu-Fr 10:00-18:00; Sa 14:00-18:00; PH off",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.fpc.pt/pt/museu/",
+   "wikidata": "Q6940621"
+  },
+  {
+   "id": "w96188746",
+   "name": {
+    "de": "Palácio Foz",
+    "tr": "Foz Sarayı",
+    "en": "Palácio Foz"
+   },
+   "lat": 38.71579,
+   "lon": -9.14256,
+   "cats": [
+    "museum",
+    "history",
+    "palace"
+   ],
+   "pop": 22,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q66814282"
+  },
+  {
+   "id": "w96359440",
+   "name": {
+    "de": "Igreja de Santa Catarina",
+    "tr": "Santa Catarina Kilisesi",
+    "en": "Igreja de Santa Catarina"
+   },
+   "lat": 38.71144,
+   "lon": -9.14832,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1657860"
+  },
+  {
+   "id": "w96719275",
+   "name": {
+    "de": "Palácio Sotto Maior",
+    "tr": "Sotto Mayor, anexos e logradouro Sarayı",
+    "en": "Palácio Sotto Mayor, anexos e logradouro"
+   },
+   "lat": 38.72855,
+   "lon": -9.14723,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 22,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2048484"
+  },
+  {
+   "id": "w96758905",
+   "name": {
+    "de": "St. Michael Kirche",
+    "tr": "São Miguel Kilisesi",
+    "en": "St. Michael's Church"
+   },
+   "lat": 38.71114,
+   "lon": -9.12941,
+   "cats": [
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10300798"
+  },
+  {
+   "id": "w97708551",
+   "name": {
+    "de": "Museu Miguel Bombarda",
+    "tr": "Museu Miguel Bombarda",
+    "en": "Convento de Rilhafoles"
+   },
+   "lat": 38.72552,
+   "lon": -9.1421,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "We 11:30-13:00; Sa 14:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      690,
+      780
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://aparteoutsider.org/?page_id=74",
+   "wikidata": "Q9871495"
+  },
+  {
+   "id": "w99628834",
+   "name": {
+    "de": "Jardim do Arco do Cego",
+    "tr": "Jardim do Arco do Cego",
+    "en": "Jardim do Arco do Cego"
+   },
+   "lat": 38.73589,
+   "lon": -9.14236,
+   "cats": [
+    "park"
+   ],
+   "pop": 22,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10306322"
+  },
+  {
+   "id": "w149309259",
+   "name": {
+    "de": "Igreja de Nossa Senhora das Mercês",
+    "tr": "Nossa Senhora das Mercês Kilisesi",
+    "en": "Igreja de Nossa Senhora de Jesus"
+   },
+   "lat": 38.71271,
+   "lon": -9.15051,
+   "cats": [
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q162816"
+  },
+  {
+   "id": "w186267353",
+   "name": {
+    "de": "Forte do Bom Sucesso",
+    "tr": "Forte do Bom Sucesso",
+    "en": "Forte do Bom Sucesso"
+   },
+   "lat": 38.69263,
+   "lon": -9.21791,
+   "cats": [
+    "history"
+   ],
+   "pop": 22,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10284089"
+  },
+  {
+   "id": "w196657471",
+   "name": {
+    "de": "Palacete Mendonça",
+    "tr": "Mendonça Sarayı",
+    "en": "Palacete Mendonça"
+   },
+   "lat": 38.73245,
+   "lon": -9.15592,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 22,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q25439001"
+  },
+  {
+   "id": "w245368084",
+   "name": {
+    "de": "Alameda Dom Afonso Henriques",
+    "tr": "Jardim da Alameda Dom Afonso Henriques",
+    "en": "Alameda Dom Afonso Henriques"
+   },
+   "lat": 38.73713,
+   "lon": -9.13282,
+   "cats": [
+    "park"
+   ],
+   "pop": 22,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q867002"
+  },
+  {
+   "id": "w317549565",
+   "name": {
+    "de": "Lebensmittelmarkt",
+    "tr": "Mercado de Campo de Ourique",
+    "en": "Mercado de Campo de Ourique"
+   },
+   "lat": 38.71614,
+   "lon": -9.16678,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 22,
+   "visit": 45,
+   "hours": "Su,We 10:00-00:00;Mo,Tu 10:00-23:00;Th-Sa 10:00-01:00",
+   "week": [
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      600,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://mercadodecampodeourique.pt/",
+   "wikidata": "Q30589995"
+  },
+  {
+   "id": "w318742039",
+   "name": {
+    "de": "Jardim Amália Rodrigues",
+    "tr": "Jardim Amália Rodrigues",
+    "en": "Jardim Amália Rodrigues"
+   },
+   "lat": 38.73127,
+   "lon": -9.15535,
+   "cats": [
+    "park"
+   ],
+   "pop": 22,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2890276"
+  },
+  {
+   "id": "w469378483",
+   "name": {
+    "de": "Chafariz d'El Rei",
+    "tr": "Chafariz d'El Rei",
+    "en": "Chafariz d'El-Rei"
+   },
+   "lat": 38.70972,
+   "lon": -9.12947,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 22,
+   "visit": 40,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5394084"
+  },
+  {
+   "id": "w494432857",
+   "name": {
+    "de": "Palácio Vale-Flor",
+    "tr": "Palácio Vale-Flor",
+    "en": "Pestana Palace Lisboa"
+   },
+   "lat": 38.70371,
+   "lon": -9.18669,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 22,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10343981"
+  },
+  {
+   "id": "w589578680",
+   "name": {
+    "de": "Palácio do Beau Séjour",
+    "tr": "Palácio do Beau Séjour",
+    "en": "Beau-Séjour Palace"
+   },
+   "lat": 38.74669,
+   "lon": -9.18276,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 22,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4877330"
+  },
+  {
+   "id": "w663347630",
+   "name": {
+    "de": "Denkmal der Restauratoren",
+    "tr": "Aos Restauradores de 1640",
+    "en": "Monument to the Restorers"
+   },
+   "lat": 38.71576,
+   "lon": -9.1417,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 22,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16990265"
+  },
+  {
+   "id": "w1011831136",
+   "name": {
+    "de": "Jardim António Viana Barreto",
+    "tr": "Jardim António Viana Barreto",
+    "en": "Jardim da Torre de Belém"
+   },
+   "lat": 38.69281,
+   "lon": -9.21582,
+   "cats": [
+    "park"
+   ],
+   "pop": 22,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6698351"
+  },
+  {
+   "id": "w1414749927",
+   "name": {
+    "de": "Arco do Bandeira",
+    "tr": "Arco do Bandeira",
+    "en": "Arco do Bandeira"
+   },
+   "lat": 38.71288,
+   "lon": -9.13898,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 22,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q637640"
+  },
+  {
+   "id": "r1396073",
+   "name": {
+    "de": "Palácio Valada-Azambuja",
+    "tr": "Valada-Azambuja Sarayı",
+    "en": "Palace of the Counts of Azambuja"
+   },
+   "lat": 38.71068,
+   "lon": -9.14611,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 22,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1567082"
+  },
+  {
+   "id": "r1418938",
+   "name": {
+    "de": "Convento de Santo Agostinho",
+    "tr": "Chelas Kilisesi",
+    "en": "Igreja de Chelas"
+   },
+   "lat": 38.73991,
+   "lon": -9.118,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5994112"
+  },
+  {
+   "id": "r8335154",
+   "name": {
+    "de": "Palácio da Independência",
+    "tr": "Condes de Almada Sarayı",
+    "en": "Palácio dos Condes de Almada"
+   },
+   "lat": 38.71527,
+   "lon": -9.1393,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 22,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7220201"
+  },
+  {
+   "id": "r9217199",
+   "name": {
+    "de": "Tapada da Ajuda",
+    "tr": "Tapada da Ajuda",
+    "en": "Tapada da Ajuda"
+   },
+   "lat": 38.71247,
+   "lon": -9.18646,
+   "cats": [
+    "park"
+   ],
+   "pop": 22,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.isa.ulisboa.pt/visitantes/tapada-da-ajuda",
+   "wikidata": "Q10378125"
+  },
+  {
+   "id": "r15482569",
+   "name": {
+    "de": "Museum der Präsidentschaft der Republik",
+    "tr": "Presidência da República Müzesi",
+    "en": "Museum of the Presidency of the Republic"
+   },
+   "lat": 38.69759,
+   "lon": -9.20149,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Tu-Fr 10:00-18:00; Sa,Su 10:00-13:00,14:00-18:00; Jan 01,May 01,Jun 13,Dec 24-25,31 off; easter off; PH 10:00-13:00,14:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museu.presidencia.pt",
+   "wikidata": "Q17167658"
+  },
+  {
+   "id": "n4693994869",
+   "name": {
+    "de": "Museu João de Deus",
+    "tr": "Museu João de Deus",
+    "en": "Museu João de Deus"
+   },
+   "lat": 38.71585,
+   "lon": -9.1583,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Mo-Fr 09:30-17:00; PH off; Jun 13,Dec 24-26 off",
+   "week": [
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.joaodeus.com/museu/museu.asp",
+   "wikidata": "Q136460298"
+  },
+  {
+   "id": "n4771391278",
+   "name": {
+    "de": "Miradouro do Torel",
+    "tr": "Miradouro do Torel",
+    "en": "Jardim do Torel"
+   },
+   "lat": 38.71874,
+   "lon": -9.14141,
+   "cats": [
+    "view"
+   ],
+   "pop": 19,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10306349"
+  },
+  {
+   "id": "n4804718021",
+   "name": {
+    "de": "Museu do Dinheiro",
+    "tr": "Dinheiro Müzesi",
+    "en": "Museu do Dinheiro"
+   },
+   "lat": 38.70862,
+   "lon": -9.13879,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "We-Sa 10:00-18:00; Jan 01,May 01,Dec 24-25 off",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.museudodinheiro.pt",
+   "wikidata": "Q107368231"
+  },
+  {
+   "id": "n4853563821",
+   "name": {
+    "de": "Museu da Sociedade de Geografia de Lisboa",
+    "tr": "Museu da Sociedade de Geografia de Lisboa",
+    "en": "Lisbon Geographical Society Museum"
+   },
+   "lat": 38.71663,
+   "lon": -9.14076,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.socgeografialisboa.pt",
+   "wikidata": "Q10333716"
+  },
+  {
+   "id": "n5089643625",
+   "name": {
+    "de": "Museu Maynense",
+    "tr": "Maynense Müzesi",
+    "en": "Museu Maynense"
+   },
+   "lat": 38.71318,
+   "lon": -9.14956,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Mo,We 10:00-18:00; PH off",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.acad-ciencias.pt/museu/apresentacao-museu/",
+   "wikidata": "Q10333535"
+  },
+  {
+   "id": "n5648166761",
+   "name": {
+    "de": "Forte de Santa Apolónia",
+    "tr": "Forte de Santa Apolónia",
+    "en": "Forte de Santa Apolónia"
+   },
+   "lat": 38.72353,
+   "lon": -9.11677,
+   "cats": [
+    "history"
+   ],
+   "pop": 19,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10283887"
+  },
+  {
+   "id": "n5651521604",
+   "name": {
+    "de": "Galerias Romanas",
+    "tr": "Galerias Romanas",
+    "en": "Galerias Romanas da Rua da Prata"
+   },
+   "lat": 38.70975,
+   "lon": -9.13667,
+   "cats": [
+    "history"
+   ],
+   "pop": 19,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10288100"
+  },
+  {
+   "id": "n12650902087",
+   "name": {
+    "de": "Museu de Arte Contemporânea Armando Martins",
+    "tr": "Museu de Arte Contemporânea Armando Martins",
+    "en": "Museu de Arte Contemporânea Armando Martins"
+   },
+   "lat": 38.70049,
+   "lon": -9.1833,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://macam.pt/",
+   "wikidata": "Q133462677"
+  },
+  {
+   "id": "n13174527080",
+   "name": {
+    "de": "Museu de São Roque",
+    "tr": "São Roque Müzesi",
+    "en": "Museu de São Roque"
+   },
+   "lat": 38.71344,
+   "lon": -9.14311,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Oct-Mar Mo 14:00-18:00; Oct-Mar Tu-Su 10:00-18:00; Apr-Sep Mo 14:00-19:00; Apr-Sep Tu-Su 10:00-19:00; Apr-Sep Th 10:00-20:00; Jan 01,May 01,Dec 25 off; easter off",
+   "week": [
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://museusaoroque.scml.pt/",
+   "wikidata": "Q10333867"
+  },
+  {
+   "id": "n14272312070",
+   "name": {
+    "de": "Museu de Artes Decorativas Portuguesas",
+    "tr": "Museu de Artes Decorativas Portuguesas",
+    "en": "Museu de Artes Decorativas Portuguesas"
+   },
+   "lat": 38.71207,
+   "lon": -9.13044,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "We-Mo 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.fress.pt",
+   "wikidata": null
+  },
+  {
+   "id": "w19647778",
+   "name": {
+    "de": "Jardim Afonso de Albuquerque",
+    "tr": "Jardim Afonso de Albuquerque",
+    "en": "Afonso de Albuquerque Square Garden"
+   },
+   "lat": 38.69664,
+   "lon": -9.20027,
+   "cats": [
+    "park"
+   ],
+   "pop": 19,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10305395"
+  },
+  {
+   "id": "w27258672",
+   "name": {
+    "de": "Jardim Alfredo Keil",
+    "tr": "Jardim Alfredo Keil",
+    "en": "Jardim Alfredo Keil"
+   },
+   "lat": 38.71786,
+   "lon": -9.14529,
+   "cats": [
+    "park"
+   ],
+   "pop": 19,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1683439"
+  },
+  {
+   "id": "w45759632",
+   "name": {
+    "de": "Jardim Cesário Verde",
+    "tr": "Jardim Cesário Verde",
+    "en": "Jardim Cesário Verde"
+   },
+   "lat": 38.73262,
+   "lon": -9.14075,
+   "cats": [
+    "park"
+   ],
+   "pop": 19,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10305598"
+  },
+  {
+   "id": "w96299647",
+   "name": {
+    "de": "Casa do Alentejo",
+    "tr": "Alverca Sarayı",
+    "en": "Palácio Alverca"
+   },
+   "lat": 38.71593,
+   "lon": -9.13986,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 19,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10343917"
+  },
+  {
+   "id": "w96322171",
+   "name": {
+    "de": "Museu de Lisboa - Santo António",
+    "tr": "Museu de Lisboa - Santo António",
+    "en": "Museum of Lisbon - Saint Anthony"
+   },
+   "lat": 38.7102,
+   "lon": -9.1339,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00; Jan 01 off; May 01 off; Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://museudelisboa.pt/pt/about/venues/santo-antonio/",
+   "wikidata": "Q10333388"
+  },
+  {
+   "id": "w96630683",
+   "name": {
+    "de": "Igreja Paroquial de São João da Praça",
+    "tr": "São João da Praça Kilisesi",
+    "en": "Igreja Paroquial de São João da Praça"
+   },
+   "lat": 38.70974,
+   "lon": -9.13076,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1657870"
+  },
+  {
+   "id": "w96758889",
+   "name": {
+    "de": "Mercado de Santa Clara",
+    "tr": "Mercado de Santa Clara",
+    "en": "Santa Clara market"
+   },
+   "lat": 38.71553,
+   "lon": -9.12561,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 19,
+   "visit": 45,
+   "hours": "We-Fr 10:00-18:00; Tu,Sa 06:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10328802"
+  },
+  {
+   "id": "w96758906",
+   "name": {
+    "de": "Igreja de Santa Cruz do Castelo",
+    "tr": "Igreja de Santa Cruz do Castelo",
+    "en": "Church of Santa Cruz do Castelo"
+   },
+   "lat": 38.71373,
+   "lon": -9.13217,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1657863"
+  }
+ ],
+ "fingerprint": "5083633b1c9e",
+ "updated": "2026-11-28"
+}

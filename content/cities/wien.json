@@ -1,0 +1,5133 @@
+{
+ "slug": "wien",
+ "country": "AT",
+ "tz": "Europe/Vienna",
+ "demo": false,
+ "name": {
+  "de": "Wien",
+  "tr": "Viyana",
+  "en": "Vienna"
+ },
+ "center": [
+  48.2076,
+  16.3695
+ ],
+ "pois": [
+  {
+   "id": "w546340540",
+   "name": {
+    "de": "Schloss Belvedere",
+    "tr": "Belvedere Sarayı",
+    "en": "Belvedere"
+   },
+   "lat": 48.19328,
+   "lon": 16.38051,
+   "cats": [
+    "monument",
+    "park"
+   ],
+   "pop": 99,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.belvedere.at/",
+   "wikidata": "Q211818"
+  },
+  {
+   "id": "w212496461",
+   "name": {
+    "de": "Stephansdom",
+    "tr": "Aziz Stefan Katedrali",
+    "en": "Saint Stephen's Cathedral"
+   },
+   "lat": 48.20849,
+   "lon": 16.37317,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 100,
+   "visit": 30,
+   "hours": "Mo-Sa 06:00-22:00; Su 07:00-22:00",
+   "week": [
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.stephanskirche.at/",
+   "wikidata": "Q5943"
+  },
+  {
+   "id": "w37675404",
+   "name": {
+    "de": "Schweizertor",
+    "tr": "Hofburg İmparatorluk Sarayı",
+    "en": "Hofburg Palace"
+   },
+   "lat": 48.207,
+   "lon": 16.36556,
+   "cats": [
+    "monument"
+   ],
+   "pop": 99,
+   "visit": 25,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.geschichtewiki.wien.gv.at/Schweizertor",
+   "wikidata": "Q46242"
+  },
+  {
+   "id": "w8097595",
+   "name": {
+    "de": "Wiener Staatsoper",
+    "tr": "Viyana Devlet Opera Binası",
+    "en": "Vienna State Opera"
+   },
+   "lat": 48.20327,
+   "lon": 16.36921,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 95,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.wiener-staatsoper.at/",
+   "wikidata": "Q209937"
+  },
+  {
+   "id": "r20165",
+   "name": {
+    "de": "Kunsthistorisches Museum",
+    "tr": "Kunsthistorisches Museum",
+    "en": "Museum of Art History"
+   },
+   "lat": 48.20374,
+   "lon": 16.36178,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 96,
+   "visit": 90,
+   "hours": "Tu-We, Fr-Su 10:00-18:00; Th 10:00-21:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.khm.at/",
+   "wikidata": "Q95569"
+  },
+  {
+   "id": "n60438337",
+   "name": {
+    "de": "Albertina",
+    "tr": "Albertina",
+    "en": "Albertina"
+   },
+   "lat": 48.20464,
+   "lon": 16.36826,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 90,
+   "visit": 90,
+   "hours": "PH,Th,Sa-Tu 10:00-18:00; We,Fr 10:00-21:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.albertina.at/",
+   "wikidata": "Q371908"
+  },
+  {
+   "id": "n1334741420",
+   "name": {
+    "de": "Prunksaal der Österreichischen Nationalbibliothek",
+    "tr": "Avusturya Millî Kütüphanesi",
+    "en": "State Hall of the Austrian National Library"
+   },
+   "lat": 48.20617,
+   "lon": 16.36669,
+   "cats": [
+    "museum"
+   ],
+   "pop": 88,
+   "visit": 90,
+   "hours": "Tu-Su 10:00 - 18:00; Th 10:00 - 21:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.onb.ac.at/",
+   "wikidata": "Q304037"
+  },
+  {
+   "id": "r11187",
+   "name": {
+    "de": "Naturhistorisches Museum",
+    "tr": "Viyana Doğa Tarihi Müzesi",
+    "en": "Natural History Museum Vienna"
+   },
+   "lat": 48.20527,
+   "lon": 16.35975,
+   "cats": [
+    "museum"
+   ],
+   "pop": 87,
+   "visit": 90,
+   "hours": "Th-Mo 09:00-18:00; We 09:00-21:00; Dec 25,Jan 01 off",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.nhm-wien.ac.at/",
+   "wikidata": "Q688704"
+  },
+  {
+   "id": "w8097149",
+   "name": {
+    "de": "Karlskirche",
+    "tr": "Karl Kilisesi",
+    "en": "Karlskirche"
+   },
+   "lat": 48.19828,
+   "lon": 16.3718,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 89,
+   "visit": 30,
+   "hours": "Mo-Sa 09:00-18:00; Su,PH 11:30-19:00",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      690,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://karlskirche.at/",
+   "wikidata": "Q408847"
+  },
+  {
+   "id": "r11101",
+   "name": {
+    "de": "Rathaus",
+    "tr": "Viyana Belediye Binası",
+    "en": "Vienna City Hall"
+   },
+   "lat": 48.21084,
+   "lon": 16.35732,
+   "cats": [
+    "monument"
+   ],
+   "pop": 86,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.wien.gv.at/verwaltung/rathaus",
+   "wikidata": "Q686468"
+  },
+  {
+   "id": "w134545546",
+   "name": {
+    "de": "Hundertwasserhaus",
+    "tr": "Hundertwasser Evi",
+    "en": "Hundertwasserhaus"
+   },
+   "lat": 48.20742,
+   "lon": 16.39407,
+   "cats": [
+    "monument"
+   ],
+   "pop": 88,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q493126"
+  },
+  {
+   "id": "n13920728602",
+   "name": {
+    "de": "Alsergrund",
+    "tr": "Alsergrund",
+    "en": "Alsergrund"
+   },
+   "lat": 48.22181,
+   "lon": 16.35931,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 81,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q257780"
+  },
+  {
+   "id": "w25577405",
+   "name": {
+    "de": "Wiener Musikverein",
+    "tr": "Wiener Musikverein",
+    "en": "Musikverein"
+   },
+   "lat": 48.20049,
+   "lon": 16.37276,
+   "cats": [
+    "monument"
+   ],
+   "pop": 86,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.musikverein.at/",
+   "wikidata": "Q686720"
+  },
+  {
+   "id": "n240068684",
+   "name": {
+    "de": "Meidling",
+    "tr": "Meidling",
+    "en": "Meidling"
+   },
+   "lat": 48.17776,
+   "lon": 16.33075,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 80,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q697557"
+  },
+  {
+   "id": "n250063134",
+   "name": {
+    "de": "Kaisergruft",
+    "tr": "Kaisergruft",
+    "en": "Imperial Crypt"
+   },
+   "lat": 48.20577,
+   "lon": 16.37017,
+   "cats": [
+    "monument"
+   ],
+   "pop": 91,
+   "visit": 25,
+   "hours": "10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.kapuzinergruft.com/",
+   "wikidata": "Q662652"
+  },
+  {
+   "id": "w9858714",
+   "name": {
+    "de": "Votivkirche",
+    "tr": "Votiv Kilisesi",
+    "en": "Votive Church"
+   },
+   "lat": 48.21541,
+   "lon": 16.35917,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 85,
+   "visit": 30,
+   "hours": "Tu-Fr 10:00-16:00; Sa 11:00-19:00; Su 09:00-13:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.votivkirche.at/",
+   "wikidata": "Q254476"
+  },
+  {
+   "id": "w183963191",
+   "name": {
+    "de": "Donauinsel",
+    "tr": "Donauinsel",
+    "en": "Donauinsel"
+   },
+   "lat": 48.22662,
+   "lon": 16.43741,
+   "cats": [
+    "park",
+    "quarter"
+   ],
+   "pop": 82,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q23249"
+  },
+  {
+   "id": "n240034416",
+   "name": {
+    "de": "Währing",
+    "tr": "Waehring",
+    "en": "Währing"
+   },
+   "lat": 48.22621,
+   "lon": 16.34432,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 77,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q690417"
+  },
+  {
+   "id": "r4465113",
+   "name": {
+    "de": "Heeresgeschichtliches Museum",
+    "tr": "Arsenal Müzesi",
+    "en": "Museum of Military History"
+   },
+   "lat": 48.18468,
+   "lon": 16.38839,
+   "cats": [
+    "museum"
+   ],
+   "pop": 81,
+   "visit": 90,
+   "hours": "Tu-Su 09:00-17:00; Jan 01,Dec 24,Dec 25,Easter -1 day off",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.hgm.at/",
+   "wikidata": "Q700751"
+  },
+  {
+   "id": "n62626088",
+   "name": {
+    "de": "Spanische Hofreitschule",
+    "tr": "İspanyol Binicilik Okulu",
+    "en": "Spanish Riding School"
+   },
+   "lat": 48.20731,
+   "lon": 16.36671,
+   "cats": [
+    "monument"
+   ],
+   "pop": 83,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.srs.at/",
+   "wikidata": "Q269273"
+  },
+  {
+   "id": "w25371168",
+   "name": {
+    "de": "Wiener Secessionsgebäude",
+    "tr": "Secession Binası",
+    "en": "Secession Building"
+   },
+   "lat": 48.2005,
+   "lon": 16.36578,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 83,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.secession.at/",
+   "wikidata": "Q265129"
+  },
+  {
+   "id": "n289084044",
+   "name": {
+    "de": "Hernals",
+    "tr": "Hernals",
+    "en": "Hernals"
+   },
+   "lat": 48.21834,
+   "lon": 16.33118,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 75,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q262808"
+  },
+  {
+   "id": "w328630899",
+   "name": {
+    "de": "MAK - Museum für angewandte Kunst",
+    "tr": "Viyana Uygulamalı Sanatlar Müzesi",
+    "en": "Austrian Museum of Applied Arts"
+   },
+   "lat": 48.20744,
+   "lon": 16.3818,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 78,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.mak.at/",
+   "wikidata": "Q478455"
+  },
+  {
+   "id": "w20411606",
+   "name": {
+    "de": "Leopold Museum",
+    "tr": "Leopold Müzesi",
+    "en": "Leopold Museum"
+   },
+   "lat": 48.20259,
+   "lon": 16.35907,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 80,
+   "visit": 90,
+   "hours": "We-Mo 10:00-18:00; PH 10:00-18:00; Tu,Dec 24 off",
+   "week": null,
+   "desc": null,
+   "web": "https://www.leopoldmuseum.org",
+   "wikidata": "Q59435"
+  },
+  {
+   "id": "w335982323",
+   "name": {
+    "de": "MuseumsQuartier",
+    "tr": "Museumsquartier",
+    "en": "MuseumsQuartier"
+   },
+   "lat": 48.20319,
+   "lon": 16.3586,
+   "cats": [
+    "monument"
+   ],
+   "pop": 75,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.mqw.at/",
+   "wikidata": "Q699943"
+  },
+  {
+   "id": "r5827514",
+   "name": {
+    "de": "Gasometer",
+    "tr": "Gasometer",
+    "en": "Gasometer"
+   },
+   "lat": 48.18489,
+   "lon": 16.41997,
+   "cats": [
+    "monument"
+   ],
+   "pop": 80,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.gasometer.at",
+   "wikidata": "Q697527"
+  },
+  {
+   "id": "w104189007",
+   "name": {
+    "de": "Stadttempel",
+    "tr": "Stadttempel",
+    "en": "Stadttempel"
+   },
+   "lat": 48.21147,
+   "lon": 16.37472,
+   "cats": [
+    "religion"
+   ],
+   "pop": 77,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q253663"
+  },
+  {
+   "id": "n276645373",
+   "name": {
+    "de": "Heldenplatz",
+    "tr": "Heldenplatz",
+    "en": "Heldenplatz"
+   },
+   "lat": 48.20609,
+   "lon": 16.36401,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 81,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q700128"
+  },
+  {
+   "id": "n319734659",
+   "name": {
+    "de": "Café Central",
+    "tr": "Café Central",
+    "en": "Café Central"
+   },
+   "lat": 48.21037,
+   "lon": 16.36539,
+   "cats": [
+    "monument"
+   ],
+   "pop": 82,
+   "visit": 25,
+   "hours": "Mo-Sa 08:00-21:00; PH,Su 10:00-21:00",
+   "week": [
+    [
+     [
+      480,
+      1260
+     ]
+    ],
+    [
+     [
+      480,
+      1260
+     ]
+    ],
+    [
+     [
+      480,
+      1260
+     ]
+    ],
+    [
+     [
+      480,
+      1260
+     ]
+    ],
+    [
+     [
+      480,
+      1260
+     ]
+    ],
+    [
+     [
+      480,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://cafecentral.wien",
+   "wikidata": "Q694757"
+  },
+  {
+   "id": "r54286",
+   "name": {
+    "de": "Parlament",
+    "tr": "Parlament",
+    "en": "Austrian Parliament Building"
+   },
+   "lat": 48.20809,
+   "lon": 16.35845,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 81,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.parlament.gv.at/",
+   "wikidata": "Q702121"
+  },
+  {
+   "id": "w327119607",
+   "name": {
+    "de": "Esperantomuseum der Österreichischen Nationalbibliothek",
+    "tr": "Planlı Diller Bölümü ve Esperanto Müzesi",
+    "en": "Esperanto Museum and Collection of Planned Languages"
+   },
+   "lat": 48.20936,
+   "lon": 16.36538,
+   "cats": [
+    "museum"
+   ],
+   "pop": 66,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00; 2026 Nov 01-2027 Jan 04 Th 10:00-21:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.onb.ac.at/museen/esperantomuseum/",
+   "wikidata": "Q686443"
+  },
+  {
+   "id": "w97979331",
+   "name": {
+    "de": "Wiener Riesenrad",
+    "tr": "Riesenrad",
+    "en": "Giant Ferris Wheel"
+   },
+   "lat": 48.21665,
+   "lon": 16.39589,
+   "cats": [
+    "monument"
+   ],
+   "pop": 79,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.wienerriesenrad.com/",
+   "wikidata": "Q697578"
+  },
+  {
+   "id": "w107803504",
+   "name": {
+    "de": "Wiener Pestsäule",
+    "tr": "Viyana Veba Sütunu",
+    "en": "Holy Trinity Column"
+   },
+   "lat": 48.20871,
+   "lon": 16.36979,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 77,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q688614"
+  },
+  {
+   "id": "w9703218",
+   "name": {
+    "de": "Urania",
+    "tr": "Urania",
+    "en": "Urania"
+   },
+   "lat": 48.21155,
+   "lon": 16.38377,
+   "cats": [
+    "monument"
+   ],
+   "pop": 70,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q259553"
+  },
+  {
+   "id": "n928953625",
+   "name": {
+    "de": "Sigmund Freud Museum",
+    "tr": "Sigmund Freud Müzesi",
+    "en": "Sigmund Freud Museum"
+   },
+   "lat": 48.21866,
+   "lon": 16.36305,
+   "cats": [
+    "museum"
+   ],
+   "pop": 72,
+   "visit": 90,
+   "hours": "We-Mo,PH 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.freud-museum.at/",
+   "wikidata": "Q694810"
+  },
+  {
+   "id": "w8097556",
+   "name": {
+    "de": "Museum Moderner Kunst Stiftung Ludwig Wien",
+    "tr": "Mumok",
+    "en": "Mumok"
+   },
+   "lat": 48.20377,
+   "lon": 16.35782,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 70,
+   "visit": 90,
+   "hours": "Tu-Su, PH 10:00-18:00; Dec 24 10:00-14:00; Dec 31 10:00-16:00; 2026 Jan 01 12:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mumok.at/",
+   "wikidata": "Q689951"
+  },
+  {
+   "id": "w23329490",
+   "name": {
+    "de": "Peterskirche",
+    "tr": "Aziz Peter Kilisesi, Viyana",
+    "en": "St. Peter's Church"
+   },
+   "lat": 48.20944,
+   "lon": 16.36998,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 76,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.peterskirche.at/st-peter/",
+   "wikidata": "Q693884"
+  },
+  {
+   "id": "w107974071",
+   "name": {
+    "de": "Michaelerkirche",
+    "tr": "Aziz Mikâil Kilisesi",
+    "en": "St. Michael's Church"
+   },
+   "lat": 48.20802,
+   "lon": 16.36742,
+   "cats": [
+    "religion"
+   ],
+   "pop": 72,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.michaelerkirche.at/",
+   "wikidata": "Q700199"
+  },
+  {
+   "id": "w169186435",
+   "name": {
+    "de": "Mozarthaus Vienna",
+    "tr": "Mozart Evi",
+    "en": "Mozarthaus Vienna"
+   },
+   "lat": 48.20821,
+   "lon": 16.37493,
+   "cats": [
+    "museum"
+   ],
+   "pop": 74,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mozarthausvienna.at/",
+   "wikidata": "Q387667"
+  },
+  {
+   "id": "w30322134",
+   "name": {
+    "de": "Graben",
+    "tr": "Graben",
+    "en": "Graben"
+   },
+   "lat": 48.20851,
+   "lon": 16.37026,
+   "cats": [
+    "monument"
+   ],
+   "pop": 73,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q699937"
+  },
+  {
+   "id": "n316524224",
+   "name": {
+    "de": "Architekturzentrum Wien",
+    "tr": "Viyana Mimarlık Merkezi",
+    "en": "Architecture Centre Vienna"
+   },
+   "lat": 48.20418,
+   "lon": 16.35762,
+   "cats": [
+    "museum"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "Th-Tu 10:00-18:00; We 10:00-20:00; Dec 24,Dec 31 10:00-14:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.azw.at/",
+   "wikidata": "Q635399"
+  },
+  {
+   "id": "n441696312",
+   "name": {
+    "de": "Kaiserliche Schatzkammer",
+    "tr": "Kaiserliche Schatzkammer",
+    "en": "Imperial Treasury"
+   },
+   "lat": 48.20674,
+   "lon": 16.36585,
+   "cats": [
+    "museum"
+   ],
+   "pop": 74,
+   "visit": 90,
+   "hours": "We-Mo,PH 09:00-17:30",
+   "week": [
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.kaiserliche-schatzkammer.at/",
+   "wikidata": "Q317701"
+  },
+  {
+   "id": "w29320733",
+   "name": {
+    "de": "Wiener Naschmarkt",
+    "tr": "Naschmarkt",
+    "en": "Naschmarkt"
+   },
+   "lat": 48.19835,
+   "lon": 16.36258,
+   "cats": [
+    "monument",
+    "market",
+    "food",
+    "quarter"
+   ],
+   "pop": 71,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.wien.gv.at/freizeit/einkaufen/maerkte/lebensmittel/naschmarkt/index.html",
+   "wikidata": "Q417645"
+  },
+  {
+   "id": "r5541555",
+   "name": {
+    "de": "Palais Schwarzenberg",
+    "tr": "Schwarzenberg Sarayı",
+    "en": "Palais Schwarzenberg"
+   },
+   "lat": 48.1969,
+   "lon": 16.37693,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 69,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q651030"
+  },
+  {
+   "id": "n13975372224",
+   "name": {
+    "de": "Augustinerkirche",
+    "tr": "Augustinerkirche",
+    "en": "Augustinian Church"
+   },
+   "lat": 48.20588,
+   "lon": 16.36761,
+   "cats": [
+    "religion"
+   ],
+   "pop": 72,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.augustinerkirche.at/",
+   "wikidata": "Q693869"
+  },
+  {
+   "id": "w23329567",
+   "name": {
+    "de": "Palais Augarten",
+    "tr": "Augartenpalais",
+    "en": "Palais Augarten"
+   },
+   "lat": 48.22232,
+   "lon": 16.37999,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 67,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q873332"
+  },
+  {
+   "id": "w79614060",
+   "name": {
+    "de": "Maria am Gestade",
+    "tr": "Kirche Maria am Gestade",
+    "en": "Maria am Gestade"
+   },
+   "lat": 48.21286,
+   "lon": 16.37059,
+   "cats": [
+    "religion"
+   ],
+   "pop": 67,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q701837"
+  },
+  {
+   "id": "w110548902",
+   "name": {
+    "de": "Haas-Haus",
+    "tr": "Haas-Haus",
+    "en": "Haas House"
+   },
+   "lat": 48.20836,
+   "lon": 16.37153,
+   "cats": [
+    "monument"
+   ],
+   "pop": 65,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q697572"
+  },
+  {
+   "id": "w116761151",
+   "name": {
+    "de": "Jesuitenkirche",
+    "tr": "Jesuitenkirche (St. Ignatius)",
+    "en": "Jesuit Church"
+   },
+   "lat": 48.20915,
+   "lon": 16.37768,
+   "cats": [
+    "religion"
+   ],
+   "pop": 67,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q688472"
+  },
+  {
+   "id": "w305823756",
+   "name": {
+    "de": "Minoritenkirche, Wien",
+    "tr": "Minoritenkirche",
+    "en": "Minoritenkirche"
+   },
+   "lat": 48.2095,
+   "lon": 16.36382,
+   "cats": [
+    "religion"
+   ],
+   "pop": 71,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.minoritenkirche-wien.info",
+   "wikidata": "Q688468"
+  },
+  {
+   "id": "r7771899",
+   "name": {
+    "de": "Weltmuseum Wien",
+    "tr": "Weltmuseum Wien",
+    "en": "Weltmuseum Wien"
+   },
+   "lat": 48.2049,
+   "lon": 16.3637,
+   "cats": [
+    "museum"
+   ],
+   "pop": 68,
+   "visit": 90,
+   "hours": "PH,Th-Mo 10:00-18:00; Tu 10:00-21:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.weltmuseumwien.at/",
+   "wikidata": "Q686488"
+  },
+  {
+   "id": "w8044066",
+   "name": {
+    "de": "Augarten",
+    "tr": "Augarten",
+    "en": "Augarten"
+   },
+   "lat": 48.2245,
+   "lon": 16.3766,
+   "cats": [
+    "history",
+    "park"
+   ],
+   "pop": 69,
+   "visit": 45,
+   "hours": "Nov-Feb 07:00-17:30; Mar 07:00-19:00; Apr,Aug-Sep 06:30-20:00; May-Jul 06:30-21:00; Oct 06:30-19:00",
+   "week": [
+    [
+     [
+      420,
+      1050
+     ]
+    ],
+    [
+     [
+      420,
+      1050
+     ]
+    ],
+    [
+     [
+      420,
+      1050
+     ]
+    ],
+    [
+     [
+      420,
+      1050
+     ]
+    ],
+    [
+     [
+      420,
+      1050
+     ]
+    ],
+    [
+     [
+      420,
+      1050
+     ]
+    ],
+    [
+     [
+      420,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q143265"
+  },
+  {
+   "id": "w8063768",
+   "name": {
+    "de": "Volksgarten",
+    "tr": "Volksgarten",
+    "en": "People's Garden"
+   },
+   "lat": 48.20805,
+   "lon": 16.36173,
+   "cats": [
+    "park"
+   ],
+   "pop": 67,
+   "visit": 45,
+   "hours": "Mar: 07:00-19:00; Apr-Oct 06:00-22:00; Nov-Feb 07:00-17:30",
+   "week": [
+    [
+     [
+      420,
+      1050
+     ]
+    ],
+    [
+     [
+      420,
+      1050
+     ]
+    ],
+    [
+     [
+      420,
+      1050
+     ]
+    ],
+    [
+     [
+      420,
+      1050
+     ]
+    ],
+    [
+     [
+      420,
+      1050
+     ]
+    ],
+    [
+     [
+      420,
+      1050
+     ]
+    ],
+    [
+     [
+      420,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q875751"
+  },
+  {
+   "id": "w8097153",
+   "name": {
+    "de": "Wien Museum",
+    "tr": "Viyana Müzesi",
+    "en": "Vienna Museum"
+   },
+   "lat": 48.19921,
+   "lon": 16.37295,
+   "cats": [
+    "museum"
+   ],
+   "pop": 69,
+   "visit": 90,
+   "hours": "Sa,Su 10:00-18:00; Tu,We,Fr 09:00-18:00; Th 09:00-21:00; Jan 01,May 01,Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.wienmuseum.at/wien_museum",
+   "wikidata": "Q505873"
+  },
+  {
+   "id": "w96408927",
+   "name": {
+    "de": "Piaristenkirche Maria Treu",
+    "tr": "Piaristenkirche Maria Treu",
+    "en": "Piarist Church"
+   },
+   "lat": 48.21058,
+   "lon": 16.34923,
+   "cats": [
+    "religion"
+   ],
+   "pop": 61,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.mariatreu.at/",
+   "wikidata": "Q695388"
+  },
+  {
+   "id": "w107222887",
+   "name": {
+    "de": "Looshaus",
+    "tr": "Looshaus",
+    "en": "Looshaus"
+   },
+   "lat": 48.20846,
+   "lon": 16.36669,
+   "cats": [
+    "monument"
+   ],
+   "pop": 70,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q694760"
+  },
+  {
+   "id": "w551031460",
+   "name": {
+    "de": "Wiener Stadtpark",
+    "tr": "Stadtpark",
+    "en": "Stadtpark"
+   },
+   "lat": 48.204,
+   "lon": 16.38087,
+   "cats": [
+    "park"
+   ],
+   "pop": 68,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.wien.gv.at/umwelt/parks/anlagen/stadtpark.html",
+   "wikidata": "Q688588"
+  },
+  {
+   "id": "w25577419",
+   "name": {
+    "de": "Künstlerhaus Wien",
+    "tr": "Vienna Künstlerhaus",
+    "en": "Vienna Künstlerhaus"
+   },
+   "lat": 48.20078,
+   "lon": 16.37172,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 63,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.k-haus.at/",
+   "wikidata": "Q284902"
+  },
+  {
+   "id": "w158249818",
+   "name": {
+    "de": "Palais Liechtenstein",
+    "tr": "Palais Liechtenstein (Gartenpalais)",
+    "en": "Gartenpalais Liechtenstein"
+   },
+   "lat": 48.22263,
+   "lon": 16.3596,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 66,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.palaisliechtenstein.com/",
+   "wikidata": "Q689043"
+  },
+  {
+   "id": "w327119600",
+   "name": {
+    "de": "Globenmuseum",
+    "tr": "Globenmuseum",
+    "en": "Globe Museum"
+   },
+   "lat": 48.20937,
+   "lon": 16.36554,
+   "cats": [
+    "museum"
+   ],
+   "pop": 64,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00; 2026 Nov 01-2027 Jan 04 Th 10:00-21:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.onb.ac.at/museen/globenmuseum",
+   "wikidata": "Q666713"
+  },
+  {
+   "id": "r151292",
+   "name": {
+    "de": "Hotel Imperial (Wien)",
+    "tr": "Hotel Imperial",
+    "en": "Hotel Imperial"
+   },
+   "lat": 48.20108,
+   "lon": 16.37306,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 68,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.marriott.com/de/hotels/vieil-hotel-imperial-a-luxury-collection-hotel-vienna/overview/",
+   "wikidata": "Q1630919"
+  },
+  {
+   "id": "r2509778",
+   "name": {
+    "de": "Winterpalais Prinz Eugen",
+    "tr": "Winterpalais",
+    "en": "Winter Palace of Prince Eugene"
+   },
+   "lat": 48.2054,
+   "lon": 16.3729,
+   "cats": [
+    "museum",
+    "history",
+    "palace"
+   ],
+   "pop": 67,
+   "visit": 120,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.belvedere.at/",
+   "wikidata": "Q874905"
+  },
+  {
+   "id": "r11846800",
+   "name": {
+    "de": "Ruprechtskirche",
+    "tr": "Ruprechtskirche",
+    "en": "St. Rupert's Church"
+   },
+   "lat": 48.21199,
+   "lon": 16.3744,
+   "cats": [
+    "religion"
+   ],
+   "pop": 68,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.ruprechtskirche.at/",
+   "wikidata": "Q689008"
+  },
+  {
+   "id": "n10138397168",
+   "name": {
+    "de": "Haus der Musik",
+    "tr": "Haus der Musik",
+    "en": "House of Music"
+   },
+   "lat": 48.20379,
+   "lon": 16.37315,
+   "cats": [
+    "museum"
+   ],
+   "pop": 61,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-22:00; Dec 24 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.hdm.at/",
+   "wikidata": "Q351228"
+  },
+  {
+   "id": "w106609620",
+   "name": {
+    "de": "Haus Wittgenstein",
+    "tr": "Haus Wittgenstein",
+    "en": "Wittgenstein House"
+   },
+   "lat": 48.20345,
+   "lon": 16.39427,
+   "cats": [
+    "monument"
+   ],
+   "pop": 69,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.haus-wittgenstein.at",
+   "wikidata": "Q874557"
+  },
+  {
+   "id": "w108670400",
+   "name": {
+    "de": "Kapuzinerkirche",
+    "tr": "Kapuzinerkirche",
+    "en": "Capuchin Church"
+   },
+   "lat": 48.2057,
+   "lon": 16.36998,
+   "cats": [
+    "religion"
+   ],
+   "pop": 70,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q697944"
+  },
+  {
+   "id": "w109191450",
+   "name": {
+    "de": "Griechenkirche zur Heiligen Dreifaltigkeit",
+    "tr": "Griechenkirche zur Heiligen Dreifaltigkeit",
+    "en": "Holy Trinity Greek Orthodox Church"
+   },
+   "lat": 48.21072,
+   "lon": 16.37746,
+   "cats": [
+    "religion"
+   ],
+   "pop": 64,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.metropolisvonaustria.at/index.php/de/",
+   "wikidata": "Q877807"
+  },
+  {
+   "id": "w117743036",
+   "name": {
+    "de": "Franziskanerkirche",
+    "tr": "St. Hieronymus",
+    "en": "Franciscan Church"
+   },
+   "lat": 48.20619,
+   "lon": 16.37469,
+   "cats": [
+    "religion"
+   ],
+   "pop": 62,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q688524"
+  },
+  {
+   "id": "w121542619",
+   "name": {
+    "de": "Palais Coburg",
+    "tr": "Palais Coburg",
+    "en": "Palais Coburg"
+   },
+   "lat": 48.20592,
+   "lon": 16.37659,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 65,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q692117"
+  },
+  {
+   "id": "w277816743",
+   "name": {
+    "de": "Kunsthalle Wien",
+    "tr": "Kunsthalle Wien",
+    "en": "Kunsthalle Wien"
+   },
+   "lat": 48.20297,
+   "lon": 16.35797,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 60,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00; Dec 24 off; Dec 31 10:00-16:00; Jan 01 12:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://kunsthallewien.at/",
+   "wikidata": "Q677548"
+  },
+  {
+   "id": "r156554",
+   "name": {
+    "de": "Palais Todesco",
+    "tr": "Palais Todesco",
+    "en": "Palais Todesco"
+   },
+   "lat": 48.20324,
+   "lon": 16.37056,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 61,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q664155"
+  },
+  {
+   "id": "r2458835",
+   "name": {
+    "de": "Palais Kinsky",
+    "tr": "Palais Kinsky",
+    "en": "Palais Kinsky"
+   },
+   "lat": 48.21154,
+   "lon": 16.36383,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 66,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q670935"
+  },
+  {
+   "id": "n4185985589",
+   "name": {
+    "de": "Josephinum",
+    "tr": "Josephinum",
+    "en": "Josephinum"
+   },
+   "lat": 48.21955,
+   "lon": 16.35631,
+   "cats": [
+    "museum"
+   ],
+   "pop": 58,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.josephinum.ac.at",
+   "wikidata": "Q1466545"
+  },
+  {
+   "id": "w23901432",
+   "name": {
+    "de": "Palais Mollard-Clary",
+    "tr": "Palais Mollard-Clary",
+    "en": "Palais Mollard-Clary"
+   },
+   "lat": 48.20931,
+   "lon": 16.36541,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 59,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q610784"
+  },
+  {
+   "id": "w31291958",
+   "name": {
+    "de": "Franz-von-Assisi-Kirche",
+    "tr": "Hl. Franz von Assisi",
+    "en": "St. Francis of Assisi Church, Vienna"
+   },
+   "lat": 48.2245,
+   "lon": 16.40556,
+   "cats": [
+    "religion"
+   ],
+   "pop": 66,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1445930"
+  },
+  {
+   "id": "w149297025",
+   "name": {
+    "de": "Malteserkirche",
+    "tr": "Malta Kilisesi, Viyana",
+    "en": "Maltese Church"
+   },
+   "lat": 48.20501,
+   "lon": 16.37119,
+   "cats": [
+    "religion"
+   ],
+   "pop": 58,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q700863"
+  },
+  {
+   "id": "w149732361",
+   "name": {
+    "de": "Botanischer Garten der Universität Wien",
+    "tr": "Botanischer Garten der Universität Wien",
+    "en": "Botanical Garden of the University of Vienna"
+   },
+   "lat": 48.19228,
+   "lon": 16.38354,
+   "cats": [
+    "park"
+   ],
+   "pop": 56,
+   "visit": 45,
+   "hours": "Apr-Sep 10:00-18:00; Feb,Mar,Oct 10:00-17:00; Nov-Jan 10:00-16:00; Dec 24-Jan Su[1] off",
+   "week": [
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.botanik.univie.ac.at/hbv/",
+   "wikidata": "Q677602"
+  },
+  {
+   "id": "r150055",
+   "name": {
+    "de": "Stadtpalais Liechtenstein",
+    "tr": "Stadtpalais Liechtenstein",
+    "en": "City Palace Liechtenstein"
+   },
+   "lat": 48.20977,
+   "lon": 16.36269,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 67,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q686580"
+  },
+  {
+   "id": "r1527363",
+   "name": {
+    "de": "Palais Harrach",
+    "tr": "Palais Harrach",
+    "en": "Palais Harrach"
+   },
+   "lat": 48.21125,
+   "lon": 16.36513,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 58,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q670068"
+  },
+  {
+   "id": "n319734181",
+   "name": {
+    "de": "Jüdisches Museum Wien",
+    "tr": "Jüdisches Museum Wien",
+    "en": "Jewish Museum Vienna"
+   },
+   "lat": 48.20713,
+   "lon": 16.36929,
+   "cats": [
+    "museum"
+   ],
+   "pop": 59,
+   "visit": 90,
+   "hours": "Mo-Fr, Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.jmw.at/",
+   "wikidata": "Q1716827"
+  },
+  {
+   "id": "n4882650724",
+   "name": {
+    "de": "Kohlmarkt",
+    "tr": "Kohlmarkt",
+    "en": "Kohlmarkt"
+   },
+   "lat": 48.2088,
+   "lon": 16.36763,
+   "cats": [
+    "monument"
+   ],
+   "pop": 33,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.geschichtewiki.wien.gv.at/Kohlmarkt",
+   "wikidata": "Q695132"
+  },
+  {
+   "id": "n11509599873",
+   "name": {
+    "de": "Haus des Meeres",
+    "tr": "Haus des Meeres",
+    "en": "House of the Sea"
+   },
+   "lat": 48.19758,
+   "lon": 16.35296,
+   "cats": [
+    "park"
+   ],
+   "pop": 33,
+   "visit": 45,
+   "hours": "PH,Mo-Su 09:00-20:00",
+   "week": [
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.haus-des-meeres.at/",
+   "wikidata": "Q460607"
+  },
+  {
+   "id": "w36986127",
+   "name": {
+    "de": "Mariahilfer Kirche",
+    "tr": "Mariahilfer Kilisesi",
+    "en": "Church of Mariahilf"
+   },
+   "lat": 48.1989,
+   "lon": 16.35316,
+   "cats": [
+    "religion"
+   ],
+   "pop": 33,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q251468"
+  },
+  {
+   "id": "w93891798",
+   "name": {
+    "de": "Maria-Theresien-Denkmal",
+    "tr": "Maria Theresa Anıtı",
+    "en": "Maria Theresia Memorial"
+   },
+   "lat": 48.20451,
+   "lon": 16.36077,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 33,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.geschichtewiki.wien.gv.at/Maria-Theresien-Denkmal",
+   "wikidata": "Q21234884"
+  },
+  {
+   "id": "w108985519",
+   "name": {
+    "de": "Dominikanerkirche",
+    "tr": "Dominikanerkirche",
+    "en": "Dominican Church"
+   },
+   "lat": 48.20875,
+   "lon": 16.37918,
+   "cats": [
+    "religion"
+   ],
+   "pop": 33,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q666683"
+  },
+  {
+   "id": "w165759321",
+   "name": {
+    "de": "Belvedere 21",
+    "tr": "21er Haus",
+    "en": "Belvedere 21"
+   },
+   "lat": 48.18581,
+   "lon": 16.38379,
+   "cats": [
+    "museum"
+   ],
+   "pop": 33,
+   "visit": 90,
+   "hours": "Tu-Su 11:00-18:00; Th 11:00-21:00; PH Mo 11:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1260
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.belvedere.at/besuch/belvedere-21",
+   "wikidata": "Q214022"
+  },
+  {
+   "id": "w324725228",
+   "name": {
+    "de": "Ephesos Museum",
+    "tr": "Viyana Efes Müzesi",
+    "en": "Ephesos Museum"
+   },
+   "lat": 48.20566,
+   "lon": 16.36511,
+   "cats": [
+    "museum"
+   ],
+   "pop": 33,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00, Th 10:00-21:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.khm.at/besuchen/sammlungen/ephesos-museum/",
+   "wikidata": "Q672373"
+  },
+  {
+   "id": "r57997",
+   "name": {
+    "de": "Palais Trautson",
+    "tr": "Palais Trautson",
+    "en": "Palais Trautson"
+   },
+   "lat": 48.20575,
+   "lon": 16.35529,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 33,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q471908"
+  },
+  {
+   "id": "r153359",
+   "name": {
+    "de": "Palais Ferstel",
+    "tr": "Palais Ferstel",
+    "en": "Palais Ferstel"
+   },
+   "lat": 48.21083,
+   "lon": 16.36536,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 33,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q877068"
+  },
+  {
+   "id": "r1541444",
+   "name": {
+    "de": "Palais Pallavicini",
+    "tr": "Palais Pallavicini",
+    "en": "Palais Pallavicini"
+   },
+   "lat": 48.20665,
+   "lon": 16.36781,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 33,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q459952"
+  },
+  {
+   "id": "r1601383",
+   "name": {
+    "de": "Palais Strozzi",
+    "tr": "Strozzi Sarayı",
+    "en": "Palais Strozzi"
+   },
+   "lat": 48.20938,
+   "lon": 16.34793,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 33,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q672906"
+  },
+  {
+   "id": "n1262234512",
+   "name": {
+    "de": "Stock im Eisen",
+    "tr": "Stock im Eisen",
+    "en": "Stock im Eisen"
+   },
+   "lat": 48.20792,
+   "lon": 16.37167,
+   "cats": [
+    "monument"
+   ],
+   "pop": 32,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q25629422"
+  },
+  {
+   "id": "w29469492",
+   "name": {
+    "de": "Schottenkirche",
+    "tr": "Schottenkirche",
+    "en": "Schottenkirche"
+   },
+   "lat": 48.21201,
+   "lon": 16.36499,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 32,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q666817"
+  },
+  {
+   "id": "w96257478",
+   "name": {
+    "de": "Palais Auersperg",
+    "tr": "Palais Auersperg",
+    "en": "Palais Auersperg"
+   },
+   "lat": 48.20732,
+   "lon": 16.35485,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 32,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.auersperg.com/",
+   "wikidata": "Q264612"
+  },
+  {
+   "id": "w110548909",
+   "name": {
+    "de": "Palais Equitable",
+    "tr": "Palais Equitable",
+    "en": "Palais Equitable"
+   },
+   "lat": 48.20777,
+   "lon": 16.3714,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 32,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q873416"
+  },
+  {
+   "id": "w116758233",
+   "name": {
+    "de": "Lutherische Stadtkirche",
+    "tr": "Lutherische Stadtkirche",
+    "en": "Lutheran City Church"
+   },
+   "lat": 48.20662,
+   "lon": 16.36833,
+   "cats": [
+    "religion"
+   ],
+   "pop": 32,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q666637"
+  },
+  {
+   "id": "w129241327",
+   "name": {
+    "de": "Ankeruhr",
+    "tr": "Ankeruhr",
+    "en": "Ankeruhr"
+   },
+   "lat": 48.21076,
+   "lon": 16.37368,
+   "cats": [
+    "monument"
+   ],
+   "pop": 32,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q557226"
+  },
+  {
+   "id": "w566224843",
+   "name": {
+    "de": "Mahnmal gegen Krieg und Faschismus",
+    "tr": "Mahnmal gegen Krieg und Faschismus",
+    "en": "Monument against war and fascism"
+   },
+   "lat": 48.2046,
+   "lon": 16.36899,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 32,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.geschichtewiki.wien.gv.at/Mahnmal_gegen_Krieg_und_Faschismus",
+   "wikidata": "Q1255665"
+  },
+  {
+   "id": "r1534837",
+   "name": {
+    "de": "Palais Esterházy an der Wallnerstraße",
+    "tr": "Palais Esterházy",
+    "en": "Palais Esterházy"
+   },
+   "lat": 48.2098,
+   "lon": 16.36726,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 32,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q694043"
+  },
+  {
+   "id": "n2194457945",
+   "name": {
+    "de": "Lichtental",
+    "tr": "Lichtental",
+    "en": "Lichtental"
+   },
+   "lat": 48.22735,
+   "lon": 16.35805,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 30,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q688625"
+  },
+  {
+   "id": "n5146842774",
+   "name": {
+    "de": "Papyrusmuseum",
+    "tr": "Papyrusmuseum",
+    "en": "Papyrus Collection"
+   },
+   "lat": 48.20531,
+   "lon": 16.36504,
+   "cats": [
+    "museum"
+   ],
+   "pop": 30,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00; 2026 Nov 01-2027 Jan 04 Th 10:00-21:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.onb.ac.at/museen/papyrusmuseum/",
+   "wikidata": "Q2051125"
+  },
+  {
+   "id": "w8063831",
+   "name": {
+    "de": "Burggarten",
+    "tr": "Burggarten",
+    "en": "Burggarten"
+   },
+   "lat": 48.20439,
+   "lon": 16.36579,
+   "cats": [
+    "park"
+   ],
+   "pop": 30,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1014945"
+  },
+  {
+   "id": "w9245795",
+   "name": {
+    "de": "Theseustempel",
+    "tr": "Theseustempel",
+    "en": "Theseus Temple"
+   },
+   "lat": 48.20841,
+   "lon": 16.36169,
+   "cats": [
+    "museum"
+   ],
+   "pop": 30,
+   "visit": 90,
+   "hours": "PH,Mo-Su 11:00-18:00",
+   "week": [
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.geschichtewiki.wien.gv.at/Theseustempel",
+   "wikidata": "Q1491188"
+  },
+  {
+   "id": "w26640483",
+   "name": {
+    "de": "Donaupark",
+    "tr": "Donaupark",
+    "en": "Donaupark"
+   },
+   "lat": 48.23918,
+   "lon": 16.41244,
+   "cats": [
+    "park"
+   ],
+   "pop": 30,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q726700"
+  },
+  {
+   "id": "w108721342",
+   "name": {
+    "de": "Palais Erzherzog Wilhelm",
+    "tr": "Palais Erzherzog Wilhelm",
+    "en": "Deutschmeister-Palais"
+   },
+   "lat": 48.20625,
+   "lon": 16.37873,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 30,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2046973"
+  },
+  {
+   "id": "w252718387",
+   "name": {
+    "de": "Russisch-Orthodoxe Kathedrale",
+    "tr": "Kathedrale zum heiligen Nikolaus",
+    "en": "Saint Nicholas Cathedral, Vienna"
+   },
+   "lat": 48.19745,
+   "lon": 16.38503,
+   "cats": [
+    "religion"
+   ],
+   "pop": 30,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.russischekirche.at/",
+   "wikidata": "Q663602"
+  },
+  {
+   "id": "w1011047734",
+   "name": {
+    "de": "Arsenal",
+    "tr": "Arsenal",
+    "en": "Arsenal"
+   },
+   "lat": 48.18233,
+   "lon": 16.39254,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 30,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q697568"
+  },
+  {
+   "id": "r1360517",
+   "name": {
+    "de": "Stallburg",
+    "tr": "Stallburg",
+    "en": "Stallburg"
+   },
+   "lat": 48.2072,
+   "lon": 16.36764,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 30,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q774259"
+  },
+  {
+   "id": "r3934518",
+   "name": {
+    "de": "Palais Modena",
+    "tr": "Palais Modena",
+    "en": "Palais Modena"
+   },
+   "lat": 48.20894,
+   "lon": 16.36562,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 30,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q663022"
+  },
+  {
+   "id": "r7735480",
+   "name": {
+    "de": "Rathauspark",
+    "tr": "Rathauspark",
+    "en": "Rathauspark"
+   },
+   "lat": 48.21059,
+   "lon": 16.35939,
+   "cats": [
+    "monument",
+    "park"
+   ],
+   "pop": 30,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q19971400"
+  },
+  {
+   "id": "n269209046",
+   "name": {
+    "de": "Deutschordenskirche",
+    "tr": "Deutschordenskirche St. Elisabeth",
+    "en": "Church of the Teutonic Order"
+   },
+   "lat": 48.2076,
+   "lon": 16.3734,
+   "cats": [
+    "religion"
+   ],
+   "pop": 29,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q701619"
+  },
+  {
+   "id": "n412510725",
+   "name": {
+    "de": "Arnold Schönberg Center",
+    "tr": "Arnold Schönberg Center",
+    "en": "Arnold Schönberg Center"
+   },
+   "lat": 48.19911,
+   "lon": 16.37765,
+   "cats": [
+    "museum"
+   ],
+   "pop": 29,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.schoenberg.at/",
+   "wikidata": "Q696262"
+  },
+  {
+   "id": "n600721260",
+   "name": {
+    "de": "Österreichisches Gesellschafts- und Wirtschaftsmuseum",
+    "tr": "Österreichisches Gesellschafts- und Wirtschaftsmuseum",
+    "en": "Austrian Social and Economic Museum"
+   },
+   "lat": 48.18393,
+   "lon": 16.35691,
+   "cats": [
+    "museum"
+   ],
+   "pop": 29,
+   "visit": 90,
+   "hours": "Mo-Tu, Th-Fr 09:00-14:00; We 09:00-20:00",
+   "week": [
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.gwm.museum/",
+   "wikidata": "Q306628"
+  },
+  {
+   "id": "n666750600",
+   "name": {
+    "de": "Volkskundemuseum",
+    "tr": "Volkskundemuseum",
+    "en": "Austrian Museum of Folk Life and Folk Art"
+   },
+   "lat": 48.21315,
+   "lon": 16.35055,
+   "cats": [
+    "museum"
+   ],
+   "pop": 29,
+   "visit": 90,
+   "hours": "2024 Oct 01-2027 Sep 01 off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.volkskundemuseum.at/",
+   "wikidata": "Q306678"
+  },
+  {
+   "id": "n1970749517",
+   "name": {
+    "de": "Schubert Geburtshaus",
+    "tr": "Schubert Geburtshaus",
+    "en": "Franz Schubert's birthplace"
+   },
+   "lat": 48.22748,
+   "lon": 16.35524,
+   "cats": [
+    "museum"
+   ],
+   "pop": 29,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-13:00,14:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.wienmuseum.at/schubert_geburtshaus",
+   "wikidata": "Q28653671"
+  },
+  {
+   "id": "n2828459965",
+   "name": {
+    "de": "Himmelpfortgrund",
+    "tr": "Himmelpfortgrund",
+    "en": "Himmelpfortgrund"
+   },
+   "lat": 48.22671,
+   "lon": 16.35349,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 29,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q687026"
+  },
+  {
+   "id": "w26261752",
+   "name": {
+    "de": "Fillgraderstiege",
+    "tr": "Fillgraderstiege",
+    "en": "Fillgraderstiege"
+   },
+   "lat": 48.20008,
+   "lon": 16.35919,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 29,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q390534"
+  },
+  {
+   "id": "w107885641",
+   "name": {
+    "de": "Kirche am Hof",
+    "tr": "Kirche Am Hof",
+    "en": "Kirche am Hof"
+   },
+   "lat": 48.21088,
+   "lon": 16.36867,
+   "cats": [
+    "religion"
+   ],
+   "pop": 29,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q875419"
+  },
+  {
+   "id": "w116761153",
+   "name": {
+    "de": "Servitenkirche",
+    "tr": "Servitenkirche",
+    "en": "Servite Church"
+   },
+   "lat": 48.22069,
+   "lon": 16.36364,
+   "cats": [
+    "religion"
+   ],
+   "pop": 29,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.rossau.at",
+   "wikidata": "Q2274285"
+  },
+  {
+   "id": "w149297019",
+   "name": {
+    "de": "Annakirche",
+    "tr": "Klosterkirche hl. Anna",
+    "en": "St. Anne's Church, Vienna"
+   },
+   "lat": 48.20446,
+   "lon": 16.37201,
+   "cats": [
+    "religion"
+   ],
+   "pop": 29,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q564242"
+  },
+  {
+   "id": "w185952652",
+   "name": {
+    "de": "St. Barbara",
+    "tr": "St. Barbara Greek Catholic Church",
+    "en": "St. Barbara's Church, Vienna"
+   },
+   "lat": 48.20963,
+   "lon": 16.37915,
+   "cats": [
+    "religion"
+   ],
+   "pop": 29,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://st-barbara-austria.org/",
+   "wikidata": "Q701345"
+  },
+  {
+   "id": "w293340844",
+   "name": {
+    "de": "Palais Erzherzog Albrecht",
+    "tr": "Palais Erzherzog Albrecht",
+    "en": "Palais Erzherzog Albrecht"
+   },
+   "lat": 48.20489,
+   "lon": 16.36788,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 29,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q126393"
+  },
+  {
+   "id": "w389461258",
+   "name": {
+    "de": "Müllverbrennungsanlage Spittelau",
+    "tr": "Müllverbrennungsanlage Spittelau",
+    "en": "Spittelau incinerator"
+   },
+   "lat": 48.2344,
+   "lon": 16.3595,
+   "cats": [
+    "monument"
+   ],
+   "pop": 29,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1958819"
+  },
+  {
+   "id": "w508994840",
+   "name": {
+    "de": "Reformierte Stadtkirche",
+    "tr": "Reformierte Stadtkirche",
+    "en": "Reformed City Church"
+   },
+   "lat": 48.20693,
+   "lon": 16.36872,
+   "cats": [
+    "religion"
+   ],
+   "pop": 29,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q875758"
+  },
+  {
+   "id": "r2378283",
+   "name": {
+    "de": "Palais Erzherzog Ludwig Viktor",
+    "tr": "Erzherzog Ludwig Viktor Sarayı",
+    "en": "Palace of Ludwig Viktor"
+   },
+   "lat": 48.20136,
+   "lon": 16.37514,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 29,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2046964"
+  },
+  {
+   "id": "r6528731",
+   "name": {
+    "de": "Palais Schönborn-Batthyány",
+    "tr": "Palais Schönborn-Batthyány",
+    "en": "Palais Schönborn-Batthyány"
+   },
+   "lat": 48.21192,
+   "lon": 16.36665,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 29,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q666071"
+  },
+  {
+   "id": "r16128204",
+   "name": {
+    "de": "Weißgerber",
+    "tr": "Weißgerber",
+    "en": "currier"
+   },
+   "lat": 48.20951,
+   "lon": 16.39063,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 29,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1326835"
+  },
+  {
+   "id": "n1275277437",
+   "name": {
+    "de": "Zwischenbrücken",
+    "tr": "Zwischenbrücken",
+    "en": "Zwischenbrücken"
+   },
+   "lat": 48.23482,
+   "lon": 16.3866,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 27,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q244911"
+  },
+  {
+   "id": "n1868804009",
+   "name": {
+    "de": "Museum für Verhütung und Schwangerschaftsabbruch",
+    "tr": "Museum für Verhütung und Schwangerschaftsabbruch",
+    "en": "Museum of Contraception and Abortion"
+   },
+   "lat": 48.19488,
+   "lon": 16.339,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "We-Su 14:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.muvs.org/",
+   "wikidata": "Q1954684"
+  },
+  {
+   "id": "n1885521413",
+   "name": {
+    "de": "Erdberg",
+    "tr": "Erdberg",
+    "en": "Erdberg"
+   },
+   "lat": 48.19788,
+   "lon": 16.40068,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 27,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q383665"
+  },
+  {
+   "id": "n3332991286",
+   "name": {
+    "de": "Pasqualati-Haus",
+    "tr": "Beethoven Pasqualatihaus",
+    "en": "Pasqualati House"
+   },
+   "lat": 48.21239,
+   "lon": 16.36226,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Tu-Su,PH 10:00-13:00,14:00-17:00; Jan 01, May 01, Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.wienmuseum.at/de/standorte/beethoven-pasqualatihaus",
+   "wikidata": "Q1434092"
+  },
+  {
+   "id": "n3922338276",
+   "name": {
+    "de": "Hundsturm",
+    "tr": "Hundsturm",
+    "en": "Hundsturm"
+   },
+   "lat": 48.18693,
+   "lon": 16.34709,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 27,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q456192"
+  },
+  {
+   "id": "n10068227431",
+   "name": {
+    "de": "Strudlhofstiege",
+    "tr": "Strudlhofstiege",
+    "en": "Strudlhofstiege"
+   },
+   "lat": 48.22216,
+   "lon": 16.3579,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 27,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q337357"
+  },
+  {
+   "id": "n14371302763",
+   "name": {
+    "de": "Hofmobiliendepot",
+    "tr": "Möbelmuseum Wien",
+    "en": "Imperial Furniture Collection"
+   },
+   "lat": 48.19869,
+   "lon": 16.34704,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Tu-Sa,PH 10:00-17:00; Mo off; Dec-Jan SH Mo; Easter 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.moebelmuseumwien.at/",
+   "wikidata": "Q1623194"
+  },
+  {
+   "id": "w28547971",
+   "name": {
+    "de": "Kirche Maria vom Siege",
+    "tr": "Kirche Maria vom Siege",
+    "en": "Church of Saint Mary of the Victory"
+   },
+   "lat": 48.19315,
+   "lon": 16.3378,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q990425"
+  },
+  {
+   "id": "w50930766",
+   "name": {
+    "de": "Palais Clam-Gallas (Wien)",
+    "tr": "Palais Clam-Gallas",
+    "en": "Palais Clam-Gallas"
+   },
+   "lat": 48.22015,
+   "lon": 16.35771,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 27,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2046933"
+  },
+  {
+   "id": "w141524434",
+   "name": {
+    "de": "Rochuskirche",
+    "tr": "Rochuskirche",
+    "en": "St. Rochus"
+   },
+   "lat": 48.20219,
+   "lon": 16.39026,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q973191"
+  },
+  {
+   "id": "w170511030",
+   "name": {
+    "de": "Palais Ephrussi",
+    "tr": "Palais Ephrussi",
+    "en": "Palais Ephrussi"
+   },
+   "lat": 48.21344,
+   "lon": 16.36236,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 27,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q950675"
+  },
+  {
+   "id": "r1540898",
+   "name": {
+    "de": "Palais Lobkowitz",
+    "tr": "Palais Lobkowitz",
+    "en": "Palais Lobkowitz, Vienna"
+   },
+   "lat": 48.20557,
+   "lon": 16.36837,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 27,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q999439"
+  },
+  {
+   "id": "r2162378",
+   "name": {
+    "de": "Palais Rasumofsky",
+    "tr": "Palais Rasumofsky",
+    "en": "Palais Rasumofsky"
+   },
+   "lat": 48.20407,
+   "lon": 16.39268,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 27,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2047151"
+  },
+  {
+   "id": "r2302029",
+   "name": {
+    "de": "Palais Pálffy",
+    "tr": "Palais Pálffy",
+    "en": "Palais Pálffy"
+   },
+   "lat": 48.20629,
+   "lon": 16.36804,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 27,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.palais-palffy.com/",
+   "wikidata": "Q873895"
+  },
+  {
+   "id": "r11951566",
+   "name": {
+    "de": "Palais Lieben-Auspitz",
+    "tr": "Palais Lieben-Auspitz",
+    "en": "Palais Lieben-Auspitz"
+   },
+   "lat": 48.21162,
+   "lon": 16.36162,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 27,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2047079"
+  },
+  {
+   "id": "n240060973",
+   "name": {
+    "de": "Landstraße",
+    "tr": "Landstraße",
+    "en": "Landstraße"
+   },
+   "lat": 48.20255,
+   "lon": 16.39012,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 25,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q877361"
+  },
+  {
+   "id": "n323060663",
+   "name": {
+    "de": "Wiener Kriminalmuseum",
+    "tr": "Wiener Kriminalmuseum",
+    "en": "Vienna Crime Museum"
+   },
+   "lat": 48.21823,
+   "lon": 16.37849,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "We-Su,PH 10:00-17:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.kriminalmuseum.at",
+   "wikidata": "Q2568990"
+  },
+  {
+   "id": "n567066337",
+   "name": {
+    "de": "Theatermuseum",
+    "tr": "Theatermuseum",
+    "en": "Austrian Theatre Museum"
+   },
+   "lat": 48.20562,
+   "lon": 16.36852,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Mo, We-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.theatermuseum.at/",
+   "wikidata": "Q306724"
+  },
+  {
+   "id": "n706357196",
+   "name": {
+    "de": "Spittelberg",
+    "tr": "Spittelberg",
+    "en": "Spittelberg"
+   },
+   "lat": 48.20335,
+   "lon": 16.35545,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 25,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.spittelberg.at/",
+   "wikidata": "Q1587233"
+  },
+  {
+   "id": "n1462407103",
+   "name": {
+    "de": "Fälschermuseum Wien",
+    "tr": "Fälschermuseum",
+    "en": "Museum of Art Fakes"
+   },
+   "lat": 48.20774,
+   "lon": 16.39327,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Tu-Th 10:00-16:00; Fr-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.faelschermuseum.com/",
+   "wikidata": "Q1459712"
+  },
+  {
+   "id": "n1961802117",
+   "name": {
+    "de": "Wien Museum. Uhrenmuseum",
+    "tr": "Uhrenmuseum",
+    "en": "Clock Museum"
+   },
+   "lat": 48.21086,
+   "lon": 16.36933,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Fr-Su 10:00-17:00; Jan 01, May 01, Dec 24 off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.wienmuseum.at/uhrenmuseum_de",
+   "wikidata": "Q2474178"
+  },
+  {
+   "id": "n2304772283",
+   "name": {
+    "de": "Jägerzeile",
+    "tr": "Jägerzeile",
+    "en": "Jägerzeile"
+   },
+   "lat": 48.21661,
+   "lon": 16.38943,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 25,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q877354"
+  },
+  {
+   "id": "n2312934835",
+   "name": {
+    "de": "Verkehrsmuseum Remise",
+    "tr": "Verkehrsmuseum Remise",
+    "en": "Remise Transport Museum"
+   },
+   "lat": 48.1966,
+   "lon": 16.40829,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "We 09:00-18:00, Sa-Su 10:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.remise.wien",
+   "wikidata": "Q1747111"
+  },
+  {
+   "id": "n2828459964",
+   "name": {
+    "de": "Alservorstadt",
+    "tr": "Alservorstadt",
+    "en": "Alservorstadt"
+   },
+   "lat": 48.21602,
+   "lon": 16.35426,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 25,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2651458"
+  },
+  {
+   "id": "n5717928543",
+   "name": {
+    "de": "Madame Tussauds Vienna",
+    "tr": "Madame Tussauds Wien",
+    "en": "Madame Tussauds Vienna"
+   },
+   "lat": 48.21744,
+   "lon": 16.39648,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "10:00-18:00; Jun-Sep: 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.madametussauds.com/wien/",
+   "wikidata": "Q28549691"
+  },
+  {
+   "id": "n9983513676",
+   "name": {
+    "de": "Albertina Modern",
+    "tr": "Albertina Modern",
+    "en": "Albertina Modern"
+   },
+   "lat": 48.20065,
+   "lon": 16.37161,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.albertina.at/en/albertina-modern/",
+   "wikidata": "Q83423523"
+  },
+  {
+   "id": "w25371146",
+   "name": {
+    "de": "Schillerplatz",
+    "tr": "Schillerpark",
+    "en": "Schillerplatz"
+   },
+   "lat": 48.2021,
+   "lon": 16.36549,
+   "cats": [
+    "park"
+   ],
+   "pop": 25,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2235771"
+  },
+  {
+   "id": "w34293896",
+   "name": {
+    "de": "Palais Sternberg",
+    "tr": "Palais Sternberg",
+    "en": "Palais Sternberg"
+   },
+   "lat": 48.19992,
+   "lon": 16.38794,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 25,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15830511"
+  },
+  {
+   "id": "w47738069",
+   "name": {
+    "de": "Esperantopark und Girardipark",
+    "tr": "Esperantopark",
+    "en": "Esperantopark"
+   },
+   "lat": 48.20059,
+   "lon": 16.36727,
+   "cats": [
+    "park"
+   ],
+   "pop": 25,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q877610"
+  },
+  {
+   "id": "w49249317",
+   "name": {
+    "de": "Palais Erzherzog Carl Ludwig",
+    "tr": "Palais Erzherzog Carl Ludwig",
+    "en": "Palais Erzherzog Carl Ludwig"
+   },
+   "lat": 48.19561,
+   "lon": 16.36984,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 25,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2046962"
+  },
+  {
+   "id": "w91728120",
+   "name": {
+    "de": "Palais Epstein",
+    "tr": "Palais Epstein",
+    "en": "Palais Epstein"
+   },
+   "lat": 48.20652,
+   "lon": 16.35952,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 25,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2046959"
+  },
+  {
+   "id": "w122863594",
+   "name": {
+    "de": "Canisiuskirche",
+    "tr": "Canisiuskirche",
+    "en": "St. Canisius's Church, Vienna"
+   },
+   "lat": 48.22853,
+   "lon": 16.35218,
+   "cats": [
+    "religion"
+   ],
+   "pop": 25,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.pfarre-canisius.at/",
+   "wikidata": "Q1033327"
+  },
+  {
+   "id": "w141679061",
+   "name": {
+    "de": "Palais Chotek",
+    "tr": "Palais Chotek",
+    "en": "Palais Chotek"
+   },
+   "lat": 48.21897,
+   "lon": 16.35818,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 25,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1300447"
+  }
+ ],
+ "fingerprint": "c2f5fd84f2bc",
+ "updated": "2026-11-28"
+}
