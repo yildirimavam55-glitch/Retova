@@ -1,0 +1,15 @@
+{
+  "_hinweis": "Städte für den Daten-Job. bbox = [Süd, West, Nord, Ost]. active=false → Job überspringt die Stadt.",
+  "cities": [
+    { "slug": "istanbul", "country": "TR", "tz": "Europe/Istanbul", "active": true, "bbox": [40.96, 28.90, 41.12, 29.08], "name": { "de": "Istanbul", "tr": "İstanbul", "en": "Istanbul" } },
+    { "slug": "berlin", "country": "DE", "tz": "Europe/Berlin", "active": true, "bbox": [52.47, 13.28, 52.56, 13.48], "name": { "de": "Berlin", "tr": "Berlin", "en": "Berlin" } },
+    { "slug": "rom", "country": "IT", "tz": "Europe/Rome", "active": true, "bbox": [41.86, 12.43, 41.94, 12.53], "name": { "de": "Rom", "tr": "Roma", "en": "Rome" } },
+    { "slug": "paris", "country": "FR", "tz": "Europe/Paris", "active": true, "bbox": [48.82, 2.25, 48.90, 2.42], "name": { "de": "Paris", "tr": "Paris", "en": "Paris" } },
+    { "slug": "barcelona", "country": "ES", "tz": "Europe/Madrid", "active": true, "bbox": [41.35, 2.10, 41.43, 2.22], "name": { "de": "Barcelona", "tr": "Barselona", "en": "Barcelona" } },
+    { "slug": "london", "country": "GB", "tz": "Europe/London", "active": true, "bbox": [51.47, -0.21, 51.54, -0.03], "name": { "de": "London", "tr": "Londra", "en": "London" } },
+    { "slug": "amsterdam", "country": "NL", "tz": "Europe/Amsterdam", "active": true, "bbox": [52.34, 4.85, 52.40, 4.95], "name": { "de": "Amsterdam", "tr": "Amsterdam", "en": "Amsterdam" } },
+    { "slug": "wien", "country": "AT", "tz": "Europe/Vienna", "active": true, "bbox": [48.17, 16.32, 48.24, 16.42], "name": { "de": "Wien", "tr": "Viyana", "en": "Vienna" } },
+    { "slug": "prag", "country": "CZ", "tz": "Europe/Prague", "active": true, "bbox": [50.06, 14.38, 50.11, 14.46], "name": { "de": "Prag", "tr": "Prag", "en": "Prague" } },
+    { "slug": "lissabon", "country": "PT", "tz": "Europe/Lisbon", "active": true, "bbox": [38.69, -9.22, 38.75, -9.11], "name": { "de": "Lissabon", "tr": "Lizbon", "en": "Lisbon" } }
+  ]
+}

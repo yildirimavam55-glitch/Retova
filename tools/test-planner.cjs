@@ -1,0 +1,32 @@
+// Schnelltest für den Routen-Algorithmus: node tools/test-planner.cjs
+const fs = require("fs"), path = require("path"), assert = require("assert");
+const P = require("../js/planner.js");
+const R = (f) => JSON.parse(fs.readFileSync(path.join(__dirname, "..", f), "utf8"));
+const site = R("content/site.json");
+site.interests = R("content/interests.json").interests;
+const city = R("content/cities/istanbul.json");
+
+// Testdaten: Topkapı montags geschlossen, Galataturm erst ab 10:00
+const t = JSON.parse(JSON.stringify(city));
+const week = (mon, rest) => [mon, rest, rest, rest, rest, rest, rest];
+t.pois.find((p) => p.id === "demo-topkapi").week = week([], [[540, 1080]]);
+t.pois.find((p) => p.id === "demo-galata").week = week([[600, 1200]], [[600, 1200]]);
+
+const opts = { from: "2027-01-11", to: "2027-01-13", interests: [], pace: "normal", seed: 1 }; // 11.1.2027 = Montag
+const days = P.plan(t, opts, site);
+assert.strictEqual(days.length, 3, "3 Tage");
+const ids = days.map(P.idsOf);
+assert.ok(!ids[0].includes("demo-topkapi"), "Topkapı nicht am Montag");
+assert.strictEqual(new Set(ids.flat()).size, ids.flat().length, "kein Ort doppelt");
+days.forEach((d) => d.items.filter((x) => x.type === "stop" && x.id === "demo-galata").forEach((x) => assert.ok(x.start >= 600, "Galata nicht vor 10:00")));
+days.forEach((d) => assert.ok(d.end <= 21 * 60, "Tag endet vor 21 Uhr"));
+
+// gleicher seed → gleicher Plan; Ersetzen/Entfernen/Neu planen
+assert.deepStrictEqual(P.plan(t, opts, site).map(P.idsOf), ids, "reproduzierbar");
+const rep = P.replace(t, days, 1, ids[1][0], opts, site);
+assert.ok(rep && !P.idsOf(rep).includes(ids[1][0]), "Ersetzen");
+assert.strictEqual(P.idsOf(P.remove(t, days, 1, ids[1][0], opts, site)).length, ids[1].length - 1, "Entfernen");
+const redo = P.redoDay(t, days, 2, opts, site, 77);
+assert.ok(P.idsOf(redo).every((id) => !ids[0].includes(id) && !ids[1].includes(id)), "Neu planen ohne Orte anderer Tage");
+assert.deepStrictEqual(P.fromIds(t, opts, site, ids).map(P.idsOf), ids, "Plan aus Link");
+console.log("Alle Tests bestanden:", ids.map((d) => d.length).join("/"), "Orte je Tag");

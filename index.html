@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; font-src 'self'; base-uri 'self'; form-action 'self'">
+  <title>Rotava – kostenloser Routenplaner für Städtereisen</title>
+  <meta name="description" content="Stadt, Reisedaten und Interessen eingeben und einen Tagesplan mit Uhrzeiten und kurzen Wegen bekommen. Kostenlos.">
+  <link rel="icon" href="img/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/overpass-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="home">
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./" data-brand>
+        <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true"><path d="M7 21V12a5 5 0 0 1 5-5h9" fill="none" stroke="#0072ce" stroke-width="4" stroke-linecap="round"/><circle cx="7" cy="21" r="4" fill="#fff" stroke="#0f1b2d" stroke-width="2.5"/><circle cx="21" cy="7" r="4" fill="#fff" stroke="#0f1b2d" stroke-width="2.5"/></svg>
+        <span data-brand-name>Rotava</span>
+      </a>
+      <nav>
+        <a href="#so-gehts" data-t="navHow">So funktioniert's</a>
+        <a href="#staedte" data-t="navCities">Städte</a>
+        <label class="visually-hidden" for="lang" data-t="language">Sprache</label>
+        <select id="lang" class="lang"></select>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <h1 data-t="heroTitle">Deine Städtereise, Tag für Tag geplant.</h1>
+          <p class="lead" data-t="heroText">Wähle Stadt, Reisedaten und was dich interessiert.</p>
+
+          <form class="planner" id="planner" novalidate>
+            <div class="field">
+              <label for="city" data-t="fieldCity">Wohin?</label>
+              <select id="city" class="input" required></select>
+            </div>
+            <div class="field row2">
+              <div>
+                <label for="from" data-t="fieldFrom">Ankunft</label>
+                <input id="from" class="input num" type="date" required>
+              </div>
+              <div>
+                <label for="to" data-t="fieldTo">Abreise</label>
+                <input id="to" class="input num" type="date" required>
+              </div>
+            </div>
+            <div class="field">
+              <span class="label" id="interests-label" data-t="fieldInterests">Was interessiert dich?</span>
+              <p class="hint" data-t="fieldInterestsHint"></p>
+              <div class="chips" id="interests" role="group" aria-labelledby="interests-label"></div>
+            </div>
+            <div class="field">
+              <span class="label" id="pace-label" data-t="fieldPace">Tempo</span>
+              <div class="seg" role="radiogroup" aria-labelledby="pace-label">
+                <input type="radio" name="pace" id="pace-relaxed" value="relaxed"><label for="pace-relaxed" data-t="paceRelaxed">Entspannt</label>
+                <input type="radio" name="pace" id="pace-normal" value="normal" checked><label for="pace-normal" data-t="paceNormal">Normal</label>
+                <input type="radio" name="pace" id="pace-packed" value="packed"><label for="pace-packed" data-t="pacePacked">Viel sehen</label>
+              </div>
+            </div>
+            <button class="btn btn-main" type="submit" data-t="submit">Route planen</button>
+            <p class="error" id="form-error" role="alert"></p>
+            <p class="form-note" data-t="free">Kostenlos, ohne Anmeldung.</p>
+          </form>
+        </div>
+
+        <aside class="demo" aria-labelledby="demo-title">
+          <h2 id="demo-title" data-t="demoTitle">Beispiel: ein Tag in Istanbul</h2>
+          <ol class="line draw" id="demo-line"></ol>
+        </aside>
+      </div>
+    </section>
+
+    <section class="how" id="so-gehts">
+      <div class="wrap">
+        <h2 data-t="howTitle">So entsteht dein Plan</h2>
+        <ol>
+          <li><h3 data-t="how1Title"></h3><p data-t="how1Text"></p></li>
+          <li><h3 data-t="how2Title"></h3><p data-t="how2Text"></p></li>
+          <li><h3 data-t="how3Title"></h3><p data-t="how3Text"></p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="cities" id="staedte">
+      <div class="wrap">
+        <h2 data-t="citiesTitle">Städte</h2>
+        <ul class="city-list" id="city-list"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <span data-t="footerHours"></span>
+      <a href="https://www.openstreetmap.org/copyright" rel="noopener" data-t="footerOsm">Ortsdaten © OpenStreetMap-Mitwirkende</a>
+      <span class="right"><a href="impressum.html" data-t="footerImprint">Impressum</a><a href="datenschutz.html" data-t="footerPrivacy">Datenschutz</a></span>
+    </div>
+  </footer>
+
+  <script src="js/planner.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

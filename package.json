@@ -1,0 +1,14 @@
+{
+  "name": "rotava",
+  "private": true,
+  "description": "Kostenloser Routenplaner für Städtereisen",
+  "scripts": {
+    "dev": "node server.cjs",
+    "sync": "node tools/sync-pois.mjs",
+    "test": "node tools/test-planner.cjs"
+  },
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "opening_hours": "^3.16.0"
+  }
+}

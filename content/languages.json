@@ -1,0 +1,10 @@
+{
+  "_hinweis": "Neue Sprache: hier eintragen und in ui.json, interests.json sowie den Städte-Dateien ergänzen (fehlende Texte kommen aus 'fallback').",
+  "default": "de",
+  "fallback": ["en", "de"],
+  "languages": [
+    { "code": "de", "name": "Deutsch", "locale": "de-DE", "dir": "ltr" },
+    { "code": "tr", "name": "Türkçe", "locale": "tr-TR", "dir": "ltr" },
+    { "code": "en", "name": "English", "locale": "en-GB", "dir": "ltr" }
+  ]
+}

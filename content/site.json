@@ -1,0 +1,20 @@
+{
+  "_hinweis": "Zentrale Einstellungen. Markenname nur hier ändern.",
+  "brand": "Rotava",
+  "siteUrl": "",
+  "maxDays": 7,
+  "partner": {
+    "_hinweis": "Anzeige-Box für die eSIM-Plattform. {country} = ISO-Code, {days} = Reisetage, {city} = Stadt-Slug. Ohne url bleibt die Box aus.",
+    "enabled": true,
+    "url": "https://yildirimavam55-glitch.github.io/passport-io/?country={country}&days={days}&ref=planer-{city}",
+    "countries": ["TR", "DE", "IT", "FR", "ES", "GB", "NL", "AT", "CZ", "PT", "GR", "HU"],
+    "priceFrom": {}
+  },
+  "pace": {
+    "relaxed": { "start": 600, "minutes": 360 },
+    "normal": { "start": 570, "minutes": 480 },
+    "packed": { "start": 540, "minutes": 600 }
+  },
+  "lunch": { "after": 780, "minutes": 60 },
+  "walk": { "kmh": 4.5, "detour": 1.3, "transitFromMinutes": 30 }
+}

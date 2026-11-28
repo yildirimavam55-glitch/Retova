@@ -1,0 +1,51 @@
+# Rotava – Veröffentlichen auf GitHub Pages
+# Läuft bei jedem Push auf main und nach jedem Daten-Abgleich.
+name: Veröffentlichen
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: deploy
+  cancel-in-progress: true
+
+jobs:
+  website:
+    name: Webseite bauen
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Algorithmus testen
+        run: node tools/test-planner.cjs
+      - name: Nur die öffentlichen Dateien einpacken
+        run: |
+          mkdir _site
+          cp -r index.html plan.html impressum.html datenschutz.html 404.html css js content fonts img _site/
+          touch _site/.nojekyll
+          V=$(echo "$GITHUB_SHA" | cut -c1-8)
+          for f in _site/*.html; do sed -i "s#css/styles.css\"#css/styles.css?v=$V\"#; s#js/app.js\"#js/app.js?v=$V\"#; s#js/planner.js\"#js/planner.js?v=$V\"#" "$f"; done
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  pages:
+    name: GitHub Pages
+    needs: website
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,14 @@
+{
+  "_hinweis": "Interessen-Chips. 'cats' = Kategorien der Orte (siehe tools/sync-pois.mjs), die dieses Interesse bedient.",
+  "interests": [
+    { "id": "history", "cats": ["history", "palace", "monument"], "name": { "de": "Geschichte", "tr": "Tarih", "en": "History" } },
+    { "id": "museums", "cats": ["museum", "art"], "name": { "de": "Museen & Kunst", "tr": "Müze & sanat", "en": "Museums & art" } },
+    { "id": "food", "cats": ["food", "market"], "name": { "de": "Essen & Märkte", "tr": "Yemek & çarşılar", "en": "Food & markets" } },
+    { "id": "views", "cats": ["view"], "name": { "de": "Aussichten", "tr": "Manzara", "en": "Views" } },
+    { "id": "nature", "cats": ["park", "water"], "name": { "de": "Parks & Wasser", "tr": "Park & su", "en": "Parks & water" } },
+    { "id": "religion", "cats": ["religion"], "name": { "de": "Moscheen & Kirchen", "tr": "Camiler & kiliseler", "en": "Mosques & churches" } },
+    { "id": "shopping", "cats": ["shopping", "market"], "name": { "de": "Shopping", "tr": "Alışveriş", "en": "Shopping" } },
+    { "id": "nightlife", "cats": ["nightlife"], "name": { "de": "Abends ausgehen", "tr": "Gece hayatı", "en": "Evenings out" } },
+    { "id": "neighbourhoods", "cats": ["quarter"], "name": { "de": "Viertel entdecken", "tr": "Semt gezisi", "en": "Neighbourhoods" } }
+  ]
+}
