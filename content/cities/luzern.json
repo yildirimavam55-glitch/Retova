@@ -1,0 +1,1633 @@
+{
+ "slug": "luzern",
+ "country": "CH",
+ "tz": "Europe/Zurich",
+ "demo": false,
+ "name": {
+  "de": "Luzern",
+  "tr": "Luzern",
+  "en": "Lucerne"
+ },
+ "center": [
+  47.0515,
+  8.3077
+ ],
+ "pois": [
+  {
+   "id": "w396669328",
+   "name": {
+    "de": "Kapellbrücke",
+    "tr": "Kapell Köprüsü",
+    "en": "Chapel Bridge"
+   },
+   "lat": 47.05163,
+   "lon": 8.30741,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 99,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q25225",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Luzern_asv2022-10_Kapellbr%C3%BCcke_img3.jpg/960px-Luzern_asv2022-10_Kapellbr%C3%BCcke_img3.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "A.Savin",
+    "lic": "FAL",
+    "page": "https://commons.wikimedia.org/wiki/File:Luzern_asv2022-10_Kapellbr%C3%BCcke_img3.jpg"
+   }
+  },
+  {
+   "id": "n1485039642",
+   "name": {
+    "de": "Löwendenkmal",
+    "tr": "Luzern Aslanı Anıtı",
+    "en": "Lion Monument"
+   },
+   "lat": 47.05844,
+   "lon": 8.31087,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 100,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q688214",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Loewe3.JPG/960px-Loewe3.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Lukas Ahorn / Bertel Thorvaldsen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Loewe3.JPG"
+   }
+  },
+  {
+   "id": "w135207248",
+   "name": {
+    "de": "Verkehrshaus der Schweiz",
+    "tr": "Luzern Ulaştırma Müzesi",
+    "en": "Swiss Museum of Transport"
+   },
+   "lat": 47.05279,
+   "lon": 8.33648,
+   "cats": [
+    "museum"
+   ],
+   "pop": 80,
+   "visit": 90,
+   "hours": "Mar 29-Oct 24 10:00-18:00; Oct 25-Mar 27 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.verkehrshaus.ch/",
+   "wikidata": "Q670595",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/00_9020_Luzern_%28CH%29_-_Verkehrshaus.jpg/960px-00_9020_Luzern_%28CH%29_-_Verkehrshaus.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "W. Bulach",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:00_9020_Luzern_(CH)_-_Verkehrshaus.jpg"
+   }
+  },
+  {
+   "id": "w464008694",
+   "name": {
+    "de": "Jesuitenkirche",
+    "tr": "Jesuitenkirche",
+    "en": "Jesuit Church, Lucerne"
+   },
+   "lat": 47.05044,
+   "lon": 8.30513,
+   "cats": [
+    "religion"
+   ],
+   "pop": 81,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://jesuitenkirche-luzern.ch",
+   "wikidata": "Q675515",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Luzern_asv2022-10_Jesuitenkirche_img1.jpg/960px-Luzern_asv2022-10_Jesuitenkirche_img1.jpg",
+    "w": 800,
+    "h": 800,
+    "by": "A.Savin",
+    "lic": "FAL",
+    "page": "https://commons.wikimedia.org/wiki/File:Luzern_asv2022-10_Jesuitenkirche_img1.jpg"
+   }
+  },
+  {
+   "id": "w134989570",
+   "name": {
+    "de": "St. Leodegar im Hof (Hofkirche)",
+    "tr": "St. Leodegar im Hof (Hofkirche)",
+    "en": "Church of St. Leodegar"
+   },
+   "lat": 47.0556,
+   "lon": 8.31408,
+   "cats": [
+    "religion"
+   ],
+   "pop": 78,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.kathluzern.ch/st-leodegar-im-hof/",
+   "wikidata": "Q665447",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/6303_-_Luzern_-_Haupttreppe_and_Hofkirche_St._Leodegar_above_Sankt-Leodegar-Strasse.JPG/960px-6303_-_Luzern_-_Haupttreppe_and_Hofkirche_St._Leodegar_above_Sankt-Leodegar-Strasse.JPG",
+    "w": 800,
+    "h": 1358,
+    "by": "Andrew Bossi",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:6303_-_Luzern_-_Haupttreppe_and_Hofkirche_St._Leodegar_above_Sankt-Leodegar-Strasse.JPG"
+   }
+  },
+  {
+   "id": "n1485039289",
+   "name": {
+    "de": "Bourbaki Panorama",
+    "tr": "Bourbaki Panorama",
+    "en": "Bourbaki-Panorama"
+   },
+   "lat": 47.05696,
+   "lon": 8.31123,
+   "cats": [
+    "museum"
+   ],
+   "pop": 73,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.bourbakipanorama.ch/",
+   "wikidata": "Q895178",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Bourbaki_Panorama.jpg/960px-Bourbaki_Panorama.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Leiju",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bourbaki_Panorama.jpg"
+   }
+  },
+  {
+   "id": "n4147507221",
+   "name": {
+    "de": "Sonnenbergtunnel",
+    "tr": "Zivilschutzanlage Sonnenberg",
+    "en": "Sonnenberg Tunnel"
+   },
+   "lat": 47.04646,
+   "lon": 8.29664,
+   "cats": [
+    "museum"
+   ],
+   "pop": 74,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2301859",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Sonnenbergtunnel.jpg/960px-Sonnenbergtunnel.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Cooper",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Sonnenbergtunnel.jpg"
+   }
+  },
+  {
+   "id": "n4405715673",
+   "name": {
+    "de": "Auguste Piccard (PX-8)",
+    "tr": "Auguste Piccard (PX 8)",
+    "en": "Auguste Piccard"
+   },
+   "lat": 47.05205,
+   "lon": 8.33705,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 70,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q766885",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/PX-8_M%C3%A9soscaphe_-_Swiss_Submarine_%2815722856966%29.jpg/960px-PX-8_M%C3%A9soscaphe_-_Swiss_Submarine_%2815722856966%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Kecko from Switzerland (Rheintal SG)",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:PX-8_M%C3%A9soscaphe_-_Swiss_Submarine_(15722856966).jpg"
+   }
+  },
+  {
+   "id": "r1661451",
+   "name": {
+    "de": "KKL Kultur- und Kongresszentrum Luzern",
+    "tr": "KKL Kultur- und Kongresszentrum Luzern",
+    "en": "Lucerne Culture and Congress Centre"
+   },
+   "lat": 47.05037,
+   "lon": 8.3121,
+   "cats": [
+    "monument"
+   ],
+   "pop": 69,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.kkl-luzern.ch",
+   "wikidata": "Q665311",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Luzern_asv2022-10_Kultur-_und_Kongresszentrum.jpg/960px-Luzern_asv2022-10_Kultur-_und_Kongresszentrum.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "A.Savin",
+    "lic": "FAL",
+    "page": "https://commons.wikimedia.org/wiki/File:Luzern_asv2022-10_Kultur-_und_Kongresszentrum.jpg"
+   }
+  },
+  {
+   "id": "w87359899",
+   "name": {
+    "de": "Richard-Wagner-Museum",
+    "tr": "Richard Wagner Museum",
+    "en": "Richard-Wagner-Museum"
+   },
+   "lat": 47.04239,
+   "lon": 8.32904,
+   "cats": [
+    "museum"
+   ],
+   "pop": 64,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.richard-wagner-museum.ch/",
+   "wikidata": "Q18221786",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Tribschen-Wagner-Museum-Klavier-Raum.jpg/960px-Tribschen-Wagner-Museum-Klavier-Raum.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Alessandro Gallo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tribschen-Wagner-Museum-Klavier-Raum.jpg"
+   }
+  },
+  {
+   "id": "n1423740030",
+   "name": {
+    "de": "Sammlung Rosengart",
+    "tr": "Rosengart Collection",
+    "en": "Rosengart Collection"
+   },
+   "lat": 47.04968,
+   "lon": 8.30732,
+   "cats": [
+    "museum"
+   ],
+   "pop": 63,
+   "visit": 90,
+   "hours": "Apr-Oct: Mo-Su,PH 10:00-18:00; Nov-Mar: Mo-Su,PH 11:00-17:00",
+   "week": [
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.rosengart.ch",
+   "wikidata": "Q2217420",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Sammlung_Rosengart%2C_Luzern_IMG_4912.jpg/960px-Sammlung_Rosengart%2C_Luzern_IMG_4912.jpg",
+    "w": 800,
+    "h": 1202,
+    "by": "WES1947",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sammlung_Rosengart,_Luzern_IMG_4912.jpg"
+   }
+  },
+  {
+   "id": "w84982876",
+   "name": {
+    "de": "Franziskanerkirche",
+    "tr": "Franziskanerkirche",
+    "en": "Franciscan Church"
+   },
+   "lat": 47.04967,
+   "lon": 8.30347,
+   "cats": [
+    "religion"
+   ],
+   "pop": 31,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1450270",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Luzern_asv2022-10_Franziskanerkirche_img1.jpg/960px-Luzern_asv2022-10_Franziskanerkirche_img1.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "A.Savin",
+    "lic": "FAL",
+    "page": "https://commons.wikimedia.org/wiki/File:Luzern_asv2022-10_Franziskanerkirche_img1.jpg"
+   }
+  },
+  {
+   "id": "n11079656674",
+   "name": {
+    "de": "Natur-Museum Luzern",
+    "tr": "Museum Luzern",
+    "en": "Natur-Museum Luzern"
+   },
+   "lat": 47.05171,
+   "lon": 8.30097,
+   "cats": [
+    "museum"
+   ],
+   "pop": 51,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00; Mo off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museumluzern.ch/",
+   "wikidata": "Q1275772",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Mammutzahn_Luzern.jpeg/960px-Mammutzahn_Luzern.jpeg",
+    "w": 800,
+    "h": 620,
+    "by": "Adrian Michael",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mammutzahn_Luzern.jpeg"
+   }
+  },
+  {
+   "id": "w30385394",
+   "name": {
+    "de": "Museum im Bellpark",
+    "tr": "Museum im Bellpark",
+    "en": "Museum at Bellpark"
+   },
+   "lat": 47.03451,
+   "lon": 8.28284,
+   "cats": [
+    "museum"
+   ],
+   "pop": 49,
+   "visit": 90,
+   "hours": "We,Fr 14:00-17:00; Sa,Su 11:00-17:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      840,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.bellpark.ch/",
+   "wikidata": "Q1954711",
+   "img": null
+  },
+  {
+   "id": "n13703277077",
+   "name": {
+    "de": "Haus der Instrumente",
+    "tr": "Haus der Instrumente",
+    "en": "Haus der Instrumente"
+   },
+   "lat": 47.03085,
+   "lon": 8.29662,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.hausderinstrumente.ch/",
+   "wikidata": "Q138201630",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Blick_in_die_Ausstellung.jpg/960px-Blick_in_die_Ausstellung.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Musikinstrumentensammlung Willisau",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Blick_in_die_Ausstellung.jpg"
+   }
+  },
+  {
+   "id": "w28278689",
+   "name": {
+    "de": "Rathaussteg",
+    "tr": "Rathaussteg",
+    "en": "Rathaussteg Bridge"
+   },
+   "lat": 47.0513,
+   "lon": 8.30604,
+   "cats": [
+    "monument"
+   ],
+   "pop": 22,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q106695088",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Rathaussteg_Reuss_Luzern_LU_20190320-jag9889.jpg/960px-Rathaussteg_Reuss_Luzern_LU_20190320-jag9889.jpg",
+    "w": 800,
+    "h": 640,
+    "by": "Jag9889",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rathaussteg_Reuss_Luzern_LU_20190320-jag9889.jpg"
+   }
+  },
+  {
+   "id": "w50900109",
+   "name": {
+    "de": "Dreilindenpark",
+    "tr": "Dreilindenpark",
+    "en": "Dreilindenpark"
+   },
+   "lat": 47.06134,
+   "lon": 8.32166,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": "Mo-Su 07:00-22:00",
+   "week": [
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1257952",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Luzern_Dreilindenpark3.jpg/960px-Luzern_Dreilindenpark3.jpg",
+    "w": 800,
+    "h": 471,
+    "by": "Leiju",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Luzern_Dreilindenpark3.jpg"
+   }
+  },
+  {
+   "id": "w87220999",
+   "name": {
+    "de": "Matthäuskirche",
+    "tr": "Matthäuskirche",
+    "en": "St. Matthew's Church"
+   },
+   "lat": 47.0544,
+   "lon": 8.30931,
+   "cats": [
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1910595",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Luzern_Matthaeuskirche_nordwest.jpg/960px-Luzern_Matthaeuskirche_nordwest.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Ikiwaner",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Luzern_Matthaeuskirche_nordwest.jpg"
+   }
+  },
+  {
+   "id": "w88820861",
+   "name": {
+    "de": "St. Karl",
+    "tr": "Kirche St. Karl",
+    "en": "St. Karl"
+   },
+   "lat": 47.05566,
+   "lon": 8.29243,
+   "cats": [
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q17326297",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Kirche_zu_St._Karl_IMG_4793.jpg/960px-Kirche_zu_St._Karl_IMG_4793.jpg",
+    "w": 800,
+    "h": 1202,
+    "by": "WES1947",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kirche_zu_St._Karl_IMG_4793.jpg"
+   }
+  },
+  {
+   "id": "n651966211",
+   "name": {
+    "de": "Gameorama",
+    "tr": "Gameorama",
+    "en": "Gameorama"
+   },
+   "lat": 47.05074,
+   "lon": 8.30102,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "We-Th 12:00-19:00; Fr 12:00-22:00; Sa 10:00-22:00; Su 10:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      720,
+      1140
+     ]
+    ],
+    [
+     [
+      720,
+      1140
+     ]
+    ],
+    [
+     [
+      720,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.gameorama.ch/de",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12344019954",
+   "name": {
+    "de": "Swiss Chocolate Adventure",
+    "tr": "Swiss Chocolate Adventure",
+    "en": "Swiss Chocolate Adventure"
+   },
+   "lat": 47.05341,
+   "lon": 8.33519,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.verkehrshaus.ch/besuchen/swiss-chocolate-adventure.html",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w87220808",
+   "name": {
+    "de": "Männliturm",
+    "tr": "Männliturm",
+    "en": "Männliturm"
+   },
+   "lat": 47.0535,
+   "lon": 8.30082,
+   "cats": [
+    "view"
+   ],
+   "pop": 17,
+   "visit": 25,
+   "hours": "Apr 01-Nov 01 Mo-Su 08:00-19:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.museggmauer.ch/maennliturm/",
+   "wikidata": "Q20962993",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Stadtbefestigung_Luzern%2C_M%C3%A4nnliturm_IMG_4800.jpg/960px-Stadtbefestigung_Luzern%2C_M%C3%A4nnliturm_IMG_4800.jpg",
+    "w": 800,
+    "h": 1202,
+    "by": "WES1947",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stadtbefestigung_Luzern,_M%C3%A4nnliturm_IMG_4800.jpg"
+   }
+  },
+  {
+   "id": "w87221036",
+   "name": {
+    "de": "Schirmerturm",
+    "tr": "Schirmerturm",
+    "en": "Schirmerturm"
+   },
+   "lat": 47.05472,
+   "lon": 8.3056,
+   "cats": [
+    "view"
+   ],
+   "pop": 17,
+   "visit": 25,
+   "hours": "Apr 1-Nov 1 Mo-Su 08:00-19:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.museggmauer.ch/schirmerturm/",
+   "wikidata": "Q20966539",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Stadtbefestigung_Luzern%2C_Schirmerturm_IMG_4834.jpg/960px-Stadtbefestigung_Luzern%2C_Schirmerturm_IMG_4834.jpg",
+    "w": 800,
+    "h": 1202,
+    "by": "WES1947",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stadtbefestigung_Luzern,_Schirmerturm_IMG_4834.jpg"
+   }
+  },
+  {
+   "id": "w87249588",
+   "name": {
+    "de": "Pauluskirche",
+    "tr": "Pauluskirche",
+    "en": "St. Paul's Church"
+   },
+   "lat": 47.042,
+   "lon": 8.30311,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q29522346",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Luzern_asv2022-10_Pauluskirche_img1.jpg/960px-Luzern_asv2022-10_Pauluskirche_img1.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "A.Savin",
+    "lic": "FAL",
+    "page": "https://commons.wikimedia.org/wiki/File:Luzern_asv2022-10_Pauluskirche_img1.jpg"
+   }
+  },
+  {
+   "id": "w108265233",
+   "name": {
+    "de": "Puppenhausmuseum Luzern",
+    "tr": "Puppenhausmuseum Luzern",
+    "en": "Puppenhausmuseum Luzern"
+   },
+   "lat": 47.05576,
+   "lon": 8.32789,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Sa 14:00-17:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      840,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://puppenhausmuseum-luzern.ch/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w30596357",
+   "name": {
+    "de": "Vögeligärtli",
+    "tr": "Vögeligärtli",
+    "en": "Vögeligärtli"
+   },
+   "lat": 47.04851,
+   "lon": 8.30797,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 11,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q126486259",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/V%C3%B6gelig%C3%A4rtlibrunnen_Fern.jpg/960px-V%C3%B6gelig%C3%A4rtlibrunnen_Fern.jpg",
+    "w": 800,
+    "h": 530,
+    "by": "Caahlo",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:V%C3%B6gelig%C3%A4rtlibrunnen_Fern.jpg"
+   }
+  },
+  {
+   "id": "w50898193",
+   "name": {
+    "de": "Alter Friedhof",
+    "tr": "Alter Friedhof",
+    "en": "Alter Friedhof"
+   },
+   "lat": 47.05694,
+   "lon": 8.31573,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 11,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q437900",
+   "img": null
+  },
+  {
+   "id": "w84752660",
+   "name": {
+    "de": "Kapelle St. Peter",
+    "tr": "Peterskapelle",
+    "en": "Chapel St. Peter"
+   },
+   "lat": 47.05252,
+   "lon": 8.30793,
+   "cats": [
+    "religion"
+   ],
+   "pop": 11,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q29785671",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Kapelle_St._Peter_P9180032_%28retouched%29.jpg/960px-Kapelle_St._Peter_P9180032_%28retouched%29.jpg",
+    "w": 800,
+    "h": 702,
+    "by": "WES1947",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kapelle_St._Peter_P9180032_(retouched).jpg"
+   }
+  },
+  {
+   "id": "w331849860",
+   "name": {
+    "de": "Alte Kapelle St. Karl",
+    "tr": "Karl-Borromäus-Kapelle",
+    "en": "Old Chapel of St. Charles"
+   },
+   "lat": 47.05608,
+   "lon": 8.29357,
+   "cats": [
+    "religion"
+   ],
+   "pop": 11,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q29785611",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Karl_Borrom%C3%A4us_Kapelle_4.jpg/960px-Karl_Borrom%C3%A4us_Kapelle_4.jpg",
+    "w": 800,
+    "h": 907,
+    "by": "chrisaliv",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Karl_Borrom%C3%A4us_Kapelle_4.jpg"
+   }
+  },
+  {
+   "id": "n302419171",
+   "name": {
+    "de": "Reusswehr",
+    "tr": "Reusswehr",
+    "en": "Reusswehr"
+   },
+   "lat": 47.05166,
+   "lon": 8.30273,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n648229697",
+   "name": {
+    "de": "Konservatorium",
+    "tr": "Konservatorium",
+    "en": "Konservatorium"
+   },
+   "lat": 47.06038,
+   "lon": 8.32192,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1236650540",
+   "name": {
+    "de": "Rebstock",
+    "tr": "Rebstock",
+    "en": "Hotel Rebstock"
+   },
+   "lat": 47.05517,
+   "lon": 8.31263,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q111875005",
+   "img": null
+  },
+  {
+   "id": "n1573053711",
+   "name": {
+    "de": "Inseli",
+    "tr": "Inseli",
+    "en": "Inseli"
+   },
+   "lat": 47.05025,
+   "lon": 8.31407,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1939780072",
+   "name": {
+    "de": "Europaplatz",
+    "tr": "Europaplatz",
+    "en": "Europaplatz"
+   },
+   "lat": 47.05134,
+   "lon": 8.31227,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4958421021",
+   "name": {
+    "de": "Grand Tour of Switzerland Foto Spot Luzern",
+    "tr": "Grand Tour of Switzerland Foto Spot Luzern",
+    "en": "Grand Tour of Switzerland Foto Spot Luzern"
+   },
+   "lat": 47.05155,
+   "lon": 8.29527,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4970941429",
+   "name": {
+    "de": "Zytturm",
+    "tr": "Zytturm",
+    "en": "Zytturm"
+   },
+   "lat": 47.05435,
+   "lon": 8.30447,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4970943021",
+   "name": {
+    "de": "Wachtturm",
+    "tr": "Wachtturm",
+    "en": "Wachtturm"
+   },
+   "lat": 47.05401,
+   "lon": 8.30319,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w28225089",
+   "name": {
+    "de": "Galluskirche",
+    "tr": "Galluskirche",
+    "en": "Galluskirche"
+   },
+   "lat": 47.03287,
+   "lon": 8.27929,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q55382457",
+   "img": null
+  },
+  {
+   "id": "w87220690",
+   "name": {
+    "de": "Allenwindenturm",
+    "tr": "Allenwindenturm",
+    "en": "Allenwinden Tower"
+   },
+   "lat": 47.05519,
+   "lon": 8.30744,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": "closed",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.museggmauer.ch/allenwindenturm/",
+   "wikidata": "Q104216878",
+   "img": null
+  },
+  {
+   "id": "w87221074",
+   "name": {
+    "de": "Luegislandturm",
+    "tr": "Luegislandturm",
+    "en": "Luegisland Tower"
+   },
+   "lat": 47.05386,
+   "lon": 8.30215,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": "closed",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.museggmauer.ch/luegislandturm/",
+   "wikidata": "Q104216883",
+   "img": null
+  },
+  {
+   "id": "w87221083",
+   "name": {
+    "de": "Nölliturm",
+    "tr": "Nölliturm",
+    "en": "Nölliturm"
+   },
+   "lat": 47.05322,
+   "lon": 8.29954,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.museggmauer.ch/noelliturm/",
+   "wikidata": "Q104216887",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Lucerne_N%C3%B6lliturm.jpg/960px-Lucerne_N%C3%B6lliturm.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Ymblanter",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lucerne_N%C3%B6lliturm.jpg"
+   }
+  },
+  {
+   "id": "w87342088",
+   "name": {
+    "de": "Kirche St. Maria",
+    "tr": "Kirche St. Maria",
+    "en": "Kirche St. Maria"
+   },
+   "lat": 47.0709,
+   "lon": 8.28558,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q55382477",
+   "img": null
+  },
+  {
+   "id": "w87342238",
+   "name": {
+    "de": "Katholische Kirche St. Philipp Neri",
+    "tr": "Kirche St. Philipp Neri",
+    "en": "St. Philip Neri Catholic Church"
+   },
+   "lat": 47.06474,
+   "lon": 8.28297,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q29785704",
+   "img": null
+  },
+  {
+   "id": "w88196414",
+   "name": {
+    "de": "Bruder Klaus",
+    "tr": "Bruder Klaus",
+    "en": "Bruder Klaus"
+   },
+   "lat": 47.03336,
+   "lon": 8.29083,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q55382452",
+   "img": null
+  },
+  {
+   "id": "w89285610",
+   "name": {
+    "de": "St. Michael",
+    "tr": "St. Michael",
+    "en": "St. Michael"
+   },
+   "lat": 47.03771,
+   "lon": 8.31202,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q55382456",
+   "img": null
+  },
+  {
+   "id": "w89607071",
+   "name": {
+    "de": "Kirche Weinbergli",
+    "tr": "Kirche Weinbergli",
+    "en": "Kirche Weinbergli"
+   },
+   "lat": 47.03868,
+   "lon": 8.31823,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q55415298",
+   "img": null
+  },
+  {
+   "id": "w95163730",
+   "name": {
+    "de": "Markuskirche",
+    "tr": "Markuskirche",
+    "en": "Markuskirche"
+   },
+   "lat": 47.05528,
+   "lon": 8.31651,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q29785612",
+   "img": null
+  },
+  {
+   "id": "w96782799",
+   "name": {
+    "de": "Kirche St. Anton",
+    "tr": "Kirche St. Anton",
+    "en": "Kirche St. Anton"
+   },
+   "lat": 47.03986,
+   "lon": 8.32328,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q55382449",
+   "img": null
+  },
+  {
+   "id": "w99861074",
+   "name": {
+    "de": "Der MaiHof",
+    "tr": "Der MaiHof",
+    "en": "Der MaiHof"
+   },
+   "lat": 47.06342,
+   "lon": 8.30886,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q55382480",
+   "img": null
+  },
+  {
+   "id": "w103893233",
+   "name": {
+    "de": "Landsitz Hünenberg",
+    "tr": "Landsitz Hünenberg",
+    "en": "Hünenberg Manor"
+   },
+   "lat": 47.06731,
+   "lon": 8.31821,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 5,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q29785539",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Huenenberg_ebikon_2013_12_27.jpg/960px-Huenenberg_ebikon_2013_12_27.jpg",
+    "w": 800,
+    "h": 476,
+    "by": "Gestumblindi",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Huenenberg_ebikon_2013_12_27.jpg"
+   }
+  },
+  {
+   "id": "w113983305",
+   "name": {
+    "de": "Schlössli Schönegg",
+    "tr": "Schlössli Schönegg",
+    "en": "Schlössli Schönegg"
+   },
+   "lat": 47.05061,
+   "lon": 8.29725,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q67772400",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/Schl%C3%B6ssli_Sch%C3%B6negg%2C_Wilhelmsh%C3%B6he%2C_Hauptgeb%C3%A4ude_und_Chalet.jpg",
+    "w": 800,
+    "h": 453,
+    "by": "Luca.dall",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Schl%C3%B6ssli_Sch%C3%B6negg,_Wilhelmsh%C3%B6he,_Hauptgeb%C3%A4ude_und_Chalet.jpg"
+   }
+  },
+  {
+   "id": "w143756152",
+   "name": {
+    "de": "Altes Bahnhofstor",
+    "tr": "Altes Bahnhofstor",
+    "en": "Altes Bahnhofstor"
+   },
+   "lat": 47.05074,
+   "lon": 8.31021,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q127717549",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Altes_Bahnhofstor_Luzern_2022-10-01_04.jpg/960px-Altes_Bahnhofstor_Luzern_2022-10-01_04.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Leonhard Lenz",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Altes_Bahnhofstor_Luzern_2022-10-01_04.jpg"
+   }
+  }
+ ],
+ "fingerprint": "3dff6c4fc8a5",
+ "updated": "2026-11-28"
+}

@@ -1,0 +1,2685 @@
+{
+ "slug": "bordeaux",
+ "country": "FR",
+ "tz": "Europe/Paris",
+ "demo": false,
+ "name": {
+  "de": "Bordeaux",
+  "tr": "Bordeaux",
+  "en": "Bordeaux"
+ },
+ "center": [
+  44.8406,
+  -0.5709
+ ],
+ "pois": [
+  {
+   "id": "w312120792",
+   "name": {
+    "de": "Port de la Lune",
+    "tr": "Bordeaux, Port de la Lune",
+    "en": "Bordeaux, Port of the Moon"
+   },
+   "lat": 44.84637,
+   "lon": -0.56888,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 96,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2249113",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/La_Grosse_Cloche_%28Bordeaux%29.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Raptor-kev at French Wikipedia",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:La_Grosse_Cloche_(Bordeaux).JPG"
+   }
+  },
+  {
+   "id": "w80181137",
+   "name": {
+    "de": "Kathedrale von Bordeaux",
+    "tr": "Bordeaux Katedrali",
+    "en": "Bordeaux Cathedral"
+   },
+   "lat": 44.83765,
+   "lon": -0.57775,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 100,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q656738",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Cath%C3%A9drale_St_Andr%C3%A9_Bordeaux_3.jpg/960px-Cath%C3%A9drale_St_Andr%C3%A9_Bordeaux_3.jpg",
+    "w": 800,
+    "h": 508,
+    "by": "Chabe01",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_St_Andr%C3%A9_Bordeaux_3.jpg"
+   }
+  },
+  {
+   "id": "w79979299",
+   "name": {
+    "de": "Musée des beaux-arts de Bordeaux",
+    "tr": "Musée des Beaux-Arts (aile sud)",
+    "en": "Bordeaux Museum of Fine Arts"
+   },
+   "lat": 44.83737,
+   "lon": -0.58054,
+   "cats": [
+    "museum"
+   ],
+   "pop": 84,
+   "visit": 90,
+   "hours": "We-Mo 11:00-18:00; PH off",
+   "week": [
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q954222",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Beaux_arts_bordeaux.jpg/960px-Beaux_arts_bordeaux.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Michel BUZE",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Beaux_arts_bordeaux.jpg"
+   }
+  },
+  {
+   "id": "w116379269",
+   "name": {
+    "de": "Basilika Saint-Michel (Bordeaux)",
+    "tr": "St. Michael Bazilikası, Bordeaux",
+    "en": "Basilica of St. Michael, Bordeaux"
+   },
+   "lat": 44.83439,
+   "lon": -0.56505,
+   "cats": [
+    "religion"
+   ],
+   "pop": 87,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2887024",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/10-Bordeaux_-_basilique_Saint-Michel_%283%29.JPG/960px-10-Bordeaux_-_basilique_Saint-Michel_%283%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Image details Casio EX ZR1000 Orikrin1998 CC-BY-3.0",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:10-Bordeaux_-_basilique_Saint-Michel_(3).JPG"
+   }
+  },
+  {
+   "id": "w116005030",
+   "name": {
+    "de": "Grande synagogue",
+    "tr": "Grande synagogue",
+    "en": "Synagogue"
+   },
+   "lat": 44.83359,
+   "lon": -0.57385,
+   "cats": [
+    "religion"
+   ],
+   "pop": 81,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1316358",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Synagogue_Bx_4.jpg/960px-Synagogue_Bx_4.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Jibi44",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Synagogue_Bx_4.jpg"
+   }
+  },
+  {
+   "id": "n5681165723",
+   "name": {
+    "de": "Pont de pierre",
+    "tr": "Pont de pierre",
+    "en": "Pont de pierre"
+   },
+   "lat": 44.83841,
+   "lon": -0.56287,
+   "cats": [
+    "monument",
+    "water"
+   ],
+   "pop": 84,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1773424",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Bordeaux_-_Pont_de_Pierre_vu_depuis_la_fl%C3%A8che_Saint_Michel_V2.jpg/960px-Bordeaux_-_Pont_de_Pierre_vu_depuis_la_fl%C3%A8che_Saint_Michel_V2.jpg",
+    "w": 800,
+    "h": 506,
+    "by": "Guallendra",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bordeaux_-_Pont_de_Pierre_vu_depuis_la_fl%C3%A8che_Saint_Michel_V2.jpg"
+   }
+  },
+  {
+   "id": "w27589401",
+   "name": {
+    "de": "U-Boot-Bunker Bordeaux",
+    "tr": "Base Sous-Marine de Bordeaux",
+    "en": "BETASOM"
+   },
+   "lat": 44.87032,
+   "lon": -0.55857,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 88,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.bordeaux.fr/o271",
+   "wikidata": "Q3631797",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Basesousmarine.JPG/960px-Basesousmarine.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "P. Charpiat",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Basesousmarine.JPG"
+   }
+  },
+  {
+   "id": "w154853572",
+   "name": {
+    "de": "Basilika Saint-Seurin",
+    "tr": "Saint Severinus Bazilikası, Bordeaux",
+    "en": "Basilica of Saint Severinus of Bordeaux"
+   },
+   "lat": 44.84327,
+   "lon": -0.58567,
+   "cats": [
+    "religion"
+   ],
+   "pop": 77,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2887041",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Bordeaux_fa%C3%A7ade_%C3%A9glise_Saint-Seurin_a.jpg/960px-Bordeaux_fa%C3%A7ade_%C3%A9glise_Saint-Seurin_a.jpg",
+    "w": 800,
+    "h": 765,
+    "by": "=Ludovic Courtès",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bordeaux_fa%C3%A7ade_%C3%A9glise_Saint-Seurin_a.jpg"
+   }
+  },
+  {
+   "id": "w440836465",
+   "name": {
+    "de": "Pont Jacques Chaban-Delmas",
+    "tr": "Pont Jacques Chaban-Delmas",
+    "en": "Jacques Chaban-Delmas Bridge"
+   },
+   "lat": 44.8583,
+   "lon": -0.55178,
+   "cats": [
+    "monument"
+   ],
+   "pop": 80,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3396576",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Pont_Jacques-Chaban-Delmas_lev%C3%A9_03.JPG/960px-Pont_Jacques-Chaban-Delmas_lev%C3%A9_03.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Prométhée33",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pont_Jacques-Chaban-Delmas_lev%C3%A9_03.JPG"
+   }
+  },
+  {
+   "id": "r1818973",
+   "name": {
+    "de": "place de la Bourse",
+    "tr": "Place de la Bourse",
+    "en": "place de la Bourse"
+   },
+   "lat": 44.84146,
+   "lon": -0.57013,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 85,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3390346",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/139_-_Place_de_la_Bourse_et_le_miroir_d%27eau_-_Bordeaux.jpg/960px-139_-_Place_de_la_Bourse_et_le_miroir_d%27eau_-_Bordeaux.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Patrick Despoix",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:139_-_Place_de_la_Bourse_et_le_miroir_d%27eau_-_Bordeaux.jpg"
+   }
+  },
+  {
+   "id": "r5240389",
+   "name": {
+    "de": "Place des Quinconces",
+    "tr": "Esplanade des Quinconces",
+    "en": "place des Quinconces"
+   },
+   "lat": 44.84558,
+   "lon": -0.57317,
+   "cats": [
+    "monument"
+   ],
+   "pop": 83,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://bordeaux.fr/l961",
+   "wikidata": "Q1431600",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Bordeaux_Quinconces.jpg/960px-Bordeaux_Quinconces.jpg",
+    "w": 800,
+    "h": 585,
+    "by": "Michel BUZE",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Bordeaux_Quinconces.jpg"
+   }
+  },
+  {
+   "id": "w80024893",
+   "name": {
+    "de": "Aquitaine Museum",
+    "tr": "Musée d'Aquitaine",
+    "en": "Aquitaine Museum"
+   },
+   "lat": 44.83566,
+   "lon": -0.57476,
+   "cats": [
+    "museum"
+   ],
+   "pop": 77,
+   "visit": 90,
+   "hours": "Tu-Su 11:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.musee-aquitaine-bordeaux.fr/",
+   "wikidata": "Q3329534",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Mus%C3%A9e_Aquitaine.JPG",
+    "w": 800,
+    "h": 531,
+    "by": "Tiraden",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Aquitaine.JPG"
+   }
+  },
+  {
+   "id": "w119060953",
+   "name": {
+    "de": "Sainte-Croix",
+    "tr": "Abbatiale Sainte-Croix",
+    "en": "Church of the Holy Cross"
+   },
+   "lat": 44.83104,
+   "lon": -0.56094,
+   "cats": [
+    "religion"
+   ],
+   "pop": 72,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1064995",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/2023_Abbatiale_Sainte_Croix_%28Bordeaux%29_%2801%29.jpg/960px-2023_Abbatiale_Sainte_Croix_%28Bordeaux%29_%2801%29.jpg",
+    "w": 800,
+    "h": 602,
+    "by": "Chris06",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2023_Abbatiale_Sainte_Croix_(Bordeaux)_(01).jpg"
+   }
+  },
+  {
+   "id": "w421965158",
+   "name": {
+    "de": "Cité du Vin",
+    "tr": "Cité du Vin",
+    "en": "Cité du Vin"
+   },
+   "lat": 44.86237,
+   "lon": -0.55002,
+   "cats": [
+    "museum"
+   ],
+   "pop": 78,
+   "visit": 90,
+   "hours": "09:30-19:00",
+   "week": [
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.laciteduvin.com/fr",
+   "wikidata": "Q16964634",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Bordeaux_Quai_de_Bacalan_%281%29.jpg/960px-Bordeaux_Quai_de_Bacalan_%281%29.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Chris06",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bordeaux_Quai_de_Bacalan_(1).jpg"
+   }
+  },
+  {
+   "id": "r1203269",
+   "name": {
+    "de": "Palais Rohan",
+    "tr": "Palais Rohan",
+    "en": "Palais Rohan, Bordeaux"
+   },
+   "lat": 44.83791,
+   "lon": -0.57939,
+   "cats": [
+    "monument"
+   ],
+   "pop": 76,
+   "visit": 25,
+   "hours": "Mo-Fr 09:00-17:00; Th 11:00-19:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1822513",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/00_2676_H%C3%B4tel_de_ville_de_Bordeaux_%28Palais_Rohan%29.jpg/960px-00_2676_H%C3%B4tel_de_ville_de_Bordeaux_%28Palais_Rohan%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "W. Bulach",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:00_2676_H%C3%B4tel_de_ville_de_Bordeaux_(Palais_Rohan).jpg"
+   }
+  },
+  {
+   "id": "w79978925",
+   "name": {
+    "de": "Tour Pey-Berland",
+    "tr": "Pey-Berland Kulesi",
+    "en": "Tour Pey-Berland"
+   },
+   "lat": 44.8376,
+   "lon": -0.57661,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 72,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.pey-berland.fr/",
+   "wikidata": "Q954262",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Bordeaux_Tour_Pey_Berland_3.jpg/960px-Bordeaux_Tour_Pey_Berland_3.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Olivier Aumage",
+    "lic": "CC BY-SA 2.0 fr",
+    "page": "https://commons.wikimedia.org/wiki/File:Bordeaux_Tour_Pey_Berland_3.jpg"
+   }
+  },
+  {
+   "id": "w53246398",
+   "name": {
+    "de": "Miroir d'eau (Bordeaux)",
+    "tr": "Miroir d'Eau",
+    "en": "miroir d'eau"
+   },
+   "lat": 44.84169,
+   "lon": -0.56908,
+   "cats": [
+    "monument"
+   ],
+   "pop": 75,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16664710",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Miroir_d%27eau_Bordeaux_3.jpg/960px-Miroir_d%27eau_Bordeaux_3.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Léna",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Miroir_d%27eau_Bordeaux_3.jpg"
+   }
+  },
+  {
+   "id": "w80032457",
+   "name": {
+    "de": "Grosse cloche de Bordeaux",
+    "tr": "Grosse Cloche",
+    "en": "The big bell of Bordeaux"
+   },
+   "lat": 44.83545,
+   "lon": -0.57136,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 36,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3117062",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Grosse_cloche_de_Bordeaux.jpg/960px-Grosse_cloche_de_Bordeaux.jpg",
+    "w": 800,
+    "h": 1111,
+    "by": "Joancharmant",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grosse_cloche_de_Bordeaux.jpg"
+   }
+  },
+  {
+   "id": "w568436009",
+   "name": {
+    "de": "Girondistendenkmal",
+    "tr": "Monument aux Girondins",
+    "en": "Monument aux Girondins"
+   },
+   "lat": 44.8454,
+   "lon": -0.57486,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 36,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1064990",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Le_monument_aux_Girondins_%28Bordeaux%29.JPG/960px-Le_monument_aux_Girondins_%28Bordeaux%29.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Jibi44",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Le_monument_aux_Girondins_(Bordeaux).JPG"
+   }
+  },
+  {
+   "id": "w79981701",
+   "name": {
+    "de": "Musée des arts décoratifs de Bordeaux",
+    "tr": "Musée des Arts Décoratifs et du Design",
+    "en": "Museum of Decorative Arts of Bordeaux"
+   },
+   "lat": 44.83885,
+   "lon": -0.58022,
+   "cats": [
+    "museum"
+   ],
+   "pop": 59,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://madd-bordeaux.fr/",
+   "wikidata": "Q3330168",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Mus%C3%A9e_des_arts_d%C3%A9coratifs_de_Bordeaux.jpg/960px-Mus%C3%A9e_des_arts_d%C3%A9coratifs_de_Bordeaux.jpg",
+    "w": 800,
+    "h": 414,
+    "by": "Dark Attsios",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_des_arts_d%C3%A9coratifs_de_Bordeaux.jpg"
+   }
+  },
+  {
+   "id": "w25674919",
+   "name": {
+    "de": "Jardin Botanique",
+    "tr": "Jardin Botanique",
+    "en": "Jardin botanique de Bordeaux"
+   },
+   "lat": 44.84556,
+   "lon": -0.56108,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 58,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://bordeaux.fr/parc-jardin/jardin-botanique-de-bordeaux",
+   "wikidata": "Q3162390",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Jardin_botanique_de_Bordeaux_6.jpg/960px-Jardin_botanique_de_Bordeaux_6.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "J W from France",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jardin_botanique_de_Bordeaux_6.jpg"
+   }
+  },
+  {
+   "id": "w117456213",
+   "name": {
+    "de": "CAPC - Musée d'art contemporain de Bordeaux",
+    "tr": "CAPC - Musée d'art contemporain de Bordeaux",
+    "en": "Entrepôt Lainé"
+   },
+   "lat": 44.84861,
+   "lon": -0.57215,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 31,
+   "visit": 90,
+   "hours": "Tu-Su 11:00-18:00; PH off",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.capc-bordeaux.fr/",
+   "wikidata": "Q17391423",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Entrep%C3%B4t_Lain%C3%A9.JPG/960px-Entrep%C3%B4t_Lain%C3%A9.JPG",
+    "w": 800,
+    "h": 450,
+    "by": "Captaintapas",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Entrep%C3%B4t_Lain%C3%A9.JPG"
+   }
+  },
+  {
+   "id": "w154772662",
+   "name": {
+    "de": "Muséum d'histoire naturelle de Bordeaux",
+    "tr": "Muséum d'Histoire Naturelle",
+    "en": "Muséum d'histoire naturelle de Bordeaux"
+   },
+   "lat": 44.84847,
+   "lon": -0.58001,
+   "cats": [
+    "museum"
+   ],
+   "pop": 31,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.museum-bordeaux.fr/",
+   "wikidata": "Q3330869",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Mus%C3%A9um_d%27histoire_naturelle_de_Bordeaux.jpg/960px-Mus%C3%A9um_d%27histoire_naturelle_de_Bordeaux.jpg",
+    "w": 800,
+    "h": 574,
+    "by": "Dark Attsios",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9um_d%27histoire_naturelle_de_Bordeaux.jpg"
+   }
+  },
+  {
+   "id": "w496949277",
+   "name": {
+    "de": "Porte de Bourgogne (Bordeaux)",
+    "tr": "Porte de Bourgogne",
+    "en": "porte de Bourgogne"
+   },
+   "lat": 44.83633,
+   "lon": -0.56626,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 31,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q748352",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Bordeaux_Porte_de_Bourgogne_Vue_n%C2%B03.jpg/960px-Bordeaux_Porte_de_Bourgogne_Vue_n%C2%B03.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Aubry Françon",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bordeaux_Porte_de_Bourgogne_Vue_n%C2%B03.jpg"
+   }
+  },
+  {
+   "id": "n656508097",
+   "name": {
+    "de": "Porte de la Monnaie (Bordeaux)",
+    "tr": "Porte de la Monnaie",
+    "en": "Porte de la monnaie"
+   },
+   "lat": 44.83312,
+   "lon": -0.56185,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 28,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3399134",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Porte_de_la_monnaie_depuis_les_quais.jpg/960px-Porte_de_la_monnaie_depuis_les_quais.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Sylvain Machefert / Symac",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Porte_de_la_monnaie_depuis_les_quais.jpg"
+   }
+  },
+  {
+   "id": "n5686094295",
+   "name": {
+    "de": "Porte Dijeaux (Bordeaux )",
+    "tr": "Porte Dijeaux",
+    "en": "Porte Dijeaux"
+   },
+   "lat": 44.84064,
+   "lon": -0.57985,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 28,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3398911",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Porte_Dijeaux.jpg/960px-Porte_Dijeaux.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Jean-Louis Lascoux",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Porte_Dijeaux.jpg"
+   }
+  },
+  {
+   "id": "n8735945876",
+   "name": {
+    "de": "Musée de l'Histoire Maritime de Bordeaux",
+    "tr": "Musée de l'Histoire Maritime de Bordeaux",
+    "en": "Musée de l'Histoire Maritime de Bordeaux"
+   },
+   "lat": 44.86273,
+   "lon": -0.55492,
+   "cats": [
+    "museum"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.museehistoiremaritimedebordeaux.fr/",
+   "wikidata": "Q106858161",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Vue_musee_maritime.jpg/960px-Vue_musee_maritime.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "JuliecFR",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vue_musee_maritime.jpg"
+   }
+  },
+  {
+   "id": "w21025479",
+   "name": {
+    "de": "Jardin Public",
+    "tr": "Jardin Public",
+    "en": "jardin public"
+   },
+   "lat": 44.84884,
+   "lon": -0.57862,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 28,
+   "visit": 60,
+   "hours": "Apr-May: Mo-Su 07:00-20:00; Jun-Aug: Mo-Su 07:00-21:00; Sep: Mo-Su 07:00-20:00; Oct: Mo-Su 07:00-19:00; Nov 01-Feb 14: Mo-Su 07:00-18:00; Feb 15-Mar 31: Mo-Su 07:00-19:00",
+   "week": [
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3162623",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/XDSC_7599-jardin-public-de-Bordeaux.jpg/960px-XDSC_7599-jardin-public-de-Bordeaux.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Pline",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:XDSC_7599-jardin-public-de-Bordeaux.jpg"
+   }
+  },
+  {
+   "id": "w79715873",
+   "name": {
+    "de": "Église Notre-Dame de Bordeaux",
+    "tr": "Notre-Dame de Bordeaux Kilisesi",
+    "en": "Église Notre-Dame de Bordeaux"
+   },
+   "lat": 44.84256,
+   "lon": -0.57667,
+   "cats": [
+    "religion"
+   ],
+   "pop": 28,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3580511",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Bordeaux_-_Eglise_Notre-Dame_1.jpg/960px-Bordeaux_-_Eglise_Notre-Dame_1.jpg",
+    "w": 800,
+    "h": 635,
+    "by": "Christophe.Finot",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Bordeaux_-_Eglise_Notre-Dame_1.jpg"
+   }
+  },
+  {
+   "id": "w79979931",
+   "name": {
+    "de": "Centre Jean-Moulin de Bordeaux",
+    "tr": "Centre Jean-Moulin",
+    "en": "Center Jean Moulin"
+   },
+   "lat": 44.83869,
+   "lon": -0.57767,
+   "cats": [
+    "museum"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": "Closed",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.bordeaux.fr/o276/centre-national-jean-moulin",
+   "wikidata": "Q18324694",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Wiki-Day_2014_-_Bordeaux_-_centre_national_Jean-Moulin_%281%29.JPG/960px-Wiki-Day_2014_-_Bordeaux_-_centre_national_Jean-Moulin_%281%29.JPG",
+    "w": 800,
+    "h": 508,
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wiki-Day_2014_-_Bordeaux_-_centre_national_Jean-Moulin_(1).JPG"
+   }
+  },
+  {
+   "id": "w116016762",
+   "name": {
+    "de": "Porte d'Aquitaine (Bordeaux)",
+    "tr": "Porte d'Aquitaine",
+    "en": "Porte d'Aquitaine"
+   },
+   "lat": 44.83115,
+   "lon": -0.57275,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 28,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3398991",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/022_-_Place_de_la_Victoire_-_Bordeaux.jpg/960px-022_-_Place_de_la_Victoire_-_Bordeaux.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Patrick Despoix",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:022_-_Place_de_la_Victoire_-_Bordeaux.jpg"
+   }
+  },
+  {
+   "id": "w154309547",
+   "name": {
+    "de": "Cap Sciences (Bordeaux)",
+    "tr": "Cap Sciences",
+    "en": "Cap Sciences"
+   },
+   "lat": 44.85963,
+   "lon": -0.55422,
+   "cats": [
+    "museum"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": "Tu-Fr 14:00-18:00, Sa-Su 14:00-19:00",
+   "week": [
+    [],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      840,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.cap-sciences.net/",
+   "wikidata": "Q16535900",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Cap_Sciences_%C3%A0_Bordeaux_par_Pierre_Baudier.jpg/960px-Cap_Sciences_%C3%A0_Bordeaux_par_Pierre_Baudier.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Pierre Baudier",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cap_Sciences_%C3%A0_Bordeaux_par_Pierre_Baudier.jpg"
+   }
+  },
+  {
+   "id": "w164154647",
+   "name": {
+    "de": "Parc de Bourran",
+    "tr": "Château de Bourran",
+    "en": "Parc de Bourran"
+   },
+   "lat": 44.83871,
+   "lon": -0.62925,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 51,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3364121",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/09/Bourran.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Mfspecht",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Bourran.jpg"
+   }
+  },
+  {
+   "id": "w581501288",
+   "name": {
+    "de": "Musée de la mer et de la marine (Bordeaux)",
+    "tr": "Musée Mer Marine",
+    "en": "Musée Mer marine"
+   },
+   "lat": 44.86739,
+   "lon": -0.554,
+   "cats": [
+    "museum"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": "Tu-Fr 13:00-18:00; Sa-Su 10:30-18:00",
+   "week": [
+    [],
+    [
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      630,
+      1080
+     ]
+    ],
+    [
+     [
+      630,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mmmbordeaux.com/",
+   "wikidata": "Q21027396",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Requin_de_Philippe_Pasqua_-_1.jpg/960px-Requin_de_Philippe_Pasqua_-_1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "CGE",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Requin_de_Philippe_Pasqua_-_1.jpg"
+   }
+  },
+  {
+   "id": "r905658",
+   "name": {
+    "de": "Parc Bordelais",
+    "tr": "Parc Bordelais",
+    "en": "parc bordelais"
+   },
+   "lat": 44.85265,
+   "lon": -0.6025,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 28,
+   "visit": 60,
+   "hours": "Apr-May: Mo-Su 07:00-20:00; Jun-Aug: Mo-Su 07:00-21:00; Sep: Mo-Su 07:00-20:00; Oct: Mo-Su 07:00-19:00; Nov 01-Feb 14: Mo-Su 07:00-18:00; Feb 15-Mar 31: Mo-Su 07:00-19:00",
+   "week": [
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.bordeaux.fr/l851",
+   "wikidata": "Q3363954",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Bordeaux_parc_bordelais_02.jpg/960px-Bordeaux_parc_bordelais_02.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Olivier Aumage",
+    "lic": "CC BY-SA 2.0 fr",
+    "page": "https://commons.wikimedia.org/wiki/File:Bordeaux_parc_bordelais_02.jpg"
+   }
+  },
+  {
+   "id": "n7310720056",
+   "name": {
+    "de": "Galerie Bordelaise",
+    "tr": "Galerie Bordelaise",
+    "en": "Galerie Bordelaise"
+   },
+   "lat": 44.8415,
+   "lon": -0.57405,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 24,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1491855",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Bordeaux_Galerie_Bordelaise17.JPG/960px-Bordeaux_Galerie_Bordelaise17.JPG",
+    "w": 800,
+    "h": 598,
+    "by": "Langladure",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bordeaux_Galerie_Bordelaise17.JPG"
+   }
+  },
+  {
+   "id": "w80015131",
+   "name": {
+    "de": "Temple du Hâ",
+    "tr": "Temple protestant du Hâ",
+    "en": "Temple du Hâ"
+   },
+   "lat": 44.83579,
+   "lon": -0.57698,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": "Su 10:00-12:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      720
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://bordeauxcentreville.epudf.org/",
+   "wikidata": "Q3517667",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Temple_du_H%C3%A2_%28Bordeaux%29_%282%29.jpg/960px-Temple_du_H%C3%A2_%28Bordeaux%29_%282%29.jpg",
+    "w": 800,
+    "h": 769,
+    "by": "Chris06",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Temple_du_H%C3%A2_(Bordeaux)_(2).jpg"
+   }
+  },
+  {
+   "id": "w80032820",
+   "name": {
+    "de": "St-Paul-St-François-Xavier",
+    "tr": "Église Saint-Paul-Saint-François-Xavier",
+    "en": "Église Saint-Paul-Saint-François-Xavier"
+   },
+   "lat": 44.83662,
+   "lon": -0.5729,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3583483",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/2023_%C3%89glise_Saint-Paul-Saint-Fran%C3%A7ois-Xavier_Bordeaux_%282%29.jpg/960px-2023_%C3%89glise_Saint-Paul-Saint-Fran%C3%A7ois-Xavier_Bordeaux_%282%29.jpg",
+    "w": 800,
+    "h": 717,
+    "by": "Chris06",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2023_%C3%89glise_Saint-Paul-Saint-Fran%C3%A7ois-Xavier_Bordeaux_(2).jpg"
+   }
+  },
+  {
+   "id": "w116001717",
+   "name": {
+    "de": "Église Sainte-Eulalie",
+    "tr": "Église Sainte-Eulalie",
+    "en": "Saint Eulalia Catholic Church"
+   },
+   "lat": 44.83327,
+   "lon": -0.57755,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3585030",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Bordeaux_-_%C3%89glise_Sainte-Eulalie_-_Fa%C3%A7ade_nord-ouest.jpg/960px-Bordeaux_-_%C3%89glise_Sainte-Eulalie_-_Fa%C3%A7ade_nord-ouest.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Romainbehar",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bordeaux_-_%C3%89glise_Sainte-Eulalie_-_Fa%C3%A7ade_nord-ouest.jpg"
+   }
+  },
+  {
+   "id": "w154323067",
+   "name": {
+    "de": "St. Louis des Chartrons",
+    "tr": "Église Saint-Louis-des-Chartrons",
+    "en": "Saint-Louis-des-Chartrons"
+   },
+   "lat": 44.85161,
+   "lon": -0.57215,
+   "cats": [
+    "religion"
+   ],
+   "pop": 53,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1437655",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Bordeaux_Saint-Louis.jpg/960px-Bordeaux_Saint-Louis.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Lantus",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bordeaux_Saint-Louis.jpg"
+   }
+  },
+  {
+   "id": "w159699663",
+   "name": {
+    "de": "Château de Francs",
+    "tr": "Francs Şatosu",
+    "en": "Château de Francs"
+   },
+   "lat": 44.80772,
+   "lon": -0.5348,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 46,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2969264",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Chateau_de_francs.jpg",
+    "w": 800,
+    "h": 565,
+    "by": "Mairie de Bègles",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Chateau_de_francs.jpg"
+   }
+  },
+  {
+   "id": "r9786800",
+   "name": {
+    "de": "Ruines du Palais Gallien",
+    "tr": "Ruines du Palais Gallien",
+    "en": "Ruines du Palais Gallien"
+   },
+   "lat": 44.84774,
+   "lon": -0.58283,
+   "cats": [
+    "history"
+   ],
+   "pop": 20,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1826410",
+   "img": null
+  },
+  {
+   "id": "n1310602878",
+   "name": {
+    "de": "Musée d'ethnographie de l'Université de Bordeaux",
+    "tr": "Musée d'ethnographie de l'Université de Bordeaux",
+    "en": "Musée d'ethnographie de l'Université de Bordeaux"
+   },
+   "lat": 44.83098,
+   "lon": -0.57009,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "closed",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://meb.u-bordeaux.fr/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2543184818",
+   "name": {
+    "de": "Institut Culturel Bernard Magrez",
+    "tr": "Institut Culturel Bernard Magrez",
+    "en": "Institut Culturel Bernard Magrez"
+   },
+   "lat": 44.85395,
+   "lon": -0.58907,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.institut-bernard-magrez.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2809611375",
+   "name": {
+    "de": "Musée des Compagnons du Tour de France",
+    "tr": "Musée des Compagnons du Tour de France",
+    "en": "Musée des Compagnons du Tour de France"
+   },
+   "lat": 44.82401,
+   "lon": -0.56464,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "www.compagnons.org",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2809611376",
+   "name": {
+    "de": "Musée du Vin et du Négoce",
+    "tr": "Musée du Vin et du Négoce",
+    "en": "Musée du Vin et du Négoce"
+   },
+   "lat": 44.85463,
+   "lon": -0.56939,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museeduvinbordeaux.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4970242985",
+   "name": {
+    "de": "Science Expériences Bordeaux",
+    "tr": "Science Expériences Bordeaux",
+    "en": "Science Expériences Bordeaux"
+   },
+   "lat": 44.84016,
+   "lon": -0.57478,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://science-experiences.com/bordeaux/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n7449488085",
+   "name": {
+    "de": "Le Pressoir d'Argent - Gordon Ramsay",
+    "tr": "Le Pressoir d'Argent - Gordon Ramsay",
+    "en": "Le Pressoir d'Argent"
+   },
+   "lat": 44.84232,
+   "lon": -0.57476,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 66,
+   "visit": 75,
+   "hours": "We-Sa 19:00-21:30",
+   "week": [
+    [],
+    [],
+    [
+     [
+      1140,
+      1290
+     ]
+    ],
+    [
+     [
+      1140,
+      1290
+     ]
+    ],
+    [
+     [
+      1140,
+      1290
+     ]
+    ],
+    [
+     [
+      1140,
+      1290
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.gordonramsayrestaurants.com/le-pressoir-dargent",
+   "wikidata": "Q56280956",
+   "img": null
+  },
+  {
+   "id": "n11462210931",
+   "name": {
+    "de": "Musée de L'illusion",
+    "tr": "Musée de L'illusion",
+    "en": "Musée de L'illusion"
+   },
+   "lat": 44.83908,
+   "lon": -0.58278,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://museedelillusion.fr",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w79758629",
+   "name": {
+    "de": "St-Pierre (Bordeaux)",
+    "tr": "Église Saint-Pierre",
+    "en": "Église Saint-Pierre de Bordeaux"
+   },
+   "lat": 44.83979,
+   "lon": -0.57018,
+   "cats": [
+    "religion",
+    "water"
+   ],
+   "pop": 19,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3583787",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/2023_Eglise_Saint-Pierre_de_Bordeaux_%282%29.jpg/960px-2023_Eglise_Saint-Pierre_de_Bordeaux_%282%29.jpg",
+    "w": 800,
+    "h": 668,
+    "by": "Chris06",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2023_Eglise_Saint-Pierre_de_Bordeaux_(2).jpg"
+   }
+  },
+  {
+   "id": "w79982088",
+   "name": {
+    "de": "Musée des Beaux-Arts (aile nord)",
+    "tr": "Musée des Beaux-Arts (aile nord)",
+    "en": "Bordeaux Museum of Fine Arts (north wing)"
+   },
+   "lat": 44.83816,
+   "lon": -0.58075,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "We-Mo 11:00-18:00; PH off",
+   "week": [
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w80372028",
+   "name": {
+    "de": "Place Amédée Larrieu",
+    "tr": "Place Amédée Larrieu",
+    "en": "place Amédée-Larrieu"
+   },
+   "lat": 44.83025,
+   "lon": -0.58155,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16510119",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Fontaine_place_Am%C3%A9d%C3%A9e-Larrieu_-_20110909_%284%29.jpg/960px-Fontaine_place_Am%C3%A9d%C3%A9e-Larrieu_-_20110909_%284%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Symac",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fontaine_place_Am%C3%A9d%C3%A9e-Larrieu_-_20110909_(4).jpg"
+   }
+  },
+  {
+   "id": "w115526560",
+   "name": {
+    "de": "Église Saint-Bruno, Bordeaux",
+    "tr": "Église Saint-Bruno",
+    "en": "Église Saint-Bruno, Bordeaux"
+   },
+   "lat": 44.83773,
+   "lon": -0.58963,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3581140",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Bordeaux_Saint-Bruno_R01.jpg/960px-Bordeaux_Saint-Bruno_R01.jpg",
+    "w": 800,
+    "h": 618,
+    "by": "Marc Ryckaert (MJJR)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bordeaux_Saint-Bruno_R01.jpg"
+   }
+  },
+  {
+   "id": "w116001780",
+   "name": {
+    "de": "Chapelle Saint-Joseph",
+    "tr": "Chapelle Saint-Joseph",
+    "en": "Chapelle Saint-Joseph (Bordeaux)"
+   },
+   "lat": 44.83326,
+   "lon": -0.57627,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q22988366",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Chapelle_Saint-Joseph_%28Bordeaux%29_%281%29.jpg/960px-Chapelle_Saint-Joseph_%28Bordeaux%29_%281%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chapelle_Saint-Joseph_(Bordeaux)_(1).jpg"
+   }
+  },
+  {
+   "id": "w154322410",
+   "name": {
+    "de": "Temple des Chartrons",
+    "tr": "Temple des Chartrons",
+    "en": "temple des Chartrons"
+   },
+   "lat": 44.84963,
+   "lon": -0.57197,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 19,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3517662",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Temple_des_Chartrons%2C_Bordeaux%2C_July_2014.JPG/960px-Temple_des_Chartrons%2C_Bordeaux%2C_July_2014.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Ardfern",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Temple_des_Chartrons,_Bordeaux,_July_2014.JPG"
+   }
+  },
+  {
+   "id": "w154358479",
+   "name": {
+    "de": "Église Orthodoxe Grecque",
+    "tr": "Église Orthodoxe Grecque",
+    "en": "Église orthodoxe grecque de Bordeaux"
+   },
+   "lat": 44.86192,
+   "lon": -0.56945,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9187870",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Eglise_Orthodoxe_Grecque_de_Bordeaux.jpg",
+    "w": 800,
+    "h": 835,
+    "by": "Peretheodore.bx",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eglise_Orthodoxe_Grecque_de_Bordeaux.jpg"
+   }
+  },
+  {
+   "id": "w159700550",
+   "name": {
+    "de": "Musée de la Création Franche - Art brut et apparentés",
+    "tr": "Musée de la Création Franche - Art brut et apparentés",
+    "en": "Musée de la Création Franche - Art brut et apparentés"
+   },
+   "lat": 44.80582,
+   "lon": -0.54346,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.musee-creationfranche.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w192063105",
+   "name": {
+    "de": "Hôtel de la Marine",
+    "tr": "Hôtel de la Marine",
+    "en": "Hôtel de la marine (Bordeaux)"
+   },
+   "lat": 44.8456,
+   "lon": -0.57812,
+   "cats": [
+    "monument"
+   ],
+   "pop": 19,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18086048",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/H%C3%B4tel_de_la_marine_%28Bordeaux%29_-_Fa%C3%A7ade.jpg/960px-H%C3%B4tel_de_la_marine_%28Bordeaux%29_-_Fa%C3%A7ade.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Sylvain Machefert, Symac",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_de_la_marine_(Bordeaux)_-_Fa%C3%A7ade.jpg"
+   }
+  },
+  {
+   "id": "w267023260",
+   "name": {
+    "de": "Côté sciences",
+    "tr": "Côté sciences",
+    "en": "Côté sciences"
+   },
+   "lat": 44.83711,
+   "lon": -0.53127,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "\"en fonction des évènements\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.cote-sciences.net",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "r13234596",
+   "name": {
+    "de": "Musée de l'Imprimerie de Bordeaux",
+    "tr": "Musée de l'Imprimerie de Bordeaux",
+    "en": "Musée de l'Imprimerie de Bordeaux"
+   },
+   "lat": 44.83033,
+   "lon": -0.56142,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w64790670",
+   "name": {
+    "de": "Église Sainte-Clotilde",
+    "tr": "Église Sainte-Clotilde",
+    "en": "Église Sainte-Clotilde du Bouscat"
+   },
+   "lat": 44.86546,
+   "lon": -0.60074,
+   "cats": [
+    "religion"
+   ],
+   "pop": 12,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q38510240",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/LB-%C3%89glise_Sainte-Clothilde.jpg/960px-LB-%C3%89glise_Sainte-Clothilde.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "PA",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:LB-%C3%89glise_Sainte-Clothilde.jpg"
+   }
+  },
+  {
+   "id": "w154690214",
+   "name": {
+    "de": "Castel d'Andorte",
+    "tr": "Castel d'Andorte",
+    "en": "Castel d'Andorte"
+   },
+   "lat": 44.86583,
+   "lon": -0.61065,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 12,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q22920179",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Casteth_Andorte-F.jpg/960px-Casteth_Andorte-F.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "PA",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Casteth_Andorte-F.jpg"
+   }
+  },
+  {
+   "id": "w154847346",
+   "name": {
+    "de": "Église Saint-Ferdinand",
+    "tr": "Église Saint-Ferdinand",
+    "en": "Église Saint-Ferdinand de Bordeaux"
+   },
+   "lat": 44.85021,
+   "lon": -0.58719,
+   "cats": [
+    "religion"
+   ],
+   "pop": 12,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q38578796",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/%C3%89glise_Saint-Ferdinand%2C_Bordeaux.jpg/960px-%C3%89glise_Saint-Ferdinand%2C_Bordeaux.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Sylvain Machefert / Symac",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Ferdinand,_Bordeaux.jpg"
+   }
+  },
+  {
+   "id": "w155858174",
+   "name": {
+    "de": "Église du Sacré-Cœur",
+    "tr": "Église du Sacré-Cœur",
+    "en": "Église du Sacré-Cœur de Bordeaux"
+   },
+   "lat": 44.8226,
+   "lon": -0.56345,
+   "cats": [
+    "religion"
+   ],
+   "pop": 12,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3585968",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Eglise_du_Sacr%C3%A9-Coeur_de_Bordeaux.jpg/960px-Eglise_du_Sacr%C3%A9-Coeur_de_Bordeaux.jpg",
+    "w": 800,
+    "h": 554,
+    "by": "Olivier432",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eglise_du_Sacr%C3%A9-Coeur_de_Bordeaux.jpg"
+   }
+  },
+  {
+   "id": "n2811564128",
+   "name": {
+    "de": "Immeuble (vestige du Noviciat des Jésuites)",
+    "tr": "Immeuble (vestige du Noviciat des Jésuites)",
+    "en": "Immeuble (vestige du Noviciat des Jésuites)"
+   },
+   "lat": 44.83101,
+   "lon": -0.56204,
+   "cats": [
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q22988665",
+   "img": null
+  },
+  {
+   "id": "n6279288885",
+   "name": {
+    "de": "C'yusha",
+    "tr": "C'yusha",
+    "en": "C'yusha"
+   },
+   "lat": 44.83829,
+   "lon": -0.56839,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Tu-Sa 19:30-21:30",
+   "week": [
+    [],
+    [
+     [
+      1170,
+      1290
+     ]
+    ],
+    [
+     [
+      1170,
+      1290
+     ]
+    ],
+    [
+     [
+      1170,
+      1290
+     ]
+    ],
+    [
+     [
+      1170,
+      1290
+     ]
+    ],
+    [
+     [
+      1170,
+      1290
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.cyusha.com/",
+   "wikidata": "Q142296585",
+   "img": null
+  },
+  {
+   "id": "w25867325",
+   "name": {
+    "de": "Église Sainte-Geneviève",
+    "tr": "Église Sainte-Geneviève",
+    "en": "église Sainte-Geneviève de Bordeaux"
+   },
+   "lat": 44.81865,
+   "lon": -0.57569,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q38513626",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/%C3%89glise_sainte_genevi%C3%A8ve_bordeaux.jpg/960px-%C3%89glise_sainte_genevi%C3%A8ve_bordeaux.jpg",
+    "w": 800,
+    "h": 991,
+    "by": "JeanWilhelm",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_sainte_genevi%C3%A8ve_bordeaux.jpg"
+   }
+  },
+  {
+   "id": "w77922165",
+   "name": {
+    "de": "Sainte-Marie de la Bastide",
+    "tr": "Église Sainte-Marie-de-la-Bastide",
+    "en": "Sainte-Marie de la Bastide"
+   },
+   "lat": 44.84303,
+   "lon": -0.55664,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q38523407",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Sainte-Marie_de_la_Bastide_%281%29.jpg/960px-Sainte-Marie_de_la_Bastide_%281%29.jpg",
+    "w": 800,
+    "h": 1422,
+    "by": "Guerinf",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sainte-Marie_de_la_Bastide_(1).jpg"
+   }
+  },
+  {
+   "id": "w77955572",
+   "name": {
+    "de": "Notre-Dame du Cypressat",
+    "tr": "Notre-Dame du Cypressat",
+    "en": "église Notre-Dame-de-Lourdes de Cypressat"
+   },
+   "lat": 44.85107,
+   "lon": -0.54128,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q60385372",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/%C3%89glise_Notre_Dame_du_Cypressat.jpg/960px-%C3%89glise_Notre_Dame_du_Cypressat.jpg",
+    "w": 800,
+    "h": 800,
+    "by": "JeanWilhelm",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Notre_Dame_du_Cypressat.jpg"
+   }
+  },
+  {
+   "id": "w78431121",
+   "name": {
+    "de": "Saint-Jean de Belcier",
+    "tr": "Saint-Jean de Belcier",
+    "en": "église Saint-Jean de Belcier de Bordeaux"
+   },
+   "lat": 44.82425,
+   "lon": -0.55063,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q38623350",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Bordeaux_-_%C3%89glise_Saint-Jean_de_Belcier_-_6.jpg/960px-Bordeaux_-_%C3%89glise_Saint-Jean_de_Belcier_-_6.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "This illustration was made by Peter Potrowl. Please credit this with : © Peter P",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bordeaux_-_%C3%89glise_Saint-Jean_de_Belcier_-_6.jpg"
+   }
+  },
+  {
+   "id": "w101019032",
+   "name": {
+    "de": "Église Saint-Romain",
+    "tr": "Église Saint-Romain",
+    "en": "Église Saint-Romain de Cenon"
+   },
+   "lat": 44.84916,
+   "lon": -0.53017,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q60392055",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Cenon_%C3%89glise_Saint-Romain.jpg/960px-Cenon_%C3%89glise_Saint-Romain.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Henry Salomé",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cenon_%C3%89glise_Saint-Romain.jpg"
+   }
+  },
+  {
+   "id": "w116001507",
+   "name": {
+    "de": "Chapelle de l'Hôpital",
+    "tr": "Chapelle de l'Hôpital",
+    "en": "chapelle de l'hôpital Saint-André de Bordeaux"
+   },
+   "lat": 44.83455,
+   "lon": -0.57928,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q60338581",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/H%C3%B4pital_Saint-Andr%C3%A9_-_Bordeaux.jpg/960px-H%C3%B4pital_Saint-Andr%C3%A9_-_Bordeaux.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Symac (talk)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%C3%B4pital_Saint-Andr%C3%A9_-_Bordeaux.jpg"
+   }
+  },
+  {
+   "id": "w116005029",
+   "name": {
+    "de": "Chapelle de la Madeleine",
+    "tr": "Chapelle de la Madeleine",
+    "en": "chapelle de la Madeleine de Bordeaux"
+   },
+   "lat": 44.83461,
+   "lon": -0.57459,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q60337449",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Bordeaux_-_Cours_Pasteur_-_Chapelle_de_la_Madeleine_-_Fa%C3%A7ade.jpg/960px-Bordeaux_-_Cours_Pasteur_-_Chapelle_de_la_Madeleine_-_Fa%C3%A7ade.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Romainbehar",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bordeaux_-_Cours_Pasteur_-_Chapelle_de_la_Madeleine_-_Fa%C3%A7ade.jpg"
+   }
+  },
+  {
+   "id": "w116018668",
+   "name": {
+    "de": "Chapelle du Saint-Cœur-de-Marie",
+    "tr": "Chapelle du Saint-Cœur-de-Marie",
+    "en": "Chapelle du Saint-Cœur-de-Marie"
+   },
+   "lat": 44.83211,
+   "lon": -0.57011,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q107035600",
+   "img": null
+  },
+  {
+   "id": "w116175344",
+   "name": {
+    "de": "Marché des Capucins",
+    "tr": "Marché des Capucins",
+    "en": "Marché des Capucins"
+   },
+   "lat": 44.83046,
+   "lon": -0.56778,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 45,
+   "hours": "Tu-Fr 06:00-14:30; Sa,Su 05:30-14:30",
+   "week": [
+    [],
+    [
+     [
+      360,
+      870
+     ]
+    ],
+    [
+     [
+      360,
+      870
+     ]
+    ],
+    [
+     [
+      360,
+      870
+     ]
+    ],
+    [
+     [
+      360,
+      870
+     ]
+    ],
+    [
+     [
+      330,
+      870
+     ]
+    ],
+    [
+     [
+      330,
+      870
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://marchedescapucins.com/",
+   "wikidata": "Q48782488",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Le_cn.jpg",
+    "w": 800,
+    "h": 451,
+    "by": "Lecrayonnomade",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Le_cn.jpg"
+   }
+  },
+  {
+   "id": "w119061036",
+   "name": {
+    "de": "Chapelle orthodoxe",
+    "tr": "Chapelle orthodoxe",
+    "en": "Chapelle orthodoxe de Bordeaux"
+   },
+   "lat": 44.83009,
+   "lon": -0.55973,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q112040656",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Bordeaux_-_Chapelle_orthodoxe.jpg/960px-Bordeaux_-_Chapelle_orthodoxe.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Symac",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bordeaux_-_Chapelle_orthodoxe.jpg"
+   }
+  },
+  {
+   "id": "w136175631",
+   "name": {
+    "de": "Chapelle Notre-Dame",
+    "tr": "Chapelle Notre-Dame",
+    "en": "chapelle du Carmel de Talence"
+   },
+   "lat": 44.81376,
+   "lon": -0.594,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q60342206",
+   "img": null
+  },
+  {
+   "id": "w152265677",
+   "name": {
+    "de": "Chapelle Sainte-Thérèse",
+    "tr": "Sainte-Thérèse de Floirac Şapeli",
+    "en": "chapelle Sainte-Thérèse de Floirac"
+   },
+   "lat": 44.83743,
+   "lon": -0.53756,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q60369942",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Floirac-chapelle-02.jpg/960px-Floirac-chapelle-02.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "BlueGinkgo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Floirac-chapelle-02.jpg"
+   }
+  }
+ ],
+ "fingerprint": "c9092a6812a3",
+ "updated": "2026-11-28"
+}

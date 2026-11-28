@@ -1,0 +1,6032 @@
+{
+ "slug": "krakau",
+ "country": "PL",
+ "tz": "Europe/Warsaw",
+ "demo": false,
+ "name": {
+  "de": "Krakau",
+  "tr": "Krakov",
+  "en": "Kraków"
+ },
+ "center": [
+  50.0616,
+  19.9394
+ ],
+ "pois": [
+  {
+   "id": "w85151350",
+   "name": {
+    "de": "Kathedrale St. Stanislaus und Wenzel",
+    "tr": "Wawel Katedrali",
+    "en": "Royal Archcathedral Basilica of Saints Stanislaus and Wenceslaus"
+   },
+   "lat": 50.05464,
+   "lon": 19.93548,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 100,
+   "visit": 40,
+   "hours": "Mo-Sa 06:30-17:00; Su 07:00-17:30; Apr-Oct Mo-Sa 06:30-18:00; Apr-Oct Su 07:00-18:30",
+   "week": [
+    [
+     [
+      390,
+      1020
+     ]
+    ],
+    [
+     [
+      390,
+      1020
+     ]
+    ],
+    [
+     [
+      390,
+      1020
+     ]
+    ],
+    [
+     [
+      390,
+      1020
+     ]
+    ],
+    [
+     [
+      390,
+      1020
+     ]
+    ],
+    [
+     [
+      390,
+      1020
+     ]
+    ],
+    [
+     [
+      420,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://katedra-wawelska.pl/",
+   "wikidata": "Q638519",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/292_Krakow_Katedra_na_Wawelu_20070805.jpg/960px-292_Krakow_Katedra_na_Wawelu_20070805.jpg",
+    "w": 800,
+    "h": 716,
+    "by": "Jakub Hałun",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:292_Krakow_Katedra_na_Wawelu_20070805.jpg"
+   }
+  },
+  {
+   "id": "w26195267",
+   "name": {
+    "de": "Marienbasilika",
+    "tr": "Azize Meryem Bazilikası",
+    "en": "St. Mary's Basilica"
+   },
+   "lat": 50.06166,
+   "lon": 19.93945,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 86,
+   "visit": 40,
+   "hours": "Mo-Sa 11:30-18:00; Su 14:00-18:00",
+   "week": [
+    [
+     [
+      690,
+      1080
+     ]
+    ],
+    [
+     [
+      690,
+      1080
+     ]
+    ],
+    [
+     [
+      690,
+      1080
+     ]
+    ],
+    [
+     [
+      690,
+      1080
+     ]
+    ],
+    [
+     [
+      690,
+      1080
+     ]
+    ],
+    [
+     [
+      690,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://mariacki.com",
+   "wikidata": "Q1143171",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Kosciol_mariacki_krakow.jpg/960px-Kosciol_mariacki_krakow.jpg",
+    "w": 800,
+    "h": 1224,
+    "by": "Pgkos",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kosciol_mariacki_krakow.jpg"
+   }
+  },
+  {
+   "id": "w1284375894",
+   "name": {
+    "de": "Nationalmuseum in Krakau",
+    "tr": "Kraków Ulusal Müzesi",
+    "en": "National Museum in Kraków"
+   },
+   "lat": 50.06044,
+   "lon": 19.92361,
+   "cats": [
+    "museum"
+   ],
+   "pop": 88,
+   "visit": 90,
+   "hours": "Tu,Fr,Sa 10:00-19:00; Mo off; We,Th,Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q195311",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Building_of_the_National_Museum_in_Krak%C3%B3w%2C_01.jpg/960px-Building_of_the_National_Museum_in_Krak%C3%B3w%2C_01.jpg",
+    "w": 800,
+    "h": 561,
+    "by": "Chris Olszewski",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Building_of_the_National_Museum_in_Krak%C3%B3w,_01.jpg"
+   }
+  },
+  {
+   "id": "w1334317116",
+   "name": {
+    "de": "Czartoryski-Museum",
+    "tr": "Czartoryski Müzesi",
+    "en": "Czartoryski Museum"
+   },
+   "lat": 50.06481,
+   "lon": 19.94023,
+   "cats": [
+    "museum"
+   ],
+   "pop": 92,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://mnk.pl/oddzial/mnk-muzeum-czartoryskich",
+   "wikidata": "Q1450630",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Czartoryski_Palace%2C_17-19_%C5%9Bwi%C4%99tego_Jana_street%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg/960px-Czartoryski_Palace%2C_17-19_%C5%9Bwi%C4%99tego_Jana_street%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "w": 800,
+    "h": 538,
+    "by": "Zygmunt Put",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Czartoryski_Palace,_17-19_%C5%9Bwi%C4%99tego_Jana_street,_Old_Town,_Krak%C3%B3w,_Poland.jpg"
+   }
+  },
+  {
+   "id": "w201133718",
+   "name": {
+    "de": "Hauptmarkt",
+    "tr": "ana meydan",
+    "en": "Main Square"
+   },
+   "lat": 50.0615,
+   "lon": 19.93735,
+   "cats": [
+    "history",
+    "monument",
+    "quarter"
+   ],
+   "pop": 92,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q770631",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Krakow_-_Cloth_Hall_from_Basilica_-_1.jpg/960px-Krakow_-_Cloth_Hall_from_Basilica_-_1.jpg",
+    "w": 800,
+    "h": 526,
+    "by": "Ingo Mehling",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Krakow_-_Cloth_Hall_from_Basilica_-_1.jpg"
+   }
+  },
+  {
+   "id": "w136648568",
+   "name": {
+    "de": "Emaillewarenfabrik Oskar Schindler",
+    "tr": "Oskar Schindler'ın Emaye Fabrikası",
+    "en": "Oskar Schindler's Enamel Factory"
+   },
+   "lat": 50.04745,
+   "lon": 19.9617,
+   "cats": [
+    "museum"
+   ],
+   "pop": 93,
+   "visit": 90,
+   "hours": "Mo 10:00-15:00; Tu-Su 09:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      900
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://muzeumkrakowa.pl/oddzialy/fabryka-emalia-oskara-schindlera",
+   "wikidata": "Q286522",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Krak%C3%B3w_-_Fabryka_Emalia_Oskara_Schindlera_20240813-02.jpg/960px-Krak%C3%B3w_-_Fabryka_Emalia_Oskara_Schindlera_20240813-02.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Pymouss",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_-_Fabryka_Emalia_Oskara_Schindlera_20240813-02.jpg"
+   }
+  },
+  {
+   "id": "w307773166",
+   "name": {
+    "de": "Polnisches Luftfahrtmuseum",
+    "tr": "Muzeum Lotnictwa Polskiego",
+    "en": "Polish Aviation Museum"
+   },
+   "lat": 50.07885,
+   "lon": 19.99056,
+   "cats": [
+    "museum"
+   ],
+   "pop": 84,
+   "visit": 90,
+   "hours": "Tu-Su 09:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://muzeumlotnictwa.pl/",
+   "wikidata": "Q377904",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/20180919-DJI_0726.jpg/960px-20180919-DJI_0726.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Pawelsuder",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20180919-DJI_0726.jpg"
+   }
+  },
+  {
+   "id": "n288621733",
+   "name": {
+    "de": "Krak-Hügel",
+    "tr": "Krakus Höyüğü",
+    "en": "Krakus Mound"
+   },
+   "lat": 50.03808,
+   "lon": 19.95844,
+   "cats": [
+    "view",
+    "history",
+    "park",
+    "nature"
+   ],
+   "pop": 83,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q722446",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Kopiec_Kraka-widok_z_po%C5%82udnia-POL%2C_Krak%C3%B3w.jpg/960px-Kopiec_Kraka-widok_z_po%C5%82udnia-POL%2C_Krak%C3%B3w.jpg",
+    "w": 800,
+    "h": 549,
+    "by": "Mach240390",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kopiec_Kraka-widok_z_po%C5%82udnia-POL,_Krak%C3%B3w.jpg"
+   }
+  },
+  {
+   "id": "r13562708",
+   "name": {
+    "de": "Barbican",
+    "tr": "Barbakan",
+    "en": "Barbican"
+   },
+   "lat": 50.06546,
+   "lon": 19.94163,
+   "cats": [
+    "museum",
+    "history",
+    "monument"
+   ],
+   "pop": 84,
+   "visit": 90,
+   "hours": "Mo-Su 10:30-18:00; Nov-Mar off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://muzeumkrakowa.pl/oddzialy/barbakan",
+   "wikidata": "Q807309",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Barbican%2C_Florian_Gate_and_Planty_Park%2C_Basztowa_Street%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg/960px-Barbican%2C_Florian_Gate_and_Planty_Park%2C_Basztowa_Street%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "w": 800,
+    "h": 476,
+    "by": "Jeremiah Z. Cockroach",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Barbican,_Florian_Gate_and_Planty_Park,_Basztowa_Street,_Old_Town,_Krak%C3%B3w,_Poland.jpg"
+   }
+  },
+  {
+   "id": "w29271073",
+   "name": {
+    "de": "Andreaskirche",
+    "tr": "Kościół pw. Świętego Andrzeja",
+    "en": "Church of Saint Andrew"
+   },
+   "lat": 50.0566,
+   "lon": 19.93843,
+   "cats": [
+    "religion"
+   ],
+   "pop": 79,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1195738",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Church_of_St._Andrew%2C_54_Grodzka_Street%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg/960px-Church_of_St._Andrew%2C_54_Grodzka_Street%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "w": 800,
+    "h": 760,
+    "by": "Jeremiah Z. Cockroach",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Church_of_St._Andrew,_54_Grodzka_Street,_Old_Town,_Krak%C3%B3w,_Poland.jpg"
+   }
+  },
+  {
+   "id": "n226153423",
+   "name": {
+    "de": "Kościuszko-Hügel",
+    "tr": "Kościuszko Höyüğü",
+    "en": "Kościuszko Mound"
+   },
+   "lat": 50.05492,
+   "lon": 19.89335,
+   "cats": [
+    "history",
+    "monument",
+    "park",
+    "nature"
+   ],
+   "pop": 80,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://kopieckosciuszki.pl/",
+   "wikidata": "Q641398",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/DJI_0236_Kopiec_Ko%C5%9Bciuszki.jpg/960px-DJI_0236_Kopiec_Ko%C5%9Bciuszki.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Pawelsuder",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DJI_0236_Kopiec_Ko%C5%9Bciuszki.jpg"
+   }
+  },
+  {
+   "id": "w152104775",
+   "name": {
+    "de": "Alte Synagoge",
+    "tr": "Kraków Eski Sinagogu",
+    "en": "Old Synagogue"
+   },
+   "lat": 50.05137,
+   "lon": 19.94861,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 79,
+   "visit": 90,
+   "hours": "Mo 10:00-14:00; Tu-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://muzeumkrakowa.pl/oddzialy/stara-synagoga",
+   "wikidata": "Q3502453",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Alte_Synagoge_%28Krakau%29.jpg/960px-Alte_Synagoge_%28Krakau%29.jpg",
+    "w": 800,
+    "h": 357,
+    "by": "Marco Almbauer",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alte_Synagoge_(Krakau).jpg"
+   }
+  },
+  {
+   "id": "w29246492",
+   "name": {
+    "de": "Floriansbasilika",
+    "tr": "Bazylika Świętego Floriana",
+    "en": "St. Florian's Church"
+   },
+   "lat": 50.06754,
+   "lon": 19.94328,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 72,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.swflorian.net/",
+   "wikidata": "Q3394795",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/20180114_Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Floriana_w_Krakowie_0108_DxO.jpg/960px-20180114_Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Floriana_w_Krakowie_0108_DxO.jpg",
+    "w": 800,
+    "h": 986,
+    "by": "Jakub Hałun",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20180114_Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Floriana_w_Krakowie_0108_DxO.jpg"
+   }
+  },
+  {
+   "id": "w33291029",
+   "name": {
+    "de": "Fronleichnamsbasilika",
+    "tr": "Kraków Corpus Christi Bazilikası",
+    "en": "Corpus Christi Church"
+   },
+   "lat": 50.04977,
+   "lon": 19.94498,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 76,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://bozecialo.net/",
+   "wikidata": "Q2084317",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Corpus_Christi_Basilica%2C_Krak%C3%B3w.jpg/960px-Corpus_Christi_Basilica%2C_Krak%C3%B3w.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "Jorge Láscar",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Corpus_Christi_Basilica,_Krak%C3%B3w.jpg"
+   }
+  },
+  {
+   "id": "w1221128266",
+   "name": {
+    "de": "Planty Park",
+    "tr": "Park Planty Krakowskie",
+    "en": "Planty Park in Krakow"
+   },
+   "lat": 50.06025,
+   "lon": 19.93842,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 76,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1945780",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Planty_Garden%2C_pavilion%2C_Old_Town%2C_Krakow%2C_Poland.JPG/960px-Planty_Garden%2C_pavilion%2C_Old_Town%2C_Krakow%2C_Poland.JPG",
+    "w": 800,
+    "h": 528,
+    "by": "Zygmunt Put Zetpe0202",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Planty_Garden,_pavilion,_Old_Town,_Krakow,_Poland.JPG"
+   }
+  },
+  {
+   "id": "r214263",
+   "name": {
+    "de": "Collegium Maius",
+    "tr": "Collegium Maius",
+    "en": "Collegium Maius"
+   },
+   "lat": 50.06165,
+   "lon": 19.9337,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 76,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q919596",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/%CE%9C%CE%AD%CE%B3%CE%B1_%CE%9A%CE%BF%CE%BB%CE%BB%CE%AD%CE%B3%CE%B9%CE%BF_%CE%9A%CF%81%CE%B1%CE%BA%CE%BF%CE%B2%CE%AF%CE%B1%CF%82_5508.jpg/960px-%CE%9C%CE%AD%CE%B3%CE%B1_%CE%9A%CE%BF%CE%BB%CE%BB%CE%AD%CE%B3%CE%B9%CE%BF_%CE%9A%CF%81%CE%B1%CE%BA%CE%BF%CE%B2%CE%AF%CE%B1%CF%82_5508.jpg",
+    "w": 800,
+    "h": 640,
+    "by": "C messier",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%CE%9C%CE%AD%CE%B3%CE%B1_%CE%9A%CE%BF%CE%BB%CE%BB%CE%AD%CE%B3%CE%B9%CE%BF_%CE%9A%CF%81%CE%B1%CE%BA%CE%BF%CE%B2%CE%AF%CE%B1%CF%82_5508.jpg"
+   }
+  },
+  {
+   "id": "w200358351",
+   "name": {
+    "de": "Franziskanerkirche",
+    "tr": "Kraków Francesco d'Assisi Kilisesi",
+    "en": "Franciscan Church"
+   },
+   "lat": 50.05921,
+   "lon": 19.9361,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 76,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.franciszkanska.pl/",
+   "wikidata": "Q1328725",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/St._Francis_of_Assisi_Church%2C_2_Franciszka%C5%84ska_street%2C_bird%27s_eye_view_2025%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg/960px-St._Francis_of_Assisi_Church%2C_2_Franciszka%C5%84ska_street%2C_bird%27s_eye_view_2025%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Igor123121",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Francis_of_Assisi_Church,_2_Franciszka%C5%84ska_street,_bird%27s_eye_view_2025,_Old_Town,_Krak%C3%B3w,_Poland.jpg"
+   }
+  },
+  {
+   "id": "r1863002",
+   "name": {
+    "de": "Archäologisches Museum",
+    "tr": "Muzeum Archeologiczne",
+    "en": "Archeological Museum"
+   },
+   "lat": 50.05756,
+   "lon": 19.93625,
+   "cats": [
+    "museum"
+   ],
+   "pop": 70,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-16:00",
+   "week": [
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://ma.krakow.pl/",
+   "wikidata": "Q3329434",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/MuzeumArcheologiczne-WidokOdStronyPlant-POL%2C_Krak%C3%B3w.jpg/960px-MuzeumArcheologiczne-WidokOdStronyPlant-POL%2C_Krak%C3%B3w.jpg",
+    "w": 800,
+    "h": 427,
+    "by": "Mach240390",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:MuzeumArcheologiczne-WidokOdStronyPlant-POL,_Krak%C3%B3w.jpg"
+   }
+  },
+  {
+   "id": "n472147202",
+   "name": {
+    "de": "Muzeum Etnograficzne",
+    "tr": "Kraków Etnografya Müzesi",
+    "en": "Ethnographic Museum in Kraków"
+   },
+   "lat": 50.04866,
+   "lon": 19.94349,
+   "cats": [
+    "museum"
+   ],
+   "pop": 66,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-19:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://etnomuzeum.eu/",
+   "wikidata": "Q194616",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/City_Hall_of_the_former_City_of_Kazimierz%2C_1_Wolnica_square%2C_Kazimierz%2C_Krak%C3%B3w%2C_Poland.jpg/960px-City_Hall_of_the_former_City_of_Kazimierz%2C_1_Wolnica_square%2C_Kazimierz%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "w": 800,
+    "h": 528,
+    "by": "Zygmunt Put Zetpe0202",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:City_Hall_of_the_former_City_of_Kazimierz,_1_Wolnica_square,_Kazimierz,_Krak%C3%B3w,_Poland.jpg"
+   }
+  },
+  {
+   "id": "w233371578",
+   "name": {
+    "de": "Manggha",
+    "tr": "Manggha",
+    "en": "Manggha"
+   },
+   "lat": 50.05087,
+   "lon": 19.93166,
+   "cats": [
+    "museum"
+   ],
+   "pop": 72,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://manggha.pl",
+   "wikidata": "Q572206",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%E2%80%9DManggha%E2%80%9D_Museum_of_Japanese_Art_and_Technology%2C_26_Konopnickiej_Street%2C_Podg%C3%B3rze%2C_Krak%C3%B3w%2C_Poland.jpg/960px-%E2%80%9DManggha%E2%80%9D_Museum_of_Japanese_Art_and_Technology%2C_26_Konopnickiej_Street%2C_Podg%C3%B3rze%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "w": 800,
+    "h": 474,
+    "by": "Jeremiah Z. Cockroach",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%E2%80%9DManggha%E2%80%9D_Museum_of_Japanese_Art_and_Technology,_26_Konopnickiej_Street,_Podg%C3%B3rze,_Krak%C3%B3w,_Poland.jpg"
+   }
+  },
+  {
+   "id": "w39405479",
+   "name": {
+    "de": "Tempel-Synagoge",
+    "tr": "Synagoga Tempel w Krakowie",
+    "en": "Tempel Synagogue"
+   },
+   "lat": 50.05294,
+   "lon": 19.94445,
+   "cats": [
+    "religion"
+   ],
+   "pop": 71,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3354482",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Tempel_%28Progressive%29_Synagogue%2C_1860_desig._Ignacy_Hercok%2C_24_Miodowa_street%2C_Kazimierz%2C_Krak%C3%B3w%2C_Poland.jpg/960px-Tempel_%28Progressive%29_Synagogue%2C_1860_desig._Ignacy_Hercok%2C_24_Miodowa_street%2C_Kazimierz%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "w": 800,
+    "h": 505,
+    "by": "Zygmunt Put",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tempel_(Progressive)_Synagogue,_1860_desig._Ignacy_Hercok,_24_Miodowa_street,_Kazimierz,_Krak%C3%B3w,_Poland.jpg"
+   }
+  },
+  {
+   "id": "w33291034",
+   "name": {
+    "de": "Remuh-Synagoge",
+    "tr": "Synagoga Remuh",
+    "en": "Remuh Synagogue"
+   },
+   "lat": 50.05265,
+   "lon": 19.94728,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 71,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3618",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Remuh_Synagogue%2C_40_Szeroka_street%2C_Kazimierz%2C_Krakow%2C_Poland.jpg/960px-Remuh_Synagogue%2C_40_Szeroka_street%2C_Kazimierz%2C_Krakow%2C_Poland.jpg",
+    "w": 800,
+    "h": 437,
+    "by": "Zygmunt Put",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Remuh_Synagogue,_40_Szeroka_street,_Kazimierz,_Krakow,_Poland.jpg"
+   }
+  },
+  {
+   "id": "w39405483",
+   "name": {
+    "de": "Isaak-Synagoge",
+    "tr": "Synagoga Izaaka Jakubowicza",
+    "en": "Izaak Synagogue"
+   },
+   "lat": 50.05168,
+   "lon": 19.94666,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 69,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3109262",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Isaac_Synagogue%2C_14_Kupa_Street%2C_Kazimierz%2C_Krak%C3%B3w%2C_Poland.jpg/960px-Isaac_Synagogue%2C_14_Kupa_Street%2C_Kazimierz%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Jeremiah Z. Cockroach",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Isaac_Synagogue,_14_Kupa_Street,_Kazimierz,_Krak%C3%B3w,_Poland.jpg"
+   }
+  },
+  {
+   "id": "n472147189",
+   "name": {
+    "de": "Galicia Jewish Museum",
+    "tr": "Żydowskie Muzeum Galicja",
+    "en": "Galicia Jewish Museum"
+   },
+   "lat": 50.05086,
+   "lon": 19.94968,
+   "cats": [
+    "museum"
+   ],
+   "pop": 67,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://galiciajewishmuseum.org/",
+   "wikidata": "Q326670",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Galicia_Jewish_Museum%2C_18_Dajw%C3%B3r_Street%2C_Kazimierz%2C_Krak%C3%B3w%2C_Poland.jpg/960px-Galicia_Jewish_Museum%2C_18_Dajw%C3%B3r_Street%2C_Kazimierz%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "w": 800,
+    "h": 521,
+    "by": "Jeremiah Z. Cockroach",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Galicia_Jewish_Museum,_18_Dajw%C3%B3r_Street,_Kazimierz,_Krak%C3%B3w,_Poland.jpg"
+   }
+  },
+  {
+   "id": "w3989492",
+   "name": {
+    "de": "Floriangasse",
+    "tr": "Floriańska Sokağı",
+    "en": "Floriańska Street"
+   },
+   "lat": 50.06342,
+   "lon": 19.94027,
+   "cats": [
+    "monument"
+   ],
+   "pop": 67,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9365137",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Floria%C5%84ska_street_%28view_from_N%29%2C_Old_Town%2C_Krakow%2C_Poland.jpg/960px-Floria%C5%84ska_street_%28view_from_N%29%2C_Old_Town%2C_Krakow%2C_Poland.jpg",
+    "w": 800,
+    "h": 488,
+    "by": "Zygmunt Put",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Floria%C5%84ska_street_(view_from_N),_Old_Town,_Krakow,_Poland.jpg"
+   }
+  },
+  {
+   "id": "w25131339",
+   "name": {
+    "de": "Botanischer Garten der Jagiellonen-Universität",
+    "tr": "Ogród Botaniczny Uniwersytetu Jagiellońskiego",
+    "en": "Botanical Garden"
+   },
+   "lat": 50.06251,
+   "lon": 19.95748,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 64,
+   "visit": 60,
+   "hours": "Apr 1-Sep 25: 09:00-19:00; Sep 26-Oct 24: 09:00-17:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.ogrod.uj.edu.pl/",
+   "wikidata": "Q2619332",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Botanical_garden_Krakow_%282006-05-13%29_04.jpg/960px-Botanical_garden_Krakow_%282006-05-13%29_04.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Iwona Grabska",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Botanical_garden_Krakow_(2006-05-13)_04.jpg"
+   }
+  },
+  {
+   "id": "w263169972",
+   "name": {
+    "de": "Bischofspalast",
+    "tr": "Kraków Piskoposluk Sarayı",
+    "en": "Episcopal Palace"
+   },
+   "lat": 50.05984,
+   "lon": 19.93518,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 68,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q616675",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Krakow_BishopsPalace_D10.jpg/960px-Krakow_BishopsPalace_D10.jpg",
+    "w": 800,
+    "h": 455,
+    "by": "Ludvig14",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Krakow_BishopsPalace_D10.jpg"
+   }
+  },
+  {
+   "id": "n979972831",
+   "name": {
+    "de": "Apteka Pod Orłem",
+    "tr": "Apteka Pod Orłem",
+    "en": "Eagle Pharmacy"
+   },
+   "lat": 50.04624,
+   "lon": 19.95415,
+   "cats": [
+    "museum"
+   ],
+   "pop": 70,
+   "visit": 90,
+   "hours": "We-Su 10:00-17:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://muzeumkrakowa.pl/oddzialy/apteka-pod-orlem",
+   "wikidata": "Q5101454",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Pharmacy_Pod_Orlem_%28under_the_Eagle%29%2C_18_Bohaterow_Getta_%28Ghetto_Heroes%29_square%2C_Podg%C3%B3rze%2C_Krakow%2C_Poland.jpg/960px-Pharmacy_Pod_Orlem_%28under_the_Eagle%29%2C_18_Bohaterow_Getta_%28Ghetto_Heroes%29_square%2C_Podg%C3%B3rze%2C_Krakow%2C_Poland.jpg",
+    "w": 800,
+    "h": 528,
+    "by": "Zygmunt Put Zetpe0202",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pharmacy_Pod_Orlem_(under_the_Eagle),_18_Bohaterow_Getta_(Ghetto_Heroes)_square,_Podg%C3%B3rze,_Krakow,_Poland.jpg"
+   }
+  },
+  {
+   "id": "w39405481",
+   "name": {
+    "de": "Kupa-Synagoge",
+    "tr": "Synagoga Kupa",
+    "en": "Kupa Synagogue"
+   },
+   "lat": 50.05261,
+   "lon": 19.94574,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 66,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3507991",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Kupa_Synagogue%2C_27_Miodowa_Street%2C_Kazimierz%2C_Krak%C3%B3w%2C_Poland.jpg/960px-Kupa_Synagogue%2C_27_Miodowa_Street%2C_Kazimierz%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "w": 800,
+    "h": 472,
+    "by": "Jeremiah Z. Cockroach",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kupa_Synagogue,_27_Miodowa_Street,_Kazimierz,_Krak%C3%B3w,_Poland.jpg"
+   }
+  },
+  {
+   "id": "w152104744",
+   "name": {
+    "de": "Popper-Synagoge",
+    "tr": "Synagoga Wolfa Poppera",
+    "en": "Wolf Popper Synagogue"
+   },
+   "lat": 50.05242,
+   "lon": 19.94881,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 63,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3511288",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Krakow_PopperSynagogue_7005.jpg/960px-Krakow_PopperSynagogue_7005.jpg",
+    "w": 800,
+    "h": 549,
+    "by": "Ludvig14",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Krakow_PopperSynagogue_7005.jpg"
+   }
+  },
+  {
+   "id": "w25113592",
+   "name": {
+    "de": "Lange Wiese",
+    "tr": "Błonia Krakowskie",
+    "en": "Błonia Park"
+   },
+   "lat": 50.05972,
+   "lon": 19.91208,
+   "cats": [
+    "monument"
+   ],
+   "pop": 62,
+   "visit": 25,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2358590",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Krakow_Blonia_%28Meadow%29_view_to_W%2CKrakow%2CPoland.jpg/960px-Krakow_Blonia_%28Meadow%29_view_to_W%2CKrakow%2CPoland.jpg",
+    "w": 800,
+    "h": 340,
+    "by": "Zygmunt Put Zetpe0202",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Krakow_Blonia_(Meadow)_view_to_W,Krakow,Poland.jpg"
+   }
+  },
+  {
+   "id": "w39357526",
+   "name": {
+    "de": "Palast der Kunst",
+    "tr": "Kraków Sanat Sarayı",
+    "en": "Palace of Art"
+   },
+   "lat": 50.064,
+   "lon": 19.9349,
+   "cats": [
+    "museum"
+   ],
+   "pop": 35,
+   "visit": 90,
+   "hours": "Mo-Fr 08:15-18:00; Sa-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      495,
+      1080
+     ]
+    ],
+    [
+     [
+      495,
+      1080
+     ]
+    ],
+    [
+     [
+      495,
+      1080
+     ]
+    ],
+    [
+     [
+      495,
+      1080
+     ]
+    ],
+    [
+     [
+      495,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11814864",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Pa%C5%82ac_Sztuki_%28Palace_of_Art%29%2C_1898_design._by_Franciszek_M%C4%85czy%C5%84ski%2C_4_Szczepa%C5%84ski_Square%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg/960px-Pa%C5%82ac_Sztuki_%28Palace_of_Art%29%2C_1898_design._by_Franciszek_M%C4%85czy%C5%84ski%2C_4_Szczepa%C5%84ski_Square%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "w": 800,
+    "h": 480,
+    "by": "Jeremiah Z. Cockroach",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_Sztuki_(Palace_of_Art),_1898_design._by_Franciszek_M%C4%85czy%C5%84ski,_4_Szczepa%C5%84ski_Square,_Old_Town,_Krak%C3%B3w,_Poland.jpg"
+   }
+  },
+  {
+   "id": "w929760911",
+   "name": {
+    "de": "Emmerich-Hutten-Czapski-Museum",
+    "tr": "Emeryk Hutten-Czapski Müzesi",
+    "en": "The Emeryk Hutten-Czapski Museum"
+   },
+   "lat": 50.05991,
+   "lon": 19.93017,
+   "cats": [
+    "museum"
+   ],
+   "pop": 57,
+   "visit": 90,
+   "hours": "Tu-Sa 10:00-18:00; Su 10:00-16:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://mnk.pl/oddzial/muzeum-im-emeryka-hutten-czapskiego",
+   "wikidata": "Q1338606",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Pa%C5%82acyk_Emeryka_Hutten-Czapskiego_Fotka_062.jpg/960px-Pa%C5%82acyk_Emeryka_Hutten-Czapskiego_Fotka_062.jpg",
+    "w": 800,
+    "h": 590,
+    "by": "Marcin Zieliński",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pa%C5%82acyk_Emeryka_Hutten-Czapskiego_Fotka_062.jpg"
+   }
+  },
+  {
+   "id": "r1765210",
+   "name": {
+    "de": "Muzeum Armii Krajowej",
+    "tr": "Muzeum Armii Krajowej",
+    "en": "Armia Krajowa Museum in Kraków"
+   },
+   "lat": 50.07239,
+   "lon": 19.94871,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "Tu-Su 11:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.muzeum-ak.pl/",
+   "wikidata": "Q4793410",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Muzeum_AK.jpg/960px-Muzeum_AK.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Muzeum1942",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Muzeum_AK.jpg"
+   }
+  },
+  {
+   "id": "n3320712471",
+   "name": {
+    "de": "Kaffee \"Jama Michalika\" Michaels Grotte",
+    "tr": "Kawiarnia Jama Michalika",
+    "en": "Jama Michalika"
+   },
+   "lat": 50.06408,
+   "lon": 19.94093,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 60,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://jamamichalika.pl/",
+   "wikidata": "Q672804",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Kawiarnia_Jama_Michalika_01_AB.jpg/960px-Kawiarnia_Jama_Michalika_01_AB.jpg",
+    "w": 800,
+    "h": 446,
+    "by": "Chepry 💬 (Andrzej Barabasz) 📷 🇵🇱",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kawiarnia_Jama_Michalika_01_AB.jpg"
+   }
+  },
+  {
+   "id": "n4817320821",
+   "name": {
+    "de": "Muzeum Witrażu w Krakowie",
+    "tr": "Muzeum Witrażu w Krakowie",
+    "en": "Krakow Workshop and Stained Glass Museum"
+   },
+   "lat": 50.05901,
+   "lon": 19.9257,
+   "cats": [
+    "museum"
+   ],
+   "pop": 57,
+   "visit": 90,
+   "hours": "Tu-Sa 11:30-18:00",
+   "week": [
+    [],
+    [
+     [
+      690,
+      1080
+     ]
+    ],
+    [
+     [
+      690,
+      1080
+     ]
+    ],
+    [
+     [
+      690,
+      1080
+     ]
+    ],
+    [
+     [
+      690,
+      1080
+     ]
+    ],
+    [
+     [
+      690,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "http://muzeumwitrazu.pl",
+   "wikidata": "Q6944430",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Museum_of_stained_glass%2C_Krak%C3%B3w.JPG/960px-Museum_of_stained_glass%2C_Krak%C3%B3w.JPG",
+    "w": 800,
+    "h": 1091,
+    "by": "Cancre",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_of_stained_glass,_Krak%C3%B3w.JPG"
+   }
+  },
+  {
+   "id": "w25113939",
+   "name": {
+    "de": "Park im. dr. Henryka Jordana",
+    "tr": "Park im. dr. Henryka Jordana",
+    "en": "Jordan Park"
+   },
+   "lat": 50.06271,
+   "lon": 19.91599,
+   "cats": [
+    "history",
+    "park",
+    "nature"
+   ],
+   "pop": 57,
+   "visit": 60,
+   "hours": "Apr-Oct: 06:00-22:00; Nov-Mar: 06:00-20:00",
+   "week": [
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.parkjordana.org/www/index.html",
+   "wikidata": "Q11811579",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Krak%C3%B3w_-_park_jordana%2C%2C.jpg/960px-Krak%C3%B3w_-_park_jordana%2C%2C.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Magdalia25",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_-_park_jordana,,.jpg"
+   }
+  },
+  {
+   "id": "w262186756",
+   "name": {
+    "de": "Josefskirche",
+    "tr": "Kościół pw. Świętego Józefa",
+    "en": "Saint Joseph's Church"
+   },
+   "lat": 50.04329,
+   "lon": 19.94992,
+   "cats": [
+    "religion"
+   ],
+   "pop": 65,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://jozef.diecezja.pl/",
+   "wikidata": "Q11746947",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Krakow_Podgorze_church_20070814_1755.jpg/960px-Krakow_Podgorze_church_20070814_1755.jpg",
+    "w": 800,
+    "h": 1098,
+    "by": "Jakub Hałun",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Krakow_Podgorze_church_20070814_1755.jpg"
+   }
+  },
+  {
+   "id": "w638349014",
+   "name": {
+    "de": "Museum für Stadttechnik, Krakau",
+    "tr": "Muzeum Inżynierii i Techniki",
+    "en": "Museum of Engineering and Technology"
+   },
+   "lat": 50.04951,
+   "lon": 19.9473,
+   "cats": [
+    "museum"
+   ],
+   "pop": 54,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mit.krakow.pl/",
+   "wikidata": "Q6944417",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Krakow_EngineeringMuseum_8164.jpg/960px-Krakow_EngineeringMuseum_8164.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Ludvig14",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Krakow_EngineeringMuseum_8164.jpg"
+   }
+  },
+  {
+   "id": "w25506183",
+   "name": {
+    "de": "Park Krakowski",
+    "tr": "Park Krakowski im. Marka Grechuty",
+    "en": "Park Krakowski"
+   },
+   "lat": 50.06807,
+   "lon": 19.92445,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 53,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7137860",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/2025_Krak%C3%B3w%2C_Park_Krakowski%2C_2.jpg/960px-2025_Krak%C3%B3w%2C_Park_Krakowski%2C_2.jpg",
+    "w": 800,
+    "h": 453,
+    "by": "Igor123121",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2025_Krak%C3%B3w,_Park_Krakowski,_2.jpg"
+   }
+  },
+  {
+   "id": "w39357528",
+   "name": {
+    "de": "Markuskirche",
+    "tr": "Kraków Aziz Markos Kilisesi",
+    "en": "Church of Saint Mark"
+   },
+   "lat": 50.06454,
+   "lon": 19.93774,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 54,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.swietymarek.pl/",
+   "wikidata": "Q11747165",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Church_of_Saint_Mark%2C_10_%C5%9Bw._Marka_Street%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg/960px-Church_of_Saint_Mark%2C_10_%C5%9Bw._Marka_Street%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "w": 800,
+    "h": 746,
+    "by": "Jeremiah Z. Cockroach",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Mark,_10_%C5%9Bw._Marka_Street,_Old_Town,_Krak%C3%B3w,_Poland.jpg"
+   }
+  },
+  {
+   "id": "w39393947",
+   "name": {
+    "de": "Józef-Mehoffer-Haus",
+    "tr": "Józef Mehoffer Müzesi Kraków",
+    "en": "The Józef Mehoffer House"
+   },
+   "lat": 50.06326,
+   "lon": 19.92842,
+   "cats": [
+    "museum"
+   ],
+   "pop": 31,
+   "visit": 90,
+   "hours": "Tu-Fr 09:00-16:00; Sa 10:00-18:00; Su 10:00-16:00; Mo off",
+   "week": [
+    [],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://mnk.pl/oddzialy/mehoffer/",
+   "wikidata": "Q1715072",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/J%C3%B3zef_Mehoffer%27s_House%2C_26_Krupnicza_street%2C_Krak%C3%B3w%2C_Poland.jpg/960px-J%C3%B3zef_Mehoffer%27s_House%2C_26_Krupnicza_street%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "w": 800,
+    "h": 367,
+    "by": "Igor123121",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:J%C3%B3zef_Mehoffer%27s_House,_26_Krupnicza_street,_Krak%C3%B3w,_Poland.jpg"
+   }
+  },
+  {
+   "id": "w39393958",
+   "name": {
+    "de": "Visitantinnen-Kirche",
+    "tr": "Francesco d'Assisi Kilisesi (Kraków)",
+    "en": "Church of St. Francis de Sales in Kraków"
+   },
+   "lat": 50.0683,
+   "lon": 19.93695,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 50,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11746675",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/St_Francis_de_Sales_Church%2C_16_Krowoderska_street%2C_Krakow%2C_Poland.jpg/960px-St_Francis_de_Sales_Church%2C_16_Krowoderska_street%2C_Krakow%2C_Poland.jpg",
+    "w": 800,
+    "h": 549,
+    "by": "Zygmunt Put",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Francis_de_Sales_Church,_16_Krowoderska_street,_Krakow,_Poland.jpg"
+   }
+  },
+  {
+   "id": "w85151348",
+   "name": {
+    "de": "Senatorerturm",
+    "tr": "Baszta Senatorska",
+    "en": "Wawel Senator Tower"
+   },
+   "lat": 50.05396,
+   "lon": 19.93675,
+   "cats": [
+    "monument"
+   ],
+   "pop": 31,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1297252",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Wie%C5%BCaSenatorska-WidokZWie%C5%BCySandomierskiej-POL%2C_Krak%C3%B3w.jpg/960px-Wie%C5%BCaSenatorska-WidokZWie%C5%BCySandomierskiej-POL%2C_Krak%C3%B3w.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Kraków - moje miasto",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wie%C5%BCaSenatorska-WidokZWie%C5%BCySandomierskiej-POL,_Krak%C3%B3w.jpg"
+   }
+  },
+  {
+   "id": "w231815726",
+   "name": {
+    "de": "Lourdeskirche",
+    "tr": "Lourdes Meryemi Kilisesi",
+    "en": "Church of the Holy Virgin Mary of Lourdes"
+   },
+   "lat": 50.0712,
+   "lon": 19.9129,
+   "cats": [
+    "religion"
+   ],
+   "pop": 54,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.misjonarska.pl/",
+   "wikidata": "Q5117957",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Church_of_the_Our_Lady_of_Lourdes%2C_37_Misjonarska_street%2C_Krakow%2C_Poland.jpg/960px-Church_of_the_Our_Lady_of_Lourdes%2C_37_Misjonarska_street%2C_Krakow%2C_Poland.jpg",
+    "w": 800,
+    "h": 1137,
+    "by": "Zygmunt Put Zetpe0202",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Church_of_the_Our_Lady_of_Lourdes,_37_Misjonarska_street,_Krakow,_Poland.jpg"
+   }
+  },
+  {
+   "id": "n6732338597",
+   "name": {
+    "de": "Cricoteka",
+    "tr": "Cricoteka",
+    "en": "Cricoteka"
+   },
+   "lat": 50.04729,
+   "lon": 19.9513,
+   "cats": [
+    "museum"
+   ],
+   "pop": 29,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "www.cricoteka.pl",
+   "wikidata": "Q11691646",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/20200826_Cricoteka_w_Krakowie_1819_1345.jpg/960px-20200826_Cricoteka_w_Krakowie_1819_1345.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Jakub Hałun",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20200826_Cricoteka_w_Krakowie_1819_1345.jpg"
+   }
+  },
+  {
+   "id": "w25516318",
+   "name": {
+    "de": "Sandomirer Turm (Wawel)",
+    "tr": "Baszta Sandomierska",
+    "en": "Sandomierska Tower"
+   },
+   "lat": 50.05282,
+   "lon": 19.93508,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 29,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9166824",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/2015_Krak%C3%B3w%2C_Wawel%2C_Baszta_Sandomierska_02.jpg/960px-2015_Krak%C3%B3w%2C_Wawel%2C_Baszta_Sandomierska_02.jpg",
+    "w": 800,
+    "h": 1306,
+    "by": "Marcin Konsek",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2015_Krak%C3%B3w,_Wawel,_Baszta_Sandomierska_02.jpg"
+   }
+  },
+  {
+   "id": "w231921680",
+   "name": {
+    "de": "Dom Zwierzyniecki",
+    "tr": "Dom Zwierzyniecki",
+    "en": "Zwierzyniec House"
+   },
+   "lat": 50.055,
+   "lon": 19.90888,
+   "cats": [
+    "museum"
+   ],
+   "pop": 47,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5101529",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Zwierzyniecki_Salon_Artystyczny.jpg/960px-Zwierzyniecki_Salon_Artystyczny.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Pawel Swiegoda (Paberu)",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Zwierzyniecki_Salon_Artystyczny.jpg"
+   }
+  },
+  {
+   "id": "w233092298",
+   "name": {
+    "de": "Dawny Hotel \"Cracovia\"",
+    "tr": "Cracovia Hotel Kraków",
+    "en": "Cracovia Hotel in Kraków"
+   },
+   "lat": 50.05849,
+   "lon": 19.92395,
+   "cats": [
+    "museum"
+   ],
+   "pop": 29,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11710137",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/HotelCracovia-UlicaFocha1-POL%2C_Krak%C3%B3w.jpg/960px-HotelCracovia-UlicaFocha1-POL%2C_Krak%C3%B3w.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Mach240390",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:HotelCracovia-UlicaFocha1-POL,_Krak%C3%B3w.jpg"
+   }
+  },
+  {
+   "id": "r8027535",
+   "name": {
+    "de": "Wielopolski-Palais Krakau",
+    "tr": "Wielopolski Saray",
+    "en": "Wielopolski Palace in Krakow"
+   },
+   "lat": 50.05853,
+   "lon": 19.93691,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 59,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11814878",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Krakow_WielopolskiPalace_D06_2p.jpg/960px-Krakow_WielopolskiPalace_D06_2p.jpg",
+    "w": 800,
+    "h": 626,
+    "by": "Ludvig14",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Krakow_WielopolskiPalace_D06_2p.jpg"
+   }
+  },
+  {
+   "id": "r19586590",
+   "name": {
+    "de": "Landschaftsschutzpark Bielany-Tyniec",
+    "tr": "Bielańsko-Tyniecki Park Krajobrazowy",
+    "en": "Bielany-Tyniec Landscape Park"
+   },
+   "lat": 50.02862,
+   "lon": 19.79358,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 47,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4904392",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Ska%C5%82y_Panie%C5%84skie_a2.jpg/960px-Ska%C5%82y_Panie%C5%84skie_a2.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Opioła Jerzy",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ska%C5%82y_Panie%C5%84skie_a2.jpg"
+   }
+  },
+  {
+   "id": "w1025803982",
+   "name": {
+    "de": "MuFo Rakowicka",
+    "tr": "MuFo Rakowicka",
+    "en": "MuFo Rakowicka"
+   },
+   "lat": 50.0704,
+   "lon": 19.95353,
+   "cats": [
+    "museum"
+   ],
+   "pop": 53,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-18:00; Sa-Su 11:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mufo.krakow.pl/",
+   "wikidata": "Q9047022",
+   "img": null
+  },
+  {
+   "id": "n4443337491",
+   "name": {
+    "de": "Ulica Pomorska",
+    "tr": "Ulica Pomorska",
+    "en": "Pomorska Street"
+   },
+   "lat": 50.07069,
+   "lon": 19.92493,
+   "cats": [
+    "museum"
+   ],
+   "pop": 57,
+   "visit": 90,
+   "hours": "Apr-Oct: Mo-Su 10:00-17:30; Nov-Mar: Mo-Tu off; We-Su 10:00-17:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://muzeumkrakowa.pl/oddzialy/ulica-pomorska",
+   "wikidata": "Q5101500",
+   "img": null
+  },
+  {
+   "id": "n5751039807",
+   "name": {
+    "de": "Muzeum Anatomii",
+    "tr": "Muzeum Anatomii",
+    "en": "Museum of Anatomy"
+   },
+   "lat": 50.0618,
+   "lon": 19.94595,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://katedra-anatomii.cm-uj.krakow.pl/o-katedrze/muzeum-katedry/",
+   "wikidata": "Q11787260",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Cracow_Medical_Society_house%2C_4_Radziwillowska_street%2CKrakow%2CPoland.JPG/960px-Cracow_Medical_Society_house%2C_4_Radziwillowska_street%2CKrakow%2CPoland.JPG",
+    "w": 800,
+    "h": 577,
+    "by": "Zygmunt Put",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cracow_Medical_Society_house,_4_Radziwillowska_street,Krakow,Poland.JPG"
+   }
+  },
+  {
+   "id": "n7783966265",
+   "name": {
+    "de": "Königsschloss Łobzów",
+    "tr": "Pałac Królewski w Łobzowie",
+    "en": "Pałac Królewski na Łobzowie"
+   },
+   "lat": 50.07557,
+   "lon": 19.90926,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 27,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11814791",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/%C5%81obz%C3%B3w333.jpg/960px-%C5%81obz%C3%B3w333.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Ricardo77",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C5%81obz%C3%B3w333.jpg"
+   }
+  },
+  {
+   "id": "w30807865",
+   "name": {
+    "de": "Celestat-Palais Krakau",
+    "tr": "Celestat",
+    "en": "Celestat"
+   },
+   "lat": 50.06545,
+   "lon": 19.94937,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "We-Su 10:00-17:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://muzeumkrakowa.pl/oddzialy/celestat",
+   "wikidata": "Q9185653",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Celestat-ParkStrzelecki-POL%2C_Krak%C3%B3w.jpg/960px-Celestat-ParkStrzelecki-POL%2C_Krak%C3%B3w.jpg",
+    "w": 800,
+    "h": 500,
+    "by": "Mach240390",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Celestat-ParkStrzelecki-POL,_Krak%C3%B3w.jpg"
+   }
+  },
+  {
+   "id": "w39357530",
+   "name": {
+    "de": "Kasimirkirche",
+    "tr": "Prens Kazimierz Kilisesi",
+    "en": "Church of St. Casimir the Prince"
+   },
+   "lat": 50.06487,
+   "lon": 19.93625,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 54,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5117212",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Church_of_Saint_Casimir_Jagiellon_and_Franciscan_convent%2C_4_Reformacka_street%2C_Old_Town%2C_Krakow%2C_Poland.jpg/960px-Church_of_Saint_Casimir_Jagiellon_and_Franciscan_convent%2C_4_Reformacka_street%2C_Old_Town%2C_Krakow%2C_Poland.jpg",
+    "w": 800,
+    "h": 526,
+    "by": "Zygmunt Put Zetpe0202",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Casimir_Jagiellon_and_Franciscan_convent,_4_Reformacka_street,_Old_Town,_Krakow,_Poland.jpg"
+   }
+  },
+  {
+   "id": "w39357572",
+   "name": {
+    "de": "Pałac Pod Krzysztofory",
+    "tr": "Krzysztofory Sarayı",
+    "en": "Krzysztofory Palace"
+   },
+   "lat": 50.06288,
+   "lon": 19.93622,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 53,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11749876",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Pod_Krzysztofory_Palace%2C_35_Main_Market_square%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg/960px-Pod_Krzysztofory_Palace%2C_35_Main_Market_square%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "w": 800,
+    "h": 514,
+    "by": "Zygmunt Put Zetpe0202",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pod_Krzysztofory_Palace,_35_Main_Market_square,_Old_Town,_Krak%C3%B3w,_Poland.jpg"
+   }
+  },
+  {
+   "id": "w39407996",
+   "name": {
+    "de": "Bernhardinerkirche",
+    "tr": "Bernardino da Siena Kilisesi (Kraków)",
+    "en": "Church of St. Bernard of Siena in Kraków"
+   },
+   "lat": 50.05342,
+   "lon": 19.93833,
+   "cats": [
+    "religion"
+   ],
+   "pop": 54,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.bernardyni.com.pl/",
+   "wikidata": "Q11746605",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/20200516_Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Bernardyna_w_Krakowie_0857_9952_DxO.jpg/960px-20200516_Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Bernardyna_w_Krakowie_0857_9952_DxO.jpg",
+    "w": 800,
+    "h": 946,
+    "by": "Jakub Hałun",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20200516_Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Bernardyna_w_Krakowie_0857_9952_DxO.jpg"
+   }
+  },
+  {
+   "id": "w125099334",
+   "name": {
+    "de": "Loreto-Haus",
+    "tr": "Loreto Şapeli Kraków",
+    "en": "Loreto chapel in Kraków"
+   },
+   "lat": 50.06209,
+   "lon": 19.93025,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9209669",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Domek_loreta%C5%84ski_Krak%C3%B3w_kapucyni.JPG/960px-Domek_loreta%C5%84ski_Krak%C3%B3w_kapucyni.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "user:Cancre",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Domek_loreta%C5%84ski_Krak%C3%B3w_kapucyni.JPG"
+   }
+  },
+  {
+   "id": "w137276375",
+   "name": {
+    "de": "Benediktkirche",
+    "tr": "Kraków Benedictus Kilisesi",
+    "en": "Church of St. Benedict in Kraków"
+   },
+   "lat": 50.04332,
+   "lon": 19.95719,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": "Jun-Sep: Sa 10:00-13:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.diecezja.pl/parafie/lista-parafii/7-krakow---podgorze/parafia-sw-jozefa.html",
+   "wikidata": "Q11746601",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/St._Benedict_of_Nursia_Church%2C_Stawarza_Street%2C_Podg%C3%B3rze%2C_Krak%C3%B3w%2C_Poland.jpg/960px-St._Benedict_of_Nursia_Church%2C_Stawarza_Street%2C_Podg%C3%B3rze%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "w": 800,
+    "h": 496,
+    "by": "Jeremiah Z. Cockroach",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Benedict_of_Nursia_Church,_Stawarza_Street,_Podg%C3%B3rze,_Krak%C3%B3w,_Poland.jpg"
+   }
+  },
+  {
+   "id": "w138025140",
+   "name": {
+    "de": "Sankt-Kreuz-Kirche",
+    "tr": "Kraków Kutsal Haç Kilisesi",
+    "en": "Church of the Holy Cross, Krakow"
+   },
+   "lat": 50.06337,
+   "lon": 19.94333,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.krzyzkrakow.pl/",
+   "wikidata": "Q11746269",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Church_of_the_Holy_Cross_in_Krak%C3%B3w.JPG/960px-Church_of_the_Holy_Cross_in_Krak%C3%B3w.JPG",
+    "w": 800,
+    "h": 1372,
+    "by": "Cancre",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Church_of_the_Holy_Cross_in_Krak%C3%B3w.JPG"
+   }
+  },
+  {
+   "id": "w152137708",
+   "name": {
+    "de": "Muzeum Etnograficzne (Dom Esterki)",
+    "tr": "Muzeum Etnograficzne (Dom Esterki)",
+    "en": "Esterka house"
+   },
+   "lat": 50.04776,
+   "lon": 19.94383,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://etnomuzeum.eu/lokalizacje/dom-esterki",
+   "wikidata": "Q9209287",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Ethnographic_Museum_%E2%80%9CEsterka_House%E2%80%9D%2C_46_Krakowska_street%2C_Kazimierz%2C_Krak%C3%B3w%2C_Poland.jpg/960px-Ethnographic_Museum_%E2%80%9CEsterka_House%E2%80%9D%2C_46_Krakowska_street%2C_Kazimierz%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "w": 800,
+    "h": 480,
+    "by": "Zygmunt Put",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ethnographic_Museum_%E2%80%9CEsterka_House%E2%80%9D,_46_Krakowska_street,_Kazimierz,_Krak%C3%B3w,_Poland.jpg"
+   }
+  },
+  {
+   "id": "w242682567",
+   "name": {
+    "de": "Pater Bernatek Brücke",
+    "tr": "Kładka Ojca Bernatka",
+    "en": "Father Bernatek bridge"
+   },
+   "lat": 50.04656,
+   "lon": 19.9475,
+   "cats": [
+    "monument"
+   ],
+   "pop": 27,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://kob.allbridges.eu",
+   "wikidata": "Q11752074",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Bernatek_foot-bridge_%28night%29%2CKrakow%2CPoland.jpg/960px-Bernatek_foot-bridge_%28night%29%2CKrakow%2CPoland.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Zygmunt Put",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bernatek_foot-bridge_(night),Krakow,Poland.jpg"
+   }
+  },
+  {
+   "id": "r1801655",
+   "name": {
+    "de": "Bastion III \"Kleparz\"",
+    "tr": "Bastion III \"Kleparz\"",
+    "en": "Bastion III Kleparz"
+   },
+   "lat": 50.07502,
+   "lon": 19.9378,
+   "cats": [
+    "history"
+   ],
+   "pop": 41,
+   "visit": 40,
+   "hours": "off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4868350",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Festung_Krakau_-_Kleparz.JPG/960px-Festung_Krakau_-_Kleparz.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Pudelek",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Festung_Krakau_-_Kleparz.JPG"
+   }
+  },
+  {
+   "id": "r4140068",
+   "name": {
+    "de": "Dawny ratusz miasta Podgórza",
+    "tr": "Dawny ratusz miasta Podgórza",
+    "en": "New Town Hall of Podgorze in Kraków"
+   },
+   "lat": 50.04474,
+   "lon": 19.95008,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 27,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9304306",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Podgorze_City_Hall_%28new%29%2C_Podgorze%2CKrakow%2CPoland.JPG/960px-Podgorze_City_Hall_%28new%29%2C_Podgorze%2CKrakow%2CPoland.JPG",
+    "w": 800,
+    "h": 546,
+    "by": "Zygmunt Put Zetpe0202",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Podgorze_City_Hall_(new),_Podgorze,Krakow,Poland.JPG"
+   }
+  },
+  {
+   "id": "w33291026",
+   "name": {
+    "de": "Bazylika Świętego Michała Archanioła i Świętego Stanisława Biskupa",
+    "tr": "Bazylika Świętego Michała Archanioła i Świętego Stanisława Biskupa",
+    "en": "Bazylika Świętego Michała Archanioła i Świętego Stanisława Biskupa"
+   },
+   "lat": 50.04824,
+   "lon": 19.93764,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 56,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://skalka.paulini.pl/",
+   "wikidata": "Q1420580",
+   "img": null
+  },
+  {
+   "id": "w39357541",
+   "name": {
+    "de": "Kościół pw. Świętej Anny",
+    "tr": "Kościół pw. Świętej Anny",
+    "en": "Kościół pw. Świętej Anny"
+   },
+   "lat": 50.0624,
+   "lon": 19.93352,
+   "cats": [
+    "religion"
+   ],
+   "pop": 55,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://kolegiata-anna.pl/",
+   "wikidata": "Q1126134",
+   "img": null
+  },
+  {
+   "id": "w243432610",
+   "name": {
+    "de": "Bazylika Przenajświętszej Trójcy",
+    "tr": "Bazylika Przenajświętszej Trójcy",
+    "en": "Bazylika Przenajświętszej Trójcy"
+   },
+   "lat": 50.0593,
+   "lon": 19.93955,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 54,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://krakow.dominikanie.pl/",
+   "wikidata": "Q1237964",
+   "img": null
+  },
+  {
+   "id": "n1617943506",
+   "name": {
+    "de": "Salwator",
+    "tr": "Salwator",
+    "en": "Salwator"
+   },
+   "lat": 50.05284,
+   "lon": 19.91297,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9333035",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Bl._Bronislava_street%2C_Salwator%2C_Krakow%2C_Poland.jpg/960px-Bl._Bronislava_street%2C_Salwator%2C_Krakow%2C_Poland.jpg",
+    "w": 800,
+    "h": 526,
+    "by": "Zygmunt Put Zetpe0202",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bl._Bronislava_street,_Salwator,_Krakow,_Poland.jpg"
+   }
+  },
+  {
+   "id": "n2078088568",
+   "name": {
+    "de": "Dąbie",
+    "tr": "Dąbie",
+    "en": "Dąbie"
+   },
+   "lat": 50.05944,
+   "lon": 19.97914,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q28675866",
+   "img": null
+  },
+  {
+   "id": "n2319751946",
+   "name": {
+    "de": "Muzeum Ogrodu Botanicznego UJ",
+    "tr": "Muzeum Ogrodu Botanicznego UJ",
+    "en": "Muzeum Ogrodu Botanicznego UJ"
+   },
+   "lat": 50.0636,
+   "lon": 19.95597,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Th,Fr 10:00-14:00; Su 11:00-15:00; Oct 15-Apr 15 off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://ogrod.uj.edu.pl/ogrod/ekspozycja-muzealna",
+   "wikidata": "Q11787105",
+   "img": null
+  },
+  {
+   "id": "n4002989037",
+   "name": {
+    "de": "Muzeum Geologiczne WGGiOŚ AGH",
+    "tr": "Muzeum Geologiczne WGGiOŚ AGH",
+    "en": "AGH Geological Museum"
+   },
+   "lat": 50.06414,
+   "lon": 19.92314,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.geol.agh.edu.pl/~muzeum/index.php",
+   "wikidata": "Q11786979",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Gmach_g%C5%82%C3%B3wny_AGH.jpg/960px-Gmach_g%C5%82%C3%B3wny_AGH.jpg",
+    "w": 800,
+    "h": 548,
+    "by": "Maciej Talar / KSAF AGH",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gmach_g%C5%82%C3%B3wny_AGH.jpg"
+   }
+  },
+  {
+   "id": "n6958500807",
+   "name": {
+    "de": "Muzeum AGH",
+    "tr": "Muzeum AGH",
+    "en": "Muzeum AGH"
+   },
+   "lat": 50.06603,
+   "lon": 19.9222,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://historia.agh.edu.pl/wiki/Muzeum_AGH",
+   "wikidata": "Q11786993",
+   "img": null
+  },
+  {
+   "id": "n7124892831",
+   "name": {
+    "de": "Krzemionki Zakrzowskie",
+    "tr": "Krzemionki Zakrzowskie",
+    "en": "Krzemionki Zakrzowskie"
+   },
+   "lat": 50.04135,
+   "lon": 19.90406,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 24,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11748964",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Krzemionki_Zakrzowskie_DK47.jpg/960px-Krzemionki_Zakrzowskie_DK47.jpg",
+    "w": 800,
+    "h": 333,
+    "by": "Jerzy Opioła",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Krzemionki_Zakrzowskie_DK47.jpg"
+   }
+  },
+  {
+   "id": "n12520473032",
+   "name": {
+    "de": "Brama Rzeźnicza w Krakowie",
+    "tr": "Brama Rzeźnicza w Krakowie",
+    "en": "Brama Rzeźnicza w Krakowie"
+   },
+   "lat": 50.06091,
+   "lon": 19.94328,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 24,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9178822",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Pozosta%C5%82o%C5%9Bci_Bramy_Rze%C5%BAniczej_w_Krakowie_%28Gr%C3%B3dek%29.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Grzegorz B.",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pozosta%C5%82o%C5%9Bci_Bramy_Rze%C5%BAniczej_w_Krakowie_(Gr%C3%B3dek).JPG"
+   }
+  },
+  {
+   "id": "w25517366",
+   "name": {
+    "de": "Park Planty Floriana Nowackiego",
+    "tr": "Park Planty Floriana Nowackiego",
+    "en": "Florian Nowacki Planty Park in Kraków"
+   },
+   "lat": 50.04355,
+   "lon": 19.94287,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 24,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11819429",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Florian_Nowacki_Planty_Park%2C_Emil_Serkowski_square%2C_Podg%C3%B3rze%2C_Krakow%2C_Poland.jpg/960px-Florian_Nowacki_Planty_Park%2C_Emil_Serkowski_square%2C_Podg%C3%B3rze%2C_Krakow%2C_Poland.jpg",
+    "w": 800,
+    "h": 509,
+    "by": "Zygmunt Put Zetpe0202",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Florian_Nowacki_Planty_Park,_Emil_Serkowski_square,_Podg%C3%B3rze,_Krakow,_Poland.jpg"
+   }
+  },
+  {
+   "id": "w30825094",
+   "name": {
+    "de": "Białoprądnicki-Palais Krakau",
+    "tr": "Białoprądnicki Konağı",
+    "en": "Białoprądnicki Manor House"
+   },
+   "lat": 50.09283,
+   "lon": 19.94092,
+   "cats": [
+    "monument"
+   ],
+   "pop": 24,
+   "visit": 25,
+   "hours": "Mo-Fr 08:00-16:00",
+   "week": [
+    [
+     [
+      480,
+      960
+     ]
+    ],
+    [
+     [
+      480,
+      960
+     ]
+    ],
+    [
+     [
+      480,
+      960
+     ]
+    ],
+    [
+     [
+      480,
+      960
+     ]
+    ],
+    [
+     [
+      480,
+      960
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://dworek.eu/",
+   "wikidata": "Q9186321",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/DworekBia%C5%82opr%C4%85dnicki-Pr%C4%85dnikBia%C5%82y-POL%2C_Krak%C3%B3w.jpg/960px-DworekBia%C5%82opr%C4%85dnicki-Pr%C4%85dnikBia%C5%82y-POL%2C_Krak%C3%B3w.jpg",
+    "w": 800,
+    "h": 480,
+    "by": "Mach240390",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DworekBia%C5%82opr%C4%85dnicki-Pr%C4%85dnikBia%C5%82y-POL,_Krak%C3%B3w.jpg"
+   }
+  },
+  {
+   "id": "w85151343",
+   "name": {
+    "de": "Adelsturm",
+    "tr": "Baszta Szlachecka",
+    "en": "Wawel Nobility Tower"
+   },
+   "lat": 50.05347,
+   "lon": 19.93568,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 24,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11687514",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/BasztaSzlacheckaPOL%2C_Krak%C3%B3w%2C_Wawel.jpg/960px-BasztaSzlacheckaPOL%2C_Krak%C3%B3w%2C_Wawel.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Mach240390",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:BasztaSzlacheckaPOL,_Krak%C3%B3w,_Wawel.jpg"
+   }
+  },
+  {
+   "id": "w87527975",
+   "name": {
+    "de": "Muzeum Politechniki Krakowskiej",
+    "tr": "Kraków Politeknik Üniversitesi Müzesi",
+    "en": "Muzeum Politechniki Krakowskiej"
+   },
+   "lat": 50.07269,
+   "lon": 19.94342,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16580041",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Muzeum_Politechniki_Krakowskiej.jpg/960px-Muzeum_Politechniki_Krakowskiej.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Sadads",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Muzeum_Politechniki_Krakowskiej.jpg"
+   }
+  },
+  {
+   "id": "w138515650",
+   "name": {
+    "de": "Thomaskirche",
+    "tr": "Aziz Tomas Kilisesi",
+    "en": "Church of St. Thomas the Apostle"
+   },
+   "lat": 50.06247,
+   "lon": 19.94075,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://kanoniczki.pl/kosciol-sw-tomasza-apostola/",
+   "wikidata": "Q11747503",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Thomas_the_Apostle_Church%2C_12_Szpitalna_str%2C_Old_Town%2C_Krakow%2C_Poland.jpg/960px-Thomas_the_Apostle_Church%2C_12_Szpitalna_str%2C_Old_Town%2C_Krakow%2C_Poland.jpg",
+    "w": 800,
+    "h": 1024,
+    "by": "Zygmunt Put Zetpe0202",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Thomas_the_Apostle_Church,_12_Szpitalna_str,_Old_Town,_Krakow,_Poland.jpg"
+   }
+  },
+  {
+   "id": "w233355236",
+   "name": {
+    "de": "Kościół pw. Błogosławionej Anieli Salawy",
+    "tr": "Aniela Salawa Kilisesi",
+    "en": "Blessed Aniela Salawa church in Kraków"
+   },
+   "lat": 50.0768,
+   "lon": 19.91645,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://anielasalawa.pl/",
+   "wikidata": "Q11746017",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Ko%C5%9Bci%C3%B3%C5%82_Anieli_Salawy_w_Krakowie.jpg/960px-Ko%C5%9Bci%C3%B3%C5%82_Anieli_Salawy_w_Krakowie.jpg",
+    "w": 800,
+    "h": 1066,
+    "by": "user:Cancre",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_Anieli_Salawy_w_Krakowie.jpg"
+   }
+  },
+  {
+   "id": "w302622201",
+   "name": {
+    "de": "Theresienkirche",
+    "tr": "Kościół pw. Świętej Teresy od Jezusa i Świętego Jana od Krzyża",
+    "en": "Saint Teresa of Ávila church in Kraków"
+   },
+   "lat": 50.06369,
+   "lon": 19.95285,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11747496",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Church_of_Saint_Teresa%2C_Krak%C3%B3w.JPG/960px-Church_of_Saint_Teresa%2C_Krak%C3%B3w.JPG",
+    "w": 800,
+    "h": 632,
+    "by": "Cancre",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Teresa,_Krak%C3%B3w.JPG"
+   }
+  },
+  {
+   "id": "w1306741966",
+   "name": {
+    "de": "Diabelski Most",
+    "tr": "Diabelski Most",
+    "en": "Diabelski Most in Kraków"
+   },
+   "lat": 50.05331,
+   "lon": 19.90111,
+   "cats": [
+    "monument"
+   ],
+   "pop": 24,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9206783",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/I_WW%2C_Austro-Hungarian_fortifications-Krakow_Fortress%2C_Devil%27s_Bridge%2C_Malczewskiego_street%2C_Krakow%2C_Poland_.jpg/960px-I_WW%2C_Austro-Hungarian_fortifications-Krakow_Fortress%2C_Devil%27s_Bridge%2C_Malczewskiego_street%2C_Krakow%2C_Poland_.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Zygmunt Put Zetpe0202",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:I_WW,_Austro-Hungarian_fortifications-Krakow_Fortress,_Devil%27s_Bridge,_Malczewskiego_street,_Krakow,_Poland_.jpg"
+   }
+  },
+  {
+   "id": "r2702585",
+   "name": {
+    "de": "Zbaraski-Palais",
+    "tr": "Zbaraski Sarayı",
+    "en": "Zbaraski Palace in Kraków"
+   },
+   "lat": 50.0607,
+   "lon": 19.93665,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 24,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11814892",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Pa%C5%82ac_Zbaraskich%2C_Krak%C3%B3w.JPG/960px-Pa%C5%82ac_Zbaraskich%2C_Krak%C3%B3w.JPG",
+    "w": 800,
+    "h": 760,
+    "by": "Cancre",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_Zbaraskich,_Krak%C3%B3w.JPG"
+   }
+  },
+  {
+   "id": "r16876582",
+   "name": {
+    "de": "Miasteczko Studenckie AGH",
+    "tr": "Miasteczko Studenckie AGH",
+    "en": "Miasteczko Studenckie AGH"
+   },
+   "lat": 50.06854,
+   "lon": 19.90447,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.miasteczko.agh.edu.pl/",
+   "wikidata": "Q11778268",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Miasteczko_studenckie_AGH.JPG/960px-Miasteczko_studenckie_AGH.JPG",
+    "w": 800,
+    "h": 532,
+    "by": "Krk4Ever",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Miasteczko_studenckie_AGH.JPG"
+   }
+  },
+  {
+   "id": "r17027311",
+   "name": {
+    "de": "Kleinpolnischen Wissenschaftszentrums Cogiteon",
+    "tr": "Małopolskie Centrum Nauki Cogiteon",
+    "en": "Małopolska Science Center Cogiteon"
+   },
+   "lat": 50.08558,
+   "lon": 19.99044,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Tu-Th 09:00-17:00; Fr-Su 09:00-19:00; PH off",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.cogiteon.pl/",
+   "wikidata": "Q56338423",
+   "img": null
+  },
+  {
+   "id": "n472032760",
+   "name": {
+    "de": "Muzeum Przyrodnicze PAN",
+    "tr": "Muzeum Przyrodnicze PAN",
+    "en": "Muzeum Przyrodnicze PAN"
+   },
+   "lat": 50.05547,
+   "lon": 19.94151,
+   "cats": [
+    "museum"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": "Tu-Fr 09:00-15:00; Sa, Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      900
+     ]
+    ],
+    [
+     [
+      540,
+      900
+     ]
+    ],
+    [
+     [
+      540,
+      900
+     ]
+    ],
+    [
+     [
+      540,
+      900
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://isez.pan.krakow.pl/muzeum.html",
+   "wikidata": "Q16580065",
+   "img": null
+  },
+  {
+   "id": "n9845902947",
+   "name": {
+    "de": "Skarbiec Koronny",
+    "tr": "Skarbiec Koronny",
+    "en": "Skarbiec Koronny"
+   },
+   "lat": 50.05482,
+   "lon": 19.93693,
+   "cats": [
+    "museum"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://wawel.krakow.pl/wystawa-stala/skarbiec-koronny",
+   "wikidata": "Q9337658",
+   "img": null
+  },
+  {
+   "id": "n3545259938",
+   "name": {
+    "de": "Muzeum Paleobotaniczne UJ",
+    "tr": "Muzeum Paleobotaniczne UJ",
+    "en": "Muzeum Paleobotaniczne UJ"
+   },
+   "lat": 50.0644,
+   "lon": 19.95739,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ib.uj.edu.pl/instytut/muzeum",
+   "wikidata": "Q11787114",
+   "img": null
+  },
+  {
+   "id": "n4281228578",
+   "name": {
+    "de": "Muzeum i Archiwum Marii Angeli Truszkowskiej",
+    "tr": "Muzeum i Archiwum Marii Angeli Truszkowskiej",
+    "en": "Muzeum i Archiwum Marii Angeli Truszkowskiej"
+   },
+   "lat": 50.06137,
+   "lon": 19.94171,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Tu 14:00-17:00; We-Fr 10:00-14:00",
+   "week": [
+    [],
+    [
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.muzeum-mat.cssf.opoka.org.pl/",
+   "wikidata": "Q11787298",
+   "img": null
+  },
+  {
+   "id": "n2075922403",
+   "name": {
+    "de": "Półwsie Zwierzynieckie",
+    "tr": "Półwsie Zwierzynieckie",
+    "en": "Półwsie Zwierzynieckie"
+   },
+   "lat": 50.05517,
+   "lon": 19.91897,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 21,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11832359",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Polwsie_Zwierzynieckie%2Cview_from_NW%2CKrakow%2CPoland.jpg/960px-Polwsie_Zwierzynieckie%2Cview_from_NW%2CKrakow%2CPoland.jpg",
+    "w": 800,
+    "h": 386,
+    "by": "Zygmunt Put Zetpe0202",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Polwsie_Zwierzynieckie,view_from_NW,Krakow,Poland.jpg"
+   }
+  },
+  {
+   "id": "w25070800",
+   "name": {
+    "de": "Stary Kleparz",
+    "tr": "Stary Kleparz",
+    "en": "Market Square in Kleparz, Kraków"
+   },
+   "lat": 50.06736,
+   "lon": 19.94103,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 21,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.starykleparz.com/",
+   "wikidata": "Q9324454",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Kleparski_Market_Square_%28view_from_S%29%2C_Krak%C3%B3w%2C_Poland.jpg/960px-Kleparski_Market_Square_%28view_from_S%29%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "w": 800,
+    "h": 378,
+    "by": "Zygmunt Put Zetpe0202",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kleparski_Market_Square_(view_from_S),_Krak%C3%B3w,_Poland.jpg"
+   }
+  },
+  {
+   "id": "w25767937",
+   "name": {
+    "de": "Rynek Dębnicki",
+    "tr": "Rynek Dębnicki",
+    "en": "Dębnicki Market Square in Kraków"
+   },
+   "lat": 50.05167,
+   "lon": 19.92702,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 21,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9324446",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Debnicki_Market_Square%2C_Debniki%2C_Krakow%2C_Poland.jpg/960px-Debnicki_Market_Square%2C_Debniki%2C_Krakow%2C_Poland.jpg",
+    "w": 800,
+    "h": 446,
+    "by": "Zygmunt Put Zetpe0202",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Debnicki_Market_Square,_Debniki,_Krakow,_Poland.jpg"
+   }
+  },
+  {
+   "id": "w26532982",
+   "name": {
+    "de": "Park Kleparski",
+    "tr": "Park Kleparski",
+    "en": "Kleparski Park in Kraków"
+   },
+   "lat": 50.07667,
+   "lon": 19.93802,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 21,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11811366",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Krak%C3%B3w_Park_Kleparski_2012-06-02_072.jpg/960px-Krak%C3%B3w_Park_Kleparski_2012-06-02_072.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "APN-PL",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_Park_Kleparski_2012-06-02_072.jpg"
+   }
+  },
+  {
+   "id": "w39393926",
+   "name": {
+    "de": "Park im. Wisławy Szymborskiej",
+    "tr": "Park im. Wisławy Szymborskiej",
+    "en": "Park im. Wisławy Szymborskiej"
+   },
+   "lat": 50.06529,
+   "lon": 19.92902,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 21,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q120717301",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/ParkIm.Wis%C5%82awySzymborskiej-Og%C3%B3lnyWidokNaWsch%C3%B3d-Piasek-POL%2C_Krak%C3%B3w.jpg/960px-ParkIm.Wis%C5%82awySzymborskiej-Og%C3%B3lnyWidokNaWsch%C3%B3d-Piasek-POL%2C_Krak%C3%B3w.jpg",
+    "w": 800,
+    "h": 507,
+    "by": "Mach240390",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ParkIm.Wis%C5%82awySzymborskiej-Og%C3%B3lnyWidokNaWsch%C3%B3d-Piasek-POL,_Krak%C3%B3w.jpg"
+   }
+  },
+  {
+   "id": "w44518401",
+   "name": {
+    "de": "Park Świętego Wincentego á Paulo",
+    "tr": "Park Świętego Wincentego á Paulo",
+    "en": "Park Świętego Wincentego á Paulo"
+   },
+   "lat": 50.07047,
+   "lon": 19.91222,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 21,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11811612",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/St._Vincent_de_Paul_Park%2C_Misjonarska_street%2C_Krakow%2C_Poland.JPG/960px-St._Vincent_de_Paul_Park%2C_Misjonarska_street%2C_Krakow%2C_Poland.JPG",
+    "w": 800,
+    "h": 500,
+    "by": "Zygmunt Put Zetpe0202",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Vincent_de_Paul_Park,_Misjonarska_street,_Krakow,_Poland.JPG"
+   }
+  },
+  {
+   "id": "w136788901",
+   "name": {
+    "de": "Bonarka",
+    "tr": "Rezerwat geologiczny \"Bonarka\"",
+    "en": "Nature reserve Bonarka"
+   },
+   "lat": 50.02943,
+   "lon": 19.95947,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 21,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11834487",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Rezerwat_Bonarka_a1.jpg/960px-Rezerwat_Bonarka_a1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Jerzy Opioła (Selso)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rezerwat_Bonarka_a1.jpg"
+   }
+  },
+  {
+   "id": "w200814803",
+   "name": {
+    "de": "Posamenterturm",
+    "tr": "Baszta Pasamoników",
+    "en": "Haberdasher Tower in Kraków"
+   },
+   "lat": 50.06474,
+   "lon": 19.94224,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 21,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9166818",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Baszta_Pasamonikow_w_Krakowie.jpg/960px-Baszta_Pasamonikow_w_Krakowie.jpg",
+    "w": 800,
+    "h": 1348,
+    "by": "ImreKiss",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Baszta_Pasamonikow_w_Krakowie.jpg"
+   }
+  },
+  {
+   "id": "w233355237",
+   "name": {
+    "de": "Stephanskirche",
+    "tr": "Aziz Stephanus Kilisesi (Kraków)",
+    "en": "Church of St. Stephen in Kraków"
+   },
+   "lat": 50.07163,
+   "lon": 19.92712,
+   "cats": [
+    "religion"
+   ],
+   "pop": 21,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.swszczepan.org",
+   "wikidata": "Q11747484",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/St_Stephen_face2.jpg/960px-St_Stephen_face2.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "(Nemuri)",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Stephen_face2.jpg"
+   }
+  },
+  {
+   "id": "w233371573",
+   "name": {
+    "de": "Kościół pw. Świętego Stanisława Kostki",
+    "tr": "Stanislaus Kostka Kilisesi (Kraków)",
+    "en": "Church of St. Stanislaus Kostka in Kraków"
+   },
+   "lat": 50.04971,
+   "lon": 19.92722,
+   "cats": [
+    "religion"
+   ],
+   "pop": 21,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11747448",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/StStanislaus_Kostka_Church%2C_6_Konfederacka_street%2CDebniki%2CKrakow%2CPoland.jpg/960px-StStanislaus_Kostka_Church%2C_6_Konfederacka_street%2CDebniki%2CKrakow%2CPoland.jpg",
+    "w": 800,
+    "h": 567,
+    "by": "Zygmunt Put Zetpe0202",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:StStanislaus_Kostka_Church,_6_Konfederacka_street,Debniki,Krakow,Poland.jpg"
+   }
+  },
+  {
+   "id": "w237880616",
+   "name": {
+    "de": "Skałki Twardowskiego",
+    "tr": "Skałki Twardowskiego",
+    "en": "Skałki Twardowskiego"
+   },
+   "lat": 50.04036,
+   "lon": 19.9062,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 21,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9337783",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Ska%C5%82ki_Twardowskiego_w_Krakowie.jpg/960px-Ska%C5%82ki_Twardowskiego_w_Krakowie.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "User:Mgieuka~commonswiki",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ska%C5%82ki_Twardowskiego_w_Krakowie.jpg"
+   }
+  },
+  {
+   "id": "w512161274",
+   "name": {
+    "de": "Strzelecki-Park (Krakau)",
+    "tr": "Park Strzelecki",
+    "en": "Strzelecki Garden in Kraków"
+   },
+   "lat": 50.06614,
+   "lon": 19.95003,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 21,
+   "visit": 60,
+   "hours": "Apr 01-Oct 31 06:00-22:00; Nov 01-Mar 31 06:00-20:00",
+   "week": [
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11811515",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Strzelecki_garden%2C_aerial_view_2025%2C_Krak%C3%B3w%2C_Poland.jpg/960px-Strzelecki_garden%2C_aerial_view_2025%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Igor123121",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strzelecki_garden,_aerial_view_2025,_Krak%C3%B3w,_Poland.jpg"
+   }
+  },
+  {
+   "id": "n1516798709",
+   "name": {
+    "de": "Erzdiözese-Museum",
+    "tr": "Muzeum Archidiecezjalne",
+    "en": "Muzeum Archidiecezjalne"
+   },
+   "lat": 50.05609,
+   "lon": 19.9371,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.archimuzeum.pl/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1746708895",
+   "name": {
+    "de": "Lokomotywa AGH Ty2-559",
+    "tr": "Lokomotywa AGH Ty2-559",
+    "en": "Ty2-559"
+   },
+   "lat": 50.06735,
+   "lon": 19.91735,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11762474",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Krowodrza%2C_Krak%C3%B3w%2C_Poland_-_panoramio_%2824%29.jpg/960px-Krowodrza%2C_Krak%C3%B3w%2C_Poland_-_panoramio_%2824%29.jpg",
+    "w": 800,
+    "h": 530,
+    "by": "marek7400",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Krowodrza,_Krak%C3%B3w,_Poland_-_panoramio_(24).jpg"
+   }
+  },
+  {
+   "id": "n2078042005",
+   "name": {
+    "de": "Olsza II",
+    "tr": "Olsza II",
+    "en": "Olsza II"
+   },
+   "lat": 50.08142,
+   "lon": 19.96147,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 17,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11798095",
+   "img": null
+  },
+  {
+   "id": "n2591701792",
+   "name": {
+    "de": "Góra Świętej Bronisławy",
+    "tr": "Góra Świętej Bronisławy",
+    "en": "Góra Świętej Bronisławy"
+   },
+   "lat": 50.05517,
+   "lon": 19.89108,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q86659835",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Kkosciuszki.jpg",
+    "w": 800,
+    "h": 542,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kkosciuszki.jpg"
+   }
+  },
+  {
+   "id": "n2616212673",
+   "name": {
+    "de": "Muzeum Stanisława Wyspiańskiego",
+    "tr": "Muzeum Stanisława Wyspiańskiego",
+    "en": "Muzeum Stanisława Wyspiańskiego"
+   },
+   "lat": 50.06143,
+   "lon": 19.92914,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://mnk.pl/oddzial/mnk-wyspianski",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3118090440",
+   "name": {
+    "de": "Osiedle Ruczaj-Zaborze",
+    "tr": "Osiedle Ruczaj-Zaborze",
+    "en": "Osiedle Ruczaj-Zaborze"
+   },
+   "lat": 50.031,
+   "lon": 19.91937,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 17,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11800137",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Ruczaj_krajobraz_016.jpg/960px-Ruczaj_krajobraz_016.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Marcin Zieliński",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Ruczaj_krajobraz_016.jpg"
+   }
+  },
+  {
+   "id": "n5199949834",
+   "name": {
+    "de": "Żywe Muzeum Obwarzanka",
+    "tr": "Żywe Muzeum Obwarzanka",
+    "en": "Żywe Muzeum Obwarzanka"
+   },
+   "lat": 50.06663,
+   "lon": 19.94081,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Th 10:00-16:00; Fr-Su 09:30-17:30",
+   "week": [
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ],
+    [
+     [
+      570,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.muzeumobwarzanka.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n7056586723",
+   "name": {
+    "de": "Muzeum Elektroniki",
+    "tr": "Muzeum Elektroniki",
+    "en": "Muzeum Elektroniki"
+   },
+   "lat": 50.07506,
+   "lon": 19.93319,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-18:00; Sa 10:00-14:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.muzeumelektroniki.pl",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n7611477660",
+   "name": {
+    "de": "Muzeum Iluzji Krakil",
+    "tr": "Muzeum Iluzji Krakil",
+    "en": "Museum of Illusions"
+   },
+   "lat": 50.05781,
+   "lon": 19.93347,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-19:00; Sa-Su 10:00-20:00; PH off",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.krakil.pl/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n8811008954",
+   "name": {
+    "de": "Relikty fortu N-8 \"Łobzów\"",
+    "tr": "Relikty fortu N-8 \"Łobzów\"",
+    "en": "Infantry Fort 8 Łobzów"
+   },
+   "lat": 50.08282,
+   "lon": 19.90685,
+   "cats": [
+    "history"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9261765",
+   "img": null
+  },
+  {
+   "id": "n8811008955",
+   "name": {
+    "de": "Relikty fortu 9 \"Krowodrza\"",
+    "tr": "Relikty fortu 9 \"Krowodrza\"",
+    "en": "Fort 9 Krowodrza"
+   },
+   "lat": 50.08626,
+   "lon": 19.92115,
+   "cats": [
+    "history"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9261780",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Park_im_St_Wyspianskiego_w_Krakowie_2011-11-18.jpg/960px-Park_im_St_Wyspianskiego_w_Krakowie_2011-11-18.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "APN-PL",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Park_im_St_Wyspianskiego_w_Krakowie_2011-11-18.jpg"
+   }
+  },
+  {
+   "id": "n9455645942",
+   "name": {
+    "de": "MuFo Józefitów",
+    "tr": "MuFo Józefitów",
+    "en": "MuFo Józefitów"
+   },
+   "lat": 50.06999,
+   "lon": 19.92364,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-We, Sa 09:00-13:00; Th-Fr 15:00-19:00",
+   "week": [
+    [
+     [
+      540,
+      780
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ]
+    ],
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.mufo.krakow.pl/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n10573734931",
+   "name": {
+    "de": "Muzeum Dominikanów",
+    "tr": "Muzeum Dominikanów",
+    "en": "Muzeum Dominikanów"
+   },
+   "lat": 50.06013,
+   "lon": 19.93992,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Th 10:00-16:00; Fr 10:00-18:00; Sa 10:00-16:00",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://muzeumdominikanow.pl/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n10858062938",
+   "name": {
+    "de": "Womai",
+    "tr": "Womai",
+    "en": "Womai"
+   },
+   "lat": 50.06926,
+   "lon": 19.94492,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Fr 08:30-16:00; Sa-Su 10:00-20:00",
+   "week": [
+    [
+     [
+      510,
+      960
+     ]
+    ],
+    [
+     [
+      510,
+      960
+     ]
+    ],
+    [
+     [
+      510,
+      960
+     ]
+    ],
+    [
+     [
+      510,
+      960
+     ]
+    ],
+    [
+     [
+      510,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://womai.pl/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n10878069005",
+   "name": {
+    "de": "Kraków Pinball Museum",
+    "tr": "Kraków Pinball Museum",
+    "en": "Kraków Pinball Museum"
+   },
+   "lat": 50.05273,
+   "lon": 19.94001,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Th 14:00-21:00; Fr 14:00-22:00; Sa 12:00-22:00; Su 12:00-21:00",
+   "week": [
+    [
+     [
+      840,
+      1260
+     ]
+    ],
+    [
+     [
+      840,
+      1260
+     ]
+    ],
+    [
+     [
+      840,
+      1260
+     ]
+    ],
+    [
+     [
+      840,
+      1260
+     ]
+    ],
+    [
+     [
+      840,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.krakpin.com",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n11186611565",
+   "name": {
+    "de": "Muzeum Kata Kacia Nora",
+    "tr": "Muzeum Kata Kacia Nora",
+    "en": "Muzeum Kata Kacia Nora"
+   },
+   "lat": 50.0619,
+   "lon": 19.93548,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "10:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://kacianora.com.pl/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n11866642871",
+   "name": {
+    "de": "Muzeum Bursztynu",
+    "tr": "Muzeum Bursztynu",
+    "en": "Amber Museum"
+   },
+   "lat": 50.06283,
+   "lon": 19.93824,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://ambermuseum.eu/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12161657501",
+   "name": {
+    "de": "Muzeum Banksy",
+    "tr": "Muzeum Banksy",
+    "en": "Banksy Museum"
+   },
+   "lat": 50.05505,
+   "lon": 19.94793,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Su 11:00-19:00",
+   "week": [
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://muzeumbanksy.pl/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12269357071",
+   "name": {
+    "de": "Muzeum Kościuszkowskie",
+    "tr": "Muzeum Kościuszkowskie",
+    "en": "Muzeum Kościuszkowskie"
+   },
+   "lat": 50.05425,
+   "lon": 19.89379,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Su 09:00-18:00",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.kopieckosciuszki.pl/muzeum-kosciuszkowskie/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12320094259",
+   "name": {
+    "de": "Wawel Odzyskany",
+    "tr": "Wawel Odzyskany",
+    "en": "Wawel Odzyskany"
+   },
+   "lat": 50.05421,
+   "lon": 19.93395,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://wawel.krakow.pl/wystawa-stala/wawel-odzyskany-1",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12651963791",
+   "name": {
+    "de": "Centrum Interpretacji Niematerialnego Dziedzictwa Krakowa",
+    "tr": "Centrum Interpretacji Niematerialnego Dziedzictwa Krakowa",
+    "en": "Centrum Interpretacji Niematerialnego Dziedzictwa Krakowa"
+   },
+   "lat": 50.06329,
+   "lon": 19.94174,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://muzeumkrakowa.pl/oddzialy/centrum-interpretacji-niematerialnego-dziedzictwa-krakowa",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13379256001",
+   "name": {
+    "de": "Muzeum Tortur",
+    "tr": "Muzeum Tortur",
+    "en": "Muzeum Tortur"
+   },
+   "lat": 50.06275,
+   "lon": 19.93962,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-21:00",
+   "week": [
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://muzeumtortur.pl/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n14167899307",
+   "name": {
+    "de": "Bricks & Figs",
+    "tr": "Bricks & Figs",
+    "en": "Bricks & Figs"
+   },
+   "lat": 50.04477,
+   "lon": 19.95975,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://bricksandfigs.pl/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w26003892",
+   "name": {
+    "de": "Ogród Doświadczeń im. Stanisława Lema",
+    "tr": "Ogród Doświadczeń im. Stanisława Lema",
+    "en": "Stanisław Lem Experimental Garden"
+   },
+   "lat": 50.06817,
+   "lon": 19.99659,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": "Apr-Aug: Mo-Fr 09:00-19:00; Apr-Aug: Sa,Su 10:00-19:00; Sep-Oct: Mo-Fr 10:00-17:00; Sep-Oct: Sa,Su 10:00-19:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.ogroddoswiadczen.pl/",
+   "wikidata": "Q11796751",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Czy%C5%BCyny%2C_Krak%C3%B3w%2C_Poland_-_panoramio_%2831%29.jpg/960px-Czy%C5%BCyny%2C_Krak%C3%B3w%2C_Poland_-_panoramio_%2831%29.jpg",
+    "w": 800,
+    "h": 530,
+    "by": "marek7400",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Czy%C5%BCyny,_Krak%C3%B3w,_Poland_-_panoramio_(31).jpg"
+   }
+  },
+  {
+   "id": "w26344189",
+   "name": {
+    "de": "Bednarski-Park",
+    "tr": "Park im. Wojciecha Bednarskiego",
+    "en": "Bednarski Park in Kraków"
+   },
+   "lat": 50.04174,
+   "lon": 19.94924,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11811613",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/21/Krakow-Park_Bednarskiego.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Mariokol at Polish Wikipedia",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Krakow-Park_Bednarskiego.jpg"
+   }
+  },
+  {
+   "id": "w26534890",
+   "name": {
+    "de": "Park im. Tadeusza Kościuszki",
+    "tr": "Park im. Tadeusza Kościuszki",
+    "en": "Tadeusz Kościuszko Park in Kraków"
+   },
+   "lat": 50.0935,
+   "lon": 19.94163,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11811610",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Dworek_Bia%C5%82opr%C4%85dnicki_060.jpg/960px-Dworek_Bia%C5%82opr%C4%85dnicki_060.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Radosław Molski",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Dworek_Bia%C5%82opr%C4%85dnicki_060.jpg"
+   }
+  },
+  {
+   "id": "w39273160",
+   "name": {
+    "de": "Park Krowoderski",
+    "tr": "Park Krowoderski",
+    "en": "Krowoderski Park in Kraków"
+   },
+   "lat": 50.08902,
+   "lon": 19.92099,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11811378",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Park_Krowoderski_ogrod_jordanowski_2011-11-18.jpg/960px-Park_Krowoderski_ogrod_jordanowski_2011-11-18.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "APN-PL",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Park_Krowoderski_ogrod_jordanowski_2011-11-18.jpg"
+   }
+  },
+  {
+   "id": "w44135132",
+   "name": {
+    "de": "Park Jalu Kurka",
+    "tr": "Park Jalu Kurka",
+    "en": "Park Jalu Kurka"
+   },
+   "lat": 50.06979,
+   "lon": 19.94197,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": "06:00-22:00",
+   "week": [
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11811345",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Park_Jalu_Kurka.jpg/960px-Park_Jalu_Kurka.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Sadads",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Park_Jalu_Kurka.jpg"
+   }
+  },
+  {
+   "id": "w54118410",
+   "name": {
+    "de": "Park Tysiąclecia",
+    "tr": "Park Tysiąclecia",
+    "en": "Park Tysiąclecia"
+   },
+   "lat": 50.09046,
+   "lon": 19.99774,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11811528",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/ParkTysi%C4%85clecia-OsiedleTysi%C4%85clecia-POL%2C_Krak%C3%B3w.jpg/960px-ParkTysi%C4%85clecia-OsiedleTysi%C4%85clecia-POL%2C_Krak%C3%B3w.jpg",
+    "w": 800,
+    "h": 541,
+    "by": "Mach240390",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ParkTysi%C4%85clecia-OsiedleTysi%C4%85clecia-POL,_Krak%C3%B3w.jpg"
+   }
+  },
+  {
+   "id": "w54965742",
+   "name": {
+    "de": "Osiedle Oświecenia",
+    "tr": "Osiedle Oświecenia",
+    "en": "Osiedle Oświecenia"
+   },
+   "lat": 50.09164,
+   "lon": 19.99229,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 17,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11800009",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/OsiedleO%C5%9Bwiecenia-POL%2C_Krak%C3%B3w.jpg/960px-OsiedleO%C5%9Bwiecenia-POL%2C_Krak%C3%B3w.jpg",
+    "w": 800,
+    "h": 394,
+    "by": "Mach240390",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:OsiedleO%C5%9Bwiecenia-POL,_Krak%C3%B3w.jpg"
+   }
+  },
+  {
+   "id": "w57837227",
+   "name": {
+    "de": "Osiedle Tysiąclecia",
+    "tr": "Osiedle Tysiąclecia",
+    "en": "Osiedle Tysiąclecia"
+   },
+   "lat": 50.09136,
+   "lon": 20.00075,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 17,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11800235",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/OsiedleTysi%C4%85clecia-Bloki-POL%2C_Krak%C3%B3w.jpg/960px-OsiedleTysi%C4%85clecia-Bloki-POL%2C_Krak%C3%B3w.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Mach240390",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:OsiedleTysi%C4%85clecia-Bloki-POL,_Krak%C3%B3w.jpg"
+   }
+  },
+  {
+   "id": "w57837283",
+   "name": {
+    "de": "Osiedle Złotego Wieku",
+    "tr": "Osiedle Złotego Wieku",
+    "en": "Osiedle Złotego Wieku"
+   },
+   "lat": 50.09759,
+   "lon": 20.00052,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 17,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11800340",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/18/Zlotegowiekuwiezowce.jpg",
+    "w": 800,
+    "h": 455,
+    "by": "Nerel",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zlotegowiekuwiezowce.jpg"
+   }
+  },
+  {
+   "id": "w108219545",
+   "name": {
+    "de": "Fort 48 \"Batowice\"",
+    "tr": "Fort 48 \"Batowice\"",
+    "en": "Fort 48 Batowice"
+   },
+   "lat": 50.09995,
+   "lon": 19.99898,
+   "cats": [
+    "history"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11698452",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/FortArtyleryjski48-Batowice-POL%2C_Krak%C3%B3w.jpg/960px-FortArtyleryjski48-Batowice-POL%2C_Krak%C3%B3w.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Mach240390",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:FortArtyleryjski48-Batowice-POL,_Krak%C3%B3w.jpg"
+   }
+  },
+  {
+   "id": "w131340701",
+   "name": {
+    "de": "Bastion IVa \"Luneta Warszawska\"",
+    "tr": "Bastion IVa \"Luneta Warszawska\"",
+    "en": "Fort 12 (IVa) Warszawska Lunette"
+   },
+   "lat": 50.07803,
+   "lon": 19.94691,
+   "cats": [
+    "history"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9261775",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Krak%C3%B3w_Luneta_Warszawska_tradytor_by_Maire.jpg/960px-Krak%C3%B3w_Luneta_Warszawska_tradytor_by_Maire.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Maire",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_Luneta_Warszawska_tradytor_by_Maire.jpg"
+   }
+  },
+  {
+   "id": "w136414200",
+   "name": {
+    "de": "Fort reditowy 7 \"Za Rzeką\"",
+    "tr": "Fort reditowy 7 \"Za Rzeką\"",
+    "en": "Fort 7 Za Rzeką"
+   },
+   "lat": 50.08124,
+   "lon": 19.90177,
+   "cats": [
+    "history"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9261776",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Fort_nr_7_Bronowice_ul._Rydla_moa.JPG/960px-Fort_nr_7_Bronowice_ul._Rydla_moa.JPG",
+    "w": 800,
+    "h": 531,
+    "by": "Monochromatyczna",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Fort_nr_7_Bronowice_ul._Rydla_moa.JPG"
+   }
+  },
+  {
+   "id": "w184611522",
+   "name": {
+    "de": "Osiedle Dywizjonu 303",
+    "tr": "Osiedle Dywizjonu 303",
+    "en": "Osiedle Dywizjonu 303"
+   },
+   "lat": 50.0835,
+   "lon": 20.00708,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 17,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11799701",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/OsiedleDywizjonu303-POL%2C_Krak%C3%B3w.jpg/960px-OsiedleDywizjonu303-POL%2C_Krak%C3%B3w.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Mach240390",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:OsiedleDywizjonu303-POL,_Krak%C3%B3w.jpg"
+   }
+  },
+  {
+   "id": "w230301709",
+   "name": {
+    "de": "Ruiny fortu N-4 \"Błonia\"",
+    "tr": "Ruiny fortu N-4 \"Błonia\"",
+    "en": "Infantry Fort 4 Błonia"
+   },
+   "lat": 50.06261,
+   "lon": 19.90083,
+   "cats": [
+    "history"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9261763",
+   "img": null
+  },
+  {
+   "id": "w276312612",
+   "name": {
+    "de": "Park Zaczarowanej Dorożki",
+    "tr": "Park Zaczarowanej Dorożki",
+    "en": "Park Zaczarowanej Dorożki"
+   },
+   "lat": 50.08686,
+   "lon": 19.96595,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11811550",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/ParkZaczarowanejDoro%C5%BCki-Pr%C4%85dnikCzerwony-POL%2C_Krak%C3%B3w.jpg/960px-ParkZaczarowanejDoro%C5%BCki-Pr%C4%85dnikCzerwony-POL%2C_Krak%C3%B3w.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Mach240390",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ParkZaczarowanejDoro%C5%BCki-Pr%C4%85dnikCzerwony-POL,_Krak%C3%B3w.jpg"
+   }
+  },
+  {
+   "id": "w287391775",
+   "name": {
+    "de": "Ołtarz Trzech Tysiącleci",
+    "tr": "Ołtarz Trzech Tysiącleci",
+    "en": "The Altar of the Three Millenia"
+   },
+   "lat": 50.04893,
+   "lon": 19.93821,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11801532",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Altar_of_the_Three_Millennia%2C_2008_design._Wincenty_Ku%C4%87ma%2C_15_Ska%C5%82eczna_street%2C_Kazimierz%2C_Krak%C3%B3w%2C_Poland.jpg/960px-Altar_of_the_Three_Millennia%2C_2008_design._Wincenty_Ku%C4%87ma%2C_15_Ska%C5%82eczna_street%2C_Kazimierz%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "w": 800,
+    "h": 537,
+    "by": "Zygmunt Put",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Altar_of_the_Three_Millennia,_2008_design._Wincenty_Ku%C4%87ma,_15_Ska%C5%82eczna_street,_Kazimierz,_Krak%C3%B3w,_Poland.jpg"
+   }
+  },
+  {
+   "id": "w307078506",
+   "name": {
+    "de": "Muzeum Podgórza",
+    "tr": "Muzeum Podgórza",
+    "en": "Podgórze Museum"
+   },
+   "lat": 50.04252,
+   "lon": 19.96098,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "We-Su 10:00-17:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://muzeumkrakowa.pl/oddzialy/muzeum-podgorza",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w423699174",
+   "name": {
+    "de": "Staw Dąbski",
+    "tr": "Staw Dąbski",
+    "en": "Dąbski pond"
+   },
+   "lat": 50.06452,
+   "lon": 19.98595,
+   "cats": [
+    "park",
+    "nature",
+    "water"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q19401466",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/D%C4%85bski_pond%2C_Pokoju_Av%2C_D%C4%85bie%2C_Krak%C3%B3w%2C_Poland.jpg/960px-D%C4%85bski_pond%2C_Pokoju_Av%2C_D%C4%85bie%2C_Krak%C3%B3w%2C_Poland.jpg",
+    "w": 800,
+    "h": 400,
+    "by": "Zygmunt Put Zetpe0202",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:D%C4%85bski_pond,_Pokoju_Av,_D%C4%85bie,_Krak%C3%B3w,_Poland.jpg"
+   }
+  },
+  {
+   "id": "r4029850",
+   "name": {
+    "de": "Relikty bastionu V \"Lubicz\"",
+    "tr": "Relikty bastionu V \"Lubicz\"",
+    "en": "Bastion V Lubicz"
+   },
+   "lat": 50.06562,
+   "lon": 19.95946,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11687502",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Fort_Lubicz_Rondo_Mogilskie_2010.JPG/960px-Fort_Lubicz_Rondo_Mogilskie_2010.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Gagorski",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fort_Lubicz_Rondo_Mogilskie_2010.JPG"
+   }
+  },
+  {
+   "id": "r6055306",
+   "name": {
+    "de": "Zarys Bramy Szewskiej",
+    "tr": "Zarys Bramy Szewskiej",
+    "en": "Szewska Gate in Kraków"
+   },
+   "lat": 50.06335,
+   "lon": 19.93308,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9178831",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/BramaSzewska-DawnaLokalizacja-POL%2C_Krak%C3%B3w.jpg/960px-BramaSzewska-DawnaLokalizacja-POL%2C_Krak%C3%B3w.jpg",
+    "w": 800,
+    "h": 447,
+    "by": "Mach240390",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:BramaSzewska-DawnaLokalizacja-POL,_Krak%C3%B3w.jpg"
+   }
+  },
+  {
+   "id": "r19375790",
+   "name": {
+    "de": "St. Benedykt",
+    "tr": "Fort 31 „Benedykt”",
+    "en": "Fort 31 Benedykt"
+   },
+   "lat": 50.04275,
+   "lon": 19.95806,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16545690",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Krakow_Fort31_20070413_1756.jpg/960px-Krakow_Fort31_20070413_1756.jpg",
+    "w": 800,
+    "h": 602,
+    "by": "Jakub Hałun",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Krakow_Fort31_20070413_1756.jpg"
+   }
+  },
+  {
+   "id": "w39394967",
+   "name": {
+    "de": "Pałac Wołodkowiczów",
+    "tr": "Pałac Wołodkowiczów",
+    "en": "Pałac Wołodkowiczów"
+   },
+   "lat": 50.06516,
+   "lon": 19.94598,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 14,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11814887",
+   "img": null
+  },
+  {
+   "id": "r3915088",
+   "name": {
+    "de": "Plac Nowy",
+    "tr": "Plac Nowy",
+    "en": "Plac Nowy"
+   },
+   "lat": 50.05173,
+   "lon": 19.94495,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 14,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11008519",
+   "img": null
+  },
+  {
+   "id": "w136775298",
+   "name": {
+    "de": "Szaniec FS-25",
+    "tr": "Szaniec FS-25",
+    "en": "Szaniec FS-25"
+   },
+   "lat": 50.03437,
+   "lon": 19.92724,
+   "cats": [
+    "history"
+   ],
+   "pop": 12,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9350791",
+   "img": null
+  },
+  {
+   "id": "w301824574",
+   "name": {
+    "de": "Szaniec IS V-6",
+    "tr": "Szaniec IS V-6",
+    "en": "Szaniec IS V-6"
+   },
+   "lat": 50.09588,
+   "lon": 19.98474,
+   "cats": [
+    "history"
+   ],
+   "pop": 12,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q48843019",
+   "img": null
+  },
+  {
+   "id": "w389298299",
+   "name": {
+    "de": "Szaniec FS-3",
+    "tr": "Szaniec FS-3",
+    "en": "Szaniec FS-3"
+   },
+   "lat": 50.05653,
+   "lon": 19.8974,
+   "cats": [
+    "history"
+   ],
+   "pop": 12,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q30161381",
+   "img": null
+  },
+  {
+   "id": "w39247718",
+   "name": {
+    "de": "Jednostka Ratowniczo-Gaśnicza PSP nr 1 w Krakowie",
+    "tr": "Jednostka Ratowniczo-Gaśnicza PSP nr 1 w Krakowie",
+    "en": "Jednostka Ratowniczo-Gaśnicza PSP nr 1 w Krakowie"
+   },
+   "lat": 50.05995,
+   "lon": 19.94324,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 10,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q30171954",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/BudynekStra%C5%BCyPo%C5%BCarnej-UlicaWesterplatte-POL%2C_Krak%C3%B3w.jpg/960px-BudynekStra%C5%BCyPo%C5%BCarnej-UlicaWesterplatte-POL%2C_Krak%C3%B3w.jpg",
+    "w": 800,
+    "h": 709,
+    "by": "Mach240390",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:BudynekStra%C5%BCyPo%C5%BCarnej-UlicaWesterplatte-POL,_Krak%C3%B3w.jpg"
+   }
+  },
+  {
+   "id": "w51790158",
+   "name": {
+    "de": "Zabytkowy Dworzec Główny",
+    "tr": "Zabytkowy Dworzec Główny",
+    "en": "Zabytkowy Dworzec Główny"
+   },
+   "lat": 50.06551,
+   "lon": 19.94714,
+   "cats": [
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q30162523",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/DworzecG%C5%82%C3%B3wny-POL%2C_Krak%C3%B3w.jpg/960px-DworzecG%C5%82%C3%B3wny-POL%2C_Krak%C3%B3w.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Mach240390",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DworzecG%C5%82%C3%B3wny-POL,_Krak%C3%B3w.jpg"
+   }
+  },
+  {
+   "id": "w1302839752",
+   "name": {
+    "de": "zespół fortyfikacji Fortu 31 „Benedykt”",
+    "tr": "zespół fortyfikacji Fortu 31 „Benedykt”",
+    "en": "Fort 31 Benedykt complex"
+   },
+   "lat": 50.04244,
+   "lon": 19.95694,
+   "cats": [
+    "history"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q122263058",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Fort_Benedykt_-_bunker%2C_2015.JPG/960px-Fort_Benedykt_-_bunker%2C_2015.JPG",
+    "w": 800,
+    "h": 1422,
+    "by": "Mateusz Giełczyński",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fort_Benedykt_-_bunker,_2015.JPG"
+   }
+  }
+ ],
+ "fingerprint": "7d8a528c5139",
+ "updated": "2026-11-28"
+}

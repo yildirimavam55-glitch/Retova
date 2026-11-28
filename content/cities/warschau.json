@@ -1,0 +1,6100 @@
+{
+ "slug": "warschau",
+ "country": "PL",
+ "tz": "Europe/Warsaw",
+ "demo": false,
+ "name": {
+  "de": "Warschau",
+  "tr": "Varşova",
+  "en": "Warsaw"
+ },
+ "center": [
+  52.2345,
+  21.0141
+ ],
+ "pois": [
+  {
+   "id": "n13193794426",
+   "name": {
+    "de": "Quäkertum",
+    "tr": "Religious Society of Friends",
+    "en": "Quakers"
+   },
+   "lat": 52.23917,
+   "lon": 21.01777,
+   "cats": [
+    "religion"
+   ],
+   "pop": 100,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q170208",
+   "img": null
+  },
+  {
+   "id": "r1319250",
+   "name": {
+    "de": "Kultur- und Wissenschaftspalast",
+    "tr": "Kültür ve Bilim Sarayı",
+    "en": "Palace of Culture and Science"
+   },
+   "lat": 52.23177,
+   "lon": 21.00618,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 86,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.pkin.pl/",
+   "wikidata": "Q167566",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Pa%C5%82ac_Kultury_i_Nauki_2019.jpg/960px-Pa%C5%82ac_Kultury_i_Nauki_2019.jpg",
+    "w": 800,
+    "h": 1239,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_Kultury_i_Nauki_2019.jpg"
+   }
+  },
+  {
+   "id": "r64436",
+   "name": {
+    "de": "Königsschloss",
+    "tr": "Zamek Królewski",
+    "en": "Royal Castle"
+   },
+   "lat": 52.24789,
+   "lon": 21.01479,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 81,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q756098",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Warszawa-Zamek_Kr%C3%B3lewski.jpg/960px-Warszawa-Zamek_Kr%C3%B3lewski.jpg",
+    "w": 800,
+    "h": 539,
+    "by": "Marcin Białek",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Warszawa-Zamek_Kr%C3%B3lewski.jpg"
+   }
+  },
+  {
+   "id": "n9984134345",
+   "name": {
+    "de": "Nationalmuseum in Warschau",
+    "tr": "Varşova Ulusal Müzesi",
+    "en": "National Museum in Warsaw"
+   },
+   "lat": 52.23169,
+   "lon": 21.02477,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 76,
+   "visit": 90,
+   "hours": "Tu-Th 10:00-18:00; Fr 10:00-20:00; Sa-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mnw.art.pl/",
+   "wikidata": "Q153306",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/91/Muzeum_Narodowe_w_Warszawie.jpg",
+    "w": 800,
+    "h": 482,
+    "by": "Muzeum Narodowe w Warszawie",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Muzeum_Narodowe_w_Warszawie.jpg"
+   }
+  },
+  {
+   "id": "n331143202",
+   "name": {
+    "de": "Altstadt",
+    "tr": "Varşova Eski Şehir",
+    "en": "Old Town"
+   },
+   "lat": 52.24952,
+   "lon": 21.01224,
+   "cats": [
+    "history",
+    "quarter"
+   ],
+   "pop": 78,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1139084",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Warszawa_Stare_Miasto_%28dron%29.jpg/960px-Warszawa_Stare_Miasto_%28dron%29.jpg",
+    "w": 800,
+    "h": 264,
+    "by": "Kapitel",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Warszawa_Stare_Miasto_(dron).jpg"
+   }
+  },
+  {
+   "id": "w404052334",
+   "name": {
+    "de": "Johanneskathedrale",
+    "tr": "St. John Katedrali",
+    "en": "St. John's Archcathedral"
+   },
+   "lat": 52.24888,
+   "lon": 21.01362,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 73,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://katedra.mkw.pl/",
+   "wikidata": "Q648754",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Bazylika_archikatedralna_%C5%9Bw._Jana_Chrzciciela_w_Warszawie_2020.jpg/960px-Bazylika_archikatedralna_%C5%9Bw._Jana_Chrzciciela_w_Warszawie_2020.jpg",
+    "w": 800,
+    "h": 1012,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Bazylika_archikatedralna_%C5%9Bw._Jana_Chrzciciela_w_Warszawie_2020.jpg"
+   }
+  },
+  {
+   "id": "w186141946",
+   "name": {
+    "de": "Museum der Geschichte der polnischen Juden",
+    "tr": "Muzeum Historii Żydów Polskich Polin",
+    "en": "Polin Museum of the History of Polish Jews"
+   },
+   "lat": 52.24936,
+   "lon": 20.99313,
+   "cats": [
+    "museum"
+   ],
+   "pop": 72,
+   "visit": 90,
+   "hours": "Mo, We-Fr, Su 10:00-18:00; Sa 10:00-20:00; Tu off",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.polin.pl",
+   "wikidata": "Q429069",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Museum_of_the_History_of_Polish_Jews_in_Warsaw_building_0011.jpg/960px-Museum_of_the_History_of_Polish_Jews_in_Warsaw_building_0011.jpg",
+    "w": 800,
+    "h": 465,
+    "by": "Wojciech Kryński",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_of_the_History_of_Polish_Jews_in_Warsaw_building_0011.jpg"
+   }
+  },
+  {
+   "id": "w238615551",
+   "name": {
+    "de": "Sigismundssäule",
+    "tr": "Kolumna Zygmunta",
+    "en": "Sigismund's Column"
+   },
+   "lat": 52.24725,
+   "lon": 21.01338,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 72,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q958585",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Kolumna_Zygmunta_III_Wazy_2020.jpg/960px-Kolumna_Zygmunta_III_Wazy_2020.jpg",
+    "w": 800,
+    "h": 1225,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Kolumna_Zygmunta_III_Wazy_2020.jpg"
+   }
+  },
+  {
+   "id": "w1325609735",
+   "name": {
+    "de": "Palast auf der Insel",
+    "tr": "Łazienki Yazlık Sarayı",
+    "en": "Palace on the Isle"
+   },
+   "lat": 52.21506,
+   "lon": 21.03581,
+   "cats": [
+    "museum",
+    "history",
+    "palace"
+   ],
+   "pop": 71,
+   "visit": 120,
+   "hours": "Mo off; Tu-We 09:00-16:00; Th-Sa 10:00-18:00; Su 10:00-16:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.lazienki-krolewskie.pl/",
+   "wikidata": "Q345276",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Warszawa_-_Pa%C5%82ac_%C5%81azienkowski_%2813%29.jpg/960px-Warszawa_-_Pa%C5%82ac_%C5%81azienkowski_%2813%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Fred Romero from Paris, France",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Warszawa_-_Pa%C5%82ac_%C5%81azienkowski_(13).jpg"
+   }
+  },
+  {
+   "id": "r19860651",
+   "name": {
+    "de": "Königlicher Łazienki-Park",
+    "tr": "Łazienki Królewskie",
+    "en": "Royal Łazienki Park"
+   },
+   "lat": 52.21321,
+   "lon": 21.03362,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 74,
+   "visit": 60,
+   "hours": "sunrise-sunset",
+   "week": [
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.lazienki-krolewskie.pl/",
+   "wikidata": "Q345279",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Warszawa_-_Pa%C5%82ac_%C5%81azienkowski_%2813%29.jpg/960px-Warszawa_-_Pa%C5%82ac_%C5%81azienkowski_%2813%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Fred Romero from Paris, France",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Warszawa_-_Pa%C5%82ac_%C5%81azienkowski_(13).jpg"
+   }
+  },
+  {
+   "id": "n3009742100",
+   "name": {
+    "de": "Praga",
+    "tr": "Praga",
+    "en": "Praga"
+   },
+   "lat": 52.25528,
+   "lon": 21.04667,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 70,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1637419",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Warsaw_07-13_img20_View_from_StAnne_Church_tower.jpg/960px-Warsaw_07-13_img20_View_from_StAnne_Church_tower.jpg",
+    "w": 800,
+    "h": 527,
+    "by": "A.Savin",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Warsaw_07-13_img20_View_from_StAnne_Church_tower.jpg"
+   }
+  },
+  {
+   "id": "w855256739",
+   "name": {
+    "de": "Präsidentenpalast",
+    "tr": "Pałac Prezydencki",
+    "en": "Presidential Palace"
+   },
+   "lat": 52.24302,
+   "lon": 21.01596,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 71,
+   "visit": 120,
+   "hours": "Mo-Fr 09:00-15:00",
+   "week": [
+    [
+     [
+      540,
+      900
+     ]
+    ],
+    [
+     [
+      540,
+      900
+     ]
+    ],
+    [
+     [
+      540,
+      900
+     ]
+    ],
+    [
+     [
+      540,
+      900
+     ]
+    ],
+    [
+     [
+      540,
+      900
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q608932",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Warsaw_Presidential_Palace_%2822248p%29.jpg/960px-Warsaw_Presidential_Palace_%2822248p%29.jpg",
+    "w": 800,
+    "h": 547,
+    "by": "Rhododendrites",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Warsaw_Presidential_Palace_(22248p).jpg"
+   }
+  },
+  {
+   "id": "n7439953494",
+   "name": {
+    "de": "Żoliborz",
+    "tr": "Żoliborz",
+    "en": "Żoliborz"
+   },
+   "lat": 52.27155,
+   "lon": 20.98939,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 65,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q127098",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Plac_Wilsona_Warsaw_2022_aerial.jpg/960px-Plac_Wilsona_Warsaw_2022_aerial.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Emptywords",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Plac_Wilsona_Warsaw_2022_aerial.jpg"
+   }
+  },
+  {
+   "id": "w25748432",
+   "name": {
+    "de": "Belvedere-Palast",
+    "tr": "Belweder",
+    "en": "Belweder Palace"
+   },
+   "lat": 52.21313,
+   "lon": 21.02742,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 71,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.prezydent.pl/kancelaria/rezydencje-kprp/rezydencja-prezydenta-rp-belweder",
+   "wikidata": "Q645474",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/25/5_Warszawa_083.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Marek and Ewa Wojciechowscy",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:5_Warszawa_083.jpg"
+   }
+  },
+  {
+   "id": "w116698622",
+   "name": {
+    "de": "Pawiak",
+    "tr": "Muzeum Więzienia Pawiak",
+    "en": "Pawiak"
+   },
+   "lat": 52.24646,
+   "lon": 20.9908,
+   "cats": [
+    "museum"
+   ],
+   "pop": 68,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://pawiak.muzn.pl/",
+   "wikidata": "Q116366",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Wi%C4%99zienie_Pawiak_w_latach_20.jpg/960px-Wi%C4%99zienie_Pawiak_w_latach_20.jpg",
+    "w": 800,
+    "h": 480,
+    "by": "nieznany/unknown",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Wi%C4%99zienie_Pawiak_w_latach_20.jpg"
+   }
+  },
+  {
+   "id": "w167109428",
+   "name": {
+    "de": "Museum des Warschauer Aufstandes",
+    "tr": "Muzeum Powstania Warszawskiego",
+    "en": "Warsaw Rising Museum"
+   },
+   "lat": 52.23221,
+   "lon": 20.98149,
+   "cats": [
+    "museum"
+   ],
+   "pop": 70,
+   "visit": 90,
+   "hours": "Mo,We-Fr 08:00-18:00; Tu off; Sa-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://1944.pl/",
+   "wikidata": "Q574328",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Muzeum_Powstania_Warszawskiego_2023.jpg/960px-Muzeum_Powstania_Warszawskiego_2023.jpg",
+    "w": 800,
+    "h": 556,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Muzeum_Powstania_Warszawskiego_2023.jpg"
+   }
+  },
+  {
+   "id": "w28092628",
+   "name": {
+    "de": "Heilig-Kreuz Kirche",
+    "tr": "Kościół pw. Świętego Krzyża",
+    "en": "Holy Cross Church"
+   },
+   "lat": 52.23874,
+   "lon": 21.01679,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 70,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1440735",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Bazylika_%C5%9Awi%C4%99tego_Krzy%C5%BCa_w_Warszawie_2021.jpg/960px-Bazylika_%C5%9Awi%C4%99tego_Krzy%C5%BCa_w_Warszawie_2021.jpg",
+    "w": 800,
+    "h": 766,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Bazylika_%C5%9Awi%C4%99tego_Krzy%C5%BCa_w_Warszawie_2021.jpg"
+   }
+  },
+  {
+   "id": "w231919035",
+   "name": {
+    "de": "Warschauer Ghetto-Ehrenmal",
+    "tr": "Pomnik Bohaterów Getta",
+    "en": "Monument to the Ghetto Heroes"
+   },
+   "lat": 52.24974,
+   "lon": 20.99422,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 69,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q429007",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Warsaw_Ghetto_Monument_2021.jpg/960px-Warsaw_Ghetto_Monument_2021.jpg",
+    "w": 800,
+    "h": 570,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Warsaw_Ghetto_Monument_2021.jpg"
+   }
+  },
+  {
+   "id": "w28363553",
+   "name": {
+    "de": "Schloss Ujazdowski",
+    "tr": "Zamek Ujazdowski",
+    "en": "Ujazdów Castle"
+   },
+   "lat": 52.21951,
+   "lon": 21.03074,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 64,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1756534",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Zamek_Ujazdowski_w_Warszawie_2021.jpg/960px-Zamek_Ujazdowski_w_Warszawie_2021.jpg",
+    "w": 800,
+    "h": 605,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Zamek_Ujazdowski_w_Warszawie_2021.jpg"
+   }
+  },
+  {
+   "id": "w31102940",
+   "name": {
+    "de": "Muzeum Wojska Polskiego",
+    "tr": "Muzeum Wojska Polskiego",
+    "en": "Polish Army Museum"
+   },
+   "lat": 52.26392,
+   "lon": 20.99962,
+   "cats": [
+    "museum"
+   ],
+   "pop": 66,
+   "visit": 90,
+   "hours": "We-Su 10:00-16:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.muzeumwp.pl/",
+   "wikidata": "Q693608",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Warszawa_Cytadela_%28dron2%29.jpg/960px-Warszawa_Cytadela_%28dron2%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Kapitel",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Warszawa_Cytadela_(dron2).jpg"
+   }
+  },
+  {
+   "id": "w4943389",
+   "name": {
+    "de": "Sächsischer Garten",
+    "tr": "Ogród Saski",
+    "en": "Saxon Garden"
+   },
+   "lat": 52.2407,
+   "lon": 21.00836,
+   "cats": [
+    "history",
+    "park",
+    "nature"
+   ],
+   "pop": 64,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://eko.um.warszawa.pl/-/ogrod-saski",
+   "wikidata": "Q2304363",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Warszawa-Ogr%C3%B3d_Saski_fontanna.jpg/960px-Warszawa-Ogr%C3%B3d_Saski_fontanna.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Marcin Białek",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Warszawa-Ogr%C3%B3d_Saski_fontanna.jpg"
+   }
+  },
+  {
+   "id": "w24881927",
+   "name": {
+    "de": "Kazimierz-Palast",
+    "tr": "Pałac Kazimierzowski",
+    "en": "Kazimierz Palace"
+   },
+   "lat": 52.24066,
+   "lon": 21.0203,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 59,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1095476",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Pa%C5%82ac_Kazimierzowski_w_Warszawie_2026.jpg/960px-Pa%C5%82ac_Kazimierzowski_w_Warszawie_2026.jpg",
+    "w": 800,
+    "h": 574,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_Kazimierzowski_w_Warszawie_2026.jpg"
+   }
+  },
+  {
+   "id": "w72833763",
+   "name": {
+    "de": "Grabmal des unbekannten Soldaten",
+    "tr": "Meçhul Asker Anıtı",
+    "en": "Tomb of the Unknown Soldier"
+   },
+   "lat": 52.24095,
+   "lon": 21.0113,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 68,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1540926",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Grob_Nieznanego_Zo%C5%82nierza_w_Warszawie_2010_%282%29.JPG/960px-Grob_Nieznanego_Zo%C5%82nierza_w_Warszawie_2010_%282%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Alina Zienowicz Ala z",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Grob_Nieznanego_Zo%C5%82nierza_w_Warszawie_2010_(2).JPG"
+   }
+  },
+  {
+   "id": "w80428517",
+   "name": {
+    "de": "Kathedrale St. Michael und St. Florian",
+    "tr": "St.Florian Katedrali",
+    "en": "St. Florian's Cathedral"
+   },
+   "lat": 52.25176,
+   "lon": 21.03075,
+   "cats": [
+    "religion"
+   ],
+   "pop": 64,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://katedra-floriana.waw.pl/",
+   "wikidata": "Q497026",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Ko%C5%9Bci%C3%B3%C5%82_pw._%C5%9Bw._Floriana%2C_Warszawa.jpg/960px-Ko%C5%9Bci%C3%B3%C5%82_pw._%C5%9Bw._Floriana%2C_Warszawa.jpg",
+    "w": 800,
+    "h": 1027,
+    "by": "Solidphotouploader",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_pw._%C5%9Bw._Floriana,_Warszawa.jpg"
+   }
+  },
+  {
+   "id": "w5200311",
+   "name": {
+    "de": "Zoologischer Garten Warschau",
+    "tr": "Warszawski Ogród Zoologiczny",
+    "en": "Warsaw Zoo"
+   },
+   "lat": 52.25854,
+   "lon": 21.02151,
+   "cats": [
+    "park"
+   ],
+   "pop": 65,
+   "visit": 45,
+   "hours": "Feb,Mar,Oct,Nov 09:00-17:00; Apr 09:00-18:00; May-Sep Mo-Fr 09:00-18:00; May-Sep Sa,Su 09:00-19:00; Jan,Dec Mo-Fr 09:00-15:30; Jan,Dec Sa-Su 09:00-16:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      930
+     ]
+    ],
+    [
+     [
+      540,
+      930
+     ]
+    ],
+    [
+     [
+      540,
+      930
+     ]
+    ],
+    [
+     [
+      540,
+      930
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://zoo.waw.pl/",
+   "wikidata": "Q220261",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Miejski_Ogrod_Zoologiczny_w_Warszawie_-_Ptaszarnia.JPG/960px-Miejski_Ogrod_Zoologiczny_w_Warszawie_-_Ptaszarnia.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Alina Zienowicz Ala z",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Miejski_Ogrod_Zoologiczny_w_Warszawie_-_Ptaszarnia.JPG"
+   }
+  },
+  {
+   "id": "w238713516",
+   "name": {
+    "de": "St.-Alexander-Kirche",
+    "tr": "Aziz Aleksandr Kilisesi",
+    "en": "St. Alexander's Church"
+   },
+   "lat": 52.2291,
+   "lon": 21.02238,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 59,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.swaleksander.pl",
+   "wikidata": "Q3354467",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Aleksandra_w_Warszawie_2022a.jpg/960px-Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Aleksandra_w_Warszawie_2022a.jpg",
+    "w": 800,
+    "h": 568,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Aleksandra_w_Warszawie_2022a.jpg"
+   }
+  },
+  {
+   "id": "w504034835",
+   "name": {
+    "de": "Wissenschaftszentrum Kopernikus",
+    "tr": "Centrum Nauki Kopernik",
+    "en": "Copernicus Science Centre"
+   },
+   "lat": 52.24185,
+   "lon": 21.02864,
+   "cats": [
+    "museum"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.kopernik.org.pl/",
+   "wikidata": "Q1138064",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Warszawa_Centrum_Nauki_Kopernik_%28dron%29.jpg/960px-Warszawa_Centrum_Nauki_Kopernik_%28dron%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Kapitel",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Warszawa_Centrum_Nauki_Kopernik_(dron).jpg"
+   }
+  },
+  {
+   "id": "w24881924",
+   "name": {
+    "de": "Czapski-Palast",
+    "tr": "Pałac Czapskich",
+    "en": "Czapski Palace"
+   },
+   "lat": 52.23941,
+   "lon": 21.01505,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 58,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1149220",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Pa%C5%82ac_Czapskich_w_Warszawie_2021.jpg/960px-Pa%C5%82ac_Czapskich_w_Warszawie_2021.jpg",
+    "w": 800,
+    "h": 514,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_Czapskich_w_Warszawie_2021.jpg"
+   }
+  },
+  {
+   "id": "w25865144",
+   "name": {
+    "de": "Annakirche",
+    "tr": "Kościół pw. Świętej Anny",
+    "en": "St. Anne's Church"
+   },
+   "lat": 52.24621,
+   "lon": 21.01439,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 62,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://swanna.waw.pl/",
+   "wikidata": "Q1798910",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Anny_w_Warszawie_2020.jpg/960px-Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Anny_w_Warszawie_2020.jpg",
+    "w": 800,
+    "h": 513,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Anny_w_Warszawie_2020.jpg"
+   }
+  },
+  {
+   "id": "w26174631",
+   "name": {
+    "de": "Maria-Magdalena-Kathedrale",
+    "tr": "Cerkiew metropolitalna Świętej Równej Apostołom Marii Magdaleny",
+    "en": "Cathedral of St. Mary Magdalene"
+   },
+   "lat": 52.25481,
+   "lon": 21.03324,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 62,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q651018",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Russisch-OrthodoxeKircheWarschau.jpg/960px-Russisch-OrthodoxeKircheWarschau.jpg",
+    "w": 800,
+    "h": 1066,
+    "by": "Kescior",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Russisch-OrthodoxeKircheWarschau.jpg"
+   }
+  },
+  {
+   "id": "w249395313",
+   "name": {
+    "de": "Barbakan (Warschau)",
+    "tr": "Barbakan",
+    "en": "Warsaw Barbican"
+   },
+   "lat": 52.25059,
+   "lon": 21.01018,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 64,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1108269",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Barbakan_w_Warszawie_-_03.jpg/960px-Barbakan_w_Warszawie_-_03.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Carlos Delgado",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Barbakan_w_Warszawie_-_03.jpg"
+   }
+  },
+  {
+   "id": "n448025917",
+   "name": {
+    "de": "Denkmal des Kleinen Aufständischen",
+    "tr": "Mały Powstaniec",
+    "en": "Statue of the Little Insurgent"
+   },
+   "lat": 52.24927,
+   "lon": 21.00962,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 61,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q555792",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Pomnik_Malego_Powstanca.JPG/960px-Pomnik_Malego_Powstanca.JPG",
+    "w": 800,
+    "h": 1206,
+    "by": "Cezary Piwowarski",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pomnik_Malego_Powstanca.JPG"
+   }
+  },
+  {
+   "id": "w31102888",
+   "name": {
+    "de": "Zitadelle Warschau",
+    "tr": "Cytadela Warszawska",
+    "en": "Warsaw Citadel"
+   },
+   "lat": 52.26448,
+   "lon": 21.00065,
+   "cats": [
+    "history"
+   ],
+   "pop": 62,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q206212",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Warsaw_Citadel_aerial_photographs_2019_P03.jpg/960px-Warsaw_Citadel_aerial_photographs_2019_P03.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Fallaner",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Warsaw_Citadel_aerial_photographs_2019_P03.jpg"
+   }
+  },
+  {
+   "id": "w32792753",
+   "name": {
+    "de": "Nożyk-Synagoge",
+    "tr": "Synagoga Nożyków",
+    "en": "Nożyk Synagogue"
+   },
+   "lat": 52.23606,
+   "lon": 21.00108,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 61,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2915221",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Synagoga_No%C5%BCyk%C3%B3w_w_Warszawie_2020.jpg/960px-Synagoga_No%C5%BCyk%C3%B3w_w_Warszawie_2020.jpg",
+    "w": 800,
+    "h": 580,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Synagoga_No%C5%BCyk%C3%B3w_w_Warszawie_2020.jpg"
+   }
+  },
+  {
+   "id": "w944207076",
+   "name": {
+    "de": "Museum für moderne Kunst",
+    "tr": "Muzeum Sztuki Nowoczesnej",
+    "en": "Museum of Modern Art"
+   },
+   "lat": 52.23309,
+   "lon": 21.009,
+   "cats": [
+    "art"
+   ],
+   "pop": 61,
+   "visit": 75,
+   "hours": "Tu-Th, Sa 11:00-19:00; Fr 11:00-20:00; Su 11:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://artmuseum.pl/",
+   "wikidata": "Q1956218",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Muzeum_Sztuki_Nowoczesnej_w_Warszawie_2025.jpg/960px-Muzeum_Sztuki_Nowoczesnej_w_Warszawie_2025.jpg",
+    "w": 800,
+    "h": 560,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Muzeum_Sztuki_Nowoczesnej_w_Warszawie_2025.jpg"
+   }
+  },
+  {
+   "id": "n338509152",
+   "name": {
+    "de": "Jüdisches Historisches Institut",
+    "tr": "Żydowski Instytut Historyczny",
+    "en": "Jewish Historical Institute"
+   },
+   "lat": 52.24433,
+   "lon": 21.00277,
+   "cats": [
+    "museum"
+   ],
+   "pop": 57,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.jhi.pl/",
+   "wikidata": "Q1574347",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/%C5%BBydowski_Instytut_Historyczny_2025.jpg/960px-%C5%BBydowski_Instytut_Historyczny_2025.jpg",
+    "w": 800,
+    "h": 617,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:%C5%BBydowski_Instytut_Historyczny_2025.jpg"
+   }
+  },
+  {
+   "id": "n338509175",
+   "name": {
+    "de": "Maria-Curie-Skłodowska-Museum",
+    "tr": "Muzeum Marii Skłodowskiej-Curie",
+    "en": "Maria Skłodowska-Curie Museum"
+   },
+   "lat": 52.25153,
+   "lon": 21.00852,
+   "cats": [
+    "museum"
+   ],
+   "pop": 59,
+   "visit": 90,
+   "hours": "Tu-Sa 12:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.mmsc.waw.pl/",
+   "wikidata": "Q3559646",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kamienica_%C5%81yszkiewicza_w_Warszawie_2020.jpg/960px-Kamienica_%C5%81yszkiewicza_w_Warszawie_2020.jpg",
+    "w": 800,
+    "h": 549,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Kamienica_%C5%81yszkiewicza_w_Warszawie_2020.jpg"
+   }
+  },
+  {
+   "id": "w29735394",
+   "name": {
+    "de": "Muzeum Niepodległości",
+    "tr": "Muzeum Niepodległości",
+    "en": "Museum of Independence"
+   },
+   "lat": 52.24539,
+   "lon": 21.00426,
+   "cats": [
+    "museum"
+   ],
+   "pop": 54,
+   "visit": 90,
+   "hours": "We-Su 12:00-17:00; Nov 11: 11:00-16:00; Nov 10: 12:00-16:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1582462",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Palac_Przebendowskich.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Wikimedia Commons",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Palac_Przebendowskich.JPG"
+   }
+  },
+  {
+   "id": "w369781007",
+   "name": {
+    "de": "Keret-Haus",
+    "tr": "Dom Kereta",
+    "en": "Keret House"
+   },
+   "lat": 52.23775,
+   "lon": 20.98916,
+   "cats": [
+    "monument"
+   ],
+   "pop": 64,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.kerethouse.com/",
+   "wikidata": "Q38985",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Keret%27s_house_eastward_1.jpg/960px-Keret%27s_house_eastward_1.jpg",
+    "w": 800,
+    "h": 1740,
+    "by": "Panek",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Keret%27s_house_eastward_1.jpg"
+   }
+  },
+  {
+   "id": "w374167283",
+   "name": {
+    "de": "Sapieha-Palast",
+    "tr": "Pałac Sapiehów",
+    "en": "Sapieha Palace, Warsaw"
+   },
+   "lat": 52.25449,
+   "lon": 21.00652,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 54,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q962070",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Pa%C5%82ac_Sapieh%C3%B3w_w_Warszawie_elewacja_frontowa_20202.jpg/960px-Pa%C5%82ac_Sapieh%C3%B3w_w_Warszawie_elewacja_frontowa_20202.jpg",
+    "w": 800,
+    "h": 505,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_Sapieh%C3%B3w_w_Warszawie_elewacja_frontowa_20202.jpg"
+   }
+  },
+  {
+   "id": "w250177780",
+   "name": {
+    "de": "St. Kasimir",
+    "tr": "Kościół pw. św. Kazimierza",
+    "en": "St. Kazimierz Church"
+   },
+   "lat": 52.2532,
+   "lon": 21.00881,
+   "cats": [
+    "religion"
+   ],
+   "pop": 33,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7589429",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Saint_Kazimierz_Church_in_Warsaw_-_New_Town.jpg/960px-Saint_Kazimierz_Church_in_Warsaw_-_New_Town.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "LoMit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Saint_Kazimierz_Church_in_Warsaw_-_New_Town.jpg"
+   }
+  },
+  {
+   "id": "w320592658",
+   "name": {
+    "de": "Visitantinnen-Kirche",
+    "tr": "Kościół Wizytek",
+    "en": "Visitationist Church"
+   },
+   "lat": 52.24118,
+   "lon": 21.01731,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 58,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1351448",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Ko%C5%9Bci%C3%B3%C5%82_Wizytek_w_Warszawie_2020.jpg/960px-Ko%C5%9Bci%C3%B3%C5%82_Wizytek_w_Warszawie_2020.jpg",
+    "w": 800,
+    "h": 611,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_Wizytek_w_Warszawie_2020.jpg"
+   }
+  },
+  {
+   "id": "w1567703393",
+   "name": {
+    "de": "Palast unter dem Blechdach",
+    "tr": "Pałac Pod Blachą",
+    "en": "Copper-Roof Palace"
+   },
+   "lat": 52.24723,
+   "lon": 21.01588,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 57,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1720684",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Warsaw_07-13_img17_View_from_StAnne_Church_tower.jpg/960px-Warsaw_07-13_img17_View_from_StAnne_Church_tower.jpg",
+    "w": 800,
+    "h": 555,
+    "by": "A.Savin",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Warsaw_07-13_img17_View_from_StAnne_Church_tower.jpg"
+   }
+  },
+  {
+   "id": "n312892952",
+   "name": {
+    "de": "Museum für Völkerkunde in Warschau",
+    "tr": "Muzeum Etnograficzne",
+    "en": "National Museum of Ethnography"
+   },
+   "lat": 52.23815,
+   "lon": 21.01217,
+   "cats": [
+    "museum"
+   ],
+   "pop": 52,
+   "visit": 90,
+   "hours": "Tu-We,Fr 10:00-19:00; Th 11:00-17:00; Sa-Su 12:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://ethnomuseum.pl/",
+   "wikidata": "Q961766",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Gmach_Towarzystwa_Kredytowego_Ziemskiego_w_Warszawie_2024.jpg/960px-Gmach_Towarzystwa_Kredytowego_Ziemskiego_w_Warszawie_2024.jpg",
+    "w": 800,
+    "h": 608,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Gmach_Towarzystwa_Kredytowego_Ziemskiego_w_Warszawie_2024.jpg"
+   }
+  },
+  {
+   "id": "n3009718772",
+   "name": {
+    "de": "Królikarnia-Palast",
+    "tr": "Królikarnia",
+    "en": "Królikarnia"
+   },
+   "lat": 52.18972,
+   "lon": 21.02644,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 54,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1163049",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Kr%C3%B3likarnia_w_Warszawie_2023.jpg/960px-Kr%C3%B3likarnia_w_Warszawie_2023.jpg",
+    "w": 800,
+    "h": 538,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Kr%C3%B3likarnia_w_Warszawie_2023.jpg"
+   }
+  },
+  {
+   "id": "n9829379605",
+   "name": {
+    "de": "Katyn-Museum",
+    "tr": "Muzeum Katyńskie",
+    "en": "Katyń Museum"
+   },
+   "lat": 52.26074,
+   "lon": 21.00561,
+   "cats": [
+    "museum"
+   ],
+   "pop": 53,
+   "visit": 90,
+   "hours": "Tu-Sa 10:00-16:00; We 10:00-17:00; Fr 10:00-14:00; Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.muzeumkatynskie.pl/",
+   "wikidata": "Q1143063",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Kaponiera_po%C5%82udniowa_Cytadeli_Warszawskiej_2026.jpg/960px-Kaponiera_po%C5%82udniowa_Cytadeli_Warszawskiej_2026.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Kaponiera_po%C5%82udniowa_Cytadeli_Warszawskiej_2026.jpg"
+   }
+  },
+  {
+   "id": "w5081164",
+   "name": {
+    "de": "Ujazdowski-Park",
+    "tr": "Park Ujazdowski",
+    "en": "Ujazdów Park"
+   },
+   "lat": 52.22204,
+   "lon": 21.02573,
+   "cats": [
+    "history",
+    "park",
+    "nature"
+   ],
+   "pop": 52,
+   "visit": 60,
+   "hours": "Mo-Su 06:00-21:00",
+   "week": [
+    [
+     [
+      360,
+      1260
+     ]
+    ],
+    [
+     [
+      360,
+      1260
+     ]
+    ],
+    [
+     [
+      360,
+      1260
+     ]
+    ],
+    [
+     [
+      360,
+      1260
+     ]
+    ],
+    [
+     [
+      360,
+      1260
+     ]
+    ],
+    [
+     [
+      360,
+      1260
+     ]
+    ],
+    [
+     [
+      360,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://eko.um.warszawa.pl/-/park-ujazdowski",
+   "wikidata": "Q3134741",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Park_Ujazdowski_kwiecie%C5%84_2016.JPG/960px-Park_Ujazdowski_kwiecie%C5%84_2016.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Park_Ujazdowski_kwiecie%C5%84_2016.JPG"
+   }
+  },
+  {
+   "id": "w28894938",
+   "name": {
+    "de": "Nationale Kunstgalerie Zachęta",
+    "tr": "Zachęta",
+    "en": "Zachęta National Gallery of Art"
+   },
+   "lat": 52.23929,
+   "lon": 21.01146,
+   "cats": [
+    "art"
+   ],
+   "pop": 56,
+   "visit": 75,
+   "hours": "Tu-Su 12:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://zacheta.art.pl/",
+   "wikidata": "Q450241",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Zach%C4%99ta_-_budynek_z_oddalenia.jpg/960px-Zach%C4%99ta_-_budynek_z_oddalenia.jpg",
+    "w": 800,
+    "h": 472,
+    "by": "rdrozd",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zach%C4%99ta_-_budynek_z_oddalenia.jpg"
+   }
+  },
+  {
+   "id": "w135779066",
+   "name": {
+    "de": "Branicki-Palast (Miodowa)",
+    "tr": "Pałac Branickich",
+    "en": "Branicki Palace"
+   },
+   "lat": 52.24694,
+   "lon": 21.01157,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 54,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q898513",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Pa%C5%82ac_Branickich_-_panoramio_-_Mister_No.jpg/960px-Pa%C5%82ac_Branickich_-_panoramio_-_Mister_No.jpg",
+    "w": 800,
+    "h": 539,
+    "by": "Mister No",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_Branickich_-_panoramio_-_Mister_No.jpg"
+   }
+  },
+  {
+   "id": "n343292162",
+   "name": {
+    "de": "Mahnmal des Kampfes und der Leiden",
+    "tr": "Mauzoleum Walki i Męczeństwa",
+    "en": "Mausoleum of Struggle and Martyrdom"
+   },
+   "lat": 52.21762,
+   "lon": 21.02365,
+   "cats": [
+    "museum"
+   ],
+   "pop": 55,
+   "visit": 90,
+   "hours": "We-Su 10:00-17:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://muzeum-niepodleglosci.pl/",
+   "wikidata": "Q444092",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Mauzoleum_Walki_i_Meczenstwa_20080720_01.JPG/960px-Mauzoleum_Walki_i_Meczenstwa_20080720_01.JPG",
+    "w": 800,
+    "h": 1039,
+    "by": "Thunderman83",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Mauzoleum_Walki_i_Meczenstwa_20080720_01.JPG"
+   }
+  },
+  {
+   "id": "n343591617",
+   "name": {
+    "de": "Powiśle",
+    "tr": "Powiśle",
+    "en": "Powiśle"
+   },
+   "lat": 52.23805,
+   "lon": 21.02935,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 54,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3909693",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Warsaw_skyline_%C5%9Awi%C4%99tokrzyski_Bridge.jpg/960px-Warsaw_skyline_%C5%9Awi%C4%99tokrzyski_Bridge.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Arne Müseler",
+    "lic": "CC BY-SA 3.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Warsaw_skyline_%C5%9Awi%C4%99tokrzyski_Bridge.jpg"
+   }
+  },
+  {
+   "id": "w28906706",
+   "name": {
+    "de": "Potocki-Palast",
+    "tr": "Pałac Potockich",
+    "en": "Potocki Palace"
+   },
+   "lat": 52.24255,
+   "lon": 21.01417,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 54,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1629484",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Pa%C5%82ac_Potockich_w_Warszawie_2021.jpg/960px-Pa%C5%82ac_Potockich_w_Warszawie_2021.jpg",
+    "w": 800,
+    "h": 353,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_Potockich_w_Warszawie_2021.jpg"
+   }
+  },
+  {
+   "id": "w30241250",
+   "name": {
+    "de": "Erlöserkirche",
+    "tr": "Kościół Najświętszego Zbawiciela",
+    "en": "Church of the Holiest Saviour"
+   },
+   "lat": 52.21919,
+   "lon": 21.01786,
+   "cats": [
+    "religion"
+   ],
+   "pop": 31,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5117878",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/17/Warszawa%2C_Ko%C5%9Bci%C3%B3%C5%82_Naj%C5%9Bwi%C4%99tszego_Zbawiciela_-_fotopolska.eu_%28310289%29.jpg",
+    "w": 800,
+    "h": 1138,
+    "by": "Petroniusz",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Warszawa,_Ko%C5%9Bci%C3%B3%C5%82_Naj%C5%9Bwi%C4%99tszego_Zbawiciela_-_fotopolska.eu_(310289).jpg"
+   }
+  },
+  {
+   "id": "n345517786",
+   "name": {
+    "de": "Marienstadt",
+    "tr": "Mariensztat",
+    "en": "Mariensztat"
+   },
+   "lat": 52.2458,
+   "lon": 21.01838,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 54,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1128426",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Warsaw_07-13_img23_View_from_StAnne_Church_tower.jpg/960px-Warsaw_07-13_img23_View_from_StAnne_Church_tower.jpg",
+    "w": 800,
+    "h": 520,
+    "by": "A.Savin",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Warsaw_07-13_img23_View_from_StAnne_Church_tower.jpg"
+   }
+  },
+  {
+   "id": "w25748436",
+   "name": {
+    "de": "Myślewicki-Palast",
+    "tr": "Pałac Myślewicki",
+    "en": "Myslewicki Palace"
+   },
+   "lat": 52.21551,
+   "lon": 21.03827,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 51,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.lazienki-krolewskie.pl/pl/architektura/palac-myslewicki",
+   "wikidata": "Q651469",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Pa%C5%82ac_My%C5%9Blewicki_w_Warszawie_2019.jpg/960px-Pa%C5%82ac_My%C5%9Blewicki_w_Warszawie_2019.jpg",
+    "w": 800,
+    "h": 555,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_My%C5%9Blewicki_w_Warszawie_2019.jpg"
+   }
+  },
+  {
+   "id": "n587282867",
+   "name": {
+    "de": "Fotoplastikon",
+    "tr": "Fotoplastikon Warszawski",
+    "en": "Warsaw Fotoplastikon"
+   },
+   "lat": 52.22859,
+   "lon": 21.00864,
+   "cats": [
+    "museum"
+   ],
+   "pop": 52,
+   "visit": 90,
+   "hours": "We-Mo 10:00-18:00; Tu off",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://fotoplastikonwarszawski.pl/",
+   "wikidata": "Q9261973",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Fotoplastikon_Warszawski_2025a.jpg/960px-Fotoplastikon_Warszawski_2025a.jpg",
+    "w": 800,
+    "h": 644,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Fotoplastikon_Warszawski_2025a.jpg"
+   }
+  },
+  {
+   "id": "n588708759",
+   "name": {
+    "de": "Nationales Technikmuseum",
+    "tr": "Narodowe Muzeum Techniki",
+    "en": "Museum of Technology"
+   },
+   "lat": 52.23057,
+   "lon": 21.00587,
+   "cats": [
+    "museum"
+   ],
+   "pop": 46,
+   "visit": 90,
+   "hours": "Tu-Su 09:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://nmt.waw.pl/",
+   "wikidata": "Q6941029",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Narodowe_Muzeum_Techniki_w_Warszawie_2022f.jpg/960px-Narodowe_Muzeum_Techniki_w_Warszawie_2022f.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Narodowe_Muzeum_Techniki_w_Warszawie_2022f.jpg"
+   }
+  },
+  {
+   "id": "w27569981",
+   "name": {
+    "de": "Allerheiligenkirche",
+    "tr": "Kościół Wszystkich Świętych",
+    "en": "All Saints Church"
+   },
+   "lat": 52.23512,
+   "lon": 21.00351,
+   "cats": [
+    "religion"
+   ],
+   "pop": 52,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11745958",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Ko%C5%9Bci%C3%B3%C5%82_Wszystkich_%C5%9Awi%C4%99tych_w_Warszawie_2026.jpg/960px-Ko%C5%9Bci%C3%B3%C5%82_Wszystkich_%C5%9Awi%C4%99tych_w_Warszawie_2026.jpg",
+    "w": 800,
+    "h": 648,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_Wszystkich_%C5%9Awi%C4%99tych_w_Warszawie_2026.jpg"
+   }
+  },
+  {
+   "id": "w84866914",
+   "name": {
+    "de": "Blank-Palast",
+    "tr": "Pałac Blanka",
+    "en": "Blank Palace"
+   },
+   "lat": 52.24494,
+   "lon": 21.01024,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 47,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q881519",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Warszawa_Palac_Blanka_%28dron%29.jpg/960px-Warszawa_Palac_Blanka_%28dron%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Kapitel",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Warszawa_Palac_Blanka_(dron).jpg"
+   }
+  },
+  {
+   "id": "n4141608192",
+   "name": {
+    "de": "Jagd- und Reitereimuseum in Warschau",
+    "tr": "Muzeum Łowiectwa i Jeździectwa",
+    "en": "Museum of Hunting and Horsemanship"
+   },
+   "lat": 52.21353,
+   "lon": 21.03905,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.lazienki-krolewskie.pl/pl/muzeum-lowiectwa-i-jezdziectwa",
+   "wikidata": "Q1513142",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Muzeum_%C5%81owiectwa_i_Je%C5%BAdziectwa_w_Warszawie_05.JPG/960px-Muzeum_%C5%81owiectwa_i_Je%C5%BAdziectwa_w_Warszawie_05.JPG",
+    "w": 800,
+    "h": 527,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Muzeum_%C5%81owiectwa_i_Je%C5%BAdziectwa_w_Warszawie_05.JPG"
+   }
+  },
+  {
+   "id": "w136396023",
+   "name": {
+    "de": "Franziskuskirche",
+    "tr": "Kościół pw. Stygmatów św. Franciszka",
+    "en": "Church of St Francis in Warsaw"
+   },
+   "lat": 52.25357,
+   "lon": 21.00631,
+   "cats": [
+    "religion"
+   ],
+   "pop": 45,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11746676",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Franciszka_w_Warszawie_2021.jpg/960px-Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Franciszka_w_Warszawie_2021.jpg",
+    "w": 800,
+    "h": 657,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Franciszka_w_Warszawie_2021.jpg"
+   }
+  },
+  {
+   "id": "w139378330",
+   "name": {
+    "de": "Karikaturmuseum",
+    "tr": "Muzeum Karykatury",
+    "en": "Museum of Caricature"
+   },
+   "lat": 52.24498,
+   "lon": 21.01316,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 46,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://muzeumkarykatury.pl/",
+   "wikidata": "Q6940789",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Muzeum_Karykatury_im._Eryka_Lipi%C5%84skiego_2026.jpg/960px-Muzeum_Karykatury_im._Eryka_Lipi%C5%84skiego_2026.jpg",
+    "w": 800,
+    "h": 537,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Muzeum_Karykatury_im._Eryka_Lipi%C5%84skiego_2026.jpg"
+   }
+  },
+  {
+   "id": "r14175178",
+   "name": {
+    "de": "Antoniuskirche (Warschau-Innenstadt)",
+    "tr": "Kościół Świętego Antoniego Padewskiego",
+    "en": "Church of St. Anthony of Padua in Warsaw"
+   },
+   "lat": 52.24287,
+   "lon": 21.00629,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11746537",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Antoniego_Padewskiego_przy_ul._Senatorskiej_w_Warszawie_2019.jpg/960px-Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Antoniego_Padewskiego_przy_ul._Senatorskiej_w_Warszawie_2019.jpg",
+    "w": 800,
+    "h": 569,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Antoniego_Padewskiego_przy_ul._Senatorskiej_w_Warszawie_2019.jpg"
+   }
+  },
+  {
+   "id": "n1793614691",
+   "name": {
+    "de": "Sport- und Tourismus-Museum",
+    "tr": "Muzeum Sportu i Turystyki",
+    "en": "Museum of Sport and Tourism"
+   },
+   "lat": 52.27418,
+   "lon": 20.997,
+   "cats": [
+    "museum"
+   ],
+   "pop": 43,
+   "visit": 90,
+   "hours": "Tu 09:00-17:00; We 09:00-20:00; Th-Fr 09:00-17:00; Sa-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.muzeumsportu.waw.pl/",
+   "wikidata": "Q2312270",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Muzeum_Sportu_i_turystyki.JPG/960px-Muzeum_Sportu_i_turystyki.JPG",
+    "w": 800,
+    "h": 532,
+    "by": "Cezary p",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Muzeum_Sportu_i_turystyki.JPG"
+   }
+  },
+  {
+   "id": "n1991375671",
+   "name": {
+    "de": "Kamionek",
+    "tr": "Kamionek",
+    "en": "Kamionek"
+   },
+   "lat": 52.24747,
+   "lon": 21.05874,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 44,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6358262",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Jeziorko_Kamionkowskie_2014_10.JPG/960px-Jeziorko_Kamionkowskie_2014_10.JPG",
+    "w": 800,
+    "h": 530,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Jeziorko_Kamionkowskie_2014_10.JPG"
+   }
+  },
+  {
+   "id": "n2340571315",
+   "name": {
+    "de": "Dom Spotkań z Historią",
+    "tr": "Dom Spotkań z Historią",
+    "en": "History Meeting House"
+   },
+   "lat": 52.24239,
+   "lon": 21.01671,
+   "cats": [
+    "museum"
+   ],
+   "pop": 41,
+   "visit": 90,
+   "hours": "Tu-Fr 10:00-20:00; Sa-Su 12:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://dsh.waw.pl/",
+   "wikidata": "Q5774745",
+   "img": null
+  },
+  {
+   "id": "n2975991309",
+   "name": {
+    "de": "Muzeum Harcerstwa",
+    "tr": "Muzeum Harcerstwa",
+    "en": "Museum of Scouting"
+   },
+   "lat": 52.22821,
+   "lon": 21.02625,
+   "cats": [
+    "museum"
+   ],
+   "pop": 42,
+   "visit": 90,
+   "hours": "Mo-Fr 09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://muzeumharcerstwa.pl/",
+   "wikidata": "Q6941021",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Budynek_YMCA_ul._Konopnickiej_w_Warszawie_2020.jpg/960px-Budynek_YMCA_ul._Konopnickiej_w_Warszawie_2020.jpg",
+    "w": 800,
+    "h": 515,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Budynek_YMCA_ul._Konopnickiej_w_Warszawie_2020.jpg"
+   }
+  },
+  {
+   "id": "w39498914",
+   "name": {
+    "de": "Kościół pw. Matki Bożej Loretańskiej",
+    "tr": "Kościół pw. Matki Bożej Loretańskiej",
+    "en": "Church of Our Lady of Loreto"
+   },
+   "lat": 52.25668,
+   "lon": 21.02767,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 46,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5116977",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Ko%C5%9Bci%C3%B3%C5%82_Naj%C5%9Bwi%C4%99tszej_Matki_Bo%C5%BCej_Loreta%C5%84skiej_w_Warszawie_2017.jpg/960px-Ko%C5%9Bci%C3%B3%C5%82_Naj%C5%9Bwi%C4%99tszej_Matki_Bo%C5%BCej_Loreta%C5%84skiej_w_Warszawie_2017.jpg",
+    "w": 800,
+    "h": 518,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_Naj%C5%9Bwi%C4%99tszej_Matki_Bo%C5%BCej_Loreta%C5%84skiej_w_Warszawie_2017.jpg"
+   }
+  },
+  {
+   "id": "w91942135",
+   "name": {
+    "de": "Kościół pw. Świętego Augustyna",
+    "tr": "Kościół pw. Świętego Augustyna",
+    "en": "St. Augustine's Church in Warsaw"
+   },
+   "lat": 52.24458,
+   "lon": 20.9886,
+   "cats": [
+    "religion"
+   ],
+   "pop": 50,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://archidiecezja.warszawa.pl/parafie/sw-augustyna-na-muranowie/",
+   "wikidata": "Q11746557",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Augustyna_w_Warszawie_2016.jpg/960px-Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Augustyna_w_Warszawie_2016.jpg",
+    "w": 800,
+    "h": 1402,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Augustyna_w_Warszawie_2016.jpg"
+   }
+  },
+  {
+   "id": "w126234965",
+   "name": {
+    "de": "Praga-Zentrum Koneser",
+    "tr": "Koneser",
+    "en": "Praga Koneser Center"
+   },
+   "lat": 52.25554,
+   "lon": 21.04496,
+   "cats": [
+    "monument"
+   ],
+   "pop": 48,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://koneser.eu/",
+   "wikidata": "Q9186392",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Centrum_Praskie_Koneser_2019b.jpg/960px-Centrum_Praskie_Koneser_2019b.jpg",
+    "w": 800,
+    "h": 512,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Centrum_Praskie_Koneser_2019b.jpg"
+   }
+  },
+  {
+   "id": "w623291153",
+   "name": {
+    "de": "Muzeum Polskiej Techniki Wojskowej",
+    "tr": "Muzeum Polskiej Techniki Wojskowej",
+    "en": "Museum of Polish Military Technology"
+   },
+   "lat": 52.18235,
+   "lon": 21.06634,
+   "cats": [
+    "museum"
+   ],
+   "pop": 48,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-16:00",
+   "week": [
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1669168",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Sukhoi_and_MiG_row_-_Muzeum_Katynskie_%2811105990443%29.jpg/960px-Sukhoi_and_MiG_row_-_Muzeum_Katynskie_%2811105990443%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Alan Wilson from Weston, Spalding, Lincs, UK",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sukhoi_and_MiG_row_-_Muzeum_Katynskie_(11105990443).jpg"
+   }
+  },
+  {
+   "id": "r8353307",
+   "name": {
+    "de": "Mokotów Feld",
+    "tr": "Pole Mokotowskie",
+    "en": "Mokotów Field"
+   },
+   "lat": 52.21214,
+   "lon": 21.00188,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 49,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://eko.um.warszawa.pl/-/pole-mokotowskie",
+   "wikidata": "Q1136239",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Pole_Mokotowskie_Pond_Warsaw_2024_aerial.jpg/960px-Pole_Mokotowskie_Pond_Warsaw_2024_aerial.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Emptywords",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pole_Mokotowskie_Pond_Warsaw_2024_aerial.jpg"
+   }
+  },
+  {
+   "id": "r9465346",
+   "name": {
+    "de": "Skaryszew-Park",
+    "tr": "Park Skaryszewski",
+    "en": "Skaryszewski Park"
+   },
+   "lat": 52.24226,
+   "lon": 21.0551,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 47,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://eko.um.warszawa.pl/-/park-skaryszewski-im-i-j-paderewskiego",
+   "wikidata": "Q2291658",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Warszawa%2C_Park_Skaryszewski_z_g%C3%B3ry.jpg/960px-Warszawa%2C_Park_Skaryszewski_z_g%C3%B3ry.jpg",
+    "w": 800,
+    "h": 478,
+    "by": "When reusing, please credit me as author: Adam Kliczek, http://memoriesstay.com ",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Warszawa,_Park_Skaryszewski_z_g%C3%B3ry.jpg"
+   }
+  },
+  {
+   "id": "n981721461",
+   "name": {
+    "de": "Frédéric-Chopin-Museum",
+    "tr": "Muzeum Fryderyka Chopina",
+    "en": "Frederic Chopin Museum"
+   },
+   "lat": 52.23647,
+   "lon": 21.02292,
+   "cats": [
+    "museum"
+   ],
+   "pop": 47,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.chopin.museum",
+   "wikidata": "Q1478810",
+   "img": null
+  },
+  {
+   "id": "n306549374",
+   "name": {
+    "de": "Saska Kępa",
+    "tr": "Saska Kępa",
+    "en": "Saska Kępa"
+   },
+   "lat": 52.23299,
+   "lon": 21.05718,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 50,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7425174",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/20080825_willa_rozyckiego.jpg/960px-20080825_willa_rozyckiego.jpg",
+    "w": 800,
+    "h": 713,
+    "by": "Piotr VaGla Waglowski, http://www.vagla.pl",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:20080825_willa_rozyckiego.jpg"
+   }
+  },
+  {
+   "id": "n338509200",
+   "name": {
+    "de": "Theatermuseum",
+    "tr": "Muzeum Teatralne",
+    "en": "Theater Museum in Warsaw"
+   },
+   "lat": 52.24326,
+   "lon": 21.00937,
+   "cats": [
+    "museum"
+   ],
+   "pop": 40,
+   "visit": 90,
+   "hours": "Mo-Fr 11:00-19:00",
+   "week": [
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://teatrwielki.pl/muzeum-teatralne/",
+   "wikidata": "Q11787224",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Warsaw_National_Theater_-_panoramio_-_ekeidar.jpg/960px-Warsaw_National_Theater_-_panoramio_-_ekeidar.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "ekeidar",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Warsaw_National_Theater_-_panoramio_-_ekeidar.jpg"
+   }
+  },
+  {
+   "id": "n692622973",
+   "name": {
+    "de": "Ujazdów (Warschau)",
+    "tr": "Ujazdów",
+    "en": "Ujazdów"
+   },
+   "lat": 52.21567,
+   "lon": 21.04046,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 44,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9364515",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2d/4_Warszawa-Lazienki_Krolewskie_141.jpg",
+    "w": 800,
+    "h": 520,
+    "by": "Marek and Ewa Wojciechowscy",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:4_Warszawa-Lazienki_Krolewskie_141.jpg"
+   }
+  },
+  {
+   "id": "w30861526",
+   "name": {
+    "de": "Sobański-Palast",
+    "tr": "Pałac Sobańskich",
+    "en": "Sobański Palace"
+   },
+   "lat": 52.22136,
+   "lon": 21.02397,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 42,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2296393",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Palac_Sobanskich_Wwa_Ujazdowskie.JPG/960px-Palac_Sobanskich_Wwa_Ujazdowskie.JPG",
+    "w": 800,
+    "h": 530,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palac_Sobanskich_Wwa_Ujazdowskie.JPG"
+   }
+  },
+  {
+   "id": "w34627281",
+   "name": {
+    "de": "Lubomirski-Palast",
+    "tr": "Pałac Lubomirskich",
+    "en": "Lubomirski Palace"
+   },
+   "lat": 52.23943,
+   "lon": 21.00136,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 51,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1872860",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Pa%C5%82ac_Lubomirskich_i_Hale_Mirowskie_-_Maj_2022_poranek_%28cropped%292.jpg/960px-Pa%C5%82ac_Lubomirskich_i_Hale_Mirowskie_-_Maj_2022_poranek_%28cropped%292.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "elot360 (Eryk Duński)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_Lubomirskich_i_Hale_Mirowskie_-_Maj_2022_poranek_(cropped)2.jpg"
+   }
+  },
+  {
+   "id": "w397730199",
+   "name": {
+    "de": "Zamoyski-Palast",
+    "tr": "Pałac Zamoyskich",
+    "en": "Konstanty Zamoyski Palace"
+   },
+   "lat": 52.23445,
+   "lon": 21.02404,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 42,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q145918",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/1%2C2%2C4_Foksal_Street_in_Warsaw_-_01.JPG/960px-1%2C2%2C4_Foksal_Street_in_Warsaw_-_01.JPG",
+    "w": 800,
+    "h": 176,
+    "by": "Jolanta Dyr",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:1,2,4_Foksal_Street_in_Warsaw_-_01.JPG"
+   }
+  },
+  {
+   "id": "w1355697360",
+   "name": {
+    "de": "Basilianerkirche (Warschau)",
+    "tr": "Cerkiew pw. Zaśnięcia Najświętszej Marii Panny",
+    "en": "Cerkiew i monaster Zaśnięcia Najświętszej Marii Panny w Warszawie"
+   },
+   "lat": 52.24777,
+   "lon": 21.00901,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.bazylianie.pl/",
+   "wikidata": "Q11689734",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Cerkiew_Za%C5%9Bni%C4%99cia_Naj%C5%9Bwi%C4%99tszej_Marii_Panny_w_Warszawie_2023.jpg/960px-Cerkiew_Za%C5%9Bni%C4%99cia_Naj%C5%9Bwi%C4%99tszej_Marii_Panny_w_Warszawie_2023.jpg",
+    "w": 800,
+    "h": 489,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Cerkiew_Za%C5%9Bni%C4%99cia_Naj%C5%9Bwi%C4%99tszej_Marii_Panny_w_Warszawie_2023.jpg"
+   }
+  },
+  {
+   "id": "w1426697668",
+   "name": {
+    "de": "Park Morskie Oko",
+    "tr": "Park Morskie Oko",
+    "en": "Park Morskie Oko"
+   },
+   "lat": 52.20708,
+   "lon": 21.02617,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 24,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://zzw.waw.pl/nasze-tereny/parki/park-morskie-oko/",
+   "wikidata": "Q2052548",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Park_Morskie_Oko_w_Warszawie_2020.jpg/960px-Park_Morskie_Oko_w_Warszawie_2020.jpg",
+    "w": 800,
+    "h": 520,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Park_Morskie_Oko_w_Warszawie_2020.jpg"
+   }
+  },
+  {
+   "id": "w1460836393",
+   "name": {
+    "de": "Pomnik Ofiar Rzezi Woli",
+    "tr": "Pomnik Ofiar Rzezi Woli",
+    "en": "pomnik ofiar rzezi woli"
+   },
+   "lat": 52.23869,
+   "lon": 20.98352,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 24,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15896469",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Pomnik_ofiar_Rzezi_Woli_06.jpg/960px-Pomnik_ofiar_Rzezi_Woli_06.jpg",
+    "w": 800,
+    "h": 541,
+    "by": "Szczebrzeszynski",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pomnik_ofiar_Rzezi_Woli_06.jpg"
+   }
+  },
+  {
+   "id": "n8952329575",
+   "name": {
+    "de": "Państwowe Muzeum Archeologiczne",
+    "tr": "Państwowe Muzeum Archeologiczne",
+    "en": "Państwowe Muzeum Archeologiczne"
+   },
+   "lat": 52.24567,
+   "lon": 21.00142,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.pma.pl/",
+   "wikidata": "Q637086",
+   "img": null
+  },
+  {
+   "id": "n254289842",
+   "name": {
+    "de": "Pomnik Kościuszkowców",
+    "tr": "Pomnik Kościuszkowców",
+    "en": "Kościuszkowców Memorial"
+   },
+   "lat": 52.24803,
+   "lon": 21.03079,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 22,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11823305",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Pomnik_Ko%C5%9Bciuszkowc%C3%B3w_w_Warszawie_2026.jpg/960px-Pomnik_Ko%C5%9Bciuszkowc%C3%B3w_w_Warszawie_2026.jpg",
+    "w": 800,
+    "h": 578,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Pomnik_Ko%C5%9Bciuszkowc%C3%B3w_w_Warszawie_2026.jpg"
+   }
+  },
+  {
+   "id": "n273450553",
+   "name": {
+    "de": "Grochów",
+    "tr": "Grochów",
+    "en": "Grochów"
+   },
+   "lat": 52.24671,
+   "lon": 21.08464,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5609975",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Ko%C5%9Bci%C3%B3%C5%82_Najczystszego_Serca_Maryi_plac_Szembeka_w_Warszawie1_2014.JPG/960px-Ko%C5%9Bci%C3%B3%C5%82_Najczystszego_Serca_Maryi_plac_Szembeka_w_Warszawie1_2014.JPG",
+    "w": 800,
+    "h": 530,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_Najczystszego_Serca_Maryi_plac_Szembeka_w_Warszawie1_2014.JPG"
+   }
+  },
+  {
+   "id": "n279233285",
+   "name": {
+    "de": "Gocław (Warschau)",
+    "tr": "Gocław",
+    "en": "Gocław"
+   },
+   "lat": 52.22466,
+   "lon": 21.09285,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11701010",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Goc%C5%82aw_z_powietrza.jpg/960px-Goc%C5%82aw_z_powietrza.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "W. Jedynak",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Goc%C5%82aw_z_powietrza.jpg"
+   }
+  },
+  {
+   "id": "n280709193",
+   "name": {
+    "de": "Sadyba",
+    "tr": "Sadyba",
+    "en": "Sadyba"
+   },
+   "lat": 52.1851,
+   "lon": 21.06285,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7398155",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Powsinska_Bonifacego_intersection.jpg/960px-Powsinska_Bonifacego_intersection.jpg",
+    "w": 800,
+    "h": 380,
+    "by": "CLI",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Powsinska_Bonifacego_intersection.jpg"
+   }
+  },
+  {
+   "id": "n308198116",
+   "name": {
+    "de": "Mirów (Warschau)",
+    "tr": "Mirów",
+    "en": "Mirów"
+   },
+   "lat": 52.23854,
+   "lon": 20.9907,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11782027",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Mir%C3%B3w%2C_Warsaw%2C_Poland_-_panoramio_%2819%29.jpg/960px-Mir%C3%B3w%2C_Warsaw%2C_Poland_-_panoramio_%2819%29.jpg",
+    "w": 800,
+    "h": 1213,
+    "by": "Roman Eugeniusz",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mir%C3%B3w,_Warsaw,_Poland_-_panoramio_(19).jpg"
+   }
+  },
+  {
+   "id": "n313207948",
+   "name": {
+    "de": "Solec (Warschau)",
+    "tr": "Solec",
+    "en": "Solec"
+   },
+   "lat": 52.23102,
+   "lon": 21.03745,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9339313",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Iksy_Torwar_2019.jpg/960px-Iksy_Torwar_2019.jpg",
+    "w": 800,
+    "h": 530,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Iksy_Torwar_2019.jpg"
+   }
+  },
+  {
+   "id": "n692622953",
+   "name": {
+    "de": "Stary Mokotów",
+    "tr": "Stary Mokotów",
+    "en": "Old Mokotów"
+   },
+   "lat": 52.20527,
+   "lon": 21.01155,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7084555",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Dom_Wedla_przy_ul._Pu%C5%82awskiej_w_Warszawie_2020.jpg/960px-Dom_Wedla_przy_ul._Pu%C5%82awskiej_w_Warszawie_2020.jpg",
+    "w": 800,
+    "h": 552,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Dom_Wedla_przy_ul._Pu%C5%82awskiej_w_Warszawie_2020.jpg"
+   }
+  },
+  {
+   "id": "n2980139744",
+   "name": {
+    "de": "Museum der Universität Warschau",
+    "tr": "Muzeum Uniwersytetu Warszawskiego",
+    "en": "Museum of the University of Warsaw"
+   },
+   "lat": 52.24037,
+   "lon": 21.01689,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Mo-Fr 09:00-16:00",
+   "week": [
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.muzeum.uw.edu.pl/",
+   "wikidata": "Q11787236",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Warsaw_07-13_img28_Tyszkiewicz_Palace.jpg/960px-Warsaw_07-13_img28_Tyszkiewicz_Palace.jpg",
+    "w": 800,
+    "h": 582,
+    "by": "A.Savin",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Warsaw_07-13_img28_Tyszkiewicz_Palace.jpg"
+   }
+  },
+  {
+   "id": "n3137240335",
+   "name": {
+    "de": "Museum Warschau-Wola",
+    "tr": "Muzeum Woli",
+    "en": "Muzeum Woli"
+   },
+   "lat": 52.22788,
+   "lon": 20.98974,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Th 10:00-20:00; Fr-Su 10:00-18:00",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://muzeumwoli.muzeumwarszawy.pl/",
+   "wikidata": "Q1029069",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Muzeum_Woli_w_Warszawie_2014_03.JPG/960px-Muzeum_Woli_w_Warszawie_2014_03.JPG",
+    "w": 800,
+    "h": 540,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Muzeum_Woli_w_Warszawie_2014_03.JPG"
+   }
+  },
+  {
+   "id": "n7231266085",
+   "name": {
+    "de": "Muzeum Gazowni Warszawskiej",
+    "tr": "Muzeum Gazowni Warszawskiej",
+    "en": "Warsaw Gasworks Museum"
+   },
+   "lat": 52.22655,
+   "lon": 20.96628,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Tu-Sa 12:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://muzeum.pgnig.pl/",
+   "wikidata": "Q7970896",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Warszawa%2C_Wola_gazownia.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wojsyl",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Warszawa,_Wola_gazownia.jpg"
+   }
+  },
+  {
+   "id": "n8987522556",
+   "name": {
+    "de": "Muzeum Wódki",
+    "tr": "Muzeum Wódki",
+    "en": "Muzeum Wódki"
+   },
+   "lat": 52.2434,
+   "lon": 21.00761,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Tu-Th,Su 13:00-19:00; Fr-Sa 13:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      780,
+      1140
+     ]
+    ],
+    [
+     [
+      780,
+      1140
+     ]
+    ],
+    [
+     [
+      780,
+      1140
+     ]
+    ],
+    [
+     [
+      780,
+      1200
+     ]
+    ],
+    [
+     [
+      780,
+      1200
+     ]
+    ],
+    [
+     [
+      780,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://muzeumwodki.pl/",
+   "wikidata": "Q62745331",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Siedziba_Muzeum_W%C3%B3dki.jpg/960px-Siedziba_Muzeum_W%C3%B3dki.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Mmartosz",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Siedziba_Muzeum_W%C3%B3dki.jpg"
+   }
+  },
+  {
+   "id": "n9422636567",
+   "name": {
+    "de": "Muzeum Getta Warszawskiego (w budowie)",
+    "tr": "Muzeum Getta Warszawskiego (w budowie)",
+    "en": "Muzeum Getta Warszawskiego (w budowie)"
+   },
+   "lat": 52.2314,
+   "lon": 20.99766,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "closed",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://1943.pl/",
+   "wikidata": "Q55337700",
+   "img": null
+  },
+  {
+   "id": "n9984033034",
+   "name": {
+    "de": "Station Geschichte (Polen)",
+    "tr": "Przystanek Historia",
+    "en": "Centrum Edukacyjne Instytutu Pamięci Narodowej Przystanek Historia im. Janusza Kurtyki"
+   },
+   "lat": 52.2173,
+   "lon": 21.01917,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Mo-Fr 09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://przystanekhistoria.pl/pa2/",
+   "wikidata": "Q109279956",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Przystanek_Historia_Centrum_Edukacyjne_IPN_w_Warszawie.jpg/960px-Przystanek_Historia_Centrum_Edukacyjne_IPN_w_Warszawie.jpg",
+    "w": 800,
+    "h": 604,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Przystanek_Historia_Centrum_Edukacyjne_IPN_w_Warszawie.jpg"
+   }
+  },
+  {
+   "id": "n11063245750",
+   "name": {
+    "de": "Marszałkowska Dzielnica Mieszkaniowa",
+    "tr": "Marszałkowska Dzielnica Mieszkaniowa",
+    "en": "MDM Quarter"
+   },
+   "lat": 52.22179,
+   "lon": 21.01678,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q967244",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Poch%C3%B3d_m%C5%82odzie%C5%BCy_22_lipca_1952.jpg/960px-Poch%C3%B3d_m%C5%82odzie%C5%BCy_22_lipca_1952.jpg",
+    "w": 800,
+    "h": 628,
+    "by": "W. Sławny",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Poch%C3%B3d_m%C5%82odzie%C5%BCy_22_lipca_1952.jpg"
+   }
+  },
+  {
+   "id": "w5081150",
+   "name": {
+    "de": "Botanischer Garten",
+    "tr": "Ogród Botaniczny",
+    "en": "Botanic Garden"
+   },
+   "lat": 52.21758,
+   "lon": 21.02821,
+   "cats": [
+    "history",
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": "Mar-Apr 10:00-18:00; May-Aug 10:00-20:00; Sep 10:00-18:00; Oct 10:00-17:00; Nov-Feb 16:00-21:00",
+   "week": [
+    [
+     [
+      960,
+      1260
+     ]
+    ],
+    [
+     [
+      960,
+      1260
+     ]
+    ],
+    [
+     [
+      960,
+      1260
+     ]
+    ],
+    [
+     [
+      960,
+      1260
+     ]
+    ],
+    [
+     [
+      960,
+      1260
+     ]
+    ],
+    [
+     [
+      960,
+      1260
+     ]
+    ],
+    [
+     [
+      960,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.ogrod.uw.edu.pl/",
+   "wikidata": "Q18432909",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Warsaw_University_Astronomical_Observatory.jpg/960px-Warsaw_University_Astronomical_Observatory.jpg",
+    "w": 800,
+    "h": 1066,
+    "by": "Barcex",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Warsaw_University_Astronomical_Observatory.jpg"
+   }
+  },
+  {
+   "id": "w18467869",
+   "name": {
+    "de": "Krasiński-Garten",
+    "tr": "Ogród Krasińskich",
+    "en": "Krasiński Garden"
+   },
+   "lat": 52.24816,
+   "lon": 21.00216,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": "Apr-Oct: Mo-Su 05:00-24:00; Nov-Mar: Mo-Su 06:00-22:00",
+   "week": [
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.ogrodkrasinskich.pl/",
+   "wikidata": "Q11796756",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Ogr%C3%B3d_Krasi%C5%84skich-_IV_2016.jpg/960px-Ogr%C3%B3d_Krasi%C5%84skich-_IV_2016.jpg",
+    "w": 800,
+    "h": 480,
+    "by": "Matpol222",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ogr%C3%B3d_Krasi%C5%84skich-_IV_2016.jpg"
+   }
+  },
+  {
+   "id": "w128808347",
+   "name": {
+    "de": "Reformierte Kirche",
+    "tr": "Kościół Ewangelicko-Reformowany",
+    "en": "Reformed Church"
+   },
+   "lat": 52.24402,
+   "lon": 20.99831,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://reformowani.org.pl",
+   "wikidata": "Q17333870",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Ko%C5%9Bci%C3%B3%C5%82_ewangelicko-reformowany_w_Warszawie_2023.jpg/960px-Ko%C5%9Bci%C3%B3%C5%82_ewangelicko-reformowany_w_Warszawie_2023.jpg",
+    "w": 800,
+    "h": 1283,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_ewangelicko-reformowany_w_Warszawie_2023.jpg"
+   }
+  },
+  {
+   "id": "w432808623",
+   "name": {
+    "de": "Syrenka-Denkmal (Ludwika Nitschowa)",
+    "tr": "Syrena",
+    "en": "Syrenka Monument in Powiśle"
+   },
+   "lat": 52.24026,
+   "lon": 21.03208,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 22,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q47501099",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Syrenka_Warszawska_Wisla_%28152972933%29.jpeg/960px-Syrenka_Warszawska_Wisla_%28152972933%29.jpeg",
+    "w": 800,
+    "h": 533,
+    "by": "Hrs Poland",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Syrenka_Warszawska_Wisla_(152972933).jpeg"
+   }
+  },
+  {
+   "id": "r15992521",
+   "name": {
+    "de": "Romuald-Traugutt-Park (Warschau)",
+    "tr": "Park Traugutta",
+    "en": "Romuald Traugutt Park in Warsaw"
+   },
+   "lat": 52.25781,
+   "lon": 21.00547,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://eko.um.warszawa.pl/-/park-im-r-traugutta",
+   "wikidata": "Q11811597",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Park_Romualda_Traugutta_w_Warszawie_2026.jpg/960px-Park_Romualda_Traugutta_w_Warszawie_2026.jpg",
+    "w": 800,
+    "h": 556,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Park_Romualda_Traugutta_w_Warszawie_2026.jpg"
+   }
+  },
+  {
+   "id": "n11196230956",
+   "name": {
+    "de": "Muzeum Azji i Pacyfiku",
+    "tr": "Muzeum Azji i Pacyfiku",
+    "en": "Muzeum Azji i Pacyfiku"
+   },
+   "lat": 52.2334,
+   "lon": 21.03684,
+   "cats": [
+    "museum"
+   ],
+   "pop": 21,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.muzeumazji.pl",
+   "wikidata": "Q3893223",
+   "img": null
+  },
+  {
+   "id": "n2980111364",
+   "name": {
+    "de": "Muzeum Legii Warszawa (w remoncie)",
+    "tr": "Muzeum Legii Warszawa (w remoncie)",
+    "en": "Muzeum Legii Warszawa (w remoncie)"
+   },
+   "lat": 52.22136,
+   "lon": 21.04069,
+   "cats": [
+    "museum"
+   ],
+   "pop": 21,
+   "visit": 90,
+   "hours": "closed",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://legia.com/muzeum-legii",
+   "wikidata": "Q15709891",
+   "img": null
+  },
+  {
+   "id": "w136396035",
+   "name": {
+    "de": "Kościół parafialny pw. Nawiedzenia Najświętszej Maryi Panny",
+    "tr": "Kościół parafialny pw. Nawiedzenia Najświętszej Maryi Panny",
+    "en": "Kościół parafialny pw. Nawiedzenia Najświętszej Maryi Panny"
+   },
+   "lat": 52.25431,
+   "lon": 21.00904,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 21,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.przyrynek.waw.pl/",
+   "wikidata": "Q1801296",
+   "img": null
+  },
+  {
+   "id": "n31684906",
+   "name": {
+    "de": "Wiktoryn",
+    "tr": "Wiktoryn",
+    "en": "Wiktoryn"
+   },
+   "lat": 52.19645,
+   "lon": 20.93498,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9374272",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/WIKTORYN_03_ul.Wiktoryn.jpg/960px-WIKTORYN_03_ul.Wiktoryn.jpg",
+    "w": 800,
+    "h": 564,
+    "by": "Andrzej Błaszczak",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:WIKTORYN_03_ul.Wiktoryn.jpg"
+   }
+  },
+  {
+   "id": "n31684958",
+   "name": {
+    "de": "Wierzbno",
+    "tr": "Wierzbno",
+    "en": "Wierzbno"
+   },
+   "lat": 52.19359,
+   "lon": 21.01434,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q932405",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Polskie_Radio_al._Niepodleg%C5%82o%C5%9Bci_2017.jpg/960px-Polskie_Radio_al._Niepodleg%C5%82o%C5%9Bci_2017.jpg",
+    "w": 800,
+    "h": 513,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Polskie_Radio_al._Niepodleg%C5%82o%C5%9Bci_2017.jpg"
+   }
+  },
+  {
+   "id": "n31688836",
+   "name": {
+    "de": "Raków",
+    "tr": "Raków",
+    "en": "Raków"
+   },
+   "lat": 52.19638,
+   "lon": 20.94087,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11833730",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Ma%C5%82a_glinianka_fajansowa.JPG/960px-Ma%C5%82a_glinianka_fajansowa.JPG",
+    "w": 800,
+    "h": 589,
+    "by": "Panek",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Ma%C5%82a_glinianka_fajansowa.JPG"
+   }
+  },
+  {
+   "id": "n31703019",
+   "name": {
+    "de": "Augustówka",
+    "tr": "Augustówka",
+    "en": "Augustówka"
+   },
+   "lat": 52.19655,
+   "lon": 21.08442,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4821619",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Ulica_August%C3%B3wka_w_Warszawie_2020.jpg/960px-Ulica_August%C3%B3wka_w_Warszawie_2020.jpg",
+    "w": 800,
+    "h": 526,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Ulica_August%C3%B3wka_w_Warszawie_2020.jpg"
+   }
+  },
+  {
+   "id": "n369549823",
+   "name": {
+    "de": "Muzeum Nurkowania",
+    "tr": "Muzeum Nurkowania",
+    "en": "Muzeum Nurkowania"
+   },
+   "lat": 52.23339,
+   "lon": 20.98111,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": "Tu 11:00-17:00; We-Mo \"at phone/e-mail request\"",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.muzeumnurkowania.pl/",
+   "wikidata": "Q11787098",
+   "img": null
+  },
+  {
+   "id": "n457281559",
+   "name": {
+    "de": "Muzeum Rzemiosł Artystycznych i Precyzyjnych",
+    "tr": "Muzeum Rzemiosł Artystycznych i Precyzyjnych",
+    "en": "Museum of Artisanry and Precision Crafts"
+   },
+   "lat": 52.2485,
+   "lon": 21.01078,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": "\"by appointment\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://rzemioslo.waw.pl/muzeum",
+   "wikidata": "Q11787202",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Muzeum_Rzemios%C5%82_Artystycznych_i_Precyzyjnych_w_Warszawie_2017.jpg/960px-Muzeum_Rzemios%C5%82_Artystycznych_i_Precyzyjnych_w_Warszawie_2017.jpg",
+    "w": 800,
+    "h": 565,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Muzeum_Rzemios%C5%82_Artystycznych_i_Precyzyjnych_w_Warszawie_2017.jpg"
+   }
+  },
+  {
+   "id": "n2976422240",
+   "name": {
+    "de": "Muzeum Historii Spółdzielczości w Polsce",
+    "tr": "Muzeum Historii Spółdzielczości w Polsce",
+    "en": "Muzeum Historii Spółdzielczości w Polsce"
+   },
+   "lat": 52.23359,
+   "lon": 21.01197,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://krs.org.pl/muzeum",
+   "wikidata": "Q11787002",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Dom_Pod_Or%C5%82ami_w_Warszawie_%28budynek_Banku_Towarzystw_Sp%C3%B3%C5%82dzielczych%29.jpg/960px-Dom_Pod_Or%C5%82ami_w_Warszawie_%28budynek_Banku_Towarzystw_Sp%C3%B3%C5%82dzielczych%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Sempoo",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Dom_Pod_Or%C5%82ami_w_Warszawie_(budynek_Banku_Towarzystw_Sp%C3%B3%C5%82dzielczych).jpg"
+   }
+  },
+  {
+   "id": "n5961333785",
+   "name": {
+    "de": "NBP Geldzentrum",
+    "tr": "Centrum Pieniądza NBP",
+    "en": "NBP Money Centre"
+   },
+   "lat": 52.23619,
+   "lon": 21.01466,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": "Tu,We,Fr-Su 10:00-18:00; Th 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.cpnbp.pl/",
+   "wikidata": "Q29158537",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Tree_of_Knowledge_Centrum_Pieniadza_NBP_AB.jpg/960px-Tree_of_Knowledge_Centrum_Pieniadza_NBP_AB.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Chepry 💬 (Andrzej Barabasz) 📷 🇵🇱",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tree_of_Knowledge_Centrum_Pieniadza_NBP_AB.jpg"
+   }
+  },
+  {
+   "id": "n7659466733",
+   "name": {
+    "de": "Muzeum Odbudowy Starówki",
+    "tr": "Muzeum Odbudowy Starówki",
+    "en": "Museum of the Reconstruction of the Old Town"
+   },
+   "lat": 52.25015,
+   "lon": 21.01314,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": "We, Fr 09:00-17:00; Th 09:00-18:00; Sa-Su 11:00-17:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://ciz.muzeumwarszawy.pl/",
+   "wikidata": "Q11689613",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Centrum_Interpretacji_Zabytku_2023.jpg/960px-Centrum_Interpretacji_Zabytku_2023.jpg",
+    "w": 800,
+    "h": 606,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Centrum_Interpretacji_Zabytku_2023.jpg"
+   }
+  },
+  {
+   "id": "n8572848509",
+   "name": {
+    "de": "Muzeum Ikon w Warszawie",
+    "tr": "Muzeum Ikon w Warszawie",
+    "en": "Muzeum Ikon w Warszawie"
+   },
+   "lat": 52.21663,
+   "lon": 20.97541,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": "Mo off; Tu-Sa 12:00-17:00; Su 13:00-15:00",
+   "week": [
+    [],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://ochota.um.warszawa.pl/-/muzeum-ikon-w-warszawie",
+   "wikidata": "Q11787016",
+   "img": null
+  },
+  {
+   "id": "n12862698273",
+   "name": {
+    "de": "Cele Bezpieki",
+    "tr": "Cele Bezpieki",
+    "en": "Cele Bezpieki Museum in Warsaw"
+   },
+   "lat": 52.22062,
+   "lon": 21.02396,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": "Mo-Fr 09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.1944.pl/celebezpieki.html",
+   "wikidata": "Q116051557",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Cele_bezpieki_w_Warszawie_2020a.jpg/960px-Cele_bezpieki_w_Warszawie_2020a.jpg",
+    "w": 800,
+    "h": 625,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Cele_bezpieki_w_Warszawie_2020a.jpg"
+   }
+  },
+  {
+   "id": "w25748457",
+   "name": {
+    "de": "St.-Karl-Borromäus-Kirche",
+    "tr": "Kościól Św. Karola Boromeusza",
+    "en": "Saint Charles Borromeo church in Warsaw Mirów"
+   },
+   "lat": 52.23821,
+   "lon": 20.99252,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 20,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11746975",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Karola_Boromeusza_w_Warszawie_2020.jpg/960px-Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Karola_Boromeusza_w_Warszawie_2020.jpg",
+    "w": 800,
+    "h": 542,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Karola_Boromeusza_w_Warszawie_2020.jpg"
+   }
+  },
+  {
+   "id": "w29092781",
+   "name": {
+    "de": "Rembieliński-Palast",
+    "tr": "Pałacyk Rembielińskiego",
+    "en": "Lesser Palace"
+   },
+   "lat": 52.22425,
+   "lon": 21.02467,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 20,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1820898",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Aleje_Ujazdowskie_6a_w_Warszawie.jpg/960px-Aleje_Ujazdowskie_6a_w_Warszawie.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Happa",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aleje_Ujazdowskie_6a_w_Warszawie.jpg"
+   }
+  },
+  {
+   "id": "w29388104",
+   "name": {
+    "de": "Mniszech-Palast",
+    "tr": "Pałac Mniszchów",
+    "en": "Mniszech Palace in Warsaw"
+   },
+   "lat": 52.24372,
+   "lon": 21.00372,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 20,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1941258",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Pa%C5%82ac_Mniszch%C3%B3w_w_Warszawie_2022.jpg/960px-Pa%C5%82ac_Mniszch%C3%B3w_w_Warszawie_2022.jpg",
+    "w": 800,
+    "h": 548,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_Mniszch%C3%B3w_w_Warszawie_2022.jpg"
+   }
+  },
+  {
+   "id": "w39498915",
+   "name": {
+    "de": "Park Praski",
+    "tr": "Park Praski",
+    "en": "Praga Park"
+   },
+   "lat": 52.25348,
+   "lon": 21.02741,
+   "cats": [
+    "history",
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://eko.um.warszawa.pl/-/park-praski",
+   "wikidata": "Q3363890",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Park_Praski_w_Warszawie_2019a.jpg/960px-Park_Praski_w_Warszawie_2019a.jpg",
+    "w": 800,
+    "h": 504,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Park_Praski_w_Warszawie_2019a.jpg"
+   }
+  },
+  {
+   "id": "w84866908",
+   "name": {
+    "de": "Kościół św. Brata Alberta i św. Andrzeja Apostoła",
+    "tr": "Kościół św. Brata Alberta i św. Andrzeja Apostoła",
+    "en": "St. Andreas and St. Albert Church in Warsaw"
+   },
+   "lat": 52.24419,
+   "lon": 21.00823,
+   "cats": [
+    "religion"
+   ],
+   "pop": 20,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.dst.waw.pl/",
+   "wikidata": "Q11746609",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Brata_Alberta_i_%C5%9Bw._Andrzeja_Aposto%C5%82a_w_Warszawie_2019.jpg/960px-Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Brata_Alberta_i_%C5%9Bw._Andrzeja_Aposto%C5%82a_w_Warszawie_2019.jpg",
+    "w": 800,
+    "h": 491,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Brata_Alberta_i_%C5%9Bw._Andrzeja_Aposto%C5%82a_w_Warszawie_2019.jpg"
+   }
+  },
+  {
+   "id": "w95855973",
+   "name": {
+    "de": "Fort Legionów",
+    "tr": "Fort Legionów",
+    "en": "Fort Legionów"
+   },
+   "lat": 52.2573,
+   "lon": 21.00666,
+   "cats": [
+    "history"
+   ],
+   "pop": 20,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q33531608",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Warszawa_Fort_Legionow_%28dron%29.jpg/960px-Warszawa_Fort_Legionow_%28dron%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Kapitel",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Warszawa_Fort_Legionow_(dron).jpg"
+   }
+  },
+  {
+   "id": "w135770016",
+   "name": {
+    "de": "Katedra polowa Wojska Polskiego Najświętszej Maryi Panny Królowej Polski",
+    "tr": "Katedra polowa Wojska Polskiego Najświętszej Maryi Panny Królowej Polski",
+    "en": "Katedra polowa Wojska Polskiego Najświętszej Maryi Panny Królowej Polski"
+   },
+   "lat": 52.24887,
+   "lon": 21.00698,
+   "cats": [
+    "religion"
+   ],
+   "pop": 20,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://katedrapolowa.pl",
+   "wikidata": "Q1777703",
+   "img": null
+  },
+  {
+   "id": "w139963300",
+   "name": {
+    "de": "Sanktuarium Świętego Andrzeja Boboli",
+    "tr": "Sanktuarium Świętego Andrzeja Boboli",
+    "en": "Saint Andrew Bobola Sanctuary in Warsaw"
+   },
+   "lat": 52.20574,
+   "lon": 21.00101,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 20,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9333674",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Sanktuarium_%C5%9Bw._Andrzeja_Boboli_w_Warszawie_2023.jpg/960px-Sanktuarium_%C5%9Bw._Andrzeja_Boboli_w_Warszawie_2023.jpg",
+    "w": 800,
+    "h": 543,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Sanktuarium_%C5%9Bw._Andrzeja_Boboli_w_Warszawie_2023.jpg"
+   }
+  },
+  {
+   "id": "w173062160",
+   "name": {
+    "de": "Kościół Świętego Stanisława Kostki",
+    "tr": "Kościół Świętego Stanisława Kostki",
+    "en": "St. Stanislaus Kostka Church"
+   },
+   "lat": 52.26761,
+   "lon": 20.98396,
+   "cats": [
+    "religion"
+   ],
+   "pop": 20,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.popieluszko.net.pl/",
+   "wikidata": "Q11747457",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Stanis%C5%82awa_Kostki_w_Warszawie.jpg/960px-Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Stanis%C5%82awa_Kostki_w_Warszawie.jpg",
+    "w": 800,
+    "h": 1202,
+    "by": "Cezary p",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Stanis%C5%82awa_Kostki_w_Warszawie.jpg"
+   }
+  },
+  {
+   "id": "w227481555",
+   "name": {
+    "de": "Kościół pw. Miłosierdzia Bożego i Świętej Faustyny",
+    "tr": "Kościół pw. Miłosierdzia Bożego i Świętej Faustyny",
+    "en": "Divine Mercy and Saint Faustina church in Warsaw"
+   },
+   "lat": 52.24027,
+   "lon": 20.98366,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 20,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.milosierdzie-faustyna.pl",
+   "wikidata": "Q11745299",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Ko%C5%9Bci%C3%B3%C5%82_Mi%C5%82osierdzia_Bo%C5%BCego_i_%C5%9Bw._Faustyny_w_Warszawie.JPG/960px-Ko%C5%9Bci%C3%B3%C5%82_Mi%C5%82osierdzia_Bo%C5%BCego_i_%C5%9Bw._Faustyny_w_Warszawie.JPG",
+    "w": 800,
+    "h": 1204,
+    "by": "Mateusz Opasiński",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_Mi%C5%82osierdzia_Bo%C5%BCego_i_%C5%9Bw._Faustyny_w_Warszawie.JPG"
+   }
+  },
+  {
+   "id": "w858325685",
+   "name": {
+    "de": "Kościół Niepokalanego Poczęcia Najświętszej Maryi Panny",
+    "tr": "Kościół Niepokalanego Poczęcia Najświętszej Maryi Panny",
+    "en": "Kościół Niepokalanego Poczęcia Najświętszej Maryi Panny"
+   },
+   "lat": 52.24523,
+   "lon": 21.01453,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 20,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://katedra.mkw.pl/",
+   "wikidata": "Q11745622",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Ressacramiser.JPG/960px-Ressacramiser.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Bechstein",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ressacramiser.JPG"
+   }
+  },
+  {
+   "id": "w1015683299",
+   "name": {
+    "de": "Muzeum Warszawskiej Pragi",
+    "tr": "Muzeum Warszawskiej Pragi",
+    "en": "Muzeum Warszawskiej Pragi"
+   },
+   "lat": 52.25169,
+   "lon": 21.03944,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": "Tu-We,Fr 09:00-17:00; Th 11:00-20:00; Sa-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://muzeumpragi.pl",
+   "wikidata": "Q1954507",
+   "img": null
+  },
+  {
+   "id": "w1231555694",
+   "name": {
+    "de": "Park Akcji „Burza”",
+    "tr": "Park Akcji „Burza”",
+    "en": "Park Akcji „Burza”"
+   },
+   "lat": 52.21128,
+   "lon": 21.05515,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://eko.um.warszawa.pl/-/park-akcji-burza-d-park-powstania-warszawskiego-",
+   "wikidata": "Q782964",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Kopiec10_DSC1543.JPG/960px-Kopiec10_DSC1543.JPG",
+    "w": 800,
+    "h": 531,
+    "by": "Wistula",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kopiec10_DSC1543.JPG"
+   }
+  },
+  {
+   "id": "r13057766",
+   "name": {
+    "de": "Park im. Marszałka Edwarda Rydza-Śmigłego",
+    "tr": "Park im. Marszałka Edwarda Rydza-Śmigłego",
+    "en": "Marshal Rydz Park"
+   },
+   "lat": 52.22769,
+   "lon": 21.03345,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://eko.um.warszawa.pl/-/park-im-marszalka-edwarda-rydza-smiglego",
+   "wikidata": "Q11811404",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Park_Marsza%C5%82ka_Edwarda_Rydza-%C5%9Amig%C5%82ego_w_Warszawie_2021.jpg/960px-Park_Marsza%C5%82ka_Edwarda_Rydza-%C5%9Amig%C5%82ego_w_Warszawie_2021.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Park_Marsza%C5%82ka_Edwarda_Rydza-%C5%9Amig%C5%82ego_w_Warszawie_2021.jpg"
+   }
+  },
+  {
+   "id": "w128808348",
+   "name": {
+    "de": "Kościół pw. Świętego Marcina",
+    "tr": "Kościół pw. Świętego Marcina",
+    "en": "Kościół pw. Świętego Marcina"
+   },
+   "lat": 52.24825,
+   "lon": 21.01227,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4570021",
+   "img": null
+  },
+  {
+   "id": "w883956400",
+   "name": {
+    "de": "Cmentarz Mauzoleum Żołnierzy Radzieckich",
+    "tr": "Cmentarz Mauzoleum Żołnierzy Radzieckich",
+    "en": "Cmentarz Mauzoleum Żołnierzy Radzieckich"
+   },
+   "lat": 52.20186,
+   "lon": 20.98878,
+   "cats": [
+    "monument",
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://eko.um.warszawa.pl/-/park-mauzoleum-cmentarz-zolnierzy-radzieckich",
+   "wikidata": "Q1572695",
+   "img": null
+  },
+  {
+   "id": "w633985900",
+   "name": {
+    "de": "Stacja Muzeum",
+    "tr": "Stacja Muzeum",
+    "en": "Train Muzeum"
+   },
+   "lat": 52.2256,
+   "lon": 20.98478,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Oct-Mar 09:00-17:00;Apr-Sep 10:00-18:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.stacjamuzeum.pl/",
+   "wikidata": "Q28673132",
+   "img": null
+  },
+  {
+   "id": "w972583670",
+   "name": {
+    "de": "Muzeum Politechniki Warszawskiej",
+    "tr": "Muzeum Politechniki Warszawskiej",
+    "en": "Muzeum Politechniki Warszawskiej"
+   },
+   "lat": 52.22042,
+   "lon": 21.00604,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Mo-Fr 08:30-15:30",
+   "week": [
+    [
+     [
+      510,
+      930
+     ]
+    ],
+    [
+     [
+      510,
+      930
+     ]
+    ],
+    [
+     [
+      510,
+      930
+     ]
+    ],
+    [
+     [
+      510,
+      930
+     ]
+    ],
+    [
+     [
+      510,
+      930
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.muzeum.pw.edu.pl/",
+   "wikidata": "Q11787141",
+   "img": null
+  },
+  {
+   "id": "n1417376022",
+   "name": {
+    "de": "Mur Getta Warszawskiego",
+    "tr": "Mur Getta Warszawskiego",
+    "en": "Mur Getta Warszawskiego"
+   },
+   "lat": 52.23079,
+   "lon": 20.99885,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q8123476",
+   "img": null
+  },
+  {
+   "id": "n3076872510",
+   "name": {
+    "de": "Denkmal der Gefallenen-Unbesiegten",
+    "tr": "Polegli Niepokonani",
+    "en": "Pomnik \"Polegli Niepokonani\""
+   },
+   "lat": 52.22702,
+   "lon": 20.93475,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11823402",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Uroczysto%C5%9Bci_70._rocznicy_wybuchu_powstania_warszawskiego_Kancelaria_Senatu_03.JPG/960px-Uroczysto%C5%9Bci_70._rocznicy_wybuchu_powstania_warszawskiego_Kancelaria_Senatu_03.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Michał Józefaciuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Uroczysto%C5%9Bci_70._rocznicy_wybuchu_powstania_warszawskiego_Kancelaria_Senatu_03.JPG"
+   }
+  },
+  {
+   "id": "w5032842",
+   "name": {
+    "de": "Park Dreszera",
+    "tr": "Park Dreszera",
+    "en": "Park Dreszera"
+   },
+   "lat": 52.19748,
+   "lon": 21.02141,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": "Nov-Feb Mo-Sa 06:00-20:00; Mar-Oct Mo-Sa 06:00-22:00",
+   "week": [
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://eko.um.warszawa.pl/-/park-dreszera",
+   "wikidata": "Q11811316",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Park_im._gen._Gustawa_Orlicz-Dreszera_2018.jpg/960px-Park_im._gen._Gustawa_Orlicz-Dreszera_2018.jpg",
+    "w": 800,
+    "h": 530,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Park_im._gen._Gustawa_Orlicz-Dreszera_2018.jpg"
+   }
+  },
+  {
+   "id": "w5088307",
+   "name": {
+    "de": "Park Moczydło",
+    "tr": "Park Moczydło",
+    "en": "Moczydło Park in Warsaw"
+   },
+   "lat": 52.24101,
+   "lon": 20.95297,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://eko.um.warszawa.pl/-/park-moczydlo",
+   "wikidata": "Q11811430",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/de/Moczydlo.jpg",
+    "w": 800,
+    "h": 521,
+    "by": "Rev.pl",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Moczydlo.jpg"
+   }
+  },
+  {
+   "id": "w7306721",
+   "name": {
+    "de": "Park Świętokrzyski",
+    "tr": "Park Świętokrzyski",
+    "en": "Świętokrzyski Park"
+   },
+   "lat": 52.23383,
+   "lon": 21.00556,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://eko.um.warszawa.pl/-/park-swietokrzyski",
+   "wikidata": "Q11811673",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Warsaw_07-13_img29_View_from_Palace_of_Culture_and_Science.jpg/960px-Warsaw_07-13_img29_View_from_Palace_of_Culture_and_Science.jpg",
+    "w": 800,
+    "h": 519,
+    "by": "A.Savin",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Warsaw_07-13_img29_View_from_Palace_of_Culture_and_Science.jpg"
+   }
+  },
+  {
+   "id": "w20933417",
+   "name": {
+    "de": "Park Kazimierzowski",
+    "tr": "Park Kazimierzowski",
+    "en": "Kazimierzowski Park in Warsaw"
+   },
+   "lat": 52.24141,
+   "lon": 21.02072,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://eko.um.warszawa.pl/-/park-kazimierzowski",
+   "wikidata": "Q11811362",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Park_Kazimierzowski_w_Warszawie_2020.jpg/960px-Park_Kazimierzowski_w_Warszawie_2020.jpg",
+    "w": 800,
+    "h": 527,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Park_Kazimierzowski_w_Warszawie_2020.jpg"
+   }
+  },
+  {
+   "id": "w22719550",
+   "name": {
+    "de": "Park im. Edwarda Szymańskiego",
+    "tr": "Park im. Edwarda Szymańskiego",
+    "en": "Edward Szymański Park"
+   },
+   "lat": 52.23394,
+   "lon": 20.95176,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://eko.um.warszawa.pl/-/park-im-e-szymanskiego",
+   "wikidata": "Q11811578",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Staw_Oczko.jpg/960px-Staw_Oczko.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "MatiOmlet",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Staw_Oczko.jpg"
+   }
+  },
+  {
+   "id": "w22920998",
+   "name": {
+    "de": "Park Wielkopolski",
+    "tr": "Park Wielkopolski",
+    "en": "Zieleniec Wielkopolski"
+   },
+   "lat": 52.21788,
+   "lon": 20.99455,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://eko.um.warszawa.pl/-/zieleniec-wielkopolski",
+   "wikidata": "Q9390932",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Warszawa-Zieleniec_Wielkopolski.jpg/960px-Warszawa-Zieleniec_Wielkopolski.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Marcin Białek",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Warszawa-Zieleniec_Wielkopolski.jpg"
+   }
+  },
+  {
+   "id": "w23030513",
+   "name": {
+    "de": "Park Józefa Polińskiego",
+    "tr": "Park Józefa Polińskiego",
+    "en": "Polińskiego Park"
+   },
+   "lat": 52.24888,
+   "lon": 21.09025,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://eko.um.warszawa.pl/-/park-polinskiego",
+   "wikidata": "Q11811590",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Park_Poli%C5%84skiego_w_Warszawie_2011.JPG/960px-Park_Poli%C5%84skiego_w_Warszawie_2011.JPG",
+    "w": 800,
+    "h": 1005,
+    "by": "Alina Zienowicz (Ala z), e-mail",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Park_Poli%C5%84skiego_w_Warszawie_2011.JPG"
+   }
+  },
+  {
+   "id": "w23498750",
+   "name": {
+    "de": "Fort Tsche der Festung Warschau",
+    "tr": "Fort Piłsudskiego",
+    "en": "Fort Tsche"
+   },
+   "lat": 52.18882,
+   "lon": 21.03907,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1438773",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Tsche9_DSC0838.JPG/960px-Tsche9_DSC0838.JPG",
+    "w": 800,
+    "h": 531,
+    "by": "Wistula",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tsche9_DSC0838.JPG"
+   }
+  },
+  {
+   "id": "w23762295",
+   "name": {
+    "de": "Park Sielecki",
+    "tr": "Park Sielecki",
+    "en": "Sielecki Park in Warsaw"
+   },
+   "lat": 52.19903,
+   "lon": 21.04068,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://eko.um.warszawa.pl/-/park-sielecki",
+   "wikidata": "Q28673092",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Park_Sielecki_w_Warszawie_2025.jpg/960px-Park_Sielecki_w_Warszawie_2025.jpg",
+    "w": 800,
+    "h": 528,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Park_Sielecki_w_Warszawie_2025.jpg"
+   }
+  },
+  {
+   "id": "w24925213",
+   "name": {
+    "de": "Park Obwodu Praga AK",
+    "tr": "Park Obwodu Praga AK",
+    "en": "Obwodu Praga Armii Krajowej Park in Warsaw"
+   },
+   "lat": 52.24698,
+   "lon": 21.07308,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://eko.um.warszawa.pl/-/park-im-obwodu-praga-armii-krajowej-opak-",
+   "wikidata": "Q11811462",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/POL_2007_08_28_warsaw_parkak_02.JPG/960px-POL_2007_08_28_warsaw_parkak_02.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Alina Zienowicz Ala z",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:POL_2007_08_28_warsaw_parkak_02.JPG"
+   }
+  },
+  {
+   "id": "w25129004",
+   "name": {
+    "de": "Palais Szuster",
+    "tr": "Pałac Szustra",
+    "en": "Szuster Palace"
+   },
+   "lat": 52.20413,
+   "lon": 21.0258,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 17,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1767296",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Pa%C5%82ac_Szustra_strona_zachodnia.jpg/960px-Pa%C5%82ac_Szustra_strona_zachodnia.jpg",
+    "w": 800,
+    "h": 660,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_Szustra_strona_zachodnia.jpg"
+   }
+  },
+  {
+   "id": "w25748430",
+   "name": {
+    "de": "Świątynia Sybilli",
+    "tr": "Świątynia Sybilli",
+    "en": "Temple of the Sybil"
+   },
+   "lat": 52.21371,
+   "lon": 21.0291,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9396536",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a5/5_Warszawa_078.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Marek and Ewa Wojciechowscy",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:5_Warszawa_078.jpg"
+   }
+  },
+  {
+   "id": "w25865137",
+   "name": {
+    "de": "Schlossgärten",
+    "tr": "Ogrody Zamkowe",
+    "en": "Gardens of the Royal Castle"
+   },
+   "lat": 52.24837,
+   "lon": 21.01621,
+   "cats": [
+    "history",
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": "May-Aug: Mo-Su 10:00-22:00; Sep: Mo-Su 10:00-20:00; Oct-Apr: Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.zamek-krolewski.pl/ogrody-zamkowe",
+   "wikidata": "Q11796723",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Poland-01104_-_Castle_Garden_Side_%2830397740244%29.jpg/960px-Poland-01104_-_Castle_Garden_Side_%2830397740244%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Dennis G. Jarvis",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Poland-01104_-_Castle_Garden_Side_(30397740244).jpg"
+   }
+  },
+  {
+   "id": "w28513084",
+   "name": {
+    "de": "Branicki-Palast (Nowy Świat)",
+    "tr": "Pałac Branickich",
+    "en": "Branicki Palace at Nowy Świat in Warsaw"
+   },
+   "lat": 52.2325,
+   "lon": 21.02078,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 17,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q898509",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Ns2DSC_0965.JPG/960px-Ns2DSC_0965.JPG",
+    "w": 800,
+    "h": 532,
+    "by": "Wistula",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ns2DSC_0965.JPG"
+   }
+  },
+  {
+   "id": "w30876216",
+   "name": {
+    "de": "Himmelfahrtskirche",
+    "tr": "Kościół Wniebowstąpienia Pańskiego",
+    "en": "Church of the Ascension of the Lord"
+   },
+   "lat": 52.21184,
+   "lon": 21.01857,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4504868",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Warszawa%2C_Ko%C5%9Bci%C3%B3%C5%82_Wniebowst%C4%85pienia_Pa%C5%84skiego.jpg/960px-Warszawa%2C_Ko%C5%9Bci%C3%B3%C5%82_Wniebowst%C4%85pienia_Pa%C5%84skiego.jpg",
+    "w": 800,
+    "h": 597,
+    "by": "Kalip78",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Warszawa,_Ko%C5%9Bci%C3%B3%C5%82_Wniebowst%C4%85pienia_Pa%C5%84skiego.jpg"
+   }
+  },
+  {
+   "id": "w32820932",
+   "name": {
+    "de": "Pałac Prymasowski",
+    "tr": "Pałac Prymasowski",
+    "en": "Pałac Prymasowski"
+   },
+   "lat": 52.24547,
+   "lon": 21.01206,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 17,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1328597",
+   "img": null
+  },
+  {
+   "id": "w35008146",
+   "name": {
+    "de": "Pałac Teppera-Dückerta",
+    "tr": "Pałac Teppera-Dückerta",
+    "en": "Pałac Teppera-Dückerta"
+   },
+   "lat": 52.24705,
+   "lon": 21.00423,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 17,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1328698",
+   "img": null
+  },
+  {
+   "id": "w35008153",
+   "name": {
+    "de": "Maria Lubomirska-Radziwiłłowa-Palast",
+    "tr": "Pałac Marii z Lubomirskich Radziwiłłowej",
+    "en": "Maria Radziwiłłowa Palace"
+   },
+   "lat": 52.2483,
+   "lon": 21.00496,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 17,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1896110",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Pa%C5%82ac_Marii_Radziwi%C5%82%C5%82owej_w_Warszawie_2023.jpg/960px-Pa%C5%82ac_Marii_Radziwi%C5%82%C5%82owej_w_Warszawie_2023.jpg",
+    "w": 800,
+    "h": 501,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_Marii_Radziwi%C5%82%C5%82owej_w_Warszawie_2023.jpg"
+   }
+  },
+  {
+   "id": "w85686019",
+   "name": {
+    "de": "Sierakowski-Palast",
+    "tr": "Pałac Sierakowskiego",
+    "en": "Sierakowski Palace"
+   },
+   "lat": 52.25521,
+   "lon": 21.00475,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 17,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q952303",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Pa%C5%82ac_Sierakowskiego_w_Warszawie_2019.jpg/960px-Pa%C5%82ac_Sierakowskiego_w_Warszawie_2019.jpg",
+    "w": 800,
+    "h": 513,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_Sierakowskiego_w_Warszawie_2019.jpg"
+   }
+  },
+  {
+   "id": "w124431766",
+   "name": {
+    "de": "Reduta Bank Polski",
+    "tr": "Reduta Bank Polski",
+    "en": "Bank of Poland"
+   },
+   "lat": 52.24473,
+   "lon": 21.00625,
+   "cats": [
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q821700",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Budynek_Banku_Pa%C5%84stwa_ul._Biela%C5%84ska_w_Warszawie_1908a.jpg/960px-Budynek_Banku_Pa%C5%84stwa_ul._Biela%C5%84ska_w_Warszawie_1908a.jpg",
+    "w": 800,
+    "h": 500,
+    "by": "nieznany/unknown",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Budynek_Banku_Pa%C5%84stwa_ul._Biela%C5%84ska_w_Warszawie_1908a.jpg"
+   }
+  },
+  {
+   "id": "w200352827",
+   "name": {
+    "de": "Fort M der Festung Warschau",
+    "tr": "Fort M Twierdzy Warszawa \"Mokotów\"",
+    "en": "Fort M Mokotów"
+   },
+   "lat": 52.195,
+   "lon": 20.99643,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1438604",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Fortmok15_DSC1364.JPG/960px-Fortmok15_DSC1364.JPG",
+    "w": 800,
+    "h": 531,
+    "by": "Wistula",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fortmok15_DSC1364.JPG"
+   }
+  },
+  {
+   "id": "w221947049",
+   "name": {
+    "de": "Palais zur Artischocke",
+    "tr": "Pałac Pod Karczochem",
+    "en": "Pałac pod Karczochem"
+   },
+   "lat": 52.22581,
+   "lon": 21.02414,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 17,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2047298",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Pa%C5%82ac_pod_Karczochem_w_Warszawie_2016.jpg/960px-Pa%C5%82ac_pod_Karczochem_w_Warszawie_2016.jpg",
+    "w": 800,
+    "h": 488,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_pod_Karczochem_w_Warszawie_2016.jpg"
+   }
+  },
+  {
+   "id": "w237004942",
+   "name": {
+    "de": "Fort VI der Festung Warschau",
+    "tr": "Fort VI Twierdzy Warszawa \"Okęcie\"",
+    "en": "Fort VI"
+   },
+   "lat": 52.18454,
+   "lon": 20.94642,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q475499",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Fort_VI.11.JPG/960px-Fort_VI.11.JPG",
+    "w": 800,
+    "h": 531,
+    "by": "Wistula",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fort_VI.11.JPG"
+   }
+  }
+ ],
+ "fingerprint": "39144bc498ff",
+ "updated": "2026-11-28"
+}

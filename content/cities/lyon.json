@@ -1,0 +1,6342 @@
+{
+ "slug": "lyon",
+ "country": "FR",
+ "tz": "Europe/Paris",
+ "demo": false,
+ "name": {
+  "de": "Lyon",
+  "tr": "Lyon",
+  "en": "Lyon"
+ },
+ "center": [
+  45.7651,
+  4.8365
+ ],
+ "pois": [
+  {
+   "id": "w493540665",
+   "name": {
+    "de": "Musée des Beaux-Arts de Lyon",
+    "tr": "Lyon Güzel Sanatlar Müzesi",
+    "en": "Museum of Fine Arts of Lyon"
+   },
+   "lat": 45.76671,
+   "lon": 4.83362,
+   "cats": [
+    "museum"
+   ],
+   "pop": 97,
+   "visit": 90,
+   "hours": "We,Th,Sa-Mo 10:00-18:00, Fr 10:30-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      630,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mba-lyon.fr/",
+   "wikidata": "Q511",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Avant_du_mus%C3%A9e_des_Beaux-Arts_%28Lyon%2C_2026%29.jpg/960px-Avant_du_mus%C3%A9e_des_Beaux-Arts_%28Lyon%2C_2026%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Corentin Eustacchi",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Avant_du_mus%C3%A9e_des_Beaux-Arts_(Lyon,_2026).jpg"
+   }
+  },
+  {
+   "id": "w136200148",
+   "name": {
+    "de": "Kathedrale St. Johann",
+    "tr": "Lyon Katedrali",
+    "en": "Lyon Cathedral"
+   },
+   "lat": 45.76071,
+   "lon": 4.82743,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 99,
+   "visit": 30,
+   "hours": "Mo-Th 08:15-19:45; Fr 08:15-20:45; Sa 08:15-19:00; Su 08:00-19:00",
+   "week": [
+    [
+     [
+      495,
+      1185
+     ]
+    ],
+    [
+     [
+      495,
+      1185
+     ]
+    ],
+    [
+     [
+      495,
+      1185
+     ]
+    ],
+    [
+     [
+      495,
+      1185
+     ]
+    ],
+    [
+     [
+      495,
+      1245
+     ]
+    ],
+    [
+     [
+      495,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1521",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/007._Photo_prise_depuis_les_toits_de_la_Basilique_Notre-Dame_de_Fourvi%C3%A8re.JPG/960px-007._Photo_prise_depuis_les_toits_de_la_Basilique_Notre-Dame_de_Fourvi%C3%A8re.JPG",
+    "w": 800,
+    "h": 1233,
+    "by": "Otourly",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:007._Photo_prise_depuis_les_toits_de_la_Basilique_Notre-Dame_de_Fourvi%C3%A8re.JPG"
+   }
+  },
+  {
+   "id": "w29179429",
+   "name": {
+    "de": "Notre-Dame de Fourvière",
+    "tr": "Notre-Dame de Fourvière Bazilikası",
+    "en": "Basilica of Notre-Dame de Fourvière"
+   },
+   "lat": 45.76229,
+   "lon": 4.82259,
+   "cats": [
+    "religion"
+   ],
+   "pop": 100,
+   "visit": 30,
+   "hours": "Mo-Sa 07:00-20:00; Su 07:00-21:00",
+   "week": [
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.fourviere.org",
+   "wikidata": "Q1516",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Chevet_de_la_basilique_de_Fourvi%C3%A8re_%28Lyon%2C_2026%2C_2%29.jpg/960px-Chevet_de_la_basilique_de_Fourvi%C3%A8re_%28Lyon%2C_2026%2C_2%29.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Corentin Eustacchi",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chevet_de_la_basilique_de_Fourvi%C3%A8re_(Lyon,_2026,_2).jpg"
+   }
+  },
+  {
+   "id": "n13046423172",
+   "name": {
+    "de": "La Croix-Rousse",
+    "tr": "La Croix-Rousse",
+    "en": "La Croix-Rousse"
+   },
+   "lat": 45.77294,
+   "lon": 4.82993,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 84,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q8656",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Croix-Rousse.jpg/960px-Croix-Rousse.jpg",
+    "w": 800,
+    "h": 570,
+    "by": "YCrem's",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Croix-Rousse.jpg"
+   }
+  },
+  {
+   "id": "w4077207",
+   "name": {
+    "de": "Parc de la Tête d’Or",
+    "tr": "Parc de la Tête d'Or",
+    "en": "parc de la Tête d'Or"
+   },
+   "lat": 45.77861,
+   "lon": 4.85216,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 83,
+   "visit": 60,
+   "hours": "Apr 15-Oct 14 06:30-22:30 ; Oct 15-Apr 14 06:30-20:30",
+   "week": [
+    [
+     [
+      390,
+      1230
+     ]
+    ],
+    [
+     [
+      390,
+      1230
+     ]
+    ],
+    [
+     [
+      390,
+      1230
+     ]
+    ],
+    [
+     [
+      390,
+      1230
+     ]
+    ],
+    [
+     [
+      390,
+      1230
+     ]
+    ],
+    [
+     [
+      390,
+      1230
+     ]
+    ],
+    [
+     [
+      390,
+      1230
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3991",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/General_view_-_Parc_de_la_T%C3%AAte_d%27Or_-_DSC05262.jpg/960px-General_view_-_Parc_de_la_T%C3%AAte_d%27Or_-_DSC05262.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Daderot",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:General_view_-_Parc_de_la_T%C3%AAte_d%27Or_-_DSC05262.jpg"
+   }
+  },
+  {
+   "id": "w113289145",
+   "name": {
+    "de": "Amphitheater der drei Gallien",
+    "tr": "Lyon Amfitiyatrosu",
+    "en": "amphitheater of Lyon"
+   },
+   "lat": 45.77067,
+   "lon": 4.83033,
+   "cats": [
+    "history"
+   ],
+   "pop": 81,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3124",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/03._Amphith%C3%A9atre_des_Trois_Gaules.JPG/960px-03._Amphith%C3%A9atre_des_Trois_Gaules.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "User:Otourly",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:03._Amphith%C3%A9atre_des_Trois_Gaules.JPG"
+   }
+  },
+  {
+   "id": "w88526502",
+   "name": {
+    "de": "römisches Amphitheater von Fourvière",
+    "tr": "Lyon antik tiyatrosu",
+    "en": "ancient theatre of Lyon"
+   },
+   "lat": 45.75975,
+   "lon": 4.81975,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 84,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1510",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Lyon_-_Lugdunum_-_Th%C3%A9atre_Romain.jpg/960px-Lyon_-_Lugdunum_-_Th%C3%A9atre_Romain.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Jean-Christophe BENOIST",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon_-_Lugdunum_-_Th%C3%A9atre_Romain.jpg"
+   }
+  },
+  {
+   "id": "w440270631",
+   "name": {
+    "de": "Musée des Confluences",
+    "tr": "Musée des Confluences",
+    "en": "Musée des Confluences"
+   },
+   "lat": 45.73263,
+   "lon": 4.81799,
+   "cats": [
+    "museum"
+   ],
+   "pop": 84,
+   "visit": 90,
+   "hours": "Tu-Su 10:30-18:30",
+   "week": [
+    [],
+    [
+     [
+      630,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museedesconfluences.fr/",
+   "wikidata": "Q8352",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Lyon_-_Mus%C3%A9e_des_Confluences_%2849525806051%29.jpg/960px-Lyon_-_Mus%C3%A9e_des_Confluences_%2849525806051%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Fred Romero from Paris, France",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon_-_Mus%C3%A9e_des_Confluences_(49525806051).jpg"
+   }
+  },
+  {
+   "id": "w62277312",
+   "name": {
+    "de": "Musée d'art contemporain de Lyon",
+    "tr": "Musée d'Art Contemporain",
+    "en": "Contemporary Arts Museum of Lyon"
+   },
+   "lat": 45.78421,
+   "lon": 4.85247,
+   "cats": [
+    "museum"
+   ],
+   "pop": 69,
+   "visit": 90,
+   "hours": "We-Su 11:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mac-lyon.com",
+   "wikidata": "Q8330",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/General_view_-_Parc_de_la_T%C3%AAte_d%27Or_-_DSC05248.jpg/960px-General_view_-_Parc_de_la_T%C3%AAte_d%27Or_-_DSC05248.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Daderot",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:General_view_-_Parc_de_la_T%C3%AAte_d%27Or_-_DSC05248.jpg"
+   }
+  },
+  {
+   "id": "w88526510",
+   "name": {
+    "de": "Lugdunum",
+    "tr": "Lugdunum Musée et Théâtres Romains",
+    "en": "Lugdunum Musée et Théâtres"
+   },
+   "lat": 45.76029,
+   "lon": 4.82048,
+   "cats": [
+    "museum"
+   ],
+   "pop": 75,
+   "visit": 90,
+   "hours": "Tu-Fr 11:00-18:00; Sa-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://lugdunum.grandlyon.com",
+   "wikidata": "Q509",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Musee_galloromain_Lyon5_fr_entree.JPG/960px-Musee_galloromain_Lyon5_fr_entree.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Alorange",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Musee_galloromain_Lyon5_fr_entree.JPG"
+   }
+  },
+  {
+   "id": "w82254733",
+   "name": {
+    "de": "Basilika Saint-Martin d’Ainay",
+    "tr": "Basilique Saint-Martin d'Ainay",
+    "en": "Basilica of Saint-Martin d'Ainay"
+   },
+   "lat": 45.75363,
+   "lon": 4.8274,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 73,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://abbayeainay.free.fr/",
+   "wikidata": "Q3246",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Lyon_2e_-_Basilique_Saint-Martin_d%27Ainay_depuis_la_rue_Bourgelat_%28mars_2019%29.jpg/960px-Lyon_2e_-_Basilique_Saint-Martin_d%27Ainay_depuis_la_rue_Bourgelat_%28mars_2019%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Sebleouf",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon_2e_-_Basilique_Saint-Martin_d%27Ainay_depuis_la_rue_Bourgelat_(mars_2019).jpg"
+   }
+  },
+  {
+   "id": "w700244364",
+   "name": {
+    "de": "Gadagne (museen)",
+    "tr": "Musées Gadagne",
+    "en": "Gadagne (museums)"
+   },
+   "lat": 45.76407,
+   "lon": 4.8273,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 69,
+   "visit": 90,
+   "hours": "We-Su 10:30-18:30",
+   "week": [
+    [],
+    [],
+    [
+     [
+      630,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.gadagne.musees.lyon.fr",
+   "wikidata": "Q8397",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Cour-gadagne_Photo_Service-communication-Gadagne_2021_%285%29.jpg/960px-Cour-gadagne_Photo_Service-communication-Gadagne_2021_%285%29.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Mathilde HOSPITAL (Gadagne)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cour-gadagne_Photo_Service-communication-Gadagne_2021_(5).jpg"
+   }
+  },
+  {
+   "id": "n4485572406",
+   "name": {
+    "de": "Institut Lumière",
+    "tr": "Institut Lumière",
+    "en": "Institut Lumière"
+   },
+   "lat": 45.74509,
+   "lon": 4.87062,
+   "cats": [
+    "museum"
+   ],
+   "pop": 76,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:30",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.institut-lumiere.org/",
+   "wikidata": "Q3151766",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Institut_Lumi%C3%A8re_Lyon.jpg/960px-Institut_Lumi%C3%A8re_Lyon.jpg",
+    "w": 800,
+    "h": 679,
+    "by": "Matt Neale from UK",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Institut_Lumi%C3%A8re_Lyon.jpg"
+   }
+  },
+  {
+   "id": "w60801683",
+   "name": {
+    "de": "Église Saint-Nizier",
+    "tr": "Église Saint-Nizier",
+    "en": "Église Saint-Nizier"
+   },
+   "lat": 45.76472,
+   "lon": 4.8337,
+   "cats": [
+    "religion"
+   ],
+   "pop": 72,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.saintnizier.fr/",
+   "wikidata": "Q8250",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/%C3%89glise_St_Nizier_Lyon_5.jpg/960px-%C3%89glise_St_Nizier_Lyon_5.jpg",
+    "w": 800,
+    "h": 1256,
+    "by": "Chabe01",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_St_Nizier_Lyon_5.jpg"
+   }
+  },
+  {
+   "id": "w88526506",
+   "name": {
+    "de": "Odeon von Lyon",
+    "tr": "Lyon Odeonu",
+    "en": "odeon of Lyon"
+   },
+   "lat": 45.7587,
+   "lon": 4.81968,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 72,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3175",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Lyon_5_-_Od%C3%A9on_antique_01.jpg/960px-Lyon_5_-_Od%C3%A9on_antique_01.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Pymouss",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon_5_-_Od%C3%A9on_antique_01.jpg"
+   }
+  },
+  {
+   "id": "w444795112",
+   "name": {
+    "de": "Jardin botanique de Lyon",
+    "tr": "Jardin Botanique",
+    "en": "Jardin botanique de Lyon"
+   },
+   "lat": 45.77522,
+   "lon": 4.85674,
+   "cats": [
+    "monument",
+    "park",
+    "nature"
+   ],
+   "pop": 68,
+   "visit": 60,
+   "hours": "Oct-Mar 09:00-17:00; Apr-Sep 09:00-18:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q8668",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Grandes_serres_du_Parc_de_la_T%C3%AAte_d%27Or_-_3.JPG/960px-Grandes_serres_du_Parc_de_la_T%C3%AAte_d%27Or_-_3.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Gonedelyon",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grandes_serres_du_Parc_de_la_T%C3%AAte_d%27Or_-_3.JPG"
+   }
+  },
+  {
+   "id": "r1275295",
+   "name": {
+    "de": "St-Bruno (Lyon)",
+    "tr": "Église Saint-Bruno-les-Chartreux",
+    "en": "Church of Saint-Bruno des Chartreux"
+   },
+   "lat": 45.77105,
+   "lon": 4.82225,
+   "cats": [
+    "religion"
+   ],
+   "pop": 67,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q8600",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Exterieur_StBruno.JPG/960px-Exterieur_StBruno.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "No machine-readable author provided. Digne~commonswiki assumed (based on copyrig",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Exterieur_StBruno.JPG"
+   }
+  },
+  {
+   "id": "w40553093",
+   "name": {
+    "de": "St-Irénée",
+    "tr": "Église Saint-Irénée",
+    "en": "Saint Irenaeus Church, Lyon"
+   },
+   "lat": 45.75512,
+   "lon": 4.81366,
+   "cats": [
+    "religion"
+   ],
+   "pop": 68,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3581819",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Eglisesaintireneelyon.JPG/960px-Eglisesaintireneelyon.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Bluebear2",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eglisesaintireneelyon.JPG"
+   }
+  },
+  {
+   "id": "w60803772",
+   "name": {
+    "de": "Saint-Bonaventure",
+    "tr": "Basilique Saint-Bonaventure",
+    "en": "Saint-Bonaventure Basilica"
+   },
+   "lat": 45.76306,
+   "lon": 4.83693,
+   "cats": [
+    "religion"
+   ],
+   "pop": 69,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q8238",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Exterior_of_%C3%89glise_Saint-Bonaventure_03.jpg/960px-Exterior_of_%C3%89glise_Saint-Bonaventure_03.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Kent Wang",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_%C3%89glise_Saint-Bonaventure_03.jpg"
+   }
+  },
+  {
+   "id": "w122356299",
+   "name": {
+    "de": "St. Georg",
+    "tr": "Église Saint-Georges",
+    "en": "Église Saint-Georges"
+   },
+   "lat": 45.75767,
+   "lon": 4.82539,
+   "cats": [
+    "religion"
+   ],
+   "pop": 65,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://eglisesaintgeorges.com/",
+   "wikidata": "Q10181",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/%C3%89glise_Saint-Georges%2C_Lyon.jpg/960px-%C3%89glise_Saint-Georges%2C_Lyon.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Matt Neale from UK",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Georges,_Lyon.jpg"
+   }
+  },
+  {
+   "id": "w188157107",
+   "name": {
+    "de": "Musée des Tissus",
+    "tr": "Musée des Tissus et des Arts décoratifs",
+    "en": "Textile Arts Museum"
+   },
+   "lat": 45.75338,
+   "lon": 4.83134,
+   "cats": [
+    "museum"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.museedestissus.fr/",
+   "wikidata": "Q3330146",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Lyon_mus%C3%A9etissus.jpg",
+    "w": 800,
+    "h": 1068,
+    "by": "Karldupart",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon_mus%C3%A9etissus.jpg"
+   }
+  },
+  {
+   "id": "n26131828",
+   "name": {
+    "de": "Centre d'Histoire de la Résistance et de la Déportation",
+    "tr": "Centre d'Histoire de la Résistance et de la Déportation",
+    "en": "Center for the History of the Resistance and Deportation"
+   },
+   "lat": 45.74645,
+   "lon": 4.83592,
+   "cats": [
+    "museum"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": "We-Sa 10:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.chrd.lyon.fr/",
+   "wikidata": "Q8348",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Centre_d%27histoire_de_la_r%C3%A9sistance_et_de_la_d%C3%A9portation_%282018%29.JPG/960px-Centre_d%27histoire_de_la_r%C3%A9sistance_et_de_la_d%C3%A9portation_%282018%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Centre_d%27histoire_de_la_r%C3%A9sistance_et_de_la_d%C3%A9portation_(2018).JPG"
+   }
+  },
+  {
+   "id": "w60798750",
+   "name": {
+    "de": "Église Saint-Paul",
+    "tr": "Église Saint-Paul",
+    "en": "Église Saint-Paul"
+   },
+   "lat": 45.76665,
+   "lon": 4.82705,
+   "cats": [
+    "religion"
+   ],
+   "pop": 65,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9528",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/%C3%89glise_Saint-Paul_de_Lyon.jpg/960px-%C3%89glise_Saint-Paul_de_Lyon.jpg",
+    "w": 800,
+    "h": 640,
+    "by": "Samari Prismade",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Paul_de_Lyon.jpg"
+   }
+  },
+  {
+   "id": "r6693983",
+   "name": {
+    "de": "Große Synagoge von Lyon",
+    "tr": "Grande Synagogue de Lyon",
+    "en": "Grande synagogue de Lyon"
+   },
+   "lat": 45.75709,
+   "lon": 4.82779,
+   "cats": [
+    "religion"
+   ],
+   "pop": 65,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1531",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Synagogue_Lyon2_fr_facade.JPG/960px-Synagogue_Lyon2_fr_facade.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Alorange",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Synagogue_Lyon2_fr_facade.JPG"
+   }
+  },
+  {
+   "id": "w40550808",
+   "name": {
+    "de": "Kirche Saint-Just",
+    "tr": "Église Saint-Just",
+    "en": "Church of Saint-Just, Lyon"
+   },
+   "lat": 45.756,
+   "lon": 4.82045,
+   "cats": [
+    "religion"
+   ],
+   "pop": 60,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3582223",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/%C3%89glise_Saint-Just_de_Lyon_12.jpg/960px-%C3%89glise_Saint-Just_de_Lyon_12.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "John Samuel",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Just_de_Lyon_12.jpg"
+   }
+  },
+  {
+   "id": "w62271798",
+   "name": {
+    "de": "Museum für Druckkunst",
+    "tr": "Musée de l'Imprimerie et de la communication graphique",
+    "en": "Musée de l'Imprimerie et de la Communication Graphique"
+   },
+   "lat": 45.76428,
+   "lon": 4.83477,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 56,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.imprimerie.lyon.fr/",
+   "wikidata": "Q8323",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Musee_Imprimerie_Lyon2_fr_facade.JPG/960px-Musee_Imprimerie_Lyon2_fr_facade.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Alorange",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Musee_Imprimerie_Lyon2_fr_facade.JPG"
+   }
+  },
+  {
+   "id": "w84629829",
+   "name": {
+    "de": "Kirche Notre Dame Saint-Vincent",
+    "tr": "Église Notre-Dame-Saint-Vincent",
+    "en": "Église Notre Dame Saint-Vincent"
+   },
+   "lat": 45.76754,
+   "lon": 4.82967,
+   "cats": [
+    "religion"
+   ],
+   "pop": 58,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10180",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Lyon_ND_St_Vincent.JPG/960px-Lyon_ND_St_Vincent.JPG",
+    "w": 800,
+    "h": 602,
+    "by": "Velvet",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon_ND_St_Vincent.JPG"
+   }
+  },
+  {
+   "id": "w84631832",
+   "name": {
+    "de": "Kirche Saint-Polycarpe",
+    "tr": "Église Saint-Polycarpe",
+    "en": "Église Saint-Polycarpe"
+   },
+   "lat": 45.77014,
+   "lon": 4.8338,
+   "cats": [
+    "religion"
+   ],
+   "pop": 60,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10182",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/%C3%89glise_Saint-Polycarpe.jpg/960px-%C3%89glise_Saint-Polycarpe.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Leogs",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Polycarpe.jpg"
+   }
+  },
+  {
+   "id": "w85639095",
+   "name": {
+    "de": "Église du Bon-Pasteur",
+    "tr": "Église du Bon-Pasteur",
+    "en": "Église du Bon-Pasteur"
+   },
+   "lat": 45.77167,
+   "lon": 4.82996,
+   "cats": [
+    "religion"
+   ],
+   "pop": 59,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9526",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Lyon_bon_pasteur.JPG/960px-Lyon_bon_pasteur.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Frachet",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon_bon_pasteur.JPG"
+   }
+  },
+  {
+   "id": "w217776961",
+   "name": {
+    "de": "Jardin Rosa Mir",
+    "tr": "Jardin Rosa Mir",
+    "en": "Jardin Rosa Mir"
+   },
+   "lat": 45.78052,
+   "lon": 4.83206,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 60,
+   "visit": 60,
+   "hours": "Apr-Oct Sa 13:00-18:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.lyon.fr/lieu/jardins/jardin-rosa-mir",
+   "wikidata": "Q8670",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Rosa-mir-allee.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Aurelie Chaumat",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Rosa-mir-allee.jpg"
+   }
+  },
+  {
+   "id": "w512708363",
+   "name": {
+    "de": "Fort Saint-Jean (Lyon)",
+    "tr": "Fort Saint-Jean",
+    "en": "Fort Saint-Jean"
+   },
+   "lat": 45.77061,
+   "lon": 4.81516,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 58,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3078037",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Fort_St_Jean_%28depuis_les_quais%29.JPG/960px-Fort_St_Jean_%28depuis_les_quais%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "moi-même",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Fort_St_Jean_(depuis_les_quais).JPG"
+   }
+  },
+  {
+   "id": "w40551161",
+   "name": {
+    "de": "Jardin des Curiosités",
+    "tr": "Jardin des Curiosités",
+    "en": "Jardin des Curiosités"
+   },
+   "lat": 45.75522,
+   "lon": 4.82183,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 53,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3162538",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Jardin_des_Curiosit%C3%A9s_1.jpg/960px-Jardin_des_Curiosit%C3%A9s_1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "PHILDIC",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jardin_des_Curiosit%C3%A9s_1.jpg"
+   }
+  },
+  {
+   "id": "w60809446",
+   "name": {
+    "de": "Saint-Pothin",
+    "tr": "Église Saint-Pothin",
+    "en": "Église Saint-Pothin"
+   },
+   "lat": 45.76617,
+   "lon": 4.84601,
+   "cats": [
+    "religion"
+   ],
+   "pop": 55,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q8305",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/%C3%89glise_Saint-Pothin_de_Lyon_-_Clocher_et_coupole_c%C3%B4t%C3%A9_sud.jpg/960px-%C3%89glise_Saint-Pothin_de_Lyon_-_Clocher_et_coupole_c%C3%B4t%C3%A9_sud.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Romainbehar",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Pothin_de_Lyon_-_Clocher_et_coupole_c%C3%B4t%C3%A9_sud.jpg"
+   }
+  },
+  {
+   "id": "w62265899",
+   "name": {
+    "de": "Grand Temple de Lyon",
+    "tr": "Grand Temple",
+    "en": "Grand Temple de Lyon"
+   },
+   "lat": 45.76191,
+   "lon": 4.84162,
+   "cats": [
+    "religion"
+   ],
+   "pop": 55,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.grandtemple.fr/",
+   "wikidata": "Q8389",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Grand_Temple_-_Lyon_III_%28FR69%29_-_2026-03-07_-_6.jpg/960px-Grand_Temple_-_Lyon_III_%28FR69%29_-_2026-03-07_-_6.jpg",
+    "w": 800,
+    "h": 880,
+    "by": "Chabe01",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grand_Temple_-_Lyon_III_(FR69)_-_2026-03-07_-_6.jpg"
+   }
+  },
+  {
+   "id": "w154900893",
+   "name": {
+    "de": "Parc de la Feyssine",
+    "tr": "Parc de la Feyssine",
+    "en": "Parc de la Feyssine"
+   },
+   "lat": 45.7887,
+   "lon": 4.87297,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 52,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9502",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Parc_de_la_Feyssine_1.jpg/960px-Parc_de_la_Feyssine_1.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Arnaud Fafournoux",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Parc_de_la_Feyssine_1.jpg"
+   }
+  },
+  {
+   "id": "w42972574",
+   "name": {
+    "de": "Place Gérard Collomb",
+    "tr": "Place Gérard Collomb",
+    "en": "Place Gérard Collomb"
+   },
+   "lat": 45.75872,
+   "lon": 4.854,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 65,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12956",
+   "img": null
+  },
+  {
+   "id": "n26132213",
+   "name": {
+    "de": "Cité musée Tony",
+    "tr": "Cité musée Tony",
+    "en": "Musée urbain Tony Garnier"
+   },
+   "lat": 45.73351,
+   "lon": 4.86298,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Tu-Sa 14:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://cm-tonygarnier.org",
+   "wikidata": "Q3330816",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/FR_lyon_musee-tony-garnier_01.jpg/960px-FR_lyon_musee-tony-garnier_01.jpg",
+    "w": 800,
+    "h": 1066,
+    "by": "Gnrc",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:FR_lyon_musee-tony-garnier_01.jpg"
+   }
+  },
+  {
+   "id": "n828579675",
+   "name": {
+    "de": "Brasserie Georges",
+    "tr": "Brasserie Georges",
+    "en": "Brasserie Georges"
+   },
+   "lat": 45.74832,
+   "lon": 4.82834,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 60,
+   "visit": 75,
+   "hours": "Mo-Th 11:30-22:45; Fr,Sa 11:30-00:15",
+   "week": [
+    [
+     [
+      690,
+      1365
+     ]
+    ],
+    [
+     [
+      690,
+      1365
+     ]
+    ],
+    [
+     [
+      690,
+      1365
+     ]
+    ],
+    [
+     [
+      690,
+      1365
+     ]
+    ],
+    [
+     [
+      690,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      15
+     ],
+     [
+      690,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      15
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.brasseriegeorges.com/",
+   "wikidata": "Q10939",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Brasserie_Georges_-_Lyon_II_%28FR69%29_-_2026-03-07_-_2.jpg/960px-Brasserie_Georges_-_Lyon_II_%28FR69%29_-_2026-03-07_-_2.jpg",
+    "w": 800,
+    "h": 557,
+    "by": "Chabe01",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Brasserie_Georges_-_Lyon_II_(FR69)_-_2026-03-07_-_2.jpg"
+   }
+  },
+  {
+   "id": "n1421012868",
+   "name": {
+    "de": "Musée Cinéma & Miniature",
+    "tr": "Musée Cinéma & Miniature",
+    "en": "Musée Miniature et Cinéma"
+   },
+   "lat": 45.76188,
+   "lon": 4.8273,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-18:30; Sa,Su 10:00-19:00; SH,Mo-Su 10:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museeminiatureetcinema.fr/",
+   "wikidata": "Q3330257",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Quartier_Saint_Jean_014.jpg/960px-Quartier_Saint_Jean_014.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Arnaud 25",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Quartier_Saint_Jean_014.jpg"
+   }
+  },
+  {
+   "id": "n1460479330",
+   "name": {
+    "de": "Institut d'art contemporain",
+    "tr": "Institut d'art contemporain",
+    "en": "Institute of Contemporary Art"
+   },
+   "lat": 45.76254,
+   "lon": 4.87276,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "We-Fr 14:00-18:00; Sa-Su 13:00-19:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      780,
+      1140
+     ]
+    ],
+    [
+     [
+      780,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://i-ac.eu/",
+   "wikidata": "Q3151912",
+   "img": null
+  },
+  {
+   "id": "n1714710866",
+   "name": {
+    "de": "Gros Caillou (Croix-Rousse)",
+    "tr": "Le Gros Caillou",
+    "en": "Gros Caillou"
+   },
+   "lat": 45.77457,
+   "lon": 4.83501,
+   "cats": [
+    "monument"
+   ],
+   "pop": 59,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16303800",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Lyon_1_-_Gros_caillou.jpg/960px-Lyon_1_-_Gros_caillou.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Pymouss",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon_1_-_Gros_caillou.jpg"
+   }
+  },
+  {
+   "id": "n2590579928",
+   "name": {
+    "de": "Musée d'histoire de la médecine et de la pharmacie de Lyon",
+    "tr": "Musée d'histoire de la médecine et de la pharmacie de Lyon",
+    "en": "Musée d'histoire de la médecine et de la pharmacie de Lyon"
+   },
+   "lat": 45.74143,
+   "lon": 4.88054,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15402843",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Mus%C3%A9e_d%27histoire_de_la_m%C3%A9decine_et_de_la_pharmacie_de_Lyon.JPG/960px-Mus%C3%A9e_d%27histoire_de_la_m%C3%A9decine_et_de_la_pharmacie_de_Lyon.JPG",
+    "w": 800,
+    "h": 690,
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_d%27histoire_de_la_m%C3%A9decine_et_de_la_pharmacie_de_Lyon.JPG"
+   }
+  },
+  {
+   "id": "n4885281682",
+   "name": {
+    "de": "Maison des Canuts",
+    "tr": "Maison des Canuts",
+    "en": "Maison des Canuts"
+   },
+   "lat": 45.77711,
+   "lon": 4.83368,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Tu-Fr 10:00-13:00,14:00-18:00; Sa 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.maisondescanuts.fr/",
+   "wikidata": "Q3279836",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/La_Maison_des_Canuts_Panneau.JPG/960px-La_Maison_des_Canuts_Panneau.JPG",
+    "w": 800,
+    "h": 1203,
+    "by": "This picture belongs to Xavier Caré. Please credit : Xavier Caré / Wikimedia Com",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:La_Maison_des_Canuts_Panneau.JPG"
+   }
+  },
+  {
+   "id": "n5297358221",
+   "name": {
+    "de": "Musée Jean Couty",
+    "tr": "Musée Jean Couty",
+    "en": "Musée Jean Couty"
+   },
+   "lat": 45.79792,
+   "lon": 4.82938,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q28973562",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Lyon_9e_-_Cour_du_mus%C3%A9e_Jean_Couty.jpg/960px-Lyon_9e_-_Cour_du_mus%C3%A9e_Jean_Couty.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Romainbehar",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon_9e_-_Cour_du_mus%C3%A9e_Jean_Couty.jpg"
+   }
+  },
+  {
+   "id": "n6221619681",
+   "name": {
+    "de": "Musée des Moulages",
+    "tr": "Musée des Moulages",
+    "en": "Musée des moulages de Lyon"
+   },
+   "lat": 45.75159,
+   "lon": 4.85431,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "We,Sa 14:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.univ-lyon2.fr/universite/mumo",
+   "wikidata": "Q55598705",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Mus%C3%A9e_des_moulages_de_Lyon_-_01.jpg/960px-Mus%C3%A9e_des_moulages_de_Lyon_-_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Romainbehar",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_des_moulages_de_Lyon_-_01.jpg"
+   }
+  },
+  {
+   "id": "w22664120",
+   "name": {
+    "de": "Parc de la Cerisaie",
+    "tr": "Parc de la Cerisaie",
+    "en": "Parc de la Cerisaie"
+   },
+   "lat": 45.77539,
+   "lon": 4.81638,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 49,
+   "visit": 60,
+   "hours": "Apr,May,Oct,Nov 08:00-19:00; Dec-Mar 08:00-18:00; Jun-Sep 08:00-22:00",
+   "week": [
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.grandlyon.com/parc/parc-de-la-cerisaie",
+   "wikidata": "Q3364195",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Parc_de_la_Cerisaie_1.JPG/960px-Parc_de_la_Cerisaie_1.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "PHILDIC",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parc_de_la_Cerisaie_1.JPG"
+   }
+  },
+  {
+   "id": "w29176499",
+   "name": {
+    "de": "Parc des Hauteurs",
+    "tr": "Parc des Hauteurs et jardins du Rosaire",
+    "en": "Parc des Hauteurs"
+   },
+   "lat": 45.76172,
+   "lon": 4.82378,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 50,
+   "visit": 60,
+   "hours": "06:30-22:30",
+   "week": [
+    [
+     [
+      390,
+      1350
+     ]
+    ],
+    [
+     [
+      390,
+      1350
+     ]
+    ],
+    [
+     [
+      390,
+      1350
+     ]
+    ],
+    [
+     [
+      390,
+      1350
+     ]
+    ],
+    [
+     [
+      390,
+      1350
+     ]
+    ],
+    [
+     [
+      390,
+      1350
+     ]
+    ],
+    [
+     [
+      390,
+      1350
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9504",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Lyon_5_-_Parc_des_Hauteurs_-_Jardin_du_Rosaire_-Une_all%C3%A9e_au_printemps_2008.JPG/960px-Lyon_5_-_Parc_des_Hauteurs_-_Jardin_du_Rosaire_-Une_all%C3%A9e_au_printemps_2008.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Arnaud Fafournoux",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon_5_-_Parc_des_Hauteurs_-_Jardin_du_Rosaire_-Une_all%C3%A9e_au_printemps_2008.JPG"
+   }
+  },
+  {
+   "id": "w62308738",
+   "name": {
+    "de": "Russisch-orthodoxe Kirche Saint-Nicolas",
+    "tr": "Église orthodoxe russe Saint-Nicolas",
+    "en": "Saint Nicholas Russian Orthodox Church"
+   },
+   "lat": 45.76784,
+   "lon": 4.86501,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10183",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Eglise_orthodoxe_Saint_Nicolas_Lyon.jpg/960px-Eglise_orthodoxe_Saint_Nicolas_Lyon.jpg",
+    "w": 800,
+    "h": 1331,
+    "by": "Alexmar983",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eglise_orthodoxe_Saint_Nicolas_Lyon.jpg"
+   }
+  },
+  {
+   "id": "w64930077",
+   "name": {
+    "de": "Château de La Motte",
+    "tr": "Motte Kalesi, 7th arrondissement of Lyon",
+    "en": "Château de La Motte"
+   },
+   "lat": 45.7446,
+   "lon": 4.85258,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 55,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2969565",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Ch%C3%A2teau_de_La_Motte_%28Lyon%29_1.JPG/960px-Ch%C3%A2teau_de_La_Motte_%28Lyon%29_1.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "PHILDIC",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_La_Motte_(Lyon)_1.JPG"
+   }
+  },
+  {
+   "id": "w1138117813",
+   "name": {
+    "de": "Lyon 25",
+    "tr": "Lyon 25",
+    "en": "Lyon 25"
+   },
+   "lat": 45.78477,
+   "lon": 4.85456,
+   "cats": [
+    "monument"
+   ],
+   "pop": 68,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q97772227",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Lyon_25.jpg/960px-Lyon_25.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Sxkcb",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon_25.jpg"
+   }
+  },
+  {
+   "id": "r3962541",
+   "name": {
+    "de": "Fort de Montessuy",
+    "tr": "Fort de Montessuy",
+    "en": "Fort de Montessuy"
+   },
+   "lat": 45.79198,
+   "lon": 4.84748,
+   "cats": [
+    "history"
+   ],
+   "pop": 45,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3078202",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Fort_de_Montessuy_Caluire.jpg/960px-Fort_de_Montessuy_Caluire.jpg",
+    "w": 800,
+    "h": 494,
+    "by": "This picture belongs to Xavier Caré. Please credit : Xavier Caré / Wikimedia Com",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fort_de_Montessuy_Caluire.jpg"
+   }
+  },
+  {
+   "id": "n6126712437",
+   "name": {
+    "de": "Espace culturel du christianisme à Lyon",
+    "tr": "Espace culturel du christianisme à Lyon",
+    "en": "Espace culturel du christianisme à Lyon"
+   },
+   "lat": 45.76004,
+   "lon": 4.82311,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "We-Sa 10:00-18:00; Su 14:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://antiquaille.fr",
+   "wikidata": "Q65154186",
+   "img": null
+  },
+  {
+   "id": "n5545188632",
+   "name": {
+    "de": "Saint-Paul",
+    "tr": "Saint-Paul",
+    "en": "Saint-Paul"
+   },
+   "lat": 45.76607,
+   "lon": 4.82615,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 47,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3463118",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Saint-Paul_%28Lyon%29.jpg/960px-Saint-Paul_%28Lyon%29.jpg",
+    "w": 800,
+    "h": 640,
+    "by": "Gonedelyon",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Saint-Paul_(Lyon).jpg"
+   }
+  },
+  {
+   "id": "n6943618299",
+   "name": {
+    "de": "Cité Internationale de la Gastronomie de Lyon",
+    "tr": "Cité Internationale de la Gastronomie de Lyon",
+    "en": "Cité Internationale de la Gastronomie de Lyon"
+   },
+   "lat": 45.75969,
+   "lon": 4.83621,
+   "cats": [
+    "museum"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": "We,Fr,Sa,Su 11:00-19:00; Th 13:00-21:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      780,
+      1260
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://citegastronomielyon.fr/",
+   "wikidata": "Q74017785",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/H%C3%B4tel-Dieu_de_Lyon.jpg/960px-H%C3%B4tel-Dieu_de_Lyon.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Morgan &amp; Sophie",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel-Dieu_de_Lyon.jpg"
+   }
+  },
+  {
+   "id": "n10270080304",
+   "name": {
+    "de": "Tomaselli Collection",
+    "tr": "Tomaselli Collection",
+    "en": "Tomaselli Collection"
+   },
+   "lat": 45.7781,
+   "lon": 4.80056,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://tomaselli-collection.com",
+   "wikidata": "Q115739755",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Lyon_9e_-_Tomaselli_Collection_-_Exposition_temporaire_William_Bouguereau_et_les_lyonnais.jpg/960px-Lyon_9e_-_Tomaselli_Collection_-_Exposition_temporaire_William_Bouguereau_et_les_lyonnais.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Romainbehar",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon_9e_-_Tomaselli_Collection_-_Exposition_temporaire_William_Bouguereau_et_les_lyonnais.jpg"
+   }
+  },
+  {
+   "id": "n10716445268",
+   "name": {
+    "de": "Musée des soieries Brochier",
+    "tr": "Musée des soieries Brochier",
+    "en": "Musée des Soieries Brochier"
+   },
+   "lat": 45.75977,
+   "lon": 4.8373,
+   "cats": [
+    "museum"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": "Mo-Sa 10:00-13:00,14:00-19:00; Su,PH 10:00-13:00,14:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.brochiersoieries.com/le-musee/",
+   "wikidata": "Q116994847",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Machine_%C3%A0_tisser_Jacquard._Mus%C3%A9e_de_la_soie.jpg/960px-Machine_%C3%A0_tisser_Jacquard._Mus%C3%A9e_de_la_soie.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Roudière",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Machine_%C3%A0_tisser_Jacquard._Mus%C3%A9e_de_la_soie.jpg"
+   }
+  },
+  {
+   "id": "w40557461",
+   "name": {
+    "de": "Site archéologique de Saint-Just Les Minimes",
+    "tr": "Site archéologique de Saint-Just Les Minimes",
+    "en": "Basilique Saint-Just de Lyon"
+   },
+   "lat": 45.75556,
+   "lon": 4.81744,
+   "cats": [
+    "history"
+   ],
+   "pop": 48,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2887009",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Martin_-_Histoire_des_%C3%A9glises_et_chapelles_de_Lyon%2C_1908%2C_tome_I_0205.jpg/960px-Martin_-_Histoire_des_%C3%A9glises_et_chapelles_de_Lyon%2C_1908%2C_tome_I_0205.jpg",
+    "w": 800,
+    "h": 615,
+    "by": "Unknown authorUnknown author",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Martin_-_Histoire_des_%C3%A9glises_et_chapelles_de_Lyon,_1908,_tome_I_0205.jpg"
+   }
+  },
+  {
+   "id": "w45173893",
+   "name": {
+    "de": "Ste-Blandine (Lyon)",
+    "tr": "Église Sainte-Blandine",
+    "en": "Sainte-Blandine de Lyon"
+   },
+   "lat": 45.74491,
+   "lon": 4.82369,
+   "cats": [
+    "religion"
+   ],
+   "pop": 23,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3584936",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/%C3%89glise_Sainte-Blandine_-_Fa%C3%A7ade_c%C3%B4t%C3%A9_nord.jpg/960px-%C3%89glise_Sainte-Blandine_-_Fa%C3%A7ade_c%C3%B4t%C3%A9_nord.jpg",
+    "w": 800,
+    "h": 1077,
+    "by": "Romainbehar",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Sainte-Blandine_-_Fa%C3%A7ade_c%C3%B4t%C3%A9_nord.jpg"
+   }
+  },
+  {
+   "id": "w60808540",
+   "name": {
+    "de": "St-Louis",
+    "tr": "Église Notre-Dame Saint-Louis",
+    "en": "Église Notre-Dame Saint-Louis de la Guillotière"
+   },
+   "lat": 45.75065,
+   "lon": 4.84838,
+   "cats": [
+    "religion"
+   ],
+   "pop": 23,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3580449",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/64/Eglise_N.D._Saint-Louis_de_la_Guilloti%C3%A8re_%C3%A0_Lyon_%28Fa%C3%A7ade%29.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "GO69",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eglise_N.D._Saint-Louis_de_la_Guilloti%C3%A8re_%C3%A0_Lyon_(Fa%C3%A7ade).jpg"
+   }
+  },
+  {
+   "id": "w62280106",
+   "name": {
+    "de": "Église arménienne Saint-Jacques",
+    "tr": "Église arménienne Saint-Jacques",
+    "en": "Armenian church of Saint Jacob (Lyon)"
+   },
+   "lat": 45.75444,
+   "lon": 4.85202,
+   "cats": [
+    "religion"
+   ],
+   "pop": 23,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3585461",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Armenian_Church_in_Lyon_%28France%29.jpg",
+    "w": 800,
+    "h": 1066,
+    "by": "Leon petrosyan",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Armenian_Church_in_Lyon_(France).jpg"
+   }
+  },
+  {
+   "id": "w62291050",
+   "name": {
+    "de": "St-Joseph (Lyon)",
+    "tr": "Église Saint-Joseph des Brotteaux",
+    "en": "Église Saint-Joseph des Brotteaux"
+   },
+   "lat": 45.77143,
+   "lon": 4.85438,
+   "cats": [
+    "religion"
+   ],
+   "pop": 23,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q21253979",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Lyon_6e_-_Eglise_Saint_Joseph_des_Brotteaux.JPG/960px-Lyon_6e_-_Eglise_Saint_Joseph_des_Brotteaux.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "This picture belongs to Xavier Caré. Please credit : Xavier Caré / Wikimedia Com",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon_6e_-_Eglise_Saint_Joseph_des_Brotteaux.JPG"
+   }
+  },
+  {
+   "id": "w62296662",
+   "name": {
+    "de": "Ste-Croix (Lyon 6.)",
+    "tr": "Chapelle Sainte-Croix de Lyon",
+    "en": "Chapelle Sainte-Croix de Lyon"
+   },
+   "lat": 45.76439,
+   "lon": 4.84749,
+   "cats": [
+    "religion"
+   ],
+   "pop": 23,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q51359714",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Chapelle_de_la_Croix_01.JPG/960px-Chapelle_de_la_Croix_01.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Nouill",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chapelle_de_la_Croix_01.JPG"
+   }
+  },
+  {
+   "id": "w62308992",
+   "name": {
+    "de": "Notre-Dame-de-Bellecombe",
+    "tr": "Église Notre-Dame de Bellecombe",
+    "en": "Église Notre-Dame de Bellecombe de Lyon"
+   },
+   "lat": 45.76619,
+   "lon": 4.86625,
+   "cats": [
+    "religion"
+   ],
+   "pop": 23,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3580501",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/ND_Bellecombe_Lyon6_fr.JPG/960px-ND_Bellecombe_Lyon6_fr.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Alorange",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:ND_Bellecombe_Lyon6_fr.JPG"
+   }
+  },
+  {
+   "id": "w62342088",
+   "name": {
+    "de": "Sacré-Cœur (Lyon)",
+    "tr": "Église du Sacré-Cœur",
+    "en": "Église du Sacré-Cœur de Lyon"
+   },
+   "lat": 45.75818,
+   "lon": 4.86926,
+   "cats": [
+    "religion"
+   ],
+   "pop": 23,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3585971",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Basilique_du_Sacr%C3%A9-Coeur_de_Lyon_%28Vue_d%27ensemble%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "GO69",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Basilique_du_Sacr%C3%A9-Coeur_de_Lyon_(Vue_d%27ensemble).jpg"
+   }
+  },
+  {
+   "id": "w82260098",
+   "name": {
+    "de": "St-François-de-Sales (Lyon)",
+    "tr": "Église Saint-François-de-Sales",
+    "en": "Église Saint-François-de-Sales de Lyon"
+   },
+   "lat": 45.7553,
+   "lon": 4.83183,
+   "cats": [
+    "religion"
+   ],
+   "pop": 23,
+   "visit": 30,
+   "hours": "Mo-Sa 10:00-12:00,15:00-18:00; Aug off",
+   "week": [
+    [
+     [
+      600,
+      720
+     ],
+     [
+      900,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      900,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      900,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      900,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      900,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      900,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3581464",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/%C3%89glise_Fran%C3%A7ois_de_Sales_%C3%A0_Lyon.jpg/960px-%C3%89glise_Fran%C3%A7ois_de_Sales_%C3%A0_Lyon.jpg",
+    "w": 800,
+    "h": 1280,
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Fran%C3%A7ois_de_Sales_%C3%A0_Lyon.jpg"
+   }
+  },
+  {
+   "id": "w113126963",
+   "name": {
+    "de": "Thermes Gallo-romains",
+    "tr": "Thermes Gallo-romains",
+    "en": "Gallo-Roman baths, Lyon"
+   },
+   "lat": 45.757,
+   "lon": 4.8199,
+   "cats": [
+    "history"
+   ],
+   "pop": 23,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3523831",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Thermes_Romains_Lyon5_fr.JPG/960px-Thermes_Romains_Lyon5_fr.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Alorange",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Thermes_Romains_Lyon5_fr.JPG"
+   }
+  },
+  {
+   "id": "w116075878",
+   "name": {
+    "de": "Place Croix-Paquet",
+    "tr": "Place Croix-Paquet",
+    "en": "Place Croix-Paquet"
+   },
+   "lat": 45.77084,
+   "lon": 4.83633,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 44,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7200216",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Place_Croix-Paquet_%28Lyon%2C_2026%29.jpg/960px-Place_Croix-Paquet_%28Lyon%2C_2026%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Corentin Eustacchi",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Place_Croix-Paquet_(Lyon,_2026).jpg"
+   }
+  },
+  {
+   "id": "w125076993",
+   "name": {
+    "de": "Musée des sapeurs-pompiers de Lyon",
+    "tr": "Musée des sapeurs-pompiers de Lyon",
+    "en": "Musée des sapeurs-pompiers de Lyon"
+   },
+   "lat": 45.79125,
+   "lon": 4.79853,
+   "cats": [
+    "museum",
+    "water"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://museepompiers.com/",
+   "wikidata": "Q19884277",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Mus%C3%A9e_des_sapeurs-pompiers_de_Lyon_-_2.jpg/960px-Mus%C3%A9e_des_sapeurs-pompiers_de_Lyon_-_2.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_des_sapeurs-pompiers_de_Lyon_-_2.jpg"
+   }
+  },
+  {
+   "id": "w197673569",
+   "name": {
+    "de": "Cour des Voraces",
+    "tr": "Cour des Voraces",
+    "en": "Cour des Voraces"
+   },
+   "lat": 45.77197,
+   "lon": 4.83467,
+   "cats": [
+    "monument"
+   ],
+   "pop": 55,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10141",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Cour_des_Voraces_-_Escalier_central_avec_vue_sur_l%27escalier_monumental.jpg/960px-Cour_des_Voraces_-_Escalier_central_avec_vue_sur_l%27escalier_monumental.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Romainbehar",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cour_des_Voraces_-_Escalier_central_avec_vue_sur_l%27escalier_monumental.jpg"
+   }
+  },
+  {
+   "id": "w293179334",
+   "name": {
+    "de": "Parc Sergent Blandan",
+    "tr": "Parc Sergent Blandan",
+    "en": "Parc Sergent Blandan"
+   },
+   "lat": 45.74521,
+   "lon": 4.85466,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 47,
+   "visit": 60,
+   "hours": "Mo-Su 06:30-22:30",
+   "week": [
+    [
+     [
+      390,
+      1350
+     ]
+    ],
+    [
+     [
+      390,
+      1350
+     ]
+    ],
+    [
+     [
+      390,
+      1350
+     ]
+    ],
+    [
+     [
+      390,
+      1350
+     ]
+    ],
+    [
+     [
+      390,
+      1350
+     ]
+    ],
+    [
+     [
+      390,
+      1350
+     ]
+    ],
+    [
+     [
+      390,
+      1350
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16668902",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Parc_sergent_Blandan.jpg/960px-Parc_sergent_Blandan.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Prométhée",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parc_sergent_Blandan.jpg"
+   }
+  },
+  {
+   "id": "w459025768",
+   "name": {
+    "de": "Basilique funéraire Saint-Laurent de Choulans",
+    "tr": "Basilique funéraire Saint-Laurent de Choulans",
+    "en": "Basilique Saint-Laurent de Choulans"
+   },
+   "lat": 45.75201,
+   "lon": 4.82132,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 23,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2887170",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Les_vestiges_de_la_basilique_fun%C3%A9raire_de_Saint-Laurent-de-Choulans_%C3%A0_Lyon.jpg/960px-Les_vestiges_de_la_basilique_fun%C3%A9raire_de_Saint-Laurent-de-Choulans_%C3%A0_Lyon.jpg",
+    "w": 800,
+    "h": 506,
+    "by": "Jilibi",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Les_vestiges_de_la_basilique_fun%C3%A9raire_de_Saint-Laurent-de-Choulans_%C3%A0_Lyon.jpg"
+   }
+  },
+  {
+   "id": "r971529",
+   "name": {
+    "de": "Halles de Lyon Paul Bocuse",
+    "tr": "Halles de Lyon Paul Bocuse",
+    "en": "Halles de Lyon-Paul Bocuse"
+   },
+   "lat": 45.76283,
+   "lon": 4.85056,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 23,
+   "visit": 45,
+   "hours": "Mo-Sa 07:30-19:30; Su 07:30-16:30",
+   "week": [
+    [
+     [
+      450,
+      1170
+     ]
+    ],
+    [
+     [
+      450,
+      1170
+     ]
+    ],
+    [
+     [
+      450,
+      1170
+     ]
+    ],
+    [
+     [
+      450,
+      1170
+     ]
+    ],
+    [
+     [
+      450,
+      1170
+     ]
+    ],
+    [
+     [
+      450,
+      1170
+     ]
+    ],
+    [
+     [
+      450,
+      990
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.halles-de-lyon-paulbocuse.com/",
+   "wikidata": "Q3126137",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Un_des_acc%C3%A8s_aux_Halles_Paul_Bocuse_%28f%C3%A9vrier_2023%29.jpg/960px-Un_des_acc%C3%A8s_aux_Halles_Paul_Bocuse_%28f%C3%A9vrier_2023%29.jpg",
+    "w": 800,
+    "h": 605,
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Un_des_acc%C3%A8s_aux_Halles_Paul_Bocuse_(f%C3%A9vrier_2023).jpg"
+   }
+  },
+  {
+   "id": "w444795116",
+   "name": {
+    "de": "Zoo de la Tête d'Or",
+    "tr": "Zoo de la Tête d'Or",
+    "en": "Zoo de la Tête d'Or"
+   },
+   "lat": 45.77743,
+   "lon": 4.85551,
+   "cats": [
+    "park"
+   ],
+   "pop": 50,
+   "visit": 45,
+   "hours": "Apr-Oct: We-Mo 09:30-18:30, Oct-Apr: We-Mo 09:30-17:00",
+   "week": [
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2387471",
+   "img": null
+  },
+  {
+   "id": "n539430202",
+   "name": {
+    "de": "Le Café du Rhône",
+    "tr": "Le Café du Rhône",
+    "en": "Café du Rhône"
+   },
+   "lat": 45.7581,
+   "lon": 4.84098,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 19,
+   "visit": 40,
+   "hours": "Tu-Fr 11:00-01:00; Sa 08:00-01:00; Su 08:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      480,
+      1440
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q17131199",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Caf%C3%A9_Historique_Lyon_PA00117784.jpg/960px-Caf%C3%A9_Historique_Lyon_PA00117784.jpg",
+    "w": 800,
+    "h": 1298,
+    "by": "Alexmar983",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_Historique_Lyon_PA00117784.jpg"
+   }
+  },
+  {
+   "id": "n1777581773",
+   "name": {
+    "de": "Fondation Bullukian",
+    "tr": "Fondation Bullukian",
+    "en": "Fondation Bullukian"
+   },
+   "lat": 45.75662,
+   "lon": 4.83113,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Tu-Fr 14:00-18:00; Sa 10:00-12:00, 14:00-19:00",
+   "week": [
+    [],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      840,
+      1140
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.bullukian.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2049795649",
+   "name": {
+    "de": "Brasserie des Brotteaux",
+    "tr": "Brasserie des Brotteaux",
+    "en": "Brasserie des Brotteaux"
+   },
+   "lat": 45.76793,
+   "lon": 4.85878,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 19,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.brasseriedesbrotteaux.com/",
+   "wikidata": "Q2924053",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Lyon_-_Brasserie_des_Brotteaux.jpg/960px-Lyon_-_Brasserie_des_Brotteaux.jpg",
+    "w": 800,
+    "h": 1337,
+    "by": "This picture belongs to Xavier Caré. Please credit : Xavier Caré / Wikimedia Com",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon_-_Brasserie_des_Brotteaux.jpg"
+   }
+  },
+  {
+   "id": "n3822699441",
+   "name": {
+    "de": "Maison des mathématiques et de l'informatique",
+    "tr": "Maison des mathématiques et de l'informatique",
+    "en": "Maison des mathématiques et de l'informatique"
+   },
+   "lat": 45.72993,
+   "lon": 4.82801,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Sa 14:30-16:00,16:15-17:45; We 14:00-15:15,15:30-16:45",
+   "week": [
+    [],
+    [],
+    [
+     [
+      840,
+      915
+     ],
+     [
+      930,
+      1005
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      870,
+      960
+     ],
+     [
+      975,
+      1065
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://mmi-lyon.fr/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3984080043",
+   "name": {
+    "de": "Traboule de la Tour Rose",
+    "tr": "La Tour Rose",
+    "en": "Maison du Crible"
+   },
+   "lat": 45.76296,
+   "lon": 4.82693,
+   "cats": [
+    "monument"
+   ],
+   "pop": 19,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3536131",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Traboule_de_la_Tour_Rose.jpg/960px-Traboule_de_la_Tour_Rose.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Unknown authorUnknown author permission=",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Traboule_de_la_Tour_Rose.jpg"
+   }
+  },
+  {
+   "id": "n5830304035",
+   "name": {
+    "de": "Atelier Mattelon",
+    "tr": "Atelier Mattelon",
+    "en": "Atelier Mattelon"
+   },
+   "lat": 45.78012,
+   "lon": 4.83539,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.lyon-france.com/Je-decouvre-Lyon/culture-et-musees/Musees/atelier-de-tissage-mattelon",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6575800693",
+   "name": {
+    "de": "Musée des Hospices Civils de Lyon",
+    "tr": "Musée des Hospices Civils de Lyon",
+    "en": "Musée des Hospices Civils de Lyon"
+   },
+   "lat": 45.76084,
+   "lon": 4.83151,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.chu-lyon.fr/fr/musee-des-hcl",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n8349593443",
+   "name": {
+    "de": "Pierre Scize",
+    "tr": "Pierre-Scize",
+    "en": "Pierre Scize"
+   },
+   "lat": 45.76662,
+   "lon": 4.81687,
+   "cats": [
+    "quarter",
+    "water"
+   ],
+   "pop": 19,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3386963",
+   "img": null
+  },
+  {
+   "id": "n8650890083",
+   "name": {
+    "de": "Soierie Vivante",
+    "tr": "Soierie Vivante",
+    "en": "Soierie Vivante"
+   },
+   "lat": 45.77581,
+   "lon": 4.83659,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Tu-Sa 15:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      900,
+      1020
+     ]
+    ],
+    [
+     [
+      900,
+      1020
+     ]
+    ],
+    [
+     [
+      900,
+      1020
+     ]
+    ],
+    [
+     [
+      900,
+      1020
+     ]
+    ],
+    [
+     [
+      900,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.soierie-vivante.asso.fr",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n9039823524",
+   "name": {
+    "de": "institut culturel du judaïsme",
+    "tr": "institut culturel du judaïsme",
+    "en": "institut culturel du judaïsme"
+   },
+   "lat": 45.75181,
+   "lon": 4.85113,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.icj-lyon.org/",
+   "wikidata": "Q108293337",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Lyon_7e_Synagogue_Neveh_Chalom.jpg/960px-Lyon_7e_Synagogue_Neveh_Chalom.jpg",
+    "w": 800,
+    "h": 800,
+    "by": "SashiRolls",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon_7e_Synagogue_Neveh_Chalom.jpg"
+   }
+  },
+  {
+   "id": "n11263316995",
+   "name": {
+    "de": "Musée des géomètres-experts de la région Auvergne-Rhône-Alpes",
+    "tr": "Musée des géomètres-experts de la région Auvergne-Rhône-Alpes",
+    "en": "Musée des géomètres-experts de la région Auvergne-Rhône-Alpes"
+   },
+   "lat": 45.74288,
+   "lon": 4.82133,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.geo-anse.com/geo/geoa0003.htm",
+   "wikidata": "Q123048688",
+   "img": null
+  },
+  {
+   "id": "n12189622108",
+   "name": {
+    "de": "Musée de l'informatique du centre de calcul de l'IN2P3",
+    "tr": "Musée de l'informatique du centre de calcul de l'IN2P3",
+    "en": "Musée de l'informatique du centre de calcul de l'IN2P3"
+   },
+   "lat": 45.78261,
+   "lon": 4.86533,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "\"Sur rendez vous\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://musee.cc.in2p3.fr",
+   "wikidata": "Q130344226",
+   "img": null
+  },
+  {
+   "id": "n12193144369",
+   "name": {
+    "de": "Science Expériences",
+    "tr": "Science Expériences",
+    "en": "Science Expériences"
+   },
+   "lat": 45.76165,
+   "lon": 4.83613,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "We-Su; PH,Mo-Su",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://science-experiences.com/lyon/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12877996378",
+   "name": {
+    "de": "Musée du Nouvel Institut Franco-Chinois",
+    "tr": "Musée du Nouvel Institut Franco-Chinois",
+    "en": "Musée du Nouvel Institut Franco-Chinois"
+   },
+   "lat": 45.75464,
+   "lon": 4.81115,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Mo-Fr 12:00-18:00",
+   "week": [
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.nifc.fr/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n14297400721",
+   "name": {
+    "de": "Le Rectangle",
+    "tr": "Le Rectangle",
+    "en": "Le Rectangle"
+   },
+   "lat": 45.75762,
+   "lon": 4.83084,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Mo-Fr 09:00-13:00,14:00-18:00",
+   "week": [
+    [
+     [
+      540,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w4582241",
+   "name": {
+    "de": "Parc des Berges du Rhône",
+    "tr": "Parc des Berges du Rhône",
+    "en": "Parc des Berges du Rhône"
+   },
+   "lat": 45.72962,
+   "lon": 4.82174,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3364294",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Parc_des_berges_du_Rh%C3%B4ne_2.jpg/960px-Parc_des_berges_du_Rh%C3%B4ne_2.jpg",
+    "w": 800,
+    "h": 452,
+    "by": "Blueberry-026",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parc_des_berges_du_Rh%C3%B4ne_2.jpg"
+   }
+  },
+  {
+   "id": "w22727720",
+   "name": {
+    "de": "Parc Francis Popy",
+    "tr": "Parc Francis Popy",
+    "en": "Parc Francis-Popy"
+   },
+   "lat": 45.77774,
+   "lon": 4.8221,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3363815",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Parc-Popy-Lyon14.jpg/960px-Parc-Popy-Lyon14.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "Sdegroisse",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parc-Popy-Lyon14.jpg"
+   }
+  },
+  {
+   "id": "w23486517",
+   "name": {
+    "de": "Jardin des Chartreux",
+    "tr": "Jardin des Chartreux",
+    "en": "Jardin des Chartreux"
+   },
+   "lat": 45.76883,
+   "lon": 4.82076,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3162534",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Jardin_des_Chartreux_1.JPG/960px-Jardin_des_Chartreux_1.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "PHILDIC",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jardin_des_Chartreux_1.JPG"
+   }
+  },
+  {
+   "id": "w52067460",
+   "name": {
+    "de": "St-André (Lyon)",
+    "tr": "Église Saint-André",
+    "en": "Église Saint-André (Lyon)"
+   },
+   "lat": 45.75274,
+   "lon": 4.8415,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q19450734",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/%C3%89glise_Saint-Andr%C3%A9_%28Lyon%29_by_night.jpg/960px-%C3%89glise_Saint-Andr%C3%A9_%28Lyon%29_by_night.jpg",
+    "w": 800,
+    "h": 1212,
+    "by": "This picture belongs to Xavier Caré. Please credit : Xavier Caré / Wikimedia Com",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Andr%C3%A9_(Lyon)_by_night.jpg"
+   }
+  },
+  {
+   "id": "w58994044",
+   "name": {
+    "de": "parc Jacob-Kaplan",
+    "tr": "Parc Jacob Kaplan",
+    "en": "parc Jacob-Kaplan"
+   },
+   "lat": 45.75222,
+   "lon": 4.85727,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3364192",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Parc_de_la_Buire_2.JPG/960px-Parc_de_la_Buire_2.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Nouill",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parc_de_la_Buire_2.JPG"
+   }
+  },
+  {
+   "id": "w60792215",
+   "name": {
+    "de": "Église de l'Annonciation",
+    "tr": "Église de l'Annonciation",
+    "en": "église orthodoxe grecque de l'Annonciation"
+   },
+   "lat": 45.7478,
+   "lon": 4.84614,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q60385571",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/%C3%89glise_orthodoxe_grecque_de_l%27Annonciation_de_Lyon_2_%28ao%C3%BBt_2021%29.jpg/960px-%C3%89glise_orthodoxe_grecque_de_l%27Annonciation_de_Lyon_2_%28ao%C3%BBt_2021%29.jpg",
+    "w": 800,
+    "h": 598,
+    "by": "Sebleouf",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_orthodoxe_grecque_de_l%27Annonciation_de_Lyon_2_(ao%C3%BBt_2021).jpg"
+   }
+  },
+  {
+   "id": "w60807055",
+   "name": {
+    "de": "Ste-Croix (Lyon 2.)",
+    "tr": "Église Sainte-Croix",
+    "en": "église Sainte-Croix de Lyon"
+   },
+   "lat": 45.75144,
+   "lon": 4.83001,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20006804",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Lyon_-_%C3%89glise_Sainte-Croix_-_2.jpg/960px-Lyon_-_%C3%89glise_Sainte-Croix_-_2.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "This illustration was made by Peter Potrowl. Please credit this with : © Peter P",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon_-_%C3%89glise_Sainte-Croix_-_2.jpg"
+   }
+  },
+  {
+   "id": "w93751700",
+   "name": {
+    "de": "Bois de la Caille",
+    "tr": "Bois de la Caille",
+    "en": "Bois de la Caille"
+   },
+   "lat": 45.78762,
+   "lon": 4.82445,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q117803064",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Caluire-et-Cuire_-_Bois_de_la_Caille_-_Chemin_et_cabane.jpg/960px-Caluire-et-Cuire_-_Bois_de_la_Caille_-_Chemin_et_cabane.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Romainbehar",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Caluire-et-Cuire_-_Bois_de_la_Caille_-_Chemin_et_cabane.jpg"
+   }
+  },
+  {
+   "id": "w106634510",
+   "name": {
+    "de": "Château de Cuire",
+    "tr": "Cuire Şatosu",
+    "en": "Château de Cuire"
+   },
+   "lat": 45.79427,
+   "lon": 4.82881,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 19,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2969094",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Ch%C3%A2teau_de_Cuire_Caluire.JPG/960px-Ch%C3%A2teau_de_Cuire_Caluire.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "This picture belongs to Xavier Caré. Please credit : Xavier Caré / Wikimedia Com",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Cuire_Caluire.JPG"
+   }
+  },
+  {
+   "id": "w125076163",
+   "name": {
+    "de": "Château de la Jayère",
+    "tr": "Château de la Jayère",
+    "en": "Château de la Jayère"
+   },
+   "lat": 45.78439,
+   "lon": 4.80108,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 19,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2971273",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Ch%C3%A2teau_de_la_Jay%C3%A8re_01.jpg/960px-Ch%C3%A2teau_de_la_Jay%C3%A8re_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Pierre Bailleul",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_la_Jay%C3%A8re_01.jpg"
+   }
+  },
+  {
+   "id": "w125551581",
+   "name": {
+    "de": "Château de Ménival",
+    "tr": "Château de Ménival",
+    "en": "Château de Ménival"
+   },
+   "lat": 45.75764,
+   "lon": 4.78633,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 19,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2970094",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Ch%C3%A2teau_de_M%C3%A9nival_1.JPG/960px-Ch%C3%A2teau_de_M%C3%A9nival_1.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "PHILDIC",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_M%C3%A9nival_1.JPG"
+   }
+  },
+  {
+   "id": "w128926551",
+   "name": {
+    "de": "Parc René Dumont",
+    "tr": "Parc René Dumont",
+    "en": "Parc René-Dumont"
+   },
+   "lat": 45.77604,
+   "lon": 4.86804,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3363893",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Parc_Ren%C3%A9_Dumont_Villeurbanne.jpg/960px-Parc_Ren%C3%A9_Dumont_Villeurbanne.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "This picture belongs to Xavier Caré. Please credit : Xavier Caré / Wikimedia Com",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parc_Ren%C3%A9_Dumont_Villeurbanne.jpg"
+   }
+  },
+  {
+   "id": "w288704209",
+   "name": {
+    "de": "Parc du Vallon",
+    "tr": "Parc du Vallon",
+    "en": "Parc du Vallon"
+   },
+   "lat": 45.78186,
+   "lon": 4.79265,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16668920",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Lyon_9e_-_Parc_du_Vallon_-_Aval_du_ruisseau_des_Gorges_de_la_Duch%C3%A8re.jpg/960px-Lyon_9e_-_Parc_du_Vallon_-_Aval_du_ruisseau_des_Gorges_de_la_Duch%C3%A8re.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Romainbehar",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon_9e_-_Parc_du_Vallon_-_Aval_du_ruisseau_des_Gorges_de_la_Duch%C3%A8re.jpg"
+   }
+  },
+  {
+   "id": "w308117835",
+   "name": {
+    "de": "Place des Minimes",
+    "tr": "Place des Minimes",
+    "en": "Place des Minimes"
+   },
+   "lat": 45.75757,
+   "lon": 4.82135,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q49230792",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/003._Photo_prise_depuis_les_toits_de_la_Basilique_Notre-Dame_de_Fourvi%C3%A8re.JPG/960px-003._Photo_prise_depuis_les_toits_de_la_Basilique_Notre-Dame_de_Fourvi%C3%A8re.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Otourly",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:003._Photo_prise_depuis_les_toits_de_la_Basilique_Notre-Dame_de_Fourvi%C3%A8re.JPG"
+   }
+  },
+  {
+   "id": "w598248538",
+   "name": {
+    "de": "Parc Zénith",
+    "tr": "Parc Zénith",
+    "en": "Parc Zénith"
+   },
+   "lat": 45.7484,
+   "lon": 4.87709,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q62027127",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Lyon_3e_-_Vue_parc_Z%C3%A9nith_%28avril_2019%29.jpg/960px-Lyon_3e_-_Vue_parc_Z%C3%A9nith_%28avril_2019%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Sebleouf",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon_3e_-_Vue_parc_Z%C3%A9nith_(avril_2019).jpg"
+   }
+  },
+  {
+   "id": "w779329362",
+   "name": {
+    "de": "Parc Édouard-Glissant",
+    "tr": "Parc Edouard Glissant",
+    "en": "Parc Édouard-Glissant"
+   },
+   "lat": 45.77609,
+   "lon": 4.87433,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3364800",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Parc_%C3%89douard-Glissant_Villeurbanne_8.jpg/960px-Parc_%C3%89douard-Glissant_Villeurbanne_8.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "TouN",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parc_%C3%89douard-Glissant_Villeurbanne_8.jpg"
+   }
+  },
+  {
+   "id": "r5378712",
+   "name": {
+    "de": "Parc Jeanne Jugan",
+    "tr": "Parc Jeanne Jugan",
+    "en": "Parc Jeanne-Jugan"
+   },
+   "lat": 45.7597,
+   "lon": 4.86357,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q28321162",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Lyon_3e_-_Parc_Jeanne-Jugan_2_%28janv_2019%29.jpg/960px-Lyon_3e_-_Parc_Jeanne-Jugan_2_%28janv_2019%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Sebleouf",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon_3e_-_Parc_Jeanne-Jugan_2_(janv_2019).jpg"
+   }
+  },
+  {
+   "id": "w190125626",
+   "name": {
+    "de": "Mausolée romain de Satrius",
+    "tr": "Mausolée romain de Satrius",
+    "en": "Mausolée romain de Satrius"
+   },
+   "lat": 45.75511,
+   "lon": 4.81624,
+   "cats": [
+    "history"
+   ],
+   "pop": 15,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3531166",
+   "img": null
+  },
+  {
+   "id": "w128920611",
+   "name": {
+    "de": "Parc du Centre",
+    "tr": "Parc du Centre",
+    "en": "Parc du Centre"
+   },
+   "lat": 45.77255,
+   "lon": 4.87934,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 14,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3364337",
+   "img": null
+  },
+  {
+   "id": "w470098882",
+   "name": {
+    "de": "Tennis Club Chavril",
+    "tr": "Tennis Club Chavril",
+    "en": "Tennis Club Chavril"
+   },
+   "lat": 45.74897,
+   "lon": 4.80608,
+   "cats": [
+    "history"
+   ],
+   "pop": 14,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3267543",
+   "img": null
+  },
+  {
+   "id": "w528201033",
+   "name": {
+    "de": "Galeries souterraines de la balme Saint-Clair",
+    "tr": "Galeries souterraines de la balme Saint-Clair",
+    "en": "Galeries souterraines de la balme Saint-Clair"
+   },
+   "lat": 45.77355,
+   "lon": 4.83561,
+   "cats": [
+    "history"
+   ],
+   "pop": 14,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2866199",
+   "img": null
+  },
+  {
+   "id": "n638214585",
+   "name": {
+    "de": "La mère Brazier",
+    "tr": "La Mère Brazier",
+    "en": "La mère Brazier"
+   },
+   "lat": 45.77139,
+   "lon": 4.83717,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 12,
+   "visit": 75,
+   "hours": "Mo-Fr 12:00-14:00,19:30-21:30",
+   "week": [
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1170,
+      1290
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1170,
+      1290
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1170,
+      1290
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1170,
+      1290
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1170,
+      1290
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.lamerebrazier.fr/",
+   "wikidata": "Q6466277",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Entr%C3%A9e_du_Restaurant_La_M%C3%A8re_Brazier_%28Lyon%29%2C_rue_Royale.jpg/960px-Entr%C3%A9e_du_Restaurant_La_M%C3%A8re_Brazier_%28Lyon%29%2C_rue_Royale.jpg",
+    "w": 800,
+    "h": 1068,
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_du_Restaurant_La_M%C3%A8re_Brazier_(Lyon),_rue_Royale.jpg"
+   }
+  },
+  {
+   "id": "n1766609036",
+   "name": {
+    "de": "Fort de Vaise",
+    "tr": "Fort de Vaise",
+    "en": "Fort de Vaise"
+   },
+   "lat": 45.77113,
+   "lon": 4.80982,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 12,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3078265",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Lyon-Vaise_Fort_de_Vaise.JPG/960px-Lyon-Vaise_Fort_de_Vaise.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "This picture belongs to Xavier Caré. Please credit : Xavier Caré / Wikimedia Com",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon-Vaise_Fort_de_Vaise.JPG"
+   }
+  },
+  {
+   "id": "n4227021190",
+   "name": {
+    "de": "Place Bellevue",
+    "tr": "Place Bellevue",
+    "en": "place Bellevue"
+   },
+   "lat": 45.77417,
+   "lon": 4.83649,
+   "cats": [
+    "view"
+   ],
+   "pop": 12,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3389718",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Lyon_1er_-_Place_Bellevue%2C_depuis_la_rue_d%27Austerlitz.jpg/960px-Lyon_1er_-_Place_Bellevue%2C_depuis_la_rue_d%27Austerlitz.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Romainbehar",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon_1er_-_Place_Bellevue,_depuis_la_rue_d%27Austerlitz.jpg"
+   }
+  },
+  {
+   "id": "w123562702",
+   "name": {
+    "de": "Château de Rochecardon",
+    "tr": "Château de Rochecardon",
+    "en": "Château de Rochecardon"
+   },
+   "lat": 45.78956,
+   "lon": 4.80723,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 12,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2970390",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Ch%C3%A2teau_de_Rochecardon_1.JPG/960px-Ch%C3%A2teau_de_Rochecardon_1.JPG",
+    "w": 800,
+    "h": 633,
+    "by": "PHILDIC",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Rochecardon_1.JPG"
+   }
+  },
+  {
+   "id": "w268251012",
+   "name": {
+    "de": "Temple de Cybèle",
+    "tr": "Temple de Cybèle",
+    "en": "Sanctuary of Cybèle"
+   },
+   "lat": 45.7596,
+   "lon": 4.81862,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 12,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3471734",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Sanctuaire_de_Cyb%C3%A8le._Vue_du_nord-est.JPG/960px-Sanctuaire_de_Cyb%C3%A8le._Vue_du_nord-est.JPG",
+    "w": 800,
+    "h": 530,
+    "by": "Arnaud Fafournoux",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sanctuaire_de_Cyb%C3%A8le._Vue_du_nord-est.JPG"
+   }
+  },
+  {
+   "id": "n75744647",
+   "name": {
+    "de": "restaurant Pierre Orsi",
+    "tr": "Restaurant Pierre Orsi",
+    "en": "restaurant Pierre Orsi"
+   },
+   "lat": 45.76947,
+   "lon": 4.8491,
+   "cats": [
+    "restaurant",
+    "food",
+    "water"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.pierreorsi.com",
+   "wikidata": "Q60179008",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Lyon_6e_-_Place_Kl%C3%A9ber%2C_restaurant_Pierre_Orsi.jpg/960px-Lyon_6e_-_Place_Kl%C3%A9ber%2C_restaurant_Pierre_Orsi.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Romainbehar",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon_6e_-_Place_Kl%C3%A9ber,_restaurant_Pierre_Orsi.jpg"
+   }
+  },
+  {
+   "id": "n257110357",
+   "name": {
+    "de": "Comptoir Chabert et Fils",
+    "tr": "Comptoir Chabert et Fils",
+    "en": "Chabert et Fils"
+   },
+   "lat": 45.75677,
+   "lon": 4.8347,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Mo-Th,Su 12:00-14:00,19:00-23:00; Fr-Sa 12:00-14:00,19:00-23:30",
+   "week": [
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1140,
+      1380
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1140,
+      1380
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1140,
+      1380
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1140,
+      1380
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1140,
+      1410
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1140,
+      1410
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1140,
+      1380
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://chabertetfils.fr/",
+   "wikidata": "Q114270338",
+   "img": null
+  },
+  {
+   "id": "n270477178",
+   "name": {
+    "de": "Maison Clovis",
+    "tr": "Maison Clovis",
+    "en": "Maison Clovis"
+   },
+   "lat": 45.76783,
+   "lon": 4.85715,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://maisonclovis.com",
+   "wikidata": "Q60878488",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Restaurant_Maison_Clovis_%C3%A0_Lyon_%282019%29.jpg/960px-Restaurant_Maison_Clovis_%C3%A0_Lyon_%282019%29.jpg",
+    "w": 800,
+    "h": 591,
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Restaurant_Maison_Clovis_%C3%A0_Lyon_(2019).jpg"
+   }
+  },
+  {
+   "id": "n270480842",
+   "name": {
+    "de": "Le Napolitain",
+    "tr": "Ravello - Pizza napoletana gourmet",
+    "en": "Le Napolitain"
+   },
+   "lat": 45.76674,
+   "lon": 4.8558,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Tu 19:00-22:00; We,Th 12:00-14:00,19:00-22:00; Fr,Sa 12:00-14:00,19:00-23:00",
+   "week": [
+    [],
+    [
+     [
+      1140,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1140,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1140,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1140,
+      1380
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1140,
+      1380
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.ravello-lyon.fr",
+   "wikidata": "Q60533892",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Le_Napolitain%2C_rue_Ney_%28Lyon%29_-_janvier_2019.jpg/960px-Le_Napolitain%2C_rue_Ney_%28Lyon%29_-_janvier_2019.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Le_Napolitain,_rue_Ney_(Lyon)_-_janvier_2019.jpg"
+   }
+  },
+  {
+   "id": "n471990202",
+   "name": {
+    "de": "Le Pailleron",
+    "tr": "Le Pailleron",
+    "en": "Le Pailleron"
+   },
+   "lat": 45.77953,
+   "lon": 4.83332,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Th-Sa 12:00-14:00,19:00-22:00; Su 12:00-19:30",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1140,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1140,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1140,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      1170
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.lepailleron.fr",
+   "wikidata": "Q78348064",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Le_Pailleron_%28restaurant%29_%C3%A0_Lyon_en_f%C3%A9vrier_2023.JPG/960px-Le_Pailleron_%28restaurant%29_%C3%A0_Lyon_en_f%C3%A9vrier_2023.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Le_Pailleron_(restaurant)_%C3%A0_Lyon_en_f%C3%A9vrier_2023.JPG"
+   }
+  },
+  {
+   "id": "n473541096",
+   "name": {
+    "de": "Le Bistrot d'Odette",
+    "tr": "Le Bistrot d'Odette",
+    "en": "Le Bistrot d'Odette"
+   },
+   "lat": 45.75958,
+   "lon": 4.84601,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Mo-Fr 08:00-23:00",
+   "week": [
+    [
+     [
+      480,
+      1380
+     ]
+    ],
+    [
+     [
+      480,
+      1380
+     ]
+    ],
+    [
+     [
+      480,
+      1380
+     ]
+    ],
+    [
+     [
+      480,
+      1380
+     ]
+    ],
+    [
+     [
+      480,
+      1380
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://bistrotdodette.fr",
+   "wikidata": "Q60035660",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Le_Bistro_d%27Odette_%28Lyon%29.jpg/960px-Le_Bistro_d%27Odette_%28Lyon%29.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Le_Bistro_d%27Odette_(Lyon).jpg"
+   }
+  },
+  {
+   "id": "n931941893",
+   "name": {
+    "de": "Japontori",
+    "tr": "Japontori",
+    "en": "Japontori"
+   },
+   "lat": 45.76413,
+   "lon": 4.8563,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Mo-Sa 12:00-14:00, Tu-Sa 19:15-22:00",
+   "week": [
+    [
+     [
+      720,
+      840
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1155,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1155,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1155,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1155,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1155,
+      1320
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://japontori.com/",
+   "wikidata": "Q59609612",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Japontori_-_cuisine_%28barbecue%29.jpg/960px-Japontori_-_cuisine_%28barbecue%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Japontori_-_cuisine_(barbecue).jpg"
+   }
+  },
+  {
+   "id": "n1028166876",
+   "name": {
+    "de": "Vue sous-terraine du Parking des Célestins",
+    "tr": "Vue sous-terraine du Parking des Célestins",
+    "en": "Vue sous-terraine du Parking des Célestins"
+   },
+   "lat": 45.75977,
+   "lon": 4.83187,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1051082267",
+   "name": {
+    "de": "Pont des Quatre Vents du parc de la Sarra",
+    "tr": "Pont des Quatre Vents du parc de la Sarra",
+    "en": "Pont des Quatre Vents du parc de la Sarra"
+   },
+   "lat": 45.76317,
+   "lon": 4.81933,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1766610896",
+   "name": {
+    "de": "Tour des Deux Amants",
+    "tr": "Tour des Deux Amants",
+    "en": "Tour des Deux Amants"
+   },
+   "lat": 45.77029,
+   "lon": 4.81013,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1823016649",
+   "name": {
+    "de": "Bistrot Jutard",
+    "tr": "Bistrot Jutard",
+    "en": "Bistrot Jutard"
+   },
+   "lat": 45.77459,
+   "lon": 4.83088,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Mo-Su 07:30-23:00",
+   "week": [
+    [
+     [
+      450,
+      1380
+     ]
+    ],
+    [
+     [
+      450,
+      1380
+     ]
+    ],
+    [
+     [
+      450,
+      1380
+     ]
+    ],
+    [
+     [
+      450,
+      1380
+     ]
+    ],
+    [
+     [
+      450,
+      1380
+     ]
+    ],
+    [
+     [
+      450,
+      1380
+     ]
+    ],
+    [
+     [
+      450,
+      1380
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.bistrotjutard.com/",
+   "wikidata": "Q109629308",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Bistrot_Jutard_%28Lyon%29_ao%C3%BBt_2022.JPG/960px-Bistrot_Jutard_%28Lyon%29_ao%C3%BBt_2022.JPG",
+    "w": 800,
+    "h": 544,
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bistrot_Jutard_(Lyon)_ao%C3%BBt_2022.JPG"
+   }
+  },
+  {
+   "id": "n2003366021",
+   "name": {
+    "de": "Bouillon Croix-Rousse",
+    "tr": "Bouillon Croix-Rousse",
+    "en": "Bouillon Croix-Rousse"
+   },
+   "lat": 45.77473,
+   "lon": 4.83267,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Mo-Su 07:00-24:00",
+   "week": [
+    [
+     [
+      420,
+      1440
+     ]
+    ],
+    [
+     [
+      420,
+      1440
+     ]
+    ],
+    [
+     [
+      420,
+      1440
+     ]
+    ],
+    [
+     [
+      420,
+      1440
+     ]
+    ],
+    [
+     [
+      420,
+      1440
+     ]
+    ],
+    [
+     [
+      420,
+      1440
+     ]
+    ],
+    [
+     [
+      420,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q100294897",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Bouillon_Croix-Rousse_en_octobre_2020_%282%29.jpg/960px-Bouillon_Croix-Rousse_en_octobre_2020_%282%29.jpg",
+    "w": 800,
+    "h": 564,
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bouillon_Croix-Rousse_en_octobre_2020_(2).jpg"
+   }
+  },
+  {
+   "id": "n2188469187",
+   "name": {
+    "de": "Le Pain de Sucre",
+    "tr": "Le Pain de Sucre",
+    "en": "Le Pain de Sucre"
+   },
+   "lat": 45.76675,
+   "lon": 4.85459,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Tu-Sa 19:00-24:00",
+   "week": [
+    [],
+    [
+     [
+      1140,
+      1440
+     ]
+    ],
+    [
+     [
+      1140,
+      1440
+     ]
+    ],
+    [
+     [
+      1140,
+      1440
+     ]
+    ],
+    [
+     [
+      1140,
+      1440
+     ]
+    ],
+    [
+     [
+      1140,
+      1440
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.lepaindesucre-lyon.fr/",
+   "wikidata": "Q61732420",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Le_Pain_de_Sucre%2C_restaurant_br%C3%A9silien%2C_rue_Mass%C3%A9na_%28Lyon%29.jpg/960px-Le_Pain_de_Sucre%2C_restaurant_br%C3%A9silien%2C_rue_Mass%C3%A9na_%28Lyon%29.jpg",
+    "w": 800,
+    "h": 538,
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Le_Pain_de_Sucre,_restaurant_br%C3%A9silien,_rue_Mass%C3%A9na_(Lyon).jpg"
+   }
+  },
+  {
+   "id": "n2193015893",
+   "name": {
+    "de": "La Cocagne",
+    "tr": "La Cocagne",
+    "en": "La Cocagne"
+   },
+   "lat": 45.7572,
+   "lon": 4.84144,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Mo,Tu 10:00-15:30; We-Sa 10:00-15:30,19:00-24:00",
+   "week": [
+    [
+     [
+      600,
+      930
+     ]
+    ],
+    [
+     [
+      600,
+      930
+     ]
+    ],
+    [
+     [
+      600,
+      930
+     ],
+     [
+      1140,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      930
+     ],
+     [
+      1140,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      930
+     ],
+     [
+      1140,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      930
+     ],
+     [
+      1140,
+      1440
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://lacocagne-lyon.fr/",
+   "wikidata": "Q60615583",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/La_Cocagne_%28restaurant_%C3%A0_Lyon%29.jpg/960px-La_Cocagne_%28restaurant_%C3%A0_Lyon%29.jpg",
+    "w": 800,
+    "h": 995,
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:La_Cocagne_(restaurant_%C3%A0_Lyon).jpg"
+   }
+  },
+  {
+   "id": "n2288788476",
+   "name": {
+    "de": "Takao Takano",
+    "tr": "Takao Takano",
+    "en": "Takao Takano Restaurant"
+   },
+   "lat": 45.77048,
+   "lon": 4.84266,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Mo 09:00-21:30, Tu-Fr 12:00-13:30,19:30-21:30",
+   "week": [
+    [
+     [
+      540,
+      1290
+     ]
+    ],
+    [
+     [
+      720,
+      810
+     ],
+     [
+      1170,
+      1290
+     ]
+    ],
+    [
+     [
+      720,
+      810
+     ],
+     [
+      1170,
+      1290
+     ]
+    ],
+    [
+     [
+      720,
+      810
+     ],
+     [
+      1170,
+      1290
+     ]
+    ],
+    [
+     [
+      720,
+      810
+     ],
+     [
+      1170,
+      1290
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.restaurant-takaotakano.com/",
+   "wikidata": "Q60712442",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Restaurant_Takao_Takano.jpg/960px-Restaurant_Takao_Takano.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Peter Glyn",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Restaurant_Takao_Takano.jpg"
+   }
+  },
+  {
+   "id": "n2356843331",
+   "name": {
+    "de": "Tulum Riviera",
+    "tr": "Tulum Riviera",
+    "en": "Tulum Riviera"
+   },
+   "lat": 45.7721,
+   "lon": 4.82625,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q111584400",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Les_Platanes-%28Lyon%29_restaurant_dans_le_1er_arrondissement_en_avril_2022.jpg/960px-Les_Platanes-%28Lyon%29_restaurant_dans_le_1er_arrondissement_en_avril_2022.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Les_Platanes-(Lyon)_restaurant_dans_le_1er_arrondissement_en_avril_2022.jpg"
+   }
+  },
+  {
+   "id": "n2848506169",
+   "name": {
+    "de": "La Voie Himalaya",
+    "tr": "La Voie Himalaya",
+    "en": "La Voie Himalaya"
+   },
+   "lat": 45.75929,
+   "lon": 4.85193,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Mo-Sa 12:00-14:00,19:00-22:00",
+   "week": [
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1140,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1140,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1140,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1140,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1140,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1140,
+      1320
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.lavoiehimalaya.com/",
+   "wikidata": "Q61577544",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Restaurant_La_Voie_Himalaya_%28Lyon%29_rue_Garibaldi.jpg/960px-Restaurant_La_Voie_Himalaya_%28Lyon%29_rue_Garibaldi.jpg",
+    "w": 800,
+    "h": 583,
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Restaurant_La_Voie_Himalaya_(Lyon)_rue_Garibaldi.jpg"
+   }
+  },
+  {
+   "id": "n2884312304",
+   "name": {
+    "de": "Une Table au Soleil",
+    "tr": "Une Table au Soleil",
+    "en": "Une Table au soleil"
+   },
+   "lat": 45.76024,
+   "lon": 4.84798,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q64850456",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Une_Table_au_soleil_%28Lyon%29%2C_restaurant_en_juin_2019.jpg/960px-Une_Table_au_soleil_%28Lyon%29%2C_restaurant_en_juin_2019.jpg",
+    "w": 800,
+    "h": 844,
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Une_Table_au_soleil_(Lyon),_restaurant_en_juin_2019.jpg"
+   }
+  },
+  {
+   "id": "n2991310228",
+   "name": {
+    "de": "Victoria Hall",
+    "tr": "Victoria Hall",
+    "en": "Victoria Hall"
+   },
+   "lat": 45.74621,
+   "lon": 4.85051,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.victoriahall.fr/",
+   "wikidata": "Q62518214",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Victoria_Hall_%28restaurant%29_%C3%A0_Lyon_%282%29.jpg/960px-Victoria_Hall_%28restaurant%29_%C3%A0_Lyon_%282%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Victoria_Hall_(restaurant)_%C3%A0_Lyon_(2).jpg"
+   }
+  },
+  {
+   "id": "n3066189889",
+   "name": {
+    "de": "Daniel et Denise",
+    "tr": "Daniel et Denise Créqui",
+    "en": "Daniel et Denise"
+   },
+   "lat": 45.76223,
+   "lon": 4.8472,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Mo-Fr 12:00-14:00, 19:00-21:45",
+   "week": [
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1140,
+      1305
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1140,
+      1305
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1140,
+      1305
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1140,
+      1305
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1140,
+      1305
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.danieletdenise.fr/restaurant-daniel-denise-crequi-la-carte/",
+   "wikidata": "Q63253921",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Restaurant_Daniel_et_Denise_%C3%A0_Lyon_%28avril_2019%29.jpg/960px-Restaurant_Daniel_et_Denise_%C3%A0_Lyon_%28avril_2019%29.jpg",
+    "w": 800,
+    "h": 915,
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Restaurant_Daniel_et_Denise_%C3%A0_Lyon_(avril_2019).jpg"
+   }
+  },
+  {
+   "id": "n3102662997",
+   "name": {
+    "de": "Place Rouville",
+    "tr": "Place Rouville",
+    "en": "Place Rouville"
+   },
+   "lat": 45.76926,
+   "lon": 4.82539,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3134027709",
+   "name": {
+    "de": "belvedere cardinal henri de Lubac",
+    "tr": "belvedere cardinal henri de Lubac",
+    "en": "belvedere cardinal henri de Lubac"
+   },
+   "lat": 45.7587,
+   "lon": 4.82341,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3194037968",
+   "name": {
+    "de": "Frite Alors!",
+    "tr": "Frite Alors!",
+    "en": "Frite Alors ! Terreaux"
+   },
+   "lat": 45.76791,
+   "lon": 4.83193,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Mo-Su 11:30-22:00",
+   "week": [
+    [
+     [
+      690,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.fritealors.fr/",
+   "wikidata": "Q64590183",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Restaurant_%22Frite_Alors_%21_Terreaux%22_Place_de_la_Paix_%C3%A0_Lyon.jpg/960px-Restaurant_%22Frite_Alors_%21_Terreaux%22_Place_de_la_Paix_%C3%A0_Lyon.jpg",
+    "w": 800,
+    "h": 502,
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Restaurant_%22Frite_Alors_!_Terreaux%22_Place_de_la_Paix_%C3%A0_Lyon.jpg"
+   }
+  },
+  {
+   "id": "n3279044829",
+   "name": {
+    "de": "Le Belvédère et les lanternes de l'île Barbe",
+    "tr": "Le Belvédère et les lanternes de l'île Barbe",
+    "en": "Le Belvédère et les lanternes de l'île Barbe"
+   },
+   "lat": 45.79583,
+   "lon": 4.82976,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3478281197",
+   "name": {
+    "de": "Le Rive Gauche",
+    "tr": "Le Rive Gauche",
+    "en": "Le Rive Gauche"
+   },
+   "lat": 45.76916,
+   "lon": 4.8474,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://le-rivegauche.fr/",
+   "wikidata": "Q64448622",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Passage_pi%C3%A9ton_face_au_restaurant_Le_Rive_Gauche_%C3%A0_Lyon_%28juin_2019%29.jpg/960px-Passage_pi%C3%A9ton_face_au_restaurant_Le_Rive_Gauche_%C3%A0_Lyon_%28juin_2019%29.jpg",
+    "w": 800,
+    "h": 755,
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Passage_pi%C3%A9ton_face_au_restaurant_Le_Rive_Gauche_%C3%A0_Lyon_(juin_2019).jpg"
+   }
+  },
+  {
+   "id": "n4271257887",
+   "name": {
+    "de": "Focaccia",
+    "tr": "Focaccia",
+    "en": "Focaccia"
+   },
+   "lat": 45.76197,
+   "lon": 4.85671,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Mo-Sa 07:30-20:00",
+   "week": [
+    [
+     [
+      450,
+      1200
+     ]
+    ],
+    [
+     [
+      450,
+      1200
+     ]
+    ],
+    [
+     [
+      450,
+      1200
+     ]
+    ],
+    [
+     [
+      450,
+      1200
+     ]
+    ],
+    [
+     [
+      450,
+      1200
+     ]
+    ],
+    [
+     [
+      450,
+      1200
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q60371723",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Focaccia_%28Lyon%29_-_Part-Dieu_%28Lyon%29.jpg/960px-Focaccia_%28Lyon%29_-_Part-Dieu_%28Lyon%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Focaccia_(Lyon)_-_Part-Dieu_(Lyon).jpg"
+   }
+  },
+  {
+   "id": "n4317847891",
+   "name": {
+    "de": "Café de la Crêche",
+    "tr": "Café de la Crêche",
+    "en": "Café de la Crèche"
+   },
+   "lat": 45.77543,
+   "lon": 4.83448,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q119805544",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Caf%C3%A9_de_la_Cr%C3%A8che_%28Lyon%29_en_novembre_2022.JPG/960px-Caf%C3%A9_de_la_Cr%C3%A8che_%28Lyon%29_en_novembre_2022.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_de_la_Cr%C3%A8che_(Lyon)_en_novembre_2022.JPG"
+   }
+  },
+  {
+   "id": "n4427608194",
+   "name": {
+    "de": "Balthaz'art",
+    "tr": "Balthaz'art",
+    "en": "Balthaz'Art"
+   },
+   "lat": 45.77329,
+   "lon": 4.83219,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Tu-We 19:00-21:00; Fr-Sa 12:00-13:30, 19:00-21:30; Th 12:00-13:30, 19:00-21:00",
+   "week": [
+    [],
+    [
+     [
+      1140,
+      1260
+     ]
+    ],
+    [
+     [
+      1140,
+      1260
+     ]
+    ],
+    [
+     [
+      720,
+      810
+     ],
+     [
+      1140,
+      1260
+     ]
+    ],
+    [
+     [
+      720,
+      810
+     ],
+     [
+      1140,
+      1290
+     ]
+    ],
+    [
+     [
+      720,
+      810
+     ],
+     [
+      1140,
+      1290
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.restaurantbalthazart.com/",
+   "wikidata": "Q112258971",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Restaurant_Balthaz%27Art%2C_rue_des_Pierres_Plant%C3%A9es_%28Lyon%29.jpg/960px-Restaurant_Balthaz%27Art%2C_rue_des_Pierres_Plant%C3%A9es_%28Lyon%29.jpg",
+    "w": 800,
+    "h": 503,
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Restaurant_Balthaz%27Art,_rue_des_Pierres_Plant%C3%A9es_(Lyon).jpg"
+   }
+  },
+  {
+   "id": "n4579928879",
+   "name": {
+    "de": "Belvédère de Montessuy",
+    "tr": "Belvédère de Montessuy",
+    "en": "Belvédère de Montessuy"
+   },
+   "lat": 45.78787,
+   "lon": 4.84753,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4745591810",
+   "name": {
+    "de": "L’Anticafé, Lyon",
+    "tr": "Anticafé",
+    "en": "L’Anticafé, Lyon"
+   },
+   "lat": 45.76618,
+   "lon": 4.83525,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": "Mo-Fr 09:00-22:30, Sa-Su 10:00-21:30",
+   "week": [
+    [
+     [
+      540,
+      1350
+     ]
+    ],
+    [
+     [
+      540,
+      1350
+     ]
+    ],
+    [
+     [
+      540,
+      1350
+     ]
+    ],
+    [
+     [
+      540,
+      1350
+     ]
+    ],
+    [
+     [
+      540,
+      1350
+     ]
+    ],
+    [
+     [
+      600,
+      1290
+     ]
+    ],
+    [
+     [
+      600,
+      1290
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.anticafe.eu/lyon",
+   "wikidata": "Q52158829",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/L%E2%80%99Anticaf%C3%A9%2C_Lyon.jpg/960px-L%E2%80%99Anticaf%C3%A9%2C_Lyon.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Peter Glyn",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:L%E2%80%99Anticaf%C3%A9,_Lyon.jpg"
+   }
+  },
+  {
+   "id": "n4917722125",
+   "name": {
+    "de": "Belvédère de Cuire",
+    "tr": "Belvédère de Cuire",
+    "en": "Belvédère de Cuire"
+   },
+   "lat": 45.7905,
+   "lon": 4.83025,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6027881686",
+   "name": {
+    "de": "Sioou",
+    "tr": "Sioou",
+    "en": "Sioou"
+   },
+   "lat": 45.7518,
+   "lon": 4.84065,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": "Mo-Fr 11:00-14:15",
+   "week": [
+    [
+     [
+      660,
+      855
+     ]
+    ],
+    [
+     [
+      660,
+      855
+     ]
+    ],
+    [
+     [
+      660,
+      855
+     ]
+    ],
+    [
+     [
+      660,
+      855
+     ]
+    ],
+    [
+     [
+      660,
+      855
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q63532874",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Lyon_7e_-_Restaurant_Sioou%2C_vue_ext%C3%A9rieure_%28mai_2023%29.jpg/960px-Lyon_7e_-_Restaurant_Sioou%2C_vue_ext%C3%A9rieure_%28mai_2023%29.jpg",
+    "w": 800,
+    "h": 563,
+    "by": "Sebleouf",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon_7e_-_Restaurant_Sioou,_vue_ext%C3%A9rieure_(mai_2023).jpg"
+   }
+  },
+  {
+   "id": "n7168769861",
+   "name": {
+    "de": "Momento Coffee",
+    "tr": "Momento Coffee",
+    "en": "Momento Coffee"
+   },
+   "lat": 45.77857,
+   "lon": 4.83212,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": "Mo-Su 09:00-18:00",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.momento-coffee.fr/",
+   "wikidata": "Q124037633",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Terrasse_int%C3%A9rieure_de_Momento_Coffee_%28Lyon_4e%29_en_d%C3%A9cembre_2023.jpg/960px-Terrasse_int%C3%A9rieure_de_Momento_Coffee_%28Lyon_4e%29_en_d%C3%A9cembre_2023.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Terrasse_int%C3%A9rieure_de_Momento_Coffee_(Lyon_4e)_en_d%C3%A9cembre_2023.jpg"
+   }
+  },
+  {
+   "id": "n7343098364",
+   "name": {
+    "de": "Markt de la Croix-Rousse",
+    "tr": "Marché produits manufacturés Croix-Rousse",
+    "en": "Croix-Rousse Greenmarket"
+   },
+   "lat": 45.77397,
+   "lon": 4.8257,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 45,
+   "hours": "Tu 06:00-13:30",
+   "week": [
+    [],
+    [
+     [
+      360,
+      810
+     ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q113950887",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Lyon-FR-69-Croix_Rousse-march%C3%A9_dominical-09.jpg/960px-Lyon-FR-69-Croix_Rousse-march%C3%A9_dominical-09.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "François GOGLINS",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyon-FR-69-Croix_Rousse-march%C3%A9_dominical-09.jpg"
+   }
+  },
+  {
+   "id": "w1056029119",
+   "name": {
+    "de": "Crépieux",
+    "tr": "Crépieux",
+    "en": "Crépieux"
+   },
+   "lat": 45.80642,
+   "lon": 4.89821,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q124221974",
+   "img": null
+  }
+ ],
+ "fingerprint": "dedbde525d1a",
+ "updated": "2026-11-28"
+}

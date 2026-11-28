@@ -1,0 +1,4319 @@
+{
+ "slug": "rotterdam",
+ "country": "NL",
+ "tz": "Europe/Amsterdam",
+ "demo": false,
+ "name": {
+  "de": "Rotterdam",
+  "tr": "Rotterdam",
+  "en": "Rotterdam"
+ },
+ "center": [
+  51.9202,
+  4.4811
+ ],
+ "pois": [
+  {
+   "id": "n8773049806",
+   "name": {
+    "de": "Darwinnandu",
+    "tr": "Darwin nandusu",
+    "en": "Darwin's rhea"
+   },
+   "lat": 51.92823,
+   "lon": 4.44694,
+   "cats": [
+    "monument"
+   ],
+   "pop": 100,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q733120",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Pterocnemia_pennata_qtl1.jpg/960px-Pterocnemia_pennata_qtl1.jpg",
+    "w": 800,
+    "h": 788,
+    "by": "Quartl",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pterocnemia_pennata_qtl1.jpg"
+   }
+  },
+  {
+   "id": "n10842013668",
+   "name": {
+    "de": "Museum Boijmans Van Beuningen",
+    "tr": "Museum Boijmans Van Beuningen",
+    "en": "Museum Boijmans Van Beuningen"
+   },
+   "lat": 51.91436,
+   "lon": 4.473,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 92,
+   "visit": 90,
+   "hours": "Tu-Su 11:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.boijmans.nl/",
+   "wikidata": "Q679527",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Museumpark_02.JPG/960px-Museumpark_02.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "K. Siereveld",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Museumpark_02.JPG"
+   }
+  },
+  {
+   "id": "w238220164",
+   "name": {
+    "de": "Euromast",
+    "tr": "Euromast",
+    "en": "Euromast"
+   },
+   "lat": 51.9054,
+   "lon": 4.4666,
+   "cats": [
+    "monument"
+   ],
+   "pop": 86,
+   "visit": 25,
+   "hours": "Apr-Sep: Mo-Su 09:30-22:00; Oct-Mar Mo-Su 10:00-22:00",
+   "week": [
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://euromast.nl/",
+   "wikidata": "Q969215",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/.00_2435_Euromast_-_Rotterdam.jpg/960px-.00_2435_Euromast_-_Rotterdam.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "W. Bulach",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:.00_2435_Euromast_-_Rotterdam.jpg"
+   }
+  },
+  {
+   "id": "w998773832",
+   "name": {
+    "de": "Kunsthal Rotterdam",
+    "tr": "KunstHAL",
+    "en": "Kunsthal"
+   },
+   "lat": 51.9108,
+   "lon": 4.47341,
+   "cats": [
+    "museum"
+   ],
+   "pop": 78,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.kunsthal.nl/",
+   "wikidata": "Q1668856",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Rotterdam_kunsthal_achterzijde.jpg/960px-Rotterdam_kunsthal_achterzijde.jpg",
+    "w": 800,
+    "h": 549,
+    "by": "Wikifrits",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_kunsthal_achterzijde.jpg"
+   }
+  },
+  {
+   "id": "n4355663292",
+   "name": {
+    "de": "Markthalle",
+    "tr": "Markthal",
+    "en": "Market Hall"
+   },
+   "lat": 51.91977,
+   "lon": 4.48626,
+   "cats": [
+    "monument"
+   ],
+   "pop": 80,
+   "visit": 25,
+   "hours": "Mo-Th 08:00-20:00, Fr 10:00-21:00, Sa 10:00-20:00, Su 12:00-18:00",
+   "week": [
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3327230",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Markthal-Rotterdam.jpg/960px-Markthal-Rotterdam.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Exmpletree",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Markthal-Rotterdam.jpg"
+   }
+  },
+  {
+   "id": "w13689589",
+   "name": {
+    "de": "Diergaarde Blijdorp",
+    "tr": "Diergaarde Blijdorp",
+    "en": "Rotterdam Zoo"
+   },
+   "lat": 51.9267,
+   "lon": 4.44749,
+   "cats": [
+    "park"
+   ],
+   "pop": 78,
+   "visit": 45,
+   "hours": "Mo-Su,PH 09:00-17:00; Mar Su[-1] -1 day-Oct Su[-1] +1 day Mo-Su,PH 16:00-18:00; Jan 01 10:00-17:00; Dec 05,24,31 09:00-16:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.diergaardeblijdorp.nl/",
+   "wikidata": "Q18775796",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Blijdorp_entree.jpg/960px-Blijdorp_entree.jpg",
+    "w": 800,
+    "h": 388,
+    "by": "The original uploader was Sherpa at Dutch Wikipedia.",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Blijdorp_entree.jpg"
+   }
+  },
+  {
+   "id": "w54076501",
+   "name": {
+    "de": "Mevlana-Moschee",
+    "tr": "Mevlânâ Camii, Rotterdam",
+    "en": "Mevlana Mosque"
+   },
+   "lat": 51.92125,
+   "lon": 4.44166,
+   "cats": [
+    "religion"
+   ],
+   "pop": 68,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1586277",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Mevlana_Moskee_Rotterdam.jpg/960px-Mevlana_Moskee_Rotterdam.jpg",
+    "w": 800,
+    "h": 1212,
+    "by": "FaceMePLS",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mevlana_Moskee_Rotterdam.jpg"
+   }
+  },
+  {
+   "id": "n34050614",
+   "name": {
+    "de": "Wereldmuseum Rotterdam",
+    "tr": "Wereldmuseum Rotterdam",
+    "en": "Wereldmuseum Rotterdam"
+   },
+   "lat": 51.90788,
+   "lon": 4.4805,
+   "cats": [
+    "museum"
+   ],
+   "pop": 70,
+   "visit": 90,
+   "hours": "Tu-Fr 10:00-17:00; Sa-Su 11:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://rotterdam.wereldmuseum.nl/",
+   "wikidata": "Q2042754",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Rotterdam_wereldmuseum.jpg/960px-Rotterdam_wereldmuseum.jpg",
+    "w": 800,
+    "h": 656,
+    "by": "F.Eveleens",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_wereldmuseum.jpg"
+   }
+  },
+  {
+   "id": "w144691882",
+   "name": {
+    "de": "SS Rotterdam",
+    "tr": "SS Rotterdam",
+    "en": "SS Rotterdam"
+   },
+   "lat": 51.89778,
+   "lon": 4.4734,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 82,
+   "visit": 40,
+   "hours": "Mo-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://ssrotterdam.nl/",
+   "wikidata": "Q166127",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/StateLibQld_1_171355_Rotterdam_%28ship%29.jpg/960px-StateLibQld_1_171355_Rotterdam_%28ship%29.jpg",
+    "w": 800,
+    "h": 512,
+    "by": "Wikimedia Commons",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:StateLibQld_1_171355_Rotterdam_(ship).jpg"
+   }
+  },
+  {
+   "id": "r3419078",
+   "name": {
+    "de": "Laurenskerk",
+    "tr": "Grote of Sint-Laurenskerk",
+    "en": "Grote of Sint-Laurenskerk"
+   },
+   "lat": 51.92155,
+   "lon": 4.48547,
+   "cats": [
+    "religion"
+   ],
+   "pop": 77,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q922407",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Rotterdam_laurenskerk.jpg/960px-Rotterdam_laurenskerk.jpg",
+    "w": 800,
+    "h": 1055,
+    "by": "F.Eveleens",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_laurenskerk.jpg"
+   }
+  },
+  {
+   "id": "r3662151",
+   "name": {
+    "de": "Kathedrale von Rotterdam",
+    "tr": "HH. Laurentius- en Elisabethkathedraal",
+    "en": "St. Laurentius"
+   },
+   "lat": 51.9146,
+   "lon": 4.45776,
+   "cats": [
+    "religion"
+   ],
+   "pop": 38,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.kathedraalrotterdam.nl/",
+   "wikidata": "Q1573958",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Rotterdam_mathenesserlaan_kathedraal.jpg/960px-Rotterdam_mathenesserlaan_kathedraal.jpg",
+    "w": 800,
+    "h": 1176,
+    "by": "Wikifrits",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_mathenesserlaan_kathedraal.jpg"
+   }
+  },
+  {
+   "id": "w54096468",
+   "name": {
+    "de": "World Port Center",
+    "tr": "World Port Center",
+    "en": "World Port Center"
+   },
+   "lat": 51.90485,
+   "lon": 4.4844,
+   "cats": [
+    "monument"
+   ],
+   "pop": 64,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q828343",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/cf/World_Port_Center_from_Euromast.jpg",
+    "w": 800,
+    "h": 745,
+    "by": "Torero",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:World_Port_Center_from_Euromast.jpg"
+   }
+  },
+  {
+   "id": "n4879969842",
+   "name": {
+    "de": "Depot Boijmans van Beuningen",
+    "tr": "Depot Boijmans Van Beuningen",
+    "en": "Depot Boijmans van Beuningen"
+   },
+   "lat": 51.91395,
+   "lon": 4.47113,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 68,
+   "visit": 90,
+   "hours": "Tu-Su 11:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.boijmans.nl/depot",
+   "wikidata": "Q41061028",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Skylines_and_curves.jpg/960px-Skylines_and_curves.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Rob Oo",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Skylines_and_curves.jpg"
+   }
+  },
+  {
+   "id": "n250735558",
+   "name": {
+    "de": "Nederlands Fotomuseum",
+    "tr": "Nederlands Fotomuseum",
+    "en": "Netherlands Photo Museum"
+   },
+   "lat": 51.90269,
+   "lon": 4.49519,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 59,
+   "visit": 90,
+   "hours": "Tu-Su 11:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.nederlandsfotomuseum.nl",
+   "wikidata": "Q2191118",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/%27Pakhuis_Santos%27_Brede_Hilledijk_Rotterdam_%286952128631%29.jpg/960px-%27Pakhuis_Santos%27_Brede_Hilledijk_Rotterdam_%286952128631%29.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "FaceMePLS from The Hague, The Netherlands",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%27Pakhuis_Santos%27_Brede_Hilledijk_Rotterdam_(6952128631).jpg"
+   }
+  },
+  {
+   "id": "n540223438",
+   "name": {
+    "de": "Maritiem Museum",
+    "tr": "Maritiem Museum",
+    "en": "Maritime Museum"
+   },
+   "lat": 51.91763,
+   "lon": 4.48189,
+   "cats": [
+    "museum"
+   ],
+   "pop": 63,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://maritiemmuseum.nl/",
+   "wikidata": "Q2755458",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Maritiem_museum_2007.jpg/960px-Maritiem_museum_2007.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Hanhil",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Maritiem_museum_2007.jpg"
+   }
+  },
+  {
+   "id": "n918952986",
+   "name": {
+    "de": "Kop van Zuid",
+    "tr": "Kop van Zuid",
+    "en": "Kop van Zuid"
+   },
+   "lat": 51.90655,
+   "lon": 4.49219,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 64,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1748087",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/.00_3005_Buildings_in_Kop_van_Zuid_-_Niederlande.jpg/960px-.00_3005_Buildings_in_Kop_van_Zuid_-_Niederlande.jpg",
+    "w": 800,
+    "h": 384,
+    "by": "W. Bulach",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:.00_3005_Buildings_in_Kop_van_Zuid_-_Niederlande.jpg"
+   }
+  },
+  {
+   "id": "w273863411",
+   "name": {
+    "de": "Essalam-Moschee",
+    "tr": "Essalam",
+    "en": "Essalam Mosque"
+   },
+   "lat": 51.89869,
+   "lon": 4.51366,
+   "cats": [
+    "religion"
+   ],
+   "pop": 34,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://eicc.nl",
+   "wikidata": "Q1368513",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Rotterdam_Laantjesweg_gezien_vanaf_de_2e_Rosestraat_met_de_bouw_van_de_Essalam_Moskee._6_september_2006.jpg/960px-Rotterdam_Laantjesweg_gezien_vanaf_de_2e_Rosestraat_met_de_bouw_van_de_Essalam_Moskee._6_september_2006.jpg",
+    "w": 800,
+    "h": 579,
+    "by": "René van der Bie at nl.wikipedia",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_Laantjesweg_gezien_vanaf_de_2e_Rosestraat_met_de_bouw_van_de_Essalam_Moskee._6_september_2006.jpg"
+   }
+  },
+  {
+   "id": "n2610262508",
+   "name": {
+    "de": "Kunstinstituut Melly",
+    "tr": "Kunstinstituut Melly",
+    "en": "Kunstinstituut Melly"
+   },
+   "lat": 51.91539,
+   "lon": 4.47708,
+   "cats": [
+    "museum"
+   ],
+   "pop": 58,
+   "visit": 90,
+   "hours": "We,Th 11:00-18:00; Fr 11:00-21:00; Sa,Su 11:00-18:00; Mo,Tu off",
+   "week": [
+    [],
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1260
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.kunstinstituutmelly.nl/",
+   "wikidata": "Q2042148",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Witte_de_With_Center_for_Contemporary_Art.TIF/lossy-page1-960px-Witte_de_With_Center_for_Contemporary_Art.TIF.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Bob Goedewaagen",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Witte_de_With_Center_for_Contemporary_Art.TIF"
+   }
+  },
+  {
+   "id": "n5312148538",
+   "name": {
+    "de": "Heijplaat",
+    "tr": "Heijplaat",
+    "en": "Heijplaat"
+   },
+   "lat": 51.89122,
+   "lon": 4.42191,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 56,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1950159",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/2026_Alcorstraat%2C_Rotterdam_vanaf_Rondoplein_en_Turbiniastraat_zuidoostwaarts.jpg/960px-2026_Alcorstraat%2C_Rotterdam_vanaf_Rondoplein_en_Turbiniastraat_zuidoostwaarts.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Marcel Douwe Dekker",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2026_Alcorstraat,_Rotterdam_vanaf_Rondoplein_en_Turbiniastraat_zuidoostwaarts.jpg"
+   }
+  },
+  {
+   "id": "n6139746695",
+   "name": {
+    "de": "Terbregge",
+    "tr": "Terbregge",
+    "en": "Terbregge"
+   },
+   "lat": 51.95564,
+   "lon": 4.5194,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 56,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4016414",
+   "img": null
+  },
+  {
+   "id": "w20216009",
+   "name": {
+    "de": "Museumpark",
+    "tr": "Museumpark",
+    "en": "Museumpark"
+   },
+   "lat": 51.9116,
+   "lon": 4.47294,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 58,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2399655",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Museumpark_Rotterdam.jpg/960px-Museumpark_Rotterdam.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Hanhil",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Museumpark_Rotterdam.jpg"
+   }
+  },
+  {
+   "id": "r5972753",
+   "name": {
+    "de": "Arboretum Trompenburg",
+    "tr": "Arboretum Trompenburg",
+    "en": "Arboretum Trompenburg"
+   },
+   "lat": 51.92027,
+   "lon": 4.51977,
+   "cats": [
+    "monument",
+    "park",
+    "nature"
+   ],
+   "pop": 56,
+   "visit": 60,
+   "hours": "Apr-Oct Mo 12:00-17:00; Apr-Oct Tu-Su 10:00-17:00; Nov-Mar Mo 12:00-16:00; Nov-Mar Tu-Su 10:00-16:00",
+   "week": [
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.trompenburg.nl/",
+   "wikidata": "Q1872824",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Arboretum_Trompenburg_Nl_2.jpg/960px-Arboretum_Trompenburg_Nl_2.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wilma Verburg",
+    "lic": "CC BY-SA 2.5 nl",
+    "page": "https://commons.wikimedia.org/wiki/File:Arboretum_Trompenburg_Nl_2.jpg"
+   }
+  },
+  {
+   "id": "r6679897",
+   "name": {
+    "de": "De Hef",
+    "tr": "De Hef",
+    "en": "De Hef"
+   },
+   "lat": 51.91332,
+   "lon": 4.49889,
+   "cats": [
+    "monument"
+   ],
+   "pop": 66,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1180002",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/GraphyArchy_-_Wikipedia_00829.jpg/960px-GraphyArchy_-_Wikipedia_00829.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "GraphyArchy",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:GraphyArchy_-_Wikipedia_00829.jpg"
+   }
+  },
+  {
+   "id": "n918952996",
+   "name": {
+    "de": "Katendrecht",
+    "tr": "Katendrecht",
+    "en": "Katendrecht"
+   },
+   "lat": 51.90078,
+   "lon": 4.48122,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 57,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1735822",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Deliplein2.JPG/960px-Deliplein2.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Joris",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Deliplein2.JPG"
+   }
+  },
+  {
+   "id": "w34976579",
+   "name": {
+    "de": "Stoom Stichting Nederland",
+    "tr": "Stoomdepot SSN",
+    "en": "Stoom Stichting Nederland"
+   },
+   "lat": 51.94429,
+   "lon": 4.50733,
+   "cats": [
+    "museum"
+   ],
+   "pop": 72,
+   "visit": 90,
+   "hours": "We 10:00-15:00; Sa 10:00-17:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      900
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.stoomstichting.nl",
+   "wikidata": "Q2351733",
+   "img": null
+  },
+  {
+   "id": "n34051015",
+   "name": {
+    "de": "Sonneveld Haus",
+    "tr": "Huis Sonneveld",
+    "en": "Sonneveld House"
+   },
+   "lat": 51.91561,
+   "lon": 4.47234,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00; Mo off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.huissonneveld.nl/",
+   "wikidata": "Q2193739",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Huis_Sonneveld_exterieur.jpg/960px-Huis_Sonneveld_exterieur.jpg",
+    "w": 800,
+    "h": 588,
+    "by": "Wouter Hagens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Huis_Sonneveld_exterieur.jpg"
+   }
+  },
+  {
+   "id": "n34051036",
+   "name": {
+    "de": "Mariniersmuseum",
+    "tr": "Mariniersmuseum",
+    "en": "Marine Corps Museum"
+   },
+   "lat": 51.91872,
+   "lon": 4.49156,
+   "cats": [
+    "museum"
+   ],
+   "pop": 49,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mariniersmuseumrotterdam.nl",
+   "wikidata": "Q2530385",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Het_witte_huis_in_Rotterdam.JPG/960px-Het_witte_huis_in_Rotterdam.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Racingfreak",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Het_witte_huis_in_Rotterdam.JPG"
+   }
+  },
+  {
+   "id": "n1948990985",
+   "name": {
+    "de": "Villa Zebra",
+    "tr": "Villa Zebra",
+    "en": "Villa Zebra"
+   },
+   "lat": 51.91125,
+   "lon": 4.49676,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "We 10:00-13:00,14:00-17:00; Fr 10:00-13:00; Sa,Su 10:00-13:00,14:00-17:00; Mo,Tu,Th off",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      780
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.villazebra.nl/",
+   "wikidata": "Q2793692",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Villa_Zebra_met_Z-BRA.jpg/960px-Villa_Zebra_met_Z-BRA.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "Paul van der Blom",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Villa_Zebra_met_Z-BRA.jpg"
+   }
+  },
+  {
+   "id": "n6139794965",
+   "name": {
+    "de": "Agniesebuurt",
+    "tr": "Agniesebuurt",
+    "en": "Agniesebuurt"
+   },
+   "lat": 51.93002,
+   "lon": 4.47532,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 49,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2093555",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/Rotterdamse_wijken-agniesebuurt.PNG",
+    "w": 800,
+    "h": 545,
+    "by": "Centraal Bureau voor de Statistiek",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdamse_wijken-agniesebuurt.PNG"
+   }
+  },
+  {
+   "id": "n7076527339",
+   "name": {
+    "de": "Cool",
+    "tr": "Cool",
+    "en": "Cool district"
+   },
+   "lat": 51.91718,
+   "lon": 4.47796,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 53,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2410296",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Rotterdam_witte_de_withstraat63.jpg/960px-Rotterdam_witte_de_withstraat63.jpg",
+    "w": 800,
+    "h": 681,
+    "by": "Wikifrits",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_witte_de_withstraat63.jpg"
+   }
+  },
+  {
+   "id": "n11734474136",
+   "name": {
+    "de": "Nieuwe Instituut",
+    "tr": "Nieuwe Instituut",
+    "en": "Nieuwe Instituut"
+   },
+   "lat": 51.91471,
+   "lon": 4.47116,
+   "cats": [
+    "museum"
+   ],
+   "pop": 56,
+   "visit": 90,
+   "hours": "Tu-We,Fr-Su 10:00-17:00; Th 10:00-21:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://nieuweinstituut.nl/",
+   "wikidata": "Q20888634",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Nederlands_Architectuurinstituut_%28NAi%29.jpg/960px-Nederlands_Architectuurinstituut_%28NAi%29.jpg",
+    "w": 800,
+    "h": 551,
+    "by": "MonkeyPod",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nederlands_Architectuurinstituut_(NAi).jpg"
+   }
+  },
+  {
+   "id": "w54080475",
+   "name": {
+    "de": "Norwegische Seefahrerkirche",
+    "tr": "Sjømannskirken",
+    "en": "Norwegian church"
+   },
+   "lat": 51.90828,
+   "lon": 4.4682,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2028427",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Rotterdam_noorse_zeemanskerk.jpg/960px-Rotterdam_noorse_zeemanskerk.jpg",
+    "w": 800,
+    "h": 395,
+    "by": "F.Eveleens",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_noorse_zeemanskerk.jpg"
+   }
+  },
+  {
+   "id": "r13721526",
+   "name": {
+    "de": "Schiebroek",
+    "tr": "Schiebroek",
+    "en": "Schiebroek"
+   },
+   "lat": 51.96365,
+   "lon": 4.47393,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 52,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2434010",
+   "img": null
+  },
+  {
+   "id": "n918952979",
+   "name": {
+    "de": "Afrikaanderwijk",
+    "tr": "Afrikaanderwijk",
+    "en": "Afrikaanderwijk"
+   },
+   "lat": 51.90137,
+   "lon": 4.50163,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 53,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3643214",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Rotterdam_afrikaanderplein40.jpg/960px-Rotterdam_afrikaanderplein40.jpg",
+    "w": 800,
+    "h": 443,
+    "by": "Wikifrits",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_afrikaanderplein40.jpg"
+   }
+  },
+  {
+   "id": "n918952991",
+   "name": {
+    "de": "Noordereiland",
+    "tr": "Noordereiland",
+    "en": "Noordereiland"
+   },
+   "lat": 51.91326,
+   "lon": 4.49453,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 51,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2131937",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Maaskade_Noordereiland.jpg/960px-Maaskade_Noordereiland.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Arco Ardon from Dordrecht, Netherlands",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Maaskade_Noordereiland.jpg"
+   }
+  },
+  {
+   "id": "n1042881588",
+   "name": {
+    "de": "Houweling Telecom Museum",
+    "tr": "Houweling Telecom Museum",
+    "en": "Houweling Telecom Museum"
+   },
+   "lat": 51.93286,
+   "lon": 4.4681,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Tu 09:00-16:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://houwelingtelecommuseum.com",
+   "wikidata": "Q2037776",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/2025_Houweling_telecommuseum%2C_de_Bell-zaal_met_historie_van_Nederlandse_telefoontoestellen.jpg/960px-2025_Houweling_telecommuseum%2C_de_Bell-zaal_met_historie_van_Nederlandse_telefoontoestellen.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Marcel Douwe Dekker",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2025_Houweling_telecommuseum,_de_Bell-zaal_met_historie_van_Nederlandse_telefoontoestellen.jpg"
+   }
+  },
+  {
+   "id": "n2671299642",
+   "name": {
+    "de": "Steuer- und Zollmuseum",
+    "tr": "Belasting & Douane Museum",
+    "en": "Tax & Customs Museum"
+   },
+   "lat": 51.90762,
+   "lon": 4.47641,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Tu-Su 11:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.bdmuseum.nl/",
+   "wikidata": "Q13437069",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Het_Belasting_%26_Douane_Museum_aan_de_Parklaan_14-16_te_Rotterdam.tif/lossy-page1-960px-Het_Belasting_%26_Douane_Museum_aan_de_Parklaan_14-16_te_Rotterdam.tif.jpg",
+    "w": 800,
+    "h": 494,
+    "by": "Wouter J. Arendshorst (WjArendshorst, WjA89)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Het_Belasting_%26_Douane_Museum_aan_de_Parklaan_14-16_te_Rotterdam.tif"
+   }
+  },
+  {
+   "id": "n2787487225",
+   "name": {
+    "de": "Museumwoning de Kiefhoek",
+    "tr": "Museumwoning de Kiefhoek",
+    "en": "Kiefhoek House Museum"
+   },
+   "lat": 51.89256,
+   "lon": 4.50826,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "\"on appointment\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://urbanguides.nl/nl/tours/kiefhoek-rondleiding-modernisme-rotterdam",
+   "wikidata": "Q18286335",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/HendrikIdoPlein2a.jpg/960px-HendrikIdoPlein2a.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Avalphen",
+    "lic": "CC BY-SA 3.0 nl",
+    "page": "https://commons.wikimedia.org/wiki/File:HendrikIdoPlein2a.jpg"
+   }
+  },
+  {
+   "id": "n2816669212",
+   "name": {
+    "de": "Radio Museum",
+    "tr": "Radio Museum",
+    "en": "Rotterdams Radio Museum"
+   },
+   "lat": 51.9422,
+   "lon": 4.47966,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.rotterdamsradiomuseum.nl/",
+   "wikidata": "Q1840874",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Rotterdams_Radio_Museum_%281%29.JPG/960px-Rotterdams_Radio_Museum_%281%29.JPG",
+    "w": 800,
+    "h": 517,
+    "by": "Vera de Kok",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdams_Radio_Museum_(1).JPG"
+   }
+  },
+  {
+   "id": "n2816673702",
+   "name": {
+    "de": "Rotterdams Openbaar Vervoer Museum",
+    "tr": "Rotterdams Openbaar Vervoer Museum",
+    "en": "Museumtrams in Rotterdam"
+   },
+   "lat": 51.94474,
+   "lon": 4.48406,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Apr-Nov Sa[1] 10:00-16:00 open \"Museum open\" || \"on appointment\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.rovm.nl",
+   "wikidata": "Q2285736",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Retm11.jpg",
+    "w": 800,
+    "h": 668,
+    "by": "Voogd075",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Retm11.jpg"
+   }
+  },
+  {
+   "id": "n5662020255",
+   "name": {
+    "de": "St. Mary's",
+    "tr": "St. Mary's",
+    "en": "St. Mary's Church"
+   },
+   "lat": 51.90566,
+   "lon": 4.45943,
+   "cats": [
+    "religion"
+   ],
+   "pop": 50,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q54667782",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Noordgevel_-_Rotterdam_-_20191616_-_RCE.jpg/960px-Noordgevel_-_Rotterdam_-_20191616_-_RCE.jpg",
+    "w": 800,
+    "h": 635,
+    "by": "Gerard Dukker",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Noordgevel_-_Rotterdam_-_20191616_-_RCE.jpg"
+   }
+  },
+  {
+   "id": "n6139794966",
+   "name": {
+    "de": "Blijdorp",
+    "tr": "Blijdorp",
+    "en": "Blijdorp"
+   },
+   "lat": 51.92676,
+   "lon": 4.45507,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 46,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2089452",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Rotterdamse_wijk-blijdorp.PNG",
+    "w": 800,
+    "h": 545,
+    "by": "Centraal Bureau voor de Statistiek",
+    "lic": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdamse_wijk-blijdorp.PNG"
+   }
+  },
+  {
+   "id": "n7076527304",
+   "name": {
+    "de": "Dijkzigt",
+    "tr": "Dijkzigt",
+    "en": "Dijkzigt"
+   },
+   "lat": 51.91244,
+   "lon": 4.47131,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 46,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3063935",
+   "img": null
+  },
+  {
+   "id": "n7076527305",
+   "name": {
+    "de": "Scheepvaartkwartier",
+    "tr": "Scheepvaartkwartier",
+    "en": "Scheepvaartkwartier"
+   },
+   "lat": 51.90935,
+   "lon": 4.47743,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 50,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2435152",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Veerhaven_Rotterdam_-_panoramio.jpg/960px-Veerhaven_Rotterdam_-_panoramio.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Arend Veenhuizen",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Veerhaven_Rotterdam_-_panoramio.jpg"
+   }
+  },
+  {
+   "id": "n7076557830",
+   "name": {
+    "de": "Stadsdriehoek",
+    "tr": "Stadsdriehoek",
+    "en": "Stadsdriehoek"
+   },
+   "lat": 51.92177,
+   "lon": 4.48669,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 49,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2611347",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Blaeu_1652_-_Rotterdam.jpg/960px-Blaeu_1652_-_Rotterdam.jpg",
+    "w": 800,
+    "h": 634,
+    "by": "Willem and Johannes Blaeu",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Blaeu_1652_-_Rotterdam.jpg"
+   }
+  },
+  {
+   "id": "w54098219",
+   "name": {
+    "de": "Rotterdam Cruise Terminal",
+    "tr": "Rotterdam Cruise Terminal",
+    "en": "Rotterdam Cruise Terminal"
+   },
+   "lat": 51.90586,
+   "lon": 4.48676,
+   "cats": [
+    "monument"
+   ],
+   "pop": 51,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2391783",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Rotterdam_wilhelminahaven_aankomsthal_HAL.jpg/960px-Rotterdam_wilhelminahaven_aankomsthal_HAL.jpg",
+    "w": 800,
+    "h": 542,
+    "by": "Wikifrits",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_wilhelminahaven_aankomsthal_HAL.jpg"
+   }
+  },
+  {
+   "id": "w147193534",
+   "name": {
+    "de": "Het Park",
+    "tr": "Het Park",
+    "en": "Het Park"
+   },
+   "lat": 51.90622,
+   "lon": 4.47043,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 25,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2177257",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Park_bij_Kievitslaan.jpg/960px-Park_bij_Kievitslaan.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Hanhil at Dutch Wikipedia",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Park_bij_Kievitslaan.jpg"
+   }
+  },
+  {
+   "id": "w255338291",
+   "name": {
+    "de": "Schotse kerk",
+    "tr": "Scots International Church",
+    "en": "Scots International Church"
+   },
+   "lat": 51.91477,
+   "lon": 4.47942,
+   "cats": [
+    "religion"
+   ],
+   "pop": 50,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3899305",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Rotterdam_kerk_schotsekerk.jpg/960px-Rotterdam_kerk_schotsekerk.jpg",
+    "w": 800,
+    "h": 707,
+    "by": "Wikifrits",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_kerk_schotsekerk.jpg"
+   }
+  },
+  {
+   "id": "w255338474",
+   "name": {
+    "de": "Alexander Nevskikerk",
+    "tr": "Alexander Nevskikerk",
+    "en": "Church of Saint Alexander Nevsky"
+   },
+   "lat": 51.91244,
+   "lon": 4.47916,
+   "cats": [
+    "religion"
+   ],
+   "pop": 25,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.ruskerk.nl",
+   "wikidata": "Q2542421",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Church_of_Saint_Alexander_Nevsky_%28Rotterdam%29.jpg/960px-Church_of_Saint_Alexander_Nevsky_%28Rotterdam%29.jpg",
+    "w": 800,
+    "h": 1006,
+    "by": "Sergey Ashmarin",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Alexander_Nevsky_(Rotterdam).jpg"
+   }
+  },
+  {
+   "id": "w273861577",
+   "name": {
+    "de": "Breepleinkirche",
+    "tr": "Breepleinkerk",
+    "en": "Breepleinkerk"
+   },
+   "lat": 51.89079,
+   "lon": 4.51295,
+   "cats": [
+    "religion"
+   ],
+   "pop": 25,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.breepleinkerk.nl",
+   "wikidata": "Q27050645",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Breepleinkerk_rotterdam_00.jpg/960px-Breepleinkerk_rotterdam_00.jpg",
+    "w": 800,
+    "h": 1148,
+    "by": "Arie m den toom",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Breepleinkerk_rotterdam_00.jpg"
+   }
+  },
+  {
+   "id": "n1322457400",
+   "name": {
+    "de": "Havenmuseum",
+    "tr": "Havenmuseum",
+    "en": "Havenmuseum"
+   },
+   "lat": 51.91564,
+   "lon": 4.48249,
+   "cats": [
+    "museum"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1920457",
+   "img": null
+  },
+  {
+   "id": "n34051054",
+   "name": {
+    "de": "Kubus-Häuser",
+    "tr": "Küp Evler",
+    "en": "Cube Houses"
+   },
+   "lat": 51.92039,
+   "lon": 4.49013,
+   "cats": [
+    "monument"
+   ],
+   "pop": 21,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q42153772",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/01_Rotterdam_-_Kubushaus.jpg/960px-01_Rotterdam_-_Kubushaus.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "W. Bulach",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:01_Rotterdam_-_Kubushaus.jpg"
+   }
+  },
+  {
+   "id": "n587759190",
+   "name": {
+    "de": "Nieuwe Westen",
+    "tr": "Nieuwe Westen",
+    "en": "Nieuwe Westen"
+   },
+   "lat": 51.91478,
+   "lon": 4.45114,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 42,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2192540",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Mathenesserplein_Oostzijde.jpg/960px-Mathenesserplein_Oostzijde.jpg",
+    "w": 800,
+    "h": 571,
+    "by": "Hanhil at Dutch Wikipedia",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mathenesserplein_Oostzijde.jpg"
+   }
+  },
+  {
+   "id": "n587759191",
+   "name": {
+    "de": "Oude Westen",
+    "tr": "Oude Westen",
+    "en": "Oude Westen"
+   },
+   "lat": 51.91804,
+   "lon": 4.46625,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 45,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3255261",
+   "img": null
+  },
+  {
+   "id": "n587914115",
+   "name": {
+    "de": "Bloemhof",
+    "tr": "Bloemhof",
+    "en": "Bloemhof"
+   },
+   "lat": 51.89451,
+   "lon": 4.49991,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 45,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2149295",
+   "img": null
+  },
+  {
+   "id": "n663373762",
+   "name": {
+    "de": "Old Dutch",
+    "tr": "Old Dutch",
+    "en": "Old Dutch"
+   },
+   "lat": 51.91586,
+   "lon": 4.47114,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 44,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2195747",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/OldDutch.jpg/960px-OldDutch.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Targaryen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:OldDutch.jpg"
+   }
+  },
+  {
+   "id": "n918952987",
+   "name": {
+    "de": "Hillesluis",
+    "tr": "Hillesluis",
+    "en": "Hillesluis"
+   },
+   "lat": 51.89326,
+   "lon": 4.51236,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 44,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2658020",
+   "img": null
+  },
+  {
+   "id": "n918952992",
+   "name": {
+    "de": "Tarwewijk",
+    "tr": "Tarwewijk",
+    "en": "Tarwewijk"
+   },
+   "lat": 51.89242,
+   "lon": 4.48588,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 34,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q780840",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Zicht_op_trafohuisje%2C_Zwartewaalstraat_hoek_Gaesbeekstraat%2C_geheel_rechts_het_schoolgebouw_Zwartewaalstraat_nummer_28_-_Rotterdam_-_20397105_-_RCE.jpg/960px-Zicht_op_trafohuisje%2C_Zwartewaalstraat_hoek_Gaesbeekstraat%2C_geheel_rechts_het_schoolgebouw_Zwartewaalstraat_nummer_28_-_Rotterdam_-_20397105_-_RCE.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Ton Penders",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zicht_op_trafohuisje,_Zwartewaalstraat_hoek_Gaesbeekstraat,_geheel_rechts_het_schoolgebouw_Zwartewaalstraat_nummer_28_-_Rotterdam_-_20397105_-_RCE.jpg"
+   }
+  },
+  {
+   "id": "n1500029717",
+   "name": {
+    "de": "De Boeg",
+    "tr": "De Boeg",
+    "en": "The Bow"
+   },
+   "lat": 51.91227,
+   "lon": 4.48456,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 21,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2134942",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Rotterdam_kunstwerk_de_boeg.jpg/960px-Rotterdam_kunstwerk_de_boeg.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "F.Eveleens",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_kunstwerk_de_boeg.jpg"
+   }
+  },
+  {
+   "id": "n2610222389",
+   "name": {
+    "de": "Parkheuvel",
+    "tr": "Parkheuvel",
+    "en": "Parkheuvel"
+   },
+   "lat": 51.90388,
+   "lon": 4.47159,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 44,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.parkheuvel.nl",
+   "wikidata": "Q1814421",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Rotterdam_parkheuvel.jpg/960px-Rotterdam_parkheuvel.jpg",
+    "w": 800,
+    "h": 401,
+    "by": "Wikifrits",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_parkheuvel.jpg"
+   }
+  },
+  {
+   "id": "n2610262191",
+   "name": {
+    "de": "Restaurant Joelia",
+    "tr": "Restaurant Joelia",
+    "en": "Joelia"
+   },
+   "lat": 51.92371,
+   "lon": 4.47768,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 41,
+   "visit": 75,
+   "hours": "Tu-Fr 12:00-14:00,18:00-21:30",
+   "week": [
+    [],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1080,
+      1290
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1080,
+      1290
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1080,
+      1290
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1080,
+      1290
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://joelia.eu/en/restaurant-joelia-in-rotterdam/",
+   "wikidata": "Q23010011",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Restaurant_Joelia_in_Rotterdam.jpg/960px-Restaurant_Joelia_in_Rotterdam.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Sandra Fauconnier",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Restaurant_Joelia_in_Rotterdam.jpg"
+   }
+  },
+  {
+   "id": "n2610272389",
+   "name": {
+    "de": "Amarone",
+    "tr": "Restaurant Amarone",
+    "en": "Amarone"
+   },
+   "lat": 51.92241,
+   "lon": 4.48341,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 42,
+   "visit": 75,
+   "hours": "Mo-Fr 12:00-14:00,18:00-21:30, Sa 18:00-21:30",
+   "week": [
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1080,
+      1290
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1080,
+      1290
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1080,
+      1290
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1080,
+      1290
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1080,
+      1290
+     ]
+    ],
+    [
+     [
+      1080,
+      1290
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.restaurantamarone.nl/",
+   "wikidata": "Q4740324",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Amarone_%28Rotterdam%29.jpg/960px-Amarone_%28Rotterdam%29.jpg",
+    "w": 800,
+    "h": 551,
+    "by": "Magere Hein",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Amarone_(Rotterdam).jpg"
+   }
+  },
+  {
+   "id": "n2814044834",
+   "name": {
+    "de": "FG",
+    "tr": "FG Restaurant",
+    "en": "FG"
+   },
+   "lat": 51.92638,
+   "lon": 4.47947,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 41,
+   "visit": 75,
+   "hours": "We,Th 18:30-24:00, Fr,Sa 12:00-16:00,19:00-24:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      1110,
+      1440
+     ]
+    ],
+    [
+     [
+      1110,
+      1440
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ],
+     [
+      1140,
+      1440
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ],
+     [
+      1140,
+      1440
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.fgrestaurant.nl",
+   "wikidata": "Q5901894",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Ivy-restaurand_02.JPG/960px-Ivy-restaurand_02.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Vera de Kok",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ivy-restaurand_02.JPG"
+   }
+  },
+  {
+   "id": "n4822758937",
+   "name": {
+    "de": "Fred",
+    "tr": "Fred",
+    "en": "Fred"
+   },
+   "lat": 51.91625,
+   "lon": 4.48946,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 43,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.restaurantfred.nl",
+   "wikidata": "Q15221086",
+   "img": null
+  },
+  {
+   "id": "n4834655245",
+   "name": {
+    "de": "Stadswerf Koningspoort",
+    "tr": "Stadswerf Koningspoort",
+    "en": "Stadswerf Koningspoort"
+   },
+   "lat": 51.91883,
+   "lon": 4.49312,
+   "cats": [
+    "museum"
+   ],
+   "pop": 21,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://koningspoort.nl",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6139746693",
+   "name": {
+    "de": "Kleiwegkwartier",
+    "tr": "Kleiwegkwartier",
+    "en": "Kleiwegkwartier"
+   },
+   "lat": 51.94536,
+   "lon": 4.47432,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 43,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1854774",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Kleiweg_Quartier.png",
+    "w": 800,
+    "h": 570,
+    "by": "Rotter20",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kleiweg_Quartier.png"
+   }
+  },
+  {
+   "id": "n6139747994",
+   "name": {
+    "de": "Middelland",
+    "tr": "Middelland",
+    "en": "Middelland"
+   },
+   "lat": 51.91665,
+   "lon": 4.45791,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 35,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1879023",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Heemraadssingel.jpg/960px-Heemraadssingel.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Hanhil at Dutch Wikipedia",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Heemraadssingel.jpg"
+   }
+  },
+  {
+   "id": "w6315132",
+   "name": {
+    "de": "Vroesenpark",
+    "tr": "Vroesenpark",
+    "en": "Vroesenpark"
+   },
+   "lat": 51.9311,
+   "lon": 4.45333,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 39,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5530436",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Vroesenpark_Rotterdam_02.JPG/960px-Vroesenpark_Rotterdam_02.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Marcel Douwe Dekker",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vroesenpark_Rotterdam_02.JPG"
+   }
+  },
+  {
+   "id": "w6324969",
+   "name": {
+    "de": "Lage Bergse Bos",
+    "tr": "Lage Bergse Bos",
+    "en": "Lage Bergse Bos"
+   },
+   "lat": 51.9668,
+   "lon": 4.51071,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 21,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.staatsbosbeheer.nl/uit-in-de-natuur/locaties/rottemeren/",
+   "wikidata": "Q2159556",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Hillergersberg_Lage_Bergse_Bos_20180531.jpg/960px-Hillergersberg_Lage_Bergse_Bos_20180531.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "GPS2018",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hillergersberg_Lage_Bergse_Bos_20180531.jpg"
+   }
+  },
+  {
+   "id": "w54073334",
+   "name": {
+    "de": "Sint-Hildegardis & Sint-Antonius",
+    "tr": "Sint-Hildegardis & Sint-Antonius",
+    "en": "Saint Hildegard's Church"
+   },
+   "lat": 51.93801,
+   "lon": 4.48253,
+   "cats": [
+    "religion"
+   ],
+   "pop": 42,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.franciscusenclara.nl",
+   "wikidata": "Q3164339",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Rotterdam_hildegardiskerk2.jpg/960px-Rotterdam_hildegardiskerk2.jpg",
+    "w": 800,
+    "h": 852,
+    "by": "Wikifrits",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_hildegardiskerk2.jpg"
+   }
+  },
+  {
+   "id": "w54078384",
+   "name": {
+    "de": "Sint-Lambertuskerk",
+    "tr": "Sint-Lambertuskerk",
+    "en": "Sint-Lambertuskerk"
+   },
+   "lat": 51.92024,
+   "lon": 4.51388,
+   "cats": [
+    "religion"
+   ],
+   "pop": 21,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2543099",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Rotterdam_oostzeedijk_kerk.jpg/960px-Rotterdam_oostzeedijk_kerk.jpg",
+    "w": 800,
+    "h": 1490,
+    "by": "Wikifrits",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_oostzeedijk_kerk.jpg"
+   }
+  },
+  {
+   "id": "w255338414",
+   "name": {
+    "de": "Paradijskerk",
+    "tr": "Paradijskerk",
+    "en": "Paradijskerk"
+   },
+   "lat": 51.9171,
+   "lon": 4.47127,
+   "cats": [
+    "religion"
+   ],
+   "pop": 21,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q14007692",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Rotterdam_nieuwebinnenweg25_paradijskerk_details.jpg/960px-Rotterdam_nieuwebinnenweg25_paradijskerk_details.jpg",
+    "w": 800,
+    "h": 789,
+    "by": "Wikifrits",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_nieuwebinnenweg25_paradijskerk_details.jpg"
+   }
+  },
+  {
+   "id": "w255341628",
+   "name": {
+    "de": "Waalsekerk",
+    "tr": "Waalse Kerk",
+    "en": "Walloon Church"
+   },
+   "lat": 51.91391,
+   "lon": 4.47996,
+   "cats": [
+    "religion"
+   ],
+   "pop": 21,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q17465172",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Rotterdam_waalsekerk_schiedamsevest.jpg/960px-Rotterdam_waalsekerk_schiedamsevest.jpg",
+    "w": 800,
+    "h": 1245,
+    "by": "Wikifrits",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_waalsekerk_schiedamsevest.jpg"
+   }
+  },
+  {
+   "id": "w277091817",
+   "name": {
+    "de": "Bergsingelkerk",
+    "tr": "Bergsingelkerk",
+    "en": "Bergsingelkerk"
+   },
+   "lat": 51.93565,
+   "lon": 4.47053,
+   "cats": [
+    "religion"
+   ],
+   "pop": 21,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1901022",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Rotterdam_bergsingelkerk.jpg/960px-Rotterdam_bergsingelkerk.jpg",
+    "w": 800,
+    "h": 1137,
+    "by": "Wikifrits",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_bergsingelkerk.jpg"
+   }
+  },
+  {
+   "id": "r3419084",
+   "name": {
+    "de": "Arminiuskerk",
+    "tr": "Arminiuskerk",
+    "en": "Arminiuskerk"
+   },
+   "lat": 51.91495,
+   "lon": 4.47372,
+   "cats": [
+    "religion"
+   ],
+   "pop": 21,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q17465294",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Rotterdam_remonstrantse_kerk2.jpg/960px-Rotterdam_remonstrantse_kerk2.jpg",
+    "w": 800,
+    "h": 1085,
+    "by": "F.Eveleens",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_remonstrantse_kerk2.jpg"
+   }
+  },
+  {
+   "id": "n206388665",
+   "name": {
+    "de": "Oude of Pelgrimvaderskerk",
+    "tr": "Oude of Pelgrimvaderskerk",
+    "en": "Oude of Pelgrimvaderskerk"
+   },
+   "lat": 51.90855,
+   "lon": 4.44891,
+   "cats": [
+    "religion"
+   ],
+   "pop": 46,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2008389",
+   "img": null
+  },
+  {
+   "id": "n1456898028",
+   "name": {
+    "de": "Museum Rotterdam 1940-1945 NU",
+    "tr": "Museum Rotterdam 1940-1945 NU",
+    "en": "Museum Rotterdam 1940-1945 NU"
+   },
+   "lat": 51.90892,
+   "lon": 4.45813,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu-Sa 10:00-17:00; Su 11:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://museumrotterdam.nl/tentoonstellingen/museum-rotterdam-40-45-nu",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2789043941",
+   "name": {
+    "de": "R.K. Kerk van St. Petrus'Banden",
+    "tr": "R.K. Kerk van St. Petrus'Banden",
+    "en": "Sint-Petrus' Bandenkerk"
+   },
+   "lat": 51.94093,
+   "lon": 4.42151,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7476568",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Rotterdam_delftweg-kerk.jpg/960px-Rotterdam_delftweg-kerk.jpg",
+    "w": 800,
+    "h": 1246,
+    "by": "Wikifrits",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_delftweg-kerk.jpg"
+   }
+  },
+  {
+   "id": "n4993094610",
+   "name": {
+    "de": "Remastered",
+    "tr": "Remastered",
+    "en": "Remastered"
+   },
+   "lat": 51.91077,
+   "lon": 4.48329,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Tu 10:30-15:00; We-Th, Sa 10:30-17:00; Su, Fr 10:30-21:00",
+   "week": [
+    [
+     [
+      630,
+      900
+     ]
+    ],
+    [
+     [
+      630,
+      900
+     ]
+    ],
+    [
+     [
+      630,
+      1020
+     ]
+    ],
+    [
+     [
+      630,
+      1020
+     ]
+    ],
+    [
+     [
+      630,
+      1260
+     ]
+    ],
+    [
+     [
+      630,
+      1020
+     ]
+    ],
+    [
+     [
+      630,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://remastered.nl",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6793794682",
+   "name": {
+    "de": "Kids Marina Rotterdam",
+    "tr": "Kids Marina",
+    "en": "Kids Marina Rotterdam"
+   },
+   "lat": 51.91727,
+   "lon": 4.48309,
+   "cats": [
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15877433",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Rotterdam_003_Mats_%2804%29.JPG/960px-Rotterdam_003_Mats_%2804%29.JPG",
+    "w": 800,
+    "h": 531,
+    "by": "S.J. de Waard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_003_Mats_(04).JPG"
+   }
+  },
+  {
+   "id": "n9069794878",
+   "name": {
+    "de": "Museum voor de verweesde Stadssculptuur",
+    "tr": "Museum voor de verweesde Stadssculptuur",
+    "en": "Museum voor de verweesde Stadssculptuur"
+   },
+   "lat": 51.93258,
+   "lon": 4.43734,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://kleinpolderpleinpark.nl/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n11734521387",
+   "name": {
+    "de": "Coolsingelpoort",
+    "tr": "Coolsingelpoort",
+    "en": "Coolsingel Gate"
+   },
+   "lat": 51.91919,
+   "lon": 4.47767,
+   "cats": [
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3375947",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/20070712Coolsingelziekenhuispoort.jpg/960px-20070712Coolsingelziekenhuispoort.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Ivory",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:20070712Coolsingelziekenhuispoort.jpg"
+   }
+  },
+  {
+   "id": "n13033336885",
+   "name": {
+    "de": "De Speelfabriek",
+    "tr": "De Speelfabriek",
+    "en": "De Speelfabriek"
+   },
+   "lat": 51.89977,
+   "lon": 4.5167,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "We 13:00-17:00; Fr 09:30-12:00,14:00-17:00; Sa,Su 10:00-13:00,14:00-17:00; Mo,Tu,Th off",
+   "week": [
+    [],
+    [],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      570,
+      720
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.speelfabriek.net/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w34966274",
+   "name": {
+    "de": "Botanische Tuin Kralingen",
+    "tr": "Botanische Tuin Kralingen",
+    "en": "Botanical Garden Rotterdam Kralingen"
+   },
+   "lat": 51.93212,
+   "lon": 4.5063,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2461130",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Rotterdam_cederstraat5_tuin.jpg/960px-Rotterdam_cederstraat5_tuin.jpg",
+    "w": 800,
+    "h": 596,
+    "by": "Wikifrits",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_cederstraat5_tuin.jpg"
+   }
+  },
+  {
+   "id": "w54080370",
+   "name": {
+    "de": "Heilige Familie",
+    "tr": "Heilige Familie",
+    "en": "Heilige Familiekerk, Rotterdam"
+   },
+   "lat": 51.93378,
+   "lon": 4.4699,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2583755",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Rotterdam_nootdorpstraat_h_familiekerk.jpg/960px-Rotterdam_nootdorpstraat_h_familiekerk.jpg",
+    "w": 800,
+    "h": 591,
+    "by": "Wikifrits",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_nootdorpstraat_h_familiekerk.jpg"
+   }
+  },
+  {
+   "id": "w54098924",
+   "name": {
+    "de": "Oude Kerk Charlois",
+    "tr": "Oude Kerk Charlois",
+    "en": "Oude Kerk"
+   },
+   "lat": 51.89274,
+   "lon": 4.46601,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.oudekerkcharlois.nl",
+   "wikidata": "Q2959386",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Oude_kerk_Charlois_%281%29.JPG/960px-Oude_kerk_Charlois_%281%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "S.J. de Waard",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oude_kerk_Charlois_(1).JPG"
+   }
+  },
+  {
+   "id": "w152810708",
+   "name": {
+    "de": "Boezemsingelkerk",
+    "tr": "Boezemsingelkerk",
+    "en": "Boezemsingelkerk"
+   },
+   "lat": 51.93066,
+   "lon": 4.49486,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4644544",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Boezemsingelkerk_gergem_Rotterdam_1.jpg/960px-Boezemsingelkerk_gergem_Rotterdam_1.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Rubenf",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Boezemsingelkerk_gergem_Rotterdam_1.jpg"
+   }
+  },
+  {
+   "id": "w255338076",
+   "name": {
+    "de": "Pauluskerk",
+    "tr": "Pauluskerk",
+    "en": "Pauluskerk"
+   },
+   "lat": 51.91999,
+   "lon": 4.47256,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2540759",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Rotterdam_nieuwe_Pauluskerk.jpg/960px-Rotterdam_nieuwe_Pauluskerk.jpg",
+    "w": 800,
+    "h": 1141,
+    "by": "Wikifrits",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_nieuwe_Pauluskerk.jpg"
+   }
+  },
+  {
+   "id": "w274362142",
+   "name": {
+    "de": "Fenix Ⅱ",
+    "tr": "Fenix",
+    "en": "Fenix Ⅱ"
+   },
+   "lat": 51.90208,
+   "lon": 4.48432,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.fenix.nl/",
+   "wikidata": "Q112727558",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Rotterdam_-_Fenix_I_%26_II_Warehouses.jpg/960px-Rotterdam_-_Fenix_I_%26_II_Warehouses.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Fred Romero from Paris, France",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_-_Fenix_I_%26_II_Warehouses.jpg"
+   }
+  },
+  {
+   "id": "w275815837",
+   "name": {
+    "de": "Hoflaankerk",
+    "tr": "Hoflaankerk",
+    "en": "Hoflaankerk"
+   },
+   "lat": 51.92423,
+   "lon": 4.51574,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2399070",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/20071006Hoflaankerk.jpg/960px-20071006Hoflaankerk.jpg",
+    "w": 800,
+    "h": 800,
+    "by": "Ivory",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:20071006Hoflaankerk.jpg"
+   }
+  },
+  {
+   "id": "w276805294",
+   "name": {
+    "de": "Andreaskerk",
+    "tr": "Andreaskerk",
+    "en": "Andreaskerk"
+   },
+   "lat": 51.94056,
+   "lon": 4.48113,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q30140575",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Rotterdam_heer_vrankestraat_andreaskerk.jpg/960px-Rotterdam_heer_vrankestraat_andreaskerk.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wikifrits",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_heer_vrankestraat_andreaskerk.jpg"
+   }
+  },
+  {
+   "id": "w277141194",
+   "name": {
+    "de": "Christus Koning",
+    "tr": "Christus Koning",
+    "en": "Rotterdam, Christus Koning"
+   },
+   "lat": 51.9465,
+   "lon": 4.48175,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2331902",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Rotterdam_christuskoning_kerk.jpg/960px-Rotterdam_christuskoning_kerk.jpg",
+    "w": 800,
+    "h": 1285,
+    "by": "Wikifrits",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_christuskoning_kerk.jpg"
+   }
+  },
+  {
+   "id": "w277665165",
+   "name": {
+    "de": "Hillegondakerk",
+    "tr": "Hillegondakerk",
+    "en": "Hillegondakerk"
+   },
+   "lat": 51.95644,
+   "lon": 4.49326,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2243298",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Rotterdam_hillegondakerk.jpg/960px-Rotterdam_hillegondakerk.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "F.Eveleens",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_hillegondakerk.jpg"
+   }
+  },
+  {
+   "id": "w277717186",
+   "name": {
+    "de": "Sint-Liduina",
+    "tr": "Sint-Liduina",
+    "en": "Sint-Liduinakerk, Rotterdam"
+   },
+   "lat": 51.95905,
+   "lon": 4.49633,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q14918238",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/R.K._Liduinakerk_Rotterdam_%281%29.JPG/960px-R.K._Liduinakerk_Rotterdam_%281%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Vera de Kok",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:R.K._Liduinakerk_Rotterdam_(1).JPG"
+   }
+  },
+  {
+   "id": "w490568376",
+   "name": {
+    "de": "Rozenburg Park",
+    "tr": "Rozenburg Park",
+    "en": "Park Rozenburg"
+   },
+   "lat": 51.92859,
+   "lon": 4.51349,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2540201",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/20070619Rozenburgpark.jpg/960px-20070619Rozenburgpark.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Ivory",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20070619Rozenburgpark.jpg"
+   }
+  },
+  {
+   "id": "w490935826",
+   "name": {
+    "de": "Park Schoonoord",
+    "tr": "Historische Tuin Schoonoord",
+    "en": "Park Schoonoord"
+   },
+   "lat": 51.9089,
+   "lon": 4.47345,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": "08:30-16:30",
+   "week": [
+    [
+     [
+      510,
+      990
+     ]
+    ],
+    [
+     [
+      510,
+      990
+     ]
+    ],
+    [
+     [
+      510,
+      990
+     ]
+    ],
+    [
+     [
+      510,
+      990
+     ]
+    ],
+    [
+     [
+      510,
+      990
+     ]
+    ],
+    [
+     [
+      510,
+      990
+     ]
+    ],
+    [
+     [
+      510,
+      990
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://tuinschoonoord.nl/",
+   "wikidata": "Q18770528",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Huize_Schoonoord.jpg",
+    "w": 800,
+    "h": 522,
+    "by": "Original uploader was Hanhil at nl.wikipedia (Original text : fotograaf onbekend",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Huize_Schoonoord.jpg"
+   }
+  },
+  {
+   "id": "w493494543",
+   "name": {
+    "de": "Botanische Tuin Afrikaanderwijk",
+    "tr": "Botanische Tuin Afrikaanderwijk",
+    "en": "Botanical Garden Afrikaanderwijk"
+   },
+   "lat": 51.89954,
+   "lon": 4.50317,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://botanischetuinafrikaanderwijk.nl",
+   "wikidata": "Q15873460",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Rotterdam_afrikaanderplein_tuin.jpg/960px-Rotterdam_afrikaanderplein_tuin.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wikifrits",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_afrikaanderplein_tuin.jpg"
+   }
+  },
+  {
+   "id": "w582362856",
+   "name": {
+    "de": "Kralingse Bos",
+    "tr": "Kralingse Bos",
+    "en": "Kralingse Bos"
+   },
+   "lat": 51.93654,
+   "lon": 4.5174,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2303690",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Molens_Kralingse_Plas.jpg/960px-Molens_Kralingse_Plas.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Michiel1972",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Molens_Kralingse_Plas.jpg"
+   }
+  },
+  {
+   "id": "w1280685457",
+   "name": {
+    "de": "RiF010",
+    "tr": "RiF010",
+    "en": "RiF010"
+   },
+   "lat": 51.92018,
+   "lon": 4.48467,
+   "cats": [
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://rif010.nl/",
+   "wikidata": "Q129254905",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/RiF010_surf_pool_in_Rotterdam.jpg/960px-RiF010_surf_pool_in_Rotterdam.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Mitsjol",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:RiF010_surf_pool_in_Rotterdam.jpg"
+   }
+  },
+  {
+   "id": "n2140126846",
+   "name": {
+    "de": "O.L.V. Altijddurende Bijstand",
+    "tr": "O.L.V. Altijddurende Bijstand",
+    "en": "O.L.V. Altijddurende Bijstand"
+   },
+   "lat": 51.9354,
+   "lon": 4.42832,
+   "cats": [
+    "religion"
+   ],
+   "pop": 12,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q17190583",
+   "img": null
+  },
+  {
+   "id": "w273965326",
+   "name": {
+    "de": "Maranathakerk",
+    "tr": "Maranathakerk",
+    "en": "Maranathakerk, Rotterdam"
+   },
+   "lat": 51.89498,
+   "lon": 4.508,
+   "cats": [
+    "religion"
+   ],
+   "pop": 11,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.maranathakerk.nu/",
+   "wikidata": "Q72931179",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Rotterdam_hillevliet_kerk.jpg/960px-Rotterdam_hillevliet_kerk.jpg",
+    "w": 800,
+    "h": 1125,
+    "by": "Wikifrits",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_hillevliet_kerk.jpg"
+   }
+  },
+  {
+   "id": "w632651795",
+   "name": {
+    "de": "Oude Plantage",
+    "tr": "De Oude Plantage",
+    "en": "Oude Plantage"
+   },
+   "lat": 51.9145,
+   "lon": 4.51819,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 11,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1914230",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/81/Oude_Plantage_1905.jpg",
+    "w": 800,
+    "h": 487,
+    "by": "Wikimedia Commons",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Oude_Plantage_1905.jpg"
+   }
+  },
+  {
+   "id": "n4339104490",
+   "name": {
+    "de": "Piekstraat",
+    "tr": "Piekstraat",
+    "en": "Piekstraat"
+   },
+   "lat": 51.906,
+   "lon": 4.51398,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6769282121",
+   "name": {
+    "de": "Bruggenhoofd 1e Willemsbrug",
+    "tr": "Bruggenhoofd 1e Willemsbrug",
+    "en": "Bruggenhoofd 1e Willemsbrug"
+   },
+   "lat": 51.91493,
+   "lon": 4.49482,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n9053024464",
+   "name": {
+    "de": "Observatorium Nieuw-Terbregge",
+    "tr": "Observatorium Nieuw-Terbregge",
+    "en": "Observatorium Nieuw-Terbregge"
+   },
+   "lat": 51.94868,
+   "lon": 4.51674,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n11277312209",
+   "name": {
+    "de": "Balkon aan de Nieuwe Maas",
+    "tr": "Balkon aan de Nieuwe Maas",
+    "en": "Balkon aan de Nieuwe Maas"
+   },
+   "lat": 51.91503,
+   "lon": 4.496,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w6315107",
+   "name": {
+    "de": "Roel Langerakpark",
+    "tr": "Roel Langerakpark",
+    "en": "Roel Langerakpark"
+   },
+   "lat": 51.92512,
+   "lon": 4.44232,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q115595285",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Roel_Langerakpark_-_Blijdorpse_Polder_-_Noord_-_Rotterdam_-_Overview_towards_the_south.jpg/960px-Roel_Langerakpark_-_Blijdorpse_Polder_-_Noord_-_Rotterdam_-_Overview_towards_the_south.jpg",
+    "w": 800,
+    "h": 451,
+    "by": "AgainErick",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Roel_Langerakpark_-_Blijdorpse_Polder_-_Noord_-_Rotterdam_-_Overview_towards_the_south.jpg"
+   }
+  },
+  {
+   "id": "w323768444",
+   "name": {
+    "de": "Park de Buitenplaats",
+    "tr": "Park de Buitenplaats",
+    "en": "Park de Buitenplaats"
+   },
+   "lat": 51.94262,
+   "lon": 4.43854,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q106353842",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/2025_Welkom_in_het_park_van_Park_16Hoven%2C_Rotterdam_infomatiebord.jpg/960px-2025_Welkom_in_het_park_van_Park_16Hoven%2C_Rotterdam_infomatiebord.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Marcel Douwe Dekker",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2025_Welkom_in_het_park_van_Park_16Hoven,_Rotterdam_infomatiebord.jpg"
+   }
+  },
+  {
+   "id": "w360163418",
+   "name": {
+    "de": "Essenburgpark",
+    "tr": "Essenburgpark",
+    "en": "Essenburgpark"
+   },
+   "lat": 51.92199,
+   "lon": 4.4481,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.essenburgpark.nl/",
+   "wikidata": "Q107463560",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Trees_-_Essenburgpark_-_Nieuwe_Westen_-_Rotterdam.jpg/960px-Trees_-_Essenburgpark_-_Nieuwe_Westen_-_Rotterdam.jpg",
+    "w": 800,
+    "h": 451,
+    "by": "AgainErick",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Trees_-_Essenburgpark_-_Nieuwe_Westen_-_Rotterdam.jpg"
+   }
+  },
+  {
+   "id": "w648813394",
+   "name": {
+    "de": "Melanchtonpark",
+    "tr": "Melanchtonpark",
+    "en": "Melanchtonpark"
+   },
+   "lat": 51.94713,
+   "lon": 4.46915,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q107031019",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Melanchtonpark_-_Schiebroek_-_Rotterdam_-_trees_-_1.jpg/960px-Melanchtonpark_-_Schiebroek_-_Rotterdam_-_trees_-_1.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "AgainErick",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Melanchtonpark_-_Schiebroek_-_Rotterdam_-_trees_-_1.jpg"
+   }
+  },
+  {
+   "id": "w801408049",
+   "name": {
+    "de": "Berg- en Broekpark",
+    "tr": "Berg- en Broekpark",
+    "en": "Berg- en Broekpark"
+   },
+   "lat": 51.95441,
+   "lon": 4.47965,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q107028757",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Berg-_en_Broekpark_-_Hillegersberg-Schiebroek_-_Willow_trees_neatly_lined-up.jpg/960px-Berg-_en_Broekpark_-_Hillegersberg-Schiebroek_-_Willow_trees_neatly_lined-up.jpg",
+    "w": 800,
+    "h": 451,
+    "by": "AgainErick",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Berg-_en_Broekpark_-_Hillegersberg-Schiebroek_-_Willow_trees_neatly_lined-up.jpg"
+   }
+  },
+  {
+   "id": "w1041748397",
+   "name": {
+    "de": "Heemtuin Kralingse Bos",
+    "tr": "Heemtuin Kralingse Bos",
+    "en": "Heemtuin"
+   },
+   "lat": 51.94181,
+   "lon": 4.51423,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q118869485",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Heemtuin_-_Kralingse_Bos_-_Kralingen-Crooswijk_-_Rotterdam_-_2023_%285%29.jpg/960px-Heemtuin_-_Kralingse_Bos_-_Kralingen-Crooswijk_-_Rotterdam_-_2023_%285%29.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "AgainErick",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Heemtuin_-_Kralingse_Bos_-_Kralingen-Crooswijk_-_Rotterdam_-_2023_(5).jpg"
+   }
+  },
+  {
+   "id": "w1176585447",
+   "name": {
+    "de": "De IJskelder",
+    "tr": "De IJskelder",
+    "en": "De IJskelder"
+   },
+   "lat": 51.94066,
+   "lon": 4.43739,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q118736522",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/De_IJskelder_-_Park_de_Buitenplaats_-_Zestienhoven_-_Overschie_-_Rotterdam_-_meadow_and_more_grazing_sheep.jpg/960px-De_IJskelder_-_Park_de_Buitenplaats_-_Zestienhoven_-_Overschie_-_Rotterdam_-_meadow_and_more_grazing_sheep.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "AgainErick",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:De_IJskelder_-_Park_de_Buitenplaats_-_Zestienhoven_-_Overschie_-_Rotterdam_-_meadow_and_more_grazing_sheep.jpg"
+   }
+  },
+  {
+   "id": "w1217083914",
+   "name": {
+    "de": "Ons Park",
+    "tr": "Ons Park",
+    "en": "Ons Park, Noordereiland"
+   },
+   "lat": 51.91481,
+   "lon": 4.49713,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q139372604",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/2026_Ons_Park_op_Noordereiland_gezien_vanaf_oude_spoordijk_richting_Nieuwe_Maas.jpg/960px-2026_Ons_Park_op_Noordereiland_gezien_vanaf_oude_spoordijk_richting_Nieuwe_Maas.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Marcel Douwe Dekker",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2026_Ons_Park_op_Noordereiland_gezien_vanaf_oude_spoordijk_richting_Nieuwe_Maas.jpg"
+   }
+  },
+  {
+   "id": "w1361696325",
+   "name": {
+    "de": "Terbregsepark",
+    "tr": "Terbregsepark",
+    "en": "Terbregsepark"
+   },
+   "lat": 51.9594,
+   "lon": 4.52289,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q132643742",
+   "img": null
+  }
+ ],
+ "fingerprint": "6dba30ca5a06",
+ "updated": "2026-11-28"
+}

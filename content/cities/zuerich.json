@@ -1,0 +1,5511 @@
+{
+ "slug": "zuerich",
+ "country": "CH",
+ "tz": "Europe/Zurich",
+ "demo": false,
+ "name": {
+  "de": "Zürich",
+  "tr": "Zürih",
+  "en": "Zurich"
+ },
+ "center": [
+  47.3762,
+  8.5391
+ ],
+ "pois": [
+  {
+   "id": "w36916418",
+   "name": {
+    "de": "Grossmünster",
+    "tr": "Grossmünster",
+    "en": "Grossmünster"
+   },
+   "lat": 47.3701,
+   "lon": 8.54397,
+   "cats": [
+    "religion"
+   ],
+   "pop": 100,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.grossmuenster.ch/",
+   "wikidata": "Q684948",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Grossm%C3%BCnster_Zurich_Switzerland_24Jun2021.jpg/960px-Grossm%C3%BCnster_Zurich_Switzerland_24Jun2021.jpg",
+    "w": 800,
+    "h": 997,
+    "by": "Ilya Hirschberg (Kreecher)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grossm%C3%BCnster_Zurich_Switzerland_24Jun2021.jpg"
+   }
+  },
+  {
+   "id": "r3768127",
+   "name": {
+    "de": "Kunsthaus Zürich",
+    "tr": "Zürih Sanatevi",
+    "en": "Kunsthaus Zürich"
+   },
+   "lat": 47.37023,
+   "lon": 8.54802,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 98,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00; Th 10:00-20:00; PH 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.kunsthaus.ch/",
+   "wikidata": "Q685038",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Kunsthaus_Z%C3%BCrich_2011-08-06_18-44-30_ShiftN2.jpg/960px-Kunsthaus_Z%C3%BCrich_2011-08-06_18-44-30_ShiftN2.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Roland zh",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kunsthaus_Z%C3%BCrich_2011-08-06_18-44-30_ShiftN2.jpg"
+   }
+  },
+  {
+   "id": "r4281153",
+   "name": {
+    "de": "Landesmuseum Zürich",
+    "tr": "Landesmuseum",
+    "en": "National Museum Zurich"
+   },
+   "lat": 47.37924,
+   "lon": 8.54015,
+   "cats": [
+    "museum"
+   ],
+   "pop": 94,
+   "visit": 90,
+   "hours": "Tu-We, Fr-Su 10:00-17:00; Th 10:00-19:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.landesmuseum.ch",
+   "wikidata": "Q691896",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Landesmuseum_Z%C3%BCrich%2C_2017.jpg/960px-Landesmuseum_Z%C3%BCrich%2C_2017.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Landesmuseum_Z%C3%BCrich,_2017.jpg"
+   }
+  },
+  {
+   "id": "w75803849",
+   "name": {
+    "de": "Cabaret Voltaire",
+    "tr": "Cabaret Voltaire",
+    "en": "Cabaret Voltaire"
+   },
+   "lat": 47.37165,
+   "lon": 8.54406,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 97,
+   "visit": 40,
+   "hours": "Tu-Th 17:00-23:00; Fr-Sa 13:30-24:00; Su 13:30-18:00",
+   "week": [
+    [],
+    [
+     [
+      1020,
+      1380
+     ]
+    ],
+    [
+     [
+      1020,
+      1380
+     ]
+    ],
+    [
+     [
+      1020,
+      1380
+     ]
+    ],
+    [
+     [
+      810,
+      1440
+     ]
+    ],
+    [
+     [
+      810,
+      1440
+     ]
+    ],
+    [
+     [
+      810,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.cabaretvoltaire.ch/",
+   "wikidata": "Q661745",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Cabaret_Voltaire_Veranstaltung.JPG/960px-Cabaret_Voltaire_Veranstaltung.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Adrian Michael",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cabaret_Voltaire_Veranstaltung.JPG"
+   }
+  },
+  {
+   "id": "n29971007",
+   "name": {
+    "de": "Uetliberg",
+    "tr": "Uetliberg",
+    "en": "Üetliberg"
+   },
+   "lat": 47.34945,
+   "lon": 8.49196,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 93,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16524",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/%C3%9Cetliberg.jpg/960px-%C3%9Cetliberg.jpg",
+    "w": 800,
+    "h": 536,
+    "by": "Parpan05",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%9Cetliberg.jpg"
+   }
+  },
+  {
+   "id": "n451722224",
+   "name": {
+    "de": "Museum Rietberg",
+    "tr": "Museum Rietberg",
+    "en": "Rietberg Museum"
+   },
+   "lat": 47.35892,
+   "lon": 8.52974,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 84,
+   "visit": 90,
+   "hours": "Mo off; Tu 10:00-17:00; We 10:00-20:00; Th,Fr,Sa,Su,PH 10:00-17:00; Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.rietberg.ch/",
+   "wikidata": "Q668300",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Zuerich_Villa_Wesendonck.jpg/960px-Zuerich_Villa_Wesendonck.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Ikiwaner",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zuerich_Villa_Wesendonck.jpg"
+   }
+  },
+  {
+   "id": "w89967877",
+   "name": {
+    "de": "Fraumünster",
+    "tr": "Fraumünster",
+    "en": "Fraumünster"
+   },
+   "lat": 47.36971,
+   "lon": 8.5412,
+   "cats": [
+    "religion"
+   ],
+   "pop": 92,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://reformiert-zuerich.ch/kirchgemeinde/kirchen/fraumuenster/",
+   "wikidata": "Q690944",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Fraumuenster.jpg",
+    "w": 800,
+    "h": 1066,
+    "by": "sidonius 12:59, 4 June 2006 (UTC)",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Fraumuenster.jpg"
+   }
+  },
+  {
+   "id": "n691127675",
+   "name": {
+    "de": "Zürichberg",
+    "tr": "Zürichberg",
+    "en": "Zürichberg"
+   },
+   "lat": 47.38568,
+   "lon": 8.56688,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 79,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q248667",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Z%C3%BCrichberg_-_Z%C3%BCrich_Hafen_Enge_-_L%C3%B6wendenkmal_2010-08-21_18-56-00.JPG/960px-Z%C3%BCrichberg_-_Z%C3%BCrich_Hafen_Enge_-_L%C3%B6wendenkmal_2010-08-21_18-56-00.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Roland zh",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrichberg_-_Z%C3%BCrich_Hafen_Enge_-_L%C3%B6wendenkmal_2010-08-21_18-56-00.JPG"
+   }
+  },
+  {
+   "id": "r9344765",
+   "name": {
+    "de": "Zoo Zürich",
+    "tr": "Zürih Hayvanat Bahçesi",
+    "en": "Zürich Zoo"
+   },
+   "lat": 47.38686,
+   "lon": 8.57593,
+   "cats": [
+    "park"
+   ],
+   "pop": 82,
+   "visit": 45,
+   "hours": "Mar-Oct: Mo-Su,PH 09:00-18:00; Nov-Feb: Mo-Su,PH 09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.zoo.ch/",
+   "wikidata": "Q220109",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/ZooZ%C3%BCrich_Eingang.jpg/960px-ZooZ%C3%BCrich_Eingang.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Adrian Michael",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:ZooZ%C3%BCrich_Eingang.jpg"
+   }
+  },
+  {
+   "id": "n140392627",
+   "name": {
+    "de": "Museum für Gestaltung",
+    "tr": "Museum für Gestaltung",
+    "en": "Museum of Design"
+   },
+   "lat": 47.38298,
+   "lon": 8.5358,
+   "cats": [
+    "museum"
+   ],
+   "pop": 60,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00; We 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museum-gestaltung.ch",
+   "wikidata": "Q668213",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Museum_f%C3%BCr_Gestaltung._Z%C3%BCrich.jpg/960px-Museum_f%C3%BCr_Gestaltung._Z%C3%BCrich.jpg",
+    "w": 800,
+    "h": 502,
+    "by": "Photones",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_f%C3%BCr_Gestaltung._Z%C3%BCrich.jpg"
+   }
+  },
+  {
+   "id": "w24701951",
+   "name": {
+    "de": "St. Peter",
+    "tr": "St. Peter",
+    "en": "St. Peter"
+   },
+   "lat": 47.37109,
+   "lon": 8.54074,
+   "cats": [
+    "religion"
+   ],
+   "pop": 84,
+   "visit": 30,
+   "hours": "Mo-Fr 08:00-18:00; Sa 10:00-16:00; Su 11:00-17:00",
+   "week": [
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.st-peter-zh.ch/",
+   "wikidata": "Q690687",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Ref.-Kirche_St._Peter_4.JPG/960px-Ref.-Kirche_St._Peter_4.JPG",
+    "w": 800,
+    "h": 1425,
+    "by": "Juerg.hug",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ref.-Kirche_St._Peter_4.JPG"
+   }
+  },
+  {
+   "id": "n1935575274",
+   "name": {
+    "de": "Käferberg",
+    "tr": "Käferberg",
+    "en": "Käferberg"
+   },
+   "lat": 47.40443,
+   "lon": 8.51601,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 72,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q663516",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Z%C3%BCrich_-_K%C3%A4ferberg-Waidberg.jpg/960px-Z%C3%BCrich_-_K%C3%A4ferberg-Waidberg.jpg",
+    "w": 800,
+    "h": 341,
+    "by": "Roland zh, upload on 30. März 2008",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_-_K%C3%A4ferberg-Waidberg.jpg"
+   }
+  },
+  {
+   "id": "n3856298289",
+   "name": {
+    "de": "FIFA Museum",
+    "tr": "FIFA Müzesi",
+    "en": "FIFA Museum"
+   },
+   "lat": 47.36358,
+   "lon": 8.53152,
+   "cats": [
+    "museum"
+   ],
+   "pop": 81,
+   "visit": 90,
+   "hours": "Mo off; Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.fifamuseum.com/",
+   "wikidata": "Q22984572",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/FIFA_World_Football_Museum_-_panoramio.jpg/960px-FIFA_World_Football_Museum_-_panoramio.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Mister No",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:FIFA_World_Football_Museum_-_panoramio.jpg"
+   }
+  },
+  {
+   "id": "n5570717646",
+   "name": {
+    "de": "Centre Le Corbusier",
+    "tr": "Pavillon Le Corbusier",
+    "en": "Pavillon Le Corbusier"
+   },
+   "lat": 47.35605,
+   "lon": 8.55102,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 81,
+   "visit": 90,
+   "hours": "2026 Apr 17-2026 Nov 29 Tu,We,Fr,Sa,Su 12:00-18:00; 2026 Apr 17-2026 Nov 29 Th 12:00-20:00; Mo off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.pavillon-le-corbusier.ch/",
+   "wikidata": "Q638236",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/30/Pavillon_Le_Corbusier%2C_Zurichhorn_%28Ank_Kumar%29_13.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Ank Kumar",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pavillon_Le_Corbusier,_Zurichhorn_(Ank_Kumar)_13.jpg"
+   }
+  },
+  {
+   "id": "n538494194",
+   "name": {
+    "de": "Adlisberg",
+    "tr": "Adlisberg",
+    "en": "Adlisberg"
+   },
+   "lat": 47.37056,
+   "lon": 8.59182,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 69,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q358573",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Loorenkopf.jpg/960px-Loorenkopf.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Adrian Michael",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Loorenkopf.jpg"
+   }
+  },
+  {
+   "id": "w125200736",
+   "name": {
+    "de": "Mahmud-Moschee",
+    "tr": "Mahmud Camii (Zürih)",
+    "en": "Mahmood Mosque"
+   },
+   "lat": 47.35516,
+   "lon": 8.57491,
+   "cats": [
+    "religion"
+   ],
+   "pop": 74,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.ahmadiyya.ch/",
+   "wikidata": "Q689858",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Mahmud_Moschee1.jpg/960px-Mahmud_Moschee1.jpg",
+    "w": 800,
+    "h": 1100,
+    "by": "Adrian Michael, Edited by/Bearbeitung von/Modification par Port(u*o)s",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mahmud_Moschee1.jpg"
+   }
+  },
+  {
+   "id": "n2800733826",
+   "name": {
+    "de": "Kunsthalle Zürich",
+    "tr": "Kunsthalle Zürich",
+    "en": "Kunsthalle Zürich"
+   },
+   "lat": 47.3894,
+   "lon": 8.52489,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 69,
+   "visit": 90,
+   "hours": "Mo off; Tu-We 11:00-18:00; Th 11:00-20:00; Fr-Su 11:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.kunsthallezurich.ch",
+   "wikidata": "Q1792425",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Kunsthalle_Zuerich.jpg/960px-Kunsthalle_Zuerich.jpg",
+    "w": 800,
+    "h": 516,
+    "by": "ONAR",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kunsthalle_Zuerich.jpg"
+   }
+  },
+  {
+   "id": "w8041566",
+   "name": {
+    "de": "MFO-Park",
+    "tr": "MFO-Park",
+    "en": "MFO-Park"
+   },
+   "lat": 47.41211,
+   "lon": 8.54023,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 67,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q488815",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/MFO-Park_Oerlikon_2010-10-03_14-06-52.jpg/960px-MFO-Park_Oerlikon_2010-10-03_14-06-52.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Roland zh",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:MFO-Park_Oerlikon_2010-10-03_14-06-52.jpg"
+   }
+  },
+  {
+   "id": "w29995256",
+   "name": {
+    "de": "Chinagarten Zürich",
+    "tr": "Çin bahçesi",
+    "en": "Chinese Garden"
+   },
+   "lat": 47.35497,
+   "lon": 8.55199,
+   "cats": [
+    "monument",
+    "park",
+    "nature"
+   ],
+   "pop": 67,
+   "visit": 60,
+   "hours": "11:00-17:00; May-Oct 11:00-19:00",
+   "week": [
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.stadt-zuerich.ch/de/stadtleben/sport-und-erholung/park-und-gruenanlagen/chinagarten.html",
+   "wikidata": "Q688113",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Z%C3%BCrich_-_Chinagarten_IMG_0187.JPG/960px-Z%C3%BCrich_-_Chinagarten_IMG_0187.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Roland zh, upload on 13. September 2009",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_-_Chinagarten_IMG_0187.JPG"
+   }
+  },
+  {
+   "id": "w89060423",
+   "name": {
+    "de": "Botanischer Garten der Universität Zürich",
+    "tr": "Zürih botanik bahçesi",
+    "en": "Botanical Garden of the University of Zurich"
+   },
+   "lat": 47.35842,
+   "lon": 8.56081,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 59,
+   "visit": 60,
+   "hours": "Mo-Fr 08:00-18:00; Sa-Su 08:00-17:00; Mar-Sep: Mo-Fr 07:00-19:00; Mar-Sep: Sa-Su 08:00-18:00",
+   "week": [
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.bg.uzh.ch/",
+   "wikidata": "Q686324",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Botanischer_Garten_Z%C3%BCrich_08.jpg/960px-Botanischer_Garten_Z%C3%BCrich_08.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Botanischer_Garten_Z%C3%BCrich_08.jpg"
+   }
+  },
+  {
+   "id": "n4732388222",
+   "name": {
+    "de": "Zunfthaus zur Zimmerleuten",
+    "tr": "Zunfthaus zur Zimmerleuten",
+    "en": "Zunfthaus zur Zimmerleuten"
+   },
+   "lat": 47.37064,
+   "lon": 8.54323,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 60,
+   "visit": 75,
+   "hours": "Mo-Su 11:30-23:30",
+   "week": [
+    [
+     [
+      690,
+      1410
+     ]
+    ],
+    [
+     [
+      690,
+      1410
+     ]
+    ],
+    [
+     [
+      690,
+      1410
+     ]
+    ],
+    [
+     [
+      690,
+      1410
+     ]
+    ],
+    [
+     [
+      690,
+      1410
+     ]
+    ],
+    [
+     [
+      690,
+      1410
+     ]
+    ],
+    [
+     [
+      690,
+      1410
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://zunfthaus-zimmerleuten.ch/",
+   "wikidata": "Q229912",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Limmatquai_-_Zunfthaus_zur_Zimmerleuten_2010-10-08_14-49-14_ShiftN.jpg/960px-Limmatquai_-_Zunfthaus_zur_Zimmerleuten_2010-10-08_14-49-14_ShiftN.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Roland zh",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Limmatquai_-_Zunfthaus_zur_Zimmerleuten_2010-10-08_14-49-14_ShiftN.jpg"
+   }
+  },
+  {
+   "id": "n5349213316",
+   "name": {
+    "de": "Alt-Wiedikon",
+    "tr": "Alt-Wiedikon",
+    "en": "Alt-Wiedikon"
+   },
+   "lat": 47.36557,
+   "lon": 8.51823,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 56,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q433012",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Alt_Wiedikon.jpg/960px-Alt_Wiedikon.jpg",
+    "w": 800,
+    "h": 587,
+    "by": "Wikimedia Commons",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Alt_Wiedikon.jpg"
+   }
+  },
+  {
+   "id": "n5349213318",
+   "name": {
+    "de": "Sihlfeld",
+    "tr": "Sihlfeld",
+    "en": "Sihlfeld"
+   },
+   "lat": 47.37322,
+   "lon": 8.51082,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 57,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q370104",
+   "img": null
+  },
+  {
+   "id": "n5349213319",
+   "name": {
+    "de": "Friesenberg",
+    "tr": "Friesenberg",
+    "en": "Friesenberg"
+   },
+   "lat": 47.36192,
+   "lon": 8.50554,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 58,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q693357",
+   "img": null
+  },
+  {
+   "id": "w4626910",
+   "name": {
+    "de": "Platzspitz",
+    "tr": "Platzpromenade",
+    "en": "Platzspitz park"
+   },
+   "lat": 47.38085,
+   "lon": 8.54002,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 70,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2098914",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Z%C3%BCrich_-_Platzspitzpark_IMG_1251.JPG/960px-Z%C3%BCrich_-_Platzspitzpark_IMG_1251.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Roland zh, upload on 3. Oktober 2009",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_-_Platzspitzpark_IMG_1251.JPG"
+   }
+  },
+  {
+   "id": "w5068727",
+   "name": {
+    "de": "Rieterpark",
+    "tr": "Rieterpark",
+    "en": "Rieterpark"
+   },
+   "lat": 47.35788,
+   "lon": 8.53051,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 56,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q692097",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Rieterpark_IMG_4071.jpg/960px-Rieterpark_IMG_4071.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Roland zh",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rieterpark_IMG_4071.jpg"
+   }
+  },
+  {
+   "id": "w11943734",
+   "name": {
+    "de": "Tram-Museum Zürich",
+    "tr": "Tram-Museum Zürich",
+    "en": "Zürich Tram Museum"
+   },
+   "lat": 47.35773,
+   "lon": 8.57095,
+   "cats": [
+    "museum"
+   ],
+   "pop": 60,
+   "visit": 90,
+   "hours": "We,Sa-Mo 13:00-18:00",
+   "week": [
+    [
+     [
+      780,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      780,
+      1080
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      780,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.tram-museum.ch/",
+   "wikidata": "Q2448500",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Tramdepot_Burgwies_2011-08-10_13-33-20_ShiftN2.jpg/960px-Tramdepot_Burgwies_2011-08-10_13-33-20_ShiftN2.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Roland zh",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tramdepot_Burgwies_2011-08-10_13-33-20_ShiftN2.jpg"
+   }
+  },
+  {
+   "id": "w30924953",
+   "name": {
+    "de": "Völkerkundemuseum der Universität Zürich",
+    "tr": "Völkerkundemuseum der Universität Zürich",
+    "en": "Ethnographic Museum of the University of Zurich"
+   },
+   "lat": 47.37083,
+   "lon": 8.53436,
+   "cats": [
+    "museum"
+   ],
+   "pop": 56,
+   "visit": 90,
+   "hours": "Tu-We,Fr 10:00-17:00; Th 10:00-19:00; Sa 14:00-17:00; Su 11:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.musethno.uzh.ch/",
+   "wikidata": "Q2536345",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Ausstellungseinblick-VMZ.jpg/960px-Ausstellungseinblick-VMZ.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Kathrin Leuenberger",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ausstellungseinblick-VMZ.jpg"
+   }
+  },
+  {
+   "id": "w33854803",
+   "name": {
+    "de": "Predigerkirche",
+    "tr": "Predigerkirche",
+    "en": "preachers church"
+   },
+   "lat": 47.37389,
+   "lon": 8.54549,
+   "cats": [
+    "religion"
+   ],
+   "pop": 66,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.predigerkirche.ch/",
+   "wikidata": "Q18648709",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Predigerkirche_in_Z%C3%BCrich.jpg/960px-Predigerkirche_in_Z%C3%BCrich.jpg",
+    "w": 800,
+    "h": 1066,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Predigerkirche_in_Z%C3%BCrich.jpg"
+   }
+  },
+  {
+   "id": "n1855509127",
+   "name": {
+    "de": "Zoologisches Museum der Universität Zürich",
+    "tr": "Naturhistorisches Museum",
+    "en": "Zoological museum of the university of Zurich"
+   },
+   "lat": 47.37518,
+   "lon": 8.54796,
+   "cats": [
+    "museum"
+   ],
+   "pop": 30,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00; Th 10:00-17:00,17:30-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ],
+     [
+      1050,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.nmz.uzh.ch/",
+   "wikidata": "Q220270",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Universit%C3%A4t_Z%C3%BCrich_-_Biologisches_Institut_%26_Zoologisches_Museum_2011-08-06_18-23-20_ShiftN.jpg/960px-Universit%C3%A4t_Z%C3%BCrich_-_Biologisches_Institut_%26_Zoologisches_Museum_2011-08-06_18-23-20_ShiftN.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Roland zh",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Universit%C3%A4t_Z%C3%BCrich_-_Biologisches_Institut_%26_Zoologisches_Museum_2011-08-06_18-23-20_ShiftN.jpg"
+   }
+  },
+  {
+   "id": "n4191882104",
+   "name": {
+    "de": "Stiftung SAPA",
+    "tr": "Stiftung SAPA",
+    "en": "SAPA Foundation"
+   },
+   "lat": 47.38836,
+   "lon": 8.52588,
+   "cats": [
+    "museum"
+   ],
+   "pop": 30,
+   "visit": 90,
+   "hours": "Tu,Th 10:00-16:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://sapa.swiss",
+   "wikidata": "Q50920401",
+   "img": null
+  },
+  {
+   "id": "n6499882199",
+   "name": {
+    "de": "Uhrenmuseum zum Rösli",
+    "tr": "Rösli Saat Müzesi",
+    "en": "Uhrenmuseum zum Rösli"
+   },
+   "lat": 47.39014,
+   "lon": 8.54436,
+   "cats": [
+    "museum"
+   ],
+   "pop": 50,
+   "visit": 90,
+   "hours": "Mo-Fr 13:30-17:30",
+   "week": [
+    [
+     [
+      810,
+      1050
+     ]
+    ],
+    [
+     [
+      810,
+      1050
+     ]
+    ],
+    [
+     [
+      810,
+      1050
+     ]
+    ],
+    [
+     [
+      810,
+      1050
+     ]
+    ],
+    [
+     [
+      810,
+      1050
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.uhrenmuseumroesli.ch",
+   "wikidata": "Q2474187",
+   "img": null
+  },
+  {
+   "id": "n10680040405",
+   "name": {
+    "de": "MoneyMuseum",
+    "tr": "MoneyMuseum",
+    "en": "MoneyMuseum"
+   },
+   "lat": 47.38881,
+   "lon": 8.55149,
+   "cats": [
+    "museum"
+   ],
+   "pop": 54,
+   "visit": 90,
+   "hours": "Th 10:00-18:00",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://moneymuseum.com/",
+   "wikidata": "Q24718649",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Money_museum_Hadlaubstrasse_Z%C3%BCrich.jpg/960px-Money_museum_Hadlaubstrasse_Z%C3%BCrich.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "albinfo",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Money_museum_Hadlaubstrasse_Z%C3%BCrich.jpg"
+   }
+  },
+  {
+   "id": "w5937142",
+   "name": {
+    "de": "Liebfrauenkirche",
+    "tr": "Liebfrauenkirche",
+    "en": "Liebfrauenkirche"
+   },
+   "lat": 47.3796,
+   "lon": 8.54507,
+   "cats": [
+    "religion"
+   ],
+   "pop": 62,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://liebfrauen.ch/",
+   "wikidata": "Q1823936",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Liebfrauenkirche_-_Lindenhof_2011-08-01_15-56-14_ShiftN.jpg/960px-Liebfrauenkirche_-_Lindenhof_2011-08-01_15-56-14_ShiftN.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Roland zh",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Liebfrauenkirche_-_Lindenhof_2011-08-01_15-56-14_ShiftN.jpg"
+   }
+  },
+  {
+   "id": "w5940133",
+   "name": {
+    "de": "Belvoirpark",
+    "tr": "Belvoirpark",
+    "en": "Villa Belvoir"
+   },
+   "lat": 47.35695,
+   "lon": 8.53348,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 57,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q816289",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Belvoirpark_2011-08-29_17-43-22.jpg/960px-Belvoirpark_2011-08-29_17-43-22.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "Roland zh",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Belvoirpark_2011-08-29_17-43-22.jpg"
+   }
+  },
+  {
+   "id": "w29709320",
+   "name": {
+    "de": "Sukkulenten-Sammlung Zürich",
+    "tr": "Sukkuletten-Sammlung Zürih",
+    "en": "Sukkulenten-Sammlung Zürich"
+   },
+   "lat": 47.35618,
+   "lon": 8.53508,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 54,
+   "visit": 60,
+   "hours": "Mo-Su,PH 09:00-16:30",
+   "week": [
+    [
+     [
+      540,
+      990
+     ]
+    ],
+    [
+     [
+      540,
+      990
+     ]
+    ],
+    [
+     [
+      540,
+      990
+     ]
+    ],
+    [
+     [
+      540,
+      990
+     ]
+    ],
+    [
+     [
+      540,
+      990
+     ]
+    ],
+    [
+     [
+      540,
+      990
+     ]
+    ],
+    [
+     [
+      540,
+      990
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.stadt-zuerich.ch/sukkulenten",
+   "wikidata": "Q2364115",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Sukkulentensammlung_-_Mythenquai_Z%C3%BCrich_2011-03-23_14-15-56_ShiftN.jpg/960px-Sukkulentensammlung_-_Mythenquai_Z%C3%BCrich_2011-03-23_14-15-56_ShiftN.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Roland zh",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sukkulentensammlung_-_Mythenquai_Z%C3%BCrich_2011-03-23_14-15-56_ShiftN.jpg"
+   }
+  },
+  {
+   "id": "w80338523",
+   "name": {
+    "de": "Synagoge",
+    "tr": "Synagoge ICZ Löwenstrasse",
+    "en": "Synagoge"
+   },
+   "lat": 47.37345,
+   "lon": 8.53513,
+   "cats": [
+    "religion"
+   ],
+   "pop": 63,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.icz.org",
+   "wikidata": "Q21029727",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Synagoge_Z%C3%BCrich_-_L%C3%B6wenstrasse_2011-08-12_15-07-02_ShiftN2.jpg/960px-Synagoge_Z%C3%BCrich_-_L%C3%B6wenstrasse_2011-08-12_15-07-02_ShiftN2.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Roland zh",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Synagoge_Z%C3%BCrich_-_L%C3%B6wenstrasse_2011-08-12_15-07-02_ShiftN2.jpg"
+   }
+  },
+  {
+   "id": "w87680819",
+   "name": {
+    "de": "Irchelpark",
+    "tr": "Irchelpark",
+    "en": "Irchelpark"
+   },
+   "lat": 47.3981,
+   "lon": 8.5445,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 57,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q960186",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Irchelpark_2010-06-18_20-32-16.JPG/960px-Irchelpark_2010-06-18_20-32-16.JPG",
+    "w": 800,
+    "h": 531,
+    "by": "Roland zh",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Irchelpark_2010-06-18_20-32-16.JPG"
+   }
+  },
+  {
+   "id": "w88798224",
+   "name": {
+    "de": "NONAM Nordamerika Native Museum",
+    "tr": "Nordamerika Native Museum NONAM",
+    "en": "North American Native Museum"
+   },
+   "lat": 47.34702,
+   "lon": 8.56561,
+   "cats": [
+    "museum"
+   ],
+   "pop": 56,
+   "visit": 90,
+   "hours": "Tu-Sa 13:00-17:00; Su 11:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.stadt-zuerich.ch/nonam/de.html",
+   "wikidata": "Q1997549",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Museum_NONAM_in_Z%C3%BCrich.jpg/960px-Museum_NONAM_in_Z%C3%BCrich.jpg",
+    "w": 800,
+    "h": 1013,
+    "by": "Michael Gäbler",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_NONAM_in_Z%C3%BCrich.jpg"
+   }
+  },
+  {
+   "id": "w169980503",
+   "name": {
+    "de": "Volière",
+    "tr": "Volière",
+    "en": "Voliere Zürich"
+   },
+   "lat": 47.36233,
+   "lon": 8.53569,
+   "cats": [
+    "park"
+   ],
+   "pop": 53,
+   "visit": 45,
+   "hours": "Tu-Su 10:00-12:00,14:00-16:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      840,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      840,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      840,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      840,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      840,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      840,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.voliere.ch/",
+   "wikidata": "Q18689545",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Arboretum_Z%C3%BCrich_-_Voliere_2012-03-28_15-25-40_%28P7000%29.JPG/960px-Arboretum_Z%C3%BCrich_-_Voliere_2012-03-28_15-25-40_%28P7000%29.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Roland zh",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arboretum_Z%C3%BCrich_-_Voliere_2012-03-28_15-25-40_(P7000).JPG"
+   }
+  },
+  {
+   "id": "n322796194",
+   "name": {
+    "de": "Zivilschutz-Museum",
+    "tr": "Zivilschutzmuseum",
+    "en": "Zivilschutz-Museum"
+   },
+   "lat": 47.39196,
+   "lon": 8.52698,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Sa[1] 14:00-16:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      840,
+      960
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.stadt-zuerich.ch/pd/de/index/schutz_u_rettung_zuerich/zivilschutz/zivilschutz-museum.html",
+   "wikidata": "Q206929",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Zivilschutzmuseum_Eingang.JPG/960px-Zivilschutzmuseum_Eingang.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Paebi",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zivilschutzmuseum_Eingang.JPG"
+   }
+  },
+  {
+   "id": "n489786062",
+   "name": {
+    "de": "Uhrenmuseum Beyer",
+    "tr": "Uhrenmuseum Beyer Zürich",
+    "en": "Uhrenmuseum Beyer"
+   },
+   "lat": 47.37092,
+   "lon": 8.53854,
+   "cats": [
+    "museum"
+   ],
+   "pop": 55,
+   "visit": 90,
+   "hours": "Mo-Fr 14:00-18:00",
+   "week": [
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.beyer-ch.com/de/uhrenmuseum/",
+   "wikidata": "Q7878010",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/77/Pendule_Sympathique.jpg",
+    "w": 800,
+    "h": 938,
+    "by": "Horology at English Wikipedia",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pendule_Sympathique.jpg"
+   }
+  },
+  {
+   "id": "n2326150629",
+   "name": {
+    "de": "FocusTerra",
+    "tr": "Focus Terra",
+    "en": "fo­cusTer­ra"
+   },
+   "lat": 47.37836,
+   "lon": 8.54746,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Mo-Fr 09:00-17:00; Su 10:00-16:00; Sa off",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://focusterra.ethz.ch/",
+   "wikidata": "Q27490233",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/FocusTerra_Innenansicht.jpg/960px-FocusTerra_Innenansicht.jpg",
+    "w": 800,
+    "h": 536,
+    "by": "ETH-Bibliothek",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:FocusTerra_Innenansicht.jpg"
+   }
+  },
+  {
+   "id": "n2959909845",
+   "name": {
+    "de": "Thomas-Mann-Archiv",
+    "tr": "Thomas-Mann-Archiv",
+    "en": "Thomas Mann Archives"
+   },
+   "lat": 47.37592,
+   "lon": 8.54803,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://tma.ethz.ch/",
+   "wikidata": "Q27490316",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Thomans_Mann_Archiv_4_Kopie.jpg/960px-Thomans_Mann_Archiv_4_Kopie.jpg",
+    "w": 800,
+    "h": 449,
+    "by": "Juerg.hug",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Thomans_Mann_Archiv_4_Kopie.jpg"
+   }
+  },
+  {
+   "id": "n4938375428",
+   "name": {
+    "de": "Schweizer Finanzmuseum",
+    "tr": "Schweizer Finanzmuseum",
+    "en": "Swiss Finance Museum"
+   },
+   "lat": 47.39152,
+   "lon": 8.50684,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.finanzmuseum.ch/",
+   "wikidata": "Q44259711",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Swiss_Finance_Museum_interior.jpg/960px-Swiss_Finance_Museum_interior.jpg",
+    "w": 800,
+    "h": 602,
+    "by": "Sdkb",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Swiss_Finance_Museum_interior.jpg"
+   }
+  },
+  {
+   "id": "n5543639586",
+   "name": {
+    "de": "Museum Strauhof Literaturausstellungen",
+    "tr": "Museum Strauhof",
+    "en": "Museum Strauhof"
+   },
+   "lat": 47.37172,
+   "lon": 8.54002,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "We 12:00-18:00; Th 12:00-00:00; Fr 12:00-18:00; Sa-Su 11:00-17:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1440
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://strauhof.ch/",
+   "wikidata": "Q27490264",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/04_Stauhof_2015_Mars_%C2%A9_Gataric-Fotografie_.jpg/960px-04_Stauhof_2015_Mars_%C2%A9_Gataric-Fotografie_.jpg",
+    "w": 800,
+    "h": 926,
+    "by": "Augustwriter",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:04_Stauhof_2015_Mars_%C2%A9_Gataric-Fotografie_.jpg"
+   }
+  },
+  {
+   "id": "n6499882200",
+   "name": {
+    "de": "Moulagenmuseum",
+    "tr": "Moulagen Müzesi",
+    "en": "museum of wax moulages"
+   },
+   "lat": 47.38042,
+   "lon": 8.5486,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "We 14:00-18:00; Sa 13:00-17:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.moulagen.uzh.ch",
+   "wikidata": "Q16186067",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Hauttuberkolose_Mulage.jpg/960px-Hauttuberkolose_Mulage.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Paebi",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hauttuberkolose_Mulage.jpg"
+   }
+  },
+  {
+   "id": "n9291427950",
+   "name": {
+    "de": "Mühle Tiefenbrunnen",
+    "tr": "Mühlerama",
+    "en": "Mühle Tiefenbrunnen"
+   },
+   "lat": 47.35157,
+   "lon": 8.56107,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Tu-Sa 14:00-18:00; We 14:00-21:00; Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1260
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.muehlerama.ch/",
+   "wikidata": "Q1958386",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/M%C3%BChle_Tiefenbrunnen_2011-08-21_13-21-40_ShiftN.jpg/960px-M%C3%BChle_Tiefenbrunnen_2011-08-21_13-21-40_ShiftN.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Roland zh",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%BChle_Tiefenbrunnen_2011-08-21_13-21-40_ShiftN.jpg"
+   }
+  },
+  {
+   "id": "w33856876",
+   "name": {
+    "de": "Gustav-Ammann-Park",
+    "tr": "Gustav-Ammann-Park",
+    "en": "Gustav-Ammann-Park"
+   },
+   "lat": 47.41126,
+   "lon": 8.5345,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 47,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1555480",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Gustav-Ammann-Park.JPG/960px-Gustav-Ammann-Park.JPG",
+    "w": 800,
+    "h": 449,
+    "by": "Juerg.hug",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gustav-Ammann-Park.JPG"
+   }
+  },
+  {
+   "id": "w38098975",
+   "name": {
+    "de": "Bauschänzli",
+    "tr": "Bauschänzli",
+    "en": "Bauschänzli"
+   },
+   "lat": 47.36786,
+   "lon": 8.54239,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 54,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://bauschaenzli.com/",
+   "wikidata": "Q811859",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Bausch%C3%A4nzli_-_Stadthausquai_-_Limmat_-_Grossm%C3%BCnster_-_Limmatquai_-_Quaibr%C3%BCcke_2012-07-30_09-01-26.JPG/960px-Bausch%C3%A4nzli_-_Stadthausquai_-_Limmat_-_Grossm%C3%BCnster_-_Limmatquai_-_Quaibr%C3%BCcke_2012-07-30_09-01-26.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Roland zh",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bausch%C3%A4nzli_-_Stadthausquai_-_Limmat_-_Grossm%C3%BCnster_-_Limmatquai_-_Quaibr%C3%BCcke_2012-07-30_09-01-26.JPG"
+   }
+  },
+  {
+   "id": "w113308557",
+   "name": {
+    "de": "Johann Jacobs Museum",
+    "tr": "Johann Jacobs Museum",
+    "en": "Johann Jacobs Museum"
+   },
+   "lat": 47.3597,
+   "lon": 8.54806,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Tu 16:00-21:00; Sa, Su 11:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      960,
+      1260
+     ]
+    ],
+    [],
+    [],
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.johannjacobs.com/",
+   "wikidata": "Q27490245",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Johann_Jacobs_Museum_Z%C3%BCrich.jpg/960px-Johann_Jacobs_Museum_Z%C3%BCrich.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Rudolf H. Boettcher",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Johann_Jacobs_Museum_Z%C3%BCrich.jpg"
+   }
+  },
+  {
+   "id": "w389892161",
+   "name": {
+    "de": "Reformierte Kirche Höngg",
+    "tr": "Kirche Höngg",
+    "en": "Alte Kirche Höngg"
+   },
+   "lat": 47.40154,
+   "lon": 8.49689,
+   "cats": [
+    "religion"
+   ],
+   "pop": 49,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.refhoengg.ch/",
+   "wikidata": "Q15179562",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Zuerich_Hoengg_Kirche_sued.jpg/960px-Zuerich_Hoengg_Kirche_sued.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zuerich_Hoengg_Kirche_sued.jpg"
+   }
+  },
+  {
+   "id": "w589605486",
+   "name": {
+    "de": "KULTURAMA Museum des Menschen",
+    "tr": "Kulturama",
+    "en": "Kulturama"
+   },
+   "lat": 47.36872,
+   "lon": 8.55561,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Tu,Th-Fr 13:00-17:00; We 13:00-20:00; Sa-Su 09:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1200
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.kulturama.ch/",
+   "wikidata": "Q1791619",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Kulturame_Museum_5.jpg/960px-Kulturame_Museum_5.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Tiia Monto",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kulturame_Museum_5.jpg"
+   }
+  },
+  {
+   "id": "n104312901",
+   "name": {
+    "de": "Synagoge Agudas Achim",
+    "tr": "Synagoge Agudas Achim",
+    "en": "Agudas Achim Synagogue"
+   },
+   "lat": 47.37194,
+   "lon": 8.52087,
+   "cats": [
+    "religion"
+   ],
+   "pop": 23,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1770289",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Synagoge_Agudas_Achim.jpg/960px-Synagoge_Agudas_Achim.jpg",
+    "w": 800,
+    "h": 626,
+    "by": "Cmdr Zod",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Synagoge_Agudas_Achim.jpg"
+   }
+  },
+  {
+   "id": "n2456775289",
+   "name": {
+    "de": "Blindekuh",
+    "tr": "blindekuh",
+    "en": "blindekuh"
+   },
+   "lat": 47.35833,
+   "lon": 8.55716,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 52,
+   "visit": 75,
+   "hours": "Tu-Sa 18:00-22:00; Su 17:30-22:00; Mo off",
+   "week": [
+    [],
+    [
+     [
+      1080,
+      1320
+     ]
+    ],
+    [
+     [
+      1080,
+      1320
+     ]
+    ],
+    [
+     [
+      1080,
+      1320
+     ]
+    ],
+    [
+     [
+      1080,
+      1320
+     ]
+    ],
+    [
+     [
+      1080,
+      1320
+     ]
+    ],
+    [
+     [
+      1050,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.blindekuh.ch/",
+   "wikidata": "Q884224",
+   "img": null
+  },
+  {
+   "id": "w4743823",
+   "name": {
+    "de": "Bäckeranlage",
+    "tr": "Bäckeranlage",
+    "en": "Bäckeranlage"
+   },
+   "lat": 47.37782,
+   "lon": 8.52361,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 23,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1018919",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/B%C3%A4ckeranlage_-_2014-09-23_-_Bild_2.JPG/960px-B%C3%A4ckeranlage_-_2014-09-23_-_Bild_2.JPG",
+    "w": 800,
+    "h": 531,
+    "by": "Micha L. Rieser",
+    "lic": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:B%C3%A4ckeranlage_-_2014-09-23_-_Bild_2.JPG"
+   }
+  },
+  {
+   "id": "w27365266",
+   "name": {
+    "de": "Hardturm",
+    "tr": "Hardturm",
+    "en": "Hardturm"
+   },
+   "lat": 47.39402,
+   "lon": 8.51375,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 23,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1585183",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Hardturm_suedost.jpg/960px-Hardturm_suedost.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Ikiwaner",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hardturm_suedost.jpg"
+   }
+  },
+  {
+   "id": "w95426745",
+   "name": {
+    "de": "Stefanskirche Hirzenbach",
+    "tr": "Stefanskirche",
+    "en": "Stefanskirche Hirzenbach"
+   },
+   "lat": 47.40156,
+   "lon": 8.58531,
+   "cats": [
+    "religion"
+   ],
+   "pop": 23,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20820575",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Stefanskirche_Hirzenbach_Detail_Turm.JPG/960px-Stefanskirche_Hirzenbach_Detail_Turm.JPG",
+    "w": 800,
+    "h": 1200,
+    "by": "Charly Bernasconi",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stefanskirche_Hirzenbach_Detail_Turm.JPG"
+   }
+  },
+  {
+   "id": "w103945550",
+   "name": {
+    "de": "Museum Bellerive",
+    "tr": "ZAZ Bellerive Zentrum Architektur",
+    "en": "Museum Bellerive"
+   },
+   "lat": 47.35648,
+   "lon": 8.54997,
+   "cats": [
+    "museum"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": "We-Su 14:00 - 18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.zaz-bellerive.ch/",
+   "wikidata": "Q27490261",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Museum_Bellerive_-_Seefeldquai_2013-04-01_17-28-00_ShiftN.jpg/960px-Museum_Bellerive_-_Seefeldquai_2013-04-01_17-28-00_ShiftN.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Roland zh",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_Bellerive_-_Seefeldquai_2013-04-01_17-28-00_ShiftN.jpg"
+   }
+  },
+  {
+   "id": "w124012397",
+   "name": {
+    "de": "Hare-Krishna-Tempel Zürich",
+    "tr": "Hare Krishna Tempel",
+    "en": "Hare Krishna Tempel"
+   },
+   "lat": 47.37261,
+   "lon": 8.56291,
+   "cats": [
+    "religion"
+   ],
+   "pop": 23,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1585238",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/4a/HareKrishnaTempel.jpg",
+    "w": 800,
+    "h": 510,
+    "by": "Al-qamar",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:HareKrishnaTempel.jpg"
+   }
+  },
+  {
+   "id": "n268467807",
+   "name": {
+    "de": "Kronenhalle",
+    "tr": "Kronenhalle",
+    "en": "Kronenhalle"
+   },
+   "lat": 47.36755,
+   "lon": 8.54572,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 49,
+   "visit": 75,
+   "hours": "Mo-Su 12:00-24:00",
+   "week": [
+    [
+     [
+      720,
+      1440
+     ]
+    ],
+    [
+     [
+      720,
+      1440
+     ]
+    ],
+    [
+     [
+      720,
+      1440
+     ]
+    ],
+    [
+     [
+      720,
+      1440
+     ]
+    ],
+    [
+     [
+      720,
+      1440
+     ]
+    ],
+    [
+     [
+      720,
+      1440
+     ]
+    ],
+    [
+     [
+      720,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.kronenhalle.com",
+   "wikidata": "Q1789864",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Z%C3%BCrich_Switzerland-Kronenhalle-Zurich-01.jpg/960px-Z%C3%BCrich_Switzerland-Kronenhalle-Zurich-01.jpg",
+    "w": 800,
+    "h": 571,
+    "by": "CEphoto, Uwe Aranas",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_Switzerland-Kronenhalle-Zurich-01.jpg"
+   }
+  },
+  {
+   "id": "n270938371",
+   "name": {
+    "de": "Zunfthaus zur Waag",
+    "tr": "Zunfthaus zur Waag",
+    "en": "Zunfthaus zur Waag"
+   },
+   "lat": 47.37024,
+   "lon": 8.54031,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 43,
+   "visit": 75,
+   "hours": "Mo-Sa 11:30-14:00, 18:00-22:00; Nov-Dec Su 11:30-14:00",
+   "week": [
+    [
+     [
+      690,
+      840
+     ],
+     [
+      1080,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      840
+     ],
+     [
+      1080,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      840
+     ],
+     [
+      1080,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      840
+     ],
+     [
+      1080,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      840
+     ],
+     [
+      1080,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      840
+     ],
+     [
+      1080,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://zunfthaus-zur-waag.ch/",
+   "wikidata": "Q9392139",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Zunfthaus_Waag.jpg/960px-Zunfthaus_Waag.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "sidonius 08:00, 12 June 2006 (UTC)",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Zunfthaus_Waag.jpg"
+   }
+  },
+  {
+   "id": "n423795654",
+   "name": {
+    "de": "Ortsmuseum Höngg",
+    "tr": "Ortsmuseum Höngg",
+    "en": "Ortsmuseum Höngg"
+   },
+   "lat": 47.40308,
+   "lon": 8.50018,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Su 14:00-16:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      840,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://museum-hoengg.ch/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n693318547",
+   "name": {
+    "de": "WOW Museum",
+    "tr": "WOW Museum",
+    "en": "WOW Museum"
+   },
+   "lat": 47.37502,
+   "lon": 8.54033,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Mo,We-Th 10:00-20:00; Tu off; Fr 10:00-22:00; Sa 09:00-22:00; Su 09:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.wow-museum.ch/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n897548693",
+   "name": {
+    "de": "Krattenturm",
+    "tr": "Krattenturm",
+    "en": "Krattenturm"
+   },
+   "lat": 47.39199,
+   "lon": 8.55685,
+   "cats": [
+    "history"
+   ],
+   "pop": 18,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q102291634",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Krattenturm1.jpg/960px-Krattenturm1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Aquilo555",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Krattenturm1.jpg"
+   }
+  },
+  {
+   "id": "n1115159416",
+   "name": {
+    "de": "Galerie Gmurzynska",
+    "tr": "Galerie Gmurzynska",
+    "en": "Galerie Gmurzynska"
+   },
+   "lat": 47.36945,
+   "lon": 8.53895,
+   "cats": [
+    "art"
+   ],
+   "pop": 48,
+   "visit": 75,
+   "hours": "Mo-Fr 10:00-18:30; Sa 10:00-16:00",
+   "week": [
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.gmurzynska.com/",
+   "wikidata": "Q5518446",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Galerie_Gmurzynska_in_Paradeplatz%2C_Zurich..tif/lossy-page1-960px-Galerie_Gmurzynska_in_Paradeplatz%2C_Zurich..tif.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Gmurzynska",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Galerie_Gmurzynska_in_Paradeplatz,_Zurich..tif"
+   }
+  },
+  {
+   "id": "n1358175519",
+   "name": {
+    "de": "Burg Friesenberg",
+    "tr": "Burgruine Friesenberg",
+    "en": "Burg Friesenberg"
+   },
+   "lat": 47.35817,
+   "lon": 8.49392,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 18,
+   "visit": 120,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1011875",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Z%C3%BCrich_-_Uetliberg_Friesenburg_Portikus.jpg/960px-Z%C3%BCrich_-_Uetliberg_Friesenburg_Portikus.jpg",
+    "w": 800,
+    "h": 599,
+    "by": "Roland zh, upload on 12. Februar 2009",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_-_Uetliberg_Friesenburg_Portikus.jpg"
+   }
+  },
+  {
+   "id": "n1972940287",
+   "name": {
+    "de": "Ortsmuseum Schwamendingen",
+    "tr": "Ortsmuseum Schwamendingen",
+    "en": "Ortsmuseum Schwamendingen"
+   },
+   "lat": 47.40113,
+   "lon": 8.57815,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Su[1] 10:00-12:00,15:00-17:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      900,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.schwamendingen.info/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3854575757",
+   "name": {
+    "de": "Monte Diggelmann",
+    "tr": "Monte Diggelmann",
+    "en": "Monte Diggelmann"
+   },
+   "lat": 47.39326,
+   "lon": 8.54954,
+   "cats": [
+    "view"
+   ],
+   "pop": 18,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q111471775",
+   "img": null
+  },
+  {
+   "id": "n4424615152",
+   "name": {
+    "de": "Bahnhofkirche Zürich",
+    "tr": "Bahnhofkirche",
+    "en": "Station Church"
+   },
+   "lat": 47.37804,
+   "lon": 8.54029,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.bahnhofkirche.ch/",
+   "wikidata": "Q801699",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Z%C3%BCrich_Wikipedia-Sommerfest_2010_1000936.jpg/960px-Z%C3%BCrich_Wikipedia-Sommerfest_2010_1000936.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Flominator (talk)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_Wikipedia-Sommerfest_2010_1000936.jpg"
+   }
+  },
+  {
+   "id": "n5347227007",
+   "name": {
+    "de": "The Jeans Museum",
+    "tr": "The Jeans Museum",
+    "en": "The Jeans Museum"
+   },
+   "lat": 47.37369,
+   "lon": 8.52265,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "\"Reservation by phone or e-mail\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://jeansmuseum.org/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6517065867",
+   "name": {
+    "de": "Heimatschutzzentrum in der Villa Patumbah",
+    "tr": "Heimatschutzzentrum in der Villa Patumbah",
+    "en": "Heimatschutzzentrum in der Villa Patumbah"
+   },
+   "lat": 47.35694,
+   "lon": 8.55974,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "We,Fr,Sa 14:00-17:00; Th,Su 12:00-17:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.heimatschutzzentrum.ch/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n7110839365",
+   "name": {
+    "de": "Burg Uetliburg",
+    "tr": "Burgstelle Uetliburg - Innere Wälle",
+    "en": "Burg Uetliburg"
+   },
+   "lat": 47.35039,
+   "lon": 8.49081,
+   "cats": [
+    "history"
+   ],
+   "pop": 18,
+   "visit": 40,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1014319",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/%C3%9Cetliburg_Herrliberger.jpg/960px-%C3%9Cetliburg_Herrliberger.jpg",
+    "w": 800,
+    "h": 625,
+    "by": "Melchior Füssli",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%9Cetliburg_Herrliberger.jpg"
+   }
+  },
+  {
+   "id": "n10680579405",
+   "name": {
+    "de": "Urania-Sternwarte Zürich",
+    "tr": "Urania Observatoire Zürich",
+    "en": "Urania Observatory Zürich"
+   },
+   "lat": 47.37431,
+   "lon": 8.53939,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Th-Sa 20:00-21:15",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      1200,
+      1275
+     ]
+    ],
+    [
+     [
+      1200,
+      1275
+     ]
+    ],
+    [
+     [
+      1200,
+      1275
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://urania-sternwarte.ch/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n11309285796",
+   "name": {
+    "de": "Schauplatz Brunngasse",
+    "tr": "Schauplatz Brunngasse",
+    "en": "Schauplatz Brunngasse"
+   },
+   "lat": 47.37315,
+   "lon": 8.54452,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.schauplatz-brunngasse.ch/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12495382014",
+   "name": {
+    "de": "FCZ Museum",
+    "tr": "FCZ Museum",
+    "en": "FCZ Museum"
+   },
+   "lat": 47.37717,
+   "lon": 8.53256,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-18:30; Sa 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.fcz.ch/pages/museum",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n14048330523",
+   "name": {
+    "de": "Science Pavilion UZH",
+    "tr": "Science Pavilion UZH",
+    "en": "Science Pavilion UZH"
+   },
+   "lat": 47.39784,
+   "lon": 8.54734,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Mo-Tu,Th-Su 12:00-17:00; We 12:00-18:00",
+   "week": [
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w5937205",
+   "name": {
+    "de": "St.-Jakobs-Kirche",
+    "tr": "St. Jakob",
+    "en": "St. Jakob church"
+   },
+   "lat": 47.37397,
+   "lon": 8.52901,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1337473",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Stjakobzh01.jpg",
+    "w": 800,
+    "h": 1066,
+    "by": "Michael Caviglia",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Stjakobzh01.jpg"
+   }
+  },
+  {
+   "id": "w28660060",
+   "name": {
+    "de": "Kirche Enge",
+    "tr": "Kirche Enge",
+    "en": "Kirche Enge"
+   },
+   "lat": 47.36255,
+   "lon": 8.52969,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1742531",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Z%C3%BCrich_-_Kirche_Enge_-_March_2019_%281%29.jpg/960px-Z%C3%BCrich_-_Kirche_Enge_-_March_2019_%281%29.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Liridon",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_-_Kirche_Enge_-_March_2019_(1).jpg"
+   }
+  },
+  {
+   "id": "w28749846",
+   "name": {
+    "de": "St. Felix und Regula (Zürich-Hard)",
+    "tr": "Katholische Kirche St. Felix und Regula",
+    "en": "Katholische Kirche Felix und Regula"
+   },
+   "lat": 47.38105,
+   "lon": 8.51359,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q14537698",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Hard_-_Katholische_Kirche_Felix_%26_Regula_2011-08-16_16-09-30_ShiftN.jpg/960px-Hard_-_Katholische_Kirche_Felix_%26_Regula_2011-08-16_16-09-30_ShiftN.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Roland zh",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hard_-_Katholische_Kirche_Felix_%26_Regula_2011-08-16_16-09-30_ShiftN.jpg"
+   }
+  },
+  {
+   "id": "w30243676",
+   "name": {
+    "de": "Pauluskirche",
+    "tr": "Pauluskirche",
+    "en": "Pauluskirche"
+   },
+   "lat": 47.39418,
+   "lon": 8.54328,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1592337",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Zuerich_Pauluskirche.jpg/960px-Zuerich_Pauluskirche.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Ikiwaner",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zuerich_Pauluskirche.jpg"
+   }
+  },
+  {
+   "id": "w31896667",
+   "name": {
+    "de": "St. Peter und Paul",
+    "tr": "St. Peter und Paul",
+    "en": "St. Peter und Paul"
+   },
+   "lat": 47.37215,
+   "lon": 8.52774,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2322753",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Zuerich_Peter_Paul.jpg/960px-Zuerich_Peter_Paul.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Ikiwaner (talk)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zuerich_Peter_Paul.jpg"
+   }
+  },
+  {
+   "id": "w34105149",
+   "name": {
+    "de": "Andreaskirche (Zürich-Sihlfeld)",
+    "tr": "Andreaskirche",
+    "en": "Andreaskirche"
+   },
+   "lat": 47.37874,
+   "lon": 8.50169,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18616298",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Sihfeld_Kirche_01.JPG/960px-Sihfeld_Kirche_01.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Michael D. Schmid",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sihfeld_Kirche_01.JPG"
+   }
+  },
+  {
+   "id": "w37022716",
+   "name": {
+    "de": "Friedhof Forum",
+    "tr": "Friedhof Forum",
+    "en": "Friedhof Forum"
+   },
+   "lat": 47.37566,
+   "lon": 8.51074,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w42692466",
+   "name": {
+    "de": "Allerheiligen (Zürich-Neuaffoltern)",
+    "tr": "Allerheiligen",
+    "en": "Allerheiligen Zürich"
+   },
+   "lat": 47.40907,
+   "lon": 8.52941,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q14912221",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Allerheiligen_aussen.jpg/960px-Allerheiligen_aussen.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Charly Bernasconi",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Allerheiligen_aussen.jpg"
+   }
+  },
+  {
+   "id": "w42694673",
+   "name": {
+    "de": "Matthäuskirche (Zürich-Unterstrass)",
+    "tr": "Evangelische-reformierte Kirchgemeinde Matthäus",
+    "en": "Matthäuskirche Zürich"
+   },
+   "lat": 47.405,
+   "lon": 8.53366,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q21035578",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Matth%C3%A4uskirche_Z%C3%BCrich_Dachreiter.JPG/960px-Matth%C3%A4uskirche_Z%C3%BCrich_Dachreiter.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Charly Bernasconi",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Matth%C3%A4uskirche_Z%C3%BCrich_Dachreiter.JPG"
+   }
+  },
+  {
+   "id": "w46945171",
+   "name": {
+    "de": "Neue Kirche Wollishofen",
+    "tr": "Kirche Auf der Egg",
+    "en": "Kirche Auf der Egg (Zürich)"
+   },
+   "lat": 47.34194,
+   "lon": 8.53226,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18543012",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Kirche_Egg_Wollishofen.jpeg/960px-Kirche_Egg_Wollishofen.jpeg",
+    "w": 800,
+    "h": 584,
+    "by": "Adrian Michael",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kirche_Egg_Wollishofen.jpeg"
+   }
+  },
+  {
+   "id": "w58573502",
+   "name": {
+    "de": "Johanneskirche (Zürich-Industriequartier)",
+    "tr": "Johanneskirche",
+    "en": "Johanneskirche (Zürich)"
+   },
+   "lat": 47.3838,
+   "lon": 8.53344,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://johannes-kirche.ch",
+   "wikidata": "Q18602074",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Zuerich_Johannes-Kirche.jpg/960px-Zuerich_Johannes-Kirche.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Ikiwaner",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zuerich_Johannes-Kirche.jpg"
+   }
+  },
+  {
+   "id": "w60796258",
+   "name": {
+    "de": "Herz Jesu (Zürich-Oerlikon)",
+    "tr": "Kirche Herz Jesu",
+    "en": "Herz Jesu Zürich-Oerlikon"
+   },
+   "lat": 47.4068,
+   "lon": 8.55191,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q14538290",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Herz_Jesu_Oerlikon_%28aussen%29.JPG/960px-Herz_Jesu_Oerlikon_%28aussen%29.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Charly Bernasconi",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Herz_Jesu_Oerlikon_(aussen).JPG"
+   }
+  },
+  {
+   "id": "w61412467",
+   "name": {
+    "de": "Katholische Kirche St. Antonius",
+    "tr": "St. Anton",
+    "en": "St. Anthony Catholic Church"
+   },
+   "lat": 47.36548,
+   "lon": 8.55721,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q14538213",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/St._Anton_Z%C3%BCrich-Hottingen_Front.JPG/960px-St._Anton_Z%C3%BCrich-Hottingen_Front.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Charly Bernasconi",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Anton_Z%C3%BCrich-Hottingen_Front.JPG"
+   }
+  },
+  {
+   "id": "w61637101",
+   "name": {
+    "de": "Hl. Dreifaltigkeit (Zollikon)",
+    "tr": "Kirche Heilige Dreifaltigkeit",
+    "en": "Hl. Dreifaltigkeit"
+   },
+   "lat": 47.34244,
+   "lon": 8.57458,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15815692",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Dreifaltigkeit_Zollikon_aussen_nord.JPG/960px-Dreifaltigkeit_Zollikon_aussen_nord.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Charly Bernasconi",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dreifaltigkeit_Zollikon_aussen_nord.JPG"
+   }
+  },
+  {
+   "id": "w89578737",
+   "name": {
+    "de": "Alte Kirche Schwamendingen",
+    "tr": "Alte Kirche St. Niklaus",
+    "en": "Old Church of Schwamendingen"
+   },
+   "lat": 47.40366,
+   "lon": 8.57414,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q21035585",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Kirche_Schwamendingen_s%C3%BCdwest.JPG/960px-Kirche_Schwamendingen_s%C3%BCdwest.JPG",
+    "w": 800,
+    "h": 1200,
+    "by": "Charly Bernasconi",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kirche_Schwamendingen_s%C3%BCdwest.JPG"
+   }
+  },
+  {
+   "id": "w108447541",
+   "name": {
+    "de": "Reformierte Kirche Zürich-Unterstrass",
+    "tr": "Kirche Unterstrass",
+    "en": "Kirche Unterstrass"
+   },
+   "lat": 47.38738,
+   "lon": 8.54195,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.kirche-unterstrass.ch/",
+   "wikidata": "Q18596054",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Reformierte_Kirche_Unterstrass_04.JPG/960px-Reformierte_Kirche_Unterstrass_04.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Michael D. Schmid",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Reformierte_Kirche_Unterstrass_04.JPG"
+   }
+  },
+  {
+   "id": "w108459541",
+   "name": {
+    "de": "Christi-Auferstehungs-Kirche (Zürich)",
+    "tr": "Russisch-Orthodoxe Auferstehungskirche",
+    "en": "Russian Orthodox Church of the Resurrection"
+   },
+   "lat": 47.38248,
+   "lon": 8.54648,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.pravoslavie.ch/",
+   "wikidata": "Q66819486",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/50/4504.1000x800.jpg",
+    "w": 800,
+    "h": 578,
+    "by": "Фотограф",
+    "lic": "Copyrighted free use",
+    "page": "https://commons.wikimedia.org/wiki/File:4504.1000x800.jpg"
+   }
+  },
+  {
+   "id": "w181652250",
+   "name": {
+    "de": "Ortsmuseum Wiedikon",
+    "tr": "Ortsmuseum Wiedikon",
+    "en": "Ortsmuseum Wiedikon"
+   },
+   "lat": 47.36823,
+   "lon": 8.51946,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.ortsmuseum-wiedikon.ch/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w282345896",
+   "name": {
+    "de": "Museum Schweizer Hotellerie und Tourismus",
+    "tr": "Museum Schweizer Hotellerie und Tourismus",
+    "en": "Museum Schweizer Hotellerie und Tourismus"
+   },
+   "lat": 47.36934,
+   "lon": 8.54553,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "We,Fr 14:00-17:00; Sa 11:00-17:00; Su 11:00-13:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      840,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      780
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://zuercher-museen.ch/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w506741267",
+   "name": {
+    "de": "Kunsthaus Erweiterung",
+    "tr": "Kunsthaus Erweiterung",
+    "en": "Kunsthaus Erweiterung"
+   },
+   "lat": 47.37109,
+   "lon": 8.5491,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Tu,Fr-Su 10:00-18:00; We,Th 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q68323691",
+   "img": null
+  },
+  {
+   "id": "r12166496",
+   "name": {
+    "de": "Überbauung Grünau",
+    "tr": "Überbauung Grünau",
+    "en": "Überbauung Grünau"
+   },
+   "lat": 47.39629,
+   "lon": 8.4899,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 18,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q104698649",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/%C3%9Cberbauung_Gr%C3%BCnau_BAZ_157307_%28cropped%29.jpg/960px-%C3%9Cberbauung_Gr%C3%BCnau_BAZ_157307_%28cropped%29.jpg",
+    "w": 800,
+    "h": 516,
+    "by": "Desair Heinz Leuenberger",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%9Cberbauung_Gr%C3%BCnau_BAZ_157307_(cropped).jpg"
+   }
+  },
+  {
+   "id": "n119247298",
+   "name": {
+    "de": "Hiltl (Restaurant)",
+    "tr": "Haus Hiltl",
+    "en": "Hiltl Restaurant"
+   },
+   "lat": 47.3733,
+   "lon": 8.53675,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 12,
+   "visit": 75,
+   "hours": "Mo-We 07:00-22:00; Th-Fr 07:00-23:00; Sa 08:00-23:00; Su 10:00-22:00",
+   "week": [
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1380
+     ]
+    ],
+    [
+     [
+      420,
+      1380
+     ]
+    ],
+    [
+     [
+      480,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://hiltl.ch/",
+   "wikidata": "Q5764402",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Hiltl_Z%C3%BCrich.jpg/960px-Hiltl_Z%C3%BCrich.jpg",
+    "w": 800,
+    "h": 655,
+    "by": "Adrian Michael",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hiltl_Z%C3%BCrich.jpg"
+   }
+  },
+  {
+   "id": "w10753580",
+   "name": {
+    "de": "Pestalozzi-Anlage",
+    "tr": "Pestalozzianlage",
+    "en": "Pestalozziwiese"
+   },
+   "lat": 47.37558,
+   "lon": 8.53877,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 12,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1772465",
+   "img": null
+  },
+  {
+   "id": "n305674981",
+   "name": {
+    "de": "Bürkliplatz",
+    "tr": "Bürkliplatz",
+    "en": "Bürkliplatz"
+   },
+   "lat": 47.36615,
+   "lon": 8.54153,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n309750022",
+   "name": {
+    "de": "Quaibrücke",
+    "tr": "Quaibrücke",
+    "en": "Quaibrücke"
+   },
+   "lat": 47.36661,
+   "lon": 8.54238,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n315862440",
+   "name": {
+    "de": "EquiTable im Sankt Meinrad",
+    "tr": "EquiTable im Sankt Meinrad",
+    "en": "EquiTable im Sankt Meinrad"
+   },
+   "lat": 47.37786,
+   "lon": 8.52115,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Tu-Sa 18:30-24:00",
+   "week": [
+    [],
+    [
+     [
+      1110,
+      1440
+     ]
+    ],
+    [
+     [
+      1110,
+      1440
+     ]
+    ],
+    [
+     [
+      1110,
+      1440
+     ]
+    ],
+    [
+     [
+      1110,
+      1440
+     ]
+    ],
+    [
+     [
+      1110,
+      1440
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.equi-table.ch",
+   "wikidata": "Q90309502",
+   "img": null
+  },
+  {
+   "id": "n1031293132",
+   "name": {
+    "de": "Lindenhof",
+    "tr": "Lindenhof",
+    "en": "Lindenhof"
+   },
+   "lat": 47.37306,
+   "lon": 8.54139,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1503191337",
+   "name": {
+    "de": "nano - Raum für Kunst",
+    "tr": "nano - Raum für Kunst",
+    "en": "nano - Raum für Kunst"
+   },
+   "lat": 47.39363,
+   "lon": 8.5267,
+   "cats": [
+    "art"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://nano-raumfuerkunst.ch",
+   "wikidata": "Q124479467",
+   "img": null
+  },
+  {
+   "id": "n1584068320",
+   "name": {
+    "de": "Polyterrasse",
+    "tr": "Polyterrasse",
+    "en": "Polyterrasse"
+   },
+   "lat": 47.3761,
+   "lon": 8.54652,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3706821346",
+   "name": {
+    "de": "Pavillon",
+    "tr": "Pavillon",
+    "en": "Pavillon"
+   },
+   "lat": 47.36669,
+   "lon": 8.53943,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.aupavillon.ch/",
+   "wikidata": "Q89499922",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Z%C3%BCrich_-_Schanzengraben_IMG_0513.jpg/960px-Z%C3%BCrich_-_Schanzengraben_IMG_0513.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Roland zh, upload on 20. September 2009",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_-_Schanzengraben_IMG_0513.jpg"
+   }
+  },
+  {
+   "id": "n3854575000",
+   "name": {
+    "de": "Rigiblick",
+    "tr": "Rigiblick",
+    "en": "Rigiblick"
+   },
+   "lat": 47.38615,
+   "lon": 8.55433,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3932305575",
+   "name": {
+    "de": "Waid",
+    "tr": "Waid",
+    "en": "Waid"
+   },
+   "lat": 47.39961,
+   "lon": 8.51441,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4047751242",
+   "name": {
+    "de": "Flora-Ruchat-Roncati-Garten",
+    "tr": "Flora-Ruchat-Roncati-Garten",
+    "en": "Flora-Ruchat-Roncati-Garten"
+   },
+   "lat": 47.40935,
+   "lon": 8.50698,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q27330333",
+   "img": null
+  },
+  {
+   "id": "n4958366051",
+   "name": {
+    "de": "Seehof",
+    "tr": "Seehof",
+    "en": "Hotel Seehof"
+   },
+   "lat": 47.36431,
+   "lon": 8.54779,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q111874783",
+   "img": null
+  },
+  {
+   "id": "n5010158763",
+   "name": {
+    "de": "Hedwig Stünzi-Terasse",
+    "tr": "Hedwig Stünzi-Terasse",
+    "en": "Hedwig Stünzi-Terasse"
+   },
+   "lat": 47.3525,
+   "lon": 8.56463,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n5014587444",
+   "name": {
+    "de": "Vrenelisgärtli",
+    "tr": "Vrenelisgärtli",
+    "en": "Vrenelisgärtli"
+   },
+   "lat": 47.39138,
+   "lon": 8.55223,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n5267716256",
+   "name": {
+    "de": "Ornellaia",
+    "tr": "Ornellaia",
+    "en": "Ornellaia"
+   },
+   "lat": 47.37246,
+   "lon": 8.53769,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Mo-Sa 11:30-23:30",
+   "week": [
+    [
+     [
+      690,
+      1410
+     ]
+    ],
+    [
+     [
+      690,
+      1410
+     ]
+    ],
+    [
+     [
+      690,
+      1410
+     ]
+    ],
+    [
+     [
+      690,
+      1410
+     ]
+    ],
+    [
+     [
+      690,
+      1410
+     ]
+    ],
+    [
+     [
+      690,
+      1410
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.ristorante-ornellaia.ch/",
+   "wikidata": "Q90311837",
+   "img": null
+  },
+  {
+   "id": "n6027948548",
+   "name": {
+    "de": "Schiterburg",
+    "tr": "Burgstelle Schiterburg",
+    "en": "Schiterburg"
+   },
+   "lat": 47.39118,
+   "lon": 8.58658,
+   "cats": [
+    "history"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q104151558",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Schiterburg_bei_D%C3%BCbendorf%2C_oben.jpg/960px-Schiterburg_bei_D%C3%BCbendorf%2C_oben.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Huluk",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Schiterburg_bei_D%C3%BCbendorf,_oben.jpg"
+   }
+  },
+  {
+   "id": "n6028541063",
+   "name": {
+    "de": "Burgstelle Biberlinsburg",
+    "tr": "Burgstelle Biberlinsburg",
+    "en": "Burgstelle Biberlinsburg"
+   },
+   "lat": 47.36603,
+   "lon": 8.5782,
+   "cats": [
+    "history"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q104176636",
+   "img": null
+  },
+  {
+   "id": "n7423846036",
+   "name": {
+    "de": "Sodbrunnen",
+    "tr": "Sodbrunnen",
+    "en": "Sodbrunnen"
+   },
+   "lat": 47.37306,
+   "lon": 8.53957,
+   "cats": [
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q94701082",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Rennweg_Sodbrunnen_2.jpg/960px-Rennweg_Sodbrunnen_2.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Katja Hottingen",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rennweg_Sodbrunnen_2.jpg"
+   }
+  },
+  {
+   "id": "n7676120610",
+   "name": {
+    "de": "Safaribus",
+    "tr": "Safaribus",
+    "en": "Safaribus"
+   },
+   "lat": 47.38743,
+   "lon": 8.57987,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n10967823417",
+   "name": {
+    "de": "Karma International",
+    "tr": "Karma International",
+    "en": "Karma International"
+   },
+   "lat": 47.37091,
+   "lon": 8.52164,
+   "cats": [
+    "art"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "We-Fr 12:00-18:00; Sa 12:00-16:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://karmainternational.ch/",
+   "wikidata": "Q124479720",
+   "img": null
+  },
+  {
+   "id": "n11391982379",
+   "name": {
+    "de": "Galerie Rosenberg",
+    "tr": "Galerie Rosenberg",
+    "en": "Galerie Rosenberg"
+   },
+   "lat": 47.35461,
+   "lon": 8.55548,
+   "cats": [
+    "art"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Th-Fr 14:00-18:00; Sa 12:00-16:00",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://galerie-rosenberg.ch",
+   "wikidata": "Q124478903",
+   "img": null
+  },
+  {
+   "id": "n11592562428",
+   "name": {
+    "de": "Jedlitschka Gallery",
+    "tr": "Jedlitschka Gallery",
+    "en": "Jedlitschka Gallery"
+   },
+   "lat": 47.36247,
+   "lon": 8.55023,
+   "cats": [
+    "art"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Mo,Su off; Tu-Fr 11:00-18:00; Sa 11:00-14:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      840
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://jedlitschka-gallery.ch",
+   "wikidata": "Q124479453",
+   "img": null
+  },
+  {
+   "id": "n11608133255",
+   "name": {
+    "de": "sam scherrer contemporary",
+    "tr": "sam scherrer contemporary",
+    "en": "sam scherrer contemporary"
+   },
+   "lat": 47.36369,
+   "lon": 8.55334,
+   "cats": [
+    "art"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Tu-Fr 14:00-18:00; Sa 14:00-16:00; Mo-We \"jederzeit nach Vereinbarung / by appointment\"",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      960
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q124478600",
+   "img": null
+  },
+  {
+   "id": "n11608415098",
+   "name": {
+    "de": "Lullin + Ferrari",
+    "tr": "Lullin + Ferrari",
+    "en": "Lullin + Ferrari"
+   },
+   "lat": 47.38777,
+   "lon": 8.52747,
+   "cats": [
+    "art"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Tu-Fr 12:00-18:00; Sa 11:00-17:00 || \"or by appointment\"",
+   "week": [
+    [],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.lullinferrari.com/",
+   "wikidata": "Q124479364",
+   "img": null
+  },
+  {
+   "id": "n11608454406",
+   "name": {
+    "de": "Galerie Alex Schlesinger",
+    "tr": "Galerie Alex Schlesinger",
+    "en": "Galerie Alex Schlesinger"
+   },
+   "lat": 47.3678,
+   "lon": 8.53364,
+   "cats": [
+    "art"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Fr 13:00-18:00; Sa 12:00-16:00 || \"und nach Vereinbarung\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.alexschlesinger.ch/",
+   "wikidata": "Q124479401",
+   "img": null
+  },
+  {
+   "id": "n11608530438",
+   "name": {
+    "de": "Galerie König Büro",
+    "tr": "Galerie König Büro",
+    "en": "Galerie König Büro"
+   },
+   "lat": 47.36973,
+   "lon": 8.5099,
+   "cats": [
+    "art"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "We-Fr 12:00-18:00; Sa 12:00-16:00 || \"sowie nach Vereinbarung\"",
+   "week": [
+    [],
+    [],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://koenigbuero.ch/",
+   "wikidata": "Q124480411",
+   "img": null
+  },
+  {
+   "id": "n11612839889",
+   "name": {
+    "de": "Last Tango",
+    "tr": "Last Tango",
+    "en": "Last Tango"
+   },
+   "lat": 47.38884,
+   "lon": 8.52825,
+   "cats": [
+    "art"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Fr 15:00-18:00; Sa 12:00-18:00 || \"also open by appointment (Tue-Fri)\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      900,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.lasttango.info/",
+   "wikidata": "Q124504863",
+   "img": null
+  },
+  {
+   "id": "w24491481",
+   "name": {
+    "de": "Alfred-Altherr-Terrasse",
+    "tr": "Alfred-Altherr-Terrasse",
+    "en": "Alfred-Altherr-Terrasse"
+   },
+   "lat": 47.39509,
+   "lon": 8.55253,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q27330573",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Hornbeams_on_Alfred-Alther-Terrasse_%28Z%C3%BCrich%29%2C_seen_from_below_it.jpg/960px-Hornbeams_on_Alfred-Alther-Terrasse_%28Z%C3%BCrich%29%2C_seen_from_below_it.jpg",
+    "w": 800,
+    "h": 1199,
+    "by": "Balise42",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hornbeams_on_Alfred-Alther-Terrasse_(Z%C3%BCrich),_seen_from_below_it.jpg"
+   }
+  },
+  {
+   "id": "w28026430",
+   "name": {
+    "de": "Hermine-Raths-Garten",
+    "tr": "Hermine-Raths-Garten",
+    "en": "Hermine-Raths-Garten"
+   },
+   "lat": 47.40744,
+   "lon": 8.50842,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q27325565",
+   "img": null
+  },
+  {
+   "id": "w28854288",
+   "name": {
+    "de": "Wipkingerpark",
+    "tr": "Wipkingerpark",
+    "en": "Wipkingerpark"
+   },
+   "lat": 47.39248,
+   "lon": 8.52189,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q27328988",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Fachschule_f%C3%BCr_Hauswirtschaft_und_Lebensgestaltung_-_panoramio.jpg/960px-Fachschule_f%C3%BCr_Hauswirtschaft_und_Lebensgestaltung_-_panoramio.jpg",
+    "w": 800,
+    "h": 552,
+    "by": "Schölla Schwarz",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fachschule_f%C3%BCr_Hauswirtschaft_und_Lebensgestaltung_-_panoramio.jpg"
+   }
+  },
+  {
+   "id": "w34129797",
+   "name": {
+    "de": "Hardaupark",
+    "tr": "Hardaupark",
+    "en": "Hardaupark"
+   },
+   "lat": 47.3795,
+   "lon": 8.50957,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q27325549",
+   "img": null
+  },
+  {
+   "id": "w37065137",
+   "name": {
+    "de": "Bullingerhof",
+    "tr": "Bullingerhof",
+    "en": "Bullingerhof"
+   },
+   "lat": 47.37932,
+   "lon": 8.51322,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q27327278",
+   "img": null
+  },
+  {
+   "id": "w37726776",
+   "name": {
+    "de": "Stadelhoferplatz",
+    "tr": "Stadelhoferplatz",
+    "en": "Stadelhoferplatz"
+   },
+   "lat": 47.3661,
+   "lon": 8.54762,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q27329568",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Z%C3%BCrich_Stadelhofer_January_2026.jpg/960px-Z%C3%BCrich_Stadelhofer_January_2026.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Albinfo",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_Stadelhofer_January_2026.jpg"
+   }
+  },
+  {
+   "id": "w127124097",
+   "name": {
+    "de": "Zürileu",
+    "tr": "Zürileu",
+    "en": "Zürileu"
+   },
+   "lat": 47.35957,
+   "lon": 8.53711,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q27229672",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Z%C3%BCrich_-_Enge_-_Hafen_-_L%C3%B6wendenkmal_2010-08-21_18-57-20.JPG/960px-Z%C3%BCrich_-_Enge_-_Hafen_-_L%C3%B6wendenkmal_2010-08-21_18-57-20.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Roland zh",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrich_-_Enge_-_Hafen_-_L%C3%B6wendenkmal_2010-08-21_18-57-20.JPG"
+   }
+  }
+ ],
+ "fingerprint": "b5fc2f1177b8",
+ "updated": "2026-11-28"
+}

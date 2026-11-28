@@ -1,0 +1,7626 @@
+{
+ "slug": "budapest",
+ "country": "HU",
+ "tz": "Europe/Budapest",
+ "demo": false,
+ "name": {
+  "de": "Budapest",
+  "tr": "Budapeşte",
+  "en": "Budapest"
+ },
+ "center": [
+  47.5037,
+  19.0536
+ ],
+ "pois": [
+  {
+   "id": "r3199085",
+   "name": {
+    "de": "Parlamentsgebäude",
+    "tr": "Macaristan Parlamentosu",
+    "en": "Parliament Building"
+   },
+   "lat": 47.50709,
+   "lon": 19.04587,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 100,
+   "visit": 40,
+   "hours": "Mo-Fr 08:00-18:00; Sa-Su 08:00-16:00",
+   "week": [
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      960
+     ]
+    ],
+    [
+     [
+      480,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://latogatokozpont.parlament.hu",
+   "wikidata": "Q11819",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Budapest-Parliament-0001.jpg/960px-Budapest-Parliament-0001.jpg",
+    "w": 800,
+    "h": 592,
+    "by": "Source: User:Godot13 Derivative: User:MathKnight",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Budapest-Parliament-0001.jpg"
+   }
+  },
+  {
+   "id": "r6486918",
+   "name": {
+    "de": "Burgpalast",
+    "tr": "Budin Kalesi",
+    "en": "Buda Castle"
+   },
+   "lat": 47.49599,
+   "lon": 19.03956,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 96,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q46313",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/20190502_Zamek_w_Budapeszcie_0647_1862_DxO.jpg/960px-20190502_Zamek_w_Budapeszcie_0647_1862_DxO.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Jakub Hałun",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20190502_Zamek_w_Budapeszcie_0647_1862_DxO.jpg"
+   }
+  },
+  {
+   "id": "w197110386",
+   "name": {
+    "de": "Kettenbrücke",
+    "tr": "Széchenyi Köprüsü",
+    "en": "Széchenyi Chain Bridge"
+   },
+   "lat": 47.49899,
+   "lon": 19.04369,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 95,
+   "visit": 40,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q465534",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Budapest_-_Chain_Bridge_-_panoramio.jpg/960px-Budapest_-_Chain_Bridge_-_panoramio.jpg",
+    "w": 800,
+    "h": 528,
+    "by": "Alireza Javaheri",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Budapest_-_Chain_Bridge_-_panoramio.jpg"
+   }
+  },
+  {
+   "id": "r6411893",
+   "name": {
+    "de": "Heldenplatz",
+    "tr": "Kahramanlar Meydanı",
+    "en": "Heroes' Square"
+   },
+   "lat": 47.51488,
+   "lon": 19.07773,
+   "cats": [
+    "monument"
+   ],
+   "pop": 93,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q299973",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Heroes_Square_Budapest_2010_01.jpg/960px-Heroes_Square_Budapest_2010_01.jpg",
+    "w": 800,
+    "h": 495,
+    "by": "User:Sveter (Please credit as \"Petr Šmerkl, Wikipedia\" in case you use this outs",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Heroes_Square_Budapest_2010_01.jpg"
+   }
+  },
+  {
+   "id": "n5380124423",
+   "name": {
+    "de": "Aquincum",
+    "tr": "Aquincum",
+    "en": "Aquincum"
+   },
+   "lat": 47.54249,
+   "lon": 19.04053,
+   "cats": [
+    "history"
+   ],
+   "pop": 90,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q623345",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Polg%C3%A1rv%C3%A1ros1.jpg",
+    "w": 800,
+    "h": 1194,
+    "by": "Civertan",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Polg%C3%A1rv%C3%A1ros1.jpg"
+   }
+  },
+  {
+   "id": "w313947864",
+   "name": {
+    "de": "St.-Stephans-Basilika",
+    "tr": "Aziz Stefan Bazilikası",
+    "en": "St. Stephen's Basilica"
+   },
+   "lat": 47.50078,
+   "lon": 19.05401,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 94,
+   "visit": 30,
+   "hours": "Mo-Fr 09:00-17:00; Sa 09:00-13:00; Su 13:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.bazilika.biz/",
+   "wikidata": "Q338665",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/HUN-2015-Budapest-St._Stephen%27s_Basilica.jpg/960px-HUN-2015-Budapest-St._Stephen%27s_Basilica.jpg",
+    "w": 800,
+    "h": 1065,
+    "by": "Godot13",
+    "lic": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:HUN-2015-Budapest-St._Stephen%27s_Basilica.jpg"
+   }
+  },
+  {
+   "id": "w24000390",
+   "name": {
+    "de": "Ungarische Staatsoper",
+    "tr": "Macar Devlet Operası Konağı",
+    "en": "Hungarian State Opera House"
+   },
+   "lat": 47.50285,
+   "lon": 19.05817,
+   "cats": [
+    "monument"
+   ],
+   "pop": 88,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.opera.hu/",
+   "wikidata": "Q36833",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Hungarian_State_Opera_House_in_Budapest.jpg/960px-Hungarian_State_Opera_House_in_Budapest.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Jeremy Oakley",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hungarian_State_Opera_House_in_Budapest.jpg"
+   }
+  },
+  {
+   "id": "r11772",
+   "name": {
+    "de": "Ungarische Akademie der Wissenschaften",
+    "tr": "Macar Bilim Akademisi",
+    "en": "Hungarian Academy of Sciences"
+   },
+   "lat": 47.50126,
+   "lon": 19.04644,
+   "cats": [
+    "monument"
+   ],
+   "pop": 84,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://mta.hu/",
+   "wikidata": "Q265058",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Budapest%2C_Magyar_Tudom%C3%A1nyos_Akad%C3%A9mia_24.jpeg/960px-Budapest%2C_Magyar_Tudom%C3%A1nyos_Akad%C3%A9mia_24.jpeg",
+    "w": 800,
+    "h": 503,
+    "by": "Aisano",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Budapest,_Magyar_Tudom%C3%A1nyos_Akad%C3%A9mia_24.jpeg"
+   }
+  },
+  {
+   "id": "w25216718",
+   "name": {
+    "de": "Museum der Bildenden Künste",
+    "tr": "Güzel Sanatlar Müzesi (Budapeşte)",
+    "en": "Museum of Fine Arts"
+   },
+   "lat": 47.51622,
+   "lon": 19.0764,
+   "cats": [
+    "museum"
+   ],
+   "pop": 86,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.szepmuveszeti.hu/",
+   "wikidata": "Q840886",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Budapest_Fine_Arts_Museum_R01.jpg/960px-Budapest_Fine_Arts_Museum_R01.jpg",
+    "w": 800,
+    "h": 981,
+    "by": "Marc Ryckaert (MJJR)",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Budapest_Fine_Arts_Museum_R01.jpg"
+   }
+  },
+  {
+   "id": "w37135081",
+   "name": {
+    "de": "Matthiaskirche",
+    "tr": "Matthias Kilisesi",
+    "en": "Matthias Church"
+   },
+   "lat": 47.50201,
+   "lon": 19.03426,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 93,
+   "visit": 40,
+   "hours": "Mo-Sa 09:00-17:00; Su 13:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://plebania.matyas-templom.hu/",
+   "wikidata": "Q493133",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Matthias_Church%2C_Budapest%2C_2017.jpg/960px-Matthias_Church%2C_Budapest%2C_2017.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Stefan Schäfer, Lich",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Matthias_Church,_Budapest,_2017.jpg"
+   }
+  },
+  {
+   "id": "r11173422",
+   "name": {
+    "de": "Margareteninsel",
+    "tr": "Margaret Adası",
+    "en": "Margaret Island"
+   },
+   "lat": 47.52685,
+   "lon": 19.0484,
+   "cats": [
+    "park",
+    "nature",
+    "quarter"
+   ],
+   "pop": 88,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18816",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/19-10-03-Margarethenbr%C3%BCcke_und_Margaretheninsel-RalfR.jpg/960px-19-10-03-Margarethenbr%C3%BCcke_und_Margaretheninsel-RalfR.jpg",
+    "w": 800,
+    "h": 599,
+    "by": "Ralf Roletschek",
+    "lic": "CC BY-SA 1.0 fi",
+    "page": "https://commons.wikimedia.org/wiki/File:19-10-03-Margarethenbr%C3%BCcke_und_Margaretheninsel-RalfR.jpg"
+   }
+  },
+  {
+   "id": "r12963",
+   "name": {
+    "de": "Ungarisches Nationalmuseum",
+    "tr": "Macar Ulusal Müzesi",
+    "en": "Hungarian National Museum"
+   },
+   "lat": 47.49119,
+   "lon": 19.06293,
+   "cats": [
+    "museum"
+   ],
+   "pop": 84,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://mnm.hu/",
+   "wikidata": "Q914141",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/91/Magyar_Nemzeti_M%C3%BAzeum.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "hu:user:Pasztilla",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Magyar_Nemzeti_M%C3%BAzeum.jpg"
+   }
+  },
+  {
+   "id": "w223530620",
+   "name": {
+    "de": "Große Synagoge",
+    "tr": "Dohány Sokağı Sinagogu",
+    "en": "Dohány Street Synagogue"
+   },
+   "lat": 47.496,
+   "lon": 19.06072,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 90,
+   "visit": 30,
+   "hours": "Mar-Sep Su-Th 10:00-20:00; Mar-Oct Fr 10:00-16:00; Nov-Feb Su-Th 10:00-16:00; Nov-Feb Fr 10:00-14:00; Mar-Apr Su-Th 10:00-16:00; Oct Su-Th 10:00-16:00; Jan 01-04,Mar 01-Apr 27,Oct 01-26 10:00-17:30",
+   "week": [
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.dohany-zsinagoga.hu/",
+   "wikidata": "Q754397",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Synagogue-Budapest.jpg",
+    "w": 800,
+    "h": 723,
+    "by": "The original uploader was OsvátA at Hungarian Wikipedia.",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Synagogue-Budapest.jpg"
+   }
+  },
+  {
+   "id": "r11844",
+   "name": {
+    "de": "Ungarische Nationalbank",
+    "tr": "Macaristan Ulusal Bankası",
+    "en": "Hungarian National Bank"
+   },
+   "lat": 47.50361,
+   "lon": 19.05203,
+   "cats": [
+    "monument"
+   ],
+   "pop": 82,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.mnb.hu",
+   "wikidata": "Q774636",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Magyar_Nemzeti_Bank_%C3%A9p%C3%BClete%2C_Szabads%C3%A1g_t%C3%A9r_%C3%A9s_Hold_utca_sarok._-_2005%2C_Budapest.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Magyar_Nemzeti_Bank_%C3%A9p%C3%BClete,_Szabads%C3%A1g_t%C3%A9r_%C3%A9s_Hold_utca_sarok._-_2005,_Budapest.jpg"
+   }
+  },
+  {
+   "id": "r156392",
+   "name": {
+    "de": "Franz-Liszt-Musikakademie",
+    "tr": "Franz Liszt Müzik Akademisi",
+    "en": "Franz Liszt Academy of Music"
+   },
+   "lat": 47.50331,
+   "lon": 19.06461,
+   "cats": [
+    "monument"
+   ],
+   "pop": 81,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q847099",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Liszt_Ferenc_Zenem%C5%B1v%C3%A9szeti_Egyetem_2013-ban_fel%C3%BAj%C3%ADtott_homlokzata.JPG/960px-Liszt_Ferenc_Zenem%C5%B1v%C3%A9szeti_Egyetem_2013-ban_fel%C3%BAj%C3%ADtott_homlokzata.JPG",
+    "w": 800,
+    "h": 628,
+    "by": "Thaler",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Liszt_Ferenc_Zenem%C5%B1v%C3%A9szeti_Egyetem_2013-ban_fel%C3%BAj%C3%ADtott_homlokzata.JPG"
+   }
+  },
+  {
+   "id": "r2203495",
+   "name": {
+    "de": "Haus des Terrors",
+    "tr": "Terör Evi",
+    "en": "House of Terror"
+   },
+   "lat": 47.5069,
+   "lon": 19.06511,
+   "cats": [
+    "museum"
+   ],
+   "pop": 87,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.terrorhaza.hu/",
+   "wikidata": "Q372376",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Peace_March_for_Hungary_-_2013.10.23_%2870%29.JPG/960px-Peace_March_for_Hungary_-_2013.10.23_%2870%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Derzsi Elekes Andor",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Peace_March_for_Hungary_-_2013.10.23_(70).JPG"
+   }
+  },
+  {
+   "id": "n963923001",
+   "name": {
+    "de": "Gellértberg",
+    "tr": "Gellért Tepesi",
+    "en": "Gellért Hill"
+   },
+   "lat": 47.48692,
+   "lon": 19.04456,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 84,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q577122",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Gellert_hill.jpg/960px-Gellert_hill.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "kallerna",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gellert_hill.jpg"
+   }
+  },
+  {
+   "id": "r165910",
+   "name": {
+    "de": "Palais Sándor",
+    "tr": "Sándor Sarayı",
+    "en": "Sándor Palace"
+   },
+   "lat": 47.49797,
+   "lon": 19.03805,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 81,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q927806",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/S%C3%A1ndor-palota_naps%C3%BCt%C3%A9sben.jpg/960px-S%C3%A1ndor-palota_naps%C3%BCt%C3%A9sben.jpg",
+    "w": 800,
+    "h": 530,
+    "by": "Kontár Csaba Attila",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:S%C3%A1ndor-palota_naps%C3%BCt%C3%A9sben.jpg"
+   }
+  },
+  {
+   "id": "r13594890",
+   "name": {
+    "de": "Stadtwäldchen",
+    "tr": "Kent Parkı(Budapeşte)",
+    "en": "City Park"
+   },
+   "lat": 47.51458,
+   "lon": 19.08353,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 80,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q427016",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Vajdahunyad_Castle%2C_2011_Budape%C5%A1%C5%A5_0140.jpg/960px-Vajdahunyad_Castle%2C_2011_Budape%C5%A1%C5%A5_0140.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Dezidor",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vajdahunyad_Castle,_2011_Budape%C5%A1%C5%A5_0140.jpg"
+   }
+  },
+  {
+   "id": "w240902171",
+   "name": {
+    "de": "Museum für Angewandte Kunst",
+    "tr": "Budapeşte Uygulamalı Güzel Sanatlar Müzesi",
+    "en": "Museum of Applied Arts"
+   },
+   "lat": 47.48596,
+   "lon": 19.06807,
+   "cats": [
+    "museum"
+   ],
+   "pop": 76,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://imm.hu/",
+   "wikidata": "Q1088467",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Az_Iparm%C5%B1v%C3%A9szeti_M%C3%BAzeum_megnyit%C3%A1sa.png",
+    "w": 800,
+    "h": 439,
+    "by": "Géza Mirkovszky",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Az_Iparm%C5%B1v%C3%A9szeti_M%C3%BAzeum_megnyit%C3%A1sa.png"
+   }
+  },
+  {
+   "id": "n1488974596",
+   "name": {
+    "de": "Freiheitsstatue",
+    "tr": "Özgürlük Heykeli (Budapeşte)",
+    "en": "Liberty Statue"
+   },
+   "lat": 47.48674,
+   "lon": 19.04803,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 84,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q933182",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Budapest_Gell%C3%A9rt_socha_svobody_1.jpg/960px-Budapest_Gell%C3%A9rt_socha_svobody_1.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Karelj",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Budapest_Gell%C3%A9rt_socha_svobody_1.jpg"
+   }
+  },
+  {
+   "id": "w25216715",
+   "name": {
+    "de": "Kunsthalle",
+    "tr": "Sanat Salonu (Budapeşte)",
+    "en": "Palace of Art"
+   },
+   "lat": 47.51392,
+   "lon": 19.07884,
+   "cats": [
+    "museum"
+   ],
+   "pop": 73,
+   "visit": 90,
+   "hours": "Tu-We 10:00-18:00; Th 12:00-20:00; Fr-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mucsarnok.hu/",
+   "wikidata": "Q368537",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Palace_of_Art%2C_2013_Budapest_%28326%29_%2813228026303%29.jpg/960px-Palace_of_Art%2C_2013_Budapest_%28326%29_%2813228026303%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "xorge",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palace_of_Art,_2013_Budapest_(326)_(13228026303).jpg"
+   }
+  },
+  {
+   "id": "r19023",
+   "name": {
+    "de": "Széchenyi-Heilbad",
+    "tr": "Széchenyi termal hamamı",
+    "en": "Széchenyi Thermal Bath"
+   },
+   "lat": 47.51843,
+   "lon": 19.08225,
+   "cats": [
+    "monument"
+   ],
+   "pop": 84,
+   "visit": 25,
+   "hours": "Mo-Th 07:00-20:00; Fr 07:00-22:00; Sa,Su 08:00-20:00",
+   "week": [
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.szechenyifurdo.hu/",
+   "wikidata": "Q194783",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Budapest_Sz%C3%A9chenyi_Baths_R01.jpg/960px-Budapest_Sz%C3%A9chenyi_Baths_R01.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "Marc Ryckaert (MJJR)",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Budapest_Sz%C3%A9chenyi_Baths_R01.jpg"
+   }
+  },
+  {
+   "id": "n275019091",
+   "name": {
+    "de": "Schloss Vajdahunyad",
+    "tr": "Vajdahunyad Kalesi",
+    "en": "Vajdahunyad Castle"
+   },
+   "lat": 47.51535,
+   "lon": 19.08188,
+   "cats": [
+    "monument"
+   ],
+   "pop": 84,
+   "visit": 25,
+   "hours": "Mo-Fr 10:00-16:00; Sa-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.vajdahunyadcastle.com/",
+   "wikidata": "Q1092030",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Vajdahunyad_v%C3%A1ra_Budapest_September_2013.jpg/960px-Vajdahunyad_v%C3%A1ra_Budapest_September_2013.jpg",
+    "w": 800,
+    "h": 486,
+    "by": "Felix König",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vajdahunyad_v%C3%A1ra_Budapest_September_2013.jpg"
+   }
+  },
+  {
+   "id": "w24323859",
+   "name": {
+    "de": "Zentrale Markthalle",
+    "tr": "Büyük Market Hali",
+    "en": "Great Market Hall"
+   },
+   "lat": 47.4866,
+   "lon": 19.05887,
+   "cats": [
+    "monument",
+    "market",
+    "food"
+   ],
+   "pop": 82,
+   "visit": 45,
+   "hours": "Mo-Fr 06:00-18:00; Sa 06:00-16:00; Su 10:00-16:00",
+   "week": [
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://piaconline.hu/en/central-market-hall/",
+   "wikidata": "Q195344",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Budapest_-_K%C3%B6zponti_V%C3%A1s%C3%A1rcsarnok_%282%29.jpg/960px-Budapest_-_K%C3%B6zponti_V%C3%A1s%C3%A1rcsarnok_%282%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Fred Romero from Paris, France",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Budapest_-_K%C3%B6zponti_V%C3%A1s%C3%A1rcsarnok_(2).jpg"
+   }
+  },
+  {
+   "id": "r18232492",
+   "name": {
+    "de": "Óbuda-Insel",
+    "tr": "Óbuda Adası",
+    "en": "Óbuda Island"
+   },
+   "lat": 47.54894,
+   "lon": 19.05463,
+   "cats": [
+    "park",
+    "nature",
+    "quarter"
+   ],
+   "pop": 77,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q897366",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Budapest%2C_K-h%C3%ADd_az_%C3%93budai-szigetre.jpg/960px-Budapest%2C_K-h%C3%ADd_az_%C3%93budai-szigetre.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Misibacsi at Hungarian Wikipedia",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Budapest,_K-h%C3%ADd_az_%C3%93budai-szigetre.jpg"
+   }
+  },
+  {
+   "id": "w829110605",
+   "name": {
+    "de": "Zitadelle",
+    "tr": "Citadella",
+    "en": "Citadel"
+   },
+   "lat": 47.48698,
+   "lon": 19.04642,
+   "cats": [
+    "history"
+   ],
+   "pop": 81,
+   "visit": 40,
+   "hours": "Nov-Mar 08:00-22:00; Apr-Oct 06:00-24:00",
+   "week": [
+    [
+     [
+      480,
+      1320
+     ]
+    ],
+    [
+     [
+      480,
+      1320
+     ]
+    ],
+    [
+     [
+      480,
+      1320
+     ]
+    ],
+    [
+     [
+      480,
+      1320
+     ]
+    ],
+    [
+     [
+      480,
+      1320
+     ]
+    ],
+    [
+     [
+      480,
+      1320
+     ]
+    ],
+    [
+     [
+      480,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://citadella.hu/",
+   "wikidata": "Q206170",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Bastion_of_Hungarian_Freedom_2026.jpg/960px-Bastion_of_Hungarian_Freedom_2026.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Elekes Andor",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bastion_of_Hungarian_Freedom_2026.jpg"
+   }
+  },
+  {
+   "id": "r6221647",
+   "name": {
+    "de": "Zoologisch-Botanischer Garten",
+    "tr": "Budapeşte Hayvanat Bahçesi ve Botanik Bahçesi",
+    "en": "Budapest Zoo & Botanical Garden"
+   },
+   "lat": 47.51889,
+   "lon": 19.07966,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 74,
+   "visit": 60,
+   "hours": "Nov-Feb 09:00-16:00; Mar,Oct Mo-Fr 09:00-17:00; Mar,Oct Sa,Su 09:00-17:30; Apr,Sep Mo-Fr 09:00-17:30; Apr,Sep Sa,Su 09:00-18:00; May-Aug Mo-Fr 09:00-18:00; May-Aug Sa,Su 09:00-19:00",
+   "week": [
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.zoobudapest.com/",
+   "wikidata": "Q922178",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Hungary_budapest_zoo_entry.jpg/960px-Hungary_budapest_zoo_entry.jpg",
+    "w": 800,
+    "h": 1057,
+    "by": "Martin Belam (currybet) from Niederalm, Austria",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hungary_budapest_zoo_entry.jpg"
+   }
+  },
+  {
+   "id": "w355536267",
+   "name": {
+    "de": "Ungarisches Naturwissenschaftliches Museum",
+    "tr": "Macar Ulusal Tarih Müzesi",
+    "en": "Hungarian Natural History Museum"
+   },
+   "lat": 47.48257,
+   "lon": 19.08557,
+   "cats": [
+    "museum"
+   ],
+   "pop": 69,
+   "visit": 90,
+   "hours": "Tu-Su 09:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.nhmus.hu/",
+   "wikidata": "Q778686",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Ludovika_PB010335-1000.jpg/960px-Ludovika_PB010335-1000.jpg",
+    "w": 800,
+    "h": 456,
+    "by": "The original uploader was Misibacsi at Hungarian Wikipedia.",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ludovika_PB010335-1000.jpg"
+   }
+  },
+  {
+   "id": "r11847",
+   "name": {
+    "de": "Gresham-palota",
+    "tr": "Gresham Sarayı",
+    "en": "Gresham Palace"
+   },
+   "lat": 47.4998,
+   "lon": 19.04804,
+   "cats": [
+    "monument"
+   ],
+   "pop": 75,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q854317",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Gresham_palota.jpg/960px-Gresham_palota.jpg",
+    "w": 800,
+    "h": 538,
+    "by": "michael clarke stuff",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gresham_palota.jpg"
+   }
+  },
+  {
+   "id": "w46769969",
+   "name": {
+    "de": "Gellért Bäder",
+    "tr": "Gellért Kaplıcası",
+    "en": "Gellért Baths"
+   },
+   "lat": 47.48381,
+   "lon": 19.051,
+   "cats": [
+    "monument"
+   ],
+   "pop": 74,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.gellertfurdo.hu/",
+   "wikidata": "Q646140",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Budapest_Gell%C3%A9rtbad_1.JPG/960px-Budapest_Gell%C3%A9rtbad_1.JPG",
+    "w": 800,
+    "h": 601,
+    "by": "Zairon",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Budapest_Gell%C3%A9rtbad_1.JPG"
+   }
+  },
+  {
+   "id": "r3332343",
+   "name": {
+    "de": "Ungarisches Eisenbahnmuseum",
+    "tr": "Macar Demiryolu Tarihi Parkı",
+    "en": "Hungarian Railway Museum"
+   },
+   "lat": 47.54076,
+   "lon": 19.09759,
+   "cats": [
+    "museum"
+   ],
+   "pop": 68,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00; May 13,May 18-19,Jun 03 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://vasuttortenetipark.hu/",
+   "wikidata": "Q573257",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Vasuttorteneti_park_009.jpg/960px-Vasuttorteneti_park_009.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Simeon87",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vasuttorteneti_park_009.jpg"
+   }
+  },
+  {
+   "id": "n276510449",
+   "name": {
+    "de": "Konditorei Gerbeaud",
+    "tr": "Café Gerbeaud",
+    "en": "Gerbeaud Confectionary"
+   },
+   "lat": 47.49701,
+   "lon": 19.05034,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 72,
+   "visit": 40,
+   "hours": "Mo-Th,Su 09:00-20:00; Fr,Sa 09:00-21:00",
+   "week": [
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://gerbeaud.hu/",
+   "wikidata": "Q464845",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Gerbeaud_Budapest_2005_078.jpg/960px-Gerbeaud_Budapest_2005_078.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Norbert Aepli, Switzerland (User:Noebu)",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Gerbeaud_Budapest_2005_078.jpg"
+   }
+  },
+  {
+   "id": "n9114091196",
+   "name": {
+    "de": "Felsenkirche",
+    "tr": "Gellért Tepesi Mağarası",
+    "en": "Gellért Hill Cave"
+   },
+   "lat": 47.48492,
+   "lon": 19.05217,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 72,
+   "visit": 30,
+   "hours": "Mo-Sa 09:30-19:30",
+   "week": [
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://sziklatemplom.hu/",
+   "wikidata": "Q839142",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Rockchapel.JPG/960px-Rockchapel.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "No machine-readable author provided. Ramirez HUN assumed (based on copyright cla",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rockchapel.JPG"
+   }
+  },
+  {
+   "id": "r13957874",
+   "name": {
+    "de": "Ethnografisches Museum",
+    "tr": "Budapeşte Etnografi Müzesi",
+    "en": "Ethnographic Museum"
+   },
+   "lat": 47.51153,
+   "lon": 19.08138,
+   "cats": [
+    "museum"
+   ],
+   "pop": 71,
+   "visit": 90,
+   "hours": "Tu,We,Fr 10:00-18:00; Th 10:00-22:00; Sa-Su 10:00-21:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://neprajz.hu/",
+   "wikidata": "Q636088",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Budapest%2C_N%C3%A9prajzi_M%C3%BAzeum_2022_01.jpg/960px-Budapest%2C_N%C3%A9prajzi_M%C3%BAzeum_2022_01.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Pasztilla aka Attila Terbócs",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Budapest,_N%C3%A9prajzi_M%C3%BAzeum_2022_01.jpg"
+   }
+  },
+  {
+   "id": "n11648509882",
+   "name": {
+    "de": "Petőfi-Literaturmuseum",
+    "tr": "Petőfi Müzesi",
+    "en": "Petőfi Literary Museum"
+   },
+   "lat": 47.49149,
+   "lon": 19.0583,
+   "cats": [
+    "museum"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://pim.hu/",
+   "wikidata": "Q1234343",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/K%C3%A1rolyi_Mansion%2C_corner_of_K%C3%A1rolyi_Mih%C3%A1ly_and_Ferenczy_Istv%C3%A1n_Sts.%2C_2011_Budape%C5%A1%C5%A5_1224.jpg/960px-K%C3%A1rolyi_Mansion%2C_corner_of_K%C3%A1rolyi_Mih%C3%A1ly_and_Ferenczy_Istv%C3%A1n_Sts.%2C_2011_Budape%C5%A1%C5%A5_1224.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Dezidor",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:K%C3%A1rolyi_Mansion,_corner_of_K%C3%A1rolyi_Mih%C3%A1ly_and_Ferenczy_Istv%C3%A1n_Sts.,_2011_Budape%C5%A1%C5%A5_1224.jpg"
+   }
+  },
+  {
+   "id": "w106079286",
+   "name": {
+    "de": "Holokauszt Emlékközpont",
+    "tr": "Holokauszt Emlékközpont",
+    "en": "Holocaust Memorial Center"
+   },
+   "lat": 47.48363,
+   "lon": 19.0736,
+   "cats": [
+    "museum"
+   ],
+   "pop": 67,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://hdke.hu/",
+   "wikidata": "Q1625053",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/98/Holocaust_Museum%2C_Budapest_02.JPG",
+    "w": 800,
+    "h": 1205,
+    "by": "VinceB",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Holocaust_Museum,_Budapest_02.JPG"
+   }
+  },
+  {
+   "id": "w24038230",
+   "name": {
+    "de": "Pesti Vigadó",
+    "tr": "Vigadó Konser Salonu",
+    "en": "Vigadó Concert Hall"
+   },
+   "lat": 47.49598,
+   "lon": 19.04955,
+   "cats": [
+    "monument"
+   ],
+   "pop": 65,
+   "visit": 25,
+   "hours": "Mo-Su 10:00-19:00; PH off",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://vigado.hu/",
+   "wikidata": "Q674032",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Pesti_Vigado_P8130129.jpg/960px-Pesti_Vigado_P8130129.jpg",
+    "w": 800,
+    "h": 523,
+    "by": "Original uploader was Misibacsi at hu.wikipedia",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Pesti_Vigado_P8130129.jpg"
+   }
+  },
+  {
+   "id": "w24256098",
+   "name": {
+    "de": "Rudas-Bad",
+    "tr": "Rudas Hamamı",
+    "en": "Rudas Thermal Bath and Swimming Pool"
+   },
+   "lat": 47.48907,
+   "lon": 19.04791,
+   "cats": [
+    "monument"
+   ],
+   "pop": 72,
+   "visit": 25,
+   "hours": "Su-Th 06:00-20:00, Fr,Sa 06:00-03:00",
+   "week": [
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      180
+     ],
+     [
+      360,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      180
+     ],
+     [
+      360,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.rudasfurdo.hu/",
+   "wikidata": "Q897824",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Rudas_F%C3%BCrd%C5%91.jpg/960px-Rudas_F%C3%BCrd%C5%91.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Elekes Andor",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rudas_F%C3%BCrd%C5%91.jpg"
+   }
+  },
+  {
+   "id": "n735191228",
+   "name": {
+    "de": "Museum der Budapester Geschichte",
+    "tr": "Budapeşte Tarih Müzesi",
+    "en": "Budapest History Museum"
+   },
+   "lat": 47.49546,
+   "lon": 19.0405,
+   "cats": [
+    "museum"
+   ],
+   "pop": 38,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.varmuzeum.hu/",
+   "wikidata": "Q776086",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/BTM1.jpg/960px-BTM1.jpg",
+    "w": 800,
+    "h": 606,
+    "by": "Vadaro",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:BTM1.jpg"
+   }
+  },
+  {
+   "id": "w37126204",
+   "name": {
+    "de": "Gül-Baba-Türbe",
+    "tr": "Gülbaba Türbesi",
+    "en": "Tomb of Gülbaba"
+   },
+   "lat": 47.51598,
+   "lon": 19.03493,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 70,
+   "visit": 40,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://gulbabaalapitvany.hu/",
+   "wikidata": "Q692020",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/2022-03_Budapest_-_Tomb_of_G%C3%BCl_Baba_%281%29.jpg/960px-2022-03_Budapest_-_Tomb_of_G%C3%BCl_Baba_%281%29.jpg",
+    "w": 800,
+    "h": 1195,
+    "by": "Marek Mróz",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2022-03_Budapest_-_Tomb_of_G%C3%BCl_Baba_(1).jpg"
+   }
+  },
+  {
+   "id": "r3363212",
+   "name": {
+    "de": "Rác-Bad",
+    "tr": "Rác Hamamı",
+    "en": "Rác Thermal Bath"
+   },
+   "lat": 47.49056,
+   "lon": 19.04344,
+   "cats": [
+    "monument"
+   ],
+   "pop": 63,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q538548",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Budapest_R%C3%A1cz_F%C3%BCrd%C5%91_IMG_0750-1000.jpg/960px-Budapest_R%C3%A1cz_F%C3%BCrd%C5%91_IMG_0750-1000.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "hu:User:misibacsi",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Budapest_R%C3%A1cz_F%C3%BCrd%C5%91_IMG_0750-1000.jpg"
+   }
+  },
+  {
+   "id": "w481583657",
+   "name": {
+    "de": "Király-Bad",
+    "tr": "Kral Hamamı",
+    "en": "Király Thermal Bath"
+   },
+   "lat": 47.51066,
+   "lon": 19.03787,
+   "cats": [
+    "monument"
+   ],
+   "pop": 66,
+   "visit": 25,
+   "hours": "off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.kiralyfurdo.hu/",
+   "wikidata": "Q195545",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Torok_furdo_Budapest_Ganz_utca_PB010341-lev-1000.jpg/960px-Torok_furdo_Budapest_Ganz_utca_PB010341-lev-1000.jpg",
+    "w": 800,
+    "h": 546,
+    "by": "Misibacsi",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Torok_furdo_Budapest_Ganz_utca_PB010341-lev-1000.jpg"
+   }
+  },
+  {
+   "id": "n737630261",
+   "name": {
+    "de": "Krankenhaus im Fels",
+    "tr": "Hospital in the Rock",
+    "en": "Hospital in the Rock"
+   },
+   "lat": 47.50079,
+   "lon": 19.03142,
+   "cats": [
+    "museum"
+   ],
+   "pop": 69,
+   "visit": 90,
+   "hours": "10:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.sziklakorhaz.eu/",
+   "wikidata": "Q1298262",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/A_M%C3%BAzeum_bej%C3%A1rata.jpg/960px-A_M%C3%BAzeum_bej%C3%A1rata.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Hospital in the Rock Marketing",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_M%C3%BAzeum_bej%C3%A1rata.jpg"
+   }
+  },
+  {
+   "id": "w25227262",
+   "name": {
+    "de": "Gundel Restaurant",
+    "tr": "Gundel étterem",
+    "en": "Gundel Restaurant"
+   },
+   "lat": 47.51743,
+   "lon": 19.0771,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 63,
+   "visit": 75,
+   "hours": "Mo-Su 11:30-22:00",
+   "week": [
+    [
+     [
+      690,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.gundel.hu/",
+   "wikidata": "Q752482",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Gundel_restaurant.JPG/960px-Gundel_restaurant.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Gvarady",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gundel_restaurant.JPG"
+   }
+  },
+  {
+   "id": "w249932064",
+   "name": {
+    "de": "Reformierte Kirche am Szilágyi-Dezső-Platz",
+    "tr": "Szilágyi Dezső Meydanı Reform Kilisesi",
+    "en": "Szilágyi Dezső tér Reformed Church"
+   },
+   "lat": 47.50381,
+   "lon": 19.03895,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 62,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16522996",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/SzilagyiRefFotoThalerTamas1.jpg/960px-SzilagyiRefFotoThalerTamas1.jpg",
+    "w": 800,
+    "h": 605,
+    "by": "Thaler Tamas",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:SzilagyiRefFotoThalerTamas1.jpg"
+   }
+  },
+  {
+   "id": "n276951329",
+   "name": {
+    "de": "U-Bahn-Museum Budapest",
+    "tr": "Metro-Müzesi Budapeşte",
+    "en": "Underground Railway Museum"
+   },
+   "lat": 47.49769,
+   "lon": 19.05489,
+   "cats": [
+    "museum"
+   ],
+   "pop": 60,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.bkv.hu/hu/muzeumok/foldalatti_vasuti_muzeum_budapest",
+   "wikidata": "Q1005927",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Budapest_metro_museum_1.JPG/960px-Budapest_metro_museum_1.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Christo",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Budapest_metro_museum_1.JPG"
+   }
+  },
+  {
+   "id": "w24321885",
+   "name": {
+    "de": "Innerstädtische Pfarrkirche",
+    "tr": "Belvárosi Nagyboldogasszony-templom",
+    "en": "The Main Parish Church of the Assumption in the centre of Budapest"
+   },
+   "lat": 47.49223,
+   "lon": 19.05229,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 64,
+   "visit": 30,
+   "hours": "Mo-Sa 10:00-18:00; Su 08:30-19:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      510,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.belvarosiplebania.hu/",
+   "wikidata": "Q792586",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Belvarosi_plebaniatemplom_P8050103.jpg",
+    "w": 800,
+    "h": 1105,
+    "by": "Original uploader was Misibacsi at hu.wikipedia",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Belvarosi_plebaniatemplom_P8050103.jpg"
+   }
+  },
+  {
+   "id": "w134603218",
+   "name": {
+    "de": "Serbisch-Orthodoxe Kirche",
+    "tr": "Szerb templom",
+    "en": "St. George's Serbian Orthodox Church"
+   },
+   "lat": 47.48945,
+   "lon": 19.05709,
+   "cats": [
+    "religion"
+   ],
+   "pop": 59,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q725383",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/G%C3%B6r%C3%B6gkeleti_szerb_templom_%28618._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k%29_4.jpg/960px-G%C3%B6r%C3%B6gkeleti_szerb_templom_%28618._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k%29_4.jpg",
+    "w": 800,
+    "h": 621,
+    "by": "anna schwelung",
+    "lic": "CC BY 2.5 hu",
+    "page": "https://commons.wikimedia.org/wiki/File:G%C3%B6r%C3%B6gkeleti_szerb_templom_(618._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k)_4.jpg"
+   }
+  },
+  {
+   "id": "w250256596",
+   "name": {
+    "de": "Semmelweis-Museum für Medizingeschichte",
+    "tr": "Semmelweis Tıp Tarihi Müzesi",
+    "en": "Semmelweis Museum of Medical History"
+   },
+   "lat": 47.49326,
+   "lon": 19.04297,
+   "cats": [
+    "museum"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "Mar 01-Oct 30 Tu-Fr 10:00-18:00; Nov 01-Feb 29 Tu-Fr 10:00-16:00; Sa-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://semmelweismuseum.hu/",
+   "wikidata": "Q1434400",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Semmelweis_Orvost%C3%B6rt%C3%A9neti_M%C3%BAzeum.jpg/960px-Semmelweis_Orvost%C3%B6rt%C3%A9neti_M%C3%BAzeum.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "KovacsDaniel",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Semmelweis_Orvost%C3%B6rt%C3%A9neti_M%C3%BAzeum.jpg"
+   }
+  },
+  {
+   "id": "w259555819",
+   "name": {
+    "de": "Synagoge (Rumbach utca)",
+    "tr": "Rumbach Sokağı Sinagogu",
+    "en": "Rumbach Street synagogue"
+   },
+   "lat": 47.4979,
+   "lon": 19.05891,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 63,
+   "visit": 30,
+   "hours": "Mo-Su 10:00-18:00; Fr 10:00-16:00; Sa off",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://rumbachzsinagoga.hu",
+   "wikidata": "Q569083",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/93/Rumbach_zsinagoga.jpg",
+    "w": 800,
+    "h": 622,
+    "by": "Jérôme Chavel",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Rumbach_zsinagoga.jpg"
+   }
+  },
+  {
+   "id": "r165810",
+   "name": {
+    "de": "Lukács-Heilbad",
+    "tr": "Szent Lukács Kaplıcası",
+    "en": "Thermes Szent Lukács"
+   },
+   "lat": 47.51801,
+   "lon": 19.03689,
+   "cats": [
+    "monument"
+   ],
+   "pop": 64,
+   "visit": 25,
+   "hours": "07:00-19:00; Tu 07:00-22:00",
+   "week": [
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.lukacsfurdo.hu/",
+   "wikidata": "Q1296555",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Lukacs_spa_3.jpg/960px-Lukacs_spa_3.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "kallerna",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lukacs_spa_3.jpg"
+   }
+  },
+  {
+   "id": "n3884465506",
+   "name": {
+    "de": "Rumänisches Kulturinstitut",
+    "tr": "Román Kulturális Intézet",
+    "en": "Romanian Cultural Institute in Budapest"
+   },
+   "lat": 47.50806,
+   "lon": 19.09255,
+   "cats": [
+    "art"
+   ],
+   "pop": 58,
+   "visit": 75,
+   "hours": "Mo-Fr 10:00-13:00; Mo-Fr 14:00-17:30",
+   "week": [
+    [
+     [
+      840,
+      1050
+     ]
+    ],
+    [
+     [
+      840,
+      1050
+     ]
+    ],
+    [
+     [
+      840,
+      1050
+     ]
+    ],
+    [
+     [
+      840,
+      1050
+     ]
+    ],
+    [
+     [
+      840,
+      1050
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.icr.ro/budapesta/",
+   "wikidata": "Q2740485",
+   "img": null
+  },
+  {
+   "id": "w37135068",
+   "name": {
+    "de": "Evangelische Kirche im Burgviertel",
+    "tr": "Budavári evangélikus templom",
+    "en": "Lutheran Church of Budavár"
+   },
+   "lat": 47.50455,
+   "lon": 19.03085,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 55,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://budavar.lutheran.hu/",
+   "wikidata": "Q247254",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/20/P7290055-lev-1000.jpg",
+    "w": 800,
+    "h": 1223,
+    "by": "Misibacsi at Hungarian Wikipedia",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:P7290055-lev-1000.jpg"
+   }
+  },
+  {
+   "id": "w117516299",
+   "name": {
+    "de": "Synagoge Obuda",
+    "tr": "Óbudai zsinagóga",
+    "en": "Óbuda Synagogue"
+   },
+   "lat": 47.53701,
+   "lon": 19.04593,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 56,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q686855",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/%C3%93buda_Synagogue_02.JPG/960px-%C3%93buda_Synagogue_02.JPG",
+    "w": 800,
+    "h": 531,
+    "by": "VinceB",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%93buda_Synagogue_02.JPG"
+   }
+  },
+  {
+   "id": "w250919038",
+   "name": {
+    "de": "Synagoge Leó-Frankel-Straße",
+    "tr": "Frankel Leó úti zsinagóga",
+    "en": "Újlaki Synagogue"
+   },
+   "lat": 47.52152,
+   "lon": 19.03756,
+   "cats": [
+    "religion"
+   ],
+   "pop": 56,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3508047",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Synagogue%2C_2018_%C3%9Ajlak.jpg/960px-Synagogue%2C_2018_%C3%9Ajlak.jpg",
+    "w": 800,
+    "h": 731,
+    "by": "Globetrotter19",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Synagogue,_2018_%C3%9Ajlak.jpg"
+   }
+  },
+  {
+   "id": "r165909",
+   "name": {
+    "de": "Karmeliterkloster",
+    "tr": "Karmelita kolostor",
+    "en": "Carmelite Monastery of Buda"
+   },
+   "lat": 47.4987,
+   "lon": 19.03769,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": "Sa-Su 10:00-22:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://szabadkarmelita.hu/",
+   "wikidata": "Q109933478",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/SzinhazUtcaFotoThalerTamas4.jpg/960px-SzinhazUtcaFotoThalerTamas4.jpg",
+    "w": 800,
+    "h": 790,
+    "by": "Thaler Tamas",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:SzinhazUtcaFotoThalerTamas4.jpg"
+   }
+  },
+  {
+   "id": "r2786100",
+   "name": {
+    "de": "Burgviertel",
+    "tr": "Budin Kalesi Semti",
+    "en": "Castle District"
+   },
+   "lat": 47.4997,
+   "lon": 19.03412,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 63,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q463332",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Budapest._View_to_Buda_Castle_Hill_and_Buda_Hills_from_Gell%C3%A9rt_Hill.jpg/960px-Budapest._View_to_Buda_Castle_Hill_and_Buda_Hills_from_Gell%C3%A9rt_Hill.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Balla Béla",
+    "lic": "CC BY-SA 2.5 hu",
+    "page": "https://commons.wikimedia.org/wiki/File:Budapest._View_to_Buda_Castle_Hill_and_Buda_Hills_from_Gell%C3%A9rt_Hill.jpg"
+   }
+  },
+  {
+   "id": "r4627550",
+   "name": {
+    "de": "Népliget",
+    "tr": "Népliget",
+    "en": "People's Park"
+   },
+   "lat": 47.47913,
+   "lon": 19.10894,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 61,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1221287",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Napsugarak_a_N%C3%A9pligetben.jpg/960px-Napsugarak_a_N%C3%A9pligetben.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Czimmy at Hungarian Wikipedia",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Napsugarak_a_N%C3%A9pligetben.jpg"
+   }
+  },
+  {
+   "id": "n738507413",
+   "name": {
+    "de": "Ludwig-Museum zeitgenössischer Kunst",
+    "tr": "Ludwig Múzeum – Kortárs Művészeti Múzeum",
+    "en": "Ludwig Museum – Museum of Contemporary Art"
+   },
+   "lat": 47.46935,
+   "lon": 19.07111,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 32,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://ludwigmuseum.hu/",
+   "wikidata": "Q958750",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Palace_of_Arts.jpg/960px-Palace_of_Arts.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Peter Siroki from Budapest, Hungary",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palace_of_Arts.jpg"
+   }
+  },
+  {
+   "id": "w25291179",
+   "name": {
+    "de": "Hopp Ferenc Ázsiai Művészeti Múzeum",
+    "tr": "Hopp Ferenc Ázsiai Művészeti Múzeum",
+    "en": "Ferenc Hopp Museum of Asiatic Arts"
+   },
+   "lat": 47.51128,
+   "lon": 19.07328,
+   "cats": [
+    "museum"
+   ],
+   "pop": 52,
+   "visit": 90,
+   "hours": "We-Su 10:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://hoppmuseum.hu/",
+   "wikidata": "Q1055054",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Knorr-villa_%28majd_Hopp-villa%29_%2812547._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k%29_3.jpg/960px-Knorr-villa_%28majd_Hopp-villa%29_%2812547._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k%29_3.jpg",
+    "w": 800,
+    "h": 537,
+    "by": "ato",
+    "lic": "CC BY 2.5 hu",
+    "page": "https://commons.wikimedia.org/wiki/File:Knorr-villa_(majd_Hopp-villa)_(12547._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k)_3.jpg"
+   }
+  },
+  {
+   "id": "w1234562712",
+   "name": {
+    "de": "Maria-Magdalenen-Kirche",
+    "tr": "Mária Magdolna-templom",
+    "en": "Church of Saint Mary Magdalene"
+   },
+   "lat": 47.50392,
+   "lon": 19.02906,
+   "cats": [
+    "history"
+   ],
+   "pop": 32,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q784852",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Maria_Magdolna_templom.jpg",
+    "w": 800,
+    "h": 1421,
+    "by": "The original uploader was Misibacsi at Hungarian Wikipedia.",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Maria_Magdolna_templom.jpg"
+   }
+  },
+  {
+   "id": "n11664807222",
+   "name": {
+    "de": "Kiscelli Múzeum",
+    "tr": "Kiscell Müzesi",
+    "en": "Kiscell Museum"
+   },
+   "lat": 47.53805,
+   "lon": 19.0281,
+   "cats": [
+    "museum"
+   ],
+   "pop": 31,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://kiscellimuzeum.hu/",
+   "wikidata": "Q1110575",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Kiscell3.jpg/960px-Kiscell3.jpg",
+    "w": 800,
+    "h": 592,
+    "by": "Vadaro",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Kiscell3.jpg"
+   }
+  },
+  {
+   "id": "w24324325",
+   "name": {
+    "de": "Franziskanerkirche",
+    "tr": "Belvárosi Ferences templom",
+    "en": "Peter of Alcantara Church, Budapest"
+   },
+   "lat": 47.4932,
+   "lon": 19.05647,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 31,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://pestiferences.ofm.hu/",
+   "wikidata": "Q17123204",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Budapest_ferences_templom.jpg/960px-Budapest_ferences_templom.jpg",
+    "w": 800,
+    "h": 689,
+    "by": "KovacsDaniel",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Budapest_ferences_templom.jpg"
+   }
+  },
+  {
+   "id": "w191471859",
+   "name": {
+    "de": "Schloss Zichy",
+    "tr": "Zichy Sarayı, Óbuda",
+    "en": "Zichy Palace, Óbuda"
+   },
+   "lat": 47.5409,
+   "lon": 19.04624,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 31,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q683863",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Volt_Zichy-kast%C3%A9ly_%2815722._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k%29.jpg/960px-Volt_Zichy-kast%C3%A9ly_%2815722._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k%29.jpg",
+    "w": 800,
+    "h": 433,
+    "by": "Puffancs",
+    "lic": "CC BY-SA 2.5 hu",
+    "page": "https://commons.wikimedia.org/wiki/File:Volt_Zichy-kast%C3%A9ly_(15722._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k).jpg"
+   }
+  },
+  {
+   "id": "n275495799",
+   "name": {
+    "de": "Franz Liszt Gedenkmuseum und Forschungszentrum",
+    "tr": "Liszt Ferenc Emlékmúzeum és Kutatóközpont",
+    "en": "Liszt Ferenc Memorial Museum and Research Center"
+   },
+   "lat": 47.50697,
+   "lon": 19.06649,
+   "cats": [
+    "museum"
+   ],
+   "pop": 29,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-18:00; Sa 09:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.lisztmuseum.hu/",
+   "wikidata": "Q28732523",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/FranzLisztPiano.jpg/960px-FranzLisztPiano.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Tamcgath",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:FranzLisztPiano.jpg"
+   }
+  },
+  {
+   "id": "w26469311",
+   "name": {
+    "de": "Pfarrkirche Tabán",
+    "tr": "Alexandriai Szent Katalin-templom",
+    "en": "Saint Catherine of Alexandria Church, Tabán"
+   },
+   "lat": 47.49226,
+   "lon": 19.04388,
+   "cats": [
+    "religion"
+   ],
+   "pop": 53,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16540894",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/TabanStKatalinFotoThalerTamas20.jpg/960px-TabanStKatalinFotoThalerTamas20.jpg",
+    "w": 800,
+    "h": 1053,
+    "by": "Thaler Tamas",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:TabanStKatalinFotoThalerTamas20.jpg"
+   }
+  },
+  {
+   "id": "w251713886",
+   "name": {
+    "de": "Goldberger Textilipari Gyűjtemény",
+    "tr": "Textilmúzeum",
+    "en": "Textilmúzeum"
+   },
+   "lat": 47.53581,
+   "lon": 19.0432,
+   "cats": [
+    "museum"
+   ],
+   "pop": 29,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.textilmuzeum.hu/",
+   "wikidata": "Q1318859",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/62/Textil-museum-bp1.jpg",
+    "w": 800,
+    "h": 623,
+    "by": "vadaro",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Textil-museum-bp1.jpg"
+   }
+  },
+  {
+   "id": "w401835361",
+   "name": {
+    "de": "Militäramphitheater von Aquincum",
+    "tr": "Aquincum Askeri Amfitiyatrosu",
+    "en": "Aquincum Military Amphitheatre"
+   },
+   "lat": 47.53289,
+   "lon": 19.03896,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 55,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q774580",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Budapest%2C_%C3%93buda._Military_Amphitheatre.jpg/960px-Budapest%2C_%C3%93buda._Military_Amphitheatre.jpg",
+    "w": 800,
+    "h": 573,
+    "by": "Unknown authorUnknown author",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Budapest,_%C3%93buda._Military_Amphitheatre.jpg"
+   }
+  },
+  {
+   "id": "r3482601",
+   "name": {
+    "de": "Robert Capa Zentrum für zeitgenössische Fotografie",
+    "tr": "Robert Capa Kortárs Fotográfiai Központ",
+    "en": "Robert Capa Contemporary Photography Center"
+   },
+   "lat": 47.50212,
+   "lon": 19.06125,
+   "cats": [
+    "museum"
+   ],
+   "pop": 51,
+   "visit": 90,
+   "hours": "11:00-19:00",
+   "week": [
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://capacenter.hu/",
+   "wikidata": "Q21499507",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Robert_Capa_Contemporary_Photography_Center_03.jpg/960px-Robert_Capa_Contemporary_Photography_Center_03.jpg",
+    "w": 800,
+    "h": 370,
+    "by": "Derbrauni",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Robert_Capa_Contemporary_Photography_Center_03.jpg"
+   }
+  },
+  {
+   "id": "n276836017",
+   "name": {
+    "de": "Zoltán-Kodály-Gedenkmuseum",
+    "tr": "Kodály Zoltán Emlékmúzeum és Archívum",
+    "en": "Zoltán Kodály Memorial Museum and Archives"
+   },
+   "lat": 47.50986,
+   "lon": 19.07088,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "We,Th,Fr 10:00-12:00,14:00-16:30; Sa 11:00-14:00 || \"by appointment\"",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      840,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      840,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      840,
+      990
+     ]
+    ],
+    [
+     [
+      660,
+      840
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://kodaly.hu/kodaly_muzeum/kodaly-zoltan-emlekmuzeum-es-archivum-107360",
+   "wikidata": "Q1114880",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Budapest%2C_Andr%C3%A1ssy_%C3%BAt_87_-_89_sz%C3%A1m_%283%29.jpg/960px-Budapest%2C_Andr%C3%A1ssy_%C3%BAt_87_-_89_sz%C3%A1m_%283%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Derzsi Elekes Andor",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Budapest,_Andr%C3%A1ssy_%C3%BAt_87_-_89_sz%C3%A1m_(3).jpg"
+   }
+  },
+  {
+   "id": "n495025692",
+   "name": {
+    "de": "Pál-völgyi-barlang",
+    "tr": "Pál-völgy Mağarası",
+    "en": "Pál-völgyi cave"
+   },
+   "lat": 47.53288,
+   "lon": 19.01615,
+   "cats": [
+    "monument"
+   ],
+   "pop": 27,
+   "visit": 25,
+   "hours": "Tu-Su 10:15-16:15",
+   "week": [
+    [],
+    [
+     [
+      615,
+      975
+     ]
+    ],
+    [
+     [
+      615,
+      975
+     ]
+    ],
+    [
+     [
+      615,
+      975
+     ]
+    ],
+    [
+     [
+      615,
+      975
+     ]
+    ],
+    [
+     [
+      615,
+      975
+     ]
+    ],
+    [
+     [
+      615,
+      975
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://dunaipoly.hu/hu/helyek/bemutatohelyek/pal-volgyi-barlang",
+   "wikidata": "Q1241947",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/P%C3%A1l-v%C3%B6lgyi-barlang%2C_163.jpg/960px-P%C3%A1l-v%C3%B6lgyi-barlang%2C_163.jpg",
+    "w": 800,
+    "h": 480,
+    "by": "Christo",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:P%C3%A1l-v%C3%B6lgyi-barlang,_163.jpg"
+   }
+  },
+  {
+   "id": "n3162446449",
+   "name": {
+    "de": "Orbán-hegy",
+    "tr": "Orbán-hegy",
+    "en": "Orbán-hegy"
+   },
+   "lat": 47.49805,
+   "lon": 19.002,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 27,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1225177",
+   "img": null
+  },
+  {
+   "id": "n4119286412",
+   "name": {
+    "de": "Koller Galerie und Auktionshaus",
+    "tr": "Koller Galerisi",
+    "en": "Koller Gallery and Auction House"
+   },
+   "lat": 47.50362,
+   "lon": 19.03283,
+   "cats": [
+    "art"
+   ],
+   "pop": 50,
+   "visit": 75,
+   "hours": "10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.kollergaleria.hu/",
+   "wikidata": "Q1115292",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/06/Galerie_Koller%2C_Ausstellungsraum.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Befejezetlen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Galerie_Koller,_Ausstellungsraum.jpg"
+   }
+  },
+  {
+   "id": "w25042160",
+   "name": {
+    "de": "Servitenkirche",
+    "tr": "Szent Anna-templom",
+    "en": "Saint Anne Servite Church, Budapest"
+   },
+   "lat": 47.49526,
+   "lon": 19.05363,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q792572",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Budapest%2C_belv%C3%A1rosi_szervita_templom_2024_01.jpg/960px-Budapest%2C_belv%C3%A1rosi_szervita_templom_2024_01.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Pasztilla aka Attila Terbócs",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Budapest,_belv%C3%A1rosi_szervita_templom_2024_01.jpg"
+   }
+  },
+  {
+   "id": "w25228706",
+   "name": {
+    "de": "Millenniumshaus",
+    "tr": "Millennium Háza",
+    "en": "House of the Hungarian Millennium"
+   },
+   "lat": 47.51219,
+   "lon": 19.08806,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Tu-Fr 09:00-17:00; Sa,Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://millenniumhaza.hu",
+   "wikidata": "Q18380074",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/A_fel%C3%BAj%C3%ADtott_v%C3%A1rosligeti_Olof_Palme-h%C3%A1z20.jpg/960px-A_fel%C3%BAj%C3%ADtott_v%C3%A1rosligeti_Olof_Palme-h%C3%A1z20.jpg",
+    "w": 800,
+    "h": 451,
+    "by": "12akd",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_fel%C3%BAj%C3%ADtott_v%C3%A1rosligeti_Olof_Palme-h%C3%A1z20.jpg"
+   }
+  },
+  {
+   "id": "w25277227",
+   "name": {
+    "de": "Sankt-Elisabeth-Kirche",
+    "tr": "Árpád-házi Szent Erzsébet-templom",
+    "en": "St Elisabeth Church"
+   },
+   "lat": 47.50114,
+   "lon": 19.07624,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://rozsaktere.hu/",
+   "wikidata": "Q718300",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/%C3%81rp%C3%A1d-h%C3%A1zi_Szent_Erzs%C3%A9bet_pl%C3%A9b%C3%A1niatemplom_%28853._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k%29_3.jpg/960px-%C3%81rp%C3%A1d-h%C3%A1zi_Szent_Erzs%C3%A9bet_pl%C3%A9b%C3%A1niatemplom_%28853._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k%29_3.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Puffancs",
+    "lic": "CC BY-SA 2.5 hu",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%81rp%C3%A1d-h%C3%A1zi_Szent_Erzs%C3%A9bet_pl%C3%A9b%C3%A1niatemplom_(853._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k)_3.jpg"
+   }
+  },
+  {
+   "id": "w129917687",
+   "name": {
+    "de": "Reformierte Kirche am Calvinplatz",
+    "tr": "Kálvin Meydanı Kilisesi",
+    "en": "Kálvin Square Reformed Church"
+   },
+   "lat": 47.48854,
+   "lon": 19.06122,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1123054",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Reform%C3%A1tus_templom_%281041._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k%29.jpg/960px-Reform%C3%A1tus_templom_%281041._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k%29.jpg",
+    "w": 800,
+    "h": 1047,
+    "by": "Hroudnand",
+    "lic": "CC BY-SA 2.5 hu",
+    "page": "https://commons.wikimedia.org/wiki/File:Reform%C3%A1tus_templom_(1041._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k).jpg"
+   }
+  },
+  {
+   "id": "w254603228",
+   "name": {
+    "de": "TIT Budapesti Planetárium",
+    "tr": "TIT Budapesti Planetárium",
+    "en": "Planetarium Budapest"
+   },
+   "lat": 47.47691,
+   "lon": 19.10189,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.planetarium.hu/",
+   "wikidata": "Q301601",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Planet%C3%A1rium.jpg/960px-Planet%C3%A1rium.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Hunyadym",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Planet%C3%A1rium.jpg"
+   }
+  },
+  {
+   "id": "r3444325",
+   "name": {
+    "de": "Magyar Földtani és Geofizikai Intézet",
+    "tr": "Magyar Földtani és Geofizikai Intézet",
+    "en": "Magyar Földtani és Geofizikai Intézet"
+   },
+   "lat": 47.50549,
+   "lon": 19.09724,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 52,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1162605",
+   "img": null
+  },
+  {
+   "id": "n4817975711",
+   "name": {
+    "de": "Carl Lutz Emlékszoba",
+    "tr": "Carl Lutz Emlékszoba",
+    "en": "Carl Lutz Emlékszoba"
+   },
+   "lat": 47.50546,
+   "lon": 19.05378,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": "13:00-16:00",
+   "week": [
+    [
+     [
+      780,
+      960
+     ]
+    ],
+    [
+     [
+      780,
+      960
+     ]
+    ],
+    [
+     [
+      780,
+      960
+     ]
+    ],
+    [
+     [
+      780,
+      960
+     ]
+    ],
+    [
+     [
+      780,
+      960
+     ]
+    ],
+    [
+     [
+      780,
+      960
+     ]
+    ],
+    [
+     [
+      780,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.uveghaz.org/?categoryId=36512",
+   "wikidata": "Q5567049",
+   "img": null
+  },
+  {
+   "id": "n272142445",
+   "name": {
+    "de": "Unitarische Kirche",
+    "tr": "Unitárius templom",
+    "en": "First Unitarian Church in Budapest"
+   },
+   "lat": 47.50793,
+   "lon": 19.05181,
+   "cats": [
+    "religion"
+   ],
+   "pop": 25,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.bue.hu/",
+   "wikidata": "Q2989435",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Budapesti_Unit%C3%A1rius_Templom1.jpg/960px-Budapesti_Unit%C3%A1rius_Templom1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "12akd",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Budapesti_Unit%C3%A1rius_Templom1.jpg"
+   }
+  },
+  {
+   "id": "n276965238",
+   "name": {
+    "de": "Bélyegmúzeum",
+    "tr": "Bélyegmúzeum",
+    "en": "Bélyegmúzeum"
+   },
+   "lat": 47.50228,
+   "lon": 19.06885,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.belyegmuzeum.hu/",
+   "wikidata": "Q854446",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Budapest%2C_Belyegmuzeum_IMG_20170924_171940-2000.jpg/960px-Budapest%2C_Belyegmuzeum_IMG_20170924_171940-2000.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Misibacsi",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Budapest,_Belyegmuzeum_IMG_20170924_171940-2000.jpg"
+   }
+  },
+  {
+   "id": "n419017259",
+   "name": {
+    "de": "Szimpla Kert",
+    "tr": "Szimpla",
+    "en": "Szimpla"
+   },
+   "lat": 47.49693,
+   "lon": 19.06331,
+   "cats": [
+    "monument"
+   ],
+   "pop": 25,
+   "visit": 25,
+   "hours": "Mo-Fr 15:00-04:00; Sa 12:00-04:00; Su 09:00-04:00",
+   "week": [
+    [
+     [
+      0,
+      240
+     ],
+     [
+      900,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      240
+     ],
+     [
+      900,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      240
+     ],
+     [
+      900,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      240
+     ],
+     [
+      900,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      240
+     ],
+     [
+      900,
+      1440
+     ]
+    ],
+    [
+     [
+      720,
+      1440
+     ]
+    ],
+    [
+     [
+      540,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://szimpla.hu/",
+   "wikidata": "Q3509700",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Romkocsma_Szimpla_Kert_Budapest.jpg/960px-Romkocsma_Szimpla_Kert_Budapest.jpg",
+    "w": 800,
+    "h": 530,
+    "by": "Yelkrokoyade",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Romkocsma_Szimpla_Kert_Budapest.jpg"
+   }
+  },
+  {
+   "id": "n527016465",
+   "name": {
+    "de": "Apothekenmuseum zum Goldenen Adler",
+    "tr": "Arany Sas Patikamúzeum",
+    "en": "Golden Eagle Pharmacy Museum"
+   },
+   "lat": 47.50065,
+   "lon": 19.03395,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Mar 01-Oct 30 Tu-Fr 10:00-18:00; Nov 01-Feb 29 Tu-Fr 10:00-16:00; Sa-Su 10:00-18:00; PH off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://semmelweismuseum.hu/arany-sas-patikamuzeum/",
+   "wikidata": "Q775117",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Arany_Sas_Patika_c%C3%A9g%C3%A9r.JPG/960px-Arany_Sas_Patika_c%C3%A9g%C3%A9r.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Einstein2",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arany_Sas_Patika_c%C3%A9g%C3%A9r.JPG"
+   }
+  },
+  {
+   "id": "n871115864",
+   "name": {
+    "de": "Bajor Gizi Színészmúzeum",
+    "tr": "Bajor Gizi Színészmúzeum",
+    "en": "Gizi Bajor Actors' Museum"
+   },
+   "lat": 47.49392,
+   "lon": 19.01128,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "We-Su 14:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://szinhaziintezet.hu/index.php?option=com_content&view=article&id=153",
+   "wikidata": "Q788774",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Bajor_Gizi_Sz%C3%ADn%C3%A9szm%C3%BAzeum.JPG/960px-Bajor_Gizi_Sz%C3%ADn%C3%A9szm%C3%BAzeum.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Kispados at Hungarian Wikipedia",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Bajor_Gizi_Sz%C3%ADn%C3%A9szm%C3%BAzeum.JPG"
+   }
+  },
+  {
+   "id": "n1718097491",
+   "name": {
+    "de": "Fürdőmúzeum",
+    "tr": "Fürdőmúzeum",
+    "en": "Fürdőmúzeum"
+   },
+   "lat": 47.54117,
+   "lon": 19.04118,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Apr-Oct: Tu-Su 10:00-18:00; Nov-Mar: Tu-Su 10:00-16:00; PH off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.aquincum.hu/a-muzeumrol/budapest-romai-emlekei/furdo-muzeum/",
+   "wikidata": "Q1006584",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Roman_Bath_Museum_04.JPG/960px-Roman_Bath_Museum_04.JPG",
+    "w": 800,
+    "h": 531,
+    "by": "VinceB",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Roman_Bath_Museum_04.JPG"
+   }
+  },
+  {
+   "id": "n2087683474",
+   "name": {
+    "de": "Széchenyi-Berg",
+    "tr": "Széchenyi Tepesi",
+    "en": "Széchenyi Hill"
+   },
+   "lat": 47.49702,
+   "lon": 18.97234,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 25,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1301848",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Sz%C3%A9chenyi-hegy.jpg/960px-Sz%C3%A9chenyi-hegy.jpg",
+    "w": 800,
+    "h": 382,
+    "by": "Pear Blossom",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sz%C3%A9chenyi-hegy.jpg"
+   }
+  },
+  {
+   "id": "n2676814576",
+   "name": {
+    "de": "Magyar Kereskedelmi és Vendéglátóipari Múzeum",
+    "tr": "Magyar Kereskedelmi és Vendéglátóipari Múzeum",
+    "en": "Hungarian Museum of Trade and Tourism"
+   },
+   "lat": 47.5386,
+   "lon": 19.04314,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://mkvm.hu/",
+   "wikidata": "Q16521652",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Magyar_kereskedelmi_%C3%A9s_vend%C3%A9gl%C3%A1t%C3%B3ipari_m%C3%BAzeum_%28Kr%C3%BAdy-h%C3%A1z%29%2C_Budapest._-_Mkvm.jpg/960px-Magyar_kereskedelmi_%C3%A9s_vend%C3%A9gl%C3%A1t%C3%B3ipari_m%C3%BAzeum_%28Kr%C3%BAdy-h%C3%A1z%29%2C_Budapest._-_Mkvm.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Tóth Helga",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Magyar_kereskedelmi_%C3%A9s_vend%C3%A9gl%C3%A1t%C3%B3ipari_m%C3%BAzeum_(Kr%C3%BAdy-h%C3%A1z),_Budapest._-_Mkvm.jpg"
+   }
+  },
+  {
+   "id": "n4910276275",
+   "name": {
+    "de": "Ferenc-hegy",
+    "tr": "Ferenc-hegy",
+    "en": "Ferenc Hill"
+   },
+   "lat": 47.52737,
+   "lon": 19.0131,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 25,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q951655",
+   "img": null
+  },
+  {
+   "id": "w15004290",
+   "name": {
+    "de": "Blutfeld",
+    "tr": "Vérmező Parkı",
+    "en": "Vérmező Park"
+   },
+   "lat": 47.50132,
+   "lon": 19.02758,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 25,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1462614",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/V%C3%A9rmez%C5%91_park.JPG/960px-V%C3%A9rmez%C5%91_park.JPG",
+    "w": 800,
+    "h": 601,
+    "by": "Antissimo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:V%C3%A9rmez%C5%91_park.JPG"
+   }
+  },
+  {
+   "id": "w25215160",
+   "name": {
+    "de": "Avilai Nagy Szent Teréz-templom",
+    "tr": "Avilalı Azize Teresa Kilisesi",
+    "en": "Church of Saint Theresa of Avila"
+   },
+   "lat": 47.50223,
+   "lon": 19.06271,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 25,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://terezplebania.hu/",
+   "wikidata": "Q782936",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Avilai_Nagy_Szent_Ter%C3%A9z_pl%C3%A9b%C3%A1niatemplom.jpg/960px-Avilai_Nagy_Szent_Ter%C3%A9z_pl%C3%A9b%C3%A1niatemplom.jpg",
+    "w": 800,
+    "h": 1084,
+    "by": "Varius",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Avilai_Nagy_Szent_Ter%C3%A9z_pl%C3%A9b%C3%A1niatemplom.jpg"
+   }
+  },
+  {
+   "id": "w25281025",
+   "name": {
+    "de": "Klauzál tér",
+    "tr": "Klauzál tér",
+    "en": "Klauzál tér"
+   },
+   "lat": 47.49962,
+   "lon": 19.06378,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 25,
+   "visit": 60,
+   "hours": "May-Sep 05:00-23:00; Oct-Apr 05:00-21:00",
+   "week": [
+    [
+     [
+      300,
+      1260
+     ]
+    ],
+    [
+     [
+      300,
+      1260
+     ]
+    ],
+    [
+     [
+      300,
+      1260
+     ]
+    ],
+    [
+     [
+      300,
+      1260
+     ]
+    ],
+    [
+     [
+      300,
+      1260
+     ]
+    ],
+    [
+     [
+      300,
+      1260
+     ]
+    ],
+    [
+     [
+      300,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q633712",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Klauz%C3%A1l_Square%2C_Budapest_02.JPG/960px-Klauz%C3%A1l_Square%2C_Budapest_02.JPG",
+    "w": 800,
+    "h": 531,
+    "by": "VinceB",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Klauz%C3%A1l_Square,_Budapest_02.JPG"
+   }
+  },
+  {
+   "id": "w25291231",
+   "name": {
+    "de": "György-Ráth-Villa, Museum für Angewandte Kunst",
+    "tr": "György Ráth Müzesi",
+    "en": "György Ráth Museum"
+   },
+   "lat": 47.50899,
+   "lon": 19.07405,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00; Mo off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.imm.hu/hu/contents/262,R%C3%A1th+Gy%C3%B6rgy-villa",
+   "wikidata": "Q1252636",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Rath_Gyorgy_muzeum_P3160509-lev-1000.jpg/960px-Rath_Gyorgy_muzeum_P3160509-lev-1000.jpg",
+    "w": 800,
+    "h": 598,
+    "by": "Misibacsi (talk · contribs)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rath_Gyorgy_muzeum_P3160509-lev-1000.jpg"
+   }
+  },
+  {
+   "id": "w25420044",
+   "name": {
+    "de": "Evangelische Kirche (Erzsébetváros)",
+    "tr": "Fasori evangélikus templom",
+    "en": "Evangelical-Lutheran Church of Budapest-Fasor"
+   },
+   "lat": 47.50858,
+   "lon": 19.07587,
+   "cats": [
+    "religion"
+   ],
+   "pop": 25,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q996597",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Budapest%2C_fasori_evang%C3%A9likus_templom_2022_01.jpg/960px-Budapest%2C_fasori_evang%C3%A9likus_templom_2022_01.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Pasztilla aka Attila Terbócs",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Budapest,_fasori_evang%C3%A9likus_templom_2022_01.jpg"
+   }
+  },
+  {
+   "id": "w54246264",
+   "name": {
+    "de": "Assisi Szent Ferenc-templom",
+    "tr": "Aziz Assisili Fancesco Kilisesi (Budapeşte)",
+    "en": "Saint Francis of Assisi Church of Ferencváros (Budapest)"
+   },
+   "lat": 47.48337,
+   "lon": 19.06712,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 25,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://szentferencplebania.hu/",
+   "wikidata": "Q778986",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Parish_Church_of_Ferencv%C3%A1ros_%28Budapest%29.JPG/960px-Parish_Church_of_Ferencv%C3%A1ros_%28Budapest%29.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Antissimo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parish_Church_of_Ferencv%C3%A1ros_(Budapest).JPG"
+   }
+  },
+  {
+   "id": "w57716766",
+   "name": {
+    "de": "Elisabeth-Platz",
+    "tr": "Erzsébet tér",
+    "en": "Erzsébet Square"
+   },
+   "lat": 47.49832,
+   "lon": 19.05307,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 25,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q934453",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Budapest_District_V.%2C_Danubius_Fountain_by_Leo_Fessler._-_2009%2C_BudapestDSCN3790.jpg/960px-Budapest_District_V.%2C_Danubius_Fountain_by_Leo_Fessler._-_2009%2C_BudapestDSCN3790.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Yoav Dothan",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Budapest_District_V.,_Danubius_Fountain_by_Leo_Fessler._-_2009,_BudapestDSCN3790.jpg"
+   }
+  },
+  {
+   "id": "w191191238",
+   "name": {
+    "de": "Herz-Jesu-Kirche",
+    "tr": "Jozefvaroş Kutsal Yürek Kilisesi",
+    "en": "Sacred Heart Jesuit Church"
+   },
+   "lat": 47.49053,
+   "lon": 19.06852,
+   "cats": [
+    "religion"
+   ],
+   "pop": 25,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20479688",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Sacred_Heart_Church%2C_Budapest.JPG/960px-Sacred_Heart_Church%2C_Budapest.JPG",
+    "w": 800,
+    "h": 1200,
+    "by": "Rlevente",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sacred_Heart_Church,_Budapest.JPG"
+   }
+  },
+  {
+   "id": "w257207951",
+   "name": {
+    "de": "Rózsafüzér Királynéja-templom",
+    "tr": "Rózsafüzér királynéja templom",
+    "en": "Queen of the Rosary Church (Budapest)"
+   },
+   "lat": 47.50598,
+   "lon": 19.09089,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 25,
+   "visit": 40,
+   "hours": "Mo-Fr 18:00-19:00; Sa 07:00-08:00; Su 10:00-11:00,18:00-19:00",
+   "week": [
+    [
+     [
+      1080,
+      1140
+     ]
+    ],
+    [
+     [
+      1080,
+      1140
+     ]
+    ],
+    [
+     [
+      1080,
+      1140
+     ]
+    ],
+    [
+     [
+      1080,
+      1140
+     ]
+    ],
+    [
+     [
+      1080,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      480
+     ]
+    ],
+    [
+     [
+      600,
+      660
+     ],
+     [
+      1080,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.rozsafuzerkiralyneja.hu/",
+   "wikidata": "Q20479770",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Budape%C5%A1%C5%A5_0023.jpg/960px-Budape%C5%A1%C5%A5_0023.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Dezidor",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Budape%C5%A1%C5%A5_0023.jpg"
+   }
+  },
+  {
+   "id": "w257865568",
+   "name": {
+    "de": "Fasori református templom",
+    "tr": "Fasori református templom",
+    "en": "Reformed church, Budapest District VII"
+   },
+   "lat": 47.50757,
+   "lon": 19.0737,
+   "cats": [
+    "religion"
+   ],
+   "pop": 25,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q996602",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Art_Nouveau_Reformed_Church._Architect_Arkay_Aladar._1911-1913._Gate._-_5_Varosligeti_Alley%2C_Budapest_District_VII.jpg/960px-Art_Nouveau_Reformed_Church._Architect_Arkay_Aladar._1911-1913._Gate._-_5_Varosligeti_Alley%2C_Budapest_District_VII.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Globetrotter19",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Art_Nouveau_Reformed_Church._Architect_Arkay_Aladar._1911-1913._Gate._-_5_Varosligeti_Alley,_Budapest_District_VII.jpg"
+   }
+  },
+  {
+   "id": "w422419398",
+   "name": {
+    "de": "Magyar Olimpiai és Sportmúzeum",
+    "tr": "Magyar Olimpiai és Sportmúzeum - Sportagóra kiállítóhely",
+    "en": "Testnevelési és Sportmúzeum"
+   },
+   "lat": 47.50089,
+   "lon": 19.10505,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Tu-Sa 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://sportmuzeum.hu/",
+   "wikidata": "Q1318692",
+   "img": null
+  },
+  {
+   "id": "r11846",
+   "name": {
+    "de": "Postsparkasse, Ungarische Staatskasse",
+    "tr": "Postatakarékpénztár",
+    "en": "Former building of Postal Savings Bank Budapest"
+   },
+   "lat": 47.50438,
+   "lon": 19.05212,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 25,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1239733",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/View_of_Hungarian_State_Treasury_building_%2803%29.jpg/960px-View_of_Hungarian_State_Treasury_building_%2803%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Vasyatka1",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_Hungarian_State_Treasury_building_(03).jpg"
+   }
+  },
+  {
+   "id": "r20573252",
+   "name": {
+    "de": "Divatcsarnok",
+    "tr": "Párizsi Nagy Áruház",
+    "en": "Párizsi Nagy Áruház"
+   },
+   "lat": 47.50358,
+   "lon": 19.0617,
+   "cats": [
+    "monument"
+   ],
+   "pop": 25,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q906503",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/PNA-Lotz-terem_2013_01.jpg/960px-PNA-Lotz-terem_2013_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Ato 01",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:PNA-Lotz-terem_2013_01.jpg"
+   }
+  },
+  {
+   "id": "n276949914",
+   "name": {
+    "de": "Ady Endre Museum",
+    "tr": "Ady Endre Müzesi",
+    "en": "Ady Endre Museum"
+   },
+   "lat": 47.49212,
+   "lon": 19.05536,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "We-Su 10:00-17:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://pim.hu/hu/filiale/ady-emlekmuzeum",
+   "wikidata": "Q506458",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/AdyEndre_VeresP%C3%A1ln%C3%A94.jpg/960px-AdyEndre_VeresP%C3%A1ln%C3%A94.jpg",
+    "w": 800,
+    "h": 768,
+    "by": "Csurla",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:AdyEndre_VeresP%C3%A1ln%C3%A94.jpg"
+   }
+  },
+  {
+   "id": "n456373253",
+   "name": {
+    "de": "Kis-Hárs-hegy",
+    "tr": "Kis-Hárs-hegy",
+    "en": "Kis-Hárs Hill"
+   },
+   "lat": 47.52998,
+   "lon": 18.96621,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1109622",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Kis-H%C3%A1rs-hegy_kil%C3%A1t%C3%B3%2C_kil%C3%A1t%C3%A1s_%C3%A9szak_fel%C3%A9.JPEG/960px-Kis-H%C3%A1rs-hegy_kil%C3%A1t%C3%B3%2C_kil%C3%A1t%C3%A1s_%C3%A9szak_fel%C3%A9.JPEG",
+    "w": 800,
+    "h": 600,
+    "by": "Zugló Sipos",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kis-H%C3%A1rs-hegy_kil%C3%A1t%C3%B3,_kil%C3%A1t%C3%A1s_%C3%A9szak_fel%C3%A9.JPEG"
+   }
+  },
+  {
+   "id": "n1219894974",
+   "name": {
+    "de": "Kriminalmuseum",
+    "tr": "Rendőrmúzeum",
+    "en": "Rendőrmúzeum"
+   },
+   "lat": 47.49834,
+   "lon": 19.08344,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "week 01-53/2 Tu-Fr 09:00-17:00; week 02-52/2 Tu-Sa 09:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://rendormuzeum.com/",
+   "wikidata": "Q119369234",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/%C3%89p%C3%BClet_Budapest_Mosonyi_utca18.jpg/960px-%C3%89p%C3%BClet_Budapest_Mosonyi_utca18.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "12akd",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89p%C3%BClet_Budapest_Mosonyi_utca18.jpg"
+   }
+  },
+  {
+   "id": "n1349175433",
+   "name": {
+    "de": "Infopark",
+    "tr": "Infopark",
+    "en": "Infopark"
+   },
+   "lat": 47.47048,
+   "lon": 19.06034,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.infopark.hu/article/2010/infopark_budapest/",
+   "wikidata": "Q1097054",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Infopark_budapest.jpg/960px-Infopark_budapest.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Jeti wiki",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Infopark_budapest.jpg"
+   }
+  },
+  {
+   "id": "n1997496882",
+   "name": {
+    "de": "Kecske-hegy",
+    "tr": "Kecske-hegy",
+    "en": "Kecske-hegy"
+   },
+   "lat": 47.543,
+   "lon": 18.99109,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1105918",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Budapest_II.%2C_Oroszl%C3%A1n-szikla.jpg/960px-Budapest_II.%2C_Oroszl%C3%A1n-szikla.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Szenti Tamás",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Budapest_II.,_Oroszl%C3%A1n-szikla.jpg"
+   }
+  },
+  {
+   "id": "n2174160572",
+   "name": {
+    "de": "Városmajor",
+    "tr": "Városmajor",
+    "en": "Városmajor"
+   },
+   "lat": 47.50748,
+   "lon": 19.01762,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q598463",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Budape%C5%A1%C5%A5%2C_V%C3%A1rosmajor%2C_sady.jpg/960px-Budape%C5%A1%C5%A5%2C_V%C3%A1rosmajor%2C_sady.jpg",
+    "w": 800,
+    "h": 1201,
+    "by": "I would appreciate being notified if you use my work outside Wikimedia. More of ",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Budape%C5%A1%C5%A5,_V%C3%A1rosmajor,_sady.jpg"
+   }
+  },
+  {
+   "id": "n3162420357",
+   "name": {
+    "de": "Rupp-hegy",
+    "tr": "Rupp-hegy",
+    "en": "Rupp-hegy"
+   },
+   "lat": 47.47466,
+   "lon": 18.97976,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1251801",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Rupp-hegy.jpg/960px-Rupp-hegy.jpg",
+    "w": 800,
+    "h": 422,
+    "by": "Pear Blossom",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rupp-hegy.jpg"
+   }
+  },
+  {
+   "id": "n4353975995",
+   "name": {
+    "de": "Unsichtbare Ausstellung",
+    "tr": "Láthatatlan Kiállítás",
+    "en": "Invisible Exhibition"
+   },
+   "lat": 47.47585,
+   "lon": 19.10309,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Sa-Th 10:00-20:00; Fr 10:00-23:00",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.lathatatlan.hu/",
+   "wikidata": "Q1160293",
+   "img": null
+  },
+  {
+   "id": "n8149136980",
+   "name": {
+    "de": "Synagoge am Telekiplatz in Budapest",
+    "tr": "Teleki téri imaház",
+    "en": "Synagogue on Teleki square, Budapest"
+   },
+   "lat": 47.49405,
+   "lon": 19.0832,
+   "cats": [
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1317722",
+   "img": null
+  },
+  {
+   "id": "n9458805135",
+   "name": {
+    "de": "Magyar Pénzmúzeum és Látogatóközpont",
+    "tr": "Magyar Pénzmúzeum és Látogatóközpont",
+    "en": "Magyar Pénzmúzeum és Látogatóközpont"
+   },
+   "lat": 47.50647,
+   "lon": 19.02346,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Mo,We,Fr 09:00-17:00; Th 09:00-19:00; Sa,Su 10:00-18:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.penzmuzeum.hu",
+   "wikidata": "Q113219949",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Money_Museum%2C_Budapest_01.jpg/960px-Money_Museum%2C_Budapest_01.jpg",
+    "w": 800,
+    "h": 720,
+    "by": "Szilas",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Money_Museum,_Budapest_01.jpg"
+   }
+  },
+  {
+   "id": "w24324019",
+   "name": {
+    "de": "Klothilden-Palast",
+    "tr": "Klotild-palota",
+    "en": "Klotild Palaces"
+   },
+   "lat": 47.4928,
+   "lon": 19.05378,
+   "cats": [
+    "monument"
+   ],
+   "pop": 22,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1114018",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Klotild_palot%C3%A1k_-_1918.tif/lossy-page1-960px-Klotild_palot%C3%A1k_-_1918.tif.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Unknown photographer scanned by Derzsi Elekes Andor",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Klotild_palot%C3%A1k_-_1918.tif"
+   }
+  },
+  {
+   "id": "w25081122",
+   "name": {
+    "de": "Margaretenkirche",
+    "tr": "Szent Margit-templom",
+    "en": "Parish Church of St. Margaret"
+   },
+   "lat": 47.51684,
+   "lon": 19.06061,
+   "cats": [
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.margitos.hu",
+   "wikidata": "Q1414810",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/SzentMargitFotoThalerTamas10.jpg/960px-SzentMargitFotoThalerTamas10.jpg",
+    "w": 800,
+    "h": 1027,
+    "by": "Thaler Tamas",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:SzentMargitFotoThalerTamas10.jpg"
+   }
+  },
+  {
+   "id": "w25366511",
+   "name": {
+    "de": "Kossuth Lajos Múzeumhajó",
+    "tr": "Kossuth Lajos Múzeumhajó",
+    "en": "Kossuth"
+   },
+   "lat": 47.49755,
+   "lon": 19.0465,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "11:00-23:00",
+   "week": [
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://venhajo-etterem.hu/kossuth-muzeumhajo/",
+   "wikidata": "Q107240644",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Duna-part%2C_Le%C3%A1nyfalu_g%C5%91zhaj%C3%B3._Fortepan_22176.jpg/960px-Duna-part%2C_Le%C3%A1nyfalu_g%C5%91zhaj%C3%B3._Fortepan_22176.jpg",
+    "w": 800,
+    "h": 490,
+    "by": "FOTO:Fortepan — ID 22176: Adományozó/Donor: Storymap.hu.",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Duna-part,_Le%C3%A1nyfalu_g%C5%91zhaj%C3%B3._Fortepan_22176.jpg"
+   }
+  },
+  {
+   "id": "w119051092",
+   "name": {
+    "de": "Páduai Szent Antal-templom",
+    "tr": "Páduai Szent Antal-templom",
+    "en": "Saint Anthony of Padua Parish Church"
+   },
+   "lat": 47.51959,
+   "lon": 19.11328,
+   "cats": [
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q963149",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/P%C3%A1duai_Szent_Antal_templom_fel%C3%BAj%C3%ADtva_%28retus%C3%A1lt%29.jpg/960px-P%C3%A1duai_Szent_Antal_templom_fel%C3%BAj%C3%ADtva_%28retus%C3%A1lt%29.jpg",
+    "w": 800,
+    "h": 1175,
+    "by": "OsvátA",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:P%C3%A1duai_Szent_Antal_templom_fel%C3%BAj%C3%ADtva_(retus%C3%A1lt).jpg"
+   }
+  },
+  {
+   "id": "w135109579",
+   "name": {
+    "de": "Pozsonyi úti református templom",
+    "tr": "Pozsonyi úti református templom",
+    "en": "Pozsonyi Road Reformed Church"
+   },
+   "lat": 47.52183,
+   "lon": 19.05296,
+   "cats": [
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://pozsonyiuti.reformatus.hu/",
+   "wikidata": "Q1239988",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Budapest_modern_church_2.jpg/960px-Budapest_modern_church_2.jpg",
+    "w": 800,
+    "h": 1224,
+    "by": "Karelj",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Budapest_modern_church_2.jpg"
+   }
+  },
+  {
+   "id": "w217684555",
+   "name": {
+    "de": "Páli Szent Vince plébániatemplom",
+    "tr": "Páli Szent Vince plébániatemplom",
+    "en": "Saint Vincent de Paul church in Középsőferencváros"
+   },
+   "lat": 47.47569,
+   "lon": 19.07852,
+   "cats": [
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.szentvince.hu",
+   "wikidata": "Q20439859",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Szent_Vince_pl%C3%A9b%C3%A1niatemplom.jpg/960px-Szent_Vince_pl%C3%A9b%C3%A1niatemplom.jpg",
+    "w": 800,
+    "h": 1291,
+    "by": "Fmvh",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Szent_Vince_pl%C3%A9b%C3%A1niatemplom.jpg"
+   }
+  },
+  {
+   "id": "w250066956",
+   "name": {
+    "de": "De la Motte-Beer-palota",
+    "tr": "De la Motte Sarayı",
+    "en": "De la Motte Palace, Budapest"
+   },
+   "lat": 47.49904,
+   "lon": 19.03577,
+   "cats": [
+    "museum",
+    "history",
+    "palace"
+   ],
+   "pop": 22,
+   "visit": 120,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q21509383",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/De_la_Motte_Palace%2C_Budapest.jpg/960px-De_la_Motte_Palace%2C_Budapest.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "V.Mariann",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:De_la_Motte_Palace,_Budapest.jpg"
+   }
+  },
+  {
+   "id": "w257779259",
+   "name": {
+    "de": "Róth Miksa Emlékház és Gyűjtemény",
+    "tr": "Róth Miksa Emlékház és Gyűjtemény",
+    "en": "Róth Museum"
+   },
+   "lat": 47.50344,
+   "lon": 19.08118,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Tu-We 10:00-14:00; Th 13:00-19:00; Fr-Sa 10:00-18:00; Su 12:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      780,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://rothmuzeum.hu/",
+   "wikidata": "Q21501628",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Interior_of_the_museum_2015-11-14.jpg/960px-Interior_of_the_museum_2015-11-14.jpg",
+    "w": 800,
+    "h": 596,
+    "by": "Szilas",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Interior_of_the_museum_2015-11-14.jpg"
+   }
+  },
+  {
+   "id": "w259000755",
+   "name": {
+    "de": "Klauzál Téri Vásárcsarnok",
+    "tr": "Klauzál Téri Vásárcsarnok",
+    "en": "Klauzál Market Hall, Budapest"
+   },
+   "lat": 47.50024,
+   "lon": 19.06503,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 22,
+   "visit": 45,
+   "hours": "Mo-Su 07:00-17:00",
+   "week": [
+    [
+     [
+      420,
+      1020
+     ]
+    ],
+    [
+     [
+      420,
+      1020
+     ]
+    ],
+    [
+     [
+      420,
+      1020
+     ]
+    ],
+    [
+     [
+      420,
+      1020
+     ]
+    ],
+    [
+     [
+      420,
+      1020
+     ]
+    ],
+    [
+     [
+      420,
+      1020
+     ]
+    ],
+    [
+     [
+      420,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.klauzalpiac.hu/",
+   "wikidata": "Q3115166",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Monument_Market_Hall_and_gateway_between_the_Klauz%C3%A1l_Square_and_Dob_street._ID_11624_Klauz%C3%A1l_Square%27s_outdoor_facade._-_Budapest%2C_VII._Klauz%C3%A1l_Square_11.JPG/960px-Monument_Market_Hall_and_gateway_between_the_Klauz%C3%A1l_Square_and_Dob_street._ID_11624_Klauz%C3%A1l_Square%27s_outdoor_facade._-_Budapest%2C_VII._Klauz%C3%A1l_Square_11.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Globetrotter19",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Monument_Market_Hall_and_gateway_between_the_Klauz%C3%A1l_Square_and_Dob_street._ID_11624_Klauz%C3%A1l_Square%27s_outdoor_facade._-_Budapest,_VII._Klauz%C3%A1l_Square_11.JPG"
+   }
+  },
+  {
+   "id": "w315314215",
+   "name": {
+    "de": "Millenáris park",
+    "tr": "Millenáris park",
+    "en": "millenaris budapest"
+   },
+   "lat": 47.51137,
+   "lon": 19.02479,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": "Apr-Oct 06:00-23:00; Nov-Mar 06:00-21:00",
+   "week": [
+    [
+     [
+      360,
+      1260
+     ]
+    ],
+    [
+     [
+      360,
+      1260
+     ]
+    ],
+    [
+     [
+      360,
+      1260
+     ]
+    ],
+    [
+     [
+      360,
+      1260
+     ]
+    ],
+    [
+     [
+      360,
+      1260
+     ]
+    ],
+    [
+     [
+      360,
+      1260
+     ]
+    ],
+    [
+     [
+      360,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.millenaris.hu/",
+   "wikidata": "Q1177279",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Millennariscivertanlegi1.jpg",
+    "w": 800,
+    "h": 567,
+    "by": "Civertan",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Millennariscivertanlegi1.jpg"
+   }
+  },
+  {
+   "id": "w1499441653",
+   "name": {
+    "de": "Caffè Vergnano",
+    "tr": "Café Vergnano",
+    "en": "Caffè Vergnano"
+   },
+   "lat": 47.47446,
+   "lon": 19.04887,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 22,
+   "visit": 40,
+   "hours": "Mo-Sa 08:00-21:00; Su 08:00-20:00",
+   "week": [
+    [
+     [
+      480,
+      1260
+     ]
+    ],
+    [
+     [
+      480,
+      1260
+     ]
+    ],
+    [
+     [
+      480,
+      1260
+     ]
+    ],
+    [
+     [
+      480,
+      1260
+     ]
+    ],
+    [
+     [
+      480,
+      1260
+     ]
+    ],
+    [
+     [
+      480,
+      1260
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3649598",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Caff%C3%A8_Vergnano_-_Bar_e_torrefazione_di_Chieri.jpg/960px-Caff%C3%A8_Vergnano_-_Bar_e_torrefazione_di_Chieri.jpg",
+    "w": 800,
+    "h": 602,
+    "by": "EdoBoo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Caff%C3%A8_Vergnano_-_Bar_e_torrefazione_di_Chieri.jpg"
+   }
+  },
+  {
+   "id": "r19893",
+   "name": {
+    "de": "Hunyadi téri vásárcsarnok",
+    "tr": "Hunyadi téri vásárcsarnok",
+    "en": "Hunyadi tér market hall"
+   },
+   "lat": 47.50512,
+   "lon": 19.06623,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 22,
+   "visit": 45,
+   "hours": "Mo 07:00-17:00; Tu-Fr 08:00-18:00; Sa 07:00-14:00",
+   "week": [
+    [
+     [
+      420,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      840
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1056524",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Hunyadi_t%C3%A9ri_v%C3%A1s%C3%A1rcsarnok29.jpg/960px-Hunyadi_t%C3%A9ri_v%C3%A1s%C3%A1rcsarnok29.jpg",
+    "w": 800,
+    "h": 451,
+    "by": "12akd",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hunyadi_t%C3%A9ri_v%C3%A1s%C3%A1rcsarnok29.jpg"
+   }
+  },
+  {
+   "id": "r4514296",
+   "name": {
+    "de": "Rákóczi téri Vásárcsarnok",
+    "tr": "Rákóczi téri Vásárcsarnok",
+    "en": "Rákóczi Market Hall, Budapest"
+   },
+   "lat": 47.49298,
+   "lon": 19.07325,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 22,
+   "visit": 45,
+   "hours": "Mo 06:00-16:00; Tu-Fr 06:00-18:00; Sa 06:00-13:00",
+   "week": [
+    [
+     [
+      360,
+      960
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      780
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://piaconline.hu/",
+   "wikidata": "Q3115168",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Grandes_halles_de_R%C3%A1k%C3%B3czi_t%C3%A9r._Sud._-_8e_arr.%2C_Budapest.JPG/960px-Grandes_halles_de_R%C3%A1k%C3%B3czi_t%C3%A9r._Sud._-_8e_arr.%2C_Budapest.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Globetrotter19",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grandes_halles_de_R%C3%A1k%C3%B3czi_t%C3%A9r._Sud._-_8e_arr.,_Budapest.JPG"
+   }
+  },
+  {
+   "id": "n945682477",
+   "name": {
+    "de": "Öntödei Múzeum",
+    "tr": "Öntödei Múzeum",
+    "en": "Öntödei Múzeum"
+   },
+   "lat": 47.51147,
+   "lon": 19.03562,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "closed",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://kozlekedesimuzeum.hu/hu/tagintezmenyek?tid=1",
+   "wikidata": "Q1472193",
+   "img": null
+  },
+  {
+   "id": "n2473537582",
+   "name": {
+    "de": "Országos Színháztörténeti Múzeum és Intézet",
+    "tr": "Országos Színháztörténeti Múzeum és Intézet",
+    "en": "Országos Színháztörténeti Múzeum és Intézet"
+   },
+   "lat": 47.49769,
+   "lon": 19.0298,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": "Mo,Th 09:00-16:00; Fr 09:00-14:00",
+   "week": [
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://oszmi.hu/",
+   "wikidata": "Q1226166",
+   "img": null
+  },
+  {
+   "id": "n4353877615",
+   "name": {
+    "de": "Országos Pedagógiai Könyvtár és Múzeum",
+    "tr": "Országos Pedagógiai Könyvtár és Múzeum",
+    "en": "Országos Pedagógiai Könyvtár és Múzeum"
+   },
+   "lat": 47.47787,
+   "lon": 19.09964,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": "Mo-Th 10:00-16:00, Fr 10:00-14:00",
+   "week": [
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.opkm.hu/",
+   "wikidata": "Q1226161",
+   "img": null
+  },
+  {
+   "id": "n367708343",
+   "name": {
+    "de": "Matthiasberg",
+    "tr": "Mátyáshegy",
+    "en": "Mátyáshegy"
+   },
+   "lat": 47.53362,
+   "lon": 19.02281,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 19,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1212668",
+   "img": null
+  },
+  {
+   "id": "n694309627",
+   "name": {
+    "de": "Costes",
+    "tr": "Costes",
+    "en": "Costes"
+   },
+   "lat": 47.4888,
+   "lon": 19.06229,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 19,
+   "visit": 75,
+   "hours": "Fr-Mo 18:30-23:00",
+   "week": [
+    [
+     [
+      1110,
+      1380
+     ]
+    ],
+    [],
+    [],
+    [],
+    [
+     [
+      1110,
+      1380
+     ]
+    ],
+    [
+     [
+      1110,
+      1380
+     ]
+    ],
+    [
+     [
+      1110,
+      1380
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.costes.hu/",
+   "wikidata": "Q869348",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Costes_Restaurant%2C_Budapest_01.JPG/960px-Costes_Restaurant%2C_Budapest_01.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Antissimo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Costes_Restaurant,_Budapest_01.JPG"
+   }
+  },
+  {
+   "id": "n774827836",
+   "name": {
+    "de": "Einsiedlerberg",
+    "tr": "Remetehegy",
+    "en": "Remetehegy"
+   },
+   "lat": 47.54045,
+   "lon": 19.02045,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 19,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q945976",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/View_from_Remete_Hill.jpg/960px-View_from_Remete_Hill.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Antissimo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:View_from_Remete_Hill.jpg"
+   }
+  },
+  {
+   "id": "n871138885",
+   "name": {
+    "de": "Szemlő-hegyi-barlang",
+    "tr": "Szemlő-hegy Mağarası",
+    "en": "Szemlő-hegy Cave"
+   },
+   "lat": 47.52848,
+   "lon": 19.02575,
+   "cats": [
+    "monument"
+   ],
+   "pop": 19,
+   "visit": 25,
+   "hours": "Mo,We-Su 10:00-16:00",
+   "week": [
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://dunaipoly.hu/hu/helyek/bemutatohelyek/szemlo-hegyi-barlang",
+   "wikidata": "Q1295952",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Entrance_of_the_Szeml%C5%91-hegy_Cave.jpg/960px-Entrance_of_the_Szeml%C5%91-hegy_Cave.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Szenti Tamás",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Entrance_of_the_Szeml%C5%91-hegy_Cave.jpg"
+   }
+  },
+  {
+   "id": "n904996240",
+   "name": {
+    "de": "Lőportárdűlő",
+    "tr": "Lőportárdűlő",
+    "en": "Lőportárdűlő"
+   },
+   "lat": 47.52266,
+   "lon": 19.07068,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 19,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q225155",
+   "img": null
+  },
+  {
+   "id": "n1289906047",
+   "name": {
+    "de": "Gubacsidűlő",
+    "tr": "Gubacsidűlő",
+    "en": "Gubacsidűlő"
+   },
+   "lat": 47.44922,
+   "lon": 19.09633,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 19,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1028518",
+   "img": null
+  },
+  {
+   "id": "n1317002039",
+   "name": {
+    "de": "Adlerberg",
+    "tr": "Sas-hegy",
+    "en": "Sas-hegy"
+   },
+   "lat": 47.48208,
+   "lon": 19.01752,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q714048",
+   "img": null
+  },
+  {
+   "id": "n1796383730",
+   "name": {
+    "de": "Hadik Kávéház",
+    "tr": "Hadik kávéház",
+    "en": "Hadik Kávéház"
+   },
+   "lat": 47.47922,
+   "lon": 19.05101,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 19,
+   "visit": 40,
+   "hours": "Mo-Su 09:00-23:00",
+   "week": [
+    [
+     [
+      540,
+      1380
+     ]
+    ],
+    [
+     [
+      540,
+      1380
+     ]
+    ],
+    [
+     [
+      540,
+      1380
+     ]
+    ],
+    [
+     [
+      540,
+      1380
+     ]
+    ],
+    [
+     [
+      540,
+      1380
+     ]
+    ],
+    [
+     [
+      540,
+      1380
+     ]
+    ],
+    [
+     [
+      540,
+      1380
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.hadik.hu/hadik",
+   "wikidata": "Q1032424",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Hadik_K%C3%A1v%C3%A9h%C3%A1z_eml%C3%A9kt%C3%A1bl%C3%A1ja_-_Budapest_%283%29.JPG/960px-Hadik_K%C3%A1v%C3%A9h%C3%A1z_eml%C3%A9kt%C3%A1bl%C3%A1ja_-_Budapest_%283%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Derzsi Elekes Andor",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hadik_K%C3%A1v%C3%A9h%C3%A1z_eml%C3%A9kt%C3%A1bl%C3%A1ja_-_Budapest_(3).JPG"
+   }
+  },
+  {
+   "id": "n4881410025",
+   "name": {
+    "de": "Erdélyi bástya",
+    "tr": "Erdélyi Burcu",
+    "en": "Erdélyi Bastion"
+   },
+   "lat": 47.50472,
+   "lon": 19.03326,
+   "cats": [
+    "view"
+   ],
+   "pop": 19,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q990349",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/The_former_Erd%C3%A9ly_bastion._Buda_Castle._Babits_Promenade%2C_Budapest.JPG/960px-The_former_Erd%C3%A9ly_bastion._Buda_Castle._Babits_Promenade%2C_Budapest.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Globetrotter19",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_former_Erd%C3%A9ly_bastion._Buda_Castle._Babits_Promenade,_Budapest.JPG"
+   }
+  },
+  {
+   "id": "n7600665331",
+   "name": {
+    "de": "Nyéki Vadászkastély",
+    "tr": "Nyéki Av Köşkü",
+    "en": "Nyéki Hunting lodge"
+   },
+   "lat": 47.5269,
+   "lon": 18.98155,
+   "cats": [
+    "history"
+   ],
+   "pop": 19,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1219824",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/43/Ny%C3%A9kivad%C3%A1szkast%C3%A9lycivertanlegi.jpg",
+    "w": 800,
+    "h": 535,
+    "by": "Civertan",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ny%C3%A9kivad%C3%A1szkast%C3%A9lycivertanlegi.jpg"
+   }
+  },
+  {
+   "id": "w25223010",
+   "name": {
+    "de": "Hauptstädtischer Großzirkus",
+    "tr": "Fővárosi Nagycirkusz",
+    "en": "Municipal Grand Circus"
+   },
+   "lat": 47.51946,
+   "lon": 19.081,
+   "cats": [
+    "monument"
+   ],
+   "pop": 19,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.fnc.hu/",
+   "wikidata": "Q1006845",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Budapest-varosliget-nagycirkusz.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Andreas Poeschek, fotografikus.hu",
+    "lic": "CC BY-SA 2.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Budapest-varosliget-nagycirkusz.jpg"
+   }
+  },
+  {
+   "id": "w25291140",
+   "name": {
+    "de": "Epreskert",
+    "tr": "Epreskert",
+    "en": "Epreskert Art Colony"
+   },
+   "lat": 47.51347,
+   "lon": 19.07078,
+   "cats": [
+    "art",
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 75,
+   "hours": "Mo-Fr 10:00-18:00; Sa 10:00-13:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://mke.hu/",
+   "wikidata": "Q5383928",
+   "img": null
+  },
+  {
+   "id": "w26829538",
+   "name": {
+    "de": "II. János Pál pápa tér",
+    "tr": "II. János Pál pápa tér (VIII. bölge)",
+    "en": "II. János Pál pápa tér"
+   },
+   "lat": 47.49651,
+   "lon": 19.07856,
+   "cats": [
+    "park",
+    "nature",
+    "quarter"
+   ],
+   "pop": 19,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3146672",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/G%C3%A1zgy%C3%A1r_t%C3%B6rzs%C3%A9p%C3%BClete_%28939._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k%29_2.jpg/960px-G%C3%A1zgy%C3%A1r_t%C3%B6rzs%C3%A9p%C3%BClete_%28939._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k%29_2.jpg",
+    "w": 800,
+    "h": 536,
+    "by": "desperado",
+    "lic": "CC BY 2.5 hu",
+    "page": "https://commons.wikimedia.org/wiki/File:G%C3%A1zgy%C3%A1r_t%C3%B6rzs%C3%A9p%C3%BClete_(939._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k)_2.jpg"
+   }
+  },
+  {
+   "id": "w51261096",
+   "name": {
+    "de": "Mechwart liget",
+    "tr": "Mechwart liget",
+    "en": "Mechwart liget"
+   },
+   "lat": 47.51215,
+   "lon": 19.03222,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1175241",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Polg%C3%A1rmesteri_Hivatal._-_Budapest%2C_II._ker._Mechwart_liget.jpg/960px-Polg%C3%A1rmesteri_Hivatal._-_Budapest%2C_II._ker._Mechwart_liget.jpg",
+    "w": 800,
+    "h": 478,
+    "by": "Vadaro",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Polg%C3%A1rmesteri_Hivatal._-_Budapest,_II._ker._Mechwart_liget.jpg"
+   }
+  },
+  {
+   "id": "w105951080",
+   "name": {
+    "de": "Palais Festetics",
+    "tr": "Festetics Sarayı",
+    "en": "Festetics Palace, Budapest"
+   },
+   "lat": 47.49215,
+   "lon": 19.06416,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 19,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://festeticspalota.hu/",
+   "wikidata": "Q21513870",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Festetics-palota1.JPG/960px-Festetics-palota1.JPG",
+    "w": 800,
+    "h": 411,
+    "by": "Thaler",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Festetics-palota1.JPG"
+   }
+  },
+  {
+   "id": "w130102072",
+   "name": {
+    "de": "Lehel Csarnok",
+    "tr": "Lehel Csarnok",
+    "en": "Lehel Csarnok"
+   },
+   "lat": 47.51846,
+   "lon": 19.06137,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 19,
+   "visit": 45,
+   "hours": "Mo-Fr 06:00-18:00; Sa 06:00-14:00; Su 06:00-13:00",
+   "week": [
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      840
+     ]
+    ],
+    [
+     [
+      360,
+      780
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://lehelcsarnok.hu/",
+   "wikidata": "Q1128703",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Lehel_csarnok%282%29.JPG/960px-Lehel_csarnok%282%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Kmiki87",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Lehel_csarnok(2).JPG"
+   }
+  },
+  {
+   "id": "w189100092",
+   "name": {
+    "de": "Barabás-villa",
+    "tr": "Barabás-villa",
+    "en": "Barabás-villa"
+   },
+   "lat": 47.50515,
+   "lon": 19.01778,
+   "cats": [
+    "art"
+   ],
+   "pop": 19,
+   "visit": 75,
+   "hours": "Mo-Th 09:00-18:00; Su 09:00-13:00",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      540,
+      780
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://barabasvilla.hu/",
+   "wikidata": "Q65217849",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/BarabasVillaFotoThalerTamas.jpg/960px-BarabasVillaFotoThalerTamas.jpg",
+    "w": 800,
+    "h": 428,
+    "by": "Thaler Tamas",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:BarabasVillaFotoThalerTamas.jpg"
+   }
+  },
+  {
+   "id": "w217684600",
+   "name": {
+    "de": "Haller park",
+    "tr": "Haller Parkı",
+    "en": "Haller park"
+   },
+   "lat": 47.47516,
+   "lon": 19.07988,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5642896",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Haller_park_tavasszal._-_K%C3%B6z%C3%A9ps%C5%91-Ferencv%C3%A1ros.JPG/960px-Haller_park_tavasszal._-_K%C3%B6z%C3%A9ps%C5%91-Ferencv%C3%A1ros.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Globetrotter19",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Haller_park_tavasszal._-_K%C3%B6z%C3%A9ps%C5%91-Ferencv%C3%A1ros.JPG"
+   }
+  },
+  {
+   "id": "w256056169",
+   "name": {
+    "de": "Palais Péterffy",
+    "tr": "Péterffy Sarayı",
+    "en": "Peterffy palace"
+   },
+   "lat": 47.4932,
+   "lon": 19.05182,
+   "cats": [
+    "monument"
+   ],
+   "pop": 19,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1243189",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/P%C3%A9terffy_palota_M%C3%A1rcius_15_t%C3%A9r.jpg/960px-P%C3%A9terffy_palota_M%C3%A1rcius_15_t%C3%A9r.jpg",
+    "w": 800,
+    "h": 634,
+    "by": "KovacsDaniel",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:P%C3%A9terffy_palota_M%C3%A1rcius_15_t%C3%A9r.jpg"
+   }
+  },
+  {
+   "id": "w283407358",
+   "name": {
+    "de": "Mátyás tér",
+    "tr": "Mátyás tér",
+    "en": "Mátyás tér"
+   },
+   "lat": 47.49203,
+   "lon": 19.07976,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q278904",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/M%C3%A1ty%C3%A1s_t%C3%A9r_1.jpg/960px-M%C3%A1ty%C3%A1s_t%C3%A9r_1.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Elisabeth Rull",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%A1ty%C3%A1s_t%C3%A9r_1.jpg"
+   }
+  },
+  {
+   "id": "w311741375",
+   "name": {
+    "de": "Jókai-kert",
+    "tr": "Jókai Bahçesi",
+    "en": "Jókai Garden"
+   },
+   "lat": 47.49781,
+   "lon": 18.99309,
+   "cats": [
+    "monument",
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": "Mo-Su 08:00-18:00",
+   "week": [
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://dunaipoly.hu/hu/helyek/bemutatohelyek/jokai-kert",
+   "wikidata": "Q1102754",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/J%C3%B3kai_kertje_2012_%2884%29.JPG/960px-J%C3%B3kai_kertje_2012_%2884%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Derzsi Elekes Andor",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:J%C3%B3kai_kertje_2012_(84).JPG"
+   }
+  },
+  {
+   "id": "w369978616",
+   "name": {
+    "de": "Dominikanerkloster",
+    "tr": "Domonkos kolostor",
+    "en": "Dominican convent"
+   },
+   "lat": 47.52902,
+   "lon": 19.05129,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 19,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q908451",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Margitsziget_l%C3%A9gifot%C3%B34.jpg",
+    "w": 800,
+    "h": 535,
+    "by": "Civertan (talk · contribs)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Margitsziget_l%C3%A9gifot%C3%B34.jpg"
+   }
+  },
+  {
+   "id": "w386319234",
+   "name": {
+    "de": "Budapest Óriáskereke",
+    "tr": "Budapest Óriáskereke",
+    "en": "Ferris Wheel of Budapest"
+   },
+   "lat": 47.49819,
+   "lon": 19.052,
+   "cats": [
+    "monument"
+   ],
+   "pop": 19,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://oriaskerek.com/home/",
+   "wikidata": "Q16522986",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Budapest%2C_Fischer_%C3%BCzlet-_%C3%A9s_b%C3%A9rh%C3%A1z%2C_kil%C3%A1t%C3%A1s%2C_2.jpg/960px-Budapest%2C_Fischer_%C3%BCzlet-_%C3%A9s_b%C3%A9rh%C3%A1z%2C_kil%C3%A1t%C3%A1s%2C_2.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Random photos 1989",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Budapest,_Fischer_%C3%BCzlet-_%C3%A9s_b%C3%A9rh%C3%A1z,_kil%C3%A1t%C3%A1s,_2.jpg"
+   }
+  },
+  {
+   "id": "w471505486",
+   "name": {
+    "de": "Horváth-kert",
+    "tr": "Horváth-kert",
+    "en": "Horváth-kert"
+   },
+   "lat": 47.49619,
+   "lon": 19.03426,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1055359",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Ferenczy_B%C3%A9ni_%C3%9Cl%C5%91_n%C5%91_Horv%C3%A1th-kert_002.JPG/960px-Ferenczy_B%C3%A9ni_%C3%9Cl%C5%91_n%C5%91_Horv%C3%A1th-kert_002.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Akela3",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ferenczy_B%C3%A9ni_%C3%9Cl%C5%91_n%C5%91_Horv%C3%A1th-kert_002.JPG"
+   }
+  },
+  {
+   "id": "w543285043",
+   "name": {
+    "de": "Zikkurat Galéria",
+    "tr": "Zikkurat Galéria",
+    "en": "Budapest Zikkurat Gallery"
+   },
+   "lat": 47.47012,
+   "lon": 19.0704,
+   "cats": [
+    "art"
+   ],
+   "pop": 19,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1467369",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Budapest_-_Zikkurat_Gal%C3%A9ria_4452.JPG/960px-Budapest_-_Zikkurat_Gal%C3%A9ria_4452.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Phyrexian",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Budapest_-_Zikkurat_Gal%C3%A9ria_4452.JPG"
+   }
+  },
+  {
+   "id": "w993751825",
+   "name": {
+    "de": "Teleki László tér",
+    "tr": "Teleki László tér",
+    "en": "Teleki László tér"
+   },
+   "lat": 47.49398,
+   "lon": 19.08429,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1317706",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Teleki_L%C3%A1szl%C3%B3_Square_01.JPG/960px-Teleki_L%C3%A1szl%C3%B3_Square_01.JPG",
+    "w": 800,
+    "h": 531,
+    "by": "VinceB",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Teleki_L%C3%A1szl%C3%B3_Square_01.JPG"
+   }
+  },
+  {
+   "id": "r3217143",
+   "name": {
+    "de": "Szent István park",
+    "tr": "Szent István park",
+    "en": "Szent István park"
+   },
+   "lat": 47.51863,
+   "lon": 19.05097,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3509681",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Saint_Stephen_Park_01.JPG/960px-Saint_Stephen_Park_01.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Kmiki87",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Saint_Stephen_Park_01.JPG"
+   }
+  },
+  {
+   "id": "r3361229",
+   "name": {
+    "de": "Prímási palota",
+    "tr": "Prímási Sarayı",
+    "en": "Primate's Palace, Budapest"
+   },
+   "lat": 47.50273,
+   "lon": 19.02924,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 19,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q24258363",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Sarokh%C3%A1z_%28213._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k%29.jpg/960px-Sarokh%C3%A1z_%28213._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "redoctober",
+    "lic": "CC BY-SA 2.5 hu",
+    "page": "https://commons.wikimedia.org/wiki/File:Sarokh%C3%A1z_(213._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k).jpg"
+   }
+  },
+  {
+   "id": "r3891255",
+   "name": {
+    "de": "Ortzy-Garten",
+    "tr": "Orczy park",
+    "en": "Orczy Garden"
+   },
+   "lat": 47.48182,
+   "lon": 19.08955,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": "PH,Mo-Su 06:00-22:00",
+   "week": [
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1225281",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Ludovikas_szobor.jpg/960px-Ludovikas_szobor.jpg",
+    "w": 800,
+    "h": 599,
+    "by": "The original uploader was Mazarin07 at Hungarian Wikipedia.",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ludovikas_szobor.jpg"
+   }
+  },
+  {
+   "id": "r7147256",
+   "name": {
+    "de": "Cella trichora",
+    "tr": "Cella trichora",
+    "en": "Cella trichora"
+   },
+   "lat": 47.54725,
+   "lon": 19.03439,
+   "cats": [
+    "history"
+   ],
+   "pop": 19,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q859335",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Cella_trichora_%28382._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k%29_2.jpg/960px-Cella_trichora_%28382._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k%29_2.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "B. S. O'Fren",
+    "lic": "CC BY-SA 2.5 hu",
+    "page": "https://commons.wikimedia.org/wiki/File:Cella_trichora_(382._sz%C3%A1m%C3%BA_m%C5%B1eml%C3%A9k)_2.jpg"
+   }
+  },
+  {
+   "id": "n4356428027",
+   "name": {
+    "de": "Országgyűlési Múzeum",
+    "tr": "Országgyűlési Múzeum",
+    "en": "Országgyűlési Múzeum"
+   },
+   "lat": 47.5085,
+   "lon": 19.04593,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Tu-Su 09:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.parlament.hu/web/orszaggyulesi-muzeum",
+   "wikidata": "Q65215150",
+   "img": null
+  }
+ ],
+ "fingerprint": "c05b6576aad4",
+ "updated": "2026-11-28"
+}

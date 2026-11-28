@@ -1,0 +1,3062 @@
+{
+ "slug": "salzburg",
+ "country": "AT",
+ "tz": "Europe/Vienna",
+ "demo": false,
+ "name": {
+  "de": "Salzburg",
+  "tr": "Salzburg",
+  "en": "Salzburg"
+ },
+ "center": [
+  47.8028,
+  13.0477
+ ],
+ "pois": [
+  {
+   "id": "w58379993",
+   "name": {
+    "de": "Festung Hohensalzburg",
+    "tr": "Hohensalzburg Kalesi",
+    "en": "Hohensalzburg Fortress"
+   },
+   "lat": 47.79521,
+   "lon": 13.04787,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 100,
+   "visit": 120,
+   "hours": "Mo-Su 08:30-20:00; Oct-Apr 09:30-17:00; Easter 09:30-18:00; Dec 24 09:30-14:00",
+   "week": [
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.festung-hohensalzburg.at",
+   "wikidata": "Q679292",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Salzburg_-_Festung_Hohensalzburg.JPG/960px-Salzburg_-_Festung_Hohensalzburg.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Salzburg_-_Festung_Hohensalzburg.JPG"
+   }
+  },
+  {
+   "id": "w239345806",
+   "name": {
+    "de": "Salzburger Dom",
+    "tr": "Salzburg Katedrali",
+    "en": "Salzburg Cathedral"
+   },
+   "lat": 47.79785,
+   "lon": 13.0466,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 95,
+   "visit": 30,
+   "hours": "Mo-Sa 09:00-18:00; Su,PH 13:00-18:00; Jan-Feb,Nov Mo-Sa 09:00-17:00; Jan-Feb,Nov Su,PH 13:00-17:00; Aug Mo-Sa 09:00-19:00; Aug Su,PH 13:00-19:00; Dec 25,Dec 26,Jan 01 13:00-18:00; Dec 31 09:00-15:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      780,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.salzburger-dom.at/",
+   "wikidata": "Q258908",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Salzburg_cathedral_frontview01.jpg/960px-Salzburg_cathedral_frontview01.jpg",
+    "w": 800,
+    "h": 884,
+    "by": "No machine-readable author provided. Sir James assumed (based on copyright claim",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Salzburg_cathedral_frontview01.jpg"
+   }
+  },
+  {
+   "id": "r324384",
+   "name": {
+    "de": "Schloss Mirabell",
+    "tr": "Mirabell Sarayı",
+    "en": "Mirabell Palace"
+   },
+   "lat": 47.80555,
+   "lon": 13.04205,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 93,
+   "visit": 120,
+   "hours": "Mo-Sa 08:00-18:00; Su,PH off",
+   "week": [
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q688546",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Mirabell%2C_Salzburg_%281%29.jpg/960px-Mirabell%2C_Salzburg_%281%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Przemek Pietrak",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mirabell,_Salzburg_(1).jpg"
+   }
+  },
+  {
+   "id": "w64132876",
+   "name": {
+    "de": "Mozarts Geburtshaus",
+    "tr": "Mozarts Geburtshaus",
+    "en": "Mozart's Birthplace"
+   },
+   "lat": 47.79993,
+   "lon": 13.04356,
+   "cats": [
+    "museum"
+   ],
+   "pop": 85,
+   "visit": 90,
+   "hours": "Mo-Su,PH 09:00-17:30; Dec 24 09:00-13:00; Jan 01 12:00-17:30",
+   "week": [
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mozarteum.at",
+   "wikidata": "Q3327039",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Salzburg%2C_Getreidegasse_9%2C_Mozarts_Geburtshaus.jpg/960px-Salzburg%2C_Getreidegasse_9%2C_Mozarts_Geburtshaus.jpg",
+    "w": 800,
+    "h": 1496,
+    "by": "Andreas Stiasny",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Salzburg,_Getreidegasse_9,_Mozarts_Geburtshaus.jpg"
+   }
+  },
+  {
+   "id": "w64204812",
+   "name": {
+    "de": "Franziskanerkirche",
+    "tr": "Franziskaner Kirche",
+    "en": "Franciscan Church, Salzburg"
+   },
+   "lat": 47.79817,
+   "lon": 13.04418,
+   "cats": [
+    "religion"
+   ],
+   "pop": 71,
+   "visit": 30,
+   "hours": "Mo-Su,PH 07:00-19:30",
+   "week": [
+    [
+     [
+      420,
+      1170
+     ]
+    ],
+    [
+     [
+      420,
+      1170
+     ]
+    ],
+    [
+     [
+      420,
+      1170
+     ]
+    ],
+    [
+     [
+      420,
+      1170
+     ]
+    ],
+    [
+     [
+      420,
+      1170
+     ]
+    ],
+    [
+     [
+      420,
+      1170
+     ]
+    ],
+    [
+     [
+      420,
+      1170
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://franziskaner-salzburg.at",
+   "wikidata": "Q1450274",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/04/Salzburg_Franziskanerkirche.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Oliver-Bonjoch",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Salzburg_Franziskanerkirche.jpg"
+   }
+  },
+  {
+   "id": "w158350089",
+   "name": {
+    "de": "Dreifaltigkeitskirche",
+    "tr": "Dreifaltigkeitskirche",
+    "en": "Church of the Holy Trinity, Salzburg"
+   },
+   "lat": 47.80315,
+   "lon": 13.04476,
+   "cats": [
+    "religion"
+   ],
+   "pop": 69,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q875584",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Salzburg_Dreifaltigkeitskirche_vom_M%C3%B6nchsberg.jpg/960px-Salzburg_Dreifaltigkeitskirche_vom_M%C3%B6nchsberg.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Photo: Andreas Praefcke",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Salzburg_Dreifaltigkeitskirche_vom_M%C3%B6nchsberg.jpg"
+   }
+  },
+  {
+   "id": "n1575961148",
+   "name": {
+    "de": "Kapuzinerberg",
+    "tr": "Kapuzinerberg",
+    "en": "Kapuzinerberg"
+   },
+   "lat": 47.80508,
+   "lon": 13.05801,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 71,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q873917",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Kapuzinerberg_vom_Plainberg.jpg/960px-Kapuzinerberg_vom_Plainberg.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Eweht",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kapuzinerberg_vom_Plainberg.jpg"
+   }
+  },
+  {
+   "id": "n2246803501",
+   "name": {
+    "de": "St. Peter Stiftskeller",
+    "tr": "Stiftskeller St. Peter",
+    "en": "Stiftskeller St. Peter"
+   },
+   "lat": 47.79698,
+   "lon": 13.04416,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 83,
+   "visit": 75,
+   "hours": "Mo-Fr 12:00-23:00; Sa-Su 10:00-23:00",
+   "week": [
+    [
+     [
+      720,
+      1380
+     ]
+    ],
+    [
+     [
+      720,
+      1380
+     ]
+    ],
+    [
+     [
+      720,
+      1380
+     ]
+    ],
+    [
+     [
+      720,
+      1380
+     ]
+    ],
+    [
+     [
+      720,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.stpeter.at/",
+   "wikidata": "Q877651",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/30/Stiftskeller_salzburg.jpg",
+    "w": 800,
+    "h": 1000,
+    "by": "Testsieger73",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Stiftskeller_salzburg.jpg"
+   }
+  },
+  {
+   "id": "w23193071",
+   "name": {
+    "de": "Museum der Moderne Salzburg",
+    "tr": "Museum der Moderne",
+    "en": "Museum der Moderne Salzburg"
+   },
+   "lat": 47.80085,
+   "lon": 13.0383,
+   "cats": [
+    "museum"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": "Tu,Th-Su 10:00-18:00; We 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museumdermoderne.at/",
+   "wikidata": "Q1775271",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Museum_M%C3%B6nchsberg_2.jpg/960px-Museum_M%C3%B6nchsberg_2.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Photo: Andreas Praefcke",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_M%C3%B6nchsberg_2.jpg"
+   }
+  },
+  {
+   "id": "w100437127",
+   "name": {
+    "de": "Kollegienkirche",
+    "tr": "Kollegienkirche",
+    "en": "Kollegienkirche, Salzburg"
+   },
+   "lat": 47.79905,
+   "lon": 13.04313,
+   "cats": [
+    "religion"
+   ],
+   "pop": 68,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1779328",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Fischer_von_Erlach_Architektur_012.jpg/960px-Fischer_von_Erlach_Architektur_012.jpg",
+    "w": 800,
+    "h": 575,
+    "by": "Johann Bernhard Fischer von Erlach",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Fischer_von_Erlach_Architektur_012.jpg"
+   }
+  },
+  {
+   "id": "w156025182",
+   "name": {
+    "de": "Schloss Leopoldskron",
+    "tr": "Schloss Leopoldskron",
+    "en": "Schloss Leopoldskron"
+   },
+   "lat": 47.78835,
+   "lon": 13.03868,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 75,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q14523328",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/SchlossLeopoldskronWeier.jpg/960px-SchlossLeopoldskronWeier.jpg",
+    "w": 800,
+    "h": 502,
+    "by": "Simon1976",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:SchlossLeopoldskronWeier.jpg"
+   }
+  },
+  {
+   "id": "n600193821",
+   "name": {
+    "de": "Rainberg",
+    "tr": "Rainberg",
+    "en": "Rainberg"
+   },
+   "lat": 47.7947,
+   "lon": 13.03634,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 53,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1651678",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Rainberg.jpg/960px-Rainberg.jpg",
+    "w": 800,
+    "h": 486,
+    "by": "Cvschlegel",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rainberg.jpg"
+   }
+  },
+  {
+   "id": "r9108485",
+   "name": {
+    "de": "Neue Residenz",
+    "tr": "SalzburgMuseum in der Neuen Residenz",
+    "en": "Neue Residenz"
+   },
+   "lat": 47.79844,
+   "lon": 13.04781,
+   "cats": [
+    "museum"
+   ],
+   "pop": 34,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1979726",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Salzburg_Neue_Residenz_vom_M%C3%B6nchsberg.jpg/960px-Salzburg_Neue_Residenz_vom_M%C3%B6nchsberg.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Photo: Andreas Praefcke",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Salzburg_Neue_Residenz_vom_M%C3%B6nchsberg.jpg"
+   }
+  },
+  {
+   "id": "n1678153193",
+   "name": {
+    "de": "Café Tomaselli",
+    "tr": "Café Tomaselli",
+    "en": "Café Tomaselli"
+   },
+   "lat": 47.79922,
+   "lon": 13.04488,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 32,
+   "visit": 40,
+   "hours": "Mo-Sa 07:00-19:00; Su 08:00-19:00",
+   "week": [
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://tomaselli.at/",
+   "wikidata": "Q980334",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/43/CafeTomaselli.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "User:Kandschwar",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:CafeTomaselli.jpg"
+   }
+  },
+  {
+   "id": "w55227935",
+   "name": {
+    "de": "Sebastianskirche",
+    "tr": "Sebastianskirche",
+    "en": "Sebastianskirche"
+   },
+   "lat": 47.80398,
+   "lon": 13.04745,
+   "cats": [
+    "religion"
+   ],
+   "pop": 30,
+   "visit": 30,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1597013",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Sebastianskirche_Tower_1.JPG/960px-Sebastianskirche_Tower_1.JPG",
+    "w": 800,
+    "h": 1200,
+    "by": "Victor Valore",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sebastianskirche_Tower_1.JPG"
+   }
+  },
+  {
+   "id": "n470858038",
+   "name": {
+    "de": "Panorama Museum Salzburg",
+    "tr": "Orangerie Salzburg – Panorama | Welterbe",
+    "en": "Panorama Museum Salzburg"
+   },
+   "lat": 47.80442,
+   "lon": 13.04282,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Mo-Su 09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.salzburgmuseum.at/haeuser/orangerie-salzburg-panorama-welterbe/",
+   "wikidata": "Q2049718",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Sattler_panorama_gross.jpg/960px-Sattler_panorama_gross.jpg",
+    "w": 800,
+    "h": 158,
+    "by": "Johann Michael Sattler",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Sattler_panorama_gross.jpg"
+   }
+  },
+  {
+   "id": "w23045464",
+   "name": {
+    "de": "Mirabellgarten",
+    "tr": "Mirabellgarten",
+    "en": "Mirabell Garden"
+   },
+   "lat": 47.8047,
+   "lon": 13.04146,
+   "cats": [
+    "monument",
+    "park",
+    "nature"
+   ],
+   "pop": 27,
+   "visit": 60,
+   "hours": "07:00-21:00",
+   "week": [
+    [
+     [
+      420,
+      1260
+     ]
+    ],
+    [
+     [
+      420,
+      1260
+     ]
+    ],
+    [
+     [
+      420,
+      1260
+     ]
+    ],
+    [
+     [
+      420,
+      1260
+     ]
+    ],
+    [
+     [
+      420,
+      1260
+     ]
+    ],
+    [
+     [
+      420,
+      1260
+     ]
+    ],
+    [
+     [
+      420,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q250852",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Aerial_image_of_Mirabell_Palace_%28view_from_the_south%29.jpg/960px-Aerial_image_of_Mirabell_Palace_%28view_from_the_south%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Carsten Steger",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Mirabell_Palace_(view_from_the_south).jpg"
+   }
+  },
+  {
+   "id": "w64055628",
+   "name": {
+    "de": "Markuskirche",
+    "tr": "Markuskirche",
+    "en": "Markuskirche (Salzburg)"
+   },
+   "lat": 47.80211,
+   "lon": 13.03861,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1901924",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Salzburg_Markuskirche_04.jpg/960px-Salzburg_Markuskirche_04.jpg",
+    "w": 800,
+    "h": 1011,
+    "by": "Photo: Andreas Praefcke",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Salzburg_Markuskirche_04.jpg"
+   }
+  },
+  {
+   "id": "w64205117",
+   "name": {
+    "de": "Michaelskirche",
+    "tr": "Michaelskirche",
+    "en": "Michaelskirche"
+   },
+   "lat": 47.79886,
+   "lon": 13.04692,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1930208",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Michaelskirche_%28Salzburg%292.jpg/960px-Michaelskirche_%28Salzburg%292.jpg",
+    "w": 800,
+    "h": 1206,
+    "by": "Ich",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Michaelskirche_(Salzburg)2.jpg"
+   }
+  },
+  {
+   "id": "w100226831",
+   "name": {
+    "de": "Kajetanerkirche",
+    "tr": "Kajetanerkirche",
+    "en": "Kajetanerkirche, Salzburg"
+   },
+   "lat": 47.79708,
+   "lon": 13.05133,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1721843",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Kajetanerkirche_2011.JPG/960px-Kajetanerkirche_2011.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Eweht",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kajetanerkirche_2011.JPG"
+   }
+  },
+  {
+   "id": "n429286016",
+   "name": {
+    "de": "Salzburger Spielzeugmuseum",
+    "tr": "Spielzeugmuseum",
+    "en": "Toy Museum Salzburg"
+   },
+   "lat": 47.79964,
+   "lon": 13.03992,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Tu-Su 09:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.salzburgmuseum.at/haeuser/spielzeug-museum/",
+   "wikidata": "Q1671296",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Salzburg_Spielzeugmuseum.jpg/960px-Salzburg_Spielzeugmuseum.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Photo: Andreas Praefcke",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Salzburg_Spielzeugmuseum.jpg"
+   }
+  },
+  {
+   "id": "n3751663549",
+   "name": {
+    "de": "DomQuartier Salzburg",
+    "tr": "DomQuartier",
+    "en": "DomQuartier Salzburg"
+   },
+   "lat": 47.79831,
+   "lon": 13.04564,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "We-Mo 10:00-17:00; Jul,Aug Mo-Su,PH 10:00-18:00; Dec 24 off",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.domquartier.at/",
+   "wikidata": "Q18019409",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/DomQuartier_Salzburg.jpg/960px-DomQuartier_Salzburg.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Maskaravivek",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DomQuartier_Salzburg.jpg"
+   }
+  },
+  {
+   "id": "w54825108",
+   "name": {
+    "de": "Salzburger Synagoge",
+    "tr": "Israelitische Kultusgemeinde Salzburg",
+    "en": "Synagogue in Salzburg"
+   },
+   "lat": 47.80777,
+   "lon": 13.05022,
+   "cats": [
+    "religion"
+   ],
+   "pop": 25,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2216013",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Synagoguesbg1.jpg/960px-Synagoguesbg1.jpg",
+    "w": 800,
+    "h": 584,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Synagoguesbg1.jpg"
+   }
+  },
+  {
+   "id": "w138348370",
+   "name": {
+    "de": "Erhardkirche",
+    "tr": "St. Erhardkirche",
+    "en": "Erhardkirche"
+   },
+   "lat": 47.79518,
+   "lon": 13.05128,
+   "cats": [
+    "religion"
+   ],
+   "pop": 25,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1350971",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Erhardkirche1.jpg/960px-Erhardkirche1.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Gakuro",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Erhardkirche1.jpg"
+   }
+  },
+  {
+   "id": "w166994583",
+   "name": {
+    "de": "Schloss Arenberg",
+    "tr": "Schloss Arenberg",
+    "en": "Arenberg Castle, Salzburg"
+   },
+   "lat": 47.80003,
+   "lon": 13.05846,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 49,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2240079",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Schloss_Arenberg-1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Luckyprof (Luckyprof (talk))",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Schloss_Arenberg-1.jpg"
+   }
+  },
+  {
+   "id": "w265377403",
+   "name": {
+    "de": "Schloss Neuhaus",
+    "tr": "Schloss Neuhaus",
+    "en": "Schloss Neuhaus"
+   },
+   "lat": 47.80926,
+   "lon": 13.07363,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 25,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1794129",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/SchlossNeuhausGniglSalzburg.12A.JPG/960px-SchlossNeuhausGniglSalzburg.12A.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Anton-kurt (talk)",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:SchlossNeuhausGniglSalzburg.12A.JPG"
+   }
+  },
+  {
+   "id": "n268243633",
+   "name": {
+    "de": "Mozart Wohnhaus",
+    "tr": "Mozart Wohnhaus",
+    "en": "Mozart Wohnhaus"
+   },
+   "lat": 47.80265,
+   "lon": 13.04377,
+   "cats": [
+    "museum"
+   ],
+   "pop": 54,
+   "visit": 90,
+   "hours": "Jul-Aug: Mo-Su,PH 08:30-19:00; Sep-Jun: Mo-Su,PH 09:00-17:30",
+   "week": [
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://mozarteum.at/museums/mozart-wohnhaus/",
+   "wikidata": "Q27670180",
+   "img": null
+  },
+  {
+   "id": "n1607558059",
+   "name": {
+    "de": "Karolinenhöhe",
+    "tr": "Karolinenhöhe",
+    "en": "Karolinenhöhe"
+   },
+   "lat": 47.79675,
+   "lon": 13.04025,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 21,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15823114",
+   "img": null
+  },
+  {
+   "id": "n2482972328",
+   "name": {
+    "de": "Bürglstein",
+    "tr": "Bürglstein",
+    "en": "Bürglstein"
+   },
+   "lat": 47.79905,
+   "lon": 13.05736,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 21,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1021578",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/44/B%C3%BCrglstein_%28Salzburg%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Luckyprof (Luckyprof (talk))",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:B%C3%BCrglstein_(Salzburg).jpg"
+   }
+  },
+  {
+   "id": "n14384519029",
+   "name": {
+    "de": "Wasser.Spiegel Erlebnis Technik am Mönchsberg",
+    "tr": "Wasserspiegel",
+    "en": "Wasser.Spiegel"
+   },
+   "lat": 47.79451,
+   "lon": 13.04127,
+   "cats": [
+    "museum"
+   ],
+   "pop": 21,
+   "visit": 90,
+   "hours": "nur nach Anmeldung für Schulgruppen und zu besonderen Anlässen geöffnet, siehe Website",
+   "week": null,
+   "desc": null,
+   "web": "https://www.5schaetze.at/de/wasserspiegel.html",
+   "wikidata": "Q85621153",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Salzburg_Wasserspiegel_M%C3%B6nchsberg-8123.jpg/960px-Salzburg_Wasserspiegel_M%C3%B6nchsberg-8123.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Isiwal",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Salzburg_Wasserspiegel_M%C3%B6nchsberg-8123.jpg"
+   }
+  },
+  {
+   "id": "w50989740",
+   "name": {
+    "de": "Robinighof",
+    "tr": "Robinighof",
+    "en": "Robinighof"
+   },
+   "lat": 47.81419,
+   "lon": 13.06153,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 21,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2159928",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/86/Robinighof_-_Rokokofassade.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Luckyprof (Luckyprof (talk))",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Robinighof_-_Rokokofassade.jpg"
+   }
+  },
+  {
+   "id": "w64942877",
+   "name": {
+    "de": "Stiftskirche Nonnberg",
+    "tr": "Stiftskirche Nonnberg",
+    "en": "Stiftskirche Nonnberg"
+   },
+   "lat": 47.79596,
+   "lon": 13.05145,
+   "cats": [
+    "religion"
+   ],
+   "pop": 21,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2348795",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Stift_Nonnberg_Salzburg_2014.jpg/960px-Stift_Nonnberg_Salzburg_2014.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Manfred Werner - Tsui",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stift_Nonnberg_Salzburg_2014.jpg"
+   }
+  },
+  {
+   "id": "w150571108",
+   "name": {
+    "de": "Pfarrkirche Salzburg-St. Andrä",
+    "tr": "Sankt Andrä Kirche",
+    "en": "Andräkirche"
+   },
+   "lat": 47.80603,
+   "lon": 13.04388,
+   "cats": [
+    "religion"
+   ],
+   "pop": 21,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.andraekirche.at",
+   "wikidata": "Q15840306",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Andr%C3%A4kirche%2C_Salzburg.jpg/960px-Andr%C3%A4kirche%2C_Salzburg.jpg",
+    "w": 800,
+    "h": 798,
+    "by": "Thomas Ledl",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A4kirche,_Salzburg.jpg"
+   }
+  },
+  {
+   "id": "n13929697024",
+   "name": {
+    "de": "art bv Berchtoldvilla",
+    "tr": "art bv Berchtoldvilla",
+    "en": "art bv Berchtoldvilla"
+   },
+   "lat": 47.79494,
+   "lon": 13.05575,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Tu, Th 10:00-12:00, 13:00-17:00; Fr 10:00-12:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      780,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      720
+     ],
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.artbv-salzburg.com",
+   "wikidata": "Q829141",
+   "img": null
+  },
+  {
+   "id": "n268243640",
+   "name": {
+    "de": "Café Bazar",
+    "tr": "Cafe Bazar",
+    "en": "Café Bazar"
+   },
+   "lat": 47.80186,
+   "lon": 13.04383,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": "Mo-Sa 07:30-19:30; Su 09:00-18:00",
+   "week": [
+    [
+     [
+      450,
+      1170
+     ]
+    ],
+    [
+     [
+      450,
+      1170
+     ]
+    ],
+    [
+     [
+      450,
+      1170
+     ]
+    ],
+    [
+     [
+      450,
+      1170
+     ]
+    ],
+    [
+     [
+      450,
+      1170
+     ]
+    ],
+    [
+     [
+      450,
+      1170
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.cafe-bazar.at/",
+   "wikidata": "Q1025574",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/22/Bazar-Terrasse.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "MyName (Luckyprof (talk))",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Bazar-Terrasse.jpg"
+   }
+  },
+  {
+   "id": "n725098578",
+   "name": {
+    "de": "Bibelwelt Salzburg",
+    "tr": "Bibelwelt",
+    "en": "Bibelwelt"
+   },
+   "lat": 47.81567,
+   "lon": 13.04068,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Th-Sa 10:00-18:00; Su 11:00-18:00; Dec 24,31,easter -2 days 10:00-13:00; Nov 01 off; Dec 25 off; Jun 01 off",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.bibelwelt.at/",
+   "wikidata": "Q93483622",
+   "img": null
+  },
+  {
+   "id": "n935685792",
+   "name": {
+    "de": "Stiftsmühle St. Peter",
+    "tr": "Stiftsmühle St. Peter",
+    "en": "Bakery mill of Stift Sankt Peter"
+   },
+   "lat": 47.79681,
+   "lon": 13.04592,
+   "cats": [
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.stiftsbaeckerei.at/",
+   "wikidata": "Q15130512",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Salzburg_M%C3%BChlenhof_Stiftsm%C3%BChle_St._Peter-8108.jpg/960px-Salzburg_M%C3%BChlenhof_Stiftsm%C3%BChle_St._Peter-8108.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Isiwal",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Salzburg_M%C3%BChlenhof_Stiftsm%C3%BChle_St._Peter-8108.jpg"
+   }
+  },
+  {
+   "id": "n1213636388",
+   "name": {
+    "de": "Richterhöhe",
+    "tr": "Richterhöhe",
+    "en": "Richterhöhe"
+   },
+   "lat": 47.79368,
+   "lon": 13.04032,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2151297",
+   "img": null
+  },
+  {
+   "id": "n3556986055",
+   "name": {
+    "de": "Sternbräu (Salzburg)",
+    "tr": "Sternbräu",
+    "en": "Sternbräu (Salzburg)"
+   },
+   "lat": 47.80049,
+   "lon": 13.04115,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 17,
+   "visit": 75,
+   "hours": "Mo-Su 11:00-24:00; PH 11:00-24:00",
+   "week": [
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      660,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.sternbrau.com/",
+   "wikidata": "Q2345731",
+   "img": null
+  },
+  {
+   "id": "n4509176183",
+   "name": {
+    "de": "Salzburger Zwergelgarten",
+    "tr": "Zwerglgarten",
+    "en": "Zwergelgarten"
+   },
+   "lat": 47.80518,
+   "lon": 13.04031,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q111253773",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Mirabellgarten_%E7%B1%B3%E6%8B%89%E8%B2%9D%E7%88%BE%E8%8A%B1%E5%9C%92_-_panoramio.jpg/960px-Mirabellgarten_%E7%B1%B3%E6%8B%89%E8%B2%9D%E7%88%BE%E8%8A%B1%E5%9C%92_-_panoramio.jpg",
+    "w": 800,
+    "h": 565,
+    "by": "lienyuan lee",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mirabellgarten_%E7%B1%B3%E6%8B%89%E8%B2%9D%E7%88%BE%E8%8A%B1%E5%9C%92_-_panoramio.jpg"
+   }
+  },
+  {
+   "id": "n4787833494",
+   "name": {
+    "de": "iDEAS:lab",
+    "tr": "iDEAS:lab",
+    "en": "iDEAS:lab"
+   },
+   "lat": 47.82362,
+   "lon": 13.03962,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ideaslab.sbg.ac.at",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n7922005685",
+   "name": {
+    "de": "MOONCITY",
+    "tr": "MOONCITY",
+    "en": "MOONCITY"
+   },
+   "lat": 47.80874,
+   "lon": 13.05605,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu-Fr 10:00-18:00; Sa 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.mooncity-salzburg.at/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w30514235",
+   "name": {
+    "de": "Salzburger Volksgarten",
+    "tr": "Volksgarten (Franz-Josef-Park)",
+    "en": "Volksgarten"
+   },
+   "lat": 47.797,
+   "lon": 13.05834,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q57929056",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/VolksgartenSalzburgJ01.JPG/960px-VolksgartenSalzburgJ01.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Juplauris",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:VolksgartenSalzburgJ01.JPG"
+   }
+  },
+  {
+   "id": "w48955023",
+   "name": {
+    "de": "Haus der Stadtgeschichte",
+    "tr": "Haus der Stadtgeschichte",
+    "en": "Haus der Stadtgeschichte"
+   },
+   "lat": 47.80507,
+   "lon": 13.05222,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo 08:00-17:30; Tu 08:00-15:30; We-Fr 08:00-12:00",
+   "week": [
+    [
+     [
+      480,
+      1050
+     ]
+    ],
+    [
+     [
+      480,
+      930
+     ]
+    ],
+    [
+     [
+      480,
+      720
+     ]
+    ],
+    [
+     [
+      480,
+      720
+     ]
+    ],
+    [
+     [
+      480,
+      720
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.stadt-salzburg.at/stadtarchiv/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w54773256",
+   "name": {
+    "de": "Loretokirche",
+    "tr": "St. Maria Loreto",
+    "en": "Loretokirche (Salzburg)"
+   },
+   "lat": 47.80497,
+   "lon": 13.0461,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1237398",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Loretokirche_salzburg_5.jpg/960px-Loretokirche_salzburg_5.jpg",
+    "w": 800,
+    "h": 1177,
+    "by": "Arne Müseler / www.arne-mueseler.de",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Loretokirche_salzburg_5.jpg"
+   }
+  },
+  {
+   "id": "w54848210",
+   "name": {
+    "de": "Imbergkirche",
+    "tr": "St. Johanneskirche am Imberg",
+    "en": "St. Johann am Imberg"
+   },
+   "lat": 47.80172,
+   "lon": 13.04571,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1659760",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Salzburg_Imbergkirche_vom_M%C3%B6nchsberg.jpg/960px-Salzburg_Imbergkirche_vom_M%C3%B6nchsberg.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Photo: Andreas Praefcke",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Salzburg_Imbergkirche_vom_M%C3%B6nchsberg.jpg"
+   }
+  },
+  {
+   "id": "w65085282",
+   "name": {
+    "de": "Archiv Salzburger Festspiele",
+    "tr": "Archiv Salzburger Festspiele",
+    "en": "Archiv Salzburger Festspiele"
+   },
+   "lat": 47.79738,
+   "lon": 13.03196,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu,Th 10:00-16:00; Sep,Dec SH,PH off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.salzburgerfestspiele.at/festspielarchiv",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w65085291",
+   "name": {
+    "de": "Herz-Jesu-Asylkirche",
+    "tr": "Herz Jesu Heim Kirche",
+    "en": "Herz-Jesu-Asylkirche"
+   },
+   "lat": 47.79856,
+   "lon": 13.03216,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q14906815",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Herz_jesu_asyl_kirche_salzburg_1.jpg/960px-Herz_jesu_asyl_kirche_salzburg_1.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Arne Müseler / www.arne-mueseler.de",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Herz_jesu_asyl_kirche_salzburg_1.jpg"
+   }
+  },
+  {
+   "id": "w68697476",
+   "name": {
+    "de": "Pfarrkirche Mülln",
+    "tr": "Müllner Kirche",
+    "en": "Pfarrkirche Mülln"
+   },
+   "lat": 47.80559,
+   "lon": 13.03528,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": "Mo-Su 08:00-18:00",
+   "week": [
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.pfarre-muelln.at",
+   "wikidata": "Q2082845",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Salzburg_Pfarrkirche_M%C3%BClln-1378.jpg/960px-Salzburg_Pfarrkirche_M%C3%BClln-1378.jpg",
+    "w": 800,
+    "h": 1202,
+    "by": "Isiwal",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Salzburg_Pfarrkirche_M%C3%BClln-1378.jpg"
+   }
+  },
+  {
+   "id": "w97151359",
+   "name": {
+    "de": "Schloss Elsenheim",
+    "tr": "Schloss Elsenheim",
+    "en": "Schloss Elsenheim"
+   },
+   "lat": 47.80008,
+   "lon": 13.06004,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 17,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1771038",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Arenbergstra%C3%9Fe_35-2_%28Salzburg%29.jpg/960px-Arenbergstra%C3%9Fe_35-2_%28Salzburg%29.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Luckyprof",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Arenbergstra%C3%9Fe_35-2_(Salzburg).jpg"
+   }
+  },
+  {
+   "id": "w97161455",
+   "name": {
+    "de": "Schloss Fürberg",
+    "tr": "Schloss Fürberg",
+    "en": "Schloss Fürberg"
+   },
+   "lat": 47.80349,
+   "lon": 13.06246,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 17,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1370416",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Fuerberg-neu.jpg/960px-Fuerberg-neu.jpg",
+    "w": 800,
+    "h": 455,
+    "by": "Franz Kuhlstrunk (1861-1944)",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Fuerberg-neu.jpg"
+   }
+  },
+  {
+   "id": "w101439894",
+   "name": {
+    "de": "Daunschlössl",
+    "tr": "Daunschlössl",
+    "en": "Daunschlössl"
+   },
+   "lat": 47.79232,
+   "lon": 13.04369,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 17,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1173000",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/24/Brunnhausgasse_29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Luckyprof (talk)",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Brunnhausgasse_29.jpg"
+   }
+  },
+  {
+   "id": "w554568615",
+   "name": {
+    "de": "Kurgarten",
+    "tr": "Kurgarten",
+    "en": "Kurgarten"
+   },
+   "lat": 47.80612,
+   "lon": 13.04089,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1230934",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Rosenh%C3%BCgel%2C_Kurpark_03.jpg/960px-Rosenh%C3%BCgel%2C_Kurpark_03.jpg",
+    "w": 800,
+    "h": 480,
+    "by": "Eweht",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rosenh%C3%BCgel,_Kurpark_03.jpg"
+   }
+  },
+  {
+   "id": "n452437487",
+   "name": {
+    "de": "Magazin",
+    "tr": "Magazin",
+    "en": "Magazin"
+   },
+   "lat": 47.80195,
+   "lon": 13.03208,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 11,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15119220",
+   "img": null
+  },
+  {
+   "id": "w45027066",
+   "name": {
+    "de": "Parscher Pfarrkirche Zum Kostbaren Blut",
+    "tr": "Pfarrkirche Parsch \"Zum kostbaren Blut\"",
+    "en": "Parscher Pfarrkirche Zum Kostbaren Blut"
+   },
+   "lat": 47.79945,
+   "lon": 13.06869,
+   "cats": [
+    "religion"
+   ],
+   "pop": 11,
+   "visit": 30,
+   "hours": "Tu 15:00-18:00; We 09:00-12:00; Th 09:00-12:00, 15:00-17:30",
+   "week": [
+    [],
+    [
+     [
+      900,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      720
+     ]
+    ],
+    [
+     [
+      540,
+      720
+     ],
+     [
+      900,
+      1050
+     ]
+    ],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.pfarreparsch.at",
+   "wikidata": "Q2054161",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Parscher_Pfarrkirche_Zum_Kostbaren_Blut_-_DSC04610_14.jpg/960px-Parscher_Pfarrkirche_Zum_Kostbaren_Blut_-_DSC04610_14.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Flanierer",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parscher_Pfarrkirche_Zum_Kostbaren_Blut_-_DSC04610_14.jpg"
+   }
+  },
+  {
+   "id": "w54843079",
+   "name": {
+    "de": "Christuskirche",
+    "tr": "Christuskirche",
+    "en": "Christuskirche"
+   },
+   "lat": 47.80423,
+   "lon": 13.03986,
+   "cats": [
+    "religion"
+   ],
+   "pop": 11,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1087413",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Salzburg_Christuskirche_06.jpg/960px-Salzburg_Christuskirche_06.jpg",
+    "w": 800,
+    "h": 819,
+    "by": "Photo: Andreas Praefcke",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Salzburg_Christuskirche_06.jpg"
+   }
+  },
+  {
+   "id": "w69047466",
+   "name": {
+    "de": "Johannsspitalkirche",
+    "tr": "St. Johannskirche",
+    "en": "Johannsspitalkirche"
+   },
+   "lat": 47.80683,
+   "lon": 13.03099,
+   "cats": [
+    "religion"
+   ],
+   "pop": 11,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1608405",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/15/St._Johanns-Kirche%2C_Salzburg%2C_%C3%96sterreich_-_20110916.jpg",
+    "w": 800,
+    "h": 1066,
+    "by": "Luckyprof (talk).",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Johanns-Kirche,_Salzburg,_%C3%96sterreich_-_20110916.jpg"
+   }
+  },
+  {
+   "id": "w76168143",
+   "name": {
+    "de": "Pfarrkirche Salzburg-Itzling",
+    "tr": "Pfarrkirche Itzling",
+    "en": "Pfarrkirche Salzburg-Itzling"
+   },
+   "lat": 47.8243,
+   "lon": 13.04713,
+   "cats": [
+    "religion"
+   ],
+   "pop": 11,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11722188",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Pfarrkirche_Itzling.JPG/960px-Pfarrkirche_Itzling.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Peter g at szg (talk)",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Pfarrkirche_Itzling.JPG"
+   }
+  },
+  {
+   "id": "w102401568",
+   "name": {
+    "de": "Pfarrkirche Gnigl",
+    "tr": "Pfarrkirche Gnigl",
+    "en": "Pfarrkirche Gnigl"
+   },
+   "lat": 47.81207,
+   "lon": 13.07419,
+   "cats": [
+    "religion"
+   ],
+   "pop": 11,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.pfarre-gnigl.at",
+   "wikidata": "Q11722187",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Pfarrkirche_Salzburg-Gnigl.JPG/960px-Pfarrkirche_Salzburg-Gnigl.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Peter g at szg (talk)",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Pfarrkirche_Salzburg-Gnigl.JPG"
+   }
+  },
+  {
+   "id": "w134400742",
+   "name": {
+    "de": "St. Severin",
+    "tr": "Sankt Severin",
+    "en": "Pfarrkirche St. Severin Salzburg"
+   },
+   "lat": 47.82309,
+   "lon": 13.06901,
+   "cats": [
+    "religion"
+   ],
+   "pop": 11,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2323170",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Salzburg_-_Langwied_-_Pfarrzentrum_St_Severin_-_2020_09_21_-_1b.jpg/960px-Salzburg_-_Langwied_-_Pfarrzentrum_St_Severin_-_2020_09_21_-_1b.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Ewald Ehtreiber",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Salzburg_-_Langwied_-_Pfarrzentrum_St_Severin_-_2020_09_21_-_1b.jpg"
+   }
+  },
+  {
+   "id": "w94402048",
+   "name": {
+    "de": "Maria Schutz",
+    "tr": "Maria Schutz",
+    "en": "Maria Schutz"
+   },
+   "lat": 47.80985,
+   "lon": 13.0347,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q21645258",
+   "img": null
+  },
+  {
+   "id": "n268056345",
+   "name": {
+    "de": "Gablerbräu",
+    "tr": "Gablerbräu",
+    "en": "Gablerbräu"
+   },
+   "lat": 47.80247,
+   "lon": 13.04559,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Mo-Su 11:30-24:00",
+   "week": [
+    [
+     [
+      690,
+      1440
+     ]
+    ],
+    [
+     [
+      690,
+      1440
+     ]
+    ],
+    [
+     [
+      690,
+      1440
+     ]
+    ],
+    [
+     [
+      690,
+      1440
+     ]
+    ],
+    [
+     [
+      690,
+      1440
+     ]
+    ],
+    [
+     [
+      690,
+      1440
+     ]
+    ],
+    [
+     [
+      690,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.gablerbrau.at/",
+   "wikidata": "Q59536317",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/54/Gablerbr%C3%A4uhaus%2C_Linzergasse_9-1%2C_Salzburg.jpg",
+    "w": 800,
+    "h": 1212,
+    "by": "Luckyprof (talk)",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Gablerbr%C3%A4uhaus,_Linzergasse_9-1,_Salzburg.jpg"
+   }
+  },
+  {
+   "id": "n268056374",
+   "name": {
+    "de": "Mönchsbergblick",
+    "tr": "Mönchsbergblick",
+    "en": "Mönchsbergblick"
+   },
+   "lat": 47.8023,
+   "lon": 13.04672,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n568516342",
+   "name": {
+    "de": "Obere Stadtaussicht",
+    "tr": "Obere Stadtaussicht",
+    "en": "Obere Stadtaussicht"
+   },
+   "lat": 47.80285,
+   "lon": 13.05631,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1672069080",
+   "name": {
+    "de": "Esszimmer",
+    "tr": "Esszimmer",
+    "en": "Esszimmer"
+   },
+   "lat": 47.8067,
+   "lon": 13.03411,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Tu-Sa 12:00-14:00,18:30-21:00",
+   "week": [
+    [],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1110,
+      1260
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1110,
+      1260
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1110,
+      1260
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1110,
+      1260
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1110,
+      1260
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q88894163",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Sgraffito_Kierlwirthaus_M%C3%BClln.jpg/960px-Sgraffito_Kierlwirthaus_M%C3%BClln.jpg",
+    "w": 800,
+    "h": 1269,
+    "by": "Werner100359",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sgraffito_Kierlwirthaus_M%C3%BClln.jpg"
+   }
+  },
+  {
+   "id": "n1827195102",
+   "name": {
+    "de": "ORF-Landesstudio Salzburg",
+    "tr": "ORF Landesstudio Salzburg",
+    "en": "ORF regional studios"
+   },
+   "lat": 47.78847,
+   "lon": 13.05218,
+   "cats": [
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://salzburg.orf.at/",
+   "wikidata": "Q935408",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/85/Nonntaler_Hauptstra%C3%9Fe_49d.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Luckyprof (talk)",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Nonntaler_Hauptstra%C3%9Fe_49d.jpg"
+   }
+  },
+  {
+   "id": "n2404587299",
+   "name": {
+    "de": "Bayerische Aussicht",
+    "tr": "Bayerische Aussicht",
+    "en": "Bayerische Aussicht"
+   },
+   "lat": 47.8045,
+   "lon": 13.05317,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2908249601",
+   "name": {
+    "de": "Heubergblick",
+    "tr": "Heubergblick",
+    "en": "Heubergblick"
+   },
+   "lat": 47.81042,
+   "lon": 13.08087,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3842172750",
+   "name": {
+    "de": "Humboldt Terrasse",
+    "tr": "Humboldt Terrasse",
+    "en": "Humboldt Terrasse"
+   },
+   "lat": 47.80316,
+   "lon": 13.03778,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3861068123",
+   "name": {
+    "de": "Festungsblick",
+    "tr": "Festungsblick",
+    "en": "Festungsblick"
+   },
+   "lat": 47.80185,
+   "lon": 13.05755,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6456668553",
+   "name": {
+    "de": "Kleiner Linzertor-Kavalier",
+    "tr": "Kleiner Linzertor-Kavalier",
+    "en": "Kleiner Linzertor-Kavalier"
+   },
+   "lat": 47.80399,
+   "lon": 13.04986,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w68943576",
+   "name": {
+    "de": "Mutterhaus der Barmherzigen Schwestern hll. Andreas und Michael mit Kirche",
+    "tr": "Mutterhaus der Barmherzigen Schwestern",
+    "en": "Mutterhaus der Barmherzigen Schwestern"
+   },
+   "lat": 47.80745,
+   "lon": 13.0351,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q26896797",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/BarmherzigeSchwestern-Mutterhaus.JPG/960px-BarmherzigeSchwestern-Mutterhaus.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Reinhard Stiksel",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:BarmherzigeSchwestern-Mutterhaus.JPG"
+   }
+  },
+  {
+   "id": "w97362599",
+   "name": {
+    "de": "Deggendorfsche Kapelle",
+    "tr": "Deggendorfsche Hauskapelle",
+    "en": "Deggendorfsche Hauskapelle"
+   },
+   "lat": 47.80333,
+   "lon": 13.02267,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q38091066",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Deggendorfsche_Kapelle-neu.jpg/960px-Deggendorfsche_Kapelle-neu.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Luckyprof",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Deggendorfsche_Kapelle-neu.jpg"
+   }
+  },
+  {
+   "id": "w229099396",
+   "name": {
+    "de": "Gersberg-Kapelle",
+    "tr": "Gersberg-Kapelle",
+    "en": "Gersbergkapelle"
+   },
+   "lat": 47.807,
+   "lon": 13.08788,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q110312801",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Salzburg_-_Gaisberg_-_Gersbergweg_-_Gersbergkapelle_01.jpg/960px-Salzburg_-_Gaisberg_-_Gersbergweg_-_Gersbergkapelle_01.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Eweht",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Salzburg_-_Gaisberg_-_Gersbergweg_-_Gersbergkapelle_01.jpg"
+   }
+  },
+  {
+   "id": "w236720979",
+   "name": {
+    "de": "Kapelle Maria Luggau",
+    "tr": "Luggaukapelle",
+    "en": "Kapelle Maria Luggau, Gnigl"
+   },
+   "lat": 47.81346,
+   "lon": 13.08188,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q85699114",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/M%C3%BChlstra%C3%9Fe_18_%28Unsere_liebe_Frau_am_Schnoderbach%29.jpg",
+    "w": 800,
+    "h": 1066,
+    "by": "Luckyprof (talk)",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%BChlstra%C3%9Fe_18_(Unsere_liebe_Frau_am_Schnoderbach).jpg"
+   }
+  },
+  {
+   "id": "w317668484",
+   "name": {
+    "de": "Daghofer Kapelle und Bildstock",
+    "tr": "Daghofer Kapelle",
+    "en": "Daghoferkapelle und Bildstock"
+   },
+   "lat": 47.80581,
+   "lon": 13.0267,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q38098841",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/RudBiebl1_1.jpg/960px-RudBiebl1_1.jpg",
+    "w": 800,
+    "h": 608,
+    "by": "Erge123 (talk)",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:RudBiebl1_1.jpg"
+   }
+  }
+ ],
+ "fingerprint": "a6b3aba921e8",
+ "updated": "2026-11-28"
+}

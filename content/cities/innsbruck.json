@@ -1,0 +1,3018 @@
+{
+ "slug": "innsbruck",
+ "country": "AT",
+ "tz": "Europe/Vienna",
+ "demo": false,
+ "name": {
+  "de": "Innsbruck",
+  "tr": "Innsbruck",
+  "en": "Innsbruck"
+ },
+ "center": [
+  47.2693,
+  11.4014
+ ],
+ "pois": [
+  {
+   "id": "r1432849",
+   "name": {
+    "de": "Schloss Ambras",
+    "tr": "Ambras Kalesi",
+    "en": "Ambras Castle"
+   },
+   "lat": 47.25665,
+   "lon": 11.43496,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 100,
+   "visit": 120,
+   "hours": "Mo-Su 10:00-17:00; Nov off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.schlossambras-innsbruck.at/",
+   "wikidata": "Q700764",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Schloss_Ambras_Park_und_Garten_10.jpg/960px-Schloss_Ambras_Park_und_Garten_10.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Schloss_Ambras_Park_und_Garten_10.jpg"
+   }
+  },
+  {
+   "id": "n103128011",
+   "name": {
+    "de": "Museum Goldenes Dachl",
+    "tr": "Museum Goldenes Dachl",
+    "en": "Golden Roof Museum"
+   },
+   "lat": 47.26866,
+   "lon": 11.39327,
+   "cats": [
+    "museum"
+   ],
+   "pop": 93,
+   "visit": 90,
+   "hours": "May-Sep: Mo-Su 10:00-17:00; Oct-Apr: Tu-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.innsbruck.info/sehenswuerdigkeiten/sightseeing/historische-bauten/detail/infrastruktur/goldenes-dachl-innsbruck.html",
+   "wikidata": "Q700208",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Goldenes_Dachl_%28Innsbruck%29.jpg/960px-Goldenes_Dachl_%28Innsbruck%29.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Erbb",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Goldenes_Dachl_(Innsbruck).jpg"
+   }
+  },
+  {
+   "id": "n312708485",
+   "name": {
+    "de": "Hofburg",
+    "tr": "Hofburg, Innsbruck",
+    "en": "Hofburg, Innsbruck"
+   },
+   "lat": 47.26886,
+   "lon": 11.3949,
+   "cats": [
+    "museum"
+   ],
+   "pop": 88,
+   "visit": 90,
+   "hours": "Mo-Su 09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.hofburg-innsbruck.at/",
+   "wikidata": "Q356289",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Insbruk_Hofburg_%C4%8Delo_1.jpg/960px-Insbruk_Hofburg_%C4%8Delo_1.jpg",
+    "w": 800,
+    "h": 466,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Insbruk_Hofburg_%C4%8Delo_1.jpg"
+   }
+  },
+  {
+   "id": "w145107933",
+   "name": {
+    "de": "Alpenzoo Innsbruck",
+    "tr": "Alpenzoo",
+    "en": "Alpenzoo Innsbruck"
+   },
+   "lat": 47.28174,
+   "lon": 11.39765,
+   "cats": [
+    "park"
+   ],
+   "pop": 75,
+   "visit": 45,
+   "hours": "Apr-Oct: Mo-Su 09:00-18:00; Nov-Mar: Mo-Su 09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.alpenzoo.at/",
+   "wikidata": "Q1319073",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Innsbruck-Alpenzoo-Haupteingang.JPG/960px-Innsbruck-Alpenzoo-Haupteingang.JPG",
+    "w": 800,
+    "h": 537,
+    "by": "Hafelekar",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Innsbruck-Alpenzoo-Haupteingang.JPG"
+   }
+  },
+  {
+   "id": "w7745439",
+   "name": {
+    "de": "Hofgarten",
+    "tr": "Hofgarten",
+    "en": "Hofgarten"
+   },
+   "lat": 47.27148,
+   "lon": 11.39719,
+   "cats": [
+    "monument",
+    "park",
+    "nature"
+   ],
+   "pop": 68,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q874662",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Hofgarten_Innsbruck_Eingang.jpg/960px-Hofgarten_Innsbruck_Eingang.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hofgarten_Innsbruck_Eingang.jpg"
+   }
+  },
+  {
+   "id": "w103339636",
+   "name": {
+    "de": "Tiroler Landesmuseum Ferdinandeum",
+    "tr": "Landesmuseum Ferdinandeum",
+    "en": "Tiroler Landesmuseum"
+   },
+   "lat": 47.26732,
+   "lon": 11.39773,
+   "cats": [
+    "museum"
+   ],
+   "pop": 68,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.tiroler-landesmuseen.at/haeuser/ferdinandeum/",
+   "wikidata": "Q109658974",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/IA_TirolerLandesmuseum_A.jpg/960px-IA_TirolerLandesmuseum_A.jpg",
+    "w": 800,
+    "h": 601,
+    "by": "Bbb",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:IA_TirolerLandesmuseum_A.jpg"
+   }
+  },
+  {
+   "id": "n748361873",
+   "name": {
+    "de": "Annasäule",
+    "tr": "Annasäule",
+    "en": "St. Anne's Column"
+   },
+   "lat": 47.26567,
+   "lon": 11.3942,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 69,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q564625",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Innsbruck_Annas%C3%A4ule_from_c.N.jpg/960px-Innsbruck_Annas%C3%A4ule_from_c.N.jpg",
+    "w": 800,
+    "h": 1468,
+    "by": "Andrew Bossi",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Innsbruck_Annas%C3%A4ule_from_c.N.jpg"
+   }
+  },
+  {
+   "id": "w145110207",
+   "name": {
+    "de": "Jesuitenkirche",
+    "tr": "Jesuitenkirche",
+    "en": "Jesuit Church"
+   },
+   "lat": 47.26845,
+   "lon": 11.39795,
+   "cats": [
+    "religion"
+   ],
+   "pop": 38,
+   "visit": 30,
+   "hours": "07:00-20:00",
+   "week": [
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.jesuitenkirche-innsbruck.at",
+   "wikidata": "Q387643",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Jesuitenkirche_Innsbruck_%28IMG_0984%29.jpg/960px-Jesuitenkirche_Innsbruck_%28IMG_0984%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Simon Legner (User:simon04)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jesuitenkirche_Innsbruck_(IMG_0984).jpg"
+   }
+  },
+  {
+   "id": "r1406316",
+   "name": {
+    "de": "Tiroler Volkskunstmuseum",
+    "tr": "Volkskunstmuseum",
+    "en": "Museum of Tyrolean Folk Art"
+   },
+   "lat": 47.26828,
+   "lon": 11.39567,
+   "cats": [
+    "museum"
+   ],
+   "pop": 64,
+   "visit": 90,
+   "hours": "Mo-Su 09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.tiroler-landesmuseen.at/haeuser/tiroler-volkskunstmuseum/",
+   "wikidata": "Q874539",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Ausstellung_Arbeit_und_Feste_im_Innsbrucker_Volkskunstmuseum.jpg/960px-Ausstellung_Arbeit_und_Feste_im_Innsbrucker_Volkskunstmuseum.jpg",
+    "w": 800,
+    "h": 449,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ausstellung_Arbeit_und_Feste_im_Innsbrucker_Volkskunstmuseum.jpg"
+   }
+  },
+  {
+   "id": "n599186233",
+   "name": {
+    "de": "Glockengießerei Grassmayr",
+    "tr": "Glockengießerei Grassmayr",
+    "en": "Grassmayr Bell Foundry"
+   },
+   "lat": 47.25629,
+   "lon": 11.39814,
+   "cats": [
+    "museum"
+   ],
+   "pop": 66,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-16:00; May-Oct Sa 10:00-16:00; PH off",
+   "week": [
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.grassmayr.at",
+   "wikidata": "Q1531870",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Innsbruck-Grassmayr-Glockengie%C3%9Ferei.jpg/960px-Innsbruck-Grassmayr-Glockengie%C3%9Ferei.jpg",
+    "w": 800,
+    "h": 599,
+    "by": "Hafelekar",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Innsbruck-Grassmayr-Glockengie%C3%9Ferei.jpg"
+   }
+  },
+  {
+   "id": "w38810403",
+   "name": {
+    "de": "Stift Wilten",
+    "tr": "Stiftskirche Wilten",
+    "en": "Wilten Abbey"
+   },
+   "lat": 47.25373,
+   "lon": 11.40046,
+   "cats": [
+    "religion"
+   ],
+   "pop": 35,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q873095",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Stift-Wilten.01.vm.jpg/960px-Stift-Wilten.01.vm.jpg",
+    "w": 800,
+    "h": 536,
+    "by": "Veitmueller",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stift-Wilten.01.vm.jpg"
+   }
+  },
+  {
+   "id": "r396334",
+   "name": {
+    "de": "Zeughaus",
+    "tr": "Zeughaus",
+    "en": "Zeughaus"
+   },
+   "lat": 47.27079,
+   "lon": 11.40747,
+   "cats": [
+    "museum"
+   ],
+   "pop": 60,
+   "visit": 90,
+   "hours": "Tu-Su 09:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.tiroler-landesmuseen.at/haeuser/zeughaus-in-innsbruck/",
+   "wikidata": "Q196954",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Zeughaus-innsbruck-innenhof.jpg/960px-Zeughaus-innsbruck-innenhof.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "hafelekar",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zeughaus-innsbruck-innenhof.jpg"
+   }
+  },
+  {
+   "id": "n1237886555",
+   "name": {
+    "de": "Triumphpforte",
+    "tr": "Triumphpforte",
+    "en": "Triumphpforte"
+   },
+   "lat": 47.2626,
+   "lon": 11.3948,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 67,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q786507",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Triumphpforte_%28IMG_1820%29.jpg/960px-Triumphpforte_%28IMG_1820%29.jpg",
+    "w": 800,
+    "h": 606,
+    "by": "Simon Legner (User:simon04)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Triumphpforte_(IMG_1820).jpg"
+   }
+  },
+  {
+   "id": "w55437750",
+   "name": {
+    "de": "Servitenkirche",
+    "tr": "Servitenkirche",
+    "en": "Servite Church"
+   },
+   "lat": 47.26405,
+   "lon": 11.39456,
+   "cats": [
+    "religion"
+   ],
+   "pop": 33,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1479727",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Servitenkirche_%28IMG_1847%29.jpg/960px-Servitenkirche_%28IMG_1847%29.jpg",
+    "w": 800,
+    "h": 650,
+    "by": "Simon Legner (User:simon04)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Servitenkirche_(IMG_1847).jpg"
+   }
+  },
+  {
+   "id": "w24813959",
+   "name": {
+    "de": "Botanischer Garten der Universität Innsbruck",
+    "tr": "Botanischer Garten",
+    "en": "Innsbruck University Botanic Garden"
+   },
+   "lat": 47.26784,
+   "lon": 11.37978,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 52,
+   "visit": 60,
+   "hours": "Nov-Mar: Mo-Fr 07:30-17:00; Nov-Mar: Sa,Su,PH 08:00-17:00; Apr-Oct: Mo-Fr 07:30-19:00; Apr-Oct: Sa,Su,PH 08:00-19:00; Jan 1, Dec 24: off",
+   "week": [
+    [
+     [
+      450,
+      1020
+     ]
+    ],
+    [
+     [
+      450,
+      1020
+     ]
+    ],
+    [
+     [
+      450,
+      1020
+     ]
+    ],
+    [
+     [
+      450,
+      1020
+     ]
+    ],
+    [
+     [
+      450,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.uibk.ac.at/de/botany/botanical-garden/",
+   "wikidata": "Q3162418",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Botanischer_Garten_Innsbruck_Alpinum_02.jpg/960px-Botanischer_Garten_Innsbruck_Alpinum_02.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Luftschiffhafen",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Botanischer_Garten_Innsbruck_Alpinum_02.jpg"
+   }
+  },
+  {
+   "id": "w56027038",
+   "name": {
+    "de": "Spitalskirche",
+    "tr": "Spitalskirche",
+    "en": "Hospital Church"
+   },
+   "lat": 47.2666,
+   "lon": 11.39344,
+   "cats": [
+    "religion"
+   ],
+   "pop": 31,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q626388",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Spitalskirche_%28IMG_1931%29.jpg/960px-Spitalskirche_%28IMG_1931%29.jpg",
+    "w": 800,
+    "h": 640,
+    "by": "Simon Legner (User:simon04)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Spitalskirche_(IMG_1931).jpg"
+   }
+  },
+  {
+   "id": "w98623966",
+   "name": {
+    "de": "Wiltener Basilika",
+    "tr": "Basilika Wilten",
+    "en": "Wilten Basilica"
+   },
+   "lat": 47.25408,
+   "lon": 11.39834,
+   "cats": [
+    "religion"
+   ],
+   "pop": 31,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1315406",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/27/Basilika-Wilten.01.vm.jpg",
+    "w": 800,
+    "h": 1211,
+    "by": "Veit Mueller at de.wikipedia",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Basilika-Wilten.01.vm.jpg"
+   }
+  },
+  {
+   "id": "w416037085",
+   "name": {
+    "de": "Innsbrucker Riesenrundgemälde",
+    "tr": "Riesenrundgemälde",
+    "en": "Innsbrucker Riesenrundgemälde"
+   },
+   "lat": 47.25036,
+   "lon": 11.40163,
+   "cats": [
+    "monument"
+   ],
+   "pop": 31,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1298116",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Tirol_Panorama_18.jpg/960px-Tirol_Panorama_18.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tirol_Panorama_18.jpg"
+   }
+  },
+  {
+   "id": "w48812375",
+   "name": {
+    "de": "Schloss Weiherburg",
+    "tr": "Weiherburg",
+    "en": "Weiherburg"
+   },
+   "lat": 47.28091,
+   "lon": 11.3983,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 29,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.sagen.at/fotos/showphoto.php/photo/1649/size/big/cat/",
+   "wikidata": "Q1407602",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Schloss_Weiherburg_Innsbruck.jpg/960px-Schloss_Weiherburg_Innsbruck.jpg",
+    "w": 800,
+    "h": 525,
+    "by": "Böhringer Friedrich",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Schloss_Weiherburg_Innsbruck.jpg"
+   }
+  },
+  {
+   "id": "n3221332425",
+   "name": {
+    "de": "Audioversum",
+    "tr": "Audioversum",
+    "en": "Audioversum"
+   },
+   "lat": 47.26347,
+   "lon": 11.39678,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.audioversum.at/",
+   "wikidata": "Q15784345",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Audioversum_Auditiver_Cortex.jpg/960px-Audioversum_Auditiver_Cortex.jpg",
+    "w": 800,
+    "h": 516,
+    "by": "AUDIOVERSUM / daniel zangerl photographer",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Audioversum_Auditiver_Cortex.jpg"
+   }
+  },
+  {
+   "id": "w24863607",
+   "name": {
+    "de": "Rapoldipark",
+    "tr": "Stadtpark Rapoldi",
+    "en": "Rapoldipark"
+   },
+   "lat": 47.26645,
+   "lon": 11.4066,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 26,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1544324",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Rapoldipark_N.JPG/960px-Rapoldipark_N.JPG",
+    "w": 800,
+    "h": 384,
+    "by": "Svíčková",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rapoldipark_N.JPG"
+   }
+  },
+  {
+   "id": "w98627536",
+   "name": {
+    "de": "Tiroler Kaiserjägermuseum",
+    "tr": "Tiroler Kaiserjägermuseum",
+    "en": "Tiroler Kaiserjägermuseum"
+   },
+   "lat": 47.25106,
+   "lon": 11.40113,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": "We-Mo 09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.tiroler-landesmuseen.at/haeuser/tirol-panorama-mit-kjm/",
+   "wikidata": "Q2436218",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Tiroler_Kaiserj%C3%A4germuseum_2019.jpg/960px-Tiroler_Kaiserj%C3%A4germuseum_2019.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tiroler_Kaiserj%C3%A4germuseum_2019.jpg"
+   }
+  },
+  {
+   "id": "w1296469278",
+   "name": {
+    "de": "Veldidena",
+    "tr": "Kastell von Veldidena",
+    "en": "Veldidena"
+   },
+   "lat": 47.25569,
+   "lon": 11.40089,
+   "cats": [
+    "history"
+   ],
+   "pop": 26,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q877413",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Vicus_Veldidena.jpg/960px-Vicus_Veldidena.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Micungistbloed",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Vicus_Veldidena.jpg"
+   }
+  },
+  {
+   "id": "n2887325007",
+   "name": {
+    "de": "Anatomical Museum",
+    "tr": "Anatomisches Museum",
+    "en": "Anatomical Museum"
+   },
+   "lat": 47.26065,
+   "lon": 11.38755,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Th 15:30-18:00; PH off",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      930,
+      1080
+     ]
+    ],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.anatomie-innsbruck.at",
+   "wikidata": "Q60041677",
+   "img": null
+  },
+  {
+   "id": "w39517884",
+   "name": {
+    "de": "Mariahilfkirche",
+    "tr": "Landschaftliche Kirche Mariahilf",
+    "en": "Mariahilfkirche"
+   },
+   "lat": 47.26823,
+   "lon": 11.38715,
+   "cats": [
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.dioezese-innsbruck.at",
+   "wikidata": "Q1896578",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Mariahilfkirche%2C_Innsbruck_2.jpg/960px-Mariahilfkirche%2C_Innsbruck_2.jpg",
+    "w": 800,
+    "h": 1172,
+    "by": "Thomas Ledl",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mariahilfkirche,_Innsbruck_2.jpg"
+   }
+  },
+  {
+   "id": "w56383022",
+   "name": {
+    "de": "Kapuzinerkloster Innsbruck",
+    "tr": "Kapuzinerkirche",
+    "en": "Kapuzinerkloster in Innsbruck"
+   },
+   "lat": 47.27005,
+   "lon": 11.4003,
+   "cats": [
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18215310",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/12-06-05-innsbruck-by-ralfr-122.jpg/960px-12-06-05-innsbruck-by-ralfr-122.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "Ralf Roletschek (talk) - Infos über Fahrräder auf fahrradmonteur.deWiki-Technolo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:12-06-05-innsbruck-by-ralfr-122.jpg"
+   }
+  },
+  {
+   "id": "w60799220",
+   "name": {
+    "de": "Dreiheiligenkirche",
+    "tr": "Dreiheiligen",
+    "en": "Dreiheiligenkirche"
+   },
+   "lat": 47.26813,
+   "lon": 11.40271,
+   "cats": [
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20266923",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Dreiheiligenkirche_%2820190531_183606%29.jpg/960px-Dreiheiligenkirche_%2820190531_183606%29.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Simon Legner (User:simon04)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dreiheiligenkirche_(20190531_183606).jpg"
+   }
+  },
+  {
+   "id": "w60860725",
+   "name": {
+    "de": "Johanneskirche",
+    "tr": "Johanneskirche",
+    "en": "St. John's Church"
+   },
+   "lat": 47.26544,
+   "lon": 11.38852,
+   "cats": [
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1306456",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Innsbruck-Johanneskirche.jpg/960px-Innsbruck-Johanneskirche.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Hafelekar",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Innsbruck-Johanneskirche.jpg"
+   }
+  },
+  {
+   "id": "w90500513",
+   "name": {
+    "de": "Christuskirche",
+    "tr": "Evangelische Christuskirche",
+    "en": "Evangelical Church of Christ"
+   },
+   "lat": 47.2763,
+   "lon": 11.40169,
+   "cats": [
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q21964298",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Christuskirche_Innsbruck_%28IMG_0637%29.jpg/960px-Christuskirche_Innsbruck_%28IMG_0637%29.jpg",
+    "w": 800,
+    "h": 1280,
+    "by": "Simon Legner (User:simon04)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Christuskirche_Innsbruck_(IMG_0637).jpg"
+   }
+  },
+  {
+   "id": "n318920936",
+   "name": {
+    "de": "Treibhaus",
+    "tr": "Treibhaus",
+    "en": "Treibhaus"
+   },
+   "lat": 47.26758,
+   "lon": 11.39637,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 18,
+   "visit": 40,
+   "hours": "Mo-Su 16:00-01:00",
+   "week": [
+    [
+     [
+      0,
+      60
+     ],
+     [
+      960,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      960,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      960,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      960,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      960,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      960,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      960,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.treibhaus.at/das-haus/cafe-weiberwirtschaft",
+   "wikidata": "Q23692079",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Treibhaus_Innsbruck.jpg/960px-Treibhaus_Innsbruck.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Luftschiffhafen",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Treibhaus_Innsbruck.jpg"
+   }
+  },
+  {
+   "id": "n595350802",
+   "name": {
+    "de": "Fotoforum West",
+    "tr": "Fotoforum West",
+    "en": "Fotoforum West"
+   },
+   "lat": 47.26612,
+   "lon": 11.39097,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Tu-Fr 15:00-19:00; Sa 10:00-13:00",
+   "week": [
+    [],
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.fotoforum.cc",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1996216679",
+   "name": {
+    "de": "Radiomuseum-Innsbruck",
+    "tr": "Radiomuseum Schuchter Innsbruck",
+    "en": "Radiomuseum-Innsbruck"
+   },
+   "lat": 47.26943,
+   "lon": 11.41552,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Mo 10:00-13:00, 14:00-17:00; PH off",
+   "week": [
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.radiomuseum-innsbruck.com/",
+   "wikidata": "Q86898467",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Radiomuseum-Innsbruck%2C_Innsbruck.jpg/960px-Radiomuseum-Innsbruck%2C_Innsbruck.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Dlanold",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Radiomuseum-Innsbruck,_Innsbruck.jpg"
+   }
+  },
+  {
+   "id": "n2854661143",
+   "name": {
+    "de": "Kulturgasthaus Bierstindl",
+    "tr": "Gasthaus Bierstindl",
+    "en": "Bierstindl"
+   },
+   "lat": 47.25185,
+   "lon": 11.40112,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 18,
+   "visit": 75,
+   "hours": "We-Su 11:00-23:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.bierstindl.eu",
+   "wikidata": "Q1791687",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Kulturgasthaus_Bierstindl_2016-05.JPG/960px-Kulturgasthaus_Bierstindl_2016-05.JPG",
+    "w": 800,
+    "h": 722,
+    "by": "Simon Legner (User:simon04)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kulturgasthaus_Bierstindl_2016-05.JPG"
+   }
+  },
+  {
+   "id": "n3183420956",
+   "name": {
+    "de": "Tivoli",
+    "tr": "Tivoli",
+    "en": "Tivoli"
+   },
+   "lat": 47.25986,
+   "lon": 11.40648,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 18,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2437276",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Innsbruck_-_Tivoli_Stadion2.jpg/960px-Innsbruck_-_Tivoli_Stadion2.jpg",
+    "w": 800,
+    "h": 367,
+    "by": "Taxiarchos228",
+    "lic": "FAL",
+    "page": "https://commons.wikimedia.org/wiki/File:Innsbruck_-_Tivoli_Stadion2.jpg"
+   }
+  },
+  {
+   "id": "n5471207154",
+   "name": {
+    "de": "Radiomuseum \"Radiowelt\"",
+    "tr": "Radiomuseum Radiowelt",
+    "en": "Radiomuseum Radiowelt"
+   },
+   "lat": 47.27388,
+   "lon": 11.4156,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.radiowelt-radiomuseum.at/",
+   "wikidata": "Q94616366",
+   "img": null
+  },
+  {
+   "id": "n7086432785",
+   "name": {
+    "de": "Galerie Mathias Mayr",
+    "tr": "Galerie Mathias Mayr",
+    "en": "Galerie Mathias Mayr"
+   },
+   "lat": 47.26806,
+   "lon": 11.38853,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Th,Fr 14:00-18:00; Sa 10:00-13:00",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "http://mathiasmayr.com",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n10653852040",
+   "name": {
+    "de": "Kraftwerk der Rauchmühle",
+    "tr": "Kraftwerk der Rauchmühle",
+    "en": "Kraftwerk der Rauchmühle"
+   },
+   "lat": 47.28443,
+   "lon": 11.41419,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n11356427913",
+   "name": {
+    "de": "Archäologisches Museum Innsbruck",
+    "tr": "Archäologisches Museum Innsbruck",
+    "en": "Archeological museum Innsbruck"
+   },
+   "lat": 47.26218,
+   "lon": 11.38392,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Mo-Fr 09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.uibk.ac.at/archaeologie-museum/index.html.de",
+   "wikidata": "Q87404499",
+   "img": null
+  },
+  {
+   "id": "n11834032378",
+   "name": {
+    "de": "Das kleine Seilbahnmuseum",
+    "tr": "Das kleine Seilbahnmuseum",
+    "en": "The Little Cable Car Museum"
+   },
+   "lat": 47.28605,
+   "lon": 11.39895,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://nordkette.com/top-of-innsbruck/hungerburgbahn/seilbahnmuseum/",
+   "wikidata": "Q94616714",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Hafelekar_Seilbahnmuseum.jpg/960px-Hafelekar_Seilbahnmuseum.jpg",
+    "w": 800,
+    "h": 546,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hafelekar_Seilbahnmuseum.jpg"
+   }
+  },
+  {
+   "id": "w39491031",
+   "name": {
+    "de": "Alte Höttinger Pfarrkirche hll. Ingenuin und Albuin und Friedhof",
+    "tr": "Alte Höttinger Kirche",
+    "en": "Alte Höttinger Pfarrkirche"
+   },
+   "lat": 47.27252,
+   "lon": 11.38449,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q37718545",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Innsbruck_Hoetting_alte_Kirche.JPG/960px-Innsbruck_Hoetting_alte_Kirche.JPG",
+    "w": 800,
+    "h": 529,
+    "by": "Haneburger",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Innsbruck_Hoetting_alte_Kirche.JPG"
+   }
+  },
+  {
+   "id": "w44221565",
+   "name": {
+    "de": "Unterschloss",
+    "tr": "Unterschloss",
+    "en": "Unterschloss"
+   },
+   "lat": 47.25577,
+   "lon": 11.43412,
+   "cats": [
+    "museum",
+    "history",
+    "palace"
+   ],
+   "pop": 18,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w48453761",
+   "name": {
+    "de": "AUT Architektur und Tirol",
+    "tr": "AUT Architektur und Tirol",
+    "en": "AUT Architektur und Tirol"
+   },
+   "lat": 47.26105,
+   "lon": 11.39941,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Tu-Sa 11:00-18:00; Th 11:00-21:00; Jul-Sep: Tu-Fr 11:00-18:00; Sa 11:00-17:00; PH off",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1260
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://aut.cc/service/besucherinfo",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w48577111",
+   "name": {
+    "de": "Kath. Pfarrkirche Mariae Himmelfahrt mit Friedhof und Totenkapelle (Kriegerdenkmal)",
+    "tr": "Maria Himmelfahrt",
+    "en": "Pfarrkirche Amras"
+   },
+   "lat": 47.2595,
+   "lon": 11.42902,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q37819175",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Innsbruck%2C_Pfarrkirche_Amras.JPG/960px-Innsbruck%2C_Pfarrkirche_Amras.JPG",
+    "w": 800,
+    "h": 1195,
+    "by": "Haneburger",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Innsbruck,_Pfarrkirche_Amras.JPG"
+   }
+  },
+  {
+   "id": "w49050358",
+   "name": {
+    "de": "St. Pirmin",
+    "tr": "St. Pirmin",
+    "en": "St. Pirmin, Innsbruck"
+   },
+   "lat": 47.26961,
+   "lon": 11.42583,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18413177",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Pirminkirche.jpg/960px-Pirminkirche.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Leitzsche (talk)",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Pirminkirche.jpg"
+   }
+  },
+  {
+   "id": "w60984780",
+   "name": {
+    "de": "Siebenkapellenkirche",
+    "tr": "Siebenkapellenkirche",
+    "en": "Sieben-Kapellen-Kirche"
+   },
+   "lat": 47.27141,
+   "lon": 11.40635,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20754142",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Innsbruck_Siebenkreuzkapelle_2.jpg/960px-Innsbruck_Siebenkreuzkapelle_2.jpg",
+    "w": 800,
+    "h": 643,
+    "by": "Kluibi (talk)",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Innsbruck_Siebenkreuzkapelle_2.jpg"
+   }
+  },
+  {
+   "id": "w70913939",
+   "name": {
+    "de": "Auferstehungskirche",
+    "tr": "Auferstehungskirche",
+    "en": "Auferstehungskirche"
+   },
+   "lat": 47.27281,
+   "lon": 11.41834,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.auferstehungskirche.at/",
+   "wikidata": "Q38067956",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Auferstehungskirche_Innsbruck_04.jpg/960px-Auferstehungskirche_Innsbruck_04.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Luftschiffhafen",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Auferstehungskirche_Innsbruck_04.jpg"
+   }
+  },
+  {
+   "id": "w71340400",
+   "name": {
+    "de": "Landesgedächtniskirche hl. Paulus",
+    "tr": "Pauluskirche",
+    "en": "Pauluskirche"
+   },
+   "lat": 47.27301,
+   "lon": 11.41646,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2322345",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/PauluskirchePradl.jpg/960px-PauluskirchePradl.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Leitzsche (talk)",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:PauluskirchePradl.jpg"
+   }
+  },
+  {
+   "id": "w93548659",
+   "name": {
+    "de": "Klosterkirche der Barmherzigen Schwestern Innsbruck",
+    "tr": "Klosterkirche der Barmherzigen Schwestern",
+    "en": "Klosterkirche Maria Unbefleckte Empfängnis, Innsbruck"
+   },
+   "lat": 47.27928,
+   "lon": 11.40519,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q22671056",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Klosterkirche_Rennweg.JPG/960px-Klosterkirche_Rennweg.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Alletto",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Klosterkirche_Rennweg.JPG"
+   }
+  },
+  {
+   "id": "w98525902",
+   "name": {
+    "de": "Kath. Pfarrkirche hll. Johannes d. T., Johannes der Evangelist und Johannes Nepomuk mit ehem. Friedhof",
+    "tr": "Pfarrkirche hl. Johannes d. T",
+    "en": "Pfarrkirche Innsbruck-Arzl"
+   },
+   "lat": 47.28458,
+   "lon": 11.432,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q38184306",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Pfarrkirche_Innsbruck-Arzl.JPG/960px-Pfarrkirche_Innsbruck-Arzl.JPG",
+    "w": 800,
+    "h": 1195,
+    "by": "Hermann Hammer (User:Haneburger)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pfarrkirche_Innsbruck-Arzl.JPG"
+   }
+  },
+  {
+   "id": "w104113900",
+   "name": {
+    "de": "Kath. Pfarrkirche Unserer Lieben Frau Mariä Empfängnis",
+    "tr": "Pfarrkirche Pradl",
+    "en": "Pfarrkirche Pradl"
+   },
+   "lat": 47.26669,
+   "lon": 11.40795,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q38067920",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Pfarrkirche_Pradl%2C_Innsbruck_2.jpg/960px-Pfarrkirche_Pradl%2C_Innsbruck_2.jpg",
+    "w": 800,
+    "h": 768,
+    "by": "Thomas Ledl",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pfarrkirche_Pradl,_Innsbruck_2.jpg"
+   }
+  },
+  {
+   "id": "w108006872",
+   "name": {
+    "de": "Theresienkirche",
+    "tr": "Theresienkirche",
+    "en": "Theresienkirche"
+   },
+   "lat": 47.28644,
+   "lon": 11.39709,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1377184",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Innsbruck-hungerburg-theresienkirche.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Hafelekar",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Innsbruck-hungerburg-theresienkirche.jpg"
+   }
+  },
+  {
+   "id": "w154116321",
+   "name": {
+    "de": "Neue kath. Pfarrkirche hll. Ingenuin und Albuin und Friedhof mit Kapelle",
+    "tr": "Höttinger Kirche",
+    "en": "Pfarrkirche Hötting"
+   },
+   "lat": 47.27179,
+   "lon": 11.38679,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q37819446",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Pfarrkirche_H%C3%B6tting%2C_Innsbruck_4.jpg/960px-Pfarrkirche_H%C3%B6tting%2C_Innsbruck_4.jpg",
+    "w": 800,
+    "h": 632,
+    "by": "Thomas Ledl",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pfarrkirche_H%C3%B6tting,_Innsbruck_4.jpg"
+   }
+  },
+  {
+   "id": "r6186969",
+   "name": {
+    "de": "Karmel St. Josef und St. Teresa",
+    "tr": "Karmel St. Josef und St. Teresa",
+    "en": "Karmel St. Josef und St. Teresa"
+   },
+   "lat": 47.28991,
+   "lon": 11.41421,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://karmel-innsbruck.at/",
+   "wikidata": "Q29015745",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Karmel_Innsbruck.jpg/960px-Karmel_Innsbruck.jpg",
+    "w": 800,
+    "h": 601,
+    "by": "Luftschiffhafen",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Karmel_Innsbruck.jpg"
+   }
+  },
+  {
+   "id": "n587098373",
+   "name": {
+    "de": "Israelitische Kultusgemeinde für  Tirol und Vorarlberg",
+    "tr": "Israelitische Kultusgemeinde für  Tirol und Vorarlberg",
+    "en": "Israelitische Kultusgemeinde für  Tirol und Vorarlberg"
+   },
+   "lat": 47.26803,
+   "lon": 11.39963,
+   "cats": [
+    "religion"
+   ],
+   "pop": 13,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.ikg-innsbruck.at/",
+   "wikidata": "Q1572754",
+   "img": null
+  },
+  {
+   "id": "w48225831",
+   "name": {
+    "de": "Kath. Pfarrkirche Unbefleckte Empfängnis",
+    "tr": "Pfarrkirche Saggen",
+    "en": "Church of the Immaculate Conception"
+   },
+   "lat": 47.27823,
+   "lon": 11.40488,
+   "cats": [
+    "religion"
+   ],
+   "pop": 11,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q38066378",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/KircheErzherzogEugenstr8.jpg/960px-KircheErzherzogEugenstr8.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Leitzsche (talk)",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:KircheErzherzogEugenstr8.jpg"
+   }
+  },
+  {
+   "id": "w55682763",
+   "name": {
+    "de": "Herz Jesu-Kirche",
+    "tr": "Serbisch Orthodoxe Kirche",
+    "en": "Herz-Jesu-Kirche, Innsbruck"
+   },
+   "lat": 47.26254,
+   "lon": 11.3903,
+   "cats": [
+    "religion"
+   ],
+   "pop": 11,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q38066184",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Innsbruck_Herz_Jesu_Kirche_Maximilianstra%C3%9Fe.JPG/960px-Innsbruck_Herz_Jesu_Kirche_Maximilianstra%C3%9Fe.JPG",
+    "w": 800,
+    "h": 1186,
+    "by": "Kluibi (talk)",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Innsbruck_Herz_Jesu_Kirche_Maximilianstra%C3%9Fe.JPG"
+   }
+  },
+  {
+   "id": "w58511511",
+   "name": {
+    "de": "Kath. Pfarrkirche Wilten West/Hl. Familie",
+    "tr": "Pfarrkirche zur Heiligen Familie",
+    "en": "Pfarrkirche hl. Familie, Wilten-West"
+   },
+   "lat": 47.25743,
+   "lon": 11.38732,
+   "cats": [
+    "religion"
+   ],
+   "pop": 11,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q38181296",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Pfarrkirche_Wilten-West_%28IMG_2219%29.jpg/960px-Pfarrkirche_Wilten-West_%28IMG_2219%29.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Simon Legner (User:simon04)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pfarrkirche_Wilten-West_(IMG_2219).jpg"
+   }
+  },
+  {
+   "id": "w68275064",
+   "name": {
+    "de": "Kath. Pfarrkirche Zu den heiligen Schutzengeln",
+    "tr": "Schutzengelkirche",
+    "en": "Schutzengelkirche"
+   },
+   "lat": 47.26629,
+   "lon": 11.41586,
+   "cats": [
+    "religion"
+   ],
+   "pop": 11,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q38182115",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Schutzengelkirche.jpg/960px-Schutzengelkirche.jpg",
+    "w": 800,
+    "h": 556,
+    "by": "Leitzsche (talk)",
+    "lic": "CC BY-SA 3.0 at",
+    "page": "https://commons.wikimedia.org/wiki/File:Schutzengelkirche.jpg"
+   }
+  },
+  {
+   "id": "w74210704",
+   "name": {
+    "de": "Kath. Pfarrkirche hl. Leonhard mit umgebendem Friedhof",
+    "tr": "Pfarrkirche Mühlau",
+    "en": "Pfarrkirche Mühlau"
+   },
+   "lat": 47.28425,
+   "lon": 11.41309,
+   "cats": [
+    "religion"
+   ],
+   "pop": 11,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q37718238",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Pfarrkirche_M%C3%BChlau_breit.JPG/960px-Pfarrkirche_M%C3%BChlau_breit.JPG",
+    "w": 800,
+    "h": 581,
+    "by": "Haneburger",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Pfarrkirche_M%C3%BChlau_breit.JPG"
+   }
+  },
+  {
+   "id": "r12365610",
+   "name": {
+    "de": "Haydnplatz",
+    "tr": "Haydnplatz",
+    "en": "Haydnplatz"
+   },
+   "lat": 47.2773,
+   "lon": 11.40771,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 11,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q96693896",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Haydnplatz_5_%28IMG_0371%29.jpg/960px-Haydnplatz_5_%28IMG_0371%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Simon Legner (User:simon04)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Haydnplatz_5_(IMG_0371).jpg"
+   }
+  },
+  {
+   "id": "n440663144",
+   "name": {
+    "de": "Gasthaus zum Riesen Haymon (ehem. Ansitz Augenweidstein)",
+    "tr": "Stadtgasthaus Haymon",
+    "en": "Traditionsgasthaus Riese Haymon"
+   },
+   "lat": 47.25552,
+   "lon": 11.39744,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Mo-Su 10:00-22:00",
+   "week": [
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.riese-haymon.com/",
+   "wikidata": "Q37990473",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Innsbruck-RieseHaymon.jpg/960px-Innsbruck-RieseHaymon.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Leitzsche",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Innsbruck-RieseHaymon.jpg"
+   }
+  },
+  {
+   "id": "n614236420",
+   "name": {
+    "de": "Gasthaus Dengg",
+    "tr": "Dengg",
+    "en": "Dengg"
+   },
+   "lat": 47.2681,
+   "lon": 11.39437,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Mo-Fr 10:00-23:00",
+   "week": [
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.dengg.co.at/",
+   "wikidata": "Q37989622",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Innsbruck-Riesengasse11.jpg/960px-Innsbruck-Riesengasse11.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Leitzsche",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Innsbruck-Riesengasse11.jpg"
+   }
+  },
+  {
+   "id": "n810003638",
+   "name": {
+    "de": "Steigerruhe",
+    "tr": "Steigerruhe",
+    "en": "Steigerruhe"
+   },
+   "lat": 47.28997,
+   "lon": 11.40652,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1677325577",
+   "name": {
+    "de": "Bederlungerquelle",
+    "tr": "Bederlungerquelle",
+    "en": "Bederlungerquelle"
+   },
+   "lat": 47.28527,
+   "lon": 11.40557,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2522106931",
+   "name": {
+    "de": "Modellflugplatz Scheibenbühel",
+    "tr": "Modellflugplatz Scheibenbühel",
+    "en": "Modellflugplatz Scheibenbühel"
+   },
+   "lat": 47.28529,
+   "lon": 11.41966,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4604835692",
+   "name": {
+    "de": "Restaurant Café Arkadenhof",
+    "tr": "Restaurant Café Arkadenhof",
+    "en": "Restaurant Café Arkadenhof"
+   },
+   "lat": 47.26486,
+   "lon": 11.39398,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Mo-Sa 08:00-23:00; PH off",
+   "week": [
+    [
+     [
+      480,
+      1380
+     ]
+    ],
+    [
+     [
+      480,
+      1380
+     ]
+    ],
+    [
+     [
+      480,
+      1380
+     ]
+    ],
+    [
+     [
+      480,
+      1380
+     ]
+    ],
+    [
+     [
+      480,
+      1380
+     ]
+    ],
+    [
+     [
+      480,
+      1380
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.cafe-arkadenhof.com",
+   "wikidata": "Q140010610",
+   "img": null
+  },
+  {
+   "id": "n8855354585",
+   "name": {
+    "de": "Hilde Zach Ruhe",
+    "tr": "Hilde Zach Ruhe",
+    "en": "Hilde Zach Ruhe"
+   },
+   "lat": 47.28315,
+   "lon": 11.37496,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w32060157",
+   "name": {
+    "de": "Alte Markthalle",
+    "tr": "Bauernmarkt Alte Markthalle",
+    "en": "Bauernmarkt Alte Markthalle"
+   },
+   "lat": 47.26686,
+   "lon": 11.38907,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 45,
+   "hours": "Mo-Fr 07:00-12:00; Sa 07:00-13:00",
+   "week": [
+    [
+     [
+      420,
+      720
+     ]
+    ],
+    [
+     [
+      420,
+      720
+     ]
+    ],
+    [
+     [
+      420,
+      720
+     ]
+    ],
+    [
+     [
+      420,
+      720
+     ]
+    ],
+    [
+     [
+      420,
+      720
+     ]
+    ],
+    [
+     [
+      420,
+      780
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.markthalle-innsbruck.at/bauernmarkt.html",
+   "wikidata": "Q37752213",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Markthalle_Innsbruck_%28IMG_20240910_173403%29.jpg/960px-Markthalle_Innsbruck_%28IMG_20240910_173403%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Simon Legner (User:simon04)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Markthalle_Innsbruck_(IMG_20240910_173403).jpg"
+   }
+  },
+  {
+   "id": "w32063651",
+   "name": {
+    "de": "Englischer Garten",
+    "tr": "Englischer Garten",
+    "en": "Englischer Garten"
+   },
+   "lat": 47.27206,
+   "lon": 11.39485,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q119499840",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Innsbruck%2C_Austria._August_2016_%2833645632032%29.jpg/960px-Innsbruck%2C_Austria._August_2016_%2833645632032%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Alexander Baranov from Montpellier, France",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Innsbruck,_Austria._August_2016_(33645632032).jpg"
+   }
+  },
+  {
+   "id": "w32063652",
+   "name": {
+    "de": "Waltherpark",
+    "tr": "Waltherpark",
+    "en": "Waltherpark"
+   },
+   "lat": 47.26983,
+   "lon": 11.3915,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q116148937",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Waltherpark_%28IMG_1274%29.jpg/960px-Waltherpark_%28IMG_1274%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Simon Legner (User:simon04)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Waltherpark_(IMG_1274).jpg"
+   }
+  },
+  {
+   "id": "w38500123",
+   "name": {
+    "de": "Kaiserschützenplatz",
+    "tr": "Kaiserschützenplatz",
+    "en": "Kaiserschützenplatz"
+   },
+   "lat": 47.25846,
+   "lon": 11.39655,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q96693980",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Kaisersch%C3%BCtzenplatz_%28IMG_8794%29.jpg/960px-Kaisersch%C3%BCtzenplatz_%28IMG_8794%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Simon Legner (User:simon04)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kaisersch%C3%BCtzenplatz_(IMG_8794).jpg"
+   }
+  },
+  {
+   "id": "w46719699",
+   "name": {
+    "de": "Rotunde",
+    "tr": "Rotunde",
+    "en": "Panorama-Rotunde, Innsbruck"
+   },
+   "lat": 47.27936,
+   "lon": 11.40345,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q59588455",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Riesenrundgemaelde_ibk.jpg/960px-Riesenrundgemaelde_ibk.jpg",
+    "w": 800,
+    "h": 580,
+    "by": "Paethon",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Riesenrundgemaelde_ibk.jpg"
+   }
+  },
+  {
+   "id": "w56170903",
+   "name": {
+    "de": "Palais Enzenberg",
+    "tr": "Palais Tannenberg-Enzenberg",
+    "en": "Palais Tannenberg-Enzenberg"
+   },
+   "lat": 47.26893,
+   "lon": 11.40025,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 5,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q37989824",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Innsbruck%2C_Palais_Enzenberg.JPG/960px-Innsbruck%2C_Palais_Enzenberg.JPG",
+    "w": 800,
+    "h": 536,
+    "by": "Haneburger",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Innsbruck,_Palais_Enzenberg.JPG"
+   }
+  },
+  {
+   "id": "w60007724",
+   "name": {
+    "de": "Fischerhäusl",
+    "tr": "Fischerhäusl",
+    "en": "Fischerhäusl"
+   },
+   "lat": 47.26974,
+   "lon": 11.39435,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Tu-Sa 10:30-14:15, 17:30-23:00",
+   "week": [
+    [],
+    [
+     [
+      630,
+      855
+     ],
+     [
+      1050,
+      1380
+     ]
+    ],
+    [
+     [
+      630,
+      855
+     ],
+     [
+      1050,
+      1380
+     ]
+    ],
+    [
+     [
+      630,
+      855
+     ],
+     [
+      1050,
+      1380
+     ]
+    ],
+    [
+     [
+      630,
+      855
+     ],
+     [
+      1050,
+      1380
+     ]
+    ],
+    [
+     [
+      630,
+      855
+     ],
+     [
+      1050,
+      1380
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.fischerhaeusl.com",
+   "wikidata": "Q37989537",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Innsbruck-Herrengasse8.jpg/960px-Innsbruck-Herrengasse8.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Leitzsche",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Innsbruck-Herrengasse8.jpg"
+   }
+  },
+  {
+   "id": "w94362704",
+   "name": {
+    "de": "Verdroßplatz",
+    "tr": "Verdroßplatz",
+    "en": "Verdroßplatz"
+   },
+   "lat": 47.2788,
+   "lon": 11.4069,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q118471027",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Park_Verdro%C3%9Fplatz_%2820190504_155649%29.jpg/960px-Park_Verdro%C3%9Fplatz_%2820190504_155649%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Simon Legner (User:simon04)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Park_Verdro%C3%9Fplatz_(20190504_155649).jpg"
+   }
+  },
+  {
+   "id": "r16386920",
+   "name": {
+    "de": "Traklpark",
+    "tr": "Traklpark",
+    "en": "Traklpark"
+   },
+   "lat": 47.28094,
+   "lon": 11.4071,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q118532293",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Traklpark_03.jpg/960px-Traklpark_03.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Luftschiffhafen",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Traklpark_03.jpg"
+   }
+  }
+ ],
+ "fingerprint": "b0e2a04b4379",
+ "updated": "2026-11-28"
+}

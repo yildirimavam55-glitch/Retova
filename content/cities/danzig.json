@@ -1,0 +1,3410 @@
+{
+ "slug": "danzig",
+ "country": "PL",
+ "tz": "Europe/Warsaw",
+ "demo": false,
+ "name": {
+  "de": "Danzig",
+  "tr": "Gdańsk",
+  "en": "Gdańsk"
+ },
+ "center": [
+  54.3516,
+  18.6375
+ ],
+ "pois": [
+  {
+   "id": "w46426385",
+   "name": {
+    "de": "Marienkirche",
+    "tr": "Bazylika Konkatedralna Wniebowzięcia Najświętszej Maryi Panny",
+    "en": "St Mary’s Church"
+   },
+   "lat": 54.34981,
+   "lon": 18.65301,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 100,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://bazylikamariacka.gdansk.pl/",
+   "wikidata": "Q933903",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Bazylika_Mariacka_DSC01870.jpg/960px-Bazylika_Mariacka_DSC01870.jpg",
+    "w": 800,
+    "h": 475,
+    "by": "Gyddanyzc",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bazylika_Mariacka_DSC01870.jpg"
+   }
+  },
+  {
+   "id": "r6808053",
+   "name": {
+    "de": "Museum des Zweiten Weltkrieges",
+    "tr": "Muzeum II Wojny Światowej",
+    "en": "Museum of the Second World War"
+   },
+   "lat": 54.356,
+   "lon": 18.66087,
+   "cats": [
+    "museum"
+   ],
+   "pop": 95,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://muzeum1939.pl",
+   "wikidata": "Q11129717",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Museum_of_the_Second_World_War_in_Gda%C5%84sk_2025b.jpg/960px-Museum_of_the_Second_World_War_in_Gda%C5%84sk_2025b.jpg",
+    "w": 800,
+    "h": 541,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_of_the_Second_World_War_in_Gda%C5%84sk_2025b.jpg"
+   }
+  },
+  {
+   "id": "w60064065",
+   "name": {
+    "de": "Rechtstädtisches Rathaus",
+    "tr": "Ratusz Głównego Miasta",
+    "en": "Museum of Gdansk"
+   },
+   "lat": 54.3489,
+   "lon": 18.65269,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 86,
+   "visit": 90,
+   "hours": "We, Fr-Mo 10:00-16:00; Th 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2135657",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Ayuntamiento_Principal%2C_Gdansk%2C_Polonia%2C_2013-05-20%2C_DD_10.jpg/960px-Ayuntamiento_Principal%2C_Gdansk%2C_Polonia%2C_2013-05-20%2C_DD_10.jpg",
+    "w": 800,
+    "h": 1201,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ayuntamiento_Principal,_Gdansk,_Polonia,_2013-05-20,_DD_10.jpg"
+   }
+  },
+  {
+   "id": "w179780270",
+   "name": {
+    "de": "Europäisches Zentrum der Solidarność",
+    "tr": "Europejskie Centrum Solidarności",
+    "en": "Solidarity Museum (European Solidarity Centre)"
+   },
+   "lat": 54.36135,
+   "lon": 18.6494,
+   "cats": [
+    "museum"
+   ],
+   "pop": 87,
+   "visit": 90,
+   "hours": "May-Sep Mo-Su 10:00-20:00; Oct-Apr Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.ecs.gda.pl/",
+   "wikidata": "Q534403",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Gdansk_Shipyard_aerial_photograph_2019_P03.jpg/960px-Gdansk_Shipyard_aerial_photograph_2019_P03.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Fallaner",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gdansk_Shipyard_aerial_photograph_2019_P03.jpg"
+   }
+  },
+  {
+   "id": "n1777255594",
+   "name": {
+    "de": "Nationalmuseum Danzig",
+    "tr": "Gdańsk Ulusal Müzesi",
+    "en": "National Museum in Gdańsk"
+   },
+   "lat": 54.34787,
+   "lon": 18.65572,
+   "cats": [
+    "museum"
+   ],
+   "pop": 82,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1968661",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Muzeum_Narodowe_Gda%C5%84sk_027.jpg/960px-Muzeum_Narodowe_Gda%C5%84sk_027.jpg",
+    "w": 800,
+    "h": 587,
+    "by": "Аимаина хикари",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Muzeum_Narodowe_Gda%C5%84sk_027.jpg"
+   }
+  },
+  {
+   "id": "n13114417731",
+   "name": {
+    "de": "Pomnik Poległych Stoczniowców 1970",
+    "tr": "Pomnik Poległych Stoczniowców 1970",
+    "en": "Memorial to Fallen Workers 1970"
+   },
+   "lat": 54.36053,
+   "lon": 18.64903,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 79,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q764396",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Monument_to_the_fallen_Shipyard_workers_of_1970.JPG/960px-Monument_to_the_fallen_Shipyard_workers_of_1970.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Avi1111 dr. avishai teicher",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Monument_to_the_fallen_Shipyard_workers_of_1970.JPG"
+   }
+  },
+  {
+   "id": "w96702317",
+   "name": {
+    "de": "Krantor",
+    "tr": "Brama Żuraw",
+    "en": "Żuraw in Gdańsk"
+   },
+   "lat": 54.35057,
+   "lon": 18.65745,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 88,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q253930",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/2025-04_Gda%C5%84sk_Brama_%C5%BBuraw_%284%29.jpg/960px-2025-04_Gda%C5%84sk_Brama_%C5%BBuraw_%284%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Marek Mróz",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2025-04_Gda%C5%84sk_Brama_%C5%BBuraw_(4).jpg"
+   }
+  },
+  {
+   "id": "w144731963",
+   "name": {
+    "de": "Langgasser Tor",
+    "tr": "Złota Brama",
+    "en": "Golden gate"
+   },
+   "lat": 54.34967,
+   "lon": 18.64802,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 79,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1426552",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Golden_Gate_in_Gda%C5%84sk.PNG/960px-Golden_Gate_in_Gda%C5%84sk.PNG",
+    "w": 800,
+    "h": 1067,
+    "by": "User:Mathiasrex Maciej Szczepańczyk",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Golden_Gate_in_Gda%C5%84sk.PNG"
+   }
+  },
+  {
+   "id": "w96209716",
+   "name": {
+    "de": "Katharinenkirche",
+    "tr": "Kościół pw. Świętej Katarzyny",
+    "en": "St. Catherine’s Church"
+   },
+   "lat": 54.35412,
+   "lon": 18.6513,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 75,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q479323",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Gda%C5%84sk_St_Catherine_church.jpg/960px-Gda%C5%84sk_St_Catherine_church.jpg",
+    "w": 800,
+    "h": 705,
+    "by": "Brosen",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Gda%C5%84sk_St_Catherine_church.jpg"
+   }
+  },
+  {
+   "id": "w96755207",
+   "name": {
+    "de": "Uphagenhaus",
+    "tr": "Dom Uphagena",
+    "en": "Uphagen's House"
+   },
+   "lat": 54.34923,
+   "lon": 18.64927,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 71,
+   "visit": 90,
+   "hours": "Tu 10:00-13:00; We, Fr-Su 10:00-16:00; Th 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      780
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://muzeumgdansk.pl/oddzialy-muzeum/dom-uphagena/",
+   "wikidata": "Q2499641",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Kamienica_Gda%C5%84sk%2C_ul._D%C5%82uga_12_by_AW.jpg/960px-Kamienica_Gda%C5%84sk%2C_ul._D%C5%82uga_12_by_AW.jpg",
+    "w": 800,
+    "h": 1607,
+    "by": "Wolskaola",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Kamienica_Gda%C5%84sk,_ul._D%C5%82uga_12_by_AW.jpg"
+   }
+  },
+  {
+   "id": "n2771862973",
+   "name": {
+    "de": "Bischofsberg",
+    "tr": "Biskupia Górka",
+    "en": "Biskupia Górka"
+   },
+   "lat": 54.34617,
+   "lon": 18.64127,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 76,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q866378",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Biskupia_Gorka_-_nieistniejacy_przystanek_%28ubt%29.JPG/960px-Biskupia_Gorka_-_nieistniejacy_przystanek_%28ubt%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "© 2009 by Tomasz Sienicki [user: tsca, mail: tomasz.sienicki at gmail.com]",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Biskupia_Gorka_-_nieistniejacy_przystanek_(ubt).JPG"
+   }
+  },
+  {
+   "id": "w39518679",
+   "name": {
+    "de": "Hohes Tor",
+    "tr": "Brama Wyżynna",
+    "en": "High Gate in Gdańsk"
+   },
+   "lat": 54.34993,
+   "lon": 18.64653,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 69,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1623993",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Puerta_Alta%2C_Gdansk%2C_Polonia%2C_2013-05-20%2C_DD_04.jpg/960px-Puerta_Alta%2C_Gdansk%2C_Polonia%2C_2013-05-20%2C_DD_04.jpg",
+    "w": 800,
+    "h": 666,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Puerta_Alta,_Gdansk,_Polonia,_2013-05-20,_DD_04.jpg"
+   }
+  },
+  {
+   "id": "w125199669",
+   "name": {
+    "de": "Soldek",
+    "tr": "SS Sołdek",
+    "en": "Sołdek"
+   },
+   "lat": 54.35145,
+   "lon": 18.65864,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 73,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q455096",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/SS_So%C5%82dek_in_Gda%C5%84sk%2C_part_2.jpg/960px-SS_So%C5%82dek_in_Gda%C5%84sk%2C_part_2.jpg",
+    "w": 800,
+    "h": 545,
+    "by": "—DerHexer (Talk)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:SS_So%C5%82dek_in_Gda%C5%84sk,_part_2.jpg"
+   }
+  },
+  {
+   "id": "n2905346863",
+   "name": {
+    "de": "Altstadt",
+    "tr": "Stare Miasto",
+    "en": "Old Town"
+   },
+   "lat": 54.35441,
+   "lon": 18.65007,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 73,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1165324",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/02016_Altstadt_mit_Blick_auf_die_Werft_Danzig.jpg/960px-02016_Altstadt_mit_Blick_auf_die_Werft_Danzig.jpg",
+    "w": 800,
+    "h": 501,
+    "by": "Silar",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:02016_Altstadt_mit_Blick_auf_die_Werft_Danzig.jpg"
+   }
+  },
+  {
+   "id": "n747156949",
+   "name": {
+    "de": "Muzeum Archeologiczne",
+    "tr": "Muzeum Archeologiczne",
+    "en": "Archeological Museum in Gdańsk"
+   },
+   "lat": 54.35483,
+   "lon": 18.65969,
+   "cats": [
+    "museum"
+   ],
+   "pop": 36,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://archeologia.pl/",
+   "wikidata": "Q11786904",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Dom_Przyrod_2.jpg/960px-Dom_Przyrod_2.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Wikimedia Commons",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Dom_Przyrod_2.jpg"
+   }
+  },
+  {
+   "id": "n2911352902",
+   "name": {
+    "de": "Speicherinsel",
+    "tr": "Wyspa Spichrzów",
+    "en": "Granary Island in Gdańsk"
+   },
+   "lat": 54.34684,
+   "lon": 18.65781,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 68,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1680081",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Wyspa_Spichrzow_-_spichlerze.jpg/960px-Wyspa_Spichrzow_-_spichlerze.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Tamerlan",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Wyspa_Spichrzow_-_spichlerze.jpg"
+   }
+  },
+  {
+   "id": "w96209723",
+   "name": {
+    "de": "Brigittenkirche",
+    "tr": "Bazylika Świętej Brygidy",
+    "en": "Saint Bridget Church"
+   },
+   "lat": 54.3546,
+   "lon": 18.65223,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 36,
+   "visit": 40,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.brygida.gdansk.pl/",
+   "wikidata": "Q11746615",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Gdansk_Kosciol_Brygidy1.jpg/960px-Gdansk_Kosciol_Brygidy1.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Pankrzysztoff",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Gdansk_Kosciol_Brygidy1.jpg"
+   }
+  },
+  {
+   "id": "w143108640",
+   "name": {
+    "de": "Johanniskirche",
+    "tr": "Kościół pw. Świętego Jana",
+    "en": "Saint John church in Gdańsk"
+   },
+   "lat": 54.35188,
+   "lon": 18.65634,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 63,
+   "visit": 40,
+   "hours": "10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1669899",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Danzig_Johanniskirche.jpg/960px-Danzig_Johanniskirche.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Julian Nyča",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Danzig_Johanniskirche.jpg"
+   }
+  },
+  {
+   "id": "n2911351597",
+   "name": {
+    "de": "Bleihof",
+    "tr": "Ołowianka",
+    "en": "Ołowianka"
+   },
+   "lat": 54.35299,
+   "lon": 18.66125,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 58,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q534329",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Wyspa_O%C5%82owianka.svg/960px-Wyspa_O%C5%82owianka.svg.png",
+    "w": 800,
+    "h": 733,
+    "by": "Oruniak",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wyspa_O%C5%82owianka.svg"
+   }
+  },
+  {
+   "id": "w39374646",
+   "name": {
+    "de": "St. Peter und Paul",
+    "tr": "Kościół pw. Świętego Piotra i Pawła",
+    "en": "St. Peter and Paul Church"
+   },
+   "lat": 54.34522,
+   "lon": 18.65059,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 31,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.piotripawel.diecezja.gda.pl",
+   "wikidata": "Q11747377",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/SM_Gda%C5%84sk_Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw_Piotra_i_Paw%C5%82a_%281%29_ID_635436.jpg/960px-SM_Gda%C5%84sk_Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw_Piotra_i_Paw%C5%82a_%281%29_ID_635436.jpg",
+    "w": 800,
+    "h": 800,
+    "by": "Sławomir Milejski",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:SM_Gda%C5%84sk_Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw_Piotra_i_Paw%C5%82a_(1)_ID_635436.jpg"
+   }
+  },
+  {
+   "id": "w60145323",
+   "name": {
+    "de": "Kiek in de Kök",
+    "tr": "Baszta Jacek",
+    "en": "St. Hyacinth Tower in Gdańsk"
+   },
+   "lat": 54.35285,
+   "lon": 18.65124,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 31,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1740933",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Baszta_Jacek%2C_Gdansk_2004_ubt.jpeg/960px-Baszta_Jacek%2C_Gdansk_2004_ubt.jpeg",
+    "w": 800,
+    "h": 1067,
+    "by": "Tomasz Sienicki [user: tsca, mail: tomasz.sienicki at gmail.com]",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Baszta_Jacek,_Gdansk_2004_ubt.jpeg"
+   }
+  },
+  {
+   "id": "w93283981",
+   "name": {
+    "de": "Bartholomäuskirche",
+    "tr": "Konkatedra Świętego Bartłomieja i Opieki Najświętszej Bogurodzicy",
+    "en": "Saint Bartholomew church in Gdańsk"
+   },
+   "lat": 54.35712,
+   "lon": 18.65048,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 31,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11742525",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Gdansk_2018_spring_-161_%2842364218381%29.jpg/960px-Gdansk_2018_spring_-161_%2842364218381%29.jpg",
+    "w": 800,
+    "h": 440,
+    "by": "Rachel Titiriga from USA",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gdansk_2018_spring_-161_(42364218381).jpg"
+   }
+  },
+  {
+   "id": "n2771863005",
+   "name": {
+    "de": "Königshöhe",
+    "tr": "Królewskie Wzgórze",
+    "en": "Królewskie Wzgórze"
+   },
+   "lat": 54.36936,
+   "lon": 18.60366,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 50,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16569936",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Gda%C5%84sk_%E2%80%93_Kr%C3%B3lewskie_Wzg%C3%B3rze_%28przedwojenny_punkt_widokowy%29.JPG/960px-Gda%C5%84sk_%E2%80%93_Kr%C3%B3lewskie_Wzg%C3%B3rze_%28przedwojenny_punkt_widokowy%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Artur Andrzej",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gda%C5%84sk_%E2%80%93_Kr%C3%B3lewskie_Wzg%C3%B3rze_(przedwojenny_punkt_widokowy).JPG"
+   }
+  },
+  {
+   "id": "n14212875945",
+   "name": {
+    "de": "Burgen in Danzig",
+    "tr": "Zamek w Gdańsku",
+    "en": "Gdańsk Castle"
+   },
+   "lat": 54.35383,
+   "lon": 18.65981,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 59,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q96185160",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Middle_Ages_defensive_walls_of_Gdansk_0.jpg/960px-Middle_Ages_defensive_walls_of_Gdansk_0.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Artur Andrzej",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Middle_Ages_defensive_walls_of_Gdansk_0.jpg"
+   }
+  },
+  {
+   "id": "w96723943",
+   "name": {
+    "de": "Frauentor",
+    "tr": "Brama Mariacka",
+    "en": "Brama Mariacka"
+   },
+   "lat": 54.34941,
+   "lon": 18.65675,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 29,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1451898",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/2025-04_Gda%C5%84sk_Brama_Mariacka_%284%29.jpg/960px-2025-04_Gda%C5%84sk_Brama_Mariacka_%284%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Marek Mróz",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2025-04_Gda%C5%84sk_Brama_Mariacka_(4).jpg"
+   }
+  },
+  {
+   "id": "w96723949",
+   "name": {
+    "de": "Brotbänkentor",
+    "tr": "Brama Chlebnicka",
+    "en": "Chlebnicka Gate in Gdańsk"
+   },
+   "lat": 54.34867,
+   "lon": 18.65618,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 29,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q990750",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/2025-04_Gda%C5%84sk_Brama_Chlebnicka.jpg/960px-2025-04_Gda%C5%84sk_Brama_Chlebnicka.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Marek Mróz",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2025-04_Gda%C5%84sk_Brama_Chlebnicka.jpg"
+   }
+  },
+  {
+   "id": "w105606859",
+   "name": {
+    "de": "Hoene Park",
+    "tr": "Park Oruński im. Emilii Hoene",
+    "en": "Orunia Park"
+   },
+   "lat": 54.32181,
+   "lon": 18.62595,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 51,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11811468",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Wy%C5%BCszy_Staw2.jpg/960px-Wy%C5%BCszy_Staw2.jpg",
+    "w": 800,
+    "h": 495,
+    "by": "Seothiann",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wy%C5%BCszy_Staw2.jpg"
+   }
+  },
+  {
+   "id": "w124558898",
+   "name": {
+    "de": "Häkertor",
+    "tr": "Brama Straganiarska",
+    "en": "Straganiarska Gate in Gdańsk"
+   },
+   "lat": 54.35219,
+   "lon": 18.65778,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 29,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1641863",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2010-07-10-gdansk-by-RalfR-008.jpg/960px-2010-07-10-gdansk-by-RalfR-008.jpg",
+    "w": 800,
+    "h": 1203,
+    "by": "Ralf Roletschek (talk) - Fahrradtechnik auf fahrradmonteur.de",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2010-07-10-gdansk-by-RalfR-008.jpg"
+   }
+  },
+  {
+   "id": "w124812372",
+   "name": {
+    "de": "Arbeits- und Gesundheitsschutzhalle",
+    "tr": "Sala BHP",
+    "en": "Center for worker protection of Gdansk shipyard"
+   },
+   "lat": 54.36146,
+   "lon": 18.65195,
+   "cats": [
+    "museum"
+   ],
+   "pop": 29,
+   "visit": 90,
+   "hours": "10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.salabhp.pl/",
+   "wikidata": "Q16019849",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Gdansk_sala_BHP_2024.jpg/960px-Gdansk_sala_BHP_2024.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Adrian Tync",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gdansk_sala_BHP_2024.jpg"
+   }
+  },
+  {
+   "id": "w165928154",
+   "name": {
+    "de": "Barbarakirche",
+    "tr": "Kościół pw. Świętej Barbary",
+    "en": "Saint Barbara church in Gdańsk"
+   },
+   "lat": 54.34797,
+   "lon": 18.6638,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 29,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.sw-barbara.vn.pl/",
+   "wikidata": "Q11746569",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/SM_Gda%C5%84sk_Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw_Barbary_%281%29_ID_635439.jpg/960px-SM_Gda%C5%84sk_Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw_Barbary_%281%29_ID_635439.jpg",
+    "w": 800,
+    "h": 800,
+    "by": "Sławomir Milejski",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:SM_Gda%C5%84sk_Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw_Barbary_(1)_ID_635439.jpg"
+   }
+  },
+  {
+   "id": "w292830619",
+   "name": {
+    "de": "Trinitatiskirche",
+    "tr": "Kościół pw. Świętej Trójcy",
+    "en": "Holy Trinity Church"
+   },
+   "lat": 54.34584,
+   "lon": 18.64728,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 29,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11746337",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/635443_Ko%C5%9Bci%C3%B3%C5%82_pw_%C5%9Aw._Tr%C3%B3jcy_%2812%29.jpg/960px-635443_Ko%C5%9Bci%C3%B3%C5%82_pw_%C5%9Aw._Tr%C3%B3jcy_%2812%29.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "J.jazgarska",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:635443_Ko%C5%9Bci%C3%B3%C5%82_pw_%C5%9Aw._Tr%C3%B3jcy_(12).jpg"
+   }
+  },
+  {
+   "id": "n14253736719",
+   "name": {
+    "de": "Muzeum Poczty Polskiej",
+    "tr": "Muzeum Poczty Polskiej",
+    "en": "Muzeum Poczty Polskiej"
+   },
+   "lat": 54.35514,
+   "lon": 18.65701,
+   "cats": [
+    "museum"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": "Mo 12:00-18:00; Tu-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://muzeumgdansk.pl/wizyta-w-muzeum-gdanska/oddzialy/",
+   "wikidata": "Q30609098",
+   "img": null
+  },
+  {
+   "id": "n31530811",
+   "name": {
+    "de": "Strohdeich",
+    "tr": "Sienna Grobla",
+    "en": "Sienna Grobla"
+   },
+   "lat": 54.35512,
+   "lon": 18.6714,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 46,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9336592",
+   "img": null
+  },
+  {
+   "id": "n762113305",
+   "name": {
+    "de": "Altschottland",
+    "tr": "Stare Szkoty",
+    "en": "Stare Szkoty"
+   },
+   "lat": 54.33483,
+   "lon": 18.63439,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 51,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9344109",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Gda%C5%84sk_ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Ignacego_Loyoli.JPG/960px-Gda%C5%84sk_ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Ignacego_Loyoli.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Tomasz Przechlewski from Sopot, Poland",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gda%C5%84sk_ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Ignacego_Loyoli.JPG"
+   }
+  },
+  {
+   "id": "n2911351585",
+   "name": {
+    "de": "Niederstadt",
+    "tr": "Dolne Miasto",
+    "en": "Dolne Miasto"
+   },
+   "lat": 54.34217,
+   "lon": 18.66089,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 48,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9209180",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Mot%C5%82awa_River_01.jpg/960px-Mot%C5%82awa_River_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "GringoPL",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mot%C5%82awa_River_01.jpg"
+   }
+  },
+  {
+   "id": "n2911351588",
+   "name": {
+    "de": "Kneipab",
+    "tr": "Rudno",
+    "en": "Rudno"
+   },
+   "lat": 54.34972,
+   "lon": 18.67308,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 42,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9323738",
+   "img": null
+  },
+  {
+   "id": "n3009663231",
+   "name": {
+    "de": "Grodzisko",
+    "tr": "Grodzisko",
+    "en": "Grodzisko"
+   },
+   "lat": 54.35669,
+   "lon": 18.64038,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 48,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9276466",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Grodzisko_%28Gda%C5%84sk%29.jpg/960px-Grodzisko_%28Gda%C5%84sk%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Maciej Błędkowski",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grodzisko_(Gda%C5%84sk).jpg"
+   }
+  },
+  {
+   "id": "n3009665771",
+   "name": {
+    "de": "Neuschottland",
+    "tr": "Nowe Szkoty",
+    "en": "Nowe Szkoty"
+   },
+   "lat": 54.37938,
+   "lon": 18.61965,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 53,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11793641",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Gda%C5%84sk_Wrzeszcz_ulica_Reja.JPG/960px-Gda%C5%84sk_Wrzeszcz_ulica_Reja.JPG",
+    "w": 800,
+    "h": 532,
+    "by": "Artur Andrzej",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gda%C5%84sk_Wrzeszcz_ulica_Reja.JPG"
+   }
+  },
+  {
+   "id": "w96143633",
+   "name": {
+    "de": "Elisabethkirche",
+    "tr": "Kościół pw. Świętej Elżbiety",
+    "en": "St Elizabeth Church"
+   },
+   "lat": 54.35387,
+   "lon": 18.64608,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 26,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11746651",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Gda%C5%84sk_Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._El%C5%BCbiety.jpg/960px-Gda%C5%84sk_Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._El%C5%BCbiety.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Artur Andrzej",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Gda%C5%84sk_Ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._El%C5%BCbiety.jpg"
+   }
+  },
+  {
+   "id": "w96637644",
+   "name": {
+    "de": "Ankerschmiedeturm",
+    "tr": "Baszta Kotwiczników",
+    "en": "Kotwiczników Tower"
+   },
+   "lat": 54.34646,
+   "lon": 18.65448,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 26,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q557202",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Baszta_Kotwicznik%C3%B3w_1.JPG/960px-Baszta_Kotwicznik%C3%B3w_1.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Gorwiu",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Baszta_Kotwicznik%C3%B3w_1.JPG"
+   }
+  },
+  {
+   "id": "w124756177",
+   "name": {
+    "de": "Schwanenbastei",
+    "tr": "Baszta Łabędź",
+    "en": "Swan Tower in Gdańsk"
+   },
+   "lat": 54.3534,
+   "lon": 18.65806,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 26,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2253051",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Gdansk_Baszta_Labedz_2.jpg/960px-Gdansk_Baszta_Labedz_2.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Andrzej Otrębski",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gdansk_Baszta_Labedz_2.jpg"
+   }
+  },
+  {
+   "id": "w124813991",
+   "name": {
+    "de": "NOMUS",
+    "tr": "NOMUS",
+    "en": "NOMUS"
+   },
+   "lat": 54.36316,
+   "lon": 18.64805,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://nomus.gda.pl/pl/",
+   "wikidata": "Q111830692",
+   "img": null
+  },
+  {
+   "id": "w165937582",
+   "name": {
+    "de": "Langgarter Tor",
+    "tr": "Brama Żuławska",
+    "en": "Żuławska Gate in Gdańsk"
+   },
+   "lat": 54.34846,
+   "lon": 18.66896,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 26,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q933004",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Brama_%C5%BBu%C5%82awska_w_Gda%C5%84sku_%28strona_zewn%C4%99trzna%29.JPG/960px-Brama_%C5%BBu%C5%82awska_w_Gda%C5%84sku_%28strona_zewn%C4%99trzna%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Artur Andrzej",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Brama_%C5%BBu%C5%82awska_w_Gda%C5%84sku_(strona_zewn%C4%99trzna).JPG"
+   }
+  },
+  {
+   "id": "w200490860",
+   "name": {
+    "de": "ehem. Mennonitenkirche",
+    "tr": "Kościół Zielonoświątkowy „Radość Życia”",
+    "en": "Mennonite church in Gdańsk"
+   },
+   "lat": 54.34709,
+   "lon": 18.64318,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 26,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1342238",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Gda%C5%84sk%2C_Ko%C5%9Bci%C3%B3%C5%82_Zielono%C5%9Bwi%C4%85tkowy_-_fotopolska.eu_%28210552%29.jpg/960px-Gda%C5%84sk%2C_Ko%C5%9Bci%C3%B3%C5%82_Zielono%C5%9Bwi%C4%85tkowy_-_fotopolska.eu_%28210552%29.jpg",
+    "w": 800,
+    "h": 652,
+    "by": "Yanek",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gda%C5%84sk,_Ko%C5%9Bci%C3%B3%C5%82_Zielono%C5%9Bwi%C4%85tkowy_-_fotopolska.eu_(210552).jpg"
+   }
+  },
+  {
+   "id": "w363562522",
+   "name": {
+    "de": "Neue Synagoge",
+    "tr": "Nowa Synagoga",
+    "en": "New Synagogue in Gdańsk-Wrzeszcz"
+   },
+   "lat": 54.37799,
+   "lon": 18.60542,
+   "cats": [
+    "religion"
+   ],
+   "pop": 26,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6333059",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Gdansk_Nowa_Synagoga.jpg/960px-Gdansk_Nowa_Synagoga.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Andrzej Otrębski",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gdansk_Nowa_Synagoga.jpg"
+   }
+  },
+  {
+   "id": "w240128505",
+   "name": {
+    "de": "Nicolaikirche",
+    "tr": "Bazylika Świętego Mikołaja",
+    "en": "Bazylika Świętego Mikołaja"
+   },
+   "lat": 54.35224,
+   "lon": 18.65211,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 56,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://gdansk.dominikanie.pl/",
+   "wikidata": "Q11747294",
+   "img": null
+  },
+  {
+   "id": "n2911351593",
+   "name": {
+    "de": "Neugarten",
+    "tr": "Nowe Ogrody",
+    "en": "Nowe Ogrody in Gdańsk"
+   },
+   "lat": 54.3516,
+   "lon": 18.6378,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 43,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11793610",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Nowe_Ogrody_w_Gda%C5%84sku.JPG/960px-Nowe_Ogrody_w_Gda%C5%84sku.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Artur Andrzej",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Nowe_Ogrody_w_Gda%C5%84sku.JPG"
+   }
+  },
+  {
+   "id": "n3009667204",
+   "name": {
+    "de": "Polnischer Haken",
+    "tr": "Polski Hak",
+    "en": "Polski Hak"
+   },
+   "lat": 54.35965,
+   "lon": 18.6658,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11822494",
+   "img": null
+  },
+  {
+   "id": "w93283982",
+   "name": {
+    "de": "Kościół pw. Świętego Jakuba",
+    "tr": "Kościół pw. Świętego Jakuba",
+    "en": "St. James Church"
+   },
+   "lat": 54.35803,
+   "lon": 18.65077,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11746784",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Gdansk-KosciolSwJakubaOdGnilnej.jpg/960px-Gdansk-KosciolSwJakubaOdGnilnej.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Stanislaw Kosiedowski",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gdansk-KosciolSwJakubaOdGnilnej.jpg"
+   }
+  },
+  {
+   "id": "w104829805",
+   "name": {
+    "de": "Kościół pw. Świętego Franciszka z Asyżu",
+    "tr": "Kościół pw. Świętego Franciszka z Asyżu",
+    "en": "Saint Francis of Assisi church in Gdańsk"
+   },
+   "lat": 54.34851,
+   "lon": 18.6079,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.pgsiedlce.diecezja.gda.pl/",
+   "wikidata": "Q18430989",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Ko%C5%9Bci%C3%B3%C5%82_p.w._%C5%9Aw._Franciszka_z_Asy%C5%BCu_w_Gda%C5%84sku.JPG/960px-Ko%C5%9Bci%C3%B3%C5%82_p.w._%C5%9Aw._Franciszka_z_Asy%C5%BCu_w_Gda%C5%84sku.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Artur Andrzej",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_p.w._%C5%9Aw._Franciszka_z_Asy%C5%BCu_w_Gda%C5%84sku.JPG"
+   }
+  },
+  {
+   "id": "w125391431",
+   "name": {
+    "de": "Strohturm",
+    "tr": "Baszta Słomiana",
+    "en": "Straw Tower in Gdańsk"
+   },
+   "lat": 54.35053,
+   "lon": 18.64863,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 22,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9166834",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gdansk_Baszta_Slomiana.jpg/960px-Gdansk_Baszta_Slomiana.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Andrzej Otrębski",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gdansk_Baszta_Slomiana.jpg"
+   }
+  },
+  {
+   "id": "w129584812",
+   "name": {
+    "de": "Niedertor",
+    "tr": "Brama Nizinna",
+    "en": "Lowland Gate in Gdańsk"
+   },
+   "lat": 54.34012,
+   "lon": 18.64748,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 22,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1988692",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Gda%C5%84sk_Brama_Nizinna.JPG/960px-Gda%C5%84sk_Brama_Nizinna.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "tomasz przechlewski from Sopot, Poland",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gda%C5%84sk_Brama_Nizinna.JPG"
+   }
+  },
+  {
+   "id": "w166258967",
+   "name": {
+    "de": "Milchkannentor",
+    "tr": "Baszta Wielka Stągiewna",
+    "en": "Stągwie Mleczne, Gdańsk"
+   },
+   "lat": 54.34728,
+   "lon": 18.65988,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 22,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1934431",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Pl-gdansk_stagiewna.jpg/960px-Pl-gdansk_stagiewna.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Rafał Konkolewski",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Pl-gdansk_stagiewna.jpg"
+   }
+  },
+  {
+   "id": "w372264341",
+   "name": {
+    "de": "Baszta Narożna",
+    "tr": "Baszta Narożna",
+    "en": "Corner Tower in Gdańsk"
+   },
+   "lat": 54.34859,
+   "lon": 18.64735,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 22,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9166809",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Baszta_Naro%C5%BCna_w_Gda%C5%84sku.PNG/960px-Baszta_Naro%C5%BCna_w_Gda%C5%84sku.PNG",
+    "w": 800,
+    "h": 1067,
+    "by": "Mathiasrex",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Baszta_Naro%C5%BCna_w_Gda%C5%84sku.PNG"
+   }
+  },
+  {
+   "id": "r364676",
+   "name": {
+    "de": "Staatsbahndirektion",
+    "tr": "Dyrekcja Kolei w Gdańsku",
+    "en": "Railway directory in Gdańsk"
+   },
+   "lat": 54.35942,
+   "lon": 18.6462,
+   "cats": [
+    "monument"
+   ],
+   "pop": 22,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1311573",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Gda%C5%84sk_ulica_Dyrekcyjna_2%E2%80%934.jpg/960px-Gda%C5%84sk_ulica_Dyrekcyjna_2%E2%80%934.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Artur Andrzej",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gda%C5%84sk_ulica_Dyrekcyjna_2%E2%80%934.jpg"
+   }
+  },
+  {
+   "id": "n31531140",
+   "name": {
+    "de": "Ohra",
+    "tr": "Orunia",
+    "en": "Orunia"
+   },
+   "lat": 54.3239,
+   "lon": 18.63294,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 18,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11799363",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gda%C5%84sk_ulica_Go%C5%9Bcinna.JPG/960px-Gda%C5%84sk_ulica_Go%C5%9Bcinna.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Artur Andrzej",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gda%C5%84sk_ulica_Go%C5%9Bcinna.JPG"
+   }
+  },
+  {
+   "id": "n31531594",
+   "name": {
+    "de": "Schönfeld",
+    "tr": "Łostowice",
+    "en": "Łostowice"
+   },
+   "lat": 54.31911,
+   "lon": 18.5918,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 18,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9394372",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Gda%C5%84sk_%C5%81ostowice_ulica_%C5%9Awi%C4%99tokrzyska.JPG/960px-Gda%C5%84sk_%C5%81ostowice_ulica_%C5%9Awi%C4%99tokrzyska.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Artur Andrzej",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gda%C5%84sk_%C5%81ostowice_ulica_%C5%9Awi%C4%99tokrzyska.JPG"
+   }
+  },
+  {
+   "id": "n31532256",
+   "name": {
+    "de": "Emaus",
+    "tr": "Emaus",
+    "en": "Emaus"
+   },
+   "lat": 54.34761,
+   "lon": 18.60359,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 18,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11696790",
+   "img": null
+  },
+  {
+   "id": "n1797314966",
+   "name": {
+    "de": "Bürgerwiesen",
+    "tr": "Błonia",
+    "en": "Błonia"
+   },
+   "lat": 54.34877,
+   "lon": 18.703,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 18,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9183490",
+   "img": null
+  },
+  {
+   "id": "n1836204780",
+   "name": {
+    "de": "Pietzkendorf",
+    "tr": "Piecki",
+    "en": "Piecki"
+   },
+   "lat": 54.35894,
+   "lon": 18.58732,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 18,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11816475",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Gda%C5%84sk_Piecki.JPG/960px-Gda%C5%84sk_Piecki.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Artur Andrzej",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gda%C5%84sk_Piecki.JPG"
+   }
+  },
+  {
+   "id": "n2068644092",
+   "name": {
+    "de": "Orunia Górna",
+    "tr": "Orunia Górna",
+    "en": "Orunia Górna"
+   },
+   "lat": 54.3248,
+   "lon": 18.61819,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 18,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11799364",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Gda%C5%84sk_ulica_Krzemowa.JPG/960px-Gda%C5%84sk_ulica_Krzemowa.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Artur Andrzej",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gda%C5%84sk_ulica_Krzemowa.JPG"
+   }
+  },
+  {
+   "id": "n2068645563",
+   "name": {
+    "de": "Stadtgebiet",
+    "tr": "Oruńskie Przedmieście",
+    "en": "Oruńskie Przedmieście"
+   },
+   "lat": 54.32999,
+   "lon": 18.62709,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 18,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11799367",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Gda%C5%84sk_ulica_Radu%C5%84ska.JPG/960px-Gda%C5%84sk_ulica_Radu%C5%84ska.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Artur Andrzej",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gda%C5%84sk_ulica_Radu%C5%84ska.JPG"
+   }
+  },
+  {
+   "id": "n2685543917",
+   "name": {
+    "de": "Wronia Górka",
+    "tr": "Wronia Górka",
+    "en": "Wronia Górka"
+   },
+   "lat": 54.36152,
+   "lon": 18.63258,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16616495",
+   "img": null
+  },
+  {
+   "id": "n2905330785",
+   "name": {
+    "de": "Zielony Trójkąt",
+    "tr": "Zielony Trójkąt",
+    "en": "Zielony Trójkąt"
+   },
+   "lat": 54.37898,
+   "lon": 18.63097,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 18,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16620247",
+   "img": null
+  },
+  {
+   "id": "n2942684633",
+   "name": {
+    "de": "Archäologisches Bildungszentrum „Blaues Lamm“",
+    "tr": "Centrum Edukacji Archeologicznej \"Błękitny Baranek\"",
+    "en": "Archaeological Education Center \"Blue Lamb\""
+   },
+   "lat": 54.34482,
+   "lon": 18.65516,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://archeologia.pl/archeologia_oddzialy/blekitny-baranek/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4394419589",
+   "name": {
+    "de": "Hevelianum",
+    "tr": "Hevelianum",
+    "en": "Hevelianum"
+   },
+   "lat": 54.35641,
+   "lon": 18.63885,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Tu-Fr 08:00-16:00; Sa-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      480,
+      960
+     ]
+    ],
+    [
+     [
+      480,
+      960
+     ]
+    ],
+    [
+     [
+      480,
+      960
+     ]
+    ],
+    [
+     [
+      480,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.hevelianum.pl",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4463516872",
+   "name": {
+    "de": "Wystawa samochodów klasycznych",
+    "tr": "Wystawa samochodów klasycznych",
+    "en": "Wystawa samochodów klasycznych"
+   },
+   "lat": 54.38285,
+   "lon": 18.60539,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n5892882186",
+   "name": {
+    "de": "Galeria Starych Zabawek",
+    "tr": "Galeria Starych Zabawek",
+    "en": "Galeria Starych Zabawek"
+   },
+   "lat": 54.34986,
+   "lon": 18.6514,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Tu-Fr 11:00-18:00; Sa-Su 11:00-19:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://stare-zabawki.pl/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6568303969",
+   "name": {
+    "de": "Z energią!",
+    "tr": "Z energią!",
+    "en": "Z energią!"
+   },
+   "lat": 54.35478,
+   "lon": 18.63716,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.hewelianum.pl",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6615011076",
+   "name": {
+    "de": "Zbiornik Wody \"Stary Sobieski\"",
+    "tr": "Zbiornik Wody \"Stary Sobieski\"",
+    "en": "Zbiornik Wody \"Stary Sobieski\""
+   },
+   "lat": 54.36903,
+   "lon": 18.61691,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n7612300133",
+   "name": {
+    "de": "Stocznia Gdańska w PRL",
+    "tr": "Stocznia Gdańska w PRL",
+    "en": "Stocznia Gdańska w PRL"
+   },
+   "lat": 54.36257,
+   "lon": 18.65497,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n10033235916",
+   "name": {
+    "de": "DeJa Vu Museum",
+    "tr": "DeJa Vu Muzeum",
+    "en": "DeJa Vu Museum"
+   },
+   "lat": 54.34728,
+   "lon": 18.66344,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-18:00; Sa,Su 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://dejavumuzeum.pl/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12141917133",
+   "name": {
+    "de": "Kirche Jesu Christi der Heiligen der Letzten Tage",
+    "tr": "Kościół Jezusa Chrystusa Świętych w Dniach Ostatnich",
+    "en": "The Church of Jesus Christ of Latter-day Saints"
+   },
+   "lat": 54.35645,
+   "lon": 18.64995,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.koscioljezusachrystusa.org/",
+   "wikidata": "Q11700338",
+   "img": null
+  },
+  {
+   "id": "n12539077339",
+   "name": {
+    "de": "Muzeum Uniwersytetu Gdańskiego",
+    "tr": "Muzeum Uniwersytetu Gdańskiego",
+    "en": "Muzeum Uniwersytetu Gdańskiego"
+   },
+   "lat": 54.35359,
+   "lon": 18.64727,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://muzeum.ug.edu.pl",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12752543221",
+   "name": {
+    "de": "Galeria ZPAP",
+    "tr": "Galeria ZPAP",
+    "en": "Galeria ZPAP"
+   },
+   "lat": 54.34978,
+   "lon": 18.65482,
+   "cats": [
+    "art"
+   ],
+   "pop": 44,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.zpap-gdansk.pl",
+   "wikidata": "Q2513858",
+   "img": null
+  },
+  {
+   "id": "w88380845",
+   "name": {
+    "de": "Park Kuźniczki",
+    "tr": "Park Kuźniczki",
+    "en": "Kuźniczki Park in Gdańsk"
+   },
+   "lat": 54.38202,
+   "lon": 18.60752,
+   "cats": [
+    "history",
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11811388",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Gda%C5%84sk_Park_Ku%C5%BAniczki.JPG/960px-Gda%C5%84sk_Park_Ku%C5%BAniczki.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Artur Andrzej",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Gda%C5%84sk_Park_Ku%C5%BAniczki.JPG"
+   }
+  },
+  {
+   "id": "w88382145",
+   "name": {
+    "de": "Kościół pw. Świętego Andrzeja Boboli",
+    "tr": "Kościół pw. Świętego Andrzeja Boboli",
+    "en": "Saint Andrew Bobola church in Gdańsk"
+   },
+   "lat": 54.38301,
+   "lon": 18.61955,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18430930",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Gda%C5%84sk_Wrzeszcz_ko%C5%9Bci%C3%B3%C5%82_%C5%9Aw._Andrzeja_Boboli.jpg/960px-Gda%C5%84sk_Wrzeszcz_ko%C5%9Bci%C3%B3%C5%82_%C5%9Aw._Andrzeja_Boboli.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Artur Andrzej",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gda%C5%84sk_Wrzeszcz_ko%C5%9Bci%C3%B3%C5%82_%C5%9Aw._Andrzeja_Boboli.jpg"
+   }
+  },
+  {
+   "id": "w104354205",
+   "name": {
+    "de": "Kościół pw. Świętego Maksymiliana Kolbego",
+    "tr": "Kościół pw. Świętego Maksymiliana Kolbego",
+    "en": "Church of St. Maximilian Kolbe"
+   },
+   "lat": 54.35532,
+   "lon": 18.60577,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q112146089",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Gda%C5%84sk_ko%C5%9Bci%C3%B3%C5%82_%C5%9Bwi%C4%99tego_Maksymiliana_Kolbego.JPG/960px-Gda%C5%84sk_ko%C5%9Bci%C3%B3%C5%82_%C5%9Bwi%C4%99tego_Maksymiliana_Kolbego.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Artur Andrzej",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gda%C5%84sk_ko%C5%9Bci%C3%B3%C5%82_%C5%9Bwi%C4%99tego_Maksymiliana_Kolbego.JPG"
+   }
+  },
+  {
+   "id": "w105212700",
+   "name": {
+    "de": "Ignatiuskirche",
+    "tr": "Kościół pw. Świętego Ignacego Loyoli",
+    "en": "Saint Ignatius of Loyola church in Gdańsk"
+   },
+   "lat": 54.33389,
+   "lon": 18.63419,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.ignacy.diecezja.gda.pl",
+   "wikidata": "Q11746706",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Ko%C5%9Bci%C3%B3%C5%82_%C5%9Aw._Ignacego_2.JPG/960px-Ko%C5%9Bci%C3%B3%C5%82_%C5%9Aw._Ignacego_2.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Gorwiu",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_%C5%9Aw._Ignacego_2.JPG"
+   }
+  },
+  {
+   "id": "w129584808",
+   "name": {
+    "de": "Bastion Gertrud",
+    "tr": "Bastion św. Gertrudy",
+    "en": "Saint Gertrude Bastion in Gdańsk"
+   },
+   "lat": 54.34054,
+   "lon": 18.6453,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 18,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16485461",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Bastion_%C5%9Aw._Gertrudy_i_Brama_Nizinna_Gda%C5%84sk.jpg/960px-Bastion_%C5%9Aw._Gertrudy_i_Brama_Nizinna_Gda%C5%84sk.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "LukaszKatlewa",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bastion_%C5%9Aw._Gertrudy_i_Brama_Nizinna_Gda%C5%84sk.jpg"
+   }
+  },
+  {
+   "id": "w129584809",
+   "name": {
+    "de": "Bastion Maidloch",
+    "tr": "Bastion Żubr",
+    "en": "Bastion Żubr"
+   },
+   "lat": 54.33876,
+   "lon": 18.64972,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 18,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9166719",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Gda%C5%84sk_Bastion_%C5%BBubr.JPG/960px-Gda%C5%84sk_Bastion_%C5%BBubr.JPG",
+    "w": 800,
+    "h": 450,
+    "by": "Artur Andrzej",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gda%C5%84sk_Bastion_%C5%BBubr.JPG"
+   }
+  },
+  {
+   "id": "w514789023",
+   "name": {
+    "de": "Park Schopenhauera",
+    "tr": "Park Schopenhauera",
+    "en": "Park Schopenhauera"
+   },
+   "lat": 54.32647,
+   "lon": 18.63414,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11811492",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Park_Schopenhauera_%2B_topola.JPG/960px-Park_Schopenhauera_%2B_topola.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "© 2009 by Tomasz Sienicki [user: tsca, mail: tomasz.sienicki at gmail.com]",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Park_Schopenhauera_%2B_topola.JPG"
+   }
+  },
+  {
+   "id": "w969915646",
+   "name": {
+    "de": "Bastion Wiebego",
+    "tr": "Bastion Wiebego",
+    "en": "Bastion Wiebego"
+   },
+   "lat": 54.34393,
+   "lon": 18.64522,
+   "cats": [
+    "history"
+   ],
+   "pop": 18,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q56338318",
+   "img": null
+  },
+  {
+   "id": "w70031664",
+   "name": {
+    "de": "Kolegiata Najświętszego Serca Jezusowego",
+    "tr": "Kolegiata Najświętszego Serca Jezusowego",
+    "en": "Kolegiata Najświętszego Serca Jezusowego"
+   },
+   "lat": 54.37987,
+   "lon": 18.60902,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.nsjwrzeszcz.pl/",
+   "wikidata": "Q10970283",
+   "img": null
+  },
+  {
+   "id": "w203814324",
+   "name": {
+    "de": "Cerkiew Świętego Mikołaja",
+    "tr": "Cerkiew Świętego Mikołaja",
+    "en": "Cerkiew Świętego Mikołaja"
+   },
+   "lat": 54.36932,
+   "lon": 18.62176,
+   "cats": [
+    "religion"
+   ],
+   "pop": 15,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9187901",
+   "img": null
+  },
+  {
+   "id": "w1429934090",
+   "name": {
+    "de": "Jesuiterschanze",
+    "tr": "Szaniec Jezuicki",
+    "en": "Szaniec Jezuicki"
+   },
+   "lat": 54.33648,
+   "lon": 18.63227,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 15,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9350800",
+   "img": null
+  },
+  {
+   "id": "n13182295274",
+   "name": {
+    "de": "Międzynarodowe Stowarzyszenie Bursztynników",
+    "tr": "Międzynarodowe Stowarzyszenie Bursztynników",
+    "en": "Międzynarodowe Stowarzyszenie Bursztynników"
+   },
+   "lat": 54.35714,
+   "lon": 18.65308,
+   "cats": [
+    "art"
+   ],
+   "pop": 13,
+   "visit": 75,
+   "hours": "Mo-Fr 09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.amber.org.pl",
+   "wikidata": "Q48841199",
+   "img": null
+  },
+  {
+   "id": "w88604927",
+   "name": {
+    "de": "Kościół pw. Świętych Apostołów Piotra i Pawła",
+    "tr": "Kościół pw. Świętych Apostołów Piotra i Pawła",
+    "en": "Kościół pw. Świętych Apostołów Piotra i Pawła"
+   },
+   "lat": 54.37494,
+   "lon": 18.60969,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 13,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.mater.diecezja.gda.pl/",
+   "wikidata": "Q65160950",
+   "img": null
+  },
+  {
+   "id": "w96137887",
+   "name": {
+    "de": "Kościół Bożego Ciała",
+    "tr": "Kościół Bożego Ciała",
+    "en": "Kościół Bożego Ciała"
+   },
+   "lat": 54.35815,
+   "lon": 18.64293,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 13,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18426420",
+   "img": null
+  },
+  {
+   "id": "w98409446",
+   "name": {
+    "de": "Kościół pw. Chrystusa Króla",
+    "tr": "Kościół pw. Chrystusa Króla",
+    "en": "Kościół pw. Chrystusa Króla"
+   },
+   "lat": 54.34943,
+   "lon": 18.63753,
+   "cats": [
+    "religion"
+   ],
+   "pop": 13,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.chrystuskrol.diecezja.gda.pl/",
+   "wikidata": "Q11744954",
+   "img": null
+  },
+  {
+   "id": "w104792506",
+   "name": {
+    "de": "Kościół pw. Niepokalanego Poczęcia Najświętszej Maryi Panny",
+    "tr": "Kościół pw. Niepokalanego Poczęcia Najświętszej Maryi Panny",
+    "en": "Kościół pw. Niepokalanego Poczęcia Najświętszej Maryi Panny"
+   },
+   "lat": 54.34105,
+   "lon": 18.65933,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 13,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.niepokalanegopoczecia.pl",
+   "wikidata": "Q65160955",
+   "img": null
+  },
+  {
+   "id": "w111765880",
+   "name": {
+    "de": "Kościół pw. Świętego Jana Bosko",
+    "tr": "Kościół pw. Świętego Jana Bosko",
+    "en": "Kościół pw. Świętego Jana Bosko"
+   },
+   "lat": 54.32311,
+   "lon": 18.63289,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 13,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.salezjanie-gdansk.pl",
+   "wikidata": "Q11746801",
+   "img": null
+  },
+  {
+   "id": "w222887904",
+   "name": {
+    "de": "Kościół pw. Świętego Ojca Pio",
+    "tr": "Kościół pw. Świętego Ojca Pio",
+    "en": "Kościół pw. Świętego Ojca Pio"
+   },
+   "lat": 54.32776,
+   "lon": 18.59071,
+   "cats": [
+    "religion"
+   ],
+   "pop": 13,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q112146102",
+   "img": null
+  },
+  {
+   "id": "w768271330",
+   "name": {
+    "de": "Kościół pw. Świętej Urszuli Ledóchowskiej",
+    "tr": "Kościół pw. Świętej Urszuli Ledóchowskiej",
+    "en": "Kościół pw. Świętej Urszuli Ledóchowskiej"
+   },
+   "lat": 54.33739,
+   "lon": 18.61408,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q112146081",
+   "img": null
+  },
+  {
+   "id": "n1782561083",
+   "name": {
+    "de": "Wzgórze Następcy Tronu",
+    "tr": "Wzgórze Następcy Tronu",
+    "en": "Wzgórze Następcy Tronu"
+   },
+   "lat": 54.37314,
+   "lon": 18.6076,
+   "cats": [
+    "view",
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2771862996",
+   "name": {
+    "de": "Góra Ujeścisko",
+    "tr": "Góra Ujeścisko",
+    "en": "Góra Ujeścisko"
+   },
+   "lat": 54.32852,
+   "lon": 18.60383,
+   "cats": [
+    "view",
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4920942756",
+   "name": {
+    "de": "Widok III. Nad Kaczym Dołkiem",
+    "tr": "Widok III. Nad Kaczym Dołkiem",
+    "en": "Widok III. Nad Kaczym Dołkiem"
+   },
+   "lat": 54.37222,
+   "lon": 18.60333,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://gzz.gda.pl/mapa?widoki",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4958492958",
+   "name": {
+    "de": "Widok II. Podleśna Polana",
+    "tr": "Widok II. Podleśna Polana",
+    "en": "Widok II. Podleśna Polana"
+   },
+   "lat": 54.37272,
+   "lon": 18.58894,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://gzz.gda.pl/mapa?widoki",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n5619760086",
+   "name": {
+    "de": "Park Na Zboczu",
+    "tr": "Park Na Zboczu",
+    "en": "Park Na Zboczu"
+   },
+   "lat": 54.34605,
+   "lon": 18.60595,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n5641722940",
+   "name": {
+    "de": "Widok X. \"Natalia\"",
+    "tr": "Widok X. \"Natalia\"",
+    "en": "Widok X. \"Natalia\""
+   },
+   "lat": 54.34739,
+   "lon": 18.63375,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://gzz.gda.pl/mapa?widoki",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n5712260877",
+   "name": {
+    "de": "Widok XI. \"Katarzyna\"",
+    "tr": "Widok XI. \"Katarzyna\"",
+    "en": "Widok XI. \"Katarzyna\""
+   },
+   "lat": 54.37269,
+   "lon": 18.60647,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://gzz.gda.pl/mapa?widoki",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n5818153659",
+   "name": {
+    "de": "Widok XII. \"Jerzy\"",
+    "tr": "Widok XII. \"Jerzy\"",
+    "en": "Widok XII. \"Jerzy\""
+   },
+   "lat": 54.31905,
+   "lon": 18.62539,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://gzz.gda.pl/mapa?widoki",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6566480708",
+   "name": {
+    "de": "Żuraw M3",
+    "tr": "Żuraw M3",
+    "en": "Żuraw M3"
+   },
+   "lat": 54.3641,
+   "lon": 18.65373,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://facebook.com/zurawm3",
+   "wikidata": "Q115547498",
+   "img": null
+  },
+  {
+   "id": "n7023698002",
+   "name": {
+    "de": "Widok XVI. \"Maciej\"",
+    "tr": "Widok XVI. \"Maciej\"",
+    "en": "Widok XVI. \"Maciej\""
+   },
+   "lat": 54.35061,
+   "lon": 18.62259,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://gzz.gda.pl/mapa?widoki",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n8299937432",
+   "name": {
+    "de": "Widok XVIII. \"Totwenek\"",
+    "tr": "Widok XVIII. \"Totwenek\"",
+    "en": "Widok XVIII. \"Totwenek\""
+   },
+   "lat": 54.36155,
+   "lon": 18.61233,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://gzz.gda.pl/mapa?widoki",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n9505954804",
+   "name": {
+    "de": "Widok na Suchanino",
+    "tr": "Widok na Suchanino",
+    "en": "Widok na Suchanino"
+   },
+   "lat": 54.3605,
+   "lon": 18.59713,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n9916862774",
+   "name": {
+    "de": "Widok na Łostowice",
+    "tr": "Widok na Łostowice",
+    "en": "Widok na Łostowice"
+   },
+   "lat": 54.32465,
+   "lon": 18.58974,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n10684185414",
+   "name": {
+    "de": "Widok na Emaus",
+    "tr": "Widok na Emaus",
+    "en": "Widok na Emaus"
+   },
+   "lat": 54.35159,
+   "lon": 18.60531,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n11106087356",
+   "name": {
+    "de": "Widok na Zakoniczyn",
+    "tr": "Widok na Zakoniczyn",
+    "en": "Widok na Zakoniczyn"
+   },
+   "lat": 54.32307,
+   "lon": 18.58829,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n11911741136",
+   "name": {
+    "de": "Spojrzenie na Gdańsk",
+    "tr": "Spojrzenie na Gdańsk",
+    "en": "Spojrzenie na Gdańsk"
+   },
+   "lat": 54.34971,
+   "lon": 18.6047,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w97335911",
+   "name": {
+    "de": "Kaplica cmentarna",
+    "tr": "Kaplica cmentarna",
+    "en": "Kaplica cmentarna"
+   },
+   "lat": 54.35882,
+   "lon": 18.63851,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q30585430",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Gda%C5%84sk_Cmentarz_Garnizonowy_-_zabytkowa_kaplica.JPG/960px-Gda%C5%84sk_Cmentarz_Garnizonowy_-_zabytkowa_kaplica.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Artur Andrzej",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gda%C5%84sk_Cmentarz_Garnizonowy_-_zabytkowa_kaplica.JPG"
+   }
+  }
+ ],
+ "fingerprint": "431814e4646d",
+ "updated": "2026-11-28"
+}

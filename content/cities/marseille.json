@@ -1,0 +1,3111 @@
+{
+ "slug": "marseille",
+ "country": "FR",
+ "tz": "Europe/Paris",
+ "demo": false,
+ "name": {
+  "de": "Marseille",
+  "tr": "Marsilya",
+  "en": "Marseille"
+ },
+ "center": [
+  43.2931,
+  5.3758
+ ],
+ "pois": [
+  {
+   "id": "r1103773",
+   "name": {
+    "de": "Château d’If",
+    "tr": "Château d'If",
+    "en": "Chateau d’If"
+   },
+   "lat": 43.27986,
+   "lon": 5.32514,
+   "cats": [
+    "monument"
+   ],
+   "pop": 100,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.chateau-if.fr",
+   "wikidata": "Q622500",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Ch%C3%A2teau_d%27If_%40_Baie_de_Marseille_01.jpg/960px-Ch%C3%A2teau_d%27If_%40_Baie_de_Marseille_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Rémih",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_d%27If_@_Baie_de_Marseille_01.jpg"
+   }
+  },
+  {
+   "id": "w69137913",
+   "name": {
+    "de": "Notre-Dame de la Garde",
+    "tr": "Notre Dame de la Garde Bazilikası",
+    "en": "Notre-Dame de la Garde"
+   },
+   "lat": 43.28395,
+   "lon": 5.37124,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 93,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.notredamedelagarde.com/",
+   "wikidata": "Q975925",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Notre-damedelagarde.JPG/960px-Notre-damedelagarde.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Tabletpc2",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Notre-damedelagarde.JPG"
+   }
+  },
+  {
+   "id": "r1069937",
+   "name": {
+    "de": "Kathedrale von Marseille",
+    "tr": "Marsilya Katedrali",
+    "en": "Marseille Cathedral"
+   },
+   "lat": 43.29981,
+   "lon": 5.36498,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 87,
+   "visit": 40,
+   "hours": "Apr-Oct 10:00-19:00; Nov-Mar Mo off; Nov-Mar Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://notredamedelamajor.fr/cathedrale/",
+   "wikidata": "Q1419757",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Cath%C3%A9drale_Sainte-Marie-Majeure_de_Marseille_le_11_f%C3%A9vrier_2023-1.jpg/960px-Cath%C3%A9drale_Sainte-Marie-Majeure_de_Marseille_le_11_f%C3%A9vrier_2023-1.jpg",
+    "w": 800,
+    "h": 871,
+    "by": "Bertrand SOUBEYRAND",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cath%C3%A9drale_Sainte-Marie-Majeure_de_Marseille_le_11_f%C3%A9vrier_2023-1.jpg"
+   }
+  },
+  {
+   "id": "w168685674",
+   "name": {
+    "de": "Museum der Zivilisationen Europas und des Mittelmeers",
+    "tr": "Avrupa ve Akdeniz Uygarlıkları Müzesi",
+    "en": "Museum of Civilizations of Europe and the Mediterranean"
+   },
+   "lat": 43.29672,
+   "lon": 5.36103,
+   "cats": [
+    "museum"
+   ],
+   "pop": 80,
+   "visit": 90,
+   "hours": "May-Jun: Mo-Su 10:00-19:00; Nov-Apr: Mo-Su 10:00-18:00; Jul-Aug: We-Mo 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mucem.org/",
+   "wikidata": "Q2808698",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Mucem_et_Cath%C3%A9drale_Sainte-Marie-Majeure_de_Marseille.jpg/960px-Mucem_et_Cath%C3%A9drale_Sainte-Marie-Majeure_de_Marseille.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Olena Ilnytska",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mucem_et_Cath%C3%A9drale_Sainte-Marie-Majeure_de_Marseille.jpg"
+   }
+  },
+  {
+   "id": "r3080199",
+   "name": {
+    "de": "Nationalpark Calanques",
+    "tr": "Calanques Millî Parkı",
+    "en": "Calanques National Park"
+   },
+   "lat": 43.15344,
+   "lon": 5.41032,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 84,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://calanques-parcnational.fr/",
+   "wikidata": "Q2600427",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/En-Vau_calanque_1.jpg/960px-En-Vau_calanque_1.jpg",
+    "w": 800,
+    "h": 400,
+    "by": "kallerna",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:En-Vau_calanque_1.jpg"
+   }
+  },
+  {
+   "id": "r6598068",
+   "name": {
+    "de": "Frioul-Inseln",
+    "tr": "Îles du Frioul",
+    "en": "Frioul Islands"
+   },
+   "lat": 43.27394,
+   "lon": 5.30695,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 68,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1464953",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Marseille-iles-frioul.jpg/960px-Marseille-iles-frioul.jpg",
+    "w": 800,
+    "h": 423,
+    "by": "No machine-readable author provided. Jddmano assumed (based on copyright claims)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille-iles-frioul.jpg"
+   }
+  },
+  {
+   "id": "n162847430",
+   "name": {
+    "de": "Alter Hafen (Marseille)",
+    "tr": "Vieux-Port",
+    "en": "Old Port of Marseille"
+   },
+   "lat": 43.29458,
+   "lon": 5.36928,
+   "cats": [
+    "monument"
+   ],
+   "pop": 79,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q437959",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Marseille_Old_Port.jpg/960px-Marseille_Old_Port.jpg",
+    "w": 800,
+    "h": 309,
+    "by": "Ingo Mehling",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_Old_Port.jpg"
+   }
+  },
+  {
+   "id": "w68976388",
+   "name": {
+    "de": "Musée des Beaux-Arts",
+    "tr": "Musée des Beaux-Arts",
+    "en": "Musée des beaux-arts de Marseille"
+   },
+   "lat": 43.3046,
+   "lon": 5.39396,
+   "cats": [
+    "museum"
+   ],
+   "pop": 71,
+   "visit": 90,
+   "hours": "Tu-Su 09:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://musees.marseille.fr/musee-des-beaux-arts-mba",
+   "wikidata": "Q83013",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Marseille_Palais_Longchamp_At_Night_JD_22052007.jpg/960px-Marseille_Palais_Longchamp_At_Night_JD_22052007.jpg",
+    "w": 800,
+    "h": 240,
+    "by": "Jan Drewes (www.jandrewes.de)",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_Palais_Longchamp_At_Night_JD_22052007.jpg"
+   }
+  },
+  {
+   "id": "w70047654",
+   "name": {
+    "de": "St-Victor",
+    "tr": "Aziz Victor Manastırı",
+    "en": "Abbey of St. Victor"
+   },
+   "lat": 43.29032,
+   "lon": 5.36558,
+   "cats": [
+    "religion"
+   ],
+   "pop": 74,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1858504",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Marseille-Saint-Victor-bjs180810-01.jpg/960px-Marseille-Saint-Victor-bjs180810-01.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Bjs",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille-Saint-Victor-bjs180810-01.jpg"
+   }
+  },
+  {
+   "id": "w69139913",
+   "name": {
+    "de": "Musée Cantini",
+    "tr": "Cantini Müzesi",
+    "en": "Musée Cantini"
+   },
+   "lat": 43.2922,
+   "lon": 5.37821,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 70,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://culture.marseille.fr/node/613",
+   "wikidata": "Q3086101",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Marseille_%28Bouches-du-Rh%C3%B4ne%29_-_la_fa%C3%A7ade_du_mus%C3%A9e_Cantini_rue_Grignan.tif/lossy-page1-960px-Marseille_%28Bouches-du-Rh%C3%B4ne%29_-_la_fa%C3%A7ade_du_mus%C3%A9e_Cantini_rue_Grignan.tif.jpg",
+    "w": 800,
+    "h": 585,
+    "by": "Unknown authorUnknown author",
+    "lic": "Licence Ouverte",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_(Bouches-du-Rh%C3%B4ne)_-_la_fa%C3%A7ade_du_mus%C3%A9e_Cantini_rue_Grignan.tif"
+   }
+  },
+  {
+   "id": "w1096341422",
+   "name": {
+    "de": "Fort Saint-Jean",
+    "tr": "Sen Jan Kalesi",
+    "en": "Fort Saint-Jean"
+   },
+   "lat": 43.29552,
+   "lon": 5.36203,
+   "cats": [
+    "history"
+   ],
+   "pop": 71,
+   "visit": 40,
+   "hours": "May-Oct Mo-Sa 11:00-19:00; Nov-Apr Mo-Sa 11:00-18:00; Tu off; Fr 11:00-22:00",
+   "week": [
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1320
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1905802",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Marseille-Fort_Saint-Jean.JPG/960px-Marseille-Fort_Saint-Jean.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Robert Valette",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille-Fort_Saint-Jean.JPG"
+   }
+  },
+  {
+   "id": "r18296089",
+   "name": {
+    "de": "Plages du Prado",
+    "tr": "Plages du Prado",
+    "en": "Plages du Prado"
+   },
+   "lat": 43.26274,
+   "lon": 5.3705,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 62,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2037477",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Mistral_gagnant_Plages_du_Prado%2C_Marseille.jpg/960px-Mistral_gagnant_Plages_du_Prado%2C_Marseille.jpg",
+    "w": 800,
+    "h": 517,
+    "by": "Alpha du centaure",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mistral_gagnant_Plages_du_Prado,_Marseille.jpg"
+   }
+  },
+  {
+   "id": "n2499522058",
+   "name": {
+    "de": "Musée d’Histoire de Marseille",
+    "tr": "Musée d'histoire de Marseille",
+    "en": "Marseille History Museum"
+   },
+   "lat": 43.29756,
+   "lon": 5.37569,
+   "cats": [
+    "museum"
+   ],
+   "pop": 63,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://musee-histoire-marseille-voie-historique.fr/",
+   "wikidata": "Q3329666",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Le_jardin_des_vestiges_%28Marseille%29_%2814225076473%29.jpg/960px-Le_jardin_des_vestiges_%28Marseille%29_%2814225076473%29.jpg",
+    "w": 800,
+    "h": 599,
+    "by": "Jean-Pierre Dalbéra from Paris, France",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Le_jardin_des_vestiges_(Marseille)_(14225076473).jpg"
+   }
+  },
+  {
+   "id": "w69136228",
+   "name": {
+    "de": "Große Synagoge",
+    "tr": "Grande Synagogue",
+    "en": "Synagogue of Marseille"
+   },
+   "lat": 43.28705,
+   "lon": 5.37757,
+   "cats": [
+    "religion"
+   ],
+   "pop": 65,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3115133",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Marseille-synagogue.jpg/960px-Marseille-synagogue.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Rvalette",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille-synagogue.jpg"
+   }
+  },
+  {
+   "id": "w265247086",
+   "name": {
+    "de": "Palais du Pharo",
+    "tr": "Pharo Sarayı",
+    "en": "Palais du Pharo"
+   },
+   "lat": 43.29424,
+   "lon": 5.35823,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 70,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://palaisdupharo.marseille.fr/",
+   "wikidata": "Q1906882",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Le_palais_du_Pharo.jpg/960px-Le_palais_du_Pharo.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Remontees",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Le_palais_du_Pharo.jpg"
+   }
+  },
+  {
+   "id": "w68977335",
+   "name": {
+    "de": "Muséum d'Histoire Naturelle",
+    "tr": "Muséum d'Histoire Naturelle",
+    "en": "Muséum d'histoire naturelle de Marseille"
+   },
+   "lat": 43.30378,
+   "lon": 5.39467,
+   "cats": [
+    "museum"
+   ],
+   "pop": 60,
+   "visit": 90,
+   "hours": "Tu-Su 09:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://musees.marseille.fr/museum-dhistoire-naturelle-de-marseille-mhnm-0",
+   "wikidata": "Q3330887",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Palais_Longchamps_MHN_Marseille.JPG/960px-Palais_Longchamps_MHN_Marseille.JPG",
+    "w": 800,
+    "h": 599,
+    "by": "Moumousse13",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Longchamps_MHN_Marseille.JPG"
+   }
+  },
+  {
+   "id": "w67708610",
+   "name": {
+    "de": "Musée Grobet-Labadié",
+    "tr": "Grobet-Labadié Müzesi",
+    "en": "Musée Grobet-Labadié"
+   },
+   "lat": 43.30331,
+   "lon": 5.39298,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 56,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://musees.marseille.fr/musee-grobet-labadie-mgl-0",
+   "wikidata": "Q3329184",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Mus%C3%A9e-Grobet-Labadi%C3%A9.JPG/960px-Mus%C3%A9e-Grobet-Labadi%C3%A9.JPG",
+    "w": 800,
+    "h": 1038,
+    "by": "Robert Valette",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e-Grobet-Labadi%C3%A9.JPG"
+   }
+  },
+  {
+   "id": "w67709016",
+   "name": {
+    "de": "St-Vincent-de-Paul (Marseille)",
+    "tr": "Saint Vincent de Paul Kilisesi, Marsilya",
+    "en": "Église Saint-Vincent-de-Paul"
+   },
+   "lat": 43.29882,
+   "lon": 5.38592,
+   "cats": [
+    "religion"
+   ],
+   "pop": 60,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3584646",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/%C3%89glise_des_R%C3%A9form%C3%A9s_in_Marseille.jpg",
+    "w": 800,
+    "h": 1205,
+    "by": "The original uploader was Christophe.moustier at French Wikipedia.",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_des_R%C3%A9form%C3%A9s_in_Marseille.jpg"
+   }
+  },
+  {
+   "id": "w68949866",
+   "name": {
+    "de": "Porte d'Aix",
+    "tr": "Zafer Takı, Marsilya",
+    "en": "Porte d'Aix"
+   },
+   "lat": 43.30185,
+   "lon": 5.37475,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 63,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2243437",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Porte_d%27Aix_03.jpg/960px-Porte_d%27Aix_03.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Houss 2020",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Porte_d%27Aix_03.jpg"
+   }
+  },
+  {
+   "id": "n4945719803",
+   "name": {
+    "de": "Musée d’Archéologie Méditerranéenne",
+    "tr": "Musée d'Archéologie Méditerranéenne",
+    "en": "Museum of Mediterranean Archaeology"
+   },
+   "lat": 43.30058,
+   "lon": 5.36828,
+   "cats": [
+    "museum"
+   ],
+   "pop": 32,
+   "visit": 90,
+   "hours": "Tu-Su 09:00-18:00; Jan 01 off; May 01 off; Nov 01 off; Nov 11 off; Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://musees.marseille.fr/musee-darcheologie-mediterraneenne-mam",
+   "wikidata": "Q1795927",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/La_cour_int%C3%A9rieur_de_l%27hospice_de_La_Vieille_Charit%C3%A9_qui_abrite_le_Mus%C3%A9e_de_la_Vieille_Charit%C3%A9.jpg/960px-La_cour_int%C3%A9rieur_de_l%27hospice_de_La_Vieille_Charit%C3%A9_qui_abrite_le_Mus%C3%A9e_de_la_Vieille_Charit%C3%A9.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "No machine-readable author provided. Jddmano assumed (based on copyright claims)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:La_cour_int%C3%A9rieur_de_l%27hospice_de_La_Vieille_Charit%C3%A9_qui_abrite_le_Mus%C3%A9e_de_la_Vieille_Charit%C3%A9.jpg"
+   }
+  },
+  {
+   "id": "w27254413",
+   "name": {
+    "de": "Fort St. Nicolas",
+    "tr": "Sen Nikolas Kalesi",
+    "en": "Fort Saint-Nicolas"
+   },
+   "lat": 43.29105,
+   "lon": 5.36237,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 58,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1763231",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Marseille_Fort_Saint_Nicolas.jpg/960px-Marseille_Fort_Saint_Nicolas.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_Fort_Saint_Nicolas.jpg"
+   }
+  },
+  {
+   "id": "w67715218",
+   "name": {
+    "de": "Musée Regards de Provence",
+    "tr": "Musée Regards de Provence",
+    "en": "Musée Regards de Provence"
+   },
+   "lat": 43.29769,
+   "lon": 5.36356,
+   "cats": [
+    "museum"
+   ],
+   "pop": 46,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.museeregardsdeprovence.com/",
+   "wikidata": "Q36191617",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Mus%C3%A9e_Regards_de_Provence.JPG/960px-Mus%C3%A9e_Regards_de_Provence.JPG",
+    "w": 800,
+    "h": 450,
+    "by": "Likemonkeys",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Regards_de_Provence.JPG"
+   }
+  },
+  {
+   "id": "r3048922",
+   "name": {
+    "de": "Parc Borely",
+    "tr": "Parc Borély",
+    "en": "Parc Borély"
+   },
+   "lat": 43.25965,
+   "lon": 5.38077,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 56,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q597747",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Ch%C3%A2teau_Bor%C3%A9ly.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "JohnLuke",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Bor%C3%A9ly.JPG"
+   }
+  },
+  {
+   "id": "n4397612199",
+   "name": {
+    "de": "La Joliette",
+    "tr": "La Joliette",
+    "en": "La Joliette"
+   },
+   "lat": 43.3048,
+   "lon": 5.36673,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 55,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3209887",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Marseille-Joliette-b.jpg/960px-Marseille-Joliette-b.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Didier Duforest",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille-Joliette-b.jpg"
+   }
+  },
+  {
+   "id": "n4397678534",
+   "name": {
+    "de": "Belsunce",
+    "tr": "Belsunce",
+    "en": "Belsunce"
+   },
+   "lat": 43.29912,
+   "lon": 5.3771,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 48,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q816188",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/01/Gravure_peste_-_Quartier_Belsunce.JPG",
+    "w": 800,
+    "h": 574,
+    "by": "The original uploader was Christophe.moustier at French Wikipedia.",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gravure_peste_-_Quartier_Belsunce.JPG"
+   }
+  },
+  {
+   "id": "n4397678536",
+   "name": {
+    "de": "Noailles",
+    "tr": "Noailles",
+    "en": "Noailles"
+   },
+   "lat": 43.29495,
+   "lon": 5.37991,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 29,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q371876",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Marseille_-_M%C3%A9tro_%26_Tramway_-_Noailles_%287537853682%29.jpg/960px-Marseille_-_M%C3%A9tro_%26_Tramway_-_Noailles_%287537853682%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "IngolfBLN",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_-_M%C3%A9tro_%26_Tramway_-_Noailles_(7537853682).jpg"
+   }
+  },
+  {
+   "id": "n4409400599",
+   "name": {
+    "de": "Le Pharo",
+    "tr": "Le Pharo",
+    "en": "Le Pharo"
+   },
+   "lat": 43.2913,
+   "lon": 5.35949,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 29,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1810056",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Le_palais_du_Pharo_%28Marseille%29_%2814267613533%29.jpg/960px-Le_palais_du_Pharo_%28Marseille%29_%2814267613533%29.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Jean-Pierre Dalbéra from Paris, France",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Le_palais_du_Pharo_(Marseille)_(14267613533).jpg"
+   }
+  },
+  {
+   "id": "w67697358",
+   "name": {
+    "de": "St-Ferréol (Marseille)",
+    "tr": "Saint-Ferréol les Augustins Kilisesi",
+    "en": "Église Saint-Ferréol les Augustins"
+   },
+   "lat": 43.29628,
+   "lon": 5.37451,
+   "cats": [
+    "religion"
+   ],
+   "pop": 55,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3585891",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/%C3%89glise_Saint-Ferr%C3%A9ol-les-Augustins.jpg/960px-%C3%89glise_Saint-Ferr%C3%A9ol-les-Augustins.jpg",
+    "w": 800,
+    "h": 1088,
+    "by": "Rbert Valette",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Ferr%C3%A9ol-les-Augustins.jpg"
+   }
+  },
+  {
+   "id": "w67705724",
+   "name": {
+    "de": "St-Cannat (Marseille)",
+    "tr": "Saint-Cannat Kilisesi",
+    "en": "Église Saint-Cannat"
+   },
+   "lat": 43.29823,
+   "lon": 5.37347,
+   "cats": [
+    "religion"
+   ],
+   "pop": 48,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3581149",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Marseille_-_%C3%89glise_Saint-Cannat_-_1.jpg/960px-Marseille_-_%C3%89glise_Saint-Cannat_-_1.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "This illustration was made by Peter Potrowl. Please credit this with : © Peter P",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_-_%C3%89glise_Saint-Cannat_-_1.jpg"
+   }
+  },
+  {
+   "id": "w154632769",
+   "name": {
+    "de": "Basilika Sacré-Cœur",
+    "tr": "Basilique du Sacré-Cœur",
+    "en": "Basilique du Sacré-Cœur de Marseille"
+   },
+   "lat": 43.28193,
+   "lon": 5.38689,
+   "cats": [
+    "religion"
+   ],
+   "pop": 29,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q950637",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Basilique_du_Sacr%C3%A9_Coeur_%C3%A0_Marseille_13.JPG/960px-Basilique_du_Sacr%C3%A9_Coeur_%C3%A0_Marseille_13.JPG",
+    "w": 800,
+    "h": 1200,
+    "by": "Robert Valette",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Basilique_du_Sacr%C3%A9_Coeur_%C3%A0_Marseille_13.JPG"
+   }
+  },
+  {
+   "id": "n4397678537",
+   "name": {
+    "de": "Opéra",
+    "tr": "Opéra",
+    "en": "Opéra"
+   },
+   "lat": 43.29331,
+   "lon": 5.37502,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3354533",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Marseille_Opera_2005.jpg/960px-Marseille_Opera_2005.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Yoshimai",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_Opera_2005.jpg"
+   }
+  },
+  {
+   "id": "n4397678539",
+   "name": {
+    "de": "Thiers (Marseille)",
+    "tr": "Thiers",
+    "en": "Thiers"
+   },
+   "lat": 43.2972,
+   "lon": 5.38465,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 45,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2420951",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/DSC_0871TheatreDuGymnase.jpg/960px-DSC_0871TheatreDuGymnase.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DSC_0871TheatreDuGymnase.jpg"
+   }
+  },
+  {
+   "id": "n4409400598",
+   "name": {
+    "de": "Endoume",
+    "tr": "Endoume",
+    "en": "Endoume"
+   },
+   "lat": 43.28152,
+   "lon": 5.35265,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2644664",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/Corniche_Marseille.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Joel Takv",
+    "lic": "FAL",
+    "page": "https://commons.wikimedia.org/wiki/File:Corniche_Marseille.jpg"
+   }
+  },
+  {
+   "id": "w67702490",
+   "name": {
+    "de": "St-Théodore (Marseille)",
+    "tr": "Aziz Theodore Kilisesi",
+    "en": "Église Saint-Théodore"
+   },
+   "lat": 43.30029,
+   "lon": 5.37617,
+   "cats": [
+    "religion"
+   ],
+   "pop": 47,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3584592",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/%C3%89glise_Saint_Th%C3%A9odore-1.JPG/960px-%C3%89glise_Saint_Th%C3%A9odore-1.JPG",
+    "w": 800,
+    "h": 1200,
+    "by": "Rvalette",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint_Th%C3%A9odore-1.JPG"
+   }
+  },
+  {
+   "id": "w67709203",
+   "name": {
+    "de": "Saint-Charles-Borromée Kirche",
+    "tr": "Église Saint-Charles",
+    "en": "Saint-Charles-Borromée church"
+   },
+   "lat": 43.29197,
+   "lon": 5.37538,
+   "cats": [
+    "religion"
+   ],
+   "pop": 47,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3581162",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Marseille_-_%C3%89glise_Saint-Charles-Borrom%C3%A9e_-_1.jpg/960px-Marseille_-_%C3%89glise_Saint-Charles-Borrom%C3%A9e_-_1.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "This illustration was made by Peter Potrowl. Please credit this with : © Peter P",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_-_%C3%89glise_Saint-Charles-Borrom%C3%A9e_-_1.jpg"
+   }
+  },
+  {
+   "id": "w69137441",
+   "name": {
+    "de": "St-Joseph (Marseille)",
+    "tr": "Église Saint-Joseph",
+    "en": "Église Saint-Joseph"
+   },
+   "lat": 43.28802,
+   "lon": 5.37856,
+   "cats": [
+    "religion"
+   ],
+   "pop": 46,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://marseille.catholique.fr/Saint-Joseph-IM",
+   "wikidata": "Q3582142",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/%C3%89gliseStJoseph.JPG/960px-%C3%89gliseStJoseph.JPG",
+    "w": 800,
+    "h": 1200,
+    "by": "Rvalette",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89gliseStJoseph.JPG"
+   }
+  },
+  {
+   "id": "n4397612198",
+   "name": {
+    "de": "Hôtel de Ville",
+    "tr": "Hôtel de Ville",
+    "en": "Hôtel-de-Ville"
+   },
+   "lat": 43.29701,
+   "lon": 5.37,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3146110",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/H%C3%B4tel_de_ville_de_Marseille.jpg/960px-H%C3%B4tel_de_ville_de_Marseille.jpg",
+    "w": 800,
+    "h": 620,
+    "by": "Robert Valette",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_de_ville_de_Marseille.jpg"
+   }
+  },
+  {
+   "id": "n4397612200",
+   "name": {
+    "de": "Les Grands Carmes",
+    "tr": "Les Grands Carmes",
+    "en": "Les Grands Carmes"
+   },
+   "lat": 43.30128,
+   "lon": 5.37077,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3233056",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Grands-Carmes-Marseille.jpg/960px-Grands-Carmes-Marseille.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Robert Valette",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grands-Carmes-Marseille.jpg"
+   }
+  },
+  {
+   "id": "n4397718356",
+   "name": {
+    "de": "Arenc",
+    "tr": "Arenc",
+    "en": "Arenc"
+   },
+   "lat": 43.31596,
+   "lon": 5.36687,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2860836",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Arenc-tour.JPG",
+    "w": 800,
+    "h": 925,
+    "by": "Fr.Latreille",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arenc-tour.JPG"
+   }
+  },
+  {
+   "id": "n4397718357",
+   "name": {
+    "de": "La Belle de Mai",
+    "tr": "La Belle de Mai",
+    "en": "Belle de Mai"
+   },
+   "lat": 43.31183,
+   "lon": 5.38713,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2894749",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Rue_Belle_de_Mai.png/960px-Rue_Belle_de_Mai.png",
+    "w": 800,
+    "h": 800,
+    "by": "Superbenjamin",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rue_Belle_de_Mai.png"
+   }
+  },
+  {
+   "id": "n4399033537",
+   "name": {
+    "de": "Notre-Dame du Mont",
+    "tr": "Notre-Dame du Mont",
+    "en": "Notre-Dame-du-Mont"
+   },
+   "lat": 43.29192,
+   "lon": 5.38587,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3344727",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Eglise_ND_du_Mont_Marseille.jpg/960px-Eglise_ND_du_Mont_Marseille.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Kim",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eglise_ND_du_Mont_Marseille.jpg"
+   }
+  },
+  {
+   "id": "n4409400597",
+   "name": {
+    "de": "Bompard",
+    "tr": "Bompard",
+    "en": "Bompard"
+   },
+   "lat": 43.28046,
+   "lon": 5.36071,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 44,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q86660313",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Villa_de_Gaby_Deslys_%C3%A0_Marseille.JPG/960px-Villa_de_Gaby_Deslys_%C3%A0_Marseille.JPG",
+    "w": 800,
+    "h": 1200,
+    "by": "Robert Valette",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Villa_de_Gaby_Deslys_%C3%A0_Marseille.JPG"
+   }
+  },
+  {
+   "id": "n4409760118",
+   "name": {
+    "de": "La Capelette",
+    "tr": "La Capelette",
+    "en": "La Capelette"
+   },
+   "lat": 43.27944,
+   "lon": 5.4052,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3207032",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/Marseille-LaCapelette93.JPG",
+    "w": 800,
+    "h": 564,
+    "by": "Fr.Latreille",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille-LaCapelette93.JPG"
+   }
+  },
+  {
+   "id": "w38339699",
+   "name": {
+    "de": "Jardin de la Magalone",
+    "tr": "Jardin de la Magalone",
+    "en": "Jardin de la Magalone"
+   },
+   "lat": 43.26162,
+   "lon": 5.39863,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 42,
+   "visit": 60,
+   "hours": "Nov-Feb 08:00-17:30; Mar-Apr,Sep-Oct 08:00-19:00; May-Aug 08:00-20:00",
+   "week": [
+    [
+     [
+      480,
+      1050
+     ]
+    ],
+    [
+     [
+      480,
+      1050
+     ]
+    ],
+    [
+     [
+      480,
+      1050
+     ]
+    ],
+    [
+     [
+      480,
+      1050
+     ]
+    ],
+    [
+     [
+      480,
+      1050
+     ]
+    ],
+    [
+     [
+      480,
+      1050
+     ]
+    ],
+    [
+     [
+      480,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.marseilletourisme.fr/parcs-et-jardins/magalone/",
+   "wikidata": "Q3162496",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Villa-Magalone.JPG/960px-Villa-Magalone.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Rvalette",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Villa-Magalone.JPG"
+   }
+  },
+  {
+   "id": "w60176805",
+   "name": {
+    "de": "Pegel Marseille",
+    "tr": "Marégraphe",
+    "en": "Marseille marigraph"
+   },
+   "lat": 43.27882,
+   "lon": 5.35373,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 24,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3296411",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Le_mar%C3%A9graphe_de_Marseille_en_venant_du_David.jpg/960px-Le_mar%C3%A9graphe_de_Marseille_en_venant_du_David.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "XDurang",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Le_mar%C3%A9graphe_de_Marseille_en_venant_du_David.jpg"
+   }
+  },
+  {
+   "id": "w67706796",
+   "name": {
+    "de": "St-Pie-X (Marseille)",
+    "tr": "Église Saint-Pie X",
+    "en": "Église de la Mission de France"
+   },
+   "lat": 43.29847,
+   "lon": 5.37945,
+   "cats": [
+    "religion"
+   ],
+   "pop": 47,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3585770",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/%C3%89glise_de_la_Mission_de_France_%28Marseille%29.jpg/960px-%C3%89glise_de_la_Mission_de_France_%28Marseille%29.jpg",
+    "w": 800,
+    "h": 1083,
+    "by": "Rvalette (changes by Rabanus Flavus)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_de_la_Mission_de_France_(Marseille).jpg"
+   }
+  },
+  {
+   "id": "w67714678",
+   "name": {
+    "de": "Notre-Dame-des-Accoules",
+    "tr": "Notre-Dame-des-Accoules Kilisesi",
+    "en": "Église Notre-Dame-des-Accoules"
+   },
+   "lat": 43.29785,
+   "lon": 5.36899,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q970362",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Marseille%2C%C3%A9glisedesaccoules.JPG/960px-Marseille%2C%C3%A9glisedesaccoules.JPG",
+    "w": 800,
+    "h": 1200,
+    "by": "Robert Valette",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille,%C3%A9glisedesaccoules.JPG"
+   }
+  },
+  {
+   "id": "w74339969",
+   "name": {
+    "de": "Grand parc du XXVIème centenaire - Jean-Claude Gaudin",
+    "tr": "Grand parc du XXVIème centenaire - Jean-Claude Gaudin",
+    "en": "Parc du 26e Centenaire"
+   },
+   "lat": 43.2803,
+   "lon": 5.39487,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 44,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2204151",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Marseille_Parc_26_Maltese.jpg",
+    "w": 800,
+    "h": 536,
+    "by": "Photomaltese",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_Parc_26_Maltese.jpg"
+   }
+  },
+  {
+   "id": "w154802361",
+   "name": {
+    "de": "Cathédrale des Saints-Traducteurs de Marseille",
+    "tr": "Marsilya Surp Tarkmanças Ermeni Katedrali",
+    "en": "Cathédrale des Saints-Traducteurs de Marseille"
+   },
+   "lat": 43.27039,
+   "lon": 5.38899,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16008725",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/%D0%A6%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D1%8C_%D0%A1%D0%B2%D0%B2._%D0%A1%D0%B0%D0%B0%D0%BA%D0%B0_%D0%B8_%D0%9C%D0%B5%D1%81%D1%80%D0%BE%D0%BF%D0%B0%2C_%D0%9C%D0%B0%D1%80%D1%81%D0%B5%D0%BB%D1%8C._me_%E2%80%94_%286%2C_boulevard_Charles_Zeytountzian_%E2%80%94_Saint-J%C3%A9r%C3%B413013_Marseille%29DSC09001-EFFECTS.jpg",
+    "w": 800,
+    "h": 1066,
+    "by": "Leon petrosyan",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D1%8C_%D0%A1%D0%B2%D0%B2._%D0%A1%D0%B0%D0%B0%D0%BA%D0%B0_%D0%B8_%D0%9C%D0%B5%D1%81%D1%80%D0%BE%D0%BF%D0%B0,_%D0%9C%D0%B0%D1%80%D1%81%D0%B5%D0%BB%D1%8C._me_%E2%80%94_(6,_boulevard_Charles_Zeytountzian_%E2%80%94_Saint-J%C3%A9r%C3%B413013_Marseille)DSC09001-EFFECTS.jpg"
+   }
+  },
+  {
+   "id": "w178808268",
+   "name": {
+    "de": "Musée des Docks romains",
+    "tr": "Roma Rıhtımları Müzesi",
+    "en": "Museum of the Roman Docks"
+   },
+   "lat": 43.29681,
+   "lon": 5.36804,
+   "cats": [
+    "museum",
+    "history",
+    "monument"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://musee-histoire-marseille-voie-historique.fr/",
+   "wikidata": "Q3330242",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Mus%C3%A9e_des_docks_romains_vue_g%C3%A9n%C3%A9rale.jpg/960px-Mus%C3%A9e_des_docks_romains_vue_g%C3%A9n%C3%A9rale.jpg",
+    "w": 800,
+    "h": 500,
+    "by": "Robert Valette",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_des_docks_romains_vue_g%C3%A9n%C3%A9rale.jpg"
+   }
+  },
+  {
+   "id": "w265248445",
+   "name": {
+    "de": "St-Laurent",
+    "tr": "Église Saint-Laurent",
+    "en": "Eglise Saint-Laurent (Marseille)"
+   },
+   "lat": 43.29595,
+   "lon": 5.36338,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1764669",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Eglise_Saint-Laurent_%28Marseille%29_%2803%29.jpg/960px-Eglise_Saint-Laurent_%28Marseille%29_%2803%29.jpg",
+    "w": 800,
+    "h": 687,
+    "by": "Chris06",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eglise_Saint-Laurent_(Marseille)_(03).jpg"
+   }
+  },
+  {
+   "id": "n1347465236",
+   "name": {
+    "de": "Monument aux morts de l'Armée d'Orient et des terres lointaines",
+    "tr": "Doğu Kapısı",
+    "en": "Monument aux morts de l'Armée d'Orient et des terres lointaines"
+   },
+   "lat": 43.28601,
+   "lon": 5.35048,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 20,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2489442",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Vallon_des_auffes_et_morts_d%27orient.JPG/960px-Vallon_des_auffes_et_morts_d%27orient.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Robert Valette",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vallon_des_auffes_et_morts_d%27orient.JPG"
+   }
+  },
+  {
+   "id": "n1551682219",
+   "name": {
+    "de": "Saint-Barnabé",
+    "tr": "Saint-Barnabé",
+    "en": "Saint-Barnabé"
+   },
+   "lat": 43.30442,
+   "lon": 5.41623,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3461841",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Marseille-StBarnab%C3%A913.jpg",
+    "w": 800,
+    "h": 619,
+    "by": "Fr.Latreille",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille-StBarnab%C3%A913.jpg"
+   }
+  },
+  {
+   "id": "n1739518424",
+   "name": {
+    "de": "Saint-Giniez",
+    "tr": "Saint-Giniez",
+    "en": "Saint-Giniez"
+   },
+   "lat": 43.26814,
+   "lon": 5.38901,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q672417",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Saint-Giniez%2C_13008_Marseille%2C_France_-_panoramio.jpg/960px-Saint-Giniez%2C_13008_Marseille%2C_France_-_panoramio.jpg",
+    "w": 800,
+    "h": 561,
+    "by": "bogdan1971",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Saint-Giniez,_13008_Marseille,_France_-_panoramio.jpg"
+   }
+  },
+  {
+   "id": "n4397678535",
+   "name": {
+    "de": "Le Chapitre",
+    "tr": "Le Chapitre",
+    "en": "Le Chapitre"
+   },
+   "lat": 43.30052,
+   "lon": 5.3842,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3235217",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/58/Fontaine_des_Dana%C3%AFdes_-_Marseille.jpg",
+    "w": 800,
+    "h": 1157,
+    "by": "The original uploader was Christophe.moustier at French Wikipedia.",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fontaine_des_Dana%C3%AFdes_-_Marseille.jpg"
+   }
+  },
+  {
+   "id": "n4397678538",
+   "name": {
+    "de": "Saint-Charles",
+    "tr": "Saint-Charles",
+    "en": "Saint-Charles"
+   },
+   "lat": 43.3046,
+   "lon": 5.38928,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3461954",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Marseille_Saint-Charles%2C_the_main_railway_station_of_Marseille_-_panoramio.jpg/960px-Marseille_Saint-Charles%2C_the_main_railway_station_of_Marseille_-_panoramio.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Maarten Sepp",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_Saint-Charles,_the_main_railway_station_of_Marseille_-_panoramio.jpg"
+   }
+  },
+  {
+   "id": "n4397718359",
+   "name": {
+    "de": "Saint-Lazare",
+    "tr": "Saint-Lazare",
+    "en": "Saint-Lazare"
+   },
+   "lat": 43.30649,
+   "lon": 5.37803,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3462732",
+   "img": null
+  },
+  {
+   "id": "n4912822119",
+   "name": {
+    "de": "Vestiges du théâtre grec",
+    "tr": "Antik Tiyatro, Marsilya",
+    "en": "Théâtre antique de Marseille"
+   },
+   "lat": 43.29645,
+   "lon": 5.36478,
+   "cats": [
+    "history"
+   ],
+   "pop": 20,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3527841",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Marseille_th%C3%A9%C3%A2tre_plan.svg/960px-Marseille_th%C3%A9%C3%A2tre_plan.svg.png",
+    "w": 800,
+    "h": 701,
+    "by": "Joël Thibault",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_th%C3%A9%C3%A2tre_plan.svg"
+   }
+  },
+  {
+   "id": "n9800972121",
+   "name": {
+    "de": "Grotte Cosquer",
+    "tr": "Grotte Cosquer",
+    "en": "Grotte Cosquer"
+   },
+   "lat": 43.29726,
+   "lon": 5.36199,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": "Mo-Su 09:30-19:30",
+   "week": [
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.grotte-cosquer.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w67706129",
+   "name": {
+    "de": "La Trinité (Marseille)",
+    "tr": "Trinité-La Palud Kilisesi",
+    "en": "Église la Trinité-la Palud"
+   },
+   "lat": 43.29369,
+   "lon": 5.38012,
+   "cats": [
+    "religion"
+   ],
+   "pop": 20,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3585545",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Fa%C3%A7ade_de_l%27%C3%A9glise_de_la_trinit%C3%A9_La_palud.JPG/960px-Fa%C3%A7ade_de_l%27%C3%A9glise_de_la_trinit%C3%A9_La_palud.JPG",
+    "w": 800,
+    "h": 1200,
+    "by": "Rvalette",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_de_l%27%C3%A9glise_de_la_trinit%C3%A9_La_palud.JPG"
+   }
+  },
+  {
+   "id": "w67713982",
+   "name": {
+    "de": "Grands-Carmes (Marseille)",
+    "tr": "Büyük Karmelit Kilisesi",
+    "en": "Église des Grands-Carmes"
+   },
+   "lat": 43.30057,
+   "lon": 5.37237,
+   "cats": [
+    "religion"
+   ],
+   "pop": 20,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3585913",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/%C3%89glise_des_Carmes_%28Marseille%2903.jpg/960px-%C3%89glise_des_Carmes_%28Marseille%2903.jpg",
+    "w": 800,
+    "h": 591,
+    "by": "FredSeiller",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_des_Carmes_(Marseille)03.jpg"
+   }
+  },
+  {
+   "id": "w68946314",
+   "name": {
+    "de": "St-Lazare",
+    "tr": "Église Saint-Lazare",
+    "en": "Église Saint Lazare"
+   },
+   "lat": 43.30515,
+   "lon": 5.37451,
+   "cats": [
+    "religion"
+   ],
+   "pop": 20,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3582333",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Saint_Lazare_int%C3%A9rieur.jpg/960px-Saint_Lazare_int%C3%A9rieur.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Rvalette",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Saint_Lazare_int%C3%A9rieur.jpg"
+   }
+  },
+  {
+   "id": "w68977817",
+   "name": {
+    "de": "Ste-Marie-Madeleine (Marseille)",
+    "tr": "Sainte-Marie-Madeleine-des-Chartreux",
+    "en": "Église des Chartreux (Marseille)"
+   },
+   "lat": 43.30999,
+   "lon": 5.40186,
+   "cats": [
+    "religion"
+   ],
+   "pop": 20,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3585901",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Les_chartreux%2C_fa%C3%A7ade..jpg/960px-Les_chartreux%2C_fa%C3%A7ade..jpg",
+    "w": 800,
+    "h": 681,
+    "by": "Robert Valette",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Les_chartreux,_fa%C3%A7ade..jpg"
+   }
+  },
+  {
+   "id": "w69130032",
+   "name": {
+    "de": "St-Nicolas (Marseille)",
+    "tr": "Église Saint-Nicolas-de-Myre",
+    "en": "église Saint-Nicolas de Myre (Marseille)"
+   },
+   "lat": 43.28857,
+   "lon": 5.38046,
+   "cats": [
+    "religion"
+   ],
+   "pop": 20,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q29529303",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/%C3%89glise_Saint-Nicolas_de_Myre_de_Marseille2.jpg/960px-%C3%89glise_Saint-Nicolas_de_Myre_de_Marseille2.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Brunodumaine",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Nicolas_de_Myre_de_Marseille2.jpg"
+   }
+  },
+  {
+   "id": "w70064669",
+   "name": {
+    "de": "Villa Valmer",
+    "tr": "Villa Valmer",
+    "en": "Villa Valmer"
+   },
+   "lat": 43.27975,
+   "lon": 5.35498,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 42,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3558775",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Villa_Valmer_Marseille.JPG/960px-Villa_Valmer_Marseille.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "TouN",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Villa_Valmer_Marseille.JPG"
+   }
+  },
+  {
+   "id": "n1674650507",
+   "name": {
+    "de": "Exposition sur la réparation navale",
+    "tr": "Exposition sur la réparation navale",
+    "en": "Exposition sur la réparation navale"
+   },
+   "lat": 43.32639,
+   "lon": 5.35832,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://lanavale.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1727170210",
+   "name": {
+    "de": "Observatoire de Marseille - Planétarium",
+    "tr": "Observatoire de Marseille - Planétarium",
+    "en": "Observatoire de Marseille - Planétarium"
+   },
+   "lat": 43.30549,
+   "lon": 5.39478,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://musees.marseille.fr/musee-des-beaux-arts-mba",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1842394629",
+   "name": {
+    "de": "Musée du savon de Marseille",
+    "tr": "Musée du savon de Marseille",
+    "en": "Musée du savon de Marseille"
+   },
+   "lat": 43.32129,
+   "lon": 5.38986,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "We 14:00-17:00; Fr 09:00-12:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      840,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      540,
+      720
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.savon-de-marseille-licorne.com/le-musee-du-savon-de-marseille-vieux-port-de-marseille",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1905364734",
+   "name": {
+    "de": "Caves Saint-Sauveur",
+    "tr": "Caves Saint-Sauveur",
+    "en": "Caves Saint-Sauveur"
+   },
+   "lat": 43.29722,
+   "lon": 5.36577,
+   "cats": [
+    "history"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2943299",
+   "img": null
+  },
+  {
+   "id": "n1979261200",
+   "name": {
+    "de": "Mémorial de La Marseillaise",
+    "tr": "Mémorial de La Marseillaise",
+    "en": "Mémorial de la Marseillaise"
+   },
+   "lat": 43.29779,
+   "lon": 5.37844,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://musees.marseille.fr/memorial-de-la-marseillaise-0",
+   "wikidata": "Q52933032",
+   "img": null
+  },
+  {
+   "id": "n4425058138",
+   "name": {
+    "de": "Le Musée du Savon",
+    "tr": "Le Musée du Savon",
+    "en": "Le Musée du Savon"
+   },
+   "lat": 43.29277,
+   "lon": 5.36947,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n9077999917",
+   "name": {
+    "de": "Galerie Dos Mares",
+    "tr": "Galerie Dos Mares",
+    "en": "Galerie Dos Mares"
+   },
+   "lat": 43.2947,
+   "lon": 5.38378,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://2mares.org/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n9658660673",
+   "name": {
+    "de": "Conservatoire du Patrimoine Médical de Marseille",
+    "tr": "Conservatoire du Patrimoine Médical de Marseille",
+    "en": "Conservatoire du Patrimoine Médical de Marseille"
+   },
+   "lat": 43.26431,
+   "lon": 5.41374,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n11201960208",
+   "name": {
+    "de": "Tour Panorama",
+    "tr": "Tour Panorama",
+    "en": "Tour Panorama"
+   },
+   "lat": 43.3102,
+   "lon": 5.39069,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n11204512971",
+   "name": {
+    "de": "Musée Subaquatique de Marseille",
+    "tr": "Musée Subaquatique de Marseille",
+    "en": "Musée Subaquatique de Marseille"
+   },
+   "lat": 43.29024,
+   "lon": 5.35365,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.musee-subaquatique.com/fr/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12296103140",
+   "name": {
+    "de": "Musée de l'illusion",
+    "tr": "Musée de l'illusion",
+    "en": "Musée de l'illusion"
+   },
+   "lat": 43.29858,
+   "lon": 5.36405,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w67709336",
+   "name": {
+    "de": "Halle Puget",
+    "tr": "Halle Puget",
+    "en": "Halle Puget"
+   },
+   "lat": 43.29968,
+   "lon": 5.37526,
+   "cats": [
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3126063",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Halle_Puget_%C3%A0_Marseille.JPG/960px-Halle_Puget_%C3%A0_Marseille.JPG",
+    "w": 800,
+    "h": 488,
+    "by": "Robert Valette",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Halle_Puget_%C3%A0_Marseille.JPG"
+   }
+  },
+  {
+   "id": "w68970567",
+   "name": {
+    "de": "St-Michel (Marseille)",
+    "tr": "Saint-Michel-Archange Kilisesi",
+    "en": "église Saint-Michel-l'Archange de Camas"
+   },
+   "lat": 43.2965,
+   "lon": 5.39422,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q60389345",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/26/Eglise_Saint-Michel%2C_quartier_le_Camas..jpg",
+    "w": 800,
+    "h": 1196,
+    "by": "Lukia0811",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eglise_Saint-Michel,_quartier_le_Camas..jpg"
+   }
+  },
+  {
+   "id": "w69141412",
+   "name": {
+    "de": "St-Philippe (Marseille)",
+    "tr": "Église Saint-Philippe et Notre-Dame-de-Lourdes",
+    "en": "Église Saint-Philippe"
+   },
+   "lat": 43.28775,
+   "lon": 5.37407,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3583524",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/%C3%89glise_Saint_Philippe_Marseille.jpg/960px-%C3%89glise_Saint_Philippe_Marseille.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Rvalette",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint_Philippe_Marseille.jpg"
+   }
+  },
+  {
+   "id": "w112815005",
+   "name": {
+    "de": "Musée de la Moto",
+    "tr": "Musée de la Moto",
+    "en": "Musée de la Moto"
+   },
+   "lat": 43.32813,
+   "lon": 5.40402,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w174459203",
+   "name": {
+    "de": "Frac Sud - Cité de l'art contemporain",
+    "tr": "Frac Sud - Cité de l'art contemporain",
+    "en": "Frac Sud - Cité de l'art contemporain"
+   },
+   "lat": 43.30542,
+   "lon": 5.36779,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Tu-Sa 12:00-19:00; Su 14:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      720,
+      1140
+     ]
+    ],
+    [
+     [
+      720,
+      1140
+     ]
+    ],
+    [
+     [
+      720,
+      1140
+     ]
+    ],
+    [
+     [
+      720,
+      1140
+     ]
+    ],
+    [
+     [
+      720,
+      1140
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://fracsud.org/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w178605520",
+   "name": {
+    "de": "Préau des Accoules",
+    "tr": "Préau des Accoules",
+    "en": "Préau des Accoules"
+   },
+   "lat": 43.29763,
+   "lon": 5.36668,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w184963913",
+   "name": {
+    "de": "Parc Charles Aznavour",
+    "tr": "Parc Charles Aznavour",
+    "en": "Parc Charles Aznavour"
+   },
+   "lat": 43.26688,
+   "lon": 5.41636,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q17347162",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/09/Parc_Maison_Blanche_Marseille.jpg",
+    "w": 800,
+    "h": 601,
+    "by": "Photomaltese",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parc_Maison_Blanche_Marseille.jpg"
+   }
+  },
+  {
+   "id": "w203110447",
+   "name": {
+    "de": "Centre de conservation et de ressources du Mucem",
+    "tr": "Centre de conservation et de ressources du Mucem",
+    "en": "Centre de conservation et de ressources du Mucem"
+   },
+   "lat": 43.30829,
+   "lon": 5.38697,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w261060866",
+   "name": {
+    "de": "Carrière antique de la Corderie",
+    "tr": "Carrière antique de la Corderie",
+    "en": "Site archéologique de la carrière antique grecque de la Corderie"
+   },
+   "lat": 43.28971,
+   "lon": 5.36788,
+   "cats": [
+    "history"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q41670095",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Panorama_fouilles_site_Corderie_.jpg/960px-Panorama_fouilles_site_Corderie_.jpg",
+    "w": 800,
+    "h": 309,
+    "by": "Sitearcheocorderie",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Panorama_fouilles_site_Corderie_.jpg"
+   }
+  },
+  {
+   "id": "w684983843",
+   "name": {
+    "de": "Mosquée des Cèdres",
+    "tr": "Mosquée des Cèdres",
+    "en": "Mosquée des Cèdres"
+   },
+   "lat": 43.32568,
+   "lon": 5.4117,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://mosquee-des-cedres.fr",
+   "wikidata": "Q28060293",
+   "img": null
+  },
+  {
+   "id": "n7150938397",
+   "name": {
+    "de": "Chapelle de l'Immaculée Conception",
+    "tr": "Chapelle de l'Immaculée Conception",
+    "en": "Chapelle de l'Immaculée Conception"
+   },
+   "lat": 43.29106,
+   "lon": 5.38542,
+   "cats": [
+    "religion"
+   ],
+   "pop": 12,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://laportelatine.org/lieux/marseille/marseille-immaculee",
+   "wikidata": "Q3580413",
+   "img": null
+  },
+  {
+   "id": "n1345284476",
+   "name": {
+    "de": "La Caravelle",
+    "tr": "La Caravelle",
+    "en": "La Caravelle"
+   },
+   "lat": 43.2965,
+   "lon": 5.37205,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 10,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.lacaravelle-marseille.com/",
+   "wikidata": "Q25247474",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/La_Caravelle.jpg/960px-La_Caravelle.jpg",
+    "w": 800,
+    "h": 1285,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:La_Caravelle.jpg"
+   }
+  },
+  {
+   "id": "w70063876",
+   "name": {
+    "de": "St-Eugène (Marseille)",
+    "tr": "Église Saint-Eugène",
+    "en": "Église Saint-Eugène"
+   },
+   "lat": 43.28434,
+   "lon": 5.35241,
+   "cats": [
+    "religion"
+   ],
+   "pop": 10,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q60386529",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Eglise_Saint-Eug%C3%A8ne_Endoume.JPG/960px-Eglise_Saint-Eug%C3%A8ne_Endoume.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "TouN",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eglise_Saint-Eug%C3%A8ne_Endoume.JPG"
+   }
+  },
+  {
+   "id": "w154581106",
+   "name": {
+    "de": "Église orthodoxe grecque Saint-Irénée",
+    "tr": "Église orthodoxe grecque Saint-Irénée",
+    "en": "église orthodoxe grecque Saint-Irénée de Marseille"
+   },
+   "lat": 43.28384,
+   "lon": 5.39951,
+   "cats": [
+    "religion"
+   ],
+   "pop": 10,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q60385572",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Saint-Ir%C3%A9n%C3%A9e_%28Marseille%29%2C_2.jpg/960px-Saint-Ir%C3%A9n%C3%A9e_%28Marseille%29%2C_2.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Fr.Latreille",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Saint-Ir%C3%A9n%C3%A9e_(Marseille),_2.jpg"
+   }
+  },
+  {
+   "id": "w425836527",
+   "name": {
+    "de": "Plage des Catalans",
+    "tr": "Plage des Catalans",
+    "en": "Plage des Catalans"
+   },
+   "lat": 43.29071,
+   "lon": 5.35543,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 10,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q42727222",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/La_plage_des_catalans%2C_Marseille_-_panoramio_%282%29.jpg/960px-La_plage_des_catalans%2C_Marseille_-_panoramio_%282%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Patrick Nouhailler's…",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:La_plage_des_catalans,_Marseille_-_panoramio_(2).jpg"
+   }
+  },
+  {
+   "id": "w200273945",
+   "name": {
+    "de": "Ombrière du Vieux Port",
+    "tr": "Ombrière du Vieux Port",
+    "en": "Ombrière du Vieux Port"
+   },
+   "lat": 43.29464,
+   "lon": 5.37414,
+   "cats": [
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q66545445",
+   "img": null
+  },
+  {
+   "id": "n2666288337",
+   "name": {
+    "de": "Église Saint-Georges",
+    "tr": "Église Saint-Georges",
+    "en": "église Saint-Georges de Marseille"
+   },
+   "lat": 43.2888,
+   "lon": 5.35834,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q60386608",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Marseille_-_%C3%89glise_Saint-Georges_-_2.jpg/960px-Marseille_-_%C3%89glise_Saint-Georges_-_2.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "This illustration was made by Peter Potrowl. Please credit this with : © Peter P",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marseille_-_%C3%89glise_Saint-Georges_-_2.jpg"
+   }
+  },
+  {
+   "id": "n2866310393",
+   "name": {
+    "de": "Toit-terrasse de la Friche",
+    "tr": "Toit-terrasse de la Friche",
+    "en": "Toit-terrasse de la Friche"
+   },
+   "lat": 43.31073,
+   "lon": 5.38929,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3921103360",
+   "name": {
+    "de": "view point telescope",
+    "tr": "view point telescope",
+    "en": "view point telescope"
+   },
+   "lat": 43.30783,
+   "lon": 5.36366,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6694913785",
+   "name": {
+    "de": "Jardin Pierre Puget",
+    "tr": "Jardin Pierre Puget",
+    "en": "Jardin Pierre Puget"
+   },
+   "lat": 43.28934,
+   "lon": 5.3695,
+   "cats": [
+    "view",
+    "water"
+   ],
+   "pop": 5,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6694913887",
+   "name": {
+    "de": "Terrasse de la Tour du Roi René",
+    "tr": "Terrasse de la Tour du Roi René",
+    "en": "Terrasse de la Tour du Roi René"
+   },
+   "lat": 43.29475,
+   "lon": 5.36286,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n14000607505",
+   "name": {
+    "de": "Café Lulli",
+    "tr": "Café Lulli",
+    "en": "Café Lulli Marseille"
+   },
+   "lat": 43.29383,
+   "lon": 5.37713,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.lulli-sur-la-toile.com/toutes-nos-boutiques-mode/le-cafe-lulli-marseille",
+   "wikidata": "Q140738662",
+   "img": null
+  },
+  {
+   "id": "w67697706",
+   "name": {
+    "de": "Église Saint-Pierre et Saint-Paul",
+    "tr": "Église Saint-Pierre et Saint-Paul",
+    "en": "église Saint-Pierre-et-Saint-Paul de Marseille"
+   },
+   "lat": 43.30171,
+   "lon": 5.39253,
+   "cats": [
+    "religion",
+    "water"
+   ],
+   "pop": 5,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q60391725",
+   "img": null
+  },
+  {
+   "id": "w116920556",
+   "name": {
+    "de": "Jardin Missak Manouchian",
+    "tr": "Jardin Missak Manouchian",
+    "en": "Jardin Missak Manouchian"
+   },
+   "lat": 43.29246,
+   "lon": 5.36145,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q115297815",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Jardin_Missak_Manouchian_%28Marseille%29_en_novembre_2022.JPG/960px-Jardin_Missak_Manouchian_%28Marseille%29_en_novembre_2022.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jardin_Missak_Manouchian_(Marseille)_en_novembre_2022.JPG"
+   }
+  }
+ ],
+ "fingerprint": "9965b9426ba3",
+ "updated": "2026-11-28"
+}

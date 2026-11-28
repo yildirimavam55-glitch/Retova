@@ -1,0 +1,4391 @@
+{
+ "slug": "edinburgh",
+ "country": "GB",
+ "tz": "Europe/London",
+ "demo": false,
+ "name": {
+  "de": "Edinburgh",
+  "tr": "Edinburgh",
+  "en": "Edinburgh"
+ },
+ "center": [
+  55.9499,
+  -3.1888
+ ],
+ "pois": [
+  {
+   "id": "w4301292",
+   "name": {
+    "de": "Edinburgh Castle",
+    "tr": "Edinburgh Kalesi",
+    "en": "Edinburgh Castle"
+   },
+   "lat": 55.94868,
+   "lon": -3.20044,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 100,
+   "visit": 120,
+   "hours": "Apr 01-Sep 30 09:30-18:00; Oct 01-Dec 23,Dec 27-31,Jan 02-Mar 31 09:30-17:00; Dec 24 09:30-16:00; Jan 01 11:00-17:00; Dec 25-26 off",
+   "week": [
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.edinburghcastle.scot/",
+   "wikidata": "Q212065",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Edinburgh_Castle_from_the_Grassmarket.jpg/960px-Edinburgh_Castle_from_the_Grassmarket.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Stephencdickson",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Edinburgh_Castle_from_the_Grassmarket.jpg"
+   }
+  },
+  {
+   "id": "r4599",
+   "name": {
+    "de": "Schottisches Parlament",
+    "tr": "İskoçya Parlamentosu",
+    "en": "The Scottish Parliament"
+   },
+   "lat": 55.95188,
+   "lon": -3.17523,
+   "cats": [
+    "monument"
+   ],
+   "pop": 99,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.parliament.scot/",
+   "wikidata": "Q206171",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/ScottishParliamentFront.JPG/960px-ScottishParliamentFront.JPG",
+    "w": 800,
+    "h": 602,
+    "by": "Matthew Ross",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:ScottishParliamentFront.JPG"
+   }
+  },
+  {
+   "id": "r16769442",
+   "name": {
+    "de": "Holyrood Palace",
+    "tr": "Holyrood Sarayı",
+    "en": "Holyrood Palace"
+   },
+   "lat": 55.9527,
+   "lon": -3.17207,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 94,
+   "visit": 120,
+   "hours": "Nov 01-Mar 29 09:30-16:30; Mar 31-Oct 31 09:30-18:00",
+   "week": [
+    [
+     [
+      570,
+      990
+     ]
+    ],
+    [
+     [
+      570,
+      990
+     ]
+    ],
+    [
+     [
+      570,
+      990
+     ]
+    ],
+    [
+     [
+      570,
+      990
+     ]
+    ],
+    [
+     [
+      570,
+      990
+     ]
+    ],
+    [
+     [
+      570,
+      990
+     ]
+    ],
+    [
+     [
+      570,
+      990
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.royalcollection.org.uk/visit/palace-of-holyroodhouse",
+   "wikidata": "Q505950",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Holyrood_Palace_-_aerial_-_2025-04-19_04.jpg/960px-Holyrood_Palace_-_aerial_-_2025-04-19_04.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "瑞丽江的河水",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Holyrood_Palace_-_aerial_-_2025-04-19_04.jpg"
+   }
+  },
+  {
+   "id": "w5182746",
+   "name": {
+    "de": "Schottische Nationalgalerie",
+    "tr": "National Gallery",
+    "en": "Scottish National Gallery"
+   },
+   "lat": 55.95088,
+   "lon": -3.19562,
+   "cats": [
+    "art"
+   ],
+   "pop": 86,
+   "visit": 75,
+   "hours": "Mo-Su 10:00-17:00; Th 10:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.nationalgalleries.org/",
+   "wikidata": "Q942713",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Scottish_National_Gallery_-_aerial_-_2025-04-19_01.jpg/960px-Scottish_National_Gallery_-_aerial_-_2025-04-19_01.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "瑞丽江的河水",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Scottish_National_Gallery_-_aerial_-_2025-04-19_01.jpg"
+   }
+  },
+  {
+   "id": "w467226683",
+   "name": {
+    "de": "National Museum of Scotland",
+    "tr": "İskoçya Ulusal Müzesi",
+    "en": "National Museum of Scotland"
+   },
+   "lat": 55.94706,
+   "lon": -3.18953,
+   "cats": [
+    "museum"
+   ],
+   "pop": 85,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-17:00; Jan 01 12:00-17:00; Dec 25 off; Dec 26 12:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.nms.ac.uk/national-museum-of-scotland",
+   "wikidata": "Q1633842",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Museum_of_Scotland.jpg/960px-Museum_of_Scotland.jpg",
+    "w": 800,
+    "h": 599,
+    "by": "No machine-readable author provided. Maccoinnich~commonswiki assumed (based on c",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_of_Scotland.jpg"
+   }
+  },
+  {
+   "id": "n31209291",
+   "name": {
+    "de": "Arthur’s Seat",
+    "tr": "Arthur's Seat",
+    "en": "Arthur's Seat"
+   },
+   "lat": 55.94407,
+   "lon": -3.1616,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 90,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q712311",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Edinburgh_Arthur_Seat_dsc06165.jpg/960px-Edinburgh_Arthur_Seat_dsc06165.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "David Monniaux",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Edinburgh_Arthur_Seat_dsc06165.jpg"
+   }
+  },
+  {
+   "id": "w42407060",
+   "name": {
+    "de": "St Giles’ Cathedral",
+    "tr": "St Giles' Cathedral",
+    "en": "St Giles' Cathedral"
+   },
+   "lat": 55.94948,
+   "lon": -3.19087,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 87,
+   "visit": 30,
+   "hours": "Mo-We,Fr 10:00-18:00; Th 10:00-17:30; Sa 09:00-17:00; Su 13:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.stgilescathedral.org.uk/",
+   "wikidata": "Q1547466",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/St_Giles%27_Cathedral_-_aerial_-_2025-04-19_04.jpg/960px-St_Giles%27_Cathedral_-_aerial_-_2025-04-19_04.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "瑞丽江的河水",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Giles%27_Cathedral_-_aerial_-_2025-04-19_04.jpg"
+   }
+  },
+  {
+   "id": "w99889822",
+   "name": {
+    "de": "Britannia",
+    "tr": "HMY Britannia",
+    "en": "HMY Britannia"
+   },
+   "lat": 55.98215,
+   "lon": -3.17731,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 87,
+   "visit": 90,
+   "hours": "Nov-Dec,Jan-Mar 10:00-17:00; Apr-Aug 09:30-18:00; Sep 10:00-18:00; Oct 10:00-17:30",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.royalyachtbritannia.co.uk/",
+   "wikidata": "Q1529544",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/HMY_Britannia.jpg",
+    "w": 800,
+    "h": 325,
+    "by": "Akiramenai",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:HMY_Britannia.jpg"
+   }
+  },
+  {
+   "id": "n1149620440",
+   "name": {
+    "de": "Calton Hill",
+    "tr": "Calton Hill",
+    "en": "Calton Hill"
+   },
+   "lat": 55.95556,
+   "lon": -3.18226,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 82,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1199959",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Calton_Hill_-_aerial_-_2025-04-18_02.jpg/960px-Calton_Hill_-_aerial_-_2025-04-18_02.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "瑞丽江的河水",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Calton_Hill_-_aerial_-_2025-04-18_02.jpg"
+   }
+  },
+  {
+   "id": "w5209575",
+   "name": {
+    "de": "Königlicher Botanischer Garten Edinburgh",
+    "tr": "Royal Botanic Garden Edinburgh",
+    "en": "Royal Botanic Garden Edinburgh"
+   },
+   "lat": 55.96532,
+   "lon": -3.20845,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 74,
+   "visit": 60,
+   "hours": "Feb-Oct 10:00-17:00; Nov,Jan 10:00-16:00; Dec 10:00-15:30",
+   "week": [
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      930
+     ]
+    ],
+    [
+     [
+      600,
+      930
+     ]
+    ],
+    [
+     [
+      600,
+      930
+     ]
+    ],
+    [
+     [
+      600,
+      930
+     ]
+    ],
+    [
+     [
+      600,
+      930
+     ]
+    ],
+    [
+     [
+      600,
+      930
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.rbge.org.uk/",
+   "wikidata": "Q1807521",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/30/Palmhouse.jpg",
+    "w": 800,
+    "h": 530,
+    "by": "Steve nova at English Wikipedia.",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palmhouse.jpg"
+   }
+  },
+  {
+   "id": "w73090302",
+   "name": {
+    "de": "Scottish National Portrait Gallery",
+    "tr": "Scottish National Portrait Gallery",
+    "en": "Scottish National Portrait Gallery"
+   },
+   "lat": 55.95548,
+   "lon": -3.1936,
+   "cats": [
+    "art"
+   ],
+   "pop": 73,
+   "visit": 75,
+   "hours": "Mo-Su 10:00-17:00; Th 10:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.nationalgalleries.org/visit/scottish-national-portrait-gallery",
+   "wikidata": "Q2441562",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Scottish_National_Portrait_Gallery.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Original uploader was Maccoinnich at en.wikipedia",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Scottish_National_Portrait_Gallery.jpg"
+   }
+  },
+  {
+   "id": "w39044819",
+   "name": {
+    "de": "Scott Monument",
+    "tr": "Scott Monument",
+    "en": "Scott Monument"
+   },
+   "lat": 55.95236,
+   "lon": -3.19326,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 80,
+   "visit": 40,
+   "hours": "Mo-Su 10:00-21:00",
+   "week": [
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.edinburghmuseums.org.uk/venue/scott-monument",
+   "wikidata": "Q2502213",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Schottland-Edinburgh-Sir_Walter_Scott_Monument.JPG",
+    "w": 800,
+    "h": 1200,
+    "by": "No machine-readable author provided. Schatir assumed (based on copyright claims)",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Schottland-Edinburgh-Sir_Walter_Scott_Monument.JPG"
+   }
+  },
+  {
+   "id": "w30971801",
+   "name": {
+    "de": "Edinburgh Central Mosque",
+    "tr": "Edinburgh Merkez Camii",
+    "en": "Edinburgh Central Mosque"
+   },
+   "lat": 55.94501,
+   "lon": -3.18584,
+   "cats": [
+    "religion"
+   ],
+   "pop": 67,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.edmosque.org/",
+   "wikidata": "Q1144643",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/Mosque%2C_central_Edinburgh_-_geograph.org.uk_-_1575285.jpg",
+    "w": 800,
+    "h": 1274,
+    "by": "Anthony O'Neil",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mosque,_central_Edinburgh_-_geograph.org.uk_-_1575285.jpg"
+   }
+  },
+  {
+   "id": "w55751608",
+   "name": {
+    "de": "Royal Observatory Edinburgh",
+    "tr": "Royal Observatory, Edinburgh",
+    "en": "Royal Observatory"
+   },
+   "lat": 55.9229,
+   "lon": -3.18807,
+   "cats": [
+    "monument"
+   ],
+   "pop": 66,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.roe.ac.uk/",
+   "wikidata": "Q3106882",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Royal_Observatory%2C_Edinburgh.jpg/960px-Royal_Observatory%2C_Edinburgh.jpg",
+    "w": 800,
+    "h": 536,
+    "by": "Karora",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_Observatory,_Edinburgh.jpg"
+   }
+  },
+  {
+   "id": "w61161239",
+   "name": {
+    "de": "Craigmillar Castle",
+    "tr": "Craigmillar Kalesi",
+    "en": "Craigmillar Castle"
+   },
+   "lat": 55.92571,
+   "lon": -3.14062,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 73,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.historicenvironment.scot/visit-a-place/places/craigmillar-castle/",
+   "wikidata": "Q432422",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Craigmillar_Castle.jpg/960px-Craigmillar_Castle.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Photograph by Stuart Yeates, from en:Flickr",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Craigmillar_Castle.jpg"
+   }
+  },
+  {
+   "id": "r18609422",
+   "name": {
+    "de": "Scottish National Gallery of Modern Art",
+    "tr": "Scottish National Gallery of Modern Art",
+    "en": "Scottish National Gallery of Modern Art"
+   },
+   "lat": 55.9512,
+   "lon": -3.22609,
+   "cats": [
+    "art"
+   ],
+   "pop": 69,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.nationalgalleries.org/",
+   "wikidata": "Q1889944",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/SNGMA_The_Building.jpg/960px-SNGMA_The_Building.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "John R. from Scotland, Britain.",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:SNGMA_The_Building.jpg"
+   }
+  },
+  {
+   "id": "w225470834",
+   "name": {
+    "de": "St Mary’s Cathedral",
+    "tr": "St Mary's Episcopal Cathedral",
+    "en": "St Mary's Cathedral"
+   },
+   "lat": 55.94861,
+   "lon": -3.21628,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 72,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.cathedral.net/",
+   "wikidata": "Q2324015",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/St_Mary%27s_Cathedral%2C_Edinburgh.jpg/960px-St_Mary%27s_Cathedral%2C_Edinburgh.jpg",
+    "w": 800,
+    "h": 659,
+    "by": "Farwestern Photo by Gregg M. Erickson",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Mary%27s_Cathedral,_Edinburgh.jpg"
+   }
+  },
+  {
+   "id": "r963806",
+   "name": {
+    "de": "Princes Street Gardens",
+    "tr": "West Princes Street Gardens",
+    "en": "Princes Street Gardens"
+   },
+   "lat": 55.94969,
+   "lon": -3.20065,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 70,
+   "visit": 60,
+   "hours": "Jan 01-Mar 24: 07:00-18:00; Mar 25-Apr 21: 07:00-19:00; Apr 22-May 26: 07:00-20:00; May 27-Aug 25: 07:00-22:00; Aug 26-Sep 22: 07:00-20:00; Sep 23-Oct 27: 07:00-19:00; Oct 28-Dec 31: 07:00-18:00",
+   "week": [
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q980646",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Edinburgh%2C_Scotland_%2839616917631%29.jpg/960px-Edinburgh%2C_Scotland_%2839616917631%29.jpg",
+    "w": 800,
+    "h": 542,
+    "by": "Mike McBey",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Edinburgh,_Scotland_(39616917631).jpg"
+   }
+  },
+  {
+   "id": "w233934113",
+   "name": {
+    "de": "St. Mary’s Cathedral",
+    "tr": "St.Mary Katedrali",
+    "en": "St Mary's Cathedral"
+   },
+   "lat": 55.95602,
+   "lon": -3.18788,
+   "cats": [
+    "religion"
+   ],
+   "pop": 69,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q519072",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/St_Mary%27s_Roman_Catholic_Cathedral_Edinburgh.jpg/960px-St_Mary%27s_Roman_Catholic_Cathedral_Edinburgh.jpg",
+    "w": 800,
+    "h": 714,
+    "by": "Ad Meskens",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Mary%27s_Roman_Catholic_Cathedral_Edinburgh.jpg"
+   }
+  },
+  {
+   "id": "n73312622",
+   "name": {
+    "de": "Blackford Hill",
+    "tr": "Blackford Hill",
+    "en": "Blackford Hill"
+   },
+   "lat": 55.92306,
+   "lon": -3.19468,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 64,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3915784",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/View_from_Blackford_Hill_%28composite%29.jpg/960px-View_from_Blackford_Hill_%28composite%29.jpg",
+    "w": 800,
+    "h": 299,
+    "by": "Kim Traynor",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:View_from_Blackford_Hill_(composite).jpg"
+   }
+  },
+  {
+   "id": "w22412844",
+   "name": {
+    "de": "National Monument (Schottland)",
+    "tr": "National Monument of Scotland",
+    "en": "National Monument of Scotland"
+   },
+   "lat": 55.95475,
+   "lon": -3.18177,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 72,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6974379",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Tourists_posing_at_the_National_Monument_of_Scotland.jpg/960px-Tourists_posing_at_the_National_Monument_of_Scotland.jpg",
+    "w": 800,
+    "h": 465,
+    "by": "Colin",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tourists_posing_at_the_National_Monument_of_Scotland.jpg"
+   }
+  },
+  {
+   "id": "w41663265",
+   "name": {
+    "de": "Holyrood Park",
+    "tr": "Holyrood Park",
+    "en": "Holyrood Park"
+   },
+   "lat": 55.94564,
+   "lon": -3.16124,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 67,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.visitscotland.com/info/see-do/holyrood-park-and-arthurs-seat-p914341",
+   "wikidata": "Q2640532",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Edinburgh_Arthur_Seat_dsc06165.jpg/960px-Edinburgh_Arthur_Seat_dsc06165.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "David Monniaux",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Edinburgh_Arthur_Seat_dsc06165.jpg"
+   }
+  },
+  {
+   "id": "w287130390",
+   "name": {
+    "de": "Greyfriars Kirk",
+    "tr": "Greyfriars Kirk",
+    "en": "Greyfriars Kirk"
+   },
+   "lat": 55.94664,
+   "lon": -3.19228,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 65,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://greyfriarskirk.com/",
+   "wikidata": "Q2113456",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Greyfriars_Kirk_-_01.jpg/960px-Greyfriars_Kirk_-_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Carlos Delgado",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Greyfriars_Kirk_-_01.jpg"
+   }
+  },
+  {
+   "id": "n4618730690",
+   "name": {
+    "de": "Writers' Museum",
+    "tr": "Writers' Museum",
+    "en": "Writers' Museum"
+   },
+   "lat": 55.94969,
+   "lon": -3.19374,
+   "cats": [
+    "museum"
+   ],
+   "pop": 61,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.edinburghmuseums.org.uk/venue/writers-museum",
+   "wikidata": "Q8038444",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Scottish_Writers%27_Museum.jpg/960px-Scottish_Writers%27_Museum.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Stefan Schäfer, Lich",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Scottish_Writers%27_Museum.jpg"
+   }
+  },
+  {
+   "id": "n5569978446",
+   "name": {
+    "de": "Ardmillan",
+    "tr": "Ardmillan",
+    "en": "Ardmillan"
+   },
+   "lat": 55.93847,
+   "lon": -3.22523,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 54,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3621901",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/01/Ardmillan_Terrace_-_geograph.org.uk_-_200336.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Callum Black",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ardmillan_Terrace_-_geograph.org.uk_-_200336.jpg"
+   }
+  },
+  {
+   "id": "w4348244",
+   "name": {
+    "de": "Bruntsfield Links",
+    "tr": "Bruntsfield Links",
+    "en": "Bruntsfield Links"
+   },
+   "lat": 55.93919,
+   "lon": -3.20105,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 59,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4979595",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Bruntsfield_Links%2C_Edinburgh.jpg/960px-Bruntsfield_Links%2C_Edinburgh.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Kim Traynor",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bruntsfield_Links,_Edinburgh.jpg"
+   }
+  },
+  {
+   "id": "w22938944",
+   "name": {
+    "de": "Dean Gallery",
+    "tr": "Modern Two",
+    "en": "Modern Two"
+   },
+   "lat": 55.95185,
+   "lon": -3.22421,
+   "cats": [
+    "art"
+   ],
+   "pop": 58,
+   "visit": 75,
+   "hours": "Mo-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2679817",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Modern_Two_%28Dean_Gallery%29%2C_73_Belford_Road%2C_Edinburgh_%28side_view%29.jpg/960px-Modern_Two_%28Dean_Gallery%29%2C_73_Belford_Road%2C_Edinburgh_%28side_view%29.jpg",
+    "w": 800,
+    "h": 517,
+    "by": "Grousebeater2",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Modern_Two_(Dean_Gallery),_73_Belford_Road,_Edinburgh_(side_view).jpg"
+   }
+  },
+  {
+   "id": "w25946269",
+   "name": {
+    "de": "Dynamic Earth",
+    "tr": "Dynamic Earth",
+    "en": "Dynamic Earth"
+   },
+   "lat": 55.95053,
+   "lon": -3.17441,
+   "cats": [
+    "museum"
+   ],
+   "pop": 58,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.dynamicearth.org.uk/",
+   "wikidata": "Q3358350",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/DynamicEarth1.JPG/960px-DynamicEarth1.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Globaltraveller",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DynamicEarth1.JPG"
+   }
+  },
+  {
+   "id": "w62066717",
+   "name": {
+    "de": "Ross Fountain",
+    "tr": "Ross Fountain",
+    "en": "Ross Fountain"
+   },
+   "lat": 55.95006,
+   "lon": -3.20304,
+   "cats": [
+    "monument"
+   ],
+   "pop": 63,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7369346",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Ross_Fountain_in_Edinburgh.jpg/960px-Ross_Fountain_in_Edinburgh.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "James F.",
+    "lic": "CC BY 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ross_Fountain_in_Edinburgh.jpg"
+   }
+  },
+  {
+   "id": "w78693281",
+   "name": {
+    "de": "St Andrew Square Garden",
+    "tr": "St Andrew Square Garden",
+    "en": "St Andrew Square"
+   },
+   "lat": 55.95421,
+   "lon": -3.19315,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 61,
+   "visit": 60,
+   "hours": "07:00-20:00",
+   "week": [
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7592419",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/59/George_Street_from_St_Andrew%27s_Square_-_geograph.org.uk_-_1116148.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Richard Webb",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:George_Street_from_St_Andrew%27s_Square_-_geograph.org.uk_-_1116148.jpg"
+   }
+  },
+  {
+   "id": "w233760765",
+   "name": {
+    "de": "The Meadows",
+    "tr": "The Meadows",
+    "en": "The Meadows"
+   },
+   "lat": 55.94235,
+   "lon": -3.19173,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 60,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7750795",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Summer_Crowd_in_the_Meadows.JPG/960px-Summer_Crowd_in_the_Meadows.JPG",
+    "w": 800,
+    "h": 536,
+    "by": "Benjamin Brock",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Summer_Crowd_in_the_Meadows.JPG"
+   }
+  },
+  {
+   "id": "r33710",
+   "name": {
+    "de": "Old College",
+    "tr": "Old College",
+    "en": "Old College"
+   },
+   "lat": 55.94742,
+   "lon": -3.18726,
+   "cats": [
+    "monument"
+   ],
+   "pop": 62,
+   "visit": 25,
+   "hours": "Mo-Su 08:00-21:30",
+   "week": [
+    [
+     [
+      480,
+      1290
+     ]
+    ],
+    [
+     [
+      480,
+      1290
+     ]
+    ],
+    [
+     [
+      480,
+      1290
+     ]
+    ],
+    [
+     [
+      480,
+      1290
+     ]
+    ],
+    [
+     [
+      480,
+      1290
+     ]
+    ],
+    [
+     [
+      480,
+      1290
+     ]
+    ],
+    [
+     [
+      480,
+      1290
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.ed.ac.uk/",
+   "wikidata": "Q4283940",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Old_College%2C_Edinburgh_-_aerial_-_2025-04-19_02.jpg/960px-Old_College%2C_Edinburgh_-_aerial_-_2025-04-19_02.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "瑞丽江的河水",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_College,_Edinburgh_-_aerial_-_2025-04-19_02.jpg"
+   }
+  },
+  {
+   "id": "n268408103",
+   "name": {
+    "de": "Camera Obscura (Edinburgh)",
+    "tr": "Camera Obscura & World of Illusions",
+    "en": "Camera Obscura"
+   },
+   "lat": 55.94903,
+   "lon": -3.1956,
+   "cats": [
+    "monument"
+   ],
+   "pop": 58,
+   "visit": 25,
+   "hours": "08:00-22:00",
+   "week": [
+    [
+     [
+      480,
+      1320
+     ]
+    ],
+    [
+     [
+      480,
+      1320
+     ]
+    ],
+    [
+     [
+      480,
+      1320
+     ]
+    ],
+    [
+     [
+      480,
+      1320
+     ]
+    ],
+    [
+     [
+      480,
+      1320
+     ]
+    ],
+    [
+     [
+      480,
+      1320
+     ]
+    ],
+    [
+     [
+      480,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.camera-obscura.co.uk/",
+   "wikidata": "Q4211494",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Outlook_Tower%2C_Castlehill%2C_Edinburgh.JPG/960px-Outlook_Tower%2C_Castlehill%2C_Edinburgh.JPG",
+    "w": 800,
+    "h": 1065,
+    "by": "Kim Traynor",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Outlook_Tower,_Castlehill,_Edinburgh.JPG"
+   }
+  },
+  {
+   "id": "n2955931322",
+   "name": {
+    "de": "Museum of Childhood (Edinburgh)",
+    "tr": "Museum of Childhood",
+    "en": "Museum of Childhood"
+   },
+   "lat": 55.95033,
+   "lon": -3.18551,
+   "cats": [
+    "museum"
+   ],
+   "pop": 54,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.edinburghmuseums.org.uk/venue/museum-childhood",
+   "wikidata": "Q15122172",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Museum_of_Childhood%2C_Edinburg.jpg/960px-Museum_of_Childhood%2C_Edinburg.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Stefan Schäfer, Lich",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_of_Childhood,_Edinburg.jpg"
+   }
+  },
+  {
+   "id": "n3965249659",
+   "name": {
+    "de": "Duddingston Village",
+    "tr": "Duddingston Village",
+    "en": "Duddingston"
+   },
+   "lat": 55.94198,
+   "lon": -3.14721,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 57,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3715916",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/%27Bonnie_Prince_Charlie_House%27%2C_Duddingston.jpg/960px-%27Bonnie_Prince_Charlie_House%27%2C_Duddingston.jpg",
+    "w": 800,
+    "h": 608,
+    "by": "Kim Traynor",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%27Bonnie_Prince_Charlie_House%27,_Duddingston.jpg"
+   }
+  },
+  {
+   "id": "w41893740",
+   "name": {
+    "de": "Queen's Gallery",
+    "tr": "The King's Gallery",
+    "en": "King's Gallery"
+   },
+   "lat": 55.95259,
+   "lon": -3.17388,
+   "cats": [
+    "museum"
+   ],
+   "pop": 54,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7269994",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Queen%27s_Gallery_-_Edinburgh.jpg/960px-Queen%27s_Gallery_-_Edinburgh.jpg",
+    "w": 800,
+    "h": 580,
+    "by": "Bernt Rostad uploaded and derivative work: MrPanyGoff",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Queen%27s_Gallery_-_Edinburgh.jpg"
+   }
+  },
+  {
+   "id": "w90710096",
+   "name": {
+    "de": "Trinity House",
+    "tr": "Trinity House",
+    "en": "Trinity House of Leith"
+   },
+   "lat": 55.97219,
+   "lon": -3.17134,
+   "cats": [
+    "museum"
+   ],
+   "pop": 53,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.historicenvironment.scot/visit-a-place/places/trinity-house/",
+   "wikidata": "Q7842854",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Trinity_House_Maritime_Museum_-_geograph.org.uk_-_626296.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "M J Richardson",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Trinity_House_Maritime_Museum_-_geograph.org.uk_-_626296.jpg"
+   }
+  },
+  {
+   "id": "w259067386",
+   "name": {
+    "de": "Museum of Edinburgh",
+    "tr": "Museum of Edinburgh",
+    "en": "Museum of Edinburgh"
+   },
+   "lat": 55.95121,
+   "lon": -3.17943,
+   "cats": [
+    "museum"
+   ],
+   "pop": 55,
+   "visit": 90,
+   "hours": "Mo-Sa 10:00-17:00; Aug: Su 12:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.edinburghmuseums.org.uk/venue/museum-edinburgh",
+   "wikidata": "Q11838982",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Huntly_House_Museum_-_geograph.org.uk_-_1341300.jpg",
+    "w": 800,
+    "h": 696,
+    "by": "kim traynor",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Huntly_House_Museum_-_geograph.org.uk_-_1341300.jpg"
+   }
+  },
+  {
+   "id": "w239888879",
+   "name": {
+    "de": "Political Martyrs’ Monument",
+    "tr": "Political Martyrs' Monument",
+    "en": "Political Martyrs' Monument"
+   },
+   "lat": 55.95337,
+   "lon": -3.18579,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 55,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7210212",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Martyrs_Monument%2C_Calton_Hill.jpg/960px-Martyrs_Monument%2C_Calton_Hill.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Kim Traynor",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Martyrs_Monument,_Calton_Hill.jpg"
+   }
+  },
+  {
+   "id": "w320974678",
+   "name": {
+    "de": "Dugald Stewart Monument",
+    "tr": "Dugald Stewart Monument",
+    "en": "Dugald Stewart Monument"
+   },
+   "lat": 55.95452,
+   "lon": -3.18443,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 59,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5312471",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Dugald_Stewart_Monument_-_05.jpg/960px-Dugald_Stewart_Monument_-_05.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Carlos Delgado",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dugald_Stewart_Monument_-_05.jpg"
+   }
+  },
+  {
+   "id": "n35786687",
+   "name": {
+    "de": "Seafield",
+    "tr": "Seafield",
+    "en": "Seafield"
+   },
+   "lat": 55.96881,
+   "lon": -3.14349,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 47,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7440342",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/The_main_gates_and_gatehouse%2C_Seafield_Cemetery%2C_Edinburgh.jpg/960px-The_main_gates_and_gatehouse%2C_Seafield_Cemetery%2C_Edinburgh.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Stephencdickson",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_main_gates_and_gatehouse,_Seafield_Cemetery,_Edinburgh.jpg"
+   }
+  },
+  {
+   "id": "w4075023",
+   "name": {
+    "de": "George Square Gardens",
+    "tr": "George Square Gardens",
+    "en": "George Square"
+   },
+   "lat": 55.94364,
+   "lon": -3.18881,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 54,
+   "visit": 60,
+   "hours": "Oct-Apr Mo-Fr 07:00-16:00; Apr-Oct Mo-Fr 07:00-19:00",
+   "week": [
+    [
+     [
+      420,
+      960
+     ]
+    ],
+    [
+     [
+      420,
+      960
+     ]
+    ],
+    [
+     [
+      420,
+      960
+     ]
+    ],
+    [
+     [
+      420,
+      960
+     ]
+    ],
+    [
+     [
+      420,
+      960
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5544755",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0a/George_Square_house_-_geograph.org.uk_-_1350567.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "kim traynor",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:George_Square_house_-_geograph.org.uk_-_1350567.jpg"
+   }
+  },
+  {
+   "id": "w4933268",
+   "name": {
+    "de": "Charlotte Square Gardens",
+    "tr": "Charlotte Square Gardens",
+    "en": "Charlotte Square"
+   },
+   "lat": 55.95175,
+   "lon": -3.20766,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 55,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5086152",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Charlotte_Square_-_geograph.org.uk_-_105918.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Callum Black",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Charlotte_Square_-_geograph.org.uk_-_105918.jpg"
+   }
+  },
+  {
+   "id": "w5182745",
+   "name": {
+    "de": "Royal Scottish Academy",
+    "tr": "İskoç Kraliyet Akademisi Binası",
+    "en": "Royal Scottish Academy Building"
+   },
+   "lat": 55.95169,
+   "lon": -3.19629,
+   "cats": [
+    "art"
+   ],
+   "pop": 54,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.royalscottishacademy.org/",
+   "wikidata": "Q7374813",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/RSA_Edinburgh_by_George_Meikle_Kemp.jpg",
+    "w": 800,
+    "h": 557,
+    "by": "George Meikle Kemp",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:RSA_Edinburgh_by_George_Meikle_Kemp.jpg"
+   }
+  },
+  {
+   "id": "w42261848",
+   "name": {
+    "de": "St Cecilia's Hall",
+    "tr": "St Cecilia's Hall",
+    "en": "St Cecilia's Hall"
+   },
+   "lat": 55.94899,
+   "lon": -3.1864,
+   "cats": [
+    "museum"
+   ],
+   "pop": 51,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.stcecilias.ed.ac.uk/",
+   "wikidata": "Q7592777",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/St_Cecilia%27s_Hall%2C_Edinburgh%2C_by_Jim_Barton%2C_Geograph_4253114.jpg/960px-St_Cecilia%27s_Hall%2C_Edinburgh%2C_by_Jim_Barton%2C_Geograph_4253114.jpg",
+    "w": 800,
+    "h": 539,
+    "by": "Jim Barton",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Cecilia%27s_Hall,_Edinburgh,_by_Jim_Barton,_Geograph_4253114.jpg"
+   }
+  },
+  {
+   "id": "n30779994",
+   "name": {
+    "de": "Goldenacre",
+    "tr": "Goldenacre",
+    "en": "Goldenacre"
+   },
+   "lat": 55.97082,
+   "lon": -3.20781,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 44,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5580068",
+   "img": null
+  },
+  {
+   "id": "n603668119",
+   "name": {
+    "de": "Western Harbour",
+    "tr": "Western Harbour",
+    "en": "Western Harbour"
+   },
+   "lat": 55.98479,
+   "lon": -3.19063,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 46,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7987890",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Blocks_of_flats_at_Western_Harbour%2C_Leith.JPG/960px-Blocks_of_flats_at_Western_Harbour%2C_Leith.JPG",
+    "w": 800,
+    "h": 597,
+    "by": "Kim Traynor",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Blocks_of_flats_at_Western_Harbour,_Leith.JPG"
+   }
+  },
+  {
+   "id": "n1182557256",
+   "name": {
+    "de": "Bonnington",
+    "tr": "Bonnington",
+    "en": "Bonnington"
+   },
+   "lat": 55.9715,
+   "lon": -3.18733,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 47,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q892827",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Bonnington_Mills.JPG/960px-Bonnington_Mills.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Kim Traynor",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bonnington_Mills.JPG"
+   }
+  },
+  {
+   "id": "n3965249657",
+   "name": {
+    "de": "Jock's Lodge",
+    "tr": "Jock's Lodge",
+    "en": "Jock's Lodge"
+   },
+   "lat": 55.95495,
+   "lon": -3.1493,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 46,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6207268",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Tobacco_House%2C_Edinburgh_-_geograph.org.uk_-_927505.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "M J Richardson",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tobacco_House,_Edinburgh_-_geograph.org.uk_-_927505.jpg"
+   }
+  },
+  {
+   "id": "n3965249660",
+   "name": {
+    "de": "Greendykes",
+    "tr": "Greendykes",
+    "en": "Greendykes"
+   },
+   "lat": 55.9286,
+   "lon": -3.12759,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 45,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5603823",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Greendykes_flats_from_Arthur%27s_Seat.JPG/960px-Greendykes_flats_from_Arthur%27s_Seat.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Kim Traynor",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Greendykes_flats_from_Arthur%27s_Seat.JPG"
+   }
+  },
+  {
+   "id": "n4207173917",
+   "name": {
+    "de": "Greenhill",
+    "tr": "Greenhill",
+    "en": "Greenhill"
+   },
+   "lat": 55.93448,
+   "lon": -3.20581,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 45,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3116137",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Victorian_villa%2C_Greenhill_Edinburgh.jpg/960px-Victorian_villa%2C_Greenhill_Edinburgh.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Kim Traynor",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Victorian_villa,_Greenhill_Edinburgh.jpg"
+   }
+  },
+  {
+   "id": "n9422760984",
+   "name": {
+    "de": "Museum of Scottish Fire Heritage",
+    "tr": "Museum of Scottish Fire Heritage",
+    "en": "Museum of Fire"
+   },
+   "lat": 55.96378,
+   "lon": -3.18384,
+   "cats": [
+    "museum"
+   ],
+   "pop": 40,
+   "visit": 90,
+   "hours": "Tu-Sa 10:00-16:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://museumofscottishfireheritage.org/",
+   "wikidata": "Q113370442",
+   "img": null
+  },
+  {
+   "id": "w29209468",
+   "name": {
+    "de": "Duddingston Kirk",
+    "tr": "Duddingston Kirk",
+    "en": "Duddingston Kirk"
+   },
+   "lat": 55.94119,
+   "lon": -3.14907,
+   "cats": [
+    "religion"
+   ],
+   "pop": 46,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.duddingstonkirk.co.uk/",
+   "wikidata": "Q5311666",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Duddingston_Kirk_-_geograph.org.uk_-_1507676.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "M J Richardson",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Duddingston_Kirk_-_geograph.org.uk_-_1507676.jpg"
+   }
+  },
+  {
+   "id": "w42861308",
+   "name": {
+    "de": "Augustine United Church",
+    "tr": "Augustine United Church",
+    "en": "Augustine Congregational Church"
+   },
+   "lat": 55.94764,
+   "lon": -3.19119,
+   "cats": [
+    "religion"
+   ],
+   "pop": 45,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.augustine.org.uk/",
+   "wikidata": "Q108900392",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Edinburgh_June_2008_P1040619_%281141805308%29.jpg/960px-Edinburgh_June_2008_P1040619_%281141805308%29.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "generalising from Cambridge, UK",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Edinburgh_June_2008_P1040619_(1141805308).jpg"
+   }
+  },
+  {
+   "id": "w62061248",
+   "name": {
+    "de": "Church of St John the Evangelist",
+    "tr": "Church of St John the Evangelist",
+    "en": "Church of St John the Evangelist, Edinburgh"
+   },
+   "lat": 55.95004,
+   "lon": -3.20648,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 50,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.stjohns-edinburgh.org.uk/",
+   "wikidata": "Q5117460",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Edinburgh_-_June_2014_%281%29_%2814405005306%29_%282%29.jpg/960px-Edinburgh_-_June_2014_%281%29_%2814405005306%29_%282%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Daniel from Galashiels, United Kingdom",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Edinburgh_-_June_2014_(1)_(14405005306)_(2).jpg"
+   }
+  },
+  {
+   "id": "w62061368",
+   "name": {
+    "de": "The Parish Church of St Cuthbert",
+    "tr": "The Parish Church of St Cuthbert",
+    "en": "St Cuthbert's Church, Edinburgh"
+   },
+   "lat": 55.94963,
+   "lon": -3.20512,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 54,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.st-cuthberts.net/",
+   "wikidata": "Q7756122",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/St_Cuthbert%2C_Edinburgh%2C_exterior.jpg/960px-St_Cuthbert%2C_Edinburgh%2C_exterior.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Soofiaruth",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Cuthbert,_Edinburgh,_exterior.jpg"
+   }
+  },
+  {
+   "id": "w70826506",
+   "name": {
+    "de": "Fruitmarket",
+    "tr": "Fruitmarket",
+    "en": "Fruitmarket Gallery"
+   },
+   "lat": 55.95126,
+   "lon": -3.1897,
+   "cats": [
+    "art"
+   ],
+   "pop": 46,
+   "visit": 75,
+   "hours": "11:00-18:00",
+   "week": [
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.fruitmarket.co.uk/",
+   "wikidata": "Q4402028",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Fruitmarket_Gallery_Edinburgh.JPG/960px-Fruitmarket_Gallery_Edinburgh.JPG",
+    "w": 800,
+    "h": 646,
+    "by": "Stefan Schäfer, Lich",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fruitmarket_Gallery_Edinburgh.JPG"
+   }
+  },
+  {
+   "id": "w81125134",
+   "name": {
+    "de": "The Dome Bar and Grill",
+    "tr": "The Dome Bar and Grill",
+    "en": "The Dome"
+   },
+   "lat": 55.95343,
+   "lon": -3.19553,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 51,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.thedomeedinburgh.com/",
+   "wikidata": "Q7730592",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/The_Dome_Edinburgh.JPG/960px-The_Dome_Edinburgh.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "User:Jonathan Oldenbuck",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Dome_Edinburgh.JPG"
+   }
+  },
+  {
+   "id": "w154328665",
+   "name": {
+    "de": "North Leith Parish Church",
+    "tr": "North Leith Parish Church",
+    "en": "North Leith Parish Church"
+   },
+   "lat": 55.97601,
+   "lon": -3.18299,
+   "cats": [
+    "religion"
+   ],
+   "pop": 45,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11838984",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3b/North_LeithParish_Church.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "kim traynor",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:North_LeithParish_Church.jpg"
+   }
+  },
+  {
+   "id": "w178326591",
+   "name": {
+    "de": "St Mary's Star of the Sea Church",
+    "tr": "St Mary's Star of the Sea Church",
+    "en": "St Mary Star of the Sea RC Church"
+   },
+   "lat": 55.97314,
+   "lon": -3.16897,
+   "cats": [
+    "religion"
+   ],
+   "pop": 44,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.stmarysstarofthesea.org/",
+   "wikidata": "Q17810423",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/St._Mary_Star_of_the_Sea_Church_in_Leith.jpg/960px-St._Mary_Star_of_the_Sea_Church_in_Leith.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Cruon",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Mary_Star_of_the_Sea_Church_in_Leith.jpg"
+   }
+  },
+  {
+   "id": "w279616455",
+   "name": {
+    "de": "St Paul's & St George's",
+    "tr": "St Paul's & St George's",
+    "en": "St Paul's and St George's Church"
+   },
+   "lat": 55.95677,
+   "lon": -3.18858,
+   "cats": [
+    "religion"
+   ],
+   "pop": 49,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.pandgchurch.org.uk/",
+   "wikidata": "Q7595183",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/St_Paul%27s_and_St_George%27s_Church_Edinburgh.JPG/960px-St_Paul%27s_and_St_George%27s_Church_Edinburgh.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Ad Meskens",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Paul%27s_and_St_George%27s_Church_Edinburgh.JPG"
+   }
+  },
+  {
+   "id": "w333902323",
+   "name": {
+    "de": "Craiglockhart Castle",
+    "tr": "Craiglockhart Castle",
+    "en": "Craiglockhart Castle"
+   },
+   "lat": 55.91931,
+   "lon": -3.23833,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 45,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5181716",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Craiglockhart_castle.jpg/960px-Craiglockhart_castle.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "George Hamilton",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Craiglockhart_castle.jpg"
+   }
+  },
+  {
+   "id": "w352560423",
+   "name": {
+    "de": "Reid Memorial Church",
+    "tr": "Reid Memorial Church",
+    "en": "Reid Memorial Church"
+   },
+   "lat": 55.92644,
+   "lon": -3.18447,
+   "cats": [
+    "religion"
+   ],
+   "pop": 47,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16736136",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Reid_Memorial_Church_03.JPG/960px-Reid_Memorial_Church_03.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Jamesx12345",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Reid_Memorial_Church_03.JPG"
+   }
+  },
+  {
+   "id": "w465223757",
+   "name": {
+    "de": "St Stephen's Church",
+    "tr": "St Stephen's Church",
+    "en": "St Stephen's Church"
+   },
+   "lat": 55.95857,
+   "lon": -3.2035,
+   "cats": [
+    "monument"
+   ],
+   "pop": 47,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://saintstephensstockbridge.com/",
+   "wikidata": "Q7595476",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/St-Stephens-Edinburgh.jpg/960px-St-Stephens-Edinburgh.jpg",
+    "w": 800,
+    "h": 1184,
+    "by": "Marc Baronnet",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St-Stephens-Edinburgh.jpg"
+   }
+  },
+  {
+   "id": "n35784902",
+   "name": {
+    "de": "Ravelston",
+    "tr": "Ravelston",
+    "en": "Ravelston"
+   },
+   "lat": 55.95134,
+   "lon": -3.24498,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 43,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7296369",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Ravelston_Garden.JPG/960px-Ravelston_Garden.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Jonathan Oldenbuck",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ravelston_Garden.JPG"
+   }
+  },
+  {
+   "id": "n35878096",
+   "name": {
+    "de": "Mayfield",
+    "tr": "Mayfield",
+    "en": "Mayfield"
+   },
+   "lat": 55.93429,
+   "lon": -3.17396,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 41,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6797147",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Mayfield%2C_Edinburgh.JPG/960px-Mayfield%2C_Edinburgh.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Kim Traynor",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mayfield,_Edinburgh.JPG"
+   }
+  },
+  {
+   "id": "n287770670",
+   "name": {
+    "de": "Easter Craiglockhart Hill",
+    "tr": "Easter Craiglockhart Hill",
+    "en": "Craiglockhart Hill"
+   },
+   "lat": 55.92108,
+   "lon": -3.23041,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 43,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q8537792",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Demolition_viewers_-_geograph.org.uk_-_285480.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Callum Black",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Demolition_viewers_-_geograph.org.uk_-_285480.jpg"
+   }
+  },
+  {
+   "id": "n1158111359",
+   "name": {
+    "de": "Pilrig",
+    "tr": "Pilrig",
+    "en": "Pilrig"
+   },
+   "lat": 55.96546,
+   "lon": -3.18016,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 44,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7194505",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/The_Pilrig_area_from_the_Calton_Hill%2C_Edinburgh.jpg/960px-The_Pilrig_area_from_the_Calton_Hill%2C_Edinburgh.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Kim Traynor",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Pilrig_area_from_the_Calton_Hill,_Edinburgh.jpg"
+   }
+  },
+  {
+   "id": "n2853530751",
+   "name": {
+    "de": "The Georgian House",
+    "tr": "Georgian House",
+    "en": "The Georgian House"
+   },
+   "lat": 55.95249,
+   "lon": -3.20821,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 45,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.nts.org.uk/Property/Georgian-House/",
+   "wikidata": "Q7736202",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Charlottesq2.jpg/960px-Charlottesq2.jpg",
+    "w": 800,
+    "h": 228,
+    "by": "No machine-readable author provided. Supergolden assumed (based on copyright cla",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Charlottesq2.jpg"
+   }
+  },
+  {
+   "id": "n3929040503",
+   "name": {
+    "de": "Powderhall",
+    "tr": "Powderhall",
+    "en": "Powderhall"
+   },
+   "lat": 55.96615,
+   "lon": -3.19321,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 43,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7236024",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/25/Powderhall_Refuse_Depot%2C_Broughton_Road_-_geograph.org.uk_-_1462737.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "kim traynor",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Powderhall_Refuse_Depot,_Broughton_Road_-_geograph.org.uk_-_1462737.jpg"
+   }
+  },
+  {
+   "id": "n3929040504",
+   "name": {
+    "de": "Warriston",
+    "tr": "Warriston",
+    "en": "Warriston"
+   },
+   "lat": 55.96935,
+   "lon": -3.20089,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 42,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7970835",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Eildon_Street%2C_Warriston.jpg/960px-Eildon_Street%2C_Warriston.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Kim Traynor",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eildon_Street,_Warriston.jpg"
+   }
+  },
+  {
+   "id": "n3965249661",
+   "name": {
+    "de": "Niddrie Mains",
+    "tr": "Niddrie Mains",
+    "en": "Niddrie Mains"
+   },
+   "lat": 55.93455,
+   "lon": -3.13178,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 32,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7030830",
+   "img": null
+  },
+  {
+   "id": "n3965249664",
+   "name": {
+    "de": "Lauriston",
+    "tr": "Lauriston",
+    "en": "Lauriston"
+   },
+   "lat": 55.94386,
+   "lon": -3.19937,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 46,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6501851",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Lonsdale_Terrace%2C_Lauriston_Edinburgh.JPG/960px-Lonsdale_Terrace%2C_Lauriston_Edinburgh.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Kim Traynor",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lonsdale_Terrace,_Lauriston_Edinburgh.JPG"
+   }
+  },
+  {
+   "id": "n3965249665",
+   "name": {
+    "de": "West Coates",
+    "tr": "West Coates",
+    "en": "West Coates"
+   },
+   "lat": 55.94643,
+   "lon": -3.2263,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 45,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7984852",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Redmount%2C_6_Wester_Coates_Road%2C_Edinburgh.jpg/960px-Redmount%2C_6_Wester_Coates_Road%2C_Edinburgh.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Stephencdickson",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Redmount,_6_Wester_Coates_Road,_Edinburgh.jpg"
+   }
+  },
+  {
+   "id": "n3965255757",
+   "name": {
+    "de": "Silvermills",
+    "tr": "Silvermills",
+    "en": "Silvermills"
+   },
+   "lat": 55.95933,
+   "lon": -3.20429,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 39,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7516742",
+   "img": null
+  },
+  {
+   "id": "n3966284101",
+   "name": {
+    "de": "Shandon",
+    "tr": "Shandon",
+    "en": "Shandon"
+   },
+   "lat": 55.93353,
+   "lon": -3.23001,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 43,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7487913",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Ashley_Terrace_Shandon_Edinburgh.jpg/960px-Ashley_Terrace_Shandon_Edinburgh.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "JimCGlass",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Ashley_Terrace_Shandon_Edinburgh.jpg"
+   }
+  },
+  {
+   "id": "n4175993248",
+   "name": {
+    "de": "East Pilton",
+    "tr": "East Pilton",
+    "en": "East Pilton"
+   },
+   "lat": 55.9734,
+   "lon": -3.23148,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 36,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5329150",
+   "img": null
+  },
+  {
+   "id": "w28553603",
+   "name": {
+    "de": "The Robin Chapel",
+    "tr": "The Robin Chapel",
+    "en": "Robin Chapel"
+   },
+   "lat": 55.93132,
+   "lon": -3.13036,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 39,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7352312",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Robin_Chapel_interior%2C_looking_east.jpg",
+    "w": 800,
+    "h": 644,
+    "by": "Tpacw (talk)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Robin_Chapel_interior,_looking_east.jpg"
+   }
+  },
+  {
+   "id": "w88845257",
+   "name": {
+    "de": "The Edinburgh Hebrew Congregation",
+    "tr": "The Edinburgh Hebrew Congregation",
+    "en": "Edinburgh Synagogue"
+   },
+   "lat": 55.9379,
+   "lon": -3.17489,
+   "cats": [
+    "religion"
+   ],
+   "pop": 44,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.ehcong.com/",
+   "wikidata": "Q16920394",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Synagogue_of_the_Edinburgh_Hebrew_Congregation_06_%28lightened%2C_perspective_adjusted%29.jpg/960px-Synagogue_of_the_Edinburgh_Hebrew_Congregation_06_%28lightened%2C_perspective_adjusted%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Auldcathy; lightened and perspective adjusted by Joe Mabel",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Synagogue_of_the_Edinburgh_Hebrew_Congregation_06_(lightened,_perspective_adjusted).jpg"
+   }
+  },
+  {
+   "id": "w155809287",
+   "name": {
+    "de": "Bellevue Chapel",
+    "tr": "Bellevue Chapel",
+    "en": "Bellevue Chapel"
+   },
+   "lat": 55.96138,
+   "lon": -3.19481,
+   "cats": [
+    "religion"
+   ],
+   "pop": 34,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4883924",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Bellevue_Chapel%2C_Rodney_St.jpg",
+    "w": 800,
+    "h": 1070,
+    "by": "Stuart Caie from Edinburgh, Scotland",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bellevue_Chapel,_Rodney_St.jpg"
+   }
+  },
+  {
+   "id": "w184268871",
+   "name": {
+    "de": "Church of the Sacred Heart",
+    "tr": "Church of the Sacred Heart",
+    "en": "Sacred Heart"
+   },
+   "lat": 55.94505,
+   "lon": -3.20161,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://sacredheartedinburgh.org/",
+   "wikidata": "Q7397090",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/Sacred_Heart_of_Jesus_Church%2C_Lauriston_Street_-_geograph.org.uk_-_1749669.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "kim traynor",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sacred_Heart_of_Jesus_Church,_Lauriston_Street_-_geograph.org.uk_-_1749669.jpg"
+   }
+  },
+  {
+   "id": "w244941537",
+   "name": {
+    "de": "St Peter's Catholic Church",
+    "tr": "St Peter's Catholic Church",
+    "en": "St Peter's Church"
+   },
+   "lat": 55.93037,
+   "lon": -3.20594,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q17570427",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c9/St_Peter%27s_Church%2C_Falcon_Avenue_-_geograph.org.uk_-_1462556.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "kim traynor",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Peter%27s_Church,_Falcon_Avenue_-_geograph.org.uk_-_1462556.jpg"
+   }
+  },
+  {
+   "id": "w259067187",
+   "name": {
+    "de": "St Columba's by the Castle",
+    "tr": "St Columba's by the Castle",
+    "en": "St Columba's-by-the-Castle"
+   },
+   "lat": 55.9483,
+   "lon": -3.1955,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.stcolumbasbythecastle.org.uk/",
+   "wikidata": "Q7592857",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/DSCN4592_St_Columba%27s_by_the_Castle.jpg/960px-DSCN4592_St_Columba%27s_by_the_Castle.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "AlasdairW",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DSCN4592_St_Columba%27s_by_the_Castle.jpg"
+   }
+  },
+  {
+   "id": "w292183348",
+   "name": {
+    "de": "St Patrick's RC Church",
+    "tr": "St Patrick's RC Church",
+    "en": "St Patrick's Church"
+   },
+   "lat": 55.94966,
+   "lon": -3.18448,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.stpatricksparish.co.uk/",
+   "wikidata": "Q17811276",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/St._Patrick%27s_RC_Church%2C_Cowgate.JPG/960px-St._Patrick%27s_RC_Church%2C_Cowgate.JPG",
+    "w": 800,
+    "h": 948,
+    "by": "Kim Traynor",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Patrick%27s_RC_Church,_Cowgate.JPG"
+   }
+  },
+  {
+   "id": "w293213570",
+   "name": {
+    "de": "Old Saint Paul's",
+    "tr": "Old Saint Paul's",
+    "en": "Old Saint Paul's"
+   },
+   "lat": 55.951,
+   "lon": -3.18709,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7084888",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Old_St_Paul%27s_Episcopal_Church%2C_Jeffrey_Street%2C_Edinburgh_-_geograph.org.uk_-_243914.jpg",
+    "w": 800,
+    "h": 1214,
+    "by": "Bill Henderson",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_St_Paul%27s_Episcopal_Church,_Jeffrey_Street,_Edinburgh_-_geograph.org.uk_-_243914.jpg"
+   }
+  },
+  {
+   "id": "w300056496",
+   "name": {
+    "de": "Our Lady of Pochaev and St Andrew's",
+    "tr": "Our Lady of Pochaev and St Andrew's",
+    "en": "St Andrew's Ukrainian Catholic Church"
+   },
+   "lat": 55.96469,
+   "lon": -3.17482,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7592408",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/St_Andrew%27s_Ukrainian%2C_Leith.JPG/960px-St_Andrew%27s_Ukrainian%2C_Leith.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Jonathan Oldenbuck",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Andrew%27s_Ukrainian,_Leith.JPG"
+   }
+  },
+  {
+   "id": "w324049962",
+   "name": {
+    "de": "Merchiston Tower",
+    "tr": "Merchiston Kulesi",
+    "en": "Merchiston Tower"
+   },
+   "lat": 55.93333,
+   "lon": -3.2139,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 19,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1921452",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Merchiston_Tower%2C_Edinburgh.jpg/960px-Merchiston_Tower%2C_Edinburgh.jpg",
+    "w": 800,
+    "h": 1024,
+    "by": "Kim Traynor",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Merchiston_Tower,_Edinburgh.jpg"
+   }
+  },
+  {
+   "id": "w943997452",
+   "name": {
+    "de": "Barclay Viewforth Parish Church",
+    "tr": "Barclay Viewforth Parish Church",
+    "en": "Barclay Viewforth Church"
+   },
+   "lat": 55.94043,
+   "lon": -3.20344,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.barclayviewforth.org.uk/",
+   "wikidata": "Q4859957",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Barclay_Church.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Pilatus (talk) (Uploads)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Barclay_Church.jpg"
+   }
+  },
+  {
+   "id": "r5976149",
+   "name": {
+    "de": "Hermitage of Braid",
+    "tr": "Hermitage of Braid",
+    "en": "Hermitage of Braid"
+   },
+   "lat": 55.91989,
+   "lon": -3.20061,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q14948845",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Hermitage_House_-_geograph.org.uk_-_142667.jpg",
+    "w": 800,
+    "h": 663,
+    "by": "Eileen Henderson",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hermitage_House_-_geograph.org.uk_-_142667.jpg"
+   }
+  },
+  {
+   "id": "r8423665",
+   "name": {
+    "de": "Leith Links",
+    "tr": "Leith Links",
+    "en": "Leith Links"
+   },
+   "lat": 55.97112,
+   "lon": -3.16075,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6520393",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Leith_Links_-_geograph.org.uk_-_428145.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Sandy Gemmill",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Leith_Links_-_geograph.org.uk_-_428145.jpg"
+   }
+  },
+  {
+   "id": "n1241884003",
+   "name": {
+    "de": "The Spirit of Leithers",
+    "tr": "The Spirit of Leithers",
+    "en": "The Spirit of Leithers"
+   },
+   "lat": 55.98089,
+   "lon": -3.17825,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://oldleith.org",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3072411821",
+   "name": {
+    "de": "Surgeons' Hall Museums",
+    "tr": "Surgeons' Hall Museums",
+    "en": "Surgeons' Hall Museums"
+   },
+   "lat": 55.94677,
+   "lon": -3.18468,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://museum.rcsed.ac.uk/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4462104374",
+   "name": {
+    "de": "Ulmus ×hollandica ‘Wentworthii Pendula’",
+    "tr": "Wentworth Elm",
+    "en": "Ulmus × hollandica ʽWentworthii Pendula’"
+   },
+   "lat": 55.95211,
+   "lon": -3.17065,
+   "cats": [
+    "monument"
+   ],
+   "pop": 15,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7879358",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Ulmus_%27Wentworthii%27%2C_Holyrood.jpg/960px-Ulmus_%27Wentworthii%27%2C_Holyrood.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Max Coleman",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ulmus_%27Wentworthii%27,_Holyrood.jpg"
+   }
+  },
+  {
+   "id": "n4625806993",
+   "name": {
+    "de": "Museum Collections Centre",
+    "tr": "Museum Collections Centre",
+    "en": "Museum Collections Centre"
+   },
+   "lat": 55.9577,
+   "lon": -3.19273,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "Tu[1] 14:00+ || \"by appointment\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.edinburghmuseums.org.uk/Venues/Museum-Collections-Centre",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n5025640452",
+   "name": {
+    "de": "Anatomical Museum",
+    "tr": "Anatomical Museum",
+    "en": "Anatomical Museum"
+   },
+   "lat": 55.94485,
+   "lon": -3.1901,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "Sa[-1] 10:00-16:00; Jun-Jul off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.ed.ac.uk/biomedical-sciences/anatomy/anatomical-museum",
+   "wikidata": "Q26986300",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Elephant_skeleton%2C_Anatomical_Museum%2C_University_of_Edinburgh_%2848638172423%29.jpg/960px-Elephant_skeleton%2C_Anatomical_Museum%2C_University_of_Edinburgh_%2848638172423%29.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Magnus Hagdorn from UK",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Elephant_skeleton,_Anatomical_Museum,_University_of_Edinburgh_(48638172423).jpg"
+   }
+  },
+  {
+   "id": "n10000355057",
+   "name": {
+    "de": "Heart of Midlothian Museum",
+    "tr": "Heart of Midlothian Museum",
+    "en": "Heart of Midlothian Museum"
+   },
+   "lat": 55.93824,
+   "lon": -3.23263,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.heartsfc.co.uk/tickets-and-hospitality/tours/hearts-museum",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12552254532",
+   "name": {
+    "de": "Cockburn Geological Museum",
+    "tr": "Cockburn Geological Museum",
+    "en": "Cockburn Geological Museum"
+   },
+   "lat": 55.92396,
+   "lon": -3.17462,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.ed.ac.uk/visit/museums-galleries/geology",
+   "wikidata": "Q59278940",
+   "img": null
+  },
+  {
+   "id": "w22415647",
+   "name": {
+    "de": "London Road Gardens",
+    "tr": "London Road Gardens",
+    "en": "Royal Terrace Gardens"
+   },
+   "lat": 55.95712,
+   "lon": -3.17797,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 15,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q54869777",
+   "img": null
+  },
+  {
+   "id": "w26626296",
+   "name": {
+    "de": "Lochend Park",
+    "tr": "Lochend Park",
+    "en": "Lochend Park"
+   },
+   "lat": 55.96067,
+   "lon": -3.15993,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 15,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q19585967",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Modern_flats_overlooking_Lochend_Park.jpg/960px-Modern_flats_overlooking_Lochend_Park.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Stephencdickson",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Modern_flats_overlooking_Lochend_Park.jpg"
+   }
+  },
+  {
+   "id": "w41558984",
+   "name": {
+    "de": "Holyrood Distillery",
+    "tr": "Holyrood Distillery",
+    "en": "Holyrood Distillery"
+   },
+   "lat": 55.94302,
+   "lon": -3.17751,
+   "cats": [
+    "monument"
+   ],
+   "pop": 15,
+   "visit": 25,
+   "hours": "Mo-Su 11:30+",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.holyrooddistillery.co.uk/",
+   "wikidata": "Q120108000",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Holyrood_Distillery_%28geograph_6418456%29.jpg/960px-Holyrood_Distillery_%28geograph_6418456%29.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Richard Webb",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Holyrood_Distillery_(geograph_6418456).jpg"
+   }
+  },
+  {
+   "id": "w57709519",
+   "name": {
+    "de": "RBGE Inverleith House",
+    "tr": "RBGE Inverleith House",
+    "en": "Inverleith House"
+   },
+   "lat": 55.965,
+   "lon": -3.21015,
+   "cats": [
+    "art"
+   ],
+   "pop": 15,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.rbge.org.uk/the-gardens/edinburgh/inverleith-house",
+   "wikidata": "Q16931444",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Inverleith_House_-_geograph.org.uk_-_554914.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "M J Richardson",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Inverleith_House_-_geograph.org.uk_-_554914.jpg"
+   }
+  },
+  {
+   "id": "w67524350",
+   "name": {
+    "de": "Mayfield Salisbury Parish Church",
+    "tr": "Mayfield Salisbury Parish Church",
+    "en": "Mayfield Salisbury Church"
+   },
+   "lat": 55.93302,
+   "lon": -3.17712,
+   "cats": [
+    "religion"
+   ],
+   "pop": 15,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6797195",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/MayfieldSalisburyParishChurchCHAP.jpg/960px-MayfieldSalisburyParishChurchCHAP.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Mayfieldeditor",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:MayfieldSalisburyParishChurchCHAP.jpg"
+   }
+  },
+  {
+   "id": "w71020331",
+   "name": {
+    "de": "Orthodox Community of St Andrew",
+    "tr": "Orthodox Community of St Andrew",
+    "en": "Craigmillar Park Church"
+   },
+   "lat": 55.93076,
+   "lon": -3.17188,
+   "cats": [
+    "religion"
+   ],
+   "pop": 15,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://edinburgh-orthodox.org.uk",
+   "wikidata": "Q5181727",
+   "img": null
+  },
+  {
+   "id": "w249188043",
+   "name": {
+    "de": "St Columba's",
+    "tr": "St Columba's",
+    "en": "St Columba's Catholic Church"
+   },
+   "lat": 55.93666,
+   "lon": -3.17867,
+   "cats": [
+    "religion"
+   ],
+   "pop": 15,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q17807617",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/City_of_Edinburgh_-_Edinburgh%2C_7_Upper_Gray_Street%2C_St_Columba%27s_Roman_Catholic_Church_-_.jpg/960px-City_of_Edinburgh_-_Edinburgh%2C_7_Upper_Gray_Street%2C_St_Columba%27s_Roman_Catholic_Church_-_.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Gweduni",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:City_of_Edinburgh_-_Edinburgh,_7_Upper_Gray_Street,_St_Columba%27s_Roman_Catholic_Church_-_.jpg"
+   }
+  },
+  {
+   "id": "w270192920",
+   "name": {
+    "de": "Dean Gardens",
+    "tr": "Dean Gardens",
+    "en": "Dean Gardens, Edinburgh"
+   },
+   "lat": 55.9543,
+   "lon": -3.21365,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 15,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.deangardens.org/",
+   "wikidata": "Q38251370",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/92/Dean_Gardens_-_geograph.org.uk_-_1147779.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Dr Duncan Pepper",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dean_Gardens_-_geograph.org.uk_-_1147779.jpg"
+   }
+  },
+  {
+   "id": "w285945507",
+   "name": {
+    "de": "Church of St Michael and All Saints",
+    "tr": "Church of St Michael and All Saints",
+    "en": "Church of St Michael and All Saints"
+   },
+   "lat": 55.94323,
+   "lon": -3.20149,
+   "cats": [
+    "religion"
+   ],
+   "pop": 15,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.stmichaelandallsaints.org/",
+   "wikidata": "Q17570567",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/St._Michael_And_All_Saints%2C_Brougham_Street_-_geograph.org.uk_-_1322008.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "kim traynor",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Michael_And_All_Saints,_Brougham_Street_-_geograph.org.uk_-_1322008.jpg"
+   }
+  },
+  {
+   "id": "w303940377",
+   "name": {
+    "de": "Meadowbank & Willowbrae Church of Scotland",
+    "tr": "Meadowbank & Willowbrae Church of Scotland",
+    "en": "Holyrood Abbey Church"
+   },
+   "lat": 55.957,
+   "lon": -3.16403,
+   "cats": [
+    "religion"
+   ],
+   "pop": 15,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://meadowbank.church",
+   "wikidata": "Q5887124",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Holyrood_Abbey_Church.JPG/960px-Holyrood_Abbey_Church.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "User:Jonathan Oldenbuck",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Holyrood_Abbey_Church.JPG"
+   }
+  },
+  {
+   "id": "n390980594",
+   "name": {
+    "de": "Whinny Hill",
+    "tr": "Whinny Hill",
+    "en": "Whinny Hill"
+   },
+   "lat": 55.94809,
+   "lon": -3.15763,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 9,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12955835",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/10/Vegetated_hillside%2C_Whinny_Hill_-_geograph.org.uk_-_2352062.jpg",
+    "w": 800,
+    "h": 538,
+    "by": "N Chadwick",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vegetated_hillside,_Whinny_Hill_-_geograph.org.uk_-_2352062.jpg"
+   }
+  },
+  {
+   "id": "n442615638",
+   "name": {
+    "de": "Brassfounders Column",
+    "tr": "Brassfounders Column",
+    "en": "Brass Founders' Pillar"
+   },
+   "lat": 55.94602,
+   "lon": -3.1854,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 9,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q17812523",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Colonne_Brassfounders_%C3%89dimbourg_2.jpg/960px-Colonne_Brassfounders_%C3%89dimbourg_2.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Chabe01",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Colonne_Brassfounders_%C3%89dimbourg_2.jpg"
+   }
+  },
+  {
+   "id": "n1386210844",
+   "name": {
+    "de": "The Nether Hill",
+    "tr": "The Nether Hill",
+    "en": "Nether Hill"
+   },
+   "lat": 55.94256,
+   "lon": -3.16207,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 9,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q24640631",
+   "img": null
+  },
+  {
+   "id": "w8043028",
+   "name": {
+    "de": "Dunbar’s Close Garden",
+    "tr": "Dunbar's Close Garden",
+    "en": "Dunbar’s Close Garden"
+   },
+   "lat": 55.95215,
+   "lon": -3.17894,
+   "cats": [
+    "monument",
+    "park",
+    "nature"
+   ],
+   "pop": 9,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q13889055",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Dunbar%27s_Close_Garden_01.jpg/960px-Dunbar%27s_Close_Garden_01.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Sir Gawain",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dunbar%27s_Close_Garden_01.jpg"
+   }
+  },
+  {
+   "id": "w93234798",
+   "name": {
+    "de": "St Bernard's Well",
+    "tr": "St Bernard's Well",
+    "en": "St Bernard's Well"
+   },
+   "lat": 55.95528,
+   "lon": -3.21148,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 9,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q17570795",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/DSCN4168_St_Bernard%27s_Well_from_Dean_Gardens.jpg/960px-DSCN4168_St_Bernard%27s_Well_from_Dean_Gardens.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "AlasdairW",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DSCN4168_St_Bernard%27s_Well_from_Dean_Gardens.jpg"
+   }
+  },
+  {
+   "id": "r15334519",
+   "name": {
+    "de": "Regent Gardens",
+    "tr": "Regent Gardens",
+    "en": "Regent, Royal and Carlton Terrace Garden"
+   },
+   "lat": 55.95525,
+   "lon": -3.17712,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 9,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q39086712",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Regentgardens1.jpg/960px-Regentgardens1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Kleinzach",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Regentgardens1.jpg"
+   }
+  },
+  {
+   "id": "n36581493",
+   "name": {
+    "de": "Robert Viscount Melville",
+    "tr": "Robert Viscount Melville",
+    "en": "Statue of Robert Dundas, 2nd Viscount Melville"
+   },
+   "lat": 55.94966,
+   "lon": -3.21394,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q17570757",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Melvile_Street%2C_Robert_Dundas_Statue.jpg/960px-Melvile_Street%2C_Robert_Dundas_Statue.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "LordHarris",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Melvile_Street,_Robert_Dundas_Statue.jpg"
+   }
+  },
+  {
+   "id": "n258022776",
+   "name": {
+    "de": "Dunsapie Crag",
+    "tr": "Dunsapie Crag",
+    "en": "Dunsapie"
+   },
+   "lat": 55.94564,
+   "lon": -3.15116,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q31118007",
+   "img": null
+  },
+  {
+   "id": "n259860021",
+   "name": {
+    "de": "South Viewpoint",
+    "tr": "South Viewpoint",
+    "en": "South Viewpoint"
+   },
+   "lat": 55.95412,
+   "lon": -3.18085,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2265831081",
+   "name": {
+    "de": "Masons' Pillars",
+    "tr": "Masons' Pillars",
+    "en": "Mason's Pillars, The Meadows (West), Edinburgh"
+   },
+   "lat": 55.94202,
+   "lon": -3.20031,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q17791411",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Mason%27s_Pillars_-_east-most_pillar.jpg/960px-Mason%27s_Pillars_-_east-most_pillar.jpg",
+    "w": 800,
+    "h": 1356,
+    "by": "Mafrado",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mason%27s_Pillars_-_east-most_pillar.jpg"
+   }
+  },
+  {
+   "id": "n3798302141",
+   "name": {
+    "de": "Photo trail",
+    "tr": "Photo trail",
+    "en": "Photo trail"
+   },
+   "lat": 55.95277,
+   "lon": -3.19177,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4985235238",
+   "name": {
+    "de": "Number One",
+    "tr": "Number One",
+    "en": "Number One"
+   },
+   "lat": 55.953,
+   "lon": -3.18986,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.roccofortehotels.com/hotels-and-resorts/the-balmoral-hotel/dining/number-one/",
+   "wikidata": "Q92953520",
+   "img": null
+  },
+  {
+   "id": "n7183837999",
+   "name": {
+    "de": "Hideout Cafe",
+    "tr": "Hideout Cafe",
+    "en": "Hideout Cafe"
+   },
+   "lat": 55.94891,
+   "lon": -3.19387,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": "PH,Mo-Su 09:00-17:00",
+   "week": null,
+   "desc": null,
+   "web": "https://www.hideoutcafe.co.uk/",
+   "wikidata": "Q121626642",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Hideout_Cafe.tif/lossy-page1-960px-Hideout_Cafe.tif.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "GodeNehler",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hideout_Cafe.tif"
+   }
+  },
+  {
+   "id": "n9775076217",
+   "name": {
+    "de": "View over Dean Village",
+    "tr": "View over Dean Village",
+    "en": "View over Dean Village"
+   },
+   "lat": 55.95322,
+   "lon": -3.21456,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n10765920705",
+   "name": {
+    "de": "Hike to Arthurs Seat",
+    "tr": "Hike to Arthurs Seat",
+    "en": "Hike to Arthurs Seat"
+   },
+   "lat": 55.94463,
+   "lon": -3.15928,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w41299992",
+   "name": {
+    "de": "Gatehouse",
+    "tr": "Gatehouse",
+    "en": "Gatehouse"
+   },
+   "lat": 55.94852,
+   "lon": -3.19867,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q17569927",
+   "img": null
+  },
+  {
+   "id": "w98616658",
+   "name": {
+    "de": "Old Stockbridge Market Entrance",
+    "tr": "Old Stockbridge Market Entrance",
+    "en": "Stockbridge Market, St Stephen Place, Edinburgh"
+   },
+   "lat": 55.95796,
+   "lon": -3.2072,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q17812263",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/ab/City_of_Edinburgh_-_Stockbridge_Market%2C_St_Stephen_Place%2C_Edinburgh_-_20210929102240.jpeg",
+    "w": 800,
+    "h": 1067,
+    "by": "Digifriikki",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:City_of_Edinburgh_-_Stockbridge_Market,_St_Stephen_Place,_Edinburgh_-_20210929102240.jpeg"
+   }
+  },
+  {
+   "id": "w308919343",
+   "name": {
+    "de": "Catherine Sinclair Monument",
+    "tr": "Catherine Sinclair Monument",
+    "en": "Catherine Sinclair Monument"
+   },
+   "lat": 55.95317,
+   "lon": -3.20759,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q17570693",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Catherine_Sinclair_Monument%2C_North_Charlotte_Street_Edinburgh.jpg/960px-Catherine_Sinclair_Monument%2C_North_Charlotte_Street_Edinburgh.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Kim Traynor",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Catherine_Sinclair_Monument,_North_Charlotte_Street_Edinburgh.jpg"
+   }
+  },
+  {
+   "id": "w321129859",
+   "name": {
+    "de": "Burns Monument",
+    "tr": "Burns Monument",
+    "en": "Burns Monument"
+   },
+   "lat": 55.95344,
+   "lon": -3.17832,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q17570683",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Edinburgh_Burns_Monument_with_heather.JPG/960px-Edinburgh_Burns_Monument_with_heather.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "AlasdairW",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Edinburgh_Burns_Monument_with_heather.JPG"
+   }
+  },
+  {
+   "id": "w1434158740",
+   "name": {
+    "de": "Queen Victoria",
+    "tr": "Queen Victoria",
+    "en": "Statue of Queen Victoria"
+   },
+   "lat": 55.97071,
+   "lon": -3.17161,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q17811847",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Queen_Victoria_statue%2C_Leith.jpg/960px-Queen_Victoria_statue%2C_Leith.jpg",
+    "w": 800,
+    "h": 1202,
+    "by": "Stephencdickson",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Queen_Victoria_statue,_Leith.jpg"
+   }
+  }
+ ],
+ "fingerprint": "511cb2facdd6",
+ "updated": "2026-11-28"
+}

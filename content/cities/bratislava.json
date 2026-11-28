@@ -1,0 +1,3474 @@
+{
+ "slug": "bratislava",
+ "country": "SK",
+ "tz": "Europe/Bratislava",
+ "demo": false,
+ "name": {
+  "de": "Bratislava",
+  "tr": "Bratislava",
+  "en": "Bratislava"
+ },
+ "center": [
+  48.1485,
+  17.1087
+ ],
+ "pois": [
+  {
+   "id": "r22180338",
+   "name": {
+    "de": "Burg Bratislava",
+    "tr": "Bratislava Kalesi",
+    "en": "Bratislava Castle"
+   },
+   "lat": 48.14267,
+   "lon": 17.10046,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 100,
+   "visit": 120,
+   "hours": "Mo-Su 08:00-22:00",
+   "week": [
+    [
+     [
+      480,
+      1320
+     ]
+    ],
+    [
+     [
+      480,
+      1320
+     ]
+    ],
+    [
+     [
+      480,
+      1320
+     ]
+    ],
+    [
+     [
+      480,
+      1320
+     ]
+    ],
+    [
+     [
+      480,
+      1320
+     ]
+    ],
+    [
+     [
+      480,
+      1320
+     ]
+    ],
+    [
+     [
+      480,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.bratislava-hrad.sk/",
+   "wikidata": "Q593311",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Bratislava_-_Burg_%28a%29.JPG/960px-Bratislava_-_Burg_%28a%29.JPG",
+    "w": 800,
+    "h": 483,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bratislava_-_Burg_(a).JPG"
+   }
+  },
+  {
+   "id": "r16609274",
+   "name": {
+    "de": "Martinsdom",
+    "tr": "Aziz Martin Katedrali (Bratislava)",
+    "en": "Saint Martin's Cathedral"
+   },
+   "lat": 48.14198,
+   "lon": 17.10505,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 92,
+   "visit": 40,
+   "hours": "Mo-Sa 09:00-11:30,13:00-18:00; Su 13:45-16:30",
+   "week": [
+    [
+     [
+      540,
+      690
+     ],
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      690
+     ],
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      690
+     ],
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      690
+     ],
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      690
+     ],
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      690
+     ],
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      825,
+      990
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://dom.fara.sk/",
+   "wikidata": "Q239560",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Catedral_de_San_Mart%C3%ADn%2C_Bratislava%2C_Eslovaquia%2C_2020-02-01%2C_DD_48.jpg/960px-Catedral_de_San_Mart%C3%ADn%2C_Bratislava%2C_Eslovaquia%2C_2020-02-01%2C_DD_48.jpg",
+    "w": 800,
+    "h": 1425,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Catedral_de_San_Mart%C3%ADn,_Bratislava,_Eslovaquia,_2020-02-01,_DD_48.jpg"
+   }
+  },
+  {
+   "id": "w78068599",
+   "name": {
+    "de": "Palais Grassalkovich",
+    "tr": "Grasalkovičov palác",
+    "en": "Grassalkovich Palace"
+   },
+   "lat": 48.14919,
+   "lon": 17.10779,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 88,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q568640",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Palacio_Grassalkovich%2C_Bratislava%2C_Eslovaquia%2C_2020-02-01%2C_DD_24.jpg/960px-Palacio_Grassalkovich%2C_Bratislava%2C_Eslovaquia%2C_2020-02-01%2C_DD_24.jpg",
+    "w": 800,
+    "h": 260,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palacio_Grassalkovich,_Bratislava,_Eslovaquia,_2020-02-01,_DD_24.jpg"
+   }
+  },
+  {
+   "id": "w39962221",
+   "name": {
+    "de": "Sankt-Elisabeth-Kirche",
+    "tr": "Mavi Kilise",
+    "en": "Church of St. Elisabeth"
+   },
+   "lat": 48.14336,
+   "lon": 17.11674,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 89,
+   "visit": 40,
+   "hours": "Mo-Sa 06:50-07:35,17:30-19:00; Su 07:30-12:00,17:30-19:00",
+   "week": [
+    [
+     [
+      410,
+      455
+     ],
+     [
+      1050,
+      1140
+     ]
+    ],
+    [
+     [
+      410,
+      455
+     ],
+     [
+      1050,
+      1140
+     ]
+    ],
+    [
+     [
+      410,
+      455
+     ],
+     [
+      1050,
+      1140
+     ]
+    ],
+    [
+     [
+      410,
+      455
+     ],
+     [
+      1050,
+      1140
+     ]
+    ],
+    [
+     [
+      410,
+      455
+     ],
+     [
+      1050,
+      1140
+     ]
+    ],
+    [
+     [
+      410,
+      455
+     ],
+     [
+      1050,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      720
+     ],
+     [
+      1050,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://modrykostol.fara.sk/",
+   "wikidata": "Q579043",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Blue_Church%2C_Bratislava_02.jpg/960px-Blue_Church%2C_Bratislava_02.jpg",
+    "w": 800,
+    "h": 833,
+    "by": "Thomas Ledl",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Blue_Church,_Bratislava_02.jpg"
+   }
+  },
+  {
+   "id": "w354693300",
+   "name": {
+    "de": "Slowakische Nationalgalerie",
+    "tr": "Slovenská národná galéria",
+    "en": "Slovak National Gallery"
+   },
+   "lat": 48.14037,
+   "lon": 17.10853,
+   "cats": [
+    "museum"
+   ],
+   "pop": 78,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00; Th 12:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.sng.sk/bratislava",
+   "wikidata": "Q1744024",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/SNG20250403_092013.jpg/960px-SNG20250403_092013.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "MelchiorSK",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:SNG20250403_092013.jpg"
+   }
+  },
+  {
+   "id": "w43375091",
+   "name": {
+    "de": "Slavín",
+    "tr": "Slavín",
+    "en": "Slavín"
+   },
+   "lat": 48.1539,
+   "lon": 17.09959,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 80,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1553111",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Monumento_a_Slav%C3%ADn%2C_Bratislava%2C_Eslovaquia%2C_2020-02-01%2C_DD_13.jpg/960px-Monumento_a_Slav%C3%ADn%2C_Bratislava%2C_Eslovaquia%2C_2020-02-01%2C_DD_13.jpg",
+    "w": 800,
+    "h": 959,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Monumento_a_Slav%C3%ADn,_Bratislava,_Eslovaquia,_2020-02-01,_DD_13.jpg"
+   }
+  },
+  {
+   "id": "n514550585",
+   "name": {
+    "de": "Museum der Stadt Bratislava",
+    "tr": "Bratislava Şehir Müzesi",
+    "en": "Bratislava City Museum"
+   },
+   "lat": 48.14379,
+   "lon": 17.10875,
+   "cats": [
+    "museum"
+   ],
+   "pop": 71,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.muzeum.bratislava.sk/",
+   "wikidata": "Q1512466",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Bratislava-old_town_hall.jpg/960px-Bratislava-old_town_hall.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bratislava-old_town_hall.jpg"
+   }
+  },
+  {
+   "id": "w25127464",
+   "name": {
+    "de": "Zoologischer Garten Bratislava",
+    "tr": "Zoo Bratislava",
+    "en": "Bratislava Zoo"
+   },
+   "lat": 48.16435,
+   "lon": 17.06822,
+   "cats": [
+    "park"
+   ],
+   "pop": 73,
+   "visit": 45,
+   "hours": "Jan-Feb 09:00-16:00; Mar 09:00-18:00; Apr-Sep 09:00-19:00; Oct 09:00-18:00; Nov-Dec 09:00-16:00",
+   "week": [
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.zoobratislava.sk/",
+   "wikidata": "Q220232",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/White_Lion.jpg/960px-White_Lion.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Stano Novak",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:White_Lion.jpg"
+   }
+  },
+  {
+   "id": "n537665124",
+   "name": {
+    "de": "Michaelertor",
+    "tr": "Michael Kapısı",
+    "en": "Michael's Gate"
+   },
+   "lat": 48.14517,
+   "lon": 17.10674,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 79,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1717975",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Bratislava%2C_Michalsk%C3%A1_ve%C5%BEa%2C_Slovensko.jpg/960px-Bratislava%2C_Michalsk%C3%A1_ve%C5%BEa%2C_Slovensko.jpg",
+    "w": 800,
+    "h": 1235,
+    "by": "LMih",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bratislava,_Michalsk%C3%A1_ve%C5%BEa,_Slovensko.jpg"
+   }
+  },
+  {
+   "id": "w38539540",
+   "name": {
+    "de": "Franziskanerkirche",
+    "tr": "Kostol Zvestovania Pána",
+    "en": "Franciscan Church"
+   },
+   "lat": 48.14489,
+   "lon": 17.10836,
+   "cats": [
+    "religion"
+   ],
+   "pop": 69,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://frantiskani.sk/bratislava/",
+   "wikidata": "Q1450292",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Franti%C5%A1k%C3%A1nsky_kostol_prie%C4%8Delie.jpg/960px-Franti%C5%A1k%C3%A1nsky_kostol_prie%C4%8Delie.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Lure",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Franti%C5%A1k%C3%A1nsky_kostol_prie%C4%8Delie.jpg"
+   }
+  },
+  {
+   "id": "n1676876928",
+   "name": {
+    "de": "Múzeum židovskej kultúry",
+    "tr": "Múzeum židovskej kultúry",
+    "en": "Museum of Jewish Culture in Slovakia"
+   },
+   "lat": 48.14404,
+   "lon": 17.10352,
+   "cats": [
+    "museum"
+   ],
+   "pop": 60,
+   "visit": 90,
+   "hours": "Mo-Fr 11:00-17:00; Su 11:00-17:00",
+   "week": [
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.muzeum.sk/?obj=muzeum&ix=mzk_snm",
+   "wikidata": "Q15111363",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/%C5%BDigraiova_k%C3%BAria_1.jpg/960px-%C5%BDigraiova_k%C3%BAria_1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wizzard",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:%C5%BDigraiova_k%C3%BAria_1.jpg"
+   }
+  },
+  {
+   "id": "w77918493",
+   "name": {
+    "de": "Ortodoxná synagóga",
+    "tr": "Ortodoxná synagóga",
+    "en": "Orthodox synagogue in Bratislava"
+   },
+   "lat": 48.14694,
+   "lon": 17.11214,
+   "cats": [
+    "religion"
+   ],
+   "pop": 65,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.synagogue.sk/",
+   "wikidata": "Q7104511",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Orthodox_Synagogue%2C_Heydukova_street%2C_Bratislava.jpg/960px-Orthodox_Synagogue%2C_Heydukova_street%2C_Bratislava.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Kelovy",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Orthodox_Synagogue,_Heydukova_street,_Bratislava.jpg"
+   }
+  },
+  {
+   "id": "n4868660597",
+   "name": {
+    "de": "Lorenzertor",
+    "tr": "Laurinská brána",
+    "en": "Laurinc Gate"
+   },
+   "lat": 48.14401,
+   "lon": 17.1117,
+   "cats": [
+    "monument"
+   ],
+   "pop": 57,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1870194",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Laurinc_Gate-Bratislava_Slovakia.JPG/960px-Laurinc_Gate-Bratislava_Slovakia.JPG",
+    "w": 800,
+    "h": 531,
+    "by": "https://www.flickr.com/photos/jlascar/",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Laurinc_Gate-Bratislava_Slovakia.JPG"
+   }
+  },
+  {
+   "id": "w23936848",
+   "name": {
+    "de": "Sad Janka Kráľa",
+    "tr": "Sad Janka Kráľa",
+    "en": "Sad Janka Kráľa"
+   },
+   "lat": 48.13448,
+   "lon": 17.10992,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 60,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1509153",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Sad_Janka_Krala%2C_Bratislava%2C_Slovakia.JPG/960px-Sad_Janka_Krala%2C_Bratislava%2C_Slovakia.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Svetovid",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sad_Janka_Krala,_Bratislava,_Slovakia.JPG"
+   }
+  },
+  {
+   "id": "w346327688",
+   "name": {
+    "de": "Botanischer Garten",
+    "tr": "Botanická záhrada",
+    "en": "Botanical Garden"
+   },
+   "lat": 48.14617,
+   "lon": 17.07347,
+   "cats": [
+    "monument",
+    "park",
+    "nature"
+   ],
+   "pop": 57,
+   "visit": 60,
+   "hours": "Apr 01-Oct 31 Mo-Su 09:00-18:00; PH closed",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://uniba.sk/botanicka_zahrada/",
+   "wikidata": "Q4175880",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Botanic_Garden_of_Comenius_University.jpg/960px-Botanic_Garden_of_Comenius_University.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Pelex",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Botanic_Garden_of_Comenius_University.jpg"
+   }
+  },
+  {
+   "id": "r20292",
+   "name": {
+    "de": "Pressburger Waldpark",
+    "tr": "Bratislavský lesný park",
+    "en": "Bratislavský lesný park"
+   },
+   "lat": 48.21301,
+   "lon": 17.11374,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 57,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q899681",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Lanovka_zelezna_koliba.jpg/960px-Lanovka_zelezna_koliba.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wizzard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lanovka_zelezna_koliba.jpg"
+   }
+  },
+  {
+   "id": "w37492947",
+   "name": {
+    "de": "Palais Pálffy",
+    "tr": "Pálffyho palác",
+    "en": "Johann Pálffy Palace"
+   },
+   "lat": 48.14213,
+   "lon": 17.10716,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 57,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q662825",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/P%C3%A1lffyho_pal%C3%A1c_Pansk%C3%A1-2.jpg/960px-P%C3%A1lffyho_pal%C3%A1c_Pansk%C3%A1-2.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wizzard",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:P%C3%A1lffyho_pal%C3%A1c_Pansk%C3%A1-2.jpg"
+   }
+  },
+  {
+   "id": "w77937443",
+   "name": {
+    "de": "Palais Aspremont",
+    "tr": "Aspremontov letný palác",
+    "en": "Aspremont Palace"
+   },
+   "lat": 48.15039,
+   "lon": 17.11809,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 54,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3360956",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Aspremont_palace_03.jpg/960px-Aspremont_palace_03.jpg",
+    "w": 800,
+    "h": 527,
+    "by": "Zello",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aspremont_palace_03.jpg"
+   }
+  },
+  {
+   "id": "w243353518",
+   "name": {
+    "de": "Nikolaikirche",
+    "tr": "Kostol svätého Mikuláša",
+    "en": "St. Nicholas church"
+   },
+   "lat": 48.14307,
+   "lon": 17.1032,
+   "cats": [
+    "religion"
+   ],
+   "pop": 61,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4177964",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/St._Nicholas%27_Orthodox_Church%2C_Mikul%C3%A1%C5%A1ska_street%2C_Bratislava_05.jpg",
+    "w": 800,
+    "h": 1069,
+    "by": "Opticky klam~commonswiki",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Nicholas%27_Orthodox_Church,_Mikul%C3%A1%C5%A1ska_street,_Bratislava_05.jpg"
+   }
+  },
+  {
+   "id": "w5044350",
+   "name": {
+    "de": "Medická záhrada",
+    "tr": "Medická záhrada",
+    "en": "Medická záhrada"
+   },
+   "lat": 48.14985,
+   "lon": 17.11954,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 52,
+   "visit": 60,
+   "hours": "Apr-Oct Mo-Su 06:00-22:00; Nov-Mar Mo-Su 06:00-21:00",
+   "week": [
+    [
+     [
+      360,
+      1260
+     ]
+    ],
+    [
+     [
+      360,
+      1260
+     ]
+    ],
+    [
+     [
+      360,
+      1260
+     ]
+    ],
+    [
+     [
+      360,
+      1260
+     ]
+    ],
+    [
+     [
+      360,
+      1260
+     ]
+    ],
+    [
+     [
+      360,
+      1260
+     ]
+    ],
+    [
+     [
+      360,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q13442015",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Medic_Garden_with_flowers_in_Bratislava%2C_Bratislava_I_District.jpg/960px-Medic_Garden_with_flowers_in_Bratislava%2C_Bratislava_I_District.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Frettie",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Medic_Garden_with_flowers_in_Bratislava,_Bratislava_I_District.jpg"
+   }
+  },
+  {
+   "id": "w834800140",
+   "name": {
+    "de": "Verkehrsmuseum",
+    "tr": "Múzeum dopravy v Bratislave",
+    "en": "Museum of Transport"
+   },
+   "lat": 48.157,
+   "lon": 17.10577,
+   "cats": [
+    "museum"
+   ],
+   "pop": 56,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://stm-ke.sk/sk/pobocky/muzeum-dopravy-v-bratislave",
+   "wikidata": "Q4958040",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Bratislava_Transport_Museum%2C_48.jpg/960px-Bratislava_Transport_Museum%2C_48.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Random photos 1989",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bratislava_Transport_Museum,_48.jpg"
+   }
+  },
+  {
+   "id": "n1081848174",
+   "name": {
+    "de": "Koliba",
+    "tr": "Koliba",
+    "en": "Koliba"
+   },
+   "lat": 48.17007,
+   "lon": 17.10638,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 53,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q277852",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Hlavn%C3%A1_01.jpg/960px-Hlavn%C3%A1_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wizzard",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hlavn%C3%A1_01.jpg"
+   }
+  },
+  {
+   "id": "n4501752898",
+   "name": {
+    "de": "Podhradie",
+    "tr": "Podhradie",
+    "en": "Podhradie, Bratislava"
+   },
+   "lat": 48.14066,
+   "lon": 17.09643,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 52,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2244515",
+   "img": null
+  },
+  {
+   "id": "w123242235",
+   "name": {
+    "de": "Au Café",
+    "tr": "Au Café",
+    "en": "Au Café"
+   },
+   "lat": 48.13666,
+   "lon": 17.10927,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 51,
+   "visit": 75,
+   "hours": "Mo-Fr 00:00-01:00,10:00-24:00; Sa,Su 00:00-02:00,10:00-24:00",
+   "week": [
+    [
+     [
+      0,
+      60
+     ],
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      600,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.au-cafe.sk/",
+   "wikidata": "Q4181365",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Au_Caf%C3%A9_Bratislava.jpg/960px-Au_Caf%C3%A9_Bratislava.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Utilisateur Kustarova.tamara, mai 2008",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Au_Caf%C3%A9_Bratislava.jpg"
+   }
+  },
+  {
+   "id": "w468081086",
+   "name": {
+    "de": "Sky Park (Bratislava)",
+    "tr": "Sky Park",
+    "en": "Sky Park"
+   },
+   "lat": 48.14402,
+   "lon": 17.12629,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 65,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://skypark.sk/",
+   "wikidata": "Q97579154",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Sky_Park_Bratislava.jpg/960px-Sky_Park_Bratislava.jpg",
+    "w": 800,
+    "h": 540,
+    "by": "Dasomm",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sky_Park_Bratislava.jpg"
+   }
+  },
+  {
+   "id": "w485578750",
+   "name": {
+    "de": "Palais Palugyay (Pražská)",
+    "tr": "Paluďaiho palác",
+    "en": "Palugyay Palace"
+   },
+   "lat": 48.15526,
+   "lon": 17.1052,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 29,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.mzv.sk/",
+   "wikidata": "Q5422018",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Palugyayov_pal%C3%A1c_Pra%C5%BEsk%C3%A1_1.jpg/960px-Palugyayov_pal%C3%A1c_Pra%C5%BEsk%C3%A1_1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wizzard",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Palugyayov_pal%C3%A1c_Pra%C5%BEsk%C3%A1_1.jpg"
+   }
+  },
+  {
+   "id": "r207100",
+   "name": {
+    "de": "Palais Kutscherfeld",
+    "tr": "Kutscherfeldov palác",
+    "en": "Kutscherfeldov palác"
+   },
+   "lat": 48.1437,
+   "lon": 17.10763,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 29,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2047055",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Palais_Kutscherfeld_Bratislava.jpg/960px-Palais_Kutscherfeld_Bratislava.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Karl Gruber",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Kutscherfeld_Bratislava.jpg"
+   }
+  },
+  {
+   "id": "n13190444669",
+   "name": {
+    "de": "Vydrica",
+    "tr": "Vydrica",
+    "en": "Vydrica"
+   },
+   "lat": 48.14064,
+   "lon": 17.10278,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 27,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15614886",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Bratislava_castle_historical_picture.jpg",
+    "w": 800,
+    "h": 622,
+    "by": "Wikimedia Commons",
+    "lic": "Copyrighted free use",
+    "page": "https://commons.wikimedia.org/wiki/File:Bratislava_castle_historical_picture.jpg"
+   }
+  },
+  {
+   "id": "w39993548",
+   "name": {
+    "de": "Ganymed-Brunnen",
+    "tr": "Ganymedova fontána",
+    "en": "Ganymede's fountain, Bratislava"
+   },
+   "lat": 48.1422,
+   "lon": 17.10972,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 27,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12165965",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Bratislava_fontana_opera_SND.jpg/960px-Bratislava_fontana_opera_SND.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Viktor Oskar Tilgner (sculptor) - cc-by-3.0 Peter Zelizňák (photo)",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Bratislava_fontana_opera_SND.jpg"
+   }
+  },
+  {
+   "id": "w61398400",
+   "name": {
+    "de": "Slovenské plynárenské múzeum",
+    "tr": "Slovenské plynárenské múzeum",
+    "en": "Slovenské plynárenské múzeum"
+   },
+   "lat": 48.14331,
+   "lon": 17.13764,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-14:00",
+   "week": [
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.spp.sk/sk/vsetky-segmenty/o-spp/podporujeme/slovenske-plynarenske-muzeum/",
+   "wikidata": "Q12776297",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Slovensk%C3%A9_plyn%C3%A1rensk%C3%A9_m%C3%BAzeum_01.jpg/960px-Slovensk%C3%A9_plyn%C3%A1rensk%C3%A9_m%C3%BAzeum_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wizzard",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Slovensk%C3%A9_plyn%C3%A1rensk%C3%A9_m%C3%BAzeum_01.jpg"
+   }
+  },
+  {
+   "id": "w75070258",
+   "name": {
+    "de": "Kostol sv. Ladislava",
+    "tr": "Kostol sv. Ladislava",
+    "en": "Church of St Ladislaus, Bratislava"
+   },
+   "lat": 48.14554,
+   "lon": 17.11317,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://dom.fara.sk/sk/",
+   "wikidata": "Q616825",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Kostol_sv_Ladislava01.jpg/960px-Kostol_sv_Ladislava01.jpg",
+    "w": 800,
+    "h": 904,
+    "by": "Lure",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kostol_sv_Ladislava01.jpg"
+   }
+  },
+  {
+   "id": "w81008814",
+   "name": {
+    "de": "Horský park",
+    "tr": "Horský park",
+    "en": "Horský park"
+   },
+   "lat": 48.15789,
+   "lon": 17.09052,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 27,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12767041",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Horsk%C3%BD_park.JPG/960px-Horsk%C3%BD_park.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Bratislavcan85",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Horsk%C3%BD_park.JPG"
+   }
+  },
+  {
+   "id": "w88357772",
+   "name": {
+    "de": "Jakobskapelle",
+    "tr": "kaplnka sv. Jakuba",
+    "en": "St. James' Chapel"
+   },
+   "lat": 48.14467,
+   "lon": 17.11213,
+   "cats": [
+    "history"
+   ],
+   "pop": 50,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3545439",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Bratislava_SNP_Square_Saint_Jacob_Chapel_LQ1.jpg/960px-Bratislava_SNP_Square_Saint_Jacob_Chapel_LQ1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Brutalhovno",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bratislava_SNP_Square_Saint_Jacob_Chapel_LQ1.jpg"
+   }
+  },
+  {
+   "id": "r161665",
+   "name": {
+    "de": "Palais Motešický",
+    "tr": "Palác Motešických",
+    "en": "Palác Motešických"
+   },
+   "lat": 48.14306,
+   "lon": 17.11037,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 27,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2047119",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/54/Palac_motesickych_2011.jpg",
+    "w": 800,
+    "h": 930,
+    "by": "Pepee1",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Palac_motesickych_2011.jpg"
+   }
+  },
+  {
+   "id": "r5893240",
+   "name": {
+    "de": "Slowakisches Nationalmuseum",
+    "tr": "Slovenské národné múzeum",
+    "en": "Slovak National Museum"
+   },
+   "lat": 48.14029,
+   "lon": 17.11344,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Jan-Dec Tu-Fr 09:00-17:00; Jul-Aug Tu-Fr 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.snm.sk/?prirodovedne-muzeum-uvodna-stranka",
+   "wikidata": "Q13418877",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/BA-riverfront-06.jpg/960px-BA-riverfront-06.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wizzard",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:BA-riverfront-06.jpg"
+   }
+  },
+  {
+   "id": "w10117977",
+   "name": {
+    "de": "Regierungsamt der Slowakischen Republik",
+    "tr": "Úrad vlády Slovenskej republiky",
+    "en": "Office of the Government of the Slovak Republic"
+   },
+   "lat": 48.15245,
+   "lon": 17.1095,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 55,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.government.gov.sk",
+   "wikidata": "Q921212",
+   "img": null
+  },
+  {
+   "id": "n1082336264",
+   "name": {
+    "de": "Mühlau",
+    "tr": "Nivy",
+    "en": "Nivy"
+   },
+   "lat": 48.15174,
+   "lon": 17.13143,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 48,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12772555",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Bratislava_Mlynsk%C3%A9_Nivy_02.jpg/960px-Bratislava_Mlynsk%C3%A9_Nivy_02.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Wizzard",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Bratislava_Mlynsk%C3%A9_Nivy_02.jpg"
+   }
+  },
+  {
+   "id": "n10296120498",
+   "name": {
+    "de": "Uhrenmuseum",
+    "tr": "Múzeum hodín",
+    "en": "Museum of Clocks"
+   },
+   "lat": 48.14228,
+   "lon": 17.10399,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Apr-Oct Th-Su 11:00-18:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://muzeumbratislava.sk/dom-u-dobreho-pastiera",
+   "wikidata": "Q11787270",
+   "img": null
+  },
+  {
+   "id": "w4996039",
+   "name": {
+    "de": "Grassalkovichgarten",
+    "tr": "Grasalkovičova záhrada",
+    "en": "Grasalkovičova záhrada"
+   },
+   "lat": 48.15047,
+   "lon": 17.10821,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 24,
+   "visit": 60,
+   "hours": "Nov-Mar Mo-Su 06:00-20:00; Apr-Oct Mo-Su 06:00-21:00",
+   "week": [
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ],
+    [
+     [
+      360,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q29789904",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Grasalkovicov_zahrada_kvetinova.JPG/960px-Grasalkovicov_zahrada_kvetinova.JPG",
+    "w": 800,
+    "h": 526,
+    "by": "Tradinge",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grasalkovicov_zahrada_kvetinova.JPG"
+   }
+  },
+  {
+   "id": "w24863931",
+   "name": {
+    "de": "Kostol Povýšenia Svätého kríža",
+    "tr": "Kostol Povýšenia Svätého kríža",
+    "en": "Kostol Povýšenia svätého Kríža"
+   },
+   "lat": 48.12804,
+   "lon": 17.09876,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://daliborko.sk/",
+   "wikidata": "Q12769550",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/KOSTOL_POVYSENIA_SVATEHO_KRIZA.JPG/960px-KOSTOL_POVYSENIA_SVATEHO_KRIZA.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Vladimír Karfík",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:KOSTOL_POVYSENIA_SVATEHO_KRIZA.JPG"
+   }
+  },
+  {
+   "id": "w45496678",
+   "name": {
+    "de": "Klosterkirche St. Stephan",
+    "tr": "Kostol svätého Štefana",
+    "en": "Church of St Stephen the King, Bratislava"
+   },
+   "lat": 48.14544,
+   "lon": 17.10508,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.kapucini.sk/bratislava/kostol",
+   "wikidata": "Q12769588",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/%C5%BDupn%C3%A9_n%C3%A1mestie_BA_5.jpg/960px-%C5%BDupn%C3%A9_n%C3%A1mestie_BA_5.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wizzard",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:%C5%BDupn%C3%A9_n%C3%A1mestie_BA_5.jpg"
+   }
+  },
+  {
+   "id": "w75219636",
+   "name": {
+    "de": "Blumenthaler Kirche",
+    "tr": "Kostol Nanebovzatia Panny Márie",
+    "en": "Blumenthal Church"
+   },
+   "lat": 48.15296,
+   "lon": 17.11903,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.blumental.sk/",
+   "wikidata": "Q12030317",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Bratislava_-_Blumenthaler_Kirche.JPG/960px-Bratislava_-_Blumenthaler_Kirche.JPG",
+    "w": 800,
+    "h": 1312,
+    "by": "C.Stadler/Bwag (talk / email)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bratislava_-_Blumenthaler_Kirche.JPG"
+   }
+  },
+  {
+   "id": "w90959701",
+   "name": {
+    "de": "Karácsonyiho palác",
+    "tr": "Karácsonyiho palác",
+    "en": "Karácsonyiho palác, Bratislava"
+   },
+   "lat": 48.15113,
+   "lon": 17.10711,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 24,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q13421879",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Kar%C3%A1csonyiho_pal%C3%A1c-2.jpg/960px-Kar%C3%A1csonyiho_pal%C3%A1c-2.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wizzard",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Kar%C3%A1csonyiho_pal%C3%A1c-2.jpg"
+   }
+  },
+  {
+   "id": "r7245594",
+   "name": {
+    "de": "Palais der Ungarischen Königlichen Kammer",
+    "tr": "Palác Uhorskej kráľovskej komory",
+    "en": "Palace of the Royal Hungarian Diet"
+   },
+   "lat": 48.14392,
+   "lon": 17.10626,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 24,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12773339",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Pal%C3%A1c_Uhorskej_kr%C3%A1%C4%BEovskej_komory.jpg/960px-Pal%C3%A1c_Uhorskej_kr%C3%A1%C4%BEovskej_komory.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wizzard",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1c_Uhorskej_kr%C3%A1%C4%BEovskej_komory.jpg"
+   }
+  },
+  {
+   "id": "r12595737",
+   "name": {
+    "de": "Palais Zichy",
+    "tr": "Zichyho palác",
+    "en": "Zichy palace"
+   },
+   "lat": 48.1431,
+   "lon": 17.10612,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 24,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2047232",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Zichy_Palace_Bratislava.jpg/960px-Zichy_Palace_Bratislava.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wizzard",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Zichy_Palace_Bratislava.jpg"
+   }
+  },
+  {
+   "id": "r15503959",
+   "name": {
+    "de": "Bratislavský downtown",
+    "tr": "Bratislavský downtown",
+    "en": "Downtown Bratislava"
+   },
+   "lat": 48.1433,
+   "lon": 17.12548,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q97041371",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Bratislava_skyline_20042023.jpg/960px-Bratislava_skyline_20042023.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "MarkBA",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bratislava_skyline_20042023.jpg"
+   }
+  },
+  {
+   "id": "w74740072",
+   "name": {
+    "de": "Katedrálny chrám povýšenia Svätého kríža",
+    "tr": "Katedrálny chrám povýšenia Svätého kríža",
+    "en": "Katedrálny chrám povýšenia Svätého kríža"
+   },
+   "lat": 48.1479,
+   "lon": 17.12134,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 46,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2397640",
+   "img": null
+  },
+  {
+   "id": "w89571453",
+   "name": {
+    "de": "Dreifaltigkeitskirche (Hl. Johannes von Matha)",
+    "tr": "Kostol svätého Jána z Mathy",
+    "en": "Kostol svätého Jána z Mathy"
+   },
+   "lat": 48.14619,
+   "lon": 17.10662,
+   "cats": [
+    "religion"
+   ],
+   "pop": 49,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q928414",
+   "img": null
+  },
+  {
+   "id": "n7281218618",
+   "name": {
+    "de": "Kapelle des Leibes Christi",
+    "tr": "Kaplnka Kristovho tela",
+    "en": "Corpus Christi chapel in Bratislava"
+   },
+   "lat": 48.14242,
+   "lon": 17.10817,
+   "cats": [
+    "religion"
+   ],
+   "pop": 21,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12768886",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Kaplnka_Kristovho_tela01.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Lure",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kaplnka_Kristovho_tela01.jpg"
+   }
+  },
+  {
+   "id": "w5215299",
+   "name": {
+    "de": "Markthalle",
+    "tr": "Tržnica",
+    "en": "Market Hall"
+   },
+   "lat": 48.15742,
+   "lon": 17.12605,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 21,
+   "visit": 45,
+   "hours": "Mo-Fr 06:00-18:00; Sa 06:00-14:00",
+   "week": [
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      1080
+     ]
+    ],
+    [
+     [
+      360,
+      840
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.ekovps.sk/strediska/trznica",
+   "wikidata": "Q13537584",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Nov%C3%A1_tr%C5%BEnica_%28Bratislava%29_-_poh%C4%BEad_na_hlavn%C3%BD_vstup.JPG/960px-Nov%C3%A1_tr%C5%BEnica_%28Bratislava%29_-_poh%C4%BEad_na_hlavn%C3%BD_vstup.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Ivushka84",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Nov%C3%A1_tr%C5%BEnica_(Bratislava)_-_poh%C4%BEad_na_hlavn%C3%BD_vstup.JPG"
+   }
+  },
+  {
+   "id": "w27280677",
+   "name": {
+    "de": "Leberfinger",
+    "tr": "Leberfinger",
+    "en": "Leberfinger"
+   },
+   "lat": 48.13657,
+   "lon": 17.10762,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 21,
+   "visit": 75,
+   "hours": "Mo-Su 10:00-24:00",
+   "week": [
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.leberfinger.sk/",
+   "wikidata": "Q13429866",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Leberfinger_1.jpg/960px-Leberfinger_1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wizzard",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Leberfinger_1.jpg"
+   }
+  },
+  {
+   "id": "w28187595",
+   "name": {
+    "de": "Kirche Maria Schnee",
+    "tr": "Panny Márie Snežnej",
+    "en": "Kostol Panny Márie Snežnej"
+   },
+   "lat": 48.15777,
+   "lon": 17.09872,
+   "cats": [
+    "religion"
+   ],
+   "pop": 21,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12769549",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Kostol_Panny_Marie_Sneznej01.jpg/960px-Kostol_Panny_Marie_Sneznej01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Lure",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kostol_Panny_Marie_Sneznej01.jpg"
+   }
+  },
+  {
+   "id": "w56305171",
+   "name": {
+    "de": "Csákyho Palác",
+    "tr": "Csákyho Palác",
+    "en": "Csákyho Palác"
+   },
+   "lat": 48.142,
+   "lon": 17.11472,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 21,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12781371",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/%C5%A0t%C3%BArova_16.jpg/960px-%C5%A0t%C3%BArova_16.jpg",
+    "w": 800,
+    "h": 733,
+    "by": "Wizzard (talk)",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:%C5%A0t%C3%BArova_16.jpg"
+   }
+  },
+  {
+   "id": "w56341135",
+   "name": {
+    "de": "Nesterpalast",
+    "tr": "Nesterov palác",
+    "en": "Nester's Palace"
+   },
+   "lat": 48.14081,
+   "lon": 17.10668,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 21,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11130781",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Nesterov_pal%C3%A1c_1.jpg/960px-Nesterov_pal%C3%A1c_1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wizzard",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Nesterov_pal%C3%A1c_1.jpg"
+   }
+  },
+  {
+   "id": "w58373517",
+   "name": {
+    "de": "Pálfiho palác",
+    "tr": "Pálfiho palác",
+    "en": "Palffy palace"
+   },
+   "lat": 48.14499,
+   "lon": 17.10098,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 45,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7264050",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/P%C3%A1lfiho_pal%C3%A1c_na_Z%C3%A1mockej_1.jpg/960px-P%C3%A1lfiho_pal%C3%A1c_na_Z%C3%A1mockej_1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wizzard",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:P%C3%A1lfiho_pal%C3%A1c_na_Z%C3%A1mockej_1.jpg"
+   }
+  },
+  {
+   "id": "w58376727",
+   "name": {
+    "de": "Georgievitsov palác",
+    "tr": "Georgievitsov palác",
+    "en": "Georgievitsov palác"
+   },
+   "lat": 48.14795,
+   "lon": 17.10275,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 21,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12766318",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Georgievtsov_pal%C3%A1c_3.jpg/960px-Georgievtsov_pal%C3%A1c_3.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wizzard",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Georgievtsov_pal%C3%A1c_3.jpg"
+   }
+  },
+  {
+   "id": "w77918570",
+   "name": {
+    "de": "Kostol Navštívenia Panny Márie",
+    "tr": "Kostol Navštívenia Panny Márie",
+    "en": "Kostol Navštívenia Panny Márie a kláštor Milosrdných bratov"
+   },
+   "lat": 48.14603,
+   "lon": 17.11045,
+   "cats": [
+    "religion"
+   ],
+   "pop": 21,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12769548",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Kostol_Nav%C5%A1t%C3%ADvenia_Panny_M%C3%A1rie_02.jpg/960px-Kostol_Nav%C5%A1t%C3%ADvenia_Panny_M%C3%A1rie_02.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Lure",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kostol_Nav%C5%A1t%C3%ADvenia_Panny_M%C3%A1rie_02.jpg"
+   }
+  },
+  {
+   "id": "w78147568",
+   "name": {
+    "de": "Pisztoryho palác",
+    "tr": "Pisztoryho palác",
+    "en": "Pisztory Palace"
+   },
+   "lat": 48.15229,
+   "lon": 17.10623,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 21,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12773881",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Palacio_Pisztory%2C_Bratislava%2C_Eslovaquia%2C_2020-02-01%2C_DD_79.jpg/960px-Palacio_Pisztory%2C_Bratislava%2C_Eslovaquia%2C_2020-02-01%2C_DD_79.jpg",
+    "w": 800,
+    "h": 503,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palacio_Pisztory,_Bratislava,_Eslovaquia,_2020-02-01,_DD_79.jpg"
+   }
+  },
+  {
+   "id": "w81008786",
+   "name": {
+    "de": "Borovicový lesík",
+    "tr": "Borovicový lesík",
+    "en": "Borovicový lesík"
+   },
+   "lat": 48.15451,
+   "lon": 17.09325,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 21,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20860256",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Borovicov%C3%BD_les%C3%ADk_05.jpg/960px-Borovicov%C3%BD_les%C3%ADk_05.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wizzard",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Borovicov%C3%BD_les%C3%ADk_05.jpg"
+   }
+  },
+  {
+   "id": "w89570465",
+   "name": {
+    "de": "Vodná veža",
+    "tr": "Vodná veža",
+    "en": "Water Tower"
+   },
+   "lat": 48.14029,
+   "lon": 17.10087,
+   "cats": [
+    "history"
+   ],
+   "pop": 21,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q14031313",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Vodn%C3%A1_ve%C5%BEa_01.jpg/960px-Vodn%C3%A1_ve%C5%BEa_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Lure",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vodn%C3%A1_ve%C5%BEa_01.jpg"
+   }
+  },
+  {
+   "id": "w378574918",
+   "name": {
+    "de": "UFO",
+    "tr": "UFO",
+    "en": "UFO"
+   },
+   "lat": 48.13687,
+   "lon": 17.10458,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 40,
+   "visit": 75,
+   "hours": "Mo-Su 10:00-23:00",
+   "week": [
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.u-f-o.sk/",
+   "wikidata": "Q17513752",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/UFO_2.jpg/960px-UFO_2.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Krackerlack",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:UFO_2.jpg"
+   }
+  },
+  {
+   "id": "w474149050",
+   "name": {
+    "de": "Palais Esterhazy",
+    "tr": "Eszterházyho palác",
+    "en": "Eszterházyho palác"
+   },
+   "lat": 48.14356,
+   "lon": 17.10446,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 21,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12765471",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Esterh%C3%A1zyho_pal%C3%A1c_Kapitulsk%C3%A1.jpg/960px-Esterh%C3%A1zyho_pal%C3%A1c_Kapitulsk%C3%A1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wizzard",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Esterh%C3%A1zyho_pal%C3%A1c_Kapitulsk%C3%A1.jpg"
+   }
+  },
+  {
+   "id": "r4686767",
+   "name": {
+    "de": "Habermayerov palác",
+    "tr": "Habermayerov palác",
+    "en": "Habermayerov palác"
+   },
+   "lat": 48.14815,
+   "lon": 17.104,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 21,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12766648",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Habermayerov_pal%C3%A1c_1.jpg/960px-Habermayerov_pal%C3%A1c_1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wizzard",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Habermayerov_pal%C3%A1c_1.jpg"
+   }
+  },
+  {
+   "id": "r10811261",
+   "name": {
+    "de": "Čákiho Palast",
+    "tr": "Čákiho palác",
+    "en": "Csákyho palác"
+   },
+   "lat": 48.14139,
+   "lon": 17.1059,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 21,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q13371022",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Cs%C3%A1kyho_pal%C3%A1c_Pansk%C3%A1.jpg/960px-Cs%C3%A1kyho_pal%C3%A1c_Pansk%C3%A1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wizzard",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Cs%C3%A1kyho_pal%C3%A1c_Pansk%C3%A1.jpg"
+   }
+  },
+  {
+   "id": "n14184364946",
+   "name": {
+    "de": "Kostol Najsvätejšej Trojice",
+    "tr": "Kostol Najsvätejšej Trojice",
+    "en": "Kostol Najsvätejšej Trojice"
+   },
+   "lat": 48.14036,
+   "lon": 17.09765,
+   "cats": [
+    "religion"
+   ],
+   "pop": 37,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://podhradie.fara.sk/",
+   "wikidata": "Q12769536",
+   "img": null
+  },
+  {
+   "id": "w23750172",
+   "name": {
+    "de": "Veľký evanjelický kostol",
+    "tr": "Veľký evanjelický kostol",
+    "en": "Veľký evanjelický kostol"
+   },
+   "lat": 48.14758,
+   "lon": 17.10548,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.velkykostol.sk/",
+   "wikidata": "Q18552941",
+   "img": null
+  },
+  {
+   "id": "n437135671",
+   "name": {
+    "de": "Musikmuseum",
+    "tr": "Hudobné múzeum SNM",
+    "en": "Music Museum Bratislava"
+   },
+   "lat": 48.14352,
+   "lon": 17.10214,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.snm.sk/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n535282856",
+   "name": {
+    "de": "Slovenské olympijské a športové múzeum",
+    "tr": "Slovenské olympijské a športové múzeum",
+    "en": "Slovenské olympijské a športové múzeum"
+   },
+   "lat": 48.16697,
+   "lon": 17.13967,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n579786863",
+   "name": {
+    "de": "Múzeum polície Slovenskej republiky",
+    "tr": "Múzeum polície Slovenskej republiky",
+    "en": "Múzeum polície Slovenskej republiky"
+   },
+   "lat": 48.15009,
+   "lon": 17.10655,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu-Fr 10:00-14:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.minv.sk/?muzeum-policie-slovenskej-republiky",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n791382213",
+   "name": {
+    "de": "Kramer Berg",
+    "tr": "Kramáre",
+    "en": "Kramáre"
+   },
+   "lat": 48.16793,
+   "lon": 17.09005,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 17,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12769680",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Kramare_4.jpg/960px-Kramare_4.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wizzard",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Kramare_4.jpg"
+   }
+  },
+  {
+   "id": "n1502767394",
+   "name": {
+    "de": "Galéria RD 21",
+    "tr": "Galéria RD 21",
+    "en": "Galéria RD 21"
+   },
+   "lat": 48.14142,
+   "lon": 17.08955,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "We-Sa 11:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.gallery21-fineart.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1736081944",
+   "name": {
+    "de": "Galéria SVÚ",
+    "tr": "Galéria SVÚ",
+    "en": "Galéria SVÚ"
+   },
+   "lat": 48.14097,
+   "lon": 17.11738,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu-Su 12:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.svu.sk/index.php?rain=sk/content/21",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1736089065",
+   "name": {
+    "de": "SODA Gallery",
+    "tr": "SODA Gallery",
+    "en": "SODA Gallery"
+   },
+   "lat": 48.14461,
+   "lon": 17.10194,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.sodagallery.sk/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2968017756",
+   "name": {
+    "de": "Múzeum zločinov a obetí komunizmu",
+    "tr": "Múzeum zločinov a obetí komunizmu",
+    "en": "Museum of crimes and victims of communism"
+   },
+   "lat": 48.15397,
+   "lon": 17.10968,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4501752897",
+   "name": {
+    "de": "Krásna Ves",
+    "tr": "Krásna Ves",
+    "en": "Krásna Ves"
+   },
+   "lat": 48.14777,
+   "lon": 17.1103,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 17,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q13425621",
+   "img": null
+  },
+  {
+   "id": "n8936108028",
+   "name": {
+    "de": "Slovenské múzeum dizajnu",
+    "tr": "Slovenské múzeum dizajnu",
+    "en": "Slovak Museum of Design"
+   },
+   "lat": 48.14921,
+   "lon": 17.11432,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu-Su 14:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://scd.sk/slovenske-muzeum-dizajnu/",
+   "wikidata": "Q123050686",
+   "img": null
+  },
+  {
+   "id": "n9653745041",
+   "name": {
+    "de": "Glass Art Gallery Design SIMONE",
+    "tr": "Glass Art Gallery Design SIMONE",
+    "en": "Glass Art Gallery Design SIMONE"
+   },
+   "lat": 48.14921,
+   "lon": 17.11266,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Fr 11:00-18:00",
+   "week": [
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w22491952",
+   "name": {
+    "de": "Park Račianske mýto",
+    "tr": "Park Račianske mýto",
+    "en": "Park Račianske mýto"
+   },
+   "lat": 48.15879,
+   "lon": 17.11875,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12773419",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Statue_Ra%C4%8Dianske_m%C3%BDto_Bratislava.JPG/960px-Statue_Ra%C4%8Dianske_m%C3%BDto_Bratislava.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Mike Gogulski",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Statue_Ra%C4%8Dianske_m%C3%BDto_Bratislava.JPG"
+   }
+  },
+  {
+   "id": "w58373110",
+   "name": {
+    "de": "Múzeum Jána Cikkera",
+    "tr": "Múzeum Jána Cikkera",
+    "en": "Múzeum Jána Cikkera"
+   },
+   "lat": 48.14506,
+   "lon": 17.09302,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.jan-cikker.org/muzeum.html",
+   "wikidata": "Q123014174",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Bratislava-Old_Town%2C_Slovakia_-_panoramio_%2850%29.jpg/960px-Bratislava-Old_Town%2C_Slovakia_-_panoramio_%2850%29.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Luboš Holič",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bratislava-Old_Town,_Slovakia_-_panoramio_(50).jpg"
+   }
+  },
+  {
+   "id": "w58374437",
+   "name": {
+    "de": "Múzeum Janka Jesenského",
+    "tr": "Múzeum Janka Jesenského",
+    "en": "Múzeum Janka Jesenského"
+   },
+   "lat": 48.15077,
+   "lon": 17.10346,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w75070305",
+   "name": {
+    "de": "Kostol sv. Alžbety",
+    "tr": "Kostol sv. Alžbety",
+    "en": "Kostol sv. Alžbety"
+   },
+   "lat": 48.14663,
+   "lon": 17.11424,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.alzbetinky.sk/",
+   "wikidata": "Q1470092",
+   "img": null
+  },
+  {
+   "id": "w80974959",
+   "name": {
+    "de": "Stanica konskej železnice",
+    "tr": "Stanica konskej železnice",
+    "en": "Stanica konskej železnice"
+   },
+   "lat": 48.15602,
+   "lon": 17.12491,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q112088042",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Konsk%C3%A1_%C5%BEeleznica.jpg/960px-Konsk%C3%A1_%C5%BEeleznica.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wizzard",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Konsk%C3%A1_%C5%BEeleznica.jpg"
+   }
+  },
+  {
+   "id": "w81008747",
+   "name": {
+    "de": "Parčík pri Avione",
+    "tr": "Parčík pri Avione",
+    "en": "Parčík pri Avione"
+   },
+   "lat": 48.15137,
+   "lon": 17.11842,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q26833010",
+   "img": null
+  },
+  {
+   "id": "w1041062892",
+   "name": {
+    "de": "Prüger-Wallnerova záhrada",
+    "tr": "Prüger-Wallnerova záhrada",
+    "en": "Prüger-Wallnerova záhrada"
+   },
+   "lat": 48.157,
+   "lon": 17.09675,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": "Oct-Mar Mo-Su 08:00-18:00; Apr-Sep Mo-Su 08:00-20:00",
+   "week": [
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://bratislava.sk/zivotne-prostredie-a-vystavba/zelen/udrzba-a-tvorba-zelene/parky-a-zahrady/pr%C3%BCger-wallnerova-zahrada",
+   "wikidata": "Q29789905",
+   "img": null
+  },
+  {
+   "id": "w81008969",
+   "name": {
+    "de": "Kochova záhrada",
+    "tr": "Kochova záhrada",
+    "en": "Kochova záhrada"
+   },
+   "lat": 48.1463,
+   "lon": 17.0945,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 15,
+   "visit": 60,
+   "hours": "Mar-Nov 09:00-20:00; Dec-Feb off",
+   "week": [
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12769233",
+   "img": null
+  },
+  {
+   "id": "w85178199",
+   "name": {
+    "de": "Kačacia fontána",
+    "tr": "Kačacia fontána",
+    "en": "Kačacia fontána"
+   },
+   "lat": 48.14169,
+   "lon": 17.11612,
+   "cats": [
+    "monument"
+   ],
+   "pop": 15,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18006778",
+   "img": null
+  },
+  {
+   "id": "w58375646",
+   "name": {
+    "de": "Neogotický dom",
+    "tr": "Neogotický dom",
+    "en": "Neogotický dom"
+   },
+   "lat": 48.14857,
+   "lon": 17.10123,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 14,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12765428",
+   "img": null
+  },
+  {
+   "id": "w77937306",
+   "name": {
+    "de": "Nový evanjelický kostol",
+    "tr": "Nový evanjelický kostol",
+    "en": "Nový evanjelický kostol"
+   },
+   "lat": 48.15633,
+   "lon": 17.12211,
+   "cats": [
+    "religion"
+   ],
+   "pop": 14,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18533563",
+   "img": null
+  },
+  {
+   "id": "n5973552453",
+   "name": {
+    "de": "Dunajská štvrť",
+    "tr": "Dunajská štvrť",
+    "en": "Dunajská štvrť"
+   },
+   "lat": 48.14339,
+   "lon": 17.11986,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 12,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12771419",
+   "img": null
+  },
+  {
+   "id": "w77918828",
+   "name": {
+    "de": "Kalvínsky kostol",
+    "tr": "Kalvínsky kostol",
+    "en": "Kalvínsky kostol"
+   },
+   "lat": 48.14617,
+   "lon": 17.10928,
+   "cats": [
+    "religion"
+   ],
+   "pop": 12,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://refba.sk/sk/kostol",
+   "wikidata": "Q19724879",
+   "img": null
+  },
+  {
+   "id": "n1082386910",
+   "name": {
+    "de": "Vtáčnik",
+    "tr": "Vtáčnik",
+    "en": "Vtáčnik"
+   },
+   "lat": 48.16826,
+   "lon": 17.11802,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 10,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12778878",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Vt%C3%A1%C4%8Dnik_09.jpg/960px-Vt%C3%A1%C4%8Dnik_09.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wizzard",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vt%C3%A1%C4%8Dnik_09.jpg"
+   }
+  },
+  {
+   "id": "n4356660204",
+   "name": {
+    "de": "Stráže",
+    "tr": "Stráže",
+    "en": "Stráže"
+   },
+   "lat": 48.16311,
+   "lon": 17.10903,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 10,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q24192856",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Pod_Str%C3%A1%C5%BEami_01.jpg/960px-Pod_Str%C3%A1%C5%BEami_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wizzard",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pod_Str%C3%A1%C5%BEami_01.jpg"
+   }
+  },
+  {
+   "id": "n4365372680",
+   "name": {
+    "de": "Alt-Rosenheim",
+    "tr": "Starý Ružinov",
+    "en": "Starý Ružinov"
+   },
+   "lat": 48.15621,
+   "lon": 17.13823,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 10,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q21995105",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Bajzova_street_Bratislava1.jpg/960px-Bajzova_street_Bratislava1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wikimedia Commons",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Bajzova_street_Bratislava1.jpg"
+   }
+  },
+  {
+   "id": "n5020349279",
+   "name": {
+    "de": "Pokrok",
+    "tr": "Pokrok",
+    "en": "Pokrok"
+   },
+   "lat": 48.16226,
+   "lon": 17.12161,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 10,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12777142",
+   "img": null
+  },
+  {
+   "id": "n5328766328",
+   "name": {
+    "de": "Päťsto bytov",
+    "tr": "Päťsto bytov",
+    "en": "Päťsto bytov"
+   },
+   "lat": 48.14983,
+   "lon": 17.12851,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 10,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q21995097",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Sv%C3%A4toplukova%2C_Bratislava.jpg/960px-Sv%C3%A4toplukova%2C_Bratislava.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wizzard",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sv%C3%A4toplukova,_Bratislava.jpg"
+   }
+  },
+  {
+   "id": "r22180341",
+   "name": {
+    "de": "Leopoldova brána",
+    "tr": "Leopoldova brána",
+    "en": "Leopold's gate"
+   },
+   "lat": 48.14135,
+   "lon": 17.09967,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q112086195",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Bratislavskyhrad10.jpg/960px-Bratislavskyhrad10.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Lure",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bratislavskyhrad10.jpg"
+   }
+  }
+ ],
+ "fingerprint": "eaef64115eaa",
+ "updated": "2026-11-28"
+}

@@ -1,0 +1,2450 @@
+{
+ "slug": "strassburg",
+ "country": "FR",
+ "tz": "Europe/Paris",
+ "demo": false,
+ "name": {
+  "de": "Straßburg",
+  "tr": "Strazburg",
+  "en": "Strasbourg"
+ },
+ "center": [
+  48.5798,
+  7.7514
+ ],
+ "pois": [
+  {
+   "id": "r3541088",
+   "name": {
+    "de": "Liebfrauenmünster",
+    "tr": "Strazburg Notre Dame Katedrali",
+    "en": "Cathedral of Our Lady"
+   },
+   "lat": 48.58189,
+   "lon": 7.75103,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 100,
+   "visit": 30,
+   "hours": "Mo-Sa 08:30-11:15,12:45-17:45; Su 13:30-17:30",
+   "week": [
+    [
+     [
+      510,
+      675
+     ],
+     [
+      765,
+      1065
+     ]
+    ],
+    [
+     [
+      510,
+      675
+     ],
+     [
+      765,
+      1065
+     ]
+    ],
+    [
+     [
+      510,
+      675
+     ],
+     [
+      765,
+      1065
+     ]
+    ],
+    [
+     [
+      510,
+      675
+     ],
+     [
+      765,
+      1065
+     ]
+    ],
+    [
+     [
+      510,
+      675
+     ],
+     [
+      765,
+      1065
+     ]
+    ],
+    [
+     [
+      510,
+      675
+     ],
+     [
+      765,
+      1065
+     ]
+    ],
+    [
+     [
+      810,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.cathedrale-strasbourg.fr/",
+   "wikidata": "Q745460",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Strasbourg_Cathedral_Exterior_-_Diliff.jpg/960px-Strasbourg_Cathedral_Exterior_-_Diliff.jpg",
+    "w": 800,
+    "h": 1022,
+    "by": "Diliff",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strasbourg_Cathedral_Exterior_-_Diliff.jpg"
+   }
+  },
+  {
+   "id": "w217834967",
+   "name": {
+    "de": "Altstadt",
+    "tr": "Grande Île",
+    "en": "Grande Île, Strasbourg"
+   },
+   "lat": 48.58294,
+   "lon": 7.7477,
+   "cats": [
+    "monument"
+   ],
+   "pop": 79,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1895943",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/58/Strasbourg_Petite_France.jpg",
+    "w": 800,
+    "h": 629,
+    "by": "de:Benutzer:FloSch",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strasbourg_Petite_France.jpg"
+   }
+  },
+  {
+   "id": "n239830896",
+   "name": {
+    "de": "Museum der Schönen Künste",
+    "tr": "Musée des Beaux-Arts",
+    "en": "Musée des Beaux-Arts de Strasbourg"
+   },
+   "lat": 48.58066,
+   "lon": 7.75214,
+   "cats": [
+    "museum"
+   ],
+   "pop": 72,
+   "visit": 90,
+   "hours": "Mo,We-Fr 10:00-13:00,14:00-18:00; Sa-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.musees.strasbourg.eu/web/musees/musee-des-beaux-arts",
+   "wikidata": "Q1535963",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Palais_Rohan_Jan_2020_%28cropped%29.jpg/960px-Palais_Rohan_Jan_2020_%28cropped%29.jpg",
+    "w": 800,
+    "h": 487,
+    "by": "Radek Kucharski",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Rohan_Jan_2020_(cropped).jpg"
+   }
+  },
+  {
+   "id": "n239813123",
+   "name": {
+    "de": "Elsässisches Museum",
+    "tr": "Alsas Müzesi",
+    "en": "Musée alsacien"
+   },
+   "lat": 48.57913,
+   "lon": 7.7506,
+   "cats": [
+    "museum"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-13:00,14:00-18:00; Sa,Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.musees.strasbourg.eu/musee-alsacien",
+   "wikidata": "Q565125",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Strasbourg_Mus%C3%A9e_alsacien_01.jpg/960px-Strasbourg_Mus%C3%A9e_alsacien_01.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Claude TRUONG-NGOC",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strasbourg_Mus%C3%A9e_alsacien_01.jpg"
+   }
+  },
+  {
+   "id": "n2597701571",
+   "name": {
+    "de": "Klein-Frankreich",
+    "tr": "La Petite France",
+    "en": "Little France"
+   },
+   "lat": 48.58136,
+   "lon": 7.74218,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 76,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q965606",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Strasbourg_Petite-France_place_Benjamin-Zix_septembre_2015.jpg/960px-Strasbourg_Petite-France_place_Benjamin-Zix_septembre_2015.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Photo Claude TRUONG-NGOC",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strasbourg_Petite-France_place_Benjamin-Zix_septembre_2015.jpg"
+   }
+  },
+  {
+   "id": "w40220422",
+   "name": {
+    "de": "Museum für moderne und zeitgenössische Kunst",
+    "tr": "Musée d'Art Moderne et Contemporain",
+    "en": "Museum of Modern and Contemporary Art"
+   },
+   "lat": 48.57947,
+   "lon": 7.73616,
+   "cats": [
+    "museum"
+   ],
+   "pop": 69,
+   "visit": 90,
+   "hours": "Tu-Fr 10:00-13:00,14:00-18:00; Sa,Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.musees.strasbourg.eu/musee-d-art-moderne-et-contemporain",
+   "wikidata": "Q845468",
+   "img": null
+  },
+  {
+   "id": "w39973703",
+   "name": {
+    "de": "Thomaskirche",
+    "tr": "Église protestante Saint-Thomas",
+    "en": "Saint Thomas Church, Strasbourg"
+   },
+   "lat": 48.57966,
+   "lon": 7.74562,
+   "cats": [
+    "religion"
+   ],
+   "pop": 69,
+   "visit": 30,
+   "hours": "Mo-Sa 10:00-17:00; Su 13:30-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      810,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1785858",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Strasbourg%2C_d%C3%A9cembre_2018_%2845432700325%29.jpg/960px-Strasbourg%2C_d%C3%A9cembre_2018_%2845432700325%29.jpg",
+    "w": 800,
+    "h": 601,
+    "by": "Yann Caradec from Paris, France",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strasbourg,_d%C3%A9cembre_2018_(45432700325).jpg"
+   }
+  },
+  {
+   "id": "w22290183",
+   "name": {
+    "de": "Historisches Museum (ehem. Stadtbibliothek)",
+    "tr": "Musée Historique",
+    "en": "Strasbourg Historical Museum"
+   },
+   "lat": 48.57995,
+   "lon": 7.75098,
+   "cats": [
+    "museum"
+   ],
+   "pop": 61,
+   "visit": 90,
+   "hours": "Tu-Fr 10:00-13:00, 14:00-18:00; Sa, Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.musees.strasbourg.eu/musee-historique",
+   "wikidata": "Q3330600",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Strasbourg%2C_d%C3%A9cembre_2018_%2831398917577%29.jpg/960px-Strasbourg%2C_d%C3%A9cembre_2018_%2831398917577%29.jpg",
+    "w": 800,
+    "h": 567,
+    "by": "Yann Caradec from Paris, France",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strasbourg,_d%C3%A9cembre_2018_(31398917577).jpg"
+   }
+  },
+  {
+   "id": "n4185510603",
+   "name": {
+    "de": "Haus Kammerzell",
+    "tr": "La Maison Kammerzell",
+    "en": "Kammerzell House"
+   },
+   "lat": 48.58195,
+   "lon": 7.74977,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 67,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.maison-kammerzell.com/",
+   "wikidata": "Q661723",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Strassburg_um_1900.jpg/960px-Strassburg_um_1900.jpg",
+    "w": 800,
+    "h": 1070,
+    "by": "Unknown authorUnknown author",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Strassburg_um_1900.jpg"
+   }
+  },
+  {
+   "id": "w40457313",
+   "name": {
+    "de": "Paulskirche",
+    "tr": "Église Saint-Paul",
+    "en": "St. Paul's Church"
+   },
+   "lat": 48.58632,
+   "lon": 7.75985,
+   "cats": [
+    "religion"
+   ],
+   "pop": 64,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1504491",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Neustadt_%2852297126552%29.jpg/960px-Neustadt_%2852297126552%29.jpg",
+    "w": 800,
+    "h": 1225,
+    "by": "Kent Wang from Barcelona, Spain",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Neustadt_(52297126552).jpg"
+   }
+  },
+  {
+   "id": "n10757412796",
+   "name": {
+    "de": "Les Restos du Cœur",
+    "tr": "Les Restaurants Du Cœur Fringale",
+    "en": "Restaurants du Cœur"
+   },
+   "lat": 48.58914,
+   "lon": 7.73458,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 66,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ad67.restosducoeur.org/centres-departementaux/ad67-centre-dactivites-strasbourg-5/",
+   "wikidata": "Q171205",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Toulouse-Baudis-Coluche-2Fi4500.png/960px-Toulouse-Baudis-Coluche-2Fi4500.png",
+    "w": 800,
+    "h": 628,
+    "by": "Francis Alexandre / Ville de Toulouse",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Toulouse-Baudis-Coluche-2Fi4500.png"
+   }
+  },
+  {
+   "id": "w39540475",
+   "name": {
+    "de": "Jung-Sankt-Peter-Kirche (ev.)",
+    "tr": "Saint-Pierre-le-Jeune de Strasbourg Protestan Kilisesi",
+    "en": "Saint-Pierre-le-Jeune Protestant Church"
+   },
+   "lat": 48.58553,
+   "lon": 7.74655,
+   "cats": [
+    "religion",
+    "water"
+   ],
+   "pop": 63,
+   "visit": 45,
+   "hours": "Mo-Su 12:00-18:00",
+   "week": [
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1534869",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/%C3%89glise_protestante_Saint_Pierre_le_Jeune_%28Strasbourg%29.jpg/960px-%C3%89glise_protestante_Saint_Pierre_le_Jeune_%28Strasbourg%29.jpg",
+    "w": 800,
+    "h": 806,
+    "by": "Robert Cutts from Bristol, England, UK",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_protestante_Saint_Pierre_le_Jeune_(Strasbourg).jpg"
+   }
+  },
+  {
+   "id": "w40105163",
+   "name": {
+    "de": "Alt-Sankt-Peter-Kirche",
+    "tr": "Église catholique Saint-Pierre le-vieux",
+    "en": "Old Saint Peter's Church, Strasbourg"
+   },
+   "lat": 48.5828,
+   "lon": 7.74,
+   "cats": [
+    "religion",
+    "water"
+   ],
+   "pop": 62,
+   "visit": 45,
+   "hours": "Mo-Su 09:00-18:00",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2212725",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/StPierreVieux_12.jpg/960px-StPierreVieux_12.jpg",
+    "w": 800,
+    "h": 559,
+    "by": "© Ralph Hammann - Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:StPierreVieux_12.jpg"
+   }
+  },
+  {
+   "id": "w40467155",
+   "name": {
+    "de": "Wilhelmskirche",
+    "tr": "Église Saint-Guillaume",
+    "en": "Saint William's Church"
+   },
+   "lat": 48.58209,
+   "lon": 7.75764,
+   "cats": [
+    "religion"
+   ],
+   "pop": 56,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q740045",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Absolute_Eglise_St_Guillaume_01.jpg/960px-Absolute_Eglise_St_Guillaume_01.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Jonathan M",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Absolute_Eglise_St_Guillaume_01.jpg"
+   }
+  },
+  {
+   "id": "w40192519",
+   "name": {
+    "de": "Neue Jung-Sankt-Peter-Kirche",
+    "tr": "Église catholique Saint-Pierre-le-Jeune",
+    "en": "Saint-Pierre-le-Jeune Catholic Church"
+   },
+   "lat": 48.58836,
+   "lon": 7.74885,
+   "cats": [
+    "religion",
+    "water"
+   ],
+   "pop": 59,
+   "visit": 45,
+   "hours": "Mo-Fr 08:30-19:30; Sa 09:00-20:00; Su 09:00-13:00",
+   "week": [
+    [
+     [
+      510,
+      1170
+     ]
+    ],
+    [
+     [
+      510,
+      1170
+     ]
+    ],
+    [
+     [
+      510,
+      1170
+     ]
+    ],
+    [
+     [
+      510,
+      1170
+     ]
+    ],
+    [
+     [
+      510,
+      1170
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2212718",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/%C3%89glise_catholique_St_Pierre_Jeune_Strasbourg_6.jpg/960px-%C3%89glise_catholique_St_Pierre_Jeune_Strasbourg_6.jpg",
+    "w": 800,
+    "h": 1084,
+    "by": "Chabe01",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_catholique_St_Pierre_Jeune_Strasbourg_6.jpg"
+   }
+  },
+  {
+   "id": "w40384394",
+   "name": {
+    "de": "Nikolaikirche",
+    "tr": "Église Saint-Nicolas",
+    "en": "Saint-Nicolas' Church"
+   },
+   "lat": 48.57836,
+   "lon": 7.7485,
+   "cats": [
+    "religion"
+   ],
+   "pop": 59,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q571330",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/%C3%89glise_Saint-Nicolas_de_Strasbourg_from_Quai_Saint-Nicolas.jpg/960px-%C3%89glise_Saint-Nicolas_de_Strasbourg_from_Quai_Saint-Nicolas.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Pedro J Pacheco",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Nicolas_de_Strasbourg_from_Quai_Saint-Nicolas.jpg"
+   }
+  },
+  {
+   "id": "w151771572",
+   "name": {
+    "de": "Große Straßburger Moschee",
+    "tr": "Grande Mosquée de Strasbourg",
+    "en": "Strasbourg Mosque"
+   },
+   "lat": 48.57318,
+   "lon": 7.73716,
+   "cats": [
+    "religion"
+   ],
+   "pop": 66,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3115094",
+   "img": null
+  },
+  {
+   "id": "w40450470",
+   "name": {
+    "de": "Magdalenenkirche",
+    "tr": "Église catholique Sainte-Madeleine",
+    "en": "Sainte-Madeleine Church"
+   },
+   "lat": 48.57995,
+   "lon": 7.75483,
+   "cats": [
+    "religion"
+   ],
+   "pop": 55,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q692407",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/%C3%89glise_Ste_Madeleine_%28Strasbourg%29.jpg/960px-%C3%89glise_Ste_Madeleine_%28Strasbourg%29.jpg",
+    "w": 800,
+    "h": 1066,
+    "by": "Robert Cutts from Bristol, England, UK",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Ste_Madeleine_(Strasbourg).jpg"
+   }
+  },
+  {
+   "id": "w40981668",
+   "name": {
+    "de": "Aurelienkirche",
+    "tr": "Église protestante Sainte-Aurélie",
+    "en": "Saint Aurelia’s Church, Strasbourg"
+   },
+   "lat": 48.58141,
+   "lon": 7.73327,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 54,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2335112",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Eglise_Sainte-Aur%C3%A9lie_de_Strasbourg-Vue.jpg/960px-Eglise_Sainte-Aur%C3%A9lie_de_Strasbourg-Vue.jpg",
+    "w": 800,
+    "h": 597,
+    "by": "Ji-Elle",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eglise_Sainte-Aur%C3%A9lie_de_Strasbourg-Vue.jpg"
+   }
+  },
+  {
+   "id": "r226986",
+   "name": {
+    "de": "Rheinpalast",
+    "tr": "Palais du Rhin",
+    "en": "Palace of the Rhine"
+   },
+   "lat": 48.58764,
+   "lon": 7.75257,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 64,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q643186",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Palais_Rhin_Strasbourg_6.jpg/960px-Palais_Rhin_Strasbourg_6.jpg",
+    "w": 800,
+    "h": 530,
+    "by": "Chabe01",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Rhin_Strasbourg_6.jpg"
+   }
+  },
+  {
+   "id": "n13069139400",
+   "name": {
+    "de": "Grafikmuseum (ehem. Oberpostdirektion)",
+    "tr": "Cabinet des Estampes et des Dessins",
+    "en": "Cabinet des estampes et des dessins"
+   },
+   "lat": 48.58114,
+   "lon": 7.7506,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 53,
+   "visit": 90,
+   "hours": "\"Sur rendez-vous uniquement\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q655668",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Strasbourg-Cabinet_des_Estampes_et_des_Dessins.jpg/960px-Strasbourg-Cabinet_des_Estampes_et_des_Dessins.jpg",
+    "w": 800,
+    "h": 1100,
+    "by": "Ji-Elle",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strasbourg-Cabinet_des_Estampes_et_des_Dessins.jpg"
+   }
+  },
+  {
+   "id": "w30922600",
+   "name": {
+    "de": "Stephanskapelle",
+    "tr": "Église Saint-Étienne",
+    "en": "Saint Stephen’s Church, Strasbourg"
+   },
+   "lat": 48.58345,
+   "lon": 7.75585,
+   "cats": [
+    "religion"
+   ],
+   "pop": 53,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q649614",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/%C3%89glise_Saint-%C3%89tienne_de_Strasbourg_ao%C3%BBt_2018.jpg/960px-%C3%89glise_Saint-%C3%89tienne_de_Strasbourg_ao%C3%BBt_2018.jpg",
+    "w": 800,
+    "h": 800,
+    "by": "Photo Claude TRUONG-NGOC",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-%C3%89tienne_de_Strasbourg_ao%C3%BBt_2018.jpg"
+   }
+  },
+  {
+   "id": "w486650189",
+   "name": {
+    "de": "Museum Tomi Ungerer",
+    "tr": "Musée Tomi Ungerer",
+    "en": "Musée Tomi Ungerer / Centre international de l'illustration"
+   },
+   "lat": 48.58569,
+   "lon": 7.75501,
+   "cats": [
+    "museum"
+   ],
+   "pop": 51,
+   "visit": 90,
+   "hours": "Tu-Fr 10:00-13:00,14:00-18:00; Sa,Su 10:00-18:00; Mo off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.musees.strasbourg.eu/musee-tomi-ungerer",
+   "wikidata": "Q3329373",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Strasbourg_Mus%C3%A9e_Tomi_Ungerer_d%C3%A9cembre_2012.JPG/960px-Strasbourg_Mus%C3%A9e_Tomi_Ungerer_d%C3%A9cembre_2012.JPG",
+    "w": 800,
+    "h": 455,
+    "by": "Claude TRUONG-NGOC",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strasbourg_Mus%C3%A9e_Tomi_Ungerer_d%C3%A9cembre_2012.JPG"
+   }
+  },
+  {
+   "id": "w40142894",
+   "name": {
+    "de": "Friedenssynagoge",
+    "tr": "Synagogue de la Paix",
+    "en": "Synagogue de la Paix"
+   },
+   "lat": 48.59025,
+   "lon": 7.75666,
+   "cats": [
+    "religion"
+   ],
+   "pop": 28,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3115137",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Strasbourg_synagogue_de_la_Paix_f%C3%A9vrier_2014.jpg/960px-Strasbourg_synagogue_de_la_Paix_f%C3%A9vrier_2014.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Photo Claude TRUONG-NGOC",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strasbourg_synagogue_de_la_Paix_f%C3%A9vrier_2014.jpg"
+   }
+  },
+  {
+   "id": "w40217747",
+   "name": {
+    "de": "Große Schleuse;Das Vauban-Wehr",
+    "tr": "Barrage Vauban",
+    "en": "Vauban Dam"
+   },
+   "lat": 48.5796,
+   "lon": 7.738,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 59,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2885001",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Strasbourg_Barrage_Vauban_apr%C3%A8s_restauration_2012-01.jpg/960px-Strasbourg_Barrage_Vauban_apr%C3%A8s_restauration_2012-01.jpg",
+    "w": 800,
+    "h": 471,
+    "by": "Claude TRUONG-NGOC",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strasbourg_Barrage_Vauban_apr%C3%A8s_restauration_2012-01.jpg"
+   }
+  },
+  {
+   "id": "w41277612",
+   "name": {
+    "de": "Garnisonskirche St. Mauritius",
+    "tr": "Église Saint-Maurice",
+    "en": "Saint-Maurice"
+   },
+   "lat": 48.58469,
+   "lon": 7.77034,
+   "cats": [
+    "religion"
+   ],
+   "pop": 49,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q960259",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/%C3%89glise_Saint-Maurice_de_Strasbourg.jpg/960px-%C3%89glise_Saint-Maurice_de_Strasbourg.jpg",
+    "w": 800,
+    "h": 1208,
+    "by": "Fabien Fivaz",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Maurice_de_Strasbourg.jpg"
+   }
+  },
+  {
+   "id": "w43949526",
+   "name": {
+    "de": "Le Vaisseau",
+    "tr": "Le Vaisseau",
+    "en": "Le Vaisseau"
+   },
+   "lat": 48.57289,
+   "lon": 7.77216,
+   "cats": [
+    "museum"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.levaisseau.com/",
+   "wikidata": "Q739957",
+   "img": null
+  },
+  {
+   "id": "n6482311825",
+   "name": {
+    "de": "Mineralogie-Museum",
+    "tr": "Musée de Minéralogie",
+    "en": "Musée de minéralogie"
+   },
+   "lat": 48.58347,
+   "lon": 7.76277,
+   "cats": [
+    "museum"
+   ],
+   "pop": 44,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://musee-mineralogie.unistra.fr/",
+   "wikidata": "Q3330101",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Mus%C3%A9e_de_min%C3%A9ralogie-Strasbourg.jpg/960px-Mus%C3%A9e_de_min%C3%A9ralogie-Strasbourg.jpg",
+    "w": 800,
+    "h": 1021,
+    "by": "Ji-Elle",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_de_min%C3%A9ralogie-Strasbourg.jpg"
+   }
+  },
+  {
+   "id": "w40202919",
+   "name": {
+    "de": "Johanniskirche",
+    "tr": "Église Catholique Saint-Jean-Baptiste",
+    "en": "église Saint-Jean de Strasbourg"
+   },
+   "lat": 48.58439,
+   "lon": 7.74009,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 25,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1424061",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Absolute_Eglise_St_Jean_Baptiste_01.JPG/960px-Absolute_Eglise_St_Jean_Baptiste_01.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Jonathan M",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Absolute_Eglise_St_Jean_Baptiste_01.JPG"
+   }
+  },
+  {
+   "id": "r274225",
+   "name": {
+    "de": "Orangeriepark",
+    "tr": "Parc de l'Orangerie",
+    "en": "Parc de l'Orangerie"
+   },
+   "lat": 48.59174,
+   "lon": 7.77618,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 25,
+   "visit": 60,
+   "hours": "Mo-Su 07:00-20:00",
+   "week": [
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3364190",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Absolute_Pavillon_Jos%C3%A9phine_01.jpg/960px-Absolute_Pavillon_Jos%C3%A9phine_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Jonathan M",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Absolute_Pavillon_Jos%C3%A9phine_01.jpg"
+   }
+  },
+  {
+   "id": "w19794129",
+   "name": {
+    "de": "Museum für Seismologie und Erdmagnetismus",
+    "tr": "Musée de Sismologie et de Magnétisme Terrestre",
+    "en": "Musée de sismologie et de magnétisme terrestre"
+   },
+   "lat": 48.58392,
+   "lon": 7.76564,
+   "cats": [
+    "museum"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": "We 14:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://musee-sismologie.unistra.fr/",
+   "wikidata": "Q3330104",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Mus%C3%A9e_de_sismologie-Strasbourg.jpg/960px-Mus%C3%A9e_de_sismologie-Strasbourg.jpg",
+    "w": 800,
+    "h": 633,
+    "by": "Ji-Elle",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_de_sismologie-Strasbourg.jpg"
+   }
+  },
+  {
+   "id": "w40382455",
+   "name": {
+    "de": "Ludwigskirche",
+    "tr": "Église catholique Saint-Louis",
+    "en": "Église Saint-Louis de Strasbourg"
+   },
+   "lat": 48.57829,
+   "lon": 7.74565,
+   "cats": [
+    "religion"
+   ],
+   "pop": 23,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1101504",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Strasbourg-Eglise_Saint-Louis_%281%29.jpg/960px-Strasbourg-Eglise_Saint-Louis_%281%29.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Ji-Elle",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strasbourg-Eglise_Saint-Louis_(1).jpg"
+   }
+  },
+  {
+   "id": "n597452452",
+   "name": {
+    "de": "Au Crocodile",
+    "tr": "Au Crocodile",
+    "en": "Au Crocodile"
+   },
+   "lat": 48.58368,
+   "lon": 7.74743,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 43,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.au-crocodile.com/",
+   "wikidata": "Q4818940",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Strasbourg_10_rue_de_l%E2%80%99Outre_f%C3%A9vrier_2016.jpg/960px-Strasbourg_10_rue_de_l%E2%80%99Outre_f%C3%A9vrier_2016.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Photo Claude TRUONG-NGOC",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strasbourg_10_rue_de_l%E2%80%99Outre_f%C3%A9vrier_2016.jpg"
+   }
+  },
+  {
+   "id": "w39981658",
+   "name": {
+    "de": "Reformierte Kirche",
+    "tr": "Église Réformée",
+    "en": "église réformée du Bouclier"
+   },
+   "lat": 48.58067,
+   "lon": 7.74441,
+   "cats": [
+    "religion"
+   ],
+   "pop": 20,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3586133",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Strasbourg_%C3%A9glise_r%C3%A9form%C3%A9e_du_Bouclier_ao%C3%BBt_2013.jpg/960px-Strasbourg_%C3%A9glise_r%C3%A9form%C3%A9e_du_Bouclier_ao%C3%BBt_2013.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Ctruongngoc",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strasbourg_%C3%A9glise_r%C3%A9form%C3%A9e_du_Bouclier_ao%C3%BBt_2013.jpg"
+   }
+  },
+  {
+   "id": "w970095616",
+   "name": {
+    "de": "Contades-Park",
+    "tr": "Parc Contades",
+    "en": "Parc du Contades"
+   },
+   "lat": 48.59056,
+   "lon": 7.75828,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3364343",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Contades_strasbourg.JPG/960px-Contades_strasbourg.JPG",
+    "w": 800,
+    "h": 450,
+    "by": "Niko67000",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Contades_strasbourg.JPG"
+   }
+  },
+  {
+   "id": "n2656224607",
+   "name": {
+    "de": "Chez Yvonne",
+    "tr": "Chez Yvonne",
+    "en": "Chez Yvonne"
+   },
+   "lat": 48.58277,
+   "lon": 7.74949,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": "Tu-Sa 11:45-14:15, 18:00-22:30",
+   "week": [
+    [],
+    [
+     [
+      705,
+      855
+     ],
+     [
+      1080,
+      1350
+     ]
+    ],
+    [
+     [
+      705,
+      855
+     ],
+     [
+      1080,
+      1350
+     ]
+    ],
+    [
+     [
+      705,
+      855
+     ],
+     [
+      1080,
+      1350
+     ]
+    ],
+    [
+     [
+      705,
+      855
+     ],
+     [
+      1080,
+      1350
+     ]
+    ],
+    [
+     [
+      705,
+      855
+     ],
+     [
+      1080,
+      1350
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.tripadvisor.co.nz/Restaurant_Review-g187075-d877689-Reviews-Chez_Yvonne-Strasbourg_Bas_Rhin_Grand_Est.html",
+   "wikidata": "Q16539065",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Winstub_Chez_Yvonne_avril_2014_04.jpg/960px-Winstub_Chez_Yvonne_avril_2014_04.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Photo Claude TRUONG-NGOC",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Winstub_Chez_Yvonne_avril_2014_04.jpg"
+   }
+  },
+  {
+   "id": "n6620864935",
+   "name": {
+    "de": "Aubette 1928",
+    "tr": "Aubette 1928",
+    "en": "Aubette 1928"
+   },
+   "lat": 48.58388,
+   "lon": 7.74608,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "We-Sa 14:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.musees.strasbourg.eu/aubette-1928",
+   "wikidata": "Q55206209",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Le_cin%C3%A9-dancing_de_l%27Aubette_en_1928_%28mus%C3%A9es_de_Strasbourg%29_%2828797718610%29.jpg/960px-Le_cin%C3%A9-dancing_de_l%27Aubette_en_1928_%28mus%C3%A9es_de_Strasbourg%29_%2828797718610%29.jpg",
+    "w": 800,
+    "h": 582,
+    "by": "Jean-Pierre Dalbéra from Paris, France",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Le_cin%C3%A9-dancing_de_l%27Aubette_en_1928_(mus%C3%A9es_de_Strasbourg)_(28797718610).jpg"
+   }
+  },
+  {
+   "id": "n10159087425",
+   "name": {
+    "de": "Château Vodou",
+    "tr": "Château Vodou",
+    "en": "Château Vodou"
+   },
+   "lat": 48.58038,
+   "lon": 7.72875,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Tu-Su 14:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.chateau-vodou.com",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w43976772",
+   "name": {
+    "de": "Église Saint-Urbain",
+    "tr": "Église Saint-Urbain",
+    "en": "église Saint-Urbain de Strasbourg"
+   },
+   "lat": 48.56848,
+   "lon": 7.76915,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q60392821",
+   "img": null
+  },
+  {
+   "id": "w97078812",
+   "name": {
+    "de": "Parc de l'Étoile",
+    "tr": "Parc de l'Étoile",
+    "en": "Place de l'Etoile"
+   },
+   "lat": 48.57335,
+   "lon": 7.75471,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16509945",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Strasbourg_panorama_place_de_l%27Etoile_janvier_2013_02.jpg/960px-Strasbourg_panorama_place_de_l%27Etoile_janvier_2013_02.jpg",
+    "w": 800,
+    "h": 270,
+    "by": "Claude TRUONG-NGOC",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strasbourg_panorama_place_de_l%27Etoile_janvier_2013_02.jpg"
+   }
+  },
+  {
+   "id": "n2140631029",
+   "name": {
+    "de": "Cafe Brant",
+    "tr": "Cafe Brant",
+    "en": "Café Brant (Strasbourg)"
+   },
+   "lat": 48.58593,
+   "lon": 7.76179,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 10,
+   "visit": 40,
+   "hours": "Mo-Sa 07:00-20:00; Su 08:00-19:30",
+   "week": [
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1170
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.cafe-brant.fr/",
+   "wikidata": "Q20754278",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Strasbourg_11_place_de_l%27Universit%C3%A9_f%C3%A9vrier_2015-1.jpg/960px-Strasbourg_11_place_de_l%27Universit%C3%A9_f%C3%A9vrier_2015-1.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Photo Claude TRUONG-NGOC",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strasbourg_11_place_de_l%27Universit%C3%A9_f%C3%A9vrier_2015-1.jpg"
+   }
+  },
+  {
+   "id": "w19797770",
+   "name": {
+    "de": "Zitadellenpark",
+    "tr": "Parc de la Citadelle",
+    "en": "Parc de la Citadelle"
+   },
+   "lat": 48.57577,
+   "lon": 7.77491,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 10,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3364199",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Parc_de_la_Citadelle-Strasbourg%286%29.jpg/960px-Parc_de_la_Citadelle-Strasbourg%286%29.jpg",
+    "w": 800,
+    "h": 583,
+    "by": "Ji-Elle",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parc_de_la_Citadelle-Strasbourg(6).jpg"
+   }
+  },
+  {
+   "id": "w23237244",
+   "name": {
+    "de": "Schulmeistergut",
+    "tr": "Parc Schulmeister",
+    "en": "Parc Schulmeister"
+   },
+   "lat": 48.54848,
+   "lon": 7.75973,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 10,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18745376",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Parc_Schulmeister.jpg/960px-Parc_Schulmeister.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Jimmyjrg",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parc_Schulmeister.jpg"
+   }
+  },
+  {
+   "id": "w40316470",
+   "name": {
+    "de": "Église catholique de l'hôpital civil",
+    "tr": "Église catholique de l'hôpital civil",
+    "en": "Église catholique de l'Hôpital civil"
+   },
+   "lat": 48.57654,
+   "lon": 7.74692,
+   "cats": [
+    "religion"
+   ],
+   "pop": 10,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18380191",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Strasbourg_chH%C3%B4pital_01.JPG/960px-Strasbourg_chH%C3%B4pital_01.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "© Ralph Hammann - Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strasbourg_chH%C3%B4pital_01.JPG"
+   }
+  },
+  {
+   "id": "w40317899",
+   "name": {
+    "de": "Chapelle Saint-Erhard",
+    "tr": "Chapelle Saint-Erhard",
+    "en": "Chapelle Saint-Erhard de Strasbourg"
+   },
+   "lat": 48.57715,
+   "lon": 7.74928,
+   "cats": [
+    "religion"
+   ],
+   "pop": 10,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18379998",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Chapelle_Saint-Erhard-H%C3%B4pital_Civil_de_Strasbourg.jpg/960px-Chapelle_Saint-Erhard-H%C3%B4pital_Civil_de_Strasbourg.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Ji-Elle",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chapelle_Saint-Erhard-H%C3%B4pital_Civil_de_Strasbourg.jpg"
+   }
+  },
+  {
+   "id": "w40775124",
+   "name": {
+    "de": "Dominikanerkirche",
+    "tr": "Église des Dominicains",
+    "en": "église des Dominicains, Strasbourg"
+   },
+   "lat": 48.5822,
+   "lon": 7.76683,
+   "cats": [
+    "religion"
+   ],
+   "pop": 10,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18361099",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Strasbourg_EglDominicains_38.JPG/960px-Strasbourg_EglDominicains_38.JPG",
+    "w": 800,
+    "h": 607,
+    "by": "© Ralph Hammann - Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strasbourg_EglDominicains_38.JPG"
+   }
+  },
+  {
+   "id": "w40828452",
+   "name": {
+    "de": "Église du Christ Ressuscité",
+    "tr": "Église du Christ Ressuscité",
+    "en": "église du Christ Ressuscité de Strasbourg"
+   },
+   "lat": 48.57736,
+   "lon": 7.76397,
+   "cats": [
+    "religion"
+   ],
+   "pop": 10,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.alsace.catholique.fr/zp-strasbourg-eurometropole/cp-de-lesplanade/",
+   "wikidata": "Q18362240",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/%C3%89glise_du_Christ_Ressuscit%C3%A9_de_Strasbourg_06.jpg/960px-%C3%89glise_du_Christ_Ressuscit%C3%A9_de_Strasbourg_06.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Kent Wang",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_du_Christ_Ressuscit%C3%A9_de_Strasbourg_06.jpg"
+   }
+  },
+  {
+   "id": "w40876663",
+   "name": {
+    "de": "Matthäuskirche",
+    "tr": "Église Saint-Matthieu",
+    "en": "Église Saint-Matthieu de Strasbourg"
+   },
+   "lat": 48.58125,
+   "lon": 7.7799,
+   "cats": [
+    "religion"
+   ],
+   "pop": 10,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18362215",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Saint_matthieu_strasbourg.JPG/960px-Saint_matthieu_strasbourg.JPG",
+    "w": 800,
+    "h": 524,
+    "by": "Niko67000",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Saint_matthieu_strasbourg.JPG"
+   }
+  },
+  {
+   "id": "w40927788",
+   "name": {
+    "de": "Église Notre-Dame de Lourdes",
+    "tr": "Église Notre-Dame de Lourdes",
+    "en": "église Notre-Dame-de-Lourdes de Strasbourg"
+   },
+   "lat": 48.57628,
+   "lon": 7.73072,
+   "cats": [
+    "religion"
+   ],
+   "pop": 10,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18362160",
+   "img": null
+  },
+  {
+   "id": "w42937947",
+   "name": {
+    "de": "Kollegiatstift, später Augustinerchorherrenstift St. Arbogast, Straßburg",
+    "tr": "Église Saint-Arbogast",
+    "en": "église Saint-Arbogast de Strasbourg"
+   },
+   "lat": 48.57225,
+   "lon": 7.71888,
+   "cats": [
+    "religion"
+   ],
+   "pop": 10,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18380029",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Eglise_Saint-Arbogast-Strasbourg.jpg/960px-Eglise_Saint-Arbogast-Strasbourg.jpg",
+    "w": 800,
+    "h": 592,
+    "by": "Ji-Elle",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eglise_Saint-Arbogast-Strasbourg.jpg"
+   }
+  },
+  {
+   "id": "w43548694",
+   "name": {
+    "de": "Église Saint-Léon",
+    "tr": "Église Saint-Léon",
+    "en": "St Léon - Ste Thérèse"
+   },
+   "lat": 48.56738,
+   "lon": 7.7504,
+   "cats": [
+    "religion"
+   ],
+   "pop": 10,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18380036",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/%C3%89glise_Saint_L%C3%A9on_%28Strasbourg%2C_Neudorf%29.jpg/960px-%C3%89glise_Saint_L%C3%A9on_%28Strasbourg%2C_Neudorf%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Paralacre",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint_L%C3%A9on_(Strasbourg,_Neudorf).jpg"
+   }
+  },
+  {
+   "id": "w44149159",
+   "name": {
+    "de": "Église Saint-Aloyse",
+    "tr": "Église Saint-Aloyse",
+    "en": "saint Aloysius Gonzaga Church (Neudorf, Strasbourg)"
+   },
+   "lat": 48.56428,
+   "lon": 7.76168,
+   "cats": [
+    "religion"
+   ],
+   "pop": 10,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18361062",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/%C3%89glise_Saint_Aloyse_Strasbourg-Neudorf.JPG/960px-%C3%89glise_Saint_Aloyse_Strasbourg-Neudorf.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Paralacre",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint_Aloyse_Strasbourg-Neudorf.JPG"
+   }
+  },
+  {
+   "id": "w44864042",
+   "name": {
+    "de": "Église Saint-Amand",
+    "tr": "Église Saint-Amand",
+    "en": "église Saint-Amand de Strasbourg"
+   },
+   "lat": 48.55447,
+   "lon": 7.74752,
+   "cats": [
+    "religion"
+   ],
+   "pop": 10,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18379098",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/%C3%89glise_Saint-Amand_de_Strasbourg_2.jpg/960px-%C3%89glise_Saint-Amand_de_Strasbourg_2.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Jimmyjrg",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Amand_de_Strasbourg_2.jpg"
+   }
+  },
+  {
+   "id": "w251709705",
+   "name": {
+    "de": "Place du Marché",
+    "tr": "Place du Marché",
+    "en": "place du Marché"
+   },
+   "lat": 48.56602,
+   "lon": 7.75939,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 10,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16510191",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Place_du_march%C3%A9_de_Neudorf_%28octobre_2013%29_02.jpg/960px-Place_du_march%C3%A9_de_Neudorf_%28octobre_2013%29_02.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Paralacre",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Place_du_march%C3%A9_de_Neudorf_(octobre_2013)_02.jpg"
+   }
+  },
+  {
+   "id": "w319285400",
+   "name": {
+    "de": "Heyritz-Park",
+    "tr": "Parc du Heyritz",
+    "en": "Parc du Heyritz"
+   },
+   "lat": 48.57305,
+   "lon": 7.74502,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 10,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16510049",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Heyritz_6.JPG/960px-Heyritz_6.JPG",
+    "w": 800,
+    "h": 450,
+    "by": "Niko67000",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Heyritz_6.JPG"
+   }
+  },
+  {
+   "id": "w746434402",
+   "name": {
+    "de": "Square Markos Botzaris",
+    "tr": "Square Markos Botzaris",
+    "en": "Square Markos Botzaris"
+   },
+   "lat": 48.58629,
+   "lon": 7.75198,
+   "cats": [
+    "park",
+    "nature",
+    "quarter"
+   ],
+   "pop": 10,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q109044973",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Strasbourg-Square_Markos-Botzaris_%281%29.jpg/960px-Strasbourg-Square_Markos-Botzaris_%281%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Ji-Elle",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strasbourg-Square_Markos-Botzaris_(1).jpg"
+   }
+  },
+  {
+   "id": "n288182142",
+   "name": {
+    "de": "Monument Lezay-Marnésia",
+    "tr": "Monument Lezay-Marnésia",
+    "en": "Statue d'Adrien de Lezay-Marnésia par Philippe Grass"
+   },
+   "lat": 48.5859,
+   "lon": 7.75337,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q62082054",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Strasbourg_-_Marquis_de_Lezay-Marn%C3%A9sia.jpg/960px-Strasbourg_-_Marquis_de_Lezay-Marn%C3%A9sia.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "ecelan (talk)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strasbourg_-_Marquis_de_Lezay-Marn%C3%A9sia.jpg"
+   }
+  },
+  {
+   "id": "n7897118685",
+   "name": {
+    "de": "Toit du Parking Wodli",
+    "tr": "Toit du Parking Wodli",
+    "en": "Toit du Parking Wodli"
+   },
+   "lat": 48.58731,
+   "lon": 7.73696,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13159438301",
+   "name": {
+    "de": "Vue sur St. Paul",
+    "tr": "Vue sur St. Paul",
+    "en": "Vue sur St. Paul"
+   },
+   "lat": 48.58442,
+   "lon": 7.75852,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w40034170",
+   "name": {
+    "de": "Henkerturm",
+    "tr": "Tour du Bourreau",
+    "en": "Executioners Tower"
+   },
+   "lat": 48.58145,
+   "lon": 7.73874,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q115299454",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Quai_Turckheim%2C_Tour_du_Bourreau_ou_Henkersturm_Strasbourg_20200124_002.jpg/960px-Quai_Turckheim%2C_Tour_du_Bourreau_ou_Henkersturm_Strasbourg_20200124_002.jpg",
+    "w": 800,
+    "h": 1198,
+    "by": "Tilman2007",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Quai_Turckheim,_Tour_du_Bourreau_ou_Henkersturm_Strasbourg_20200124_002.jpg"
+   }
+  }
+ ],
+ "fingerprint": "98afa5069e29",
+ "updated": "2026-11-28"
+}

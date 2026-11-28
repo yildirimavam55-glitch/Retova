@@ -1,0 +1,6224 @@
+{
+ "slug": "bruessel",
+ "country": "BE",
+ "tz": "Europe/Brussels",
+ "demo": false,
+ "name": {
+  "de": "Brüssel",
+  "tr": "Brüksel",
+  "en": "Brussels"
+ },
+ "center": [
+  50.8446,
+  4.356
+ ],
+ "pois": [
+  {
+   "id": "n240866019",
+   "name": {
+    "de": "Manneken Pis",
+    "tr": "Manneken Pis",
+    "en": "Manneken Pis"
+   },
+   "lat": 50.84499,
+   "lon": 4.34999,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 100,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q152072",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Bruxelles_Manneken_Pis.jpg/960px-Bruxelles_Manneken_Pis.jpg",
+    "w": 800,
+    "h": 1208,
+    "by": "Myrabella",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bruxelles_Manneken_Pis.jpg"
+   }
+  },
+  {
+   "id": "w13431536",
+   "name": {
+    "de": "Kathedrale St. Michael und St. Gudula",
+    "tr": "Cathédrale Saints-Michel-et-Gudule - Sint-Michiels-en-Goedelekathedraal",
+    "en": "Saint Michael and Gudula Cathedral"
+   },
+   "lat": 50.84784,
+   "lon": 4.36005,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 85,
+   "visit": 30,
+   "hours": "Mo-Fr 07:30-18:00; Sa 07:30-15:30; Su 14:00-18:00",
+   "week": [
+    [
+     [
+      450,
+      1080
+     ]
+    ],
+    [
+     [
+      450,
+      1080
+     ]
+    ],
+    [
+     [
+      450,
+      1080
+     ]
+    ],
+    [
+     [
+      450,
+      1080
+     ]
+    ],
+    [
+     [
+      450,
+      1080
+     ]
+    ],
+    [
+     [
+      450,
+      930
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.cathedralisbruxellensis.be",
+   "wikidata": "Q269654",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/%28Belgium%29_St._Michael_%26_St._Gudula_Cathedral_Tower%2C_Brussels.jpg/960px-%28Belgium%29_St._Michael_%26_St._Gudula_Cathedral_Tower%2C_Brussels.jpg",
+    "w": 800,
+    "h": 804,
+    "by": "Donaldytong",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:(Belgium)_St._Michael_%26_St._Gudula_Cathedral_Tower,_Brussels.jpg"
+   }
+  },
+  {
+   "id": "w30163817",
+   "name": {
+    "de": "Nationalbasilika des Heiligen Herzens",
+    "tr": "Basilique du Sacré-Coeur - Basiliek van het Heilig Hart",
+    "en": "National Basilica of the Sacred Heart"
+   },
+   "lat": 50.86708,
+   "lon": 4.31705,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 80,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q846006",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/1001_Basilica_of_the_Sacred_Heart_in_Brussels_Photo_by_Giles_Laurent.jpg/960px-1001_Basilica_of_the_Sacred_Heart_in_Brussels_Photo_by_Giles_Laurent.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Giles Laurent",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:1001_Basilica_of_the_Sacred_Heart_in_Brussels_Photo_by_Giles_Laurent.jpg"
+   }
+  },
+  {
+   "id": "r3299902",
+   "name": {
+    "de": "Königlicher Palast",
+    "tr": "Palais Royal - Koninklijk Paleis",
+    "en": "Royal Palace"
+   },
+   "lat": 50.84193,
+   "lon": 4.36245,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 83,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.monarchie.be/en/heritage/royal-palace-of-brussels",
+   "wikidata": "Q635307",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Palacio_Real%2C_Bruselas%2C_B%C3%A9lgica%2C_2021-12-15%2C_DD_55.jpg/960px-Palacio_Real%2C_Bruselas%2C_B%C3%A9lgica%2C_2021-12-15%2C_DD_55.jpg",
+    "w": 800,
+    "h": 351,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palacio_Real,_Bruselas,_B%C3%A9lgica,_2021-12-15,_DD_55.jpg"
+   }
+  },
+  {
+   "id": "w1126164595",
+   "name": {
+    "de": "Rathaus von Brüssel",
+    "tr": "Brüksel Belediye Binası",
+    "en": "Brussels Town Hall"
+   },
+   "lat": 50.8465,
+   "lon": 4.35177,
+   "cats": [
+    "monument"
+   ],
+   "pop": 79,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1255327",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Brussels%2C_townhall_oeg2043-00090_foto3_2015-06-07_08.38.jpg/960px-Brussels%2C_townhall_oeg2043-00090_foto3_2015-06-07_08.38.jpg",
+    "w": 800,
+    "h": 1068,
+    "by": "Michielverbeek",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Brussels,_townhall_oeg2043-00090_foto3_2015-06-07_08.38.jpg"
+   }
+  },
+  {
+   "id": "w169173072",
+   "name": {
+    "de": "Justizpalast",
+    "tr": "Palais de justice - Justitiepaleis",
+    "en": "Palace of Justice"
+   },
+   "lat": 50.83667,
+   "lon": 4.35162,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 79,
+   "visit": 40,
+   "hours": "Mo-Fr 08:00-17:00",
+   "week": [
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q850537",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Br%C3%BCsselJustizpalast.jpg",
+    "w": 800,
+    "h": 563,
+    "by": "Mussklprozz",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Br%C3%BCsselJustizpalast.jpg"
+   }
+  },
+  {
+   "id": "w893622441",
+   "name": {
+    "de": "Horta-Museum",
+    "tr": "Musée Horta - Hortamuseum",
+    "en": "Horta Museum"
+   },
+   "lat": 50.8241,
+   "lon": 4.35537,
+   "cats": [
+    "museum"
+   ],
+   "pop": 74,
+   "visit": 90,
+   "hours": "Tu-Fr 14:00-17:30; Sa-Su 11:00-17:30",
+   "week": [
+    [],
+    [
+     [
+      840,
+      1050
+     ]
+    ],
+    [
+     [
+      840,
+      1050
+     ]
+    ],
+    [
+     [
+      840,
+      1050
+     ]
+    ],
+    [
+     [
+      840,
+      1050
+     ]
+    ],
+    [
+     [
+      660,
+      1050
+     ]
+    ],
+    [
+     [
+      660,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.hortamuseum.be",
+   "wikidata": "Q1995367",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Hortamuseum.tif/lossy-page1-960px-Hortamuseum.tif.jpg",
+    "w": 800,
+    "h": 989,
+    "by": "Paul Louis",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hortamuseum.tif"
+   }
+  },
+  {
+   "id": "n11532100448",
+   "name": {
+    "de": "Haus der Europäischen Geschichte",
+    "tr": "Maison de l'Histoire européenne - Huis van de Europese geschiedenis",
+    "en": "House of European History"
+   },
+   "lat": 50.83993,
+   "lon": 4.37859,
+   "cats": [
+    "museum"
+   ],
+   "pop": 70,
+   "visit": 90,
+   "hours": "Mo 13:00-18:00, Sa-Su 10:00-18:00, Jul-Aug: Tu-Fr 10:00-18:00; Sep-Jun: Tu-Fr 09:00-18:00; Jan 01,May 01,Nov 01,Dec 24,25,31 off",
+   "week": [
+    [
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://historia.europa.eu/en",
+   "wikidata": "Q46012",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/House_of_European_History_%282011-03-10%29.jpg/960px-House_of_European_History_%282011-03-10%29.jpg",
+    "w": 800,
+    "h": 736,
+    "by": "Lora1307",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:House_of_European_History_(2011-03-10).jpg"
+   }
+  },
+  {
+   "id": "r555230",
+   "name": {
+    "de": "Jubelpark",
+    "tr": "Parc du Cinquantenaire - Jubelpark",
+    "en": "Cinquantenaire Park"
+   },
+   "lat": 50.84105,
+   "lon": 4.39135,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 77,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1101790",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Parc_du_Cinquantenaire_30-05-06.JPG/960px-Parc_du_Cinquantenaire_30-05-06.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "User:Ben2",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parc_du_Cinquantenaire_30-05-06.JPG"
+   }
+  },
+  {
+   "id": "w87493075",
+   "name": {
+    "de": "Belgisches Comic-Zentrum",
+    "tr": "Centre Belge de la Bande Dessinée - Belgisch Stripcentrum",
+    "en": "Belgian Comic Strip Center"
+   },
+   "lat": 50.85123,
+   "lon": 4.36013,
+   "cats": [
+    "museum"
+   ],
+   "pop": 70,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.comicscenter.net",
+   "wikidata": "Q815542",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Centre_Belge_de_la_Bande_Dessin%C3%A9e_-_30.jpg/960px-Centre_Belge_de_la_Bande_Dessin%C3%A9e_-_30.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Ramón",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Centre_Belge_de_la_Bande_Dessin%C3%A9e_-_30.jpg"
+   }
+  },
+  {
+   "id": "w137541196",
+   "name": {
+    "de": "Hôtel Solvay",
+    "tr": "Hôtel Solvay",
+    "en": "Hôtel Solvay"
+   },
+   "lat": 50.82637,
+   "lon": 4.36547,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 71,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://hotelsolvay.be/",
+   "wikidata": "Q2671145",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Avenue_Louise_224_Louizalaan_Brussels_2012-08.jpg/960px-Avenue_Louise_224_Louizalaan_Brussels_2012-08.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Zinneke",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Avenue_Louise_224_Louizalaan_Brussels_2012-08.jpg"
+   }
+  },
+  {
+   "id": "w23216211",
+   "name": {
+    "de": "Große Moschee (Brüssel)",
+    "tr": "Grande mosquée de Bruxelles - Grote Moskee van Brussel",
+    "en": "Great Mosque of Brussels"
+   },
+   "lat": 50.84343,
+   "lon": 4.38779,
+   "cats": [
+    "religion"
+   ],
+   "pop": 70,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1548310",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Bruxelles_%28Cinquantenaire%29_la_grande_Mosqu%C3%A9e.JPG/960px-Bruxelles_%28Cinquantenaire%29_la_grande_Mosqu%C3%A9e.JPG",
+    "w": 800,
+    "h": 610,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bruxelles_(Cinquantenaire)_la_grande_Mosqu%C3%A9e.JPG"
+   }
+  },
+  {
+   "id": "w105198891",
+   "name": {
+    "de": "Chapelle de la Résurrection",
+    "tr": "Chapelle de la Résurrection - Verrijzeniskapel",
+    "en": "Chapel of the Resurrection"
+   },
+   "lat": 50.84142,
+   "lon": 4.37851,
+   "cats": [
+    "religion"
+   ],
+   "pop": 61,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://chapelforeurope.eu/",
+   "wikidata": "Q763565",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Chapelle_de_la_R%C3%A9surrection%2C_Bruxelles.jpg/960px-Chapelle_de_la_R%C3%A9surrection%2C_Bruxelles.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Fabre",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chapelle_de_la_R%C3%A9surrection,_Bruxelles.jpg"
+   }
+  },
+  {
+   "id": "w24384779",
+   "name": {
+    "de": "Liebfrauenkirche",
+    "tr": "Église Notre-Dame - Onze-Lieve-Vrouwekerk",
+    "en": "Church of Our Lady"
+   },
+   "lat": 50.8789,
+   "lon": 4.35564,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 75,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1547264",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/%C3%89glise_Notre-Dame_de_Laeken_%28DSCF1248-DSCF1251%29.jpg/960px-%C3%89glise_Notre-Dame_de_Laeken_%28DSCF1248-DSCF1251%29.jpg",
+    "w": 800,
+    "h": 932,
+    "by": "Trougnouf (Benoit Brummer)",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Notre-Dame_de_Laeken_(DSCF1248-DSCF1251).jpg"
+   }
+  },
+  {
+   "id": "w31500439",
+   "name": {
+    "de": "Musikinstrumentenmuseum",
+    "tr": "Musée des instruments de musique - Muziekinstrumentenmuseum",
+    "en": "Musical Instruments Museum"
+   },
+   "lat": 50.84284,
+   "lon": 4.35909,
+   "cats": [
+    "museum"
+   ],
+   "pop": 66,
+   "visit": 90,
+   "hours": "Tu-Fr 09:30-17:00; PH,Sa,Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mim.be",
+   "wikidata": "Q1131318",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Antique_brass_instrument_on_display_at_the_Musical_Instrument_Museum.jpg/960px-Antique_brass_instrument_on_display_at_the_Musical_Instrument_Museum.jpg",
+    "w": 800,
+    "h": 1191,
+    "by": "Robin Davis",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Antique_brass_instrument_on_display_at_the_Musical_Instrument_Museum.jpg"
+   }
+  },
+  {
+   "id": "w961402215",
+   "name": {
+    "de": "Große Synagoge von Europa",
+    "tr": "Grande synagogue d'Europe - Grote Synagoge van Europa",
+    "en": "Great Synagogue of Europe"
+   },
+   "lat": 50.83882,
+   "lon": 4.35518,
+   "cats": [
+    "religion"
+   ],
+   "pop": 65,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2447775",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Grande_synagogue_de_Bruxelles_en_d%C3%A9cembre_2019.jpg/960px-Grande_synagogue_de_Bruxelles_en_d%C3%A9cembre_2019.jpg",
+    "w": 800,
+    "h": 1263,
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grande_synagogue_de_Bruxelles_en_d%C3%A9cembre_2019.jpg"
+   }
+  },
+  {
+   "id": "r1415595",
+   "name": {
+    "de": "Königliches Museum der Armee und Militärgeschichte",
+    "tr": "Musée royal de l'Armée et d'Histoire militaire - Koninklijk Museum van het Leger en de Krijgsgeschiedenis",
+    "en": "Royal Museum of the Armed Forces and Military History"
+   },
+   "lat": 50.84144,
+   "lon": 4.3941,
+   "cats": [
+    "museum"
+   ],
+   "pop": 68,
+   "visit": 90,
+   "hours": "Tu-Su 09:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.klm-mra.be/",
+   "wikidata": "Q1395176",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Royal_Military_Museum_Brussels_2007_456.JPG/960px-Royal_Military_Museum_Brussels_2007_456.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Marcelloo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_Military_Museum_Brussels_2007_456.JPG"
+   }
+  },
+  {
+   "id": "n3824736478",
+   "name": {
+    "de": "Naturwissenschaftliches Museum Belgien",
+    "tr": "Muséum des sciences naturelles de Belgique - Museum voor Natuurwetenschappen van België",
+    "en": "Museum for Natural Sciences of Belgium"
+   },
+   "lat": 50.83651,
+   "lon": 4.37649,
+   "cats": [
+    "museum"
+   ],
+   "pop": 66,
+   "visit": 90,
+   "hours": "Tu-Fr 09:30-17:00; Sa,Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.naturalsciences.be",
+   "wikidata": "Q222297",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Mod%C3%A8le_en_bois.JPG/960px-Mod%C3%A8le_en_bois.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Bernard J. Noël",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mod%C3%A8le_en_bois.JPG"
+   }
+  },
+  {
+   "id": "w9621578",
+   "name": {
+    "de": "Bois de la Cambre - Ter Kamerenbos",
+    "tr": "Bois de la Cambre - Ter Kamerenbos",
+    "en": "Bois de la Cambre - Ter Kamerenbos"
+   },
+   "lat": 50.80652,
+   "lon": 4.37987,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 65,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q833646",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Le_bois_de_la_Cambre_et_le_lac.JPG/960px-Le_bois_de_la_Cambre_et_le_lac.JPG",
+    "w": 800,
+    "h": 531,
+    "by": "GdML",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Le_bois_de_la_Cambre_et_le_lac.JPG"
+   }
+  },
+  {
+   "id": "w22407928",
+   "name": {
+    "de": "Liebfrauenkirche am Sablon",
+    "tr": "Église Notre-Dame des Victoires au Sablon - Onze-Lieve-Vrouw-ter-Zavelkerk",
+    "en": "Church of Our Lady of Victories at the Sablon"
+   },
+   "lat": 50.84033,
+   "lon": 4.35624,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 68,
+   "visit": 30,
+   "hours": "Mo-Fr 09:00-18:30; Sa,Su 10:00-19:00",
+   "week": [
+    [
+     [
+      540,
+      1110
+     ]
+    ],
+    [
+     [
+      540,
+      1110
+     ]
+    ],
+    [
+     [
+      540,
+      1110
+     ]
+    ],
+    [
+     [
+      540,
+      1110
+     ]
+    ],
+    [
+     [
+      540,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2002492",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Ko%C5%9Bci%C3%B3%C5%82_Notre-Dame_du_Sablon_w_Brukseli.jpg/960px-Ko%C5%9Bci%C3%B3%C5%82_Notre-Dame_du_Sablon_w_Brukseli.jpg",
+    "w": 800,
+    "h": 522,
+    "by": "Voyager747",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_Notre-Dame_du_Sablon_w_Brukseli.jpg"
+   }
+  },
+  {
+   "id": "n9385524853",
+   "name": {
+    "de": "Halle Tormuseum",
+    "tr": "Musée de la Porte de Hal - Hallepoort Museum",
+    "en": "Halle Gate Museum"
+   },
+   "lat": 50.8331,
+   "lon": 4.34492,
+   "cats": [
+    "museum"
+   ],
+   "pop": 66,
+   "visit": 90,
+   "hours": "Mo-Fr 09:30-17:00; Sa,Su 10:00-17:00; PH off",
+   "week": [
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.hallegatemuseum.be",
+   "wikidata": "Q2988142",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Bruxelles_Porte_de_Hal_5.jpg/960px-Bruxelles_Porte_de_Hal_5.jpg",
+    "w": 800,
+    "h": 1125,
+    "by": "Zairon",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bruxelles_Porte_de_Hal_5.jpg"
+   }
+  },
+  {
+   "id": "n475214141",
+   "name": {
+    "de": "Kongreßsäule",
+    "tr": "Colonne du Congrès - Congreskolom",
+    "en": "Congress Column"
+   },
+   "lat": 50.85011,
+   "lon": 4.36345,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 63,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q600633",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Brusel_Kongresov%C3%BD_sloup_1.jpg/960px-Brusel_Kongresov%C3%BD_sloup_1.jpg",
+    "w": 800,
+    "h": 1059,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Brusel_Kongresov%C3%BD_sloup_1.jpg"
+   }
+  },
+  {
+   "id": "n9704161376",
+   "name": {
+    "de": "musée de la ville de Bruxelles",
+    "tr": "Brüksel Şehir Müzesi",
+    "en": "Brussels City Museum"
+   },
+   "lat": 50.84698,
+   "lon": 4.35278,
+   "cats": [
+    "museum"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.brusselscitymuseum.brussels/",
+   "wikidata": "Q968055",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Broodhuis_Bruxelles.jpg/960px-Broodhuis_Bruxelles.jpg",
+    "w": 800,
+    "h": 1064,
+    "by": "Myrabella",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Broodhuis_Bruxelles.jpg"
+   }
+  },
+  {
+   "id": "w22392312",
+   "name": {
+    "de": "Kapellenkirche",
+    "tr": "Église Notre-Dame de la Chapelle - Onze-Lieve-Vrouw-ter-Kapellekerk",
+    "en": "Church of Our Lady of the Chapel"
+   },
+   "lat": 50.84154,
+   "lon": 4.35116,
+   "cats": [
+    "religion"
+   ],
+   "pop": 61,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q726984",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Bruxelles-Notre-Dame-de-la-Chapelle.jpg/960px-Bruxelles-Notre-Dame-de-la-Chapelle.jpg",
+    "w": 800,
+    "h": 530,
+    "by": "Morburre",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bruxelles-Notre-Dame-de-la-Chapelle.jpg"
+   }
+  },
+  {
+   "id": "w175344895",
+   "name": {
+    "de": "Erasmushaus",
+    "tr": "Maison d'Erasme - Erasmushuis",
+    "en": "Erasmus House"
+   },
+   "lat": 50.83652,
+   "lon": 4.30813,
+   "cats": [
+    "museum"
+   ],
+   "pop": 60,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.erasmushouse.museum",
+   "wikidata": "Q1216084",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Maison_d%27%C3%89rasme.jpg/960px-Maison_d%27%C3%89rasme.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Anne Jea.",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Maison_d%27%C3%89rasme.jpg"
+   }
+  },
+  {
+   "id": "n251316200",
+   "name": {
+    "de": "Autoworld",
+    "tr": "Autoworld",
+    "en": "Autoworld Museum"
+   },
+   "lat": 50.83946,
+   "lon": 4.39355,
+   "cats": [
+    "museum"
+   ],
+   "pop": 60,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-17:00; Sa-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.autoworld.be",
+   "wikidata": "Q2277238",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Autoworld_Cinquantenaire.JPG/960px-Autoworld_Cinquantenaire.JPG",
+    "w": 800,
+    "h": 505,
+    "by": "No machine-readable author provided. Ben2~commonswiki assumed (based on copyrigh",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Autoworld_Cinquantenaire.JPG"
+   }
+  },
+  {
+   "id": "w31465238",
+   "name": {
+    "de": "Josaphatpark",
+    "tr": "Parc Josaphat - Josaphatpark",
+    "en": "Josaphat Park"
+   },
+   "lat": 50.86406,
+   "lon": 4.38656,
+   "cats": [
+    "monument",
+    "park",
+    "nature"
+   ],
+   "pop": 57,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1704088",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Parc_Josaphat_%28DSCF1381%29.jpg/960px-Parc_Josaphat_%28DSCF1381%29.jpg",
+    "w": 800,
+    "h": 588,
+    "by": "Trougnouf (Benoit Brummer)",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parc_Josaphat_(DSCF1381).jpg"
+   }
+  },
+  {
+   "id": "n251316201",
+   "name": {
+    "de": "Museum für Kunst und Geschichte",
+    "tr": "Musée Art & Histoire - Museum Kunst & Geschiedenis",
+    "en": "Art & History Museum"
+   },
+   "lat": 50.83935,
+   "lon": 4.39208,
+   "cats": [
+    "museum"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "Tu-Fr 09:30-17:00; Sa,Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.artandhistory.museum/",
+   "wikidata": "Q5121082",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Museum_Kunst_%26_Geschiedenis_%28Brussel%29_20181227_entree.jpg/960px-Museum_Kunst_%26_Geschiedenis_%28Brussel%29_20181227_entree.jpg",
+    "w": 800,
+    "h": 529,
+    "by": "Otter",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_Kunst_%26_Geschiedenis_(Brussel)_20181227_entree.jpg"
+   }
+  },
+  {
+   "id": "w13494623",
+   "name": {
+    "de": "Börse",
+    "tr": "Bourse - Beurs",
+    "en": "Bourse"
+   },
+   "lat": 50.84795,
+   "lon": 4.35043,
+   "cats": [
+    "monument"
+   ],
+   "pop": 62,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q28485845",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Front_of_Brussels_Stock_Exchange_2023_cropped.jpg/960px-Front_of_Brussels_Stock_Exchange_2023_cropped.jpg",
+    "w": 800,
+    "h": 581,
+    "by": "Guy Delsaut",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Front_of_Brussels_Stock_Exchange_2023_cropped.jpg"
+   }
+  },
+  {
+   "id": "w27807684",
+   "name": {
+    "de": "St. Jakob auf dem Koudenberg",
+    "tr": "Aziz James Kilisesi, Koudenberg",
+    "en": "Church of St. James on Coudenberg"
+   },
+   "lat": 50.84187,
+   "lon": 4.36023,
+   "cats": [
+    "religion"
+   ],
+   "pop": 62,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3109592",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Saint-Jacques-sur-Coudenberg_during_civil_twilight_%28DSCF7448%29.jpg/960px-Saint-Jacques-sur-Coudenberg_during_civil_twilight_%28DSCF7448%29.jpg",
+    "w": 800,
+    "h": 412,
+    "by": "Trougnouf (Benoit Brummer)",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Saint-Jacques-sur-Coudenberg_during_civil_twilight_(DSCF7448).jpg"
+   }
+  },
+  {
+   "id": "w228249300",
+   "name": {
+    "de": "Marienkirche",
+    "tr": "Église royale Sainte-Marie - Koninklijke Sint-Mariakerk",
+    "en": "St. Mary's Royal Church"
+   },
+   "lat": 50.85905,
+   "lon": 4.36872,
+   "cats": [
+    "religion"
+   ],
+   "pop": 59,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3586107",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Koninklijke_Sint-Mariakerk_Schaarbeek_2011_09_01_02.jpg/960px-Koninklijke_Sint-Mariakerk_Schaarbeek_2011_09_01_02.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Marcvandersmissen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Koninklijke_Sint-Mariakerk_Schaarbeek_2011_09_01_02.jpg"
+   }
+  },
+  {
+   "id": "n2514258897",
+   "name": {
+    "de": "BELvue",
+    "tr": "Musée BELvue - BELvue Museum",
+    "en": "BELvue"
+   },
+   "lat": 50.84261,
+   "lon": 4.36069,
+   "cats": [
+    "museum"
+   ],
+   "pop": 58,
+   "visit": 90,
+   "hours": "Mo off; Tu-Fr 09:00-17:00; Sa-Su 10:00-18:00; Jul-Aug Tu-Fr 10:00-18:00; Jan 01 off; Dec 24 09:00-16:00; Dec 25 off; Dec 31 09:00-16:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://belvue.be/",
+   "wikidata": "Q728437",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Museo_BELvue%2C_Bruselas%2C_B%C3%A9lgica%2C_2021-12-15%2C_DD_57.jpg/960px-Museo_BELvue%2C_Bruselas%2C_B%C3%A9lgica%2C_2021-12-15%2C_DD_57.jpg",
+    "w": 800,
+    "h": 523,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_BELvue,_Bruselas,_B%C3%A9lgica,_2021-12-15,_DD_57.jpg"
+   }
+  },
+  {
+   "id": "w3517578",
+   "name": {
+    "de": "Brüsseler Park",
+    "tr": "Parc de Bruxelles - Warandepark",
+    "en": "Brussels Park"
+   },
+   "lat": 50.84458,
+   "lon": 4.36365,
+   "cats": [
+    "history",
+    "park",
+    "nature"
+   ],
+   "pop": 60,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1892311",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Warandepark--Brussel-centrum.jpg/960px-Warandepark--Brussel-centrum.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Michaelkmd at Dutch Wikipedia (Original text: Michaelkmd)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Warandepark--Brussel-centrum.jpg"
+   }
+  },
+  {
+   "id": "w471602226",
+   "name": {
+    "de": "Train World",
+    "tr": "Train World",
+    "en": "Train World"
+   },
+   "lat": 50.87885,
+   "lon": 4.38116,
+   "cats": [
+    "museum"
+   ],
+   "pop": 59,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.trainworld.be/",
+   "wikidata": "Q14931504",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/SchaerbeekStation.jpg",
+    "w": 800,
+    "h": 535,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:SchaerbeekStation.jpg"
+   }
+  },
+  {
+   "id": "r7052507",
+   "name": {
+    "de": "Marollenviertel",
+    "tr": "Marolles - Marollen",
+    "en": "Marolles - Marollen"
+   },
+   "lat": 50.83782,
+   "lon": 4.34808,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 61,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1986430",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Marollen.JPG/960px-Marollen.JPG",
+    "w": 800,
+    "h": 1200,
+    "by": "Uppploader",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marollen.JPG"
+   }
+  },
+  {
+   "id": "n1755861324",
+   "name": {
+    "de": "Parlamentarium",
+    "tr": "Parlamentarium",
+    "en": "Parlamentarium"
+   },
+   "lat": 50.84009,
+   "lon": 4.37433,
+   "cats": [
+    "museum"
+   ],
+   "pop": 55,
+   "visit": 90,
+   "hours": "Mo 13:00-18:00; Tu-Fr 09:00-18:00; Sa,Su 10:00-18:00",
+   "week": [
+    [
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://visiting.europarl.europa.eu/en/visitor-offer/brussels/parlamentarium",
+   "wikidata": "Q8062880",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Parlamentarium_-_Parlement_europ%C3%A9en_-_Je_suis_Nice.jpg/960px-Parlamentarium_-_Parlement_europ%C3%A9en_-_Je_suis_Nice.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "LeJC",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parlamentarium_-_Parlement_europ%C3%A9en_-_Je_suis_Nice.jpg"
+   }
+  },
+  {
+   "id": "n2583649779",
+   "name": {
+    "de": "Charliermuseum",
+    "tr": "Musée Charlier - Charliermuseum",
+    "en": "Charlier Museum"
+   },
+   "lat": 50.84756,
+   "lon": 4.36993,
+   "cats": [
+    "museum"
+   ],
+   "pop": 52,
+   "visit": 90,
+   "hours": "Mo-Th 12:00-17:00; Fr 10:00-13:00",
+   "week": [
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.charliermuseum.be",
+   "wikidata": "Q256200",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Charlier_Museum%2C_entrance.jpg/960px-Charlier_Museum%2C_entrance.jpg",
+    "w": 800,
+    "h": 1260,
+    "by": "own work",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Charlier_Museum,_entrance.jpg"
+   }
+  },
+  {
+   "id": "n11998761938",
+   "name": {
+    "de": "René Magritte Museum",
+    "tr": "Museum René Magritte Musée",
+    "en": "René Magritte Museum"
+   },
+   "lat": 50.87668,
+   "lon": 4.33568,
+   "cats": [
+    "museum"
+   ],
+   "pop": 57,
+   "visit": 90,
+   "hours": "We-Su 10:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.magrittemuseum.be",
+   "wikidata": "Q90038965",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Museum_voor_Abstracte_Kunst-Ren%C3%A9_Magritte_Museum.jpg/960px-Museum_voor_Abstracte_Kunst-Ren%C3%A9_Magritte_Museum.jpg",
+    "w": 800,
+    "h": 988,
+    "by": "Victoria Berreau",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_voor_Abstracte_Kunst-Ren%C3%A9_Magritte_Museum.jpg"
+   }
+  },
+  {
+   "id": "w14592122",
+   "name": {
+    "de": "Leopoldpark",
+    "tr": "Parc Léopold - Leopoldpark",
+    "en": "Leopold Park"
+   },
+   "lat": 50.83828,
+   "lon": 4.3783,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 57,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2423861",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Leopold_Park_-_Brussels%2C_Belgium_-_DSC08324.jpg/960px-Leopold_Park_-_Brussels%2C_Belgium_-_DSC08324.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Daderot",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Leopold_Park_-_Brussels,_Belgium_-_DSC08324.jpg"
+   }
+  },
+  {
+   "id": "w103220472",
+   "name": {
+    "de": "Cauchie Haus",
+    "tr": "Maison Cauchie - Cauchiehuis",
+    "en": "Cauchie House"
+   },
+   "lat": 50.83832,
+   "lon": 4.39533,
+   "cats": [
+    "museum"
+   ],
+   "pop": 56,
+   "visit": 90,
+   "hours": "\"On Mondays and by appointment\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://cauchie.be/",
+   "wikidata": "Q2869992",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Maison_Cauchie_00.JPG/960px-Maison_Cauchie_00.JPG",
+    "w": 800,
+    "h": 1288,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Maison_Cauchie_00.JPG"
+   }
+  },
+  {
+   "id": "w227143804",
+   "name": {
+    "de": "Constantin Meuniermuseum",
+    "tr": "Musée Meunier Museum",
+    "en": "Meunier Museum"
+   },
+   "lat": 50.81933,
+   "lon": 4.36707,
+   "cats": [
+    "museum"
+   ],
+   "pop": 53,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.fine-arts-museum.be/fr/les-musees/musee-meunier-museum",
+   "wikidata": "Q842660",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Elsene%2C_Abdijstraat_59_%28Voorgevel%29_%28Eclectische_stijl%29_%28Oeuvre_van_architect_Ernest_Delune%29.jpg/960px-Elsene%2C_Abdijstraat_59_%28Voorgevel%29_%28Eclectische_stijl%29_%28Oeuvre_van_architect_Ernest_Delune%29.jpg",
+    "w": 800,
+    "h": 1422,
+    "by": "IDD5000",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Elsene,_Abdijstraat_59_(Voorgevel)_(Eclectische_stijl)_(Oeuvre_van_architect_Ernest_Delune).jpg"
+   }
+  },
+  {
+   "id": "w306856888",
+   "name": {
+    "de": "Nikolaikirche",
+    "tr": "Église Saint-Nicolas - Sint-Niklaaskerk",
+    "en": "St. Nicholas' Church"
+   },
+   "lat": 50.84793,
+   "lon": 4.35165,
+   "cats": [
+    "religion"
+   ],
+   "pop": 57,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2762071",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Belgique_-_Bruxelles_-_Eglise_Saint-Nicolas_-_01.jpg/960px-Belgique_-_Bruxelles_-_Eglise_Saint-Nicolas_-_01.jpg",
+    "w": 800,
+    "h": 536,
+    "by": "EmDee",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Eglise_Saint-Nicolas_-_01.jpg"
+   }
+  },
+  {
+   "id": "r3502984",
+   "name": {
+    "de": "Egmont-Palast",
+    "tr": "Palais d'Egmont - Egmontpaleis",
+    "en": "Egmont Palace"
+   },
+   "lat": 50.83879,
+   "lon": 4.35748,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 60,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2429651",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Bruxelles_Palais_d%27Egmont_802.jpg/960px-Bruxelles_Palais_d%27Egmont_802.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Michel wal",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bruxelles_Palais_d%27Egmont_802.jpg"
+   }
+  },
+  {
+   "id": "r5643094",
+   "name": {
+    "de": "Botanischer Garten",
+    "tr": "Jardin botanique - Kruidtuin",
+    "en": "Botanical Garden of Brussels"
+   },
+   "lat": 50.85472,
+   "lon": 4.36352,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 56,
+   "visit": 60,
+   "hours": "Apr: Mo-Su,PH 08:00-18:30; May-Aug: Mo-Su,PH 08:00-20:30; Sep: Mo-Su,PH 08:00-19:30; Oct-Mar: Mo-Su,PH 08:00-17:30",
+   "week": [
+    [
+     [
+      480,
+      1050
+     ]
+    ],
+    [
+     [
+      480,
+      1050
+     ]
+    ],
+    [
+     [
+      480,
+      1050
+     ]
+    ],
+    [
+     [
+      480,
+      1050
+     ]
+    ],
+    [
+     [
+      480,
+      1050
+     ]
+    ],
+    [
+     [
+      480,
+      1050
+     ]
+    ],
+    [
+     [
+      480,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q739334",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Botanique_03.JPG/960px-Botanique_03.JPG",
+    "w": 800,
+    "h": 467,
+    "by": "No machine-readable author provided. Ben2~commonswiki assumed (based on copyrigh",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Botanique_03.JPG"
+   }
+  },
+  {
+   "id": "n3506769937",
+   "name": {
+    "de": "Museum der Belgischen Nationalbank",
+    "tr": "Musée de la Banque nationale de Belgique - Museum van de Nationale Bank van België",
+    "en": "Museum of the National Bank of Belgium"
+   },
+   "lat": 50.8498,
+   "lon": 4.3572,
+   "cats": [
+    "museum"
+   ],
+   "pop": 49,
+   "visit": 90,
+   "hours": "Mo-Fr 09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.nbbmuseum.be",
+   "wikidata": "Q19974092",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Bruxelles_Banque_nationale.jpg/960px-Bruxelles_Banque_nationale.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Michel wal",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bruxelles_Banque_nationale.jpg"
+   }
+  },
+  {
+   "id": "n3860518453",
+   "name": {
+    "de": "CINEMATEK",
+    "tr": "CINEMATEK",
+    "en": "CINEMATEK"
+   },
+   "lat": 50.8441,
+   "lon": 4.36014,
+   "cats": [
+    "museum"
+   ],
+   "pop": 53,
+   "visit": 90,
+   "hours": "Mo,Tu,We,Fr 17:30-21:30+; Th,Su 14:30-21:30+; Sa 16:30-21:30+; PH Mo,Tu,We,Fr 17:30-21:30+; PH Th,Su 14:30-21:30+; PH Sa 16:30-21:30+",
+   "week": [
+    [
+     [
+      1050,
+      1290
+     ]
+    ],
+    [
+     [
+      1050,
+      1290
+     ]
+    ],
+    [
+     [
+      1050,
+      1290
+     ]
+    ],
+    [
+     [
+      870,
+      1290
+     ]
+    ],
+    [
+     [
+      1050,
+      1290
+     ]
+    ],
+    [
+     [
+      990,
+      1290
+     ]
+    ],
+    [
+     [
+      870,
+      1290
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://cinematek.be",
+   "wikidata": "Q2419294",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Bruxelles_rue_Baron_Horta_9.jpg/960px-Bruxelles_rue_Baron_Horta_9.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Michel wal",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bruxelles_rue_Baron_Horta_9.jpg"
+   }
+  },
+  {
+   "id": "n9970618946",
+   "name": {
+    "de": "Quartier Léopold - Leopoldswijk",
+    "tr": "Quartier Léopold - Leopoldswijk",
+    "en": "Leopold Quarter"
+   },
+   "lat": 50.8392,
+   "lon": 4.37258,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 56,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1948732",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Quartier_europ%C3%A9en_Bruxelles_2011-06_CROP.jpg/960px-Quartier_europ%C3%A9en_Bruxelles_2011-06_CROP.jpg",
+    "w": 800,
+    "h": 807,
+    "by": "Zinneke derivative work: Ssolbergj (talk)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Quartier_europ%C3%A9en_Bruxelles_2011-06_CROP.jpg"
+   }
+  },
+  {
+   "id": "w104691294",
+   "name": {
+    "de": "St-Jean-Berchmans",
+    "tr": "Église Saint-Jean-Berchmans - Sint-Jan Berchmanskerk",
+    "en": "Church of St. John Berchmans"
+   },
+   "lat": 50.83484,
+   "lon": 4.40708,
+   "cats": [
+    "religion"
+   ],
+   "pop": 47,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.eglisecsm.org/",
+   "wikidata": "Q928431",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Coll%C3%A8ge_St-Michel-Bxl.JPG/960px-Coll%C3%A8ge_St-Michel-Bxl.JPG",
+    "w": 800,
+    "h": 613,
+    "by": "Ben2",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Coll%C3%A8ge_St-Michel-Bxl.JPG"
+   }
+  },
+  {
+   "id": "w117837711",
+   "name": {
+    "de": "Triumphbogen des Jubelparks",
+    "tr": "Arcades du Cinquantenaire - Triomfboog van het Jubelpark",
+    "en": "Archs of the Cinquantenaire"
+   },
+   "lat": 50.84048,
+   "lon": 4.39298,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 61,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2859916",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Arco_del_Cincuentenario%2C_Bruselas%2C_B%C3%A9lgica%2C_2021-12-15%2C_DD_115-135_HDR_PAN.jpg/960px-Arco_del_Cincuentenario%2C_Bruselas%2C_B%C3%A9lgica%2C_2021-12-15%2C_DD_115-135_HDR_PAN.jpg",
+    "w": 800,
+    "h": 274,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arco_del_Cincuentenario,_Bruselas,_B%C3%A9lgica,_2021-12-15,_DD_115-135_HDR_PAN.jpg"
+   }
+  },
+  {
+   "id": "w228053858",
+   "name": {
+    "de": "musée schaerbeekois de la bière",
+    "tr": "Musée schaerbeekois de la bière - Schaarbeeks Biermuseum",
+    "en": "Schaerbeek Beer Museum"
+   },
+   "lat": 50.86278,
+   "lon": 4.37497,
+   "cats": [
+    "museum"
+   ],
+   "pop": 48,
+   "visit": 90,
+   "hours": "We,Sa 14:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://museedelabiereschaerbeekois.be",
+   "wikidata": "Q3330801",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Mus%C3%A9e_schaerbeekois_bi%C3%A8re_901.jpg/960px-Mus%C3%A9e_schaerbeekois_bi%C3%A8re_901.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Michel wal",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_schaerbeekois_bi%C3%A8re_901.jpg"
+   }
+  },
+  {
+   "id": "w236193520",
+   "name": {
+    "de": "Wiertz Museum",
+    "tr": "Musée Wiertz Museum",
+    "en": "Wiertz Museum"
+   },
+   "lat": 50.83718,
+   "lon": 4.37571,
+   "cats": [
+    "museum"
+   ],
+   "pop": 54,
+   "visit": 90,
+   "hours": "off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.fine-arts-museum.be/en/museums/musee-wiertz-museum",
+   "wikidata": "Q488688",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Mus%C3%A9e_Wiertz%2C_Bruxelles.JPG/960px-Mus%C3%A9e_Wiertz%2C_Bruxelles.JPG",
+    "w": 800,
+    "h": 1079,
+    "by": "User:Ben2",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Wiertz,_Bruxelles.JPG"
+   }
+  },
+  {
+   "id": "w243559501",
+   "name": {
+    "de": "Johannes der Täufer am Beginenhof",
+    "tr": "Église Saint-Jean-Baptiste-au-Béguinage - Sint-Jan Baptist ten Begijnhofkerk",
+    "en": "Church of St. John the Baptist at the Béguinage"
+   },
+   "lat": 50.85273,
+   "lon": 4.35046,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 53,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q535244",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Sint-Jan_Baptist_ten_Begijnhofkerk_%28Brussel%29_22-09-2018_15-08-16.jpg/960px-Sint-Jan_Baptist_ten_Begijnhofkerk_%28Brussel%29_22-09-2018_15-08-16.jpg",
+    "w": 800,
+    "h": 897,
+    "by": "Paul Hermans",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sint-Jan_Baptist_ten_Begijnhofkerk_(Brussel)_22-09-2018_15-08-16.jpg"
+   }
+  },
+  {
+   "id": "r5984266",
+   "name": {
+    "de": "Matongé",
+    "tr": "Matongé",
+    "en": "Matongé"
+   },
+   "lat": 50.83669,
+   "lon": 4.36424,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 53,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q900749",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Bruxelles_Matonge_en_Couleurs_2009_002.jpg/960px-Bruxelles_Matonge_en_Couleurs_2009_002.jpg",
+    "w": 800,
+    "h": 599,
+    "by": "Varech",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bruxelles_Matonge_en_Couleurs_2009_002.jpg"
+   }
+  },
+  {
+   "id": "n3859789657",
+   "name": {
+    "de": "Fin-de-Siècle Museum",
+    "tr": "Musée Fin de siècle - Fin de siècle Museum",
+    "en": "Fin-de-Siècle Museum"
+   },
+   "lat": 50.84175,
+   "lon": 4.35799,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 54,
+   "visit": 90,
+   "hours": "off \"Closed for renovation\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.fine-arts-museum.be/en/museums/musee-fin-de-siecle-museum",
+   "wikidata": "Q17354571",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Louis_Majorelle-Vitrine_biblioth%C3%A8que_n%C3%A9nuphar.jpg/960px-Louis_Majorelle-Vitrine_biblioth%C3%A8que_n%C3%A9nuphar.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Louis Majorelle",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Louis_Majorelle-Vitrine_biblioth%C3%A8que_n%C3%A9nuphar.jpg"
+   }
+  },
+  {
+   "id": "n9416641594",
+   "name": {
+    "de": "Clockarium",
+    "tr": "Clockarium",
+    "en": "Clockarium"
+   },
+   "lat": 50.84836,
+   "lon": 4.40222,
+   "cats": [
+    "museum"
+   ],
+   "pop": 49,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.clockarium.com/",
+   "wikidata": "Q3330338",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Bruxelles-Schaerbeek-Mus%C3%A9e_du_Clockarium-02.JPG/960px-Bruxelles-Schaerbeek-Mus%C3%A9e_du_Clockarium-02.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Ardilon",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bruxelles-Schaerbeek-Mus%C3%A9e_du_Clockarium-02.JPG"
+   }
+  },
+  {
+   "id": "n12448693822",
+   "name": {
+    "de": "Nationales Museum des Widerstands",
+    "tr": "Musée national de la Résistance - Nationaal Museum van de Weerstand",
+    "en": "National Museum of the Resistance"
+   },
+   "lat": 50.83933,
+   "lon": 4.32792,
+   "cats": [
+    "museum"
+   ],
+   "pop": 50,
+   "visit": 90,
+   "hours": "Mo-Fr 09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.museumresistance.be/",
+   "wikidata": "Q6974517",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/National_Museum_of_the_Resistance3.jpg/960px-National_Museum_of_the_Resistance3.jpg",
+    "w": 800,
+    "h": 1435,
+    "by": "Brigade Piron",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:National_Museum_of_the_Resistance3.jpg"
+   }
+  },
+  {
+   "id": "w28302044",
+   "name": {
+    "de": "Katharinenkirche",
+    "tr": "Église Sainte-Catherine - Sint-Katelijnekerk",
+    "en": "Church of St. Catherine"
+   },
+   "lat": 50.85081,
+   "lon": 4.34861,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 56,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1903443",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/ID2043-0075-0-Brussel%2C_Sint-Katelijnekerk-PM_50734.jpg",
+    "w": 800,
+    "h": 1031,
+    "by": "PMRMaeyaert",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ID2043-0075-0-Brussel,_Sint-Katelijnekerk-PM_50734.jpg"
+   }
+  },
+  {
+   "id": "w31790736",
+   "name": {
+    "de": "Stiftskirche Sankt Peter und Sankt Guido",
+    "tr": "Collégiale Saints-Pierre-et-Guidon - Sint-Pieter-en-Sint-Guidokerk",
+    "en": "Collegiate Church of St. Peter and St. Guy"
+   },
+   "lat": 50.83662,
+   "lon": 4.30624,
+   "cats": [
+    "religion",
+    "water"
+   ],
+   "pop": 53,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2638938",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Anderlecht%2C_Sint-Pieter-en-Sint-Guidokerk_01.jpg/960px-Anderlecht%2C_Sint-Pieter-en-Sint-Guidokerk_01.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Parsifall",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Anderlecht,_Sint-Pieter-en-Sint-Guidokerk_01.jpg"
+   }
+  },
+  {
+   "id": "w225779391",
+   "name": {
+    "de": "Akademiepalast",
+    "tr": "Palais des Académies - Academiënpaleis",
+    "en": "Academy Palace"
+   },
+   "lat": 50.84215,
+   "lon": 4.36556,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 53,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2616099",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/BEL_Brussels%2C_Rue_Ducale_001.jpg/960px-BEL_Brussels%2C_Rue_Ducale_001.jpg",
+    "w": 800,
+    "h": 480,
+    "by": "-wuppertaler",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:BEL_Brussels,_Rue_Ducale_001.jpg"
+   }
+  },
+  {
+   "id": "w228048419",
+   "name": {
+    "de": "Haus Autrique",
+    "tr": "Maison Autrique - Autrique-huis",
+    "en": "Autrique House"
+   },
+   "lat": 50.86325,
+   "lon": 4.37316,
+   "cats": [
+    "museum"
+   ],
+   "pop": 53,
+   "visit": 90,
+   "hours": "We-Su 12:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.autrique.be",
+   "wikidata": "Q2675725",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Autrique_House_%281%29.jpg/960px-Autrique_House_%281%29.jpg",
+    "w": 800,
+    "h": 1362,
+    "by": "Bernard Lee",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Autrique_House_(1).jpg"
+   }
+  },
+  {
+   "id": "w238061548",
+   "name": {
+    "de": "Museum für Schöne Künste von Elsene",
+    "tr": "Musée d'Ixelles - Museum van Elsene",
+    "en": "Museum of Ixelles"
+   },
+   "lat": 50.83148,
+   "lon": 4.37264,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 49,
+   "visit": 90,
+   "hours": "\"closed for renovation\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.museedixelles.irisnet.be/",
+   "wikidata": "Q2007959",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Museo_comunale_di_ixelles%2C_externo_01.jpg/960px-Museo_comunale_di_ixelles%2C_externo_01.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Sailko",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_comunale_di_ixelles,_externo_01.jpg"
+   }
+  },
+  {
+   "id": "w1054279810",
+   "name": {
+    "de": "La Fonderie",
+    "tr": "La Fonderie",
+    "en": "La Fonderie, Brussels Museum of Industry and Labour"
+   },
+   "lat": 50.85261,
+   "lon": 4.33538,
+   "cats": [
+    "museum"
+   ],
+   "pop": 48,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.lafonderie.be/",
+   "wikidata": "Q20706201",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/La_Fonderie_%281%29.jpg/960px-La_Fonderie_%281%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Bernard Lee",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:La_Fonderie_(1).jpg"
+   }
+  },
+  {
+   "id": "n2509496179",
+   "name": {
+    "de": "Belgischen Museum der Freimaurerei",
+    "tr": "Musée Belge de la Franc-Maçonnerie - Belgisch Museum van de Vrijmetselarij",
+    "en": "Belgian Museum of Freemasonry"
+   },
+   "lat": 50.85299,
+   "lon": 4.35154,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": "Tu-Sa 13:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "http://mbfm.be/",
+   "wikidata": "Q16665619",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Bruxelles_rue_de_Laeken_73.jpg/960px-Bruxelles_rue_de_Laeken_73.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Michel wal",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bruxelles_rue_de_Laeken_73.jpg"
+   }
+  },
+  {
+   "id": "n6222623824",
+   "name": {
+    "de": "Musée de l'érotisme et de la mythologie - Museum van erotiek en mythologië",
+    "tr": "Musée de l'érotisme et de la mythologie - Museum van erotiek en mythologië",
+    "en": "Museum of Erotics and Mythology"
+   },
+   "lat": 50.84126,
+   "lon": 4.35559,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": "Mo,Th,Fr 14:00-19:00; Sa,Su 11:00-17:30",
+   "week": [
+    [
+     [
+      840,
+      1140
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1050
+     ]
+    ],
+    [
+     [
+      660,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.m-e-m.be/",
+   "wikidata": "Q16665628",
+   "img": null
+  },
+  {
+   "id": "n9170351736",
+   "name": {
+    "de": "Thurn und Taxis",
+    "tr": "Tour et Taxis - Thurn en Taxis",
+    "en": "Thurn and Taxis"
+   },
+   "lat": 50.86651,
+   "lon": 4.34708,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 56,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://tour-taxis.com/",
+   "wikidata": "Q2320851",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Tour_et_Taxis_-_Brussels_Skyline_%28cropped%29.jpg/960px-Tour_et_Taxis_-_Brussels_Skyline_%28cropped%29.jpg",
+    "w": 800,
+    "h": 551,
+    "by": "Luca Mangiat",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tour_et_Taxis_-_Brussels_Skyline_(cropped).jpg"
+   }
+  },
+  {
+   "id": "n9970544269",
+   "name": {
+    "de": "Northwijk",
+    "tr": "Quartier Nord - Noordwijk",
+    "en": "Northern Quarter"
+   },
+   "lat": 50.86084,
+   "lon": 4.3578,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 52,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2407620",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Tour_et_Taxis_-_Brussels_Skyline_%28cropped%29.jpg/960px-Tour_et_Taxis_-_Brussels_Skyline_%28cropped%29.jpg",
+    "w": 800,
+    "h": 551,
+    "by": "Luca Mangiat",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tour_et_Taxis_-_Brussels_Skyline_(cropped).jpg"
+   }
+  },
+  {
+   "id": "w31193184",
+   "name": {
+    "de": "Château de Rivieren - Kasteel ter Rivieren",
+    "tr": "Château de Rivieren - Kasteel ter Rivieren",
+    "en": "Rivieren Castle"
+   },
+   "lat": 50.87674,
+   "lon": 4.31111,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 44,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2782420",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Rivieren_Castle.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Rharris",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rivieren_Castle.jpg"
+   }
+  },
+  {
+   "id": "w399754753",
+   "name": {
+    "de": "Denkmal für die belgische Infanterie",
+    "tr": "Monument à l'Infanterie Belge - Monument voor de Belgische Infanterie",
+    "en": "Monument to the Belgian Infantry"
+   },
+   "lat": 50.83789,
+   "lon": 4.35227,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 47,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6029097",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Monumento_a_la_Infanter%C3%ADa_Belga%2C_Bruselas%2C_B%C3%A9lgica%2C_2021-12-15%2C_DD_66.jpg/960px-Monumento_a_la_Infanter%C3%ADa_Belga%2C_Bruselas%2C_B%C3%A9lgica%2C_2021-12-15%2C_DD_66.jpg",
+    "w": 800,
+    "h": 1337,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Monumento_a_la_Infanter%C3%ADa_Belga,_Bruselas,_B%C3%A9lgica,_2021-12-15,_DD_66.jpg"
+   }
+  },
+  {
+   "id": "w1019259724",
+   "name": {
+    "de": "Palast des Karl von Lothringen",
+    "tr": "Palais de Charles de Lorraine - Paleis van Karel van Lotharingen",
+    "en": "Palace of Charles of Lorraine"
+   },
+   "lat": 50.84299,
+   "lon": 4.35706,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 53,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2628206",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Palace_of_Charles_of_Lorraine_1.jpg/960px-Palace_of_Charles_of_Lorraine_1.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "DimiTalen",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palace_of_Charles_of_Lorraine_1.jpg"
+   }
+  },
+  {
+   "id": "w1035986134",
+   "name": {
+    "de": "MigratieMuseumMigration",
+    "tr": "MigratieMuseumMigration",
+    "en": "MigratieMuseumMigration"
+   },
+   "lat": 50.85749,
+   "lon": 4.34376,
+   "cats": [
+    "museum"
+   ],
+   "pop": 44,
+   "visit": 90,
+   "hours": "Tu-Th 10:00-17:00; Fr 10:00-19:00; Sa,Su 12:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://mmm.brussels/",
+   "wikidata": "Q84737703",
+   "img": null
+  },
+  {
+   "id": "n333548785",
+   "name": {
+    "de": "Bascule",
+    "tr": "Bascule",
+    "en": "Bascule"
+   },
+   "lat": 50.81693,
+   "lon": 4.36656,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2478057",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/LaBascule.jpg/960px-LaBascule.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wasylio",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:LaBascule.jpg"
+   }
+  },
+  {
+   "id": "n789296064",
+   "name": {
+    "de": "Brussels Museum of the Geuze",
+    "tr": "Musée Bruxellois de la Gueuze - Brussels Museum van de Geuze",
+    "en": "Museum of the Gueuze"
+   },
+   "lat": 50.84155,
+   "lon": 4.3358,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Mo-Sa 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.cantillon.be/",
+   "wikidata": "Q2776372",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Cantillongeuzebio.jpg/960px-Cantillongeuzebio.jpg",
+    "w": 800,
+    "h": 753,
+    "by": "Dirk Van Esbroeck",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cantillongeuzebio.jpg"
+   }
+  },
+  {
+   "id": "n2481629936",
+   "name": {
+    "de": "Belgian Chocolate Village",
+    "tr": "Belgian Chocolate Village",
+    "en": "Belgian Chocolate Village"
+   },
+   "lat": 50.86482,
+   "lon": 4.32994,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Tu-Fr 09:00-18:00; Sa-Su,SH 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.belgianchocolatevillage.be/",
+   "wikidata": "Q13437154",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/DSP._Ancienne_usine_Victoria._Rue_De_Neck._Koekelberg.JPG/960px-DSP._Ancienne_usine_Victoria._Rue_De_Neck._Koekelberg.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "DSParnasse",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DSP._Ancienne_usine_Victoria._Rue_De_Neck._Koekelberg.JPG"
+   }
+  },
+  {
+   "id": "n2506176872",
+   "name": {
+    "de": "Archiv und Museum des Flämischen Lebens in Brüssel",
+    "tr": "Archief en Museum voor het Vlaams Leven te Brussel",
+    "en": "Archive and Museum for the Flemish Living in Brussels"
+   },
+   "lat": 50.85524,
+   "lon": 4.34901,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Mo-Fr 09:00-16:00",
+   "week": [
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.amvb.be/",
+   "wikidata": "Q2860524",
+   "img": null
+  },
+  {
+   "id": "n2514192428",
+   "name": {
+    "de": "Archives Et Musee De La Litterature",
+    "tr": "Archives et Musée de la Littérature - Archief en Museum van de Franstalige Literatuur",
+    "en": "Archives et Musée de la Littérature"
+   },
+   "lat": 50.84366,
+   "lon": 4.35534,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Mo-Fr 09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.aml-cfwb.be/",
+   "wikidata": "Q96998633",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/AML-Salle-de-lecture.jpg/960px-AML-Salle-de-lecture.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Antoine Hennart",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:AML-Salle-de-lecture.jpg"
+   }
+  },
+  {
+   "id": "n2659563272",
+   "name": {
+    "de": "Musée du Centre public d'action sociale de Bruxelles",
+    "tr": "Musée du CPAS de Bruxelles - Museum van het OCMW van Brussel",
+    "en": "Museum of the Public Social Welfare Centre of Brussels"
+   },
+   "lat": 50.83534,
+   "lon": 4.34725,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://cpas-ocmwmuseum.be/",
+   "wikidata": "Q23893733",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Mus%C3%A9e_de_l%27Assistance_Publique%2C_Bruxelles_-_Conseil_general_1864.jpg",
+    "w": 800,
+    "h": 545,
+    "by": "Unknown authorUnknown author",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_de_l%27Assistance_Publique,_Bruxelles_-_Conseil_general_1864.jpg"
+   }
+  },
+  {
+   "id": "n3137924611",
+   "name": {
+    "de": "Brussels Museum van de Molen en de Voeding",
+    "tr": "Musée bruxellois du Moulin et de l'Alimentation - Brussels Museum van de Molen en de Voeding",
+    "en": "Brussels Museum van de Molen en de Voeding"
+   },
+   "lat": 50.87325,
+   "lon": 4.39501,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.moulindevere.be/",
+   "wikidata": "Q3329505",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/MBMA-Moulin_Molen_Evere.jpg/960px-MBMA-Moulin_Molen_Evere.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "MBMA",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:MBMA-Moulin_Molen_Evere.jpg"
+   }
+  },
+  {
+   "id": "n3859757967",
+   "name": {
+    "de": "Brussels Comics Figurines Museum",
+    "tr": "Brussels Comics Figurines Museum",
+    "en": "Brussels Comics Figurines Museum"
+   },
+   "lat": 50.84602,
+   "lon": 4.35604,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Th-Mo 10:30-18:00; Jul-Aug Mo-Su 10:30-18:00",
+   "week": [
+    [
+     [
+      630,
+      1080
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      630,
+      1080
+     ]
+    ],
+    [
+     [
+      630,
+      1080
+     ]
+    ],
+    [
+     [
+      630,
+      1080
+     ]
+    ],
+    [
+     [
+      630,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.brussels-comics-figurines-museum.be/",
+   "wikidata": "Q3328436",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Schtroumpf_Galerie_Horta.jpg/960px-Schtroumpf_Galerie_Horta.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Pia-Magda",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Schtroumpf_Galerie_Horta.jpg"
+   }
+  },
+  {
+   "id": "n3860512418",
+   "name": {
+    "de": "Musée Art)&(marges",
+    "tr": "Art & marges musée - Art & marges museum",
+    "en": "Art)&(marges Museum"
+   },
+   "lat": 50.83477,
+   "lon": 4.34643,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Tu-Su 11:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.artetmarges.be",
+   "wikidata": "Q23893732",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/BSXL34.jpg/960px-BSXL34.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Karmakolle",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:BSXL34.jpg"
+   }
+  },
+  {
+   "id": "n3862380057",
+   "name": {
+    "de": "Kanalisationsmuseum",
+    "tr": "Musée des Égouts - Riolenmuseum",
+    "en": "Sewer Museum"
+   },
+   "lat": 50.84462,
+   "lon": 4.33884,
+   "cats": [
+    "museum"
+   ],
+   "pop": 46,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00; Jan 01,May 01,Nov 01,Nov 11,Dec 25 off; Dec 24 10:00-16:00; Dec 31 10:00-16:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.sewermuseum.brussels",
+   "wikidata": "Q23893729",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Octroi_porte_d%27Anderlecht_Bxl_01.jpg/960px-Octroi_porte_d%27Anderlecht_Bxl_01.jpg",
+    "w": 800,
+    "h": 611,
+    "by": "No machine-readable author provided. Ben2~commonswiki assumed (based on copyrigh",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Octroi_porte_d%27Anderlecht_Bxl_01.jpg"
+   }
+  },
+  {
+   "id": "n8751047511",
+   "name": {
+    "de": "Scheut",
+    "tr": "Scheut",
+    "en": "Scheut"
+   },
+   "lat": 50.84389,
+   "lon": 4.31308,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1869263",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Avenue_de_Scheut_%281%29.jpg/960px-Avenue_de_Scheut_%281%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Bernard Lee",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Avenue_de_Scheut_(1).jpg"
+   }
+  },
+  {
+   "id": "n12531627112",
+   "name": {
+    "de": "Comme chez soi",
+    "tr": "Comme chez soi",
+    "en": "Comme chez Soi"
+   },
+   "lat": 50.84235,
+   "lon": 4.34581,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.commechezsoi.be",
+   "wikidata": "Q2560211",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Comme_chez_Soi.jpg/960px-Comme_chez_Soi.jpg",
+    "w": 800,
+    "h": 548,
+    "by": "Unknown authorUnknown author",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Comme_chez_Soi.jpg"
+   }
+  },
+  {
+   "id": "w9774751",
+   "name": {
+    "de": "Parc Astrid - Astridpark",
+    "tr": "Parc Astrid - Astridpark",
+    "en": "Astrid Park"
+   },
+   "lat": 50.83302,
+   "lon": 4.29824,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 24,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3230295",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/3563astridParkLake.jpg/960px-3563astridParkLake.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "David Edgar",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:3563astridParkLake.jpg"
+   }
+  },
+  {
+   "id": "w23173068",
+   "name": {
+    "de": "Parc Tenbosch - Tenboschpark",
+    "tr": "Parc Tenbosch - Tenboschpark",
+    "en": "Tenbosch Park"
+   },
+   "lat": 50.81998,
+   "lon": 4.36479,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 24,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3363922",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Le_parc_Tenbosch_%C3%A0_Ixelles.jpg/960px-Le_parc_Tenbosch_%C3%A0_Ixelles.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "GdML",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Le_parc_Tenbosch_%C3%A0_Ixelles.jpg"
+   }
+  },
+  {
+   "id": "w27807695",
+   "name": {
+    "de": "Magdalenenkapelle",
+    "tr": "Chapelle de la Madeleine - Magdalenakapel",
+    "en": "Mary Magdalene Chapel"
+   },
+   "lat": 50.84553,
+   "lon": 4.35519,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2957320",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Brusel_kaple_M%C3%A1%C5%99%C3%AD_Magdaleny_1.jpg/960px-Brusel_kaple_M%C3%A1%C5%99%C3%AD_Magdaleny_1.jpg",
+    "w": 800,
+    "h": 899,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Brusel_kaple_M%C3%A1%C5%99%C3%AD_Magdaleny_1.jpg"
+   }
+  },
+  {
+   "id": "w30998371",
+   "name": {
+    "de": "Église Sainte-Thérèse d'Avila - Sint-Teresia van Avilakerk",
+    "tr": "Église Sainte-Thérèse d'Avila - Sint-Teresia van Avilakerk",
+    "en": "Church of St. Teresa of Ávila"
+   },
+   "lat": 50.85597,
+   "lon": 4.39544,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3585285",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Schaerbeek_Eglise_Sainte-Th%C3%A9r%C3%A8se_d%27Avila_001.jpg/960px-Schaerbeek_Eglise_Sainte-Th%C3%A9r%C3%A8se_d%27Avila_001.jpg",
+    "w": 800,
+    "h": 1069,
+    "by": "Varech",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Schaerbeek_Eglise_Sainte-Th%C3%A9r%C3%A8se_d%27Avila_001.jpg"
+   }
+  },
+  {
+   "id": "w71285641",
+   "name": {
+    "de": "Église Saint-Joseph - Sint-Jozefkerk",
+    "tr": "Église Saint-Joseph - Sint-Jozefkerk",
+    "en": "Church of St. Joseph"
+   },
+   "lat": 50.84267,
+   "lon": 4.37079,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://fsspx.be/",
+   "wikidata": "Q3582135",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Etterbeek_-_Square_Fr%C3%A8re-Orban_-_Eglise_Saint-Joseph.JPG/960px-Etterbeek_-_Square_Fr%C3%A8re-Orban_-_Eglise_Saint-Joseph.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Varech",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Etterbeek_-_Square_Fr%C3%A8re-Orban_-_Eglise_Saint-Joseph.JPG"
+   }
+  },
+  {
+   "id": "w77884416",
+   "name": {
+    "de": "Apostolische Armenische Kirche St. Maria Magdalena",
+    "tr": "Église apostolique arménienne Sainte-Marie-Madeleine - Apostolische Armeense kerk Sint-Maria-Magdalena",
+    "en": "Apostolic Armenian Church Saint Mary Magdalene"
+   },
+   "lat": 50.8229,
+   "lon": 4.36576,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3585460",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Sainte-Marie-Madeleine.jpg/960px-Sainte-Marie-Madeleine.jpg",
+    "w": 800,
+    "h": 987,
+    "by": "Extraneus",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sainte-Marie-Madeleine.jpg"
+   }
+  },
+  {
+   "id": "w159039143",
+   "name": {
+    "de": "Église-cathédrale de Saint Nicolas le Thaumaturge - Kathedraal van de Heilige Nicolaas de Wonderdoener",
+    "tr": "Église-cathédrale de Saint Nicolas le Thaumaturge - Kathedraal van de Heilige Nicolaas de Wonderdoener",
+    "en": "Cathedral Church of Saint Nicholas the Wonderworker"
+   },
+   "lat": 50.83601,
+   "lon": 4.35971,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://archiepiskopia.be/",
+   "wikidata": "Q11810077",
+   "img": null
+  },
+  {
+   "id": "w227004544",
+   "name": {
+    "de": "Église Sainte-Alice - Sint-Aleydiskerk",
+    "tr": "Église Sainte-Alice - Sint-Aleydiskerk",
+    "en": "Church of St. Alice"
+   },
+   "lat": 50.85508,
+   "lon": 4.38519,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3584899",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Schaerbeek_Eglise_Sainte-Alice_001.jpg/960px-Schaerbeek_Eglise_Sainte-Alice_001.jpg",
+    "w": 800,
+    "h": 1069,
+    "by": "Varech",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Schaerbeek_Eglise_Sainte-Alice_001.jpg"
+   }
+  },
+  {
+   "id": "w227145319",
+   "name": {
+    "de": "Saint Andrew's Church",
+    "tr": "Saint Andrew's Church",
+    "en": "St Andrew's Church"
+   },
+   "lat": 50.82199,
+   "lon": 4.36641,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q72851",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/3555cofsVleurgat.jpg/960px-3555cofsVleurgat.jpg",
+    "w": 800,
+    "h": 996,
+    "by": "David Edgar",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:3555cofsVleurgat.jpg"
+   }
+  },
+  {
+   "id": "w227676676",
+   "name": {
+    "de": "Museum voor Spontane Kunst",
+    "tr": "Musée d’Art Spontané - Museum voor Spontane Kunst",
+    "en": "Museum voor Spontane Kunst"
+   },
+   "lat": 50.86037,
+   "lon": 4.37,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://artsetpublics.be/musees/musee-art-spontane",
+   "wikidata": "Q3329651",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Schaerbeek_Rue_de_la_Constitution_01.jpg/960px-Schaerbeek_Rue_de_la_Constitution_01.jpg",
+    "w": 800,
+    "h": 599,
+    "by": "Varech",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Schaerbeek_Rue_de_la_Constitution_01.jpg"
+   }
+  },
+  {
+   "id": "w260918394",
+   "name": {
+    "de": "St. Johannes und Stephan",
+    "tr": "Église Saints-Jean-et-Etienne aux Minimes - Sint-Jan en Sint-Stefaan Ter Miniemenkerk",
+    "en": "Church of St. John and St. Stephen of the Minimes"
+   },
+   "lat": 50.83912,
+   "lon": 4.35281,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2617482",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Bruxelles_Saints-Jean_et_Etienne_aux_Minimes.jpg/960px-Bruxelles_Saints-Jean_et_Etienne_aux_Minimes.jpg",
+    "w": 800,
+    "h": 1226,
+    "by": "Michel wal",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bruxelles_Saints-Jean_et_Etienne_aux_Minimes.jpg"
+   }
+  },
+  {
+   "id": "w961399140",
+   "name": {
+    "de": "Pro-Cathedral of the Holy Trinity",
+    "tr": "Pro-Cathedral of the Holy Trinity",
+    "en": "Pro-Cathedral of the Holy Trinity"
+   },
+   "lat": 50.83496,
+   "lon": 4.35725,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.holytrinity.be/",
+   "wikidata": "Q7246578",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Holy_Trinity_Pro-Cathedral_Brussels.jpg/960px-Holy_Trinity_Pro-Cathedral_Brussels.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Kaihsu Tai",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Holy_Trinity_Pro-Cathedral_Brussels.jpg"
+   }
+  },
+  {
+   "id": "w1124236591",
+   "name": {
+    "de": "Square du Bois - Bossquare",
+    "tr": "Square du Bois - Bossquare",
+    "en": "Square du Bois - Bossquare"
+   },
+   "lat": 50.81476,
+   "lon": 4.3705,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q51457748",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Square_du_Bois.jpg/960px-Square_du_Bois.jpg",
+    "w": 800,
+    "h": 982,
+    "by": "GdML",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Square_du_Bois.jpg"
+   }
+  },
+  {
+   "id": "n9942255902",
+   "name": {
+    "de": "Quartier des Libertés - Vrijheidswijk",
+    "tr": "Quartier des Libertés - Vrijheidswijk",
+    "en": "Freedom Quarter"
+   },
+   "lat": 50.84961,
+   "lon": 4.36644,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 21,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2772297",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Vrijheidsplein_Place_de_la_Libert%C3%A9_Brussels_2012-06_-_01.JPG/960px-Vrijheidsplein_Place_de_la_Libert%C3%A9_Brussels_2012-06_-_01.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Zinneke",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vrijheidsplein_Place_de_la_Libert%C3%A9_Brussels_2012-06_-_01.JPG"
+   }
+  },
+  {
+   "id": "n9970606143",
+   "name": {
+    "de": "Quartier des Squares - Wijk van de Squares",
+    "tr": "Quartier des Squares - Wijk van de Squares",
+    "en": "Squares Quarter"
+   },
+   "lat": 50.84695,
+   "lon": 4.38308,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 21,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2598960",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Wijk_van_de_Squares%2C_Brussel%2C_Belgium_-_panoramio_%283%29.jpg/960px-Wijk_van_de_Squares%2C_Brussel%2C_Belgium_-_panoramio_%283%29.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Istvan Vizi",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wijk_van_de_Squares,_Brussel,_Belgium_-_panoramio_(3).jpg"
+   }
+  },
+  {
+   "id": "n10312793402",
+   "name": {
+    "de": "Quartier Saint-Jacques - Sint-Jacobswijk",
+    "tr": "Quartier Saint-Jacques - Sint-Jacobswijk",
+    "en": "Saint James' Quarter"
+   },
+   "lat": 50.84548,
+   "lon": 4.3477,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 21,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q107354966",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Tour_de_Villers_in_Brussels_%28DSCF4339%29.jpg/960px-Tour_de_Villers_in_Brussels_%28DSCF4339%29.jpg",
+    "w": 800,
+    "h": 577,
+    "by": "Trougnouf",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tour_de_Villers_in_Brussels_(DSCF4339).jpg"
+   }
+  },
+  {
+   "id": "w5451317",
+   "name": {
+    "de": "Parc de Forest - Park van Vorst",
+    "tr": "Parc de Forest - Park van Vorst",
+    "en": "Forest Park"
+   },
+   "lat": 50.82258,
+   "lon": 4.33759,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 21,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3364134",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Parc_de_Forest_-_20080325.JPG/960px-Parc_de_Forest_-_20080325.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Moyogo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parc_de_Forest_-_20080325.JPG"
+   }
+  },
+  {
+   "id": "w13853660",
+   "name": {
+    "de": "Église Saint-Boniface - Sint-Bonifaaskerk",
+    "tr": "Église Saint-Boniface - Sint-Bonifaaskerk",
+    "en": "Church of St. Boniface"
+   },
+   "lat": 50.83542,
+   "lon": 4.36557,
+   "cats": [
+    "religion"
+   ],
+   "pop": 21,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q29570007",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Ixelles_Eglise_St_Boniface.jpg/960px-Ixelles_Eglise_St_Boniface.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "TPMpix",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ixelles_Eglise_St_Boniface.jpg"
+   }
+  },
+  {
+   "id": "w13855346",
+   "name": {
+    "de": "Église Notre-Dame du Finistère - Onze-Lieve-Vrouw van Finisterraekerk",
+    "tr": "Église Notre-Dame du Finistère - Onze-Lieve-Vrouw van Finisterraekerk",
+    "en": "Church of Our Lady of Finisterrae"
+   },
+   "lat": 50.85295,
+   "lon": 4.35559,
+   "cats": [
+    "religion"
+   ],
+   "pop": 21,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3580763",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Bruxelles_Eglise_du_Finist%C3%A8re_01.jpg/960px-Bruxelles_Eglise_du_Finist%C3%A8re_01.jpg",
+    "w": 800,
+    "h": 1406,
+    "by": "Michel wal",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bruxelles_Eglise_du_Finist%C3%A8re_01.jpg"
+   }
+  },
+  {
+   "id": "w14360335",
+   "name": {
+    "de": "Parc Duden - Dudenpark",
+    "tr": "Parc Duden - Dudenpark",
+    "en": "Duden Park"
+   },
+   "lat": 50.8167,
+   "lon": 4.33018,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 21,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2795360",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Parc_Duden.jpg/960px-Parc_Duden.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Vinzos17570",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parc_Duden.jpg"
+   }
+  },
+  {
+   "id": "w30087322",
+   "name": {
+    "de": "Jardin de la Vallée du Maelbeek - Maalbeekdaltuin",
+    "tr": "Jardin de la Vallée du Maelbeek - Maalbeekdaltuin",
+    "en": "Maelbeek Valley Garden"
+   },
+   "lat": 50.84397,
+   "lon": 4.37862,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 21,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3162528",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Jardin_du_Maelbeek_7-9_B.jpg/960px-Jardin_du_Maelbeek_7-9_B.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "JLogan",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jardin_du_Maelbeek_7-9_B.jpg"
+   }
+  },
+  {
+   "id": "w30163180",
+   "name": {
+    "de": "Église Saint-Jean-Baptiste - Sint-Jan-Baptistkerk",
+    "tr": "Église Saint-Jean-Baptiste - Sint-Jan-Baptistkerk",
+    "en": "Church of St. John the Baptist"
+   },
+   "lat": 50.85706,
+   "lon": 4.34033,
+   "cats": [
+    "religion"
+   ],
+   "pop": 21,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20853463",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/St_Jan_de_Doperkerk_in_Molenbeek.jpg/960px-St_Jan_de_Doperkerk_in_Molenbeek.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Sally V",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Jan_de_Doperkerk_in_Molenbeek.jpg"
+   }
+  },
+  {
+   "id": "w39626138",
+   "name": {
+    "de": "Église Saint-Gilles - Sint-Gilliskerk",
+    "tr": "Église Saint-Gilles - Sint-Gilliskerk",
+    "en": "Church of St. Gilles"
+   },
+   "lat": 50.8306,
+   "lon": 4.34375,
+   "cats": [
+    "religion"
+   ],
+   "pop": 21,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3581708",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Iglesia_de_Saint-Gilles%2C_Bruselas%2C_B%C3%A9lgica%2C_2021-12-15%2C_DD_93.jpg/960px-Iglesia_de_Saint-Gilles%2C_Bruselas%2C_B%C3%A9lgica%2C_2021-12-15%2C_DD_93.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Saint-Gilles,_Bruselas,_B%C3%A9lgica,_2021-12-15,_DD_93.jpg"
+   }
+  },
+  {
+   "id": "w129463929",
+   "name": {
+    "de": "Ascenseurs Poelaert - Poelaertliften",
+    "tr": "Ascenseurs Poelaert - Poelaertliften",
+    "en": "Poelaert elevators"
+   },
+   "lat": 50.838,
+   "lon": 4.35106,
+   "cats": [
+    "monument"
+   ],
+   "pop": 21,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q85646747",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Brussels-Public_elevator_at_Marolles_%281%29.jpg/960px-Brussels-Public_elevator_at_Marolles_%281%29.jpg",
+    "w": 800,
+    "h": 1422,
+    "by": "Romaine",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Brussels-Public_elevator_at_Marolles_(1).jpg"
+   }
+  },
+  {
+   "id": "w245714191",
+   "name": {
+    "de": "Burg Karreveld",
+    "tr": "Château du Karreveld - Kasteel Karreveld",
+    "en": "Karreveld Castle"
+   },
+   "lat": 50.86036,
+   "lon": 4.31543,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 21,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2971719",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Karreveld_%289%29.jpg/960px-Karreveld_%289%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Bernard Lee",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Karreveld_(9).jpg"
+   }
+  },
+  {
+   "id": "w284512062",
+   "name": {
+    "de": "Parc du Scheutbos - Scheutbospark",
+    "tr": "Parc du Scheutbos - Scheutbospark",
+    "en": "Scheutbos Park"
+   },
+   "lat": 50.85327,
+   "lon": 4.29273,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 21,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3364761",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Scheutbospark.jpg/960px-Scheutbospark.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Filharmoniker",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Scheutbospark.jpg"
+   }
+  },
+  {
+   "id": "w659409344",
+   "name": {
+    "de": "Monument au Travail - Monument aan de Arbeid",
+    "tr": "Monument au Travail - Monument aan de Arbeid",
+    "en": "Monument to Labor"
+   },
+   "lat": 50.87279,
+   "lon": 4.35887,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 21,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3323255",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Monument_au_Travail_01.JPG/960px-Monument_au_Travail_01.JPG",
+    "w": 800,
+    "h": 603,
+    "by": "No machine-readable author provided. Ben2~commonswiki assumed (based on copyrigh",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Monument_au_Travail_01.JPG"
+   }
+  },
+  {
+   "id": "w1159153968",
+   "name": {
+    "de": "Îlot Sacré",
+    "tr": "Îlot Sacré",
+    "en": "Îlot Sacré"
+   },
+   "lat": 50.84813,
+   "lon": 4.35447,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 21,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3593599",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Rue_des_Bouchers.jpg/960px-Rue_des_Bouchers.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Rex",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rue_des_Bouchers.jpg"
+   }
+  },
+  {
+   "id": "r12889738",
+   "name": {
+    "de": "Cureghem - Kuregem",
+    "tr": "Cureghem - Kuregem",
+    "en": "Cureghem - Kuregem"
+   },
+   "lat": 50.83918,
+   "lon": 4.32915,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 21,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2568819",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Abattoirs_de_Cureghem.JPG/960px-Abattoirs_de_Cureghem.JPG",
+    "w": 800,
+    "h": 503,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Abattoirs_de_Cureghem.JPG"
+   }
+  },
+  {
+   "id": "r15655925",
+   "name": {
+    "de": "Parc Élisabeth - Elisabethpark",
+    "tr": "Parc Élisabeth - Elisabethpark",
+    "en": "Elisabeth Park"
+   },
+   "lat": 50.86558,
+   "lon": 4.32228,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 21,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q22443719",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Elisabeth_parc_Brussels.JPG/960px-Elisabeth_parc_Brussels.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Uppploader",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Elisabeth_parc_Brussels.JPG"
+   }
+  },
+  {
+   "id": "n2430169328",
+   "name": {
+    "de": "Musée de Chine - Scheut",
+    "tr": "Musée de Chine des Missionnaires de Scheut - Chinamuseum",
+    "en": "Chinamuseum"
+   },
+   "lat": 50.84702,
+   "lon": 4.30565,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q28841853",
+   "img": null
+  },
+  {
+   "id": "n2441937655",
+   "name": {
+    "de": "Camille Lemonnier Museum",
+    "tr": "Musée Camille Lemonnier - Camille Lemonnier Museum",
+    "en": "Camille Lemonnier Museum"
+   },
+   "lat": 50.83609,
+   "lon": 4.36877,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q67203750",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Mus%C3%A9e_Camille_Lemonnier_%28ou_Maison_Camille_Lemonnier%29%2C_septembre_2019.jpg/960px-Mus%C3%A9e_Camille_Lemonnier_%28ou_Maison_Camille_Lemonnier%29%2C_septembre_2019.jpg",
+    "w": 800,
+    "h": 729,
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Camille_Lemonnier_(ou_Maison_Camille_Lemonnier),_septembre_2019.jpg"
+   }
+  },
+  {
+   "id": "n2696597856",
+   "name": {
+    "de": "La Paix",
+    "tr": "La Paix",
+    "en": "La Paix"
+   },
+   "lat": 50.85113,
+   "lon": 4.36519,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 18,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://lapaix.eu/",
+   "wikidata": "Q2679455",
+   "img": null
+  },
+  {
+   "id": "n5055592837",
+   "name": {
+    "de": "MoMuse",
+    "tr": "MoMuse",
+    "en": "MoMuse"
+   },
+   "lat": 50.85781,
+   "lon": 4.33798,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.momuse.be/",
+   "wikidata": "Q29957439",
+   "img": null
+  },
+  {
+   "id": "n8657022093",
+   "name": {
+    "de": "Altitude Cent - Hoogte Honderd",
+    "tr": "Altitude Cent - Hoogte Honderd",
+    "en": "Altitude Cent - Hoogte Honderd"
+   },
+   "lat": 50.81666,
+   "lon": 4.33678,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 18,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2209501",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Forest%2C_place_de_l%27Altitude_100_-_panoramio.jpg/960px-Forest%2C_place_de_l%27Altitude_100_-_panoramio.jpg",
+    "w": 800,
+    "h": 435,
+    "by": "charles lecompte",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Forest,_place_de_l%27Altitude_100_-_panoramio.jpg"
+   }
+  },
+  {
+   "id": "n8751047510",
+   "name": {
+    "de": "Veeweyde - Veeweide",
+    "tr": "Veeweyde - Veeweide",
+    "en": "Veeweyde - Veeweide"
+   },
+   "lat": 50.82874,
+   "lon": 4.30425,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 18,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q690493",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Veeweyde_%288%29.jpg/960px-Veeweyde_%288%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Bernard Lee",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Veeweyde_(8).jpg"
+   }
+  },
+  {
+   "id": "n8751047513",
+   "name": {
+    "de": "Peterbos",
+    "tr": "Peterbos",
+    "en": "Peterbos"
+   },
+   "lat": 50.8417,
+   "lon": 4.29837,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 18,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3376995",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Peterbos_%281%29.jpg/960px-Peterbos_%281%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Bernard Lee",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Peterbos_(1).jpg"
+   }
+  },
+  {
+   "id": "n8751284721",
+   "name": {
+    "de": "Scheutveld",
+    "tr": "Scheutveld",
+    "en": "Scheutveld"
+   },
+   "lat": 50.84646,
+   "lon": 4.29891,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 18,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2092006",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Scheutveld%2C_Anderlecht.jpg/960px-Scheutveld%2C_Anderlecht.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Mister SS",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Scheutveld,_Anderlecht.jpg"
+   }
+  },
+  {
+   "id": "n9960006677",
+   "name": {
+    "de": "Berkendael - Berkendaal",
+    "tr": "Berkendael - Berkendaal",
+    "en": "Berkendael - Berkendaal"
+   },
+   "lat": 50.81738,
+   "lon": 4.35476,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 18,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1959729",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Belgique_-_Bruxelles_-_Institut_chirurgical_Berkendael_-_01.jpg/960px-Belgique_-_Bruxelles_-_Institut_chirurgical_Berkendael_-_01.jpg",
+    "w": 800,
+    "h": 784,
+    "by": "EmDee",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Institut_chirurgical_Berkendael_-_01.jpg"
+   }
+  },
+  {
+   "id": "n10178247780",
+   "name": {
+    "de": "Dansaert-Viertel",
+    "tr": "Dansaert",
+    "en": "Dansaert Quarter"
+   },
+   "lat": 50.85092,
+   "lon": 4.34463,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 18,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q85311293",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Bruxelles%2C_straatzicht_Rue_Antoine_Dansaert_foto2_2011-09-24_09.39.JPG/960px-Bruxelles%2C_straatzicht_Rue_Antoine_Dansaert_foto2_2011-09-24_09.39.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Michielverbeek",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bruxelles,_straatzicht_Rue_Antoine_Dansaert_foto2_2011-09-24_09.39.JPG"
+   }
+  },
+  {
+   "id": "n12064917419",
+   "name": {
+    "de": "Universität Stiftung",
+    "tr": "Fondation Universitaire - Universitaire Stichting",
+    "en": "University Foundation"
+   },
+   "lat": 50.83898,
+   "lon": 4.36554,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 18,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://universityfoundation.be/",
+   "wikidata": "Q7894696",
+   "img": null
+  },
+  {
+   "id": "n12304092693",
+   "name": {
+    "de": "Tenbosch - Tenbos",
+    "tr": "Tenbosch - Tenbos",
+    "en": "Tenbosch - Tenbos"
+   },
+   "lat": 50.82023,
+   "lon": 4.36309,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 18,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q130748875",
+   "img": null
+  },
+  {
+   "id": "w4731047",
+   "name": {
+    "de": "Parc Pierre Paulus - Pierre Pauluspark",
+    "tr": "Parc Pierre Paulus - Pierre Pauluspark",
+    "en": "Pierre Paulus Park"
+   },
+   "lat": 50.8288,
+   "lon": 4.34826,
+   "cats": [
+    "park",
+    "nature",
+    "water"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16964734",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Brussel-Pierre_Pauluspark_%283%29.jpg/960px-Brussel-Pierre_Pauluspark_%283%29.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Romaine",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Brussel-Pierre_Pauluspark_(3).jpg"
+   }
+  },
+  {
+   "id": "w8104517",
+   "name": {
+    "de": "Parc Forestier - Bospark",
+    "tr": "Parc Forestier - Bospark",
+    "en": "Parc Forestier"
+   },
+   "lat": 50.84124,
+   "lon": 4.31061,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://gardens.brussels/nl/groene-ruimten/bospark",
+   "wikidata": "Q18785757",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Anderlecht2019_32.jpg/960px-Anderlecht2019_32.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Karmakolle",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Anderlecht2019_32.jpg"
+   }
+  },
+  {
+   "id": "w9386474",
+   "name": {
+    "de": "Square Frère-Orban - Frère-Orbansquare",
+    "tr": "Square Frère-Orban - Frère-Orbansquare",
+    "en": "Square Frère-Orban - Frère-Orbansquare"
+   },
+   "lat": 50.84349,
+   "lon": 4.3712,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q23796665",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Fr%C3%A8re-Orbansquare.jpg/960px-Fr%C3%A8re-Orbansquare.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Lendert Van Laer",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fr%C3%A8re-Orbansquare.jpg"
+   }
+  },
+  {
+   "id": "w9644099",
+   "name": {
+    "de": "Moeraske",
+    "tr": "Moeraske",
+    "en": "Moeraske"
+   },
+   "lat": 50.88311,
+   "lon": 4.39846,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3318200",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Moeraske-BILD1522.JPG/960px-Moeraske-BILD1522.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Omondi",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Moeraske-BILD1522.JPG"
+   }
+  },
+  {
+   "id": "w22984028",
+   "name": {
+    "de": "Parc Walckiers - Walckierspark",
+    "tr": "Parc Walckiers - Walckierspark",
+    "en": "Park Walckiers"
+   },
+   "lat": 50.87973,
+   "lon": 4.3871,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": "Oct-Mar: Mo-Su 09:45-16:30; Apr: Mo-Su 08:15-18:15; May-Aug: Mo-Su 08:15-20:15; Sep: Mo-Su 08:15-19:15",
+   "week": [
+    [
+     [
+      585,
+      990
+     ]
+    ],
+    [
+     [
+      585,
+      990
+     ]
+    ],
+    [
+     [
+      585,
+      990
+     ]
+    ],
+    [
+     [
+      585,
+      990
+     ]
+    ],
+    [
+     [
+      585,
+      990
+     ]
+    ],
+    [
+     [
+      585,
+      990
+     ]
+    ],
+    [
+     [
+      585,
+      990
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3363925",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Walckiers-Ferraris.png",
+    "w": 800,
+    "h": 607,
+    "by": "Joseph de Ferraris (died 1814)",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Walckiers-Ferraris.png"
+   }
+  },
+  {
+   "id": "w23902379",
+   "name": {
+    "de": "Parc Paul Garcet - Paul Garcetpark",
+    "tr": "Parc Paul Garcet - Paul Garcetpark",
+    "en": "Garcet Park"
+   },
+   "lat": 50.87942,
+   "lon": 4.32852,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q23758758",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/JETTE-SAINT-PIERRE%2C_place_Cardinal_Mercier_-_Parc_Garcet_%2810%29_-_BADEAUX.jpg/960px-JETTE-SAINT-PIERRE%2C_place_Cardinal_Mercier_-_Parc_Garcet_%2810%29_-_BADEAUX.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Thierry Demey",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:JETTE-SAINT-PIERRE,_place_Cardinal_Mercier_-_Parc_Garcet_(10)_-_BADEAUX.jpg"
+   }
+  },
+  {
+   "id": "w68816649",
+   "name": {
+    "de": "Parc Régional Abbé Froidure - Gewestelijk Park Abt Froidure",
+    "tr": "Parc Régional Abbé Froidure - Gewestelijk Park Abt Froidure",
+    "en": "Abbé Froidure Regional Park"
+   },
+   "lat": 50.81985,
+   "lon": 4.35283,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3363762",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Parc_abb%C3%A9_froidure.jpg/960px-Parc_abb%C3%A9_froidure.jpg",
+    "w": 800,
+    "h": 433,
+    "by": "Extraneus",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parc_abb%C3%A9_froidure.jpg"
+   }
+  },
+  {
+   "id": "w68852752",
+   "name": {
+    "de": "Gärten des Floristen",
+    "tr": "Jardins du Fleuriste - Tuinen van de Bloemist",
+    "en": "Florist's Gardens"
+   },
+   "lat": 50.88509,
+   "lon": 4.34857,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": "Sep 01 - Sep 30 : 08:00-19:00; Oct 01 - Mar 31 : 08:00-17:00; Apr 01 - Apr 30 : 08:00-18:00; May 01 - Aug 31 : 08:00-20:00",
+   "week": [
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3162682",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Tuinen_van_de_bloemist-panorama.jpg/960px-Tuinen_van_de_bloemist-panorama.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Filharmoniker",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tuinen_van_de_bloemist-panorama.jpg"
+   }
+  },
+  {
+   "id": "w110535867",
+   "name": {
+    "de": "Parc Reine-Verte - Koningin-Groenpark",
+    "tr": "Parc Reine-Verte - Koningin-Groenpark",
+    "en": "Reine-Verte Park"
+   },
+   "lat": 50.85966,
+   "lon": 4.36632,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": "08:00-17:00",
+   "week": [
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3363891",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Schaerbeek_Parc_Reine-Verte_001.jpg/960px-Schaerbeek_Parc_Reine-Verte_001.jpg",
+    "w": 800,
+    "h": 599,
+    "by": "Varech",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Schaerbeek_Parc_Reine-Verte_001.jpg"
+   }
+  },
+  {
+   "id": "w117951224",
+   "name": {
+    "de": "Parc Tour et Taxis - Thurn en Taxispark",
+    "tr": "Parc Tour et Taxis - Thurn en Taxispark",
+    "en": "Tour & Taxis Park"
+   },
+   "lat": 50.86926,
+   "lon": 4.34474,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20127595",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Bruxelles_-_Parc_Tour_et_Taxis_2015_%283%29.JPG/960px-Bruxelles_-_Parc_Tour_et_Taxis_2015_%283%29.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Izaakgauze",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bruxelles_-_Parc_Tour_et_Taxis_2015_(3).JPG"
+   }
+  },
+  {
+   "id": "w138696691",
+   "name": {
+    "de": "Palast der Marquis von Assche",
+    "tr": "Palais du marquis d'Assche - Paleis van de Markies van Assche",
+    "en": "Palace of the Marquess of Assche"
+   },
+   "lat": 50.84323,
+   "lon": 4.37237,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 18,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18286471",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/H%C3%B4tel_Van_Assche.JPG/960px-H%C3%B4tel_Van_Assche.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "User:Ben2",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Van_Assche.JPG"
+   }
+  },
+  {
+   "id": "w257573031",
+   "name": {
+    "de": "Museum van de Orthodoxe Kerk",
+    "tr": "Musée de l'Église orthodoxe - Museum van de orthodoxe Kerk",
+    "en": "Museum van de Orthodoxe Kerk"
+   },
+   "lat": 50.84159,
+   "lon": 4.34472,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.orthodoxia.be/FRbisdom/09museum.html",
+   "wikidata": "Q23893734",
+   "img": null
+  },
+  {
+   "id": "w666566626",
+   "name": {
+    "de": "Turm von Beyaert",
+    "tr": "Tour de Tournai - Toren van Doornik",
+    "en": "Tower of Tournai"
+   },
+   "lat": 50.83942,
+   "lon": 4.38846,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 18,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q23779935",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Tour_Beyaert_1301.jpg/960px-Tour_Beyaert_1301.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Michel wal",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tour_Beyaert_1301.jpg"
+   }
+  },
+  {
+   "id": "w962407806",
+   "name": {
+    "de": "Römische Villa von Jette",
+    "tr": "Villa gallo-romaine - Gallo-Romeinse villa",
+    "en": "Roman villa of Jette"
+   },
+   "lat": 50.88233,
+   "lon": 4.30633,
+   "cats": [
+    "history"
+   ],
+   "pop": 18,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q42432129",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Jette-Romeinse_villa_%282%29.jpg/960px-Jette-Romeinse_villa_%282%29.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Romaine",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jette-Romeinse_villa_(2).jpg"
+   }
+  },
+  {
+   "id": "w1078069094",
+   "name": {
+    "de": "Bellona-Haus",
+    "tr": "La Bellone",
+    "en": "Bellona House"
+   },
+   "lat": 50.85126,
+   "lon": 4.34612,
+   "cats": [
+    "monument"
+   ],
+   "pop": 18,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.bellone.be/",
+   "wikidata": "Q3206642",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/316_-_Maison_de_la_Bellone_-_Bruxelles.jpg/960px-316_-_Maison_de_la_Bellone_-_Bruxelles.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Patrick Despoix",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:316_-_Maison_de_la_Bellone_-_Bruxelles.jpg"
+   }
+  },
+  {
+   "id": "w1084906419",
+   "name": {
+    "de": "Egmont Park",
+    "tr": "Parc d'Egmont - Egmontpark",
+    "en": "Egmont Park"
+   },
+   "lat": 50.8377,
+   "lon": 4.35633,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": "Mo-Su 08:00-20:00",
+   "week": [
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3363962",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Egmont_Park_-_Brussels%2C_Belgium_-_DSC08297.jpg/960px-Egmont_Park_-_Brussels%2C_Belgium_-_DSC08297.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Daderot",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Egmont_Park_-_Brussels,_Belgium_-_DSC08297.jpg"
+   }
+  },
+  {
+   "id": "n2351112587",
+   "name": {
+    "de": "Musée de la Police Intégrée - Museum van de Geïntegreerde Politie",
+    "tr": "Musée de la Police Intégrée - Museum van de Geïntegreerde Politie",
+    "en": "Musée de la Police Intégrée - Museum van de Geïntegreerde Politie"
+   },
+   "lat": 50.82668,
+   "lon": 4.39107,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.visit.brussels/fr/visiteurs/venue-details.Musee-de-la-police-integree.245012",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2579019022",
+   "name": {
+    "de": "Musée Braille - BrailleMuseum",
+    "tr": "Musée Braille - BrailleMuseum",
+    "en": "Musée Braille - BrailleMuseum"
+   },
+   "lat": 50.83465,
+   "lon": 4.34077,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.braille.be/fr/musee-braille",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2727516162",
+   "name": {
+    "de": "Musée de la vie ordinaire",
+    "tr": "Musée de la vie ordinaire",
+    "en": "Musée de la vie ordinaire"
+   },
+   "lat": 50.83187,
+   "lon": 4.3435,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4418285614",
+   "name": {
+    "de": "Museum of Illusions",
+    "tr": "Museum of Illusions",
+    "en": "Museum of Illusions"
+   },
+   "lat": 50.85073,
+   "lon": 4.35362,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://museumofillusions.be/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4577510111",
+   "name": {
+    "de": "Illusion Brussels",
+    "tr": "Illusion Brussels",
+    "en": "Illusion Brussels"
+   },
+   "lat": 50.84571,
+   "lon": 4.35339,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://illusionbrussels.be/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4895319021",
+   "name": {
+    "de": "GardeRobe MannekenPis",
+    "tr": "GardeRobe MannekenPis",
+    "en": "GardeRobe MannekenPis"
+   },
+   "lat": 50.84412,
+   "lon": 4.35102,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00; Jan 01 off; May 01 off; Nov 01 off; Nov 11 off; Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mannekenpis.brussels/",
+   "wikidata": "Q107293126",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Garderobe_Mannekenpis_%28Brussels%29.jpg/960px-Garderobe_Mannekenpis_%28Brussels%29.jpg",
+    "w": 800,
+    "h": 468,
+    "by": "Benoît Prieur",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Garderobe_Mannekenpis_(Brussels).jpg"
+   }
+  },
+  {
+   "id": "n4903896821",
+   "name": {
+    "de": "Kennedy Piece",
+    "tr": "Kennedy Piece",
+    "en": "Kennedy Piece"
+   },
+   "lat": 50.84312,
+   "lon": 4.38179,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 15,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q106928019",
+   "img": null
+  },
+  {
+   "id": "n5092104510",
+   "name": {
+    "de": "Kamo",
+    "tr": "Kamo",
+    "en": "Kamo"
+   },
+   "lat": 50.81936,
+   "lon": 4.36152,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 15,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.restaurant-kamo.be/",
+   "wikidata": "Q65709088",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/KAMO_%28restaurant%29.jpg/960px-KAMO_%28restaurant%29.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "GdML",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:KAMO_(restaurant).jpg"
+   }
+  },
+  {
+   "id": "n6301082291",
+   "name": {
+    "de": "Kokuban",
+    "tr": "Kokuban",
+    "en": "Kokuban"
+   },
+   "lat": 50.82355,
+   "lon": 4.3687,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 15,
+   "visit": 75,
+   "hours": "Mo-Sa 12:00-14:00,19:00-22:00",
+   "week": [
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1140,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1140,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1140,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1140,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1140,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      840
+     ],
+     [
+      1140,
+      1320
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.kokuban.be/",
+   "wikidata": "Q1919689",
+   "img": null
+  },
+  {
+   "id": "n9063920417",
+   "name": {
+    "de": "Au Stekerlapatte",
+    "tr": "Au Stekerlapatte",
+    "en": "Au Stekerlapatte"
+   },
+   "lat": 50.83524,
+   "lon": 4.34935,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 15,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.austekerlapatte.be/",
+   "wikidata": "Q15872769",
+   "img": null
+  },
+  {
+   "id": "n9663434784",
+   "name": {
+    "de": "Atelier KANAL",
+    "tr": "Atelier KANAL",
+    "en": "Atelier KANAL"
+   },
+   "lat": 50.858,
+   "lon": 4.3472,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://kanal.brussels/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n9883229587",
+   "name": {
+    "de": "Musée Banksy - Banksy Museum",
+    "tr": "Musée Banksy - Banksy Museum",
+    "en": "Musée Banksy - Banksy Museum"
+   },
+   "lat": 50.85203,
+   "lon": 4.35079,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://theworldofbanksy.be/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n10295122274",
+   "name": {
+    "de": "Epitaaf",
+    "tr": "Epitaaf",
+    "en": "Epitaaf"
+   },
+   "lat": 50.87852,
+   "lon": 4.35458,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.epitaaf.org/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n10853250741",
+   "name": {
+    "de": "Toys Discovery Museum",
+    "tr": "Toys Discovery Museum",
+    "en": "Toys Discovery Museum"
+   },
+   "lat": 50.86447,
+   "lon": 4.3473,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "We-Su 10:00-18:00; SH Mo,Tu 10:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://toys-discovery.museum/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n10968911058",
+   "name": {
+    "de": "LAB·AN",
+    "tr": "LAB·AN",
+    "en": "LAB·AN"
+   },
+   "lat": 50.84719,
+   "lon": 4.38053,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "Sa-Mo 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.lab-an.be/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n11034300491",
+   "name": {
+    "de": "MedexMuseum",
+    "tr": "MedexMuseum",
+    "en": "MedexMuseum"
+   },
+   "lat": 50.83605,
+   "lon": 4.36626,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.medexmuseum.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n11112672276",
+   "name": {
+    "de": "Das Kindermuseum",
+    "tr": "Le Musée des Enfants - Het Kindermuseum",
+    "en": "The Children's Museum"
+   },
+   "lat": 50.82163,
+   "lon": 4.37875,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "Sep-Jun: We,Sa,Su 14:30-17:00; Jul: Mo-Su 14:30-17:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      870,
+      1020
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      870,
+      1020
+     ]
+    ],
+    [
+     [
+      870,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.childrenmuseum.be/",
+   "wikidata": "Q106517846",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Mus%C3%A9e_ext%C3%A9rieur.jpg/960px-Mus%C3%A9e_ext%C3%A9rieur.jpg",
+    "w": 800,
+    "h": 424,
+    "by": "Helene Petit 1",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_ext%C3%A9rieur.jpg"
+   }
+  },
+  {
+   "id": "n11377537224",
+   "name": {
+    "de": "Maison des Agents Parachutistes",
+    "tr": "Maison des Agents Parachutistes",
+    "en": "Maison des Agents Parachutistes"
+   },
+   "lat": 50.82519,
+   "lon": 4.3616,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.fratap.be/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12147564457",
+   "name": {
+    "de": "Museum of Infinite Realities",
+    "tr": "Museum of Infinite Realities",
+    "en": "Museum of Infinite Realities"
+   },
+   "lat": 50.84889,
+   "lon": 4.35086,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://museumofinfiniterealities.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12345799555",
+   "name": {
+    "de": "Home Frit' Home",
+    "tr": "Home Frit' Home",
+    "en": "Home Frit' Home"
+   },
+   "lat": 50.82164,
+   "lon": 4.32717,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.homefrithome.com",
+   "wikidata": null,
+   "img": null
+  }
+ ],
+ "fingerprint": "d295995ff30f",
+ "updated": "2026-11-28"
+}
