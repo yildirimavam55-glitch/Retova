@@ -27,3 +27,9 @@ Kostenloser Routenplaner für Städtereisen (Arbeitsname „Retova“, nur in `c
 
 ## Offen
 - Name/Domain, Impressum/Datenschutz ausfüllen, eSIM-Shop: `?country=&days=&ref=` auswerten, Klickzählung (Supabase), SEO-Stadtseiten, Karte (Kachel-Anbieter wählen), Kurztexte für echte Orte (Claude), weitere Sprachen.
+
+## Nebenprojekt: Reinigungs-Plattform (`reinigung/`)
+- SaaS + Marktplatz für Reinigungsbetriebe (wie MyHammer, aber mit kompletter Auftragsabwicklung). Zielgruppe: alle Kunden (privat + gewerblich). Abo statt Gebühr pro Auftrag.
+- Liegt vorerst hier, wird **nicht** mit Retova veröffentlicht (Deploy kopiert nur Retova-Dateien). Keine Verbindung zum Retova-Code.
+- `reinigung/KONZEPT.md` (Entscheidungen, Module, Pakete, Backlog) · `reinigung/js/scoring.js` (Anfrage-Gewichtung 0–100 + Wellenversand, ohne Abhängigkeiten) · `reinigung/db/schema.sql` (Postgres/Supabase-Entwurf).
+- Tests: `node reinigung/tests/test-scoring.cjs`

@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "node server.cjs",
     "sync": "node tools/sync-pois.mjs",
-    "test": "node tools/test-planner.cjs"
+    "test": "node tools/test-planner.cjs",
+    "test:reinigung": "node reinigung/tests/test-scoring.cjs"
   },
   "engines": { "node": ">=22" },
   "dependencies": {
