@@ -1,0 +1,6656 @@
+{
+ "slug": "stockholm",
+ "country": "SE",
+ "tz": "Europe/Stockholm",
+ "demo": false,
+ "name": {
+  "de": "Stockholm",
+  "tr": "Stokholm",
+  "en": "Stockholm"
+ },
+ "center": [
+  59.3306,
+  18.0725
+ ],
+ "pois": [
+  {
+   "id": "r34394",
+   "name": {
+    "de": "Stockholmer Schloss",
+    "tr": "Stokholm Sarayı",
+    "en": "Royal Palace"
+   },
+   "lat": 59.32694,
+   "lon": 18.07163,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 100,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.kungligaslotten.se",
+   "wikidata": "Q750444",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Stockholms_slott_%28Stockholm_Palace%29_%2824831039126%29.jpg/960px-Stockholms_slott_%28Stockholm_Palace%29_%2824831039126%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Jorge Láscar from Melbourne, Australia",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stockholms_slott_(Stockholm_Palace)_(24831039126).jpg"
+   }
+  },
+  {
+   "id": "n29775128",
+   "name": {
+    "de": "Altstadt",
+    "tr": "Gamla stan",
+    "en": "Gamla stan"
+   },
+   "lat": 59.32495,
+   "lon": 18.07064,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 94,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q579854",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Gamla_stan_February_2013_01.jpg/960px-Gamla_stan_February_2013_01.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Arild Vågen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gamla_stan_February_2013_01.jpg"
+   }
+  },
+  {
+   "id": "w24968329",
+   "name": {
+    "de": "Schwedisches Nationalmuseum",
+    "tr": "Nationalmuseum",
+    "en": "National Museum of Fine Arts"
+   },
+   "lat": 59.32849,
+   "lon": 18.0782,
+   "cats": [
+    "museum"
+   ],
+   "pop": 93,
+   "visit": 90,
+   "hours": "Mo off; Tu-We,Fr-Su 11:00-17:00; Th 11:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.nationalmuseum.se",
+   "wikidata": "Q842858",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Nationalmuseum_September_2014_01.jpg/960px-Nationalmuseum_September_2014_01.jpg",
+    "w": 800,
+    "h": 640,
+    "by": "Arild Vågen",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nationalmuseum_September_2014_01.jpg"
+   }
+  },
+  {
+   "id": "w27288534",
+   "name": {
+    "de": "Vasa-Museum",
+    "tr": "Vasa Müzesi",
+    "en": "Vasa Museum"
+   },
+   "lat": 59.32814,
+   "lon": 18.09139,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 99,
+   "visit": 90,
+   "hours": "Th-Tu 10:00-17:00; We 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://vasamuseet.se",
+   "wikidata": "Q901371",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Vasa_Museum_building_view_from_the_sea_%283%29.jpg/960px-Vasa_Museum_building_view_from_the_sea_%283%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Hanay",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vasa_Museum_building_view_from_the_sea_(3).jpg"
+   }
+  },
+  {
+   "id": "w348345482",
+   "name": {
+    "de": "Nordisches Museum",
+    "tr": "Nordiska Müzesi",
+    "en": "Nordic Museum"
+   },
+   "lat": 59.32915,
+   "lon": 18.09387,
+   "cats": [
+    "museum"
+   ],
+   "pop": 89,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://nordiskamuseet.se",
+   "wikidata": "Q1142142",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Nordiska_museet_sett_fr%C3%A5n_Skansen_2005-07-29.jpg/960px-Nordiska_museet_sett_fr%C3%A5n_Skansen_2005-07-29.jpg",
+    "w": 800,
+    "h": 599,
+    "by": "Jordgubbe",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nordiska_museet_sett_fr%C3%A5n_Skansen_2005-07-29.jpg"
+   }
+  },
+  {
+   "id": "w8049504",
+   "name": {
+    "de": "Große Kirche",
+    "tr": "Aziz Nikolaos Kilisesi",
+    "en": "Great Church"
+   },
+   "lat": 59.32577,
+   "lon": 18.07041,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 92,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.svenskakyrkan.se/stockholmsdomkyrkoforsamling/visitors",
+   "wikidata": "Q1133075",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Storkyrkan_2025_01.jpg/960px-Storkyrkan_2025_01.jpg",
+    "w": 800,
+    "h": 800,
+    "by": "ArildV",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Storkyrkan_2025_01.jpg"
+   }
+  },
+  {
+   "id": "n29898032",
+   "name": {
+    "de": "Moderna Museet",
+    "tr": "Moderna Museet",
+    "en": "Modern Art Museum"
+   },
+   "lat": 59.32635,
+   "lon": 18.084,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 86,
+   "visit": 90,
+   "hours": "Mo off; Tu,Fr 10:00-20:00; We-Th,Sa-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.modernamuseet.se/",
+   "wikidata": "Q1274511",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Moderna_museet%2C_2006.jpg/960px-Moderna_museet%2C_2006.jpg",
+    "w": 800,
+    "h": 429,
+    "by": "No machine-readable author provided. Kalle1~commonswiki assumed (based on copyri",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Moderna_museet,_2006.jpg"
+   }
+  },
+  {
+   "id": "w23841420",
+   "name": {
+    "de": "Riddarholmkirche",
+    "tr": "Riddarholm Kilisesi",
+    "en": "Riddarholm Church"
+   },
+   "lat": 59.32468,
+   "lon": 18.06458,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 90,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.kungahuset.se/",
+   "wikidata": "Q657118",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Riddarholmskyrkan_juni_2005.jpg/960px-Riddarholmskyrkan_juni_2005.jpg",
+    "w": 800,
+    "h": 976,
+    "by": "Nordelch",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Riddarholmskyrkan_juni_2005.jpg"
+   }
+  },
+  {
+   "id": "r93398",
+   "name": {
+    "de": "Staatliches historisches Museum von Schweden",
+    "tr": "İsveç Tarihi Müzesi",
+    "en": "Swedish History Museum"
+   },
+   "lat": 59.33485,
+   "lon": 18.09015,
+   "cats": [
+    "museum"
+   ],
+   "pop": 84,
+   "visit": 90,
+   "hours": "Tu, Th-Su 11:00-17:00; We 11:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.historiska.se",
+   "wikidata": "Q1726607",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Statens_historiska_museum_2010.JPG/960px-Statens_historiska_museum_2010.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Mr Bullitt",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Statens_historiska_museum_2010.JPG"
+   }
+  },
+  {
+   "id": "w33275424",
+   "name": {
+    "de": "ABBA Museum",
+    "tr": "ABBA Müzesi",
+    "en": "ABBA The Museum"
+   },
+   "lat": 59.3249,
+   "lon": 18.09657,
+   "cats": [
+    "museum"
+   ],
+   "pop": 84,
+   "visit": 90,
+   "hours": "10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://abbathemuseum.com",
+   "wikidata": "Q2743819",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/ABBA_the_Museum%2C_winter_2014_01.JPG/960px-ABBA_the_Museum%2C_winter_2014_01.JPG",
+    "w": 800,
+    "h": 549,
+    "by": "I99pema",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ABBA_the_Museum,_winter_2014_01.JPG"
+   }
+  },
+  {
+   "id": "r551226",
+   "name": {
+    "de": "Schloss Haga",
+    "tr": "Haga slott",
+    "en": "Haga Palace"
+   },
+   "lat": 59.36338,
+   "lon": 18.03969,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 88,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.sfv.se/sv/fastigheter/sverige/stockholms-lan-ab/slott/haga-slott/",
+   "wikidata": "Q5574523",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Haga_slott_Solna_juni_2006.jpg/960px-Haga_slott_Solna_juni_2006.jpg",
+    "w": 800,
+    "h": 530,
+    "by": "FriskoKry",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Haga_slott_Solna_juni_2006.jpg"
+   }
+  },
+  {
+   "id": "n304606190",
+   "name": {
+    "de": "Waffenkammer",
+    "tr": "Livrustkammaren",
+    "en": "Royal Armoury"
+   },
+   "lat": 59.32661,
+   "lon": 18.07308,
+   "cats": [
+    "museum"
+   ],
+   "pop": 81,
+   "visit": 90,
+   "hours": "Jan-Apr Tu-Su 11:00-17:00, Th 11:00-20:00; May-Jun Tu-Su 11:00-17:00; Jul-Aug Tu-Su 10:00-18:00; Sep-Dec Tu-Su 11:00-17:00, Th 11:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://livrustkammaren.se/",
+   "wikidata": "Q1636176",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Livrustkammaren_2011b.jpg/960px-Livrustkammaren_2011b.jpg",
+    "w": 800,
+    "h": 568,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Livrustkammaren_2011b.jpg"
+   }
+  },
+  {
+   "id": "n1476007025",
+   "name": {
+    "de": "Museum für Fernöstliche Antiquitäten",
+    "tr": "Stockholm Uzak Doğu Eserleri Müzesi",
+    "en": "Museum of Far Eastern Antiquities"
+   },
+   "lat": 59.32738,
+   "lon": 18.08167,
+   "cats": [
+    "museum"
+   ],
+   "pop": 73,
+   "visit": 90,
+   "hours": "Tu 11:00-20:00; We-Su 11:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.ostasiatiskamuseet.se",
+   "wikidata": "Q298289",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/%C3%96stasiatiska_museet_2009.jpg/960px-%C3%96stasiatiska_museet_2009.jpg",
+    "w": 800,
+    "h": 537,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%96stasiatiska_museet_2009.jpg"
+   }
+  },
+  {
+   "id": "w163637452",
+   "name": {
+    "de": "Klarakirche",
+    "tr": "Klara Kilisesi",
+    "en": "Klara Church"
+   },
+   "lat": 59.3312,
+   "lon": 18.06156,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 79,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1540683",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Klara_kyrka_february_2013_01.jpg/960px-Klara_kyrka_february_2013_01.jpg",
+    "w": 800,
+    "h": 640,
+    "by": "Arild Vågen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Klara_kyrka_february_2013_01.jpg"
+   }
+  },
+  {
+   "id": "n289851448",
+   "name": {
+    "de": "Schwedisches Armeemuseum",
+    "tr": "Armémuseum",
+    "en": "Swedish Army Museum"
+   },
+   "lat": 59.33476,
+   "lon": 18.08026,
+   "cats": [
+    "museum"
+   ],
+   "pop": 81,
+   "visit": 90,
+   "hours": "We-Su 11:00-17:00; Tu 11:00-19:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.armemuseum.se/",
+   "wikidata": "Q690002",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Arm%C3%A9museum_2014_01.JPG/960px-Arm%C3%A9museum_2014_01.JPG",
+    "w": 800,
+    "h": 551,
+    "by": "I99pema",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arm%C3%A9museum_2014_01.JPG"
+   }
+  },
+  {
+   "id": "w4490189",
+   "name": {
+    "de": "Königsgarten",
+    "tr": "Kungsträdgården",
+    "en": "King's Garden"
+   },
+   "lat": 59.3311,
+   "lon": 18.07161,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 79,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q926316",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Stockholm_Kungstr%C3%A4dg%C3%A5rden_%281890-1900%29.jpg/960px-Stockholm_Kungstr%C3%A4dg%C3%A5rden_%281890-1900%29.jpg",
+    "w": 800,
+    "h": 591,
+    "by": "Unknown authorUnknown author",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Stockholm_Kungstr%C3%A4dg%C3%A5rden_(1890-1900).jpg"
+   }
+  },
+  {
+   "id": "w8049509",
+   "name": {
+    "de": "Deutsche Kirche",
+    "tr": "Tyska kyrkan",
+    "en": "German Church"
+   },
+   "lat": 59.32414,
+   "lon": 18.0717,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 78,
+   "visit": 30,
+   "hours": "10:30-16:30",
+   "week": [
+    [
+     [
+      630,
+      990
+     ]
+    ],
+    [
+     [
+      630,
+      990
+     ]
+    ],
+    [
+     [
+      630,
+      990
+     ]
+    ],
+    [
+     [
+      630,
+      990
+     ]
+    ],
+    [
+     [
+      630,
+      990
+     ]
+    ],
+    [
+     [
+      630,
+      990
+     ]
+    ],
+    [
+     [
+      630,
+      990
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2164087",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Tyska_kyrkan_stadsbild_2012.jpg/960px-Tyska_kyrkan_stadsbild_2012.jpg",
+    "w": 800,
+    "h": 797,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tyska_kyrkan_stadsbild_2012.jpg"
+   }
+  },
+  {
+   "id": "w26771788",
+   "name": {
+    "de": "Millesgården",
+    "tr": "Millesgården",
+    "en": "Millesgården"
+   },
+   "lat": 59.35896,
+   "lon": 18.12145,
+   "cats": [
+    "monument"
+   ],
+   "pop": 75,
+   "visit": 25,
+   "hours": "Tu-Su 11:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.millesgarden.se/",
+   "wikidata": "Q667094",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Guds_hand_2007.jpg/960px-Guds_hand_2007.jpg",
+    "w": 800,
+    "h": 1064,
+    "by": "Holger Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Guds_hand_2007.jpg"
+   }
+  },
+  {
+   "id": "w27740569",
+   "name": {
+    "de": "Große Synagoge Stockholm",
+    "tr": "Stora synagogan",
+    "en": "The Great Synagogue"
+   },
+   "lat": 59.3317,
+   "lon": 18.07375,
+   "cats": [
+    "religion"
+   ],
+   "pop": 75,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.jfst.se",
+   "wikidata": "Q619484",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Stora_Synagogan%2C_2012_a_08.JPG/960px-Stora_Synagogan%2C_2012_a_08.JPG",
+    "w": 800,
+    "h": 592,
+    "by": "I99pema",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stora_Synagogan,_2012_a_08.JPG"
+   }
+  },
+  {
+   "id": "w47160788",
+   "name": {
+    "de": "Domkirche St. Erich",
+    "tr": "St.Eric Katedrali, Stockholm",
+    "en": "Saint Eric's Cathedral"
+   },
+   "lat": 59.31362,
+   "lon": 18.0724,
+   "cats": [
+    "religion"
+   ],
+   "pop": 75,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.katolskakyrkan.se/en",
+   "wikidata": "Q15042147",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Stockholms_katolska_domkyrka_03.jpg/960px-Stockholms_katolska_domkyrka_03.jpg",
+    "w": 800,
+    "h": 669,
+    "by": "I99pema",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stockholms_katolska_domkyrka_03.jpg"
+   }
+  },
+  {
+   "id": "n1241136436",
+   "name": {
+    "de": "Technisches Museum",
+    "tr": "İsveç Ulusal Bilim ve Teknoloji Müzesi",
+    "en": "Swedish National Museum of Science and Technology"
+   },
+   "lat": 59.33251,
+   "lon": 18.11884,
+   "cats": [
+    "museum"
+   ],
+   "pop": 71,
+   "visit": 90,
+   "hours": "Mo-Su 09:00-21:00",
+   "week": [
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.tekniskamuseet.se/",
+   "wikidata": "Q177550",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Swedish_national_museum_of_science_and_technology_20061026_001.jpg/960px-Swedish_national_museum_of_science_and_technology_20061026_001.jpg",
+    "w": 800,
+    "h": 550,
+    "by": "Jonas Bergsten",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Swedish_national_museum_of_science_and_technology_20061026_001.jpg"
+   }
+  },
+  {
+   "id": "w37079917",
+   "name": {
+    "de": "Stockholmer Moschee",
+    "tr": "Stockholm Camii",
+    "en": "Stockholm Mosque"
+   },
+   "lat": 59.31583,
+   "lon": 18.07514,
+   "cats": [
+    "religion"
+   ],
+   "pop": 76,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://stockholmsmoske.se/",
+   "wikidata": "Q1193675",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Stockholms_moske_okt_2012a.jpg/960px-Stockholms_moske_okt_2012a.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stockholms_moske_okt_2012a.jpg"
+   }
+  },
+  {
+   "id": "w141844590",
+   "name": {
+    "de": "Sagersches Haus",
+    "tr": "Sagerska huset",
+    "en": "Sager House"
+   },
+   "lat": 59.32876,
+   "lon": 18.06728,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 79,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1886105",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Sagerska_huset_2012_-_h_%28crop%29.jpg/960px-Sagerska_huset_2012_-_h_%28crop%29.jpg",
+    "w": 800,
+    "h": 640,
+    "by": "Sagerska huset 2012 - h.jpg: I99pema derivative work: ArildV",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sagerska_huset_2012_-_h_(crop).jpg"
+   }
+  },
+  {
+   "id": "w145662484",
+   "name": {
+    "de": "Schloss Rosendal",
+    "tr": "Rosendals slott",
+    "en": "Rosendal Palace"
+   },
+   "lat": 59.32891,
+   "lon": 18.11733,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 78,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.kungligaslotten.se/vara-besoksmal/rosendals-slott.html",
+   "wikidata": "Q59482",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Rosendals_palace_May_2012.jpg/960px-Rosendals_palace_May_2012.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Arild Vågen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rosendals_palace_May_2012.jpg"
+   }
+  },
+  {
+   "id": "w10502251",
+   "name": {
+    "de": "Maritimes Museum",
+    "tr": "Denizcilik Müzesi (Stockholm)",
+    "en": "Maritime Museum"
+   },
+   "lat": 59.3325,
+   "lon": 18.11581,
+   "cats": [
+    "museum"
+   ],
+   "pop": 74,
+   "visit": 90,
+   "hours": "Mo off; Tu,Th-Su 10:00-17:00; We 10:00-20:00; Jan 01,May 29,Jun 19-20,Dec 23-25,Dec 31 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.sjohistoriska.se/",
+   "wikidata": "Q1647895",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/The_maritime_museum_stockholm_20050902_001.JPG/960px-The_maritime_museum_stockholm_20050902_001.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Jonas Bergsten",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:The_maritime_museum_stockholm_20050902_001.JPG"
+   }
+  },
+  {
+   "id": "n4581111990",
+   "name": {
+    "de": "Prinz Eugens Waldemarsudde",
+    "tr": "Waldemarsudde",
+    "en": "Prince Eugens Waldemarsudde"
+   },
+   "lat": 59.32022,
+   "lon": 18.11455,
+   "cats": [
+    "museum"
+   ],
+   "pop": 74,
+   "visit": 90,
+   "hours": "Mo off; Tu-We,Fr-Su 11:00-17:00; Th 11:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.waldemarsudde.se/",
+   "wikidata": "Q537",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Waldemarsudde_April_2006.JPG/960px-Waldemarsudde_April_2006.JPG",
+    "w": 800,
+    "h": 579,
+    "by": "Udo Schröter",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Waldemarsudde_April_2006.JPG"
+   }
+  },
+  {
+   "id": "w8049544",
+   "name": {
+    "de": "Ritterhaus",
+    "tr": "Riddarhuset",
+    "en": "House of Nobility"
+   },
+   "lat": 59.32593,
+   "lon": 18.06572,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 78,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.riddarhuset.se/",
+   "wikidata": "Q1547268",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Riddarhuspalatset%2C_2019_%2804%29.jpg/960px-Riddarhuspalatset%2C_2019_%2804%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Bahnfrend",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Riddarhuspalatset,_2019_(04).jpg"
+   }
+  },
+  {
+   "id": "w10502303",
+   "name": {
+    "de": "Museum für Völkerkunde",
+    "tr": "Stockholm Etnografi Müzesi",
+    "en": "Museum of Ethnography"
+   },
+   "lat": 59.33256,
+   "lon": 18.12071,
+   "cats": [
+    "museum"
+   ],
+   "pop": 69,
+   "visit": 90,
+   "hours": "Mo closed; Tu 11:00-17:00; We 11:00-20:00; Th-Su 11:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.etnografiskamuseet.se",
+   "wikidata": "Q1371375",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Etnografiska_museet_2007.jpg/960px-Etnografiska_museet_2007.jpg",
+    "w": 800,
+    "h": 550,
+    "by": "Holger Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Etnografiska_museet_2007.jpg"
+   }
+  },
+  {
+   "id": "r2440883",
+   "name": {
+    "de": "Hallwyl Museum",
+    "tr": "Hallwyl Müzesi",
+    "en": "Hallwyl Museum"
+   },
+   "lat": 59.33328,
+   "lon": 18.07453,
+   "cats": [
+    "museum",
+    "history",
+    "palace"
+   ],
+   "pop": 75,
+   "visit": 120,
+   "hours": "Tu, Th-Fr 12:00-16:00; We 12:00-19:00; Sa-Su 11:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      1140
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://hallwylskamuseet.se/",
+   "wikidata": "Q4346239",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Hallwylska_palatset_November_2011.jpg/960px-Hallwylska_palatset_November_2011.jpg",
+    "w": 800,
+    "h": 1195,
+    "by": "ArildV",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hallwylska_palatset_November_2011.jpg"
+   }
+  },
+  {
+   "id": "n304602016",
+   "name": {
+    "de": "Stockholmer Stadtmuseum",
+    "tr": "Stockholm Şehir Müzesi",
+    "en": "Stockholm City Museum"
+   },
+   "lat": 59.31959,
+   "lon": 18.07126,
+   "cats": [
+    "museum"
+   ],
+   "pop": 70,
+   "visit": 90,
+   "hours": "Mo-Tu, Th-Su 11:00-17:00; We 11:00-20:00",
+   "week": [
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://stadsmuseet.stockholm",
+   "wikidata": "Q1933896",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/Ryssg%C3%A5rden_Stockholm_From_Above_2005-06-06.jpg",
+    "w": 800,
+    "h": 599,
+    "by": "Jordgubbe",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ryssg%C3%A5rden_Stockholm_From_Above_2005-06-06.jpg"
+   }
+  },
+  {
+   "id": "w37079169",
+   "name": {
+    "de": "Katharinenkirche",
+    "tr": "Katarina kyrka",
+    "en": "Katarina Church Stockholm"
+   },
+   "lat": 59.31706,
+   "lon": 18.07813,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 73,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1736102",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Katarina_kyrka_January_2013_02.jpg/960px-Katarina_kyrka_January_2013_02.jpg",
+    "w": 800,
+    "h": 800,
+    "by": "Arild Vågen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Katarina_kyrka_January_2013_02.jpg"
+   }
+  },
+  {
+   "id": "w103570725",
+   "name": {
+    "de": "Katarinahissen",
+    "tr": "Katarinahissen",
+    "en": "Katarina Elevator"
+   },
+   "lat": 59.31992,
+   "lon": 18.07317,
+   "cats": [
+    "view",
+    "history"
+   ],
+   "pop": 74,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q615365",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Katarinahissen_from_Katarinav%C3%A4gen_2005-08-09.JPG/960px-Katarinahissen_from_Katarinav%C3%A4gen_2005-08-09.JPG",
+    "w": 800,
+    "h": 904,
+    "by": "Jordgubbe",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Katarinahissen_from_Katarinav%C3%A4gen_2005-08-09.JPG"
+   }
+  },
+  {
+   "id": "n868261113",
+   "name": {
+    "de": "Fotografiska",
+    "tr": "Fotografiska",
+    "en": "Fotografiska"
+   },
+   "lat": 59.318,
+   "lon": 18.0847,
+   "cats": [
+    "museum"
+   ],
+   "pop": 78,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-23:00",
+   "week": [
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.fotografiska.com/sto/",
+   "wikidata": "Q1439649",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Fotografiska_museet_Stockholm_2016_01.jpg/960px-Fotografiska_museet_Stockholm_2016_01.jpg",
+    "w": 800,
+    "h": 564,
+    "by": "Julian Herzog (Website)",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fotografiska_museet_Stockholm_2016_01.jpg"
+   }
+  },
+  {
+   "id": "n2441872774",
+   "name": {
+    "de": "Junibacken",
+    "tr": "Junibacken",
+    "en": "Junibacken"
+   },
+   "lat": 59.32947,
+   "lon": 18.08909,
+   "cats": [
+    "monument"
+   ],
+   "pop": 72,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.junibacken.se/",
+   "wikidata": "Q1713506",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Junibacken_2007.jpg/960px-Junibacken_2007.jpg",
+    "w": 800,
+    "h": 570,
+    "by": "Holger Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Junibacken_2007.jpg"
+   }
+  },
+  {
+   "id": "w40859302",
+   "name": {
+    "de": "Kulturhuset",
+    "tr": "Kulturhuset",
+    "en": "Culture Centre"
+   },
+   "lat": 59.33205,
+   "lon": 18.06493,
+   "cats": [
+    "monument"
+   ],
+   "pop": 70,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q204298",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Kulturhuset_2009.jpg/960px-Kulturhuset_2009.jpg",
+    "w": 800,
+    "h": 530,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kulturhuset_2009.jpg"
+   }
+  },
+  {
+   "id": "w41079299",
+   "name": {
+    "de": "Tessinsches Palais",
+    "tr": "Tessinska palatset",
+    "en": "Tessin Palace"
+   },
+   "lat": 59.32563,
+   "lon": 18.07298,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 69,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q783848",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Tessinska_palatset_Stockholm.jpg/960px-Tessinska_palatset_Stockholm.jpg",
+    "w": 800,
+    "h": 810,
+    "by": "FriskoKry",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tessinska_palatset_Stockholm.jpg"
+   }
+  },
+  {
+   "id": "w33114307",
+   "name": {
+    "de": "Biologisches Museum",
+    "tr": "Stockholm Yaşambilim Müzesi",
+    "en": "Biological Museum"
+   },
+   "lat": 59.32712,
+   "lon": 18.0977,
+   "cats": [
+    "museum"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": "off \"closed for renovations\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q864536",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Biologiska_museet_January_2013.jpg/960px-Biologiska_museet_January_2013.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Arild Vågen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Biologiska_museet_January_2013.jpg"
+   }
+  },
+  {
+   "id": "w34590009",
+   "name": {
+    "de": "Wrangelsches Palais",
+    "tr": "Wrangel Sarayı",
+    "en": "Wrangel Palace"
+   },
+   "lat": 59.32511,
+   "lon": 18.06296,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 68,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q772914",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Stockholm_-_Riddarholmen%2C_Wrangelska_Palatset.jpg/960px-Stockholm_-_Riddarholmen%2C_Wrangelska_Palatset.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Olof Senestam",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stockholm_-_Riddarholmen,_Wrangelska_Palatset.jpg"
+   }
+  },
+  {
+   "id": "w49744847",
+   "name": {
+    "de": "Kastellet",
+    "tr": "Kastellet",
+    "en": "Kastellet"
+   },
+   "lat": 59.3226,
+   "lon": 18.09015,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 66,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4176816",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Kastellholmen_Stockholm.jpg/960px-Kastellholmen_Stockholm.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Markus Bernet",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Kastellholmen_Stockholm.jpg"
+   }
+  },
+  {
+   "id": "r14277501",
+   "name": {
+    "de": "Hagapark",
+    "tr": "Hagaparken",
+    "en": "Haga park"
+   },
+   "lat": 59.36302,
+   "lon": 18.0339,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 70,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q653726",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Haga_lawn.jpg/960px-Haga_lawn.jpg",
+    "w": 800,
+    "h": 526,
+    "by": "Peter Isotalo",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Haga_lawn.jpg"
+   }
+  },
+  {
+   "id": "w24239453",
+   "name": {
+    "de": "Gustav III:s paviljong",
+    "tr": "Gustav III:s paviljong",
+    "en": "Gustav III's Pavilion"
+   },
+   "lat": 59.36262,
+   "lon": 18.03913,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 66,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1191599",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Gustav_III_paviljong_maj_2010.jpg/960px-Gustav_III_paviljong_maj_2010.jpg",
+    "w": 800,
+    "h": 553,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gustav_III_paviljong_maj_2010.jpg"
+   }
+  },
+  {
+   "id": "w42038493",
+   "name": {
+    "de": "Adolf-Friedrich-Kirche",
+    "tr": "Adolf Fredriks kyrka",
+    "en": "Adolf Fredrik Church"
+   },
+   "lat": 59.33791,
+   "lon": 18.0601,
+   "cats": [
+    "religion"
+   ],
+   "pop": 68,
+   "visit": 30,
+   "hours": "Mo 12:00-18:00; Tu-We 10:00-11:00, 11:45-16:30; Th 11:45-16:30; Fr 10:00-13:00, 13:45-16:30; Sa 10:00-12:15, 13:00-16:30; Su 10:00-13:15, 14:00-16:30",
+   "week": [
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      660
+     ],
+     [
+      705,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      660
+     ],
+     [
+      705,
+      990
+     ]
+    ],
+    [
+     [
+      705,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      825,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      735
+     ],
+     [
+      780,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      795
+     ],
+     [
+      840,
+      990
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.svenskakyrkan.se/adolffredrik",
+   "wikidata": "Q360572",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Adolf_Fredriks_kyrka_2011.JPG/960px-Adolf_Fredriks_kyrka_2011.JPG",
+    "w": 800,
+    "h": 531,
+    "by": "I99pema",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Adolf_Fredriks_kyrka_2011.JPG"
+   }
+  },
+  {
+   "id": "w1350868500",
+   "name": {
+    "de": "Sophiakirche",
+    "tr": "Sofia kyrka",
+    "en": "Sofia Church"
+   },
+   "lat": 59.31229,
+   "lon": 18.08834,
+   "cats": [
+    "religion"
+   ],
+   "pop": 67,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1967885",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Sofia_kyrka_January_2013.jpg/960px-Sofia_kyrka_January_2013.jpg",
+    "w": 800,
+    "h": 1267,
+    "by": "Arild Vågen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sofia_kyrka_January_2013.jpg"
+   }
+  },
+  {
+   "id": "n304578099",
+   "name": {
+    "de": "Strindbergmuseum",
+    "tr": "Strindberg Müzesi",
+    "en": "Strindberg Museum"
+   },
+   "lat": 59.33853,
+   "lon": 18.05661,
+   "cats": [
+    "museum"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "Mo off; Tu-Su 12:00-16:00",
+   "week": [
+    [],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.strindbergsmuseet.se/",
+   "wikidata": "Q1890584",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Bl%C3%A5_tornet_02.jpg/960px-Bl%C3%A5_tornet_02.jpg",
+    "w": 800,
+    "h": 1023,
+    "by": "I99pema",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bl%C3%A5_tornet_02.jpg"
+   }
+  },
+  {
+   "id": "w21572801",
+   "name": {
+    "de": "Engelbrektskyrkan",
+    "tr": "Engelbrektskyrkan",
+    "en": "Engelbrekt Church"
+   },
+   "lat": 59.34411,
+   "lon": 18.06763,
+   "cats": [
+    "religion"
+   ],
+   "pop": 66,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.svenskakyrkan.se/platser/74-engelbrekts-forsamling-engelbrektskyrkan",
+   "wikidata": "Q4348177",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/01/ENGELBREKTSKYRKAN-RAA.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Bengt A Lundberg",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:ENGELBREKTSKYRKAN-RAA.jpg"
+   }
+  },
+  {
+   "id": "w23427065",
+   "name": {
+    "de": "Straßenbahnmuseum Stockholm",
+    "tr": "Spårvägsmuseet",
+    "en": "Stockholm Transport Museum"
+   },
+   "lat": 59.35791,
+   "lon": 18.09153,
+   "cats": [
+    "museum"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "Tu-We,Fr-Su 11:00-17:00; Th 11:00-21:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1260
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://sparvagsmuseet.se",
+   "wikidata": "Q3132782",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Sp%C3%A5rv%C3%A4gsmuseet%2C_Stockholm%2C_maj_2022_%28skylt%29.jpg/960px-Sp%C3%A5rv%C3%A4gsmuseet%2C_Stockholm%2C_maj_2022_%28skylt%29.jpg",
+    "w": 800,
+    "h": 507,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sp%C3%A5rv%C3%A4gsmuseet,_Stockholm,_maj_2022_(skylt).jpg"
+   }
+  },
+  {
+   "id": "w27742012",
+   "name": {
+    "de": "af Chapman",
+    "tr": "Af Chapman",
+    "en": "af Chapman"
+   },
+   "lat": 59.32529,
+   "lon": 18.08023,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 71,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q382006",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Boat_%285079295535%29.jpg/960px-Boat_%285079295535%29.jpg",
+    "w": 800,
+    "h": 1204,
+    "by": "VirtKitty",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Boat_(5079295535).jpg"
+   }
+  },
+  {
+   "id": "r1257127",
+   "name": {
+    "de": "Högalidskirche",
+    "tr": "Högalidskyrkan",
+    "en": "Högalid Church"
+   },
+   "lat": 59.31766,
+   "lon": 18.03753,
+   "cats": [
+    "religion"
+   ],
+   "pop": 65,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q403322",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/H%C3%B6galidskyrkan_December_2012.jpg/960px-H%C3%B6galidskyrkan_December_2012.jpg",
+    "w": 800,
+    "h": 686,
+    "by": "Arild Vågen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%C3%B6galidskyrkan_December_2012.jpg"
+   }
+  },
+  {
+   "id": "r9248348",
+   "name": {
+    "de": "Mariatorget",
+    "tr": "Mariatorget",
+    "en": "Mariatorget"
+   },
+   "lat": 59.31821,
+   "lon": 18.0629,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 65,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1897080",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Mariatorget_2012a.jpg/960px-Mariatorget_2012a.jpg",
+    "w": 800,
+    "h": 572,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mariatorget_2012a.jpg"
+   }
+  },
+  {
+   "id": "n304610243",
+   "name": {
+    "de": "Dansmuseet",
+    "tr": "Stockholm Dans Müzesi",
+    "en": "Dance Museum"
+   },
+   "lat": 59.32974,
+   "lon": 18.06534,
+   "cats": [
+    "museum"
+   ],
+   "pop": 57,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://dansmuseet.se/",
+   "wikidata": "Q1749479",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Sundsvalls_Handelsbank%2C_Drottninggatan_17%2C_aug_2020c.jpg/960px-Sundsvalls_Handelsbank%2C_Drottninggatan_17%2C_aug_2020c.jpg",
+    "w": 800,
+    "h": 594,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sundsvalls_Handelsbank,_Drottninggatan_17,_aug_2020c.jpg"
+   }
+  },
+  {
+   "id": "n304624735",
+   "name": {
+    "de": "Schwedisches Museum für darstellende Kunst",
+    "tr": "İsveç Sahne Sanatları Müzesi",
+    "en": "Swedish Museum of Performing Arts"
+   },
+   "lat": 59.33372,
+   "lon": 18.0783,
+   "cats": [
+    "museum"
+   ],
+   "pop": 58,
+   "visit": 90,
+   "hours": "Tu-Su 11:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://scenkonstmuseet.se/",
+   "wikidata": "Q18448716",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Kronobageriet_Stockholm_Sibylle_Riddar_20060524.jpg/960px-Kronobageriet_Stockholm_Sibylle_Riddar_20060524.jpg",
+    "w": 800,
+    "h": 546,
+    "by": "FriskoKry",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kronobageriet_Stockholm_Sibylle_Riddar_20060524.jpg"
+   }
+  },
+  {
+   "id": "w4490230",
+   "name": {
+    "de": "Humlegården",
+    "tr": "Humlegården",
+    "en": "Humlegården"
+   },
+   "lat": 59.33932,
+   "lon": 18.07306,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 64,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1637097",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/The_park_Humleg%C3%A5rden_in_central_Stockholm_a.JPG/960px-The_park_Humleg%C3%A5rden_in_central_Stockholm_a.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Øyvind Holmstad",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_park_Humleg%C3%A5rden_in_central_Stockholm_a.JPG"
+   }
+  },
+  {
+   "id": "w16108404",
+   "name": {
+    "de": "Jakobskirche",
+    "tr": "Jakobs kyrka",
+    "en": "Saint James's Church"
+   },
+   "lat": 59.33043,
+   "lon": 18.07047,
+   "cats": [
+    "religion"
+   ],
+   "pop": 64,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1477827",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Sankt_Jacobskyrkan.jpg/960px-Sankt_Jacobskyrkan.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "JøMa",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Sankt_Jacobskyrkan.jpg"
+   }
+  },
+  {
+   "id": "w35275663",
+   "name": {
+    "de": "Gustav-Wasa-Kirche",
+    "tr": "Gustaf Vasa kyrka",
+    "en": "Gustaf Vasa Church"
+   },
+   "lat": 59.3425,
+   "lon": 18.04762,
+   "cats": [
+    "religion"
+   ],
+   "pop": 65,
+   "visit": 30,
+   "hours": "Mo-Fr 09:00-18:00; Sa-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.svenskakyrkan.se/gustafvasa",
+   "wikidata": "Q1555501",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/GustafVasakyrkan_Sideview.jpg/960px-GustafVasakyrkan_Sideview.jpg",
+    "w": 800,
+    "h": 820,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:GustafVasakyrkan_Sideview.jpg"
+   }
+  },
+  {
+   "id": "w42037293",
+   "name": {
+    "de": "Johanneskirche",
+    "tr": "Sankt Johannes kyrka",
+    "en": "St. John's Church"
+   },
+   "lat": 59.33934,
+   "lon": 18.06473,
+   "cats": [
+    "religion"
+   ],
+   "pop": 64,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q164289",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Sankt_Johannes_kyrka_December_2012.jpg/960px-Sankt_Johannes_kyrka_December_2012.jpg",
+    "w": 800,
+    "h": 1259,
+    "by": "Arild Vågen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sankt_Johannes_kyrka_December_2012.jpg"
+   }
+  },
+  {
+   "id": "w156840831",
+   "name": {
+    "de": "Sankt-Maria-Magdalena-Kirche",
+    "tr": "Maria Magdalena kyrka",
+    "en": "Mary Magdalene Church"
+   },
+   "lat": 59.31899,
+   "lon": 18.06722,
+   "cats": [
+    "religion"
+   ],
+   "pop": 64,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3497031",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Maria_Magdalena_Kyrka.jpg/960px-Maria_Magdalena_Kyrka.jpg",
+    "w": 800,
+    "h": 1380,
+    "by": "ThibautRe",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Maria_Magdalena_Kyrka.jpg"
+   }
+  },
+  {
+   "id": "r11144024",
+   "name": {
+    "de": "Schloss Karlberg",
+    "tr": "Karlbergs slott",
+    "en": "Karlberg Palace"
+   },
+   "lat": 59.34112,
+   "lon": 18.02203,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 67,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q335491",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Karlbergs_slott_huvudbyggnad.jpg/960px-Karlbergs_slott_huvudbyggnad.jpg",
+    "w": 800,
+    "h": 397,
+    "by": "FriskoKry",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Karlbergs_slott_huvudbyggnad.jpg"
+   }
+  },
+  {
+   "id": "n304577359",
+   "name": {
+    "de": "Jüdisches Museum",
+    "tr": "İsveç Yahudi Müzesi",
+    "en": "Jewish Museum"
+   },
+   "lat": 59.32383,
+   "lon": 18.07302,
+   "cats": [
+    "museum"
+   ],
+   "pop": 57,
+   "visit": 90,
+   "hours": "Mo off; Tu-We 11:00-17:00; Th 11:00-20:00; Fr 11:00-16:00; Sa-Su 11:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://judiskamuseet.se/",
+   "wikidata": "Q684827",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Sj%C3%A4lag%C3%A5rdsgatan_19_mars_2007.JPG/960px-Sj%C3%A4lag%C3%A5rdsgatan_19_mars_2007.JPG",
+    "w": 800,
+    "h": 1000,
+    "by": "Mats Halldin 15:22, 28 March 2007 (UTC)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sj%C3%A4lag%C3%A5rdsgatan_19_mars_2007.JPG"
+   }
+  },
+  {
+   "id": "n304603696",
+   "name": {
+    "de": "Postmuseum",
+    "tr": "Postmuseum",
+    "en": "Post Museum"
+   },
+   "lat": 59.32409,
+   "lon": 18.068,
+   "cats": [
+    "museum"
+   ],
+   "pop": 34,
+   "visit": 90,
+   "hours": "Mo off; Tu-Fr 11:00-17:00; Sa-Su 10:00-16:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.postmuseum.se/",
+   "wikidata": "Q712309",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Postmuseum_november_2021.jpg/960px-Postmuseum_november_2021.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Alexandra Koch",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Postmuseum_november_2021.jpg"
+   }
+  },
+  {
+   "id": "w32137548",
+   "name": {
+    "de": "Oscarskyrkan",
+    "tr": "Oscarskyrkan",
+    "en": "Oscar's Church"
+   },
+   "lat": 59.33346,
+   "lon": 18.09348,
+   "cats": [
+    "religion"
+   ],
+   "pop": 62,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.oscarsforsamling.se",
+   "wikidata": "Q10612978",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Oscarskyrkan_Stockholm_s%C3%B6dervy_20060425.jpg/960px-Oscarskyrkan_Stockholm_s%C3%B6dervy_20060425.jpg",
+    "w": 800,
+    "h": 1184,
+    "by": "FriskoKry",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Oscarskyrkan_Stockholm_s%C3%B6dervy_20060425.jpg"
+   }
+  },
+  {
+   "id": "w137165681",
+   "name": {
+    "de": "Sven-Harrys konstmuseum",
+    "tr": "Sven-Harry Sanat Müzesi",
+    "en": "Sven-Harry's Art Museum"
+   },
+   "lat": 59.33959,
+   "lon": 18.04391,
+   "cats": [
+    "museum"
+   ],
+   "pop": 58,
+   "visit": 90,
+   "hours": "Mo off; Tu-We,Fr 10:00-18:00; Th 10:00-20:00; Sa-Su 11:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.sven-harrys.se/",
+   "wikidata": "Q10684670",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Sven_Harrys_konstmuseum_2011a.jpg/960px-Sven_Harrys_konstmuseum_2011a.jpg",
+    "w": 800,
+    "h": 590,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sven_Harrys_konstmuseum_2011a.jpg"
+   }
+  },
+  {
+   "id": "n8807421303",
+   "name": {
+    "de": "Stadtviertel Klara",
+    "tr": "Klara",
+    "en": "Klara"
+   },
+   "lat": 59.33088,
+   "lon": 18.06372,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 61,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4346476",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Klara_kyrka_february_2013_02.jpg/960px-Klara_kyrka_february_2013_02.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Arild Vågen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Klara_kyrka_february_2013_02.jpg"
+   }
+  },
+  {
+   "id": "w4490217",
+   "name": {
+    "de": "Karlaplan",
+    "tr": "Karlaplan",
+    "en": "Karlaplan"
+   },
+   "lat": 59.3377,
+   "lon": 18.0901,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 58,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3316834",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/EU-SE-Stockholm-%C3%96stermalm-Karlaplan.JPG/960px-EU-SE-Stockholm-%C3%96stermalm-Karlaplan.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Dmitry G",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:EU-SE-Stockholm-%C3%96stermalm-Karlaplan.JPG"
+   }
+  },
+  {
+   "id": "w5192098",
+   "name": {
+    "de": "Gustav Adolfs kyrka",
+    "tr": "Gustaf Adolf Kilisesi",
+    "en": "Gustaf Adolf Church"
+   },
+   "lat": 59.33753,
+   "lon": 18.09839,
+   "cats": [
+    "religion"
+   ],
+   "pop": 54,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4356641",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Gustaf_Adolfskyrkan.JPG/960px-Gustaf_Adolfskyrkan.JPG",
+    "w": 800,
+    "h": 1286,
+    "by": "Allgau",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gustaf_Adolfskyrkan.JPG"
+   }
+  },
+  {
+   "id": "w28300619",
+   "name": {
+    "de": "Kungsholms kyrka",
+    "tr": "Kungsholms kyrka",
+    "en": "Kungsholmen Church"
+   },
+   "lat": 59.32893,
+   "lon": 18.04875,
+   "cats": [
+    "religion"
+   ],
+   "pop": 57,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5487617",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Kungsholms_kyrka_entre_2012.JPG/960px-Kungsholms_kyrka_entre_2012.JPG",
+    "w": 800,
+    "h": 608,
+    "by": "Evaman",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kungsholms_kyrka_entre_2012.JPG"
+   }
+  },
+  {
+   "id": "w141463240",
+   "name": {
+    "de": "Baltic Sea Science Center",
+    "tr": "Baltic Sea Science Center",
+    "en": "Baltic Sea Science Center"
+   },
+   "lat": 59.32461,
+   "lon": 18.10447,
+   "cats": [
+    "museum"
+   ],
+   "pop": 56,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q66459086",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Baltic_Sea_Science_Center_in_Skansen_Stockholm_Sweden.jpg/960px-Baltic_Sea_Science_Center_in_Skansen_Stockholm_Sweden.jpg",
+    "w": 800,
+    "h": 514,
+    "by": "VisbyStar",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Baltic_Sea_Science_Center_in_Skansen_Stockholm_Sweden.jpg"
+   }
+  },
+  {
+   "id": "n2328267047",
+   "name": {
+    "de": "Spritmuseum",
+    "tr": "Alkol Müzesi",
+    "en": "Museum of Spirits"
+   },
+   "lat": 59.32703,
+   "lon": 18.0938,
+   "cats": [
+    "museum"
+   ],
+   "pop": 56,
+   "visit": 90,
+   "hours": "Mo 10:00-17:00; Tu 10:00-20:00; We-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://spritmuseum.se/",
+   "wikidata": "Q10676610",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Spritmuseum_2012.jpg/960px-Spritmuseum_2012.jpg",
+    "w": 800,
+    "h": 562,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Spritmuseum_2012.jpg"
+   }
+  },
+  {
+   "id": "n11005807867",
+   "name": {
+    "de": "Sankt Erik",
+    "tr": "S/S Sankt Erik",
+    "en": "Sankt Erik"
+   },
+   "lat": 59.32712,
+   "lon": 18.09088,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 58,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3496868",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/SS_Sankt_Erik_icebreaker_museum_ship_Stockholm_2016_02.jpg/960px-SS_Sankt_Erik_icebreaker_museum_ship_Stockholm_2016_02.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Julian Herzog (Website)",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:SS_Sankt_Erik_icebreaker_museum_ship_Stockholm_2016_02.jpg"
+   }
+  },
+  {
+   "id": "w4490182",
+   "name": {
+    "de": "Tegnérlunden",
+    "tr": "Tegnérlunden",
+    "en": "Tegnérlunden"
+   },
+   "lat": 59.33816,
+   "lon": 18.05448,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 55,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7694751",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Tegnerlunden_2008.jpg/960px-Tegnerlunden_2008.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Holger Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tegnerlunden_2008.jpg"
+   }
+  },
+  {
+   "id": "w34590001",
+   "name": {
+    "de": "Birger Jarls torn",
+    "tr": "Birger Jarls torn",
+    "en": "Birger Jarls Tower"
+   },
+   "lat": 59.32588,
+   "lon": 18.06163,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 53,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3139248",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Birger_jarls_torn_dec_2011a.jpg/960px-Birger_jarls_torn_dec_2011a.jpg",
+    "w": 800,
+    "h": 656,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Birger_jarls_torn_dec_2011a.jpg"
+   }
+  },
+  {
+   "id": "w35205940",
+   "name": {
+    "de": "Bonniers konsthall",
+    "tr": "Bonnier Sanat Galerisi",
+    "en": "Bonniers konsthall"
+   },
+   "lat": 59.33709,
+   "lon": 18.04262,
+   "cats": [
+    "museum"
+   ],
+   "pop": 31,
+   "visit": 90,
+   "hours": "Mo-Tu off; We 12:00-20:00; Th-Su 12:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.bonnierskonsthall.se/",
+   "wikidata": "Q10432932",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Bonniers_konsthall.JPG/960px-Bonniers_konsthall.JPG",
+    "w": 800,
+    "h": 596,
+    "by": "Lennart Kjellman",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bonniers_konsthall.JPG"
+   }
+  },
+  {
+   "id": "w130196231",
+   "name": {
+    "de": "Norra Bantorget",
+    "tr": "Norra Bantorget",
+    "en": "Norra Bantorget"
+   },
+   "lat": 59.335,
+   "lon": 18.05434,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 53,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7053214",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Norra_Bantorget_2012b.jpg/960px-Norra_Bantorget_2012b.jpg",
+    "w": 800,
+    "h": 554,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Norra_Bantorget_2012b.jpg"
+   }
+  },
+  {
+   "id": "r8370391",
+   "name": {
+    "de": "Immanuelskirche",
+    "tr": "Immanuel Kilisesi",
+    "en": "Immanuel Church"
+   },
+   "lat": 59.34242,
+   "lon": 18.0632,
+   "cats": [
+    "religion"
+   ],
+   "pop": 53,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.immanuel.se/",
+   "wikidata": "Q10534724",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Immanuelskyrkan_Stockholm.JPG/960px-Immanuelskyrkan_Stockholm.JPG",
+    "w": 800,
+    "h": 581,
+    "by": "I99pema",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Immanuelskyrkan_Stockholm.JPG"
+   }
+  },
+  {
+   "id": "n418309200",
+   "name": {
+    "de": "Den Gyldene Freden",
+    "tr": "Den Gyldene Freden",
+    "en": "Den Gyldene Freden"
+   },
+   "lat": 59.3231,
+   "lon": 18.07379,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 61,
+   "visit": 75,
+   "hours": "Mo-Th 12:00-23:00; Fr,Sa 12:00-01:00; Su off",
+   "week": [
+    [
+     [
+      720,
+      1380
+     ]
+    ],
+    [
+     [
+      720,
+      1380
+     ]
+    ],
+    [
+     [
+      720,
+      1380
+     ]
+    ],
+    [
+     [
+      720,
+      1380
+     ]
+    ],
+    [
+     [
+      720,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      720,
+      1440
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.gyldenefreden.se/",
+   "wikidata": "Q5256462",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Den_Gyldene_Freden_2013a.jpg/960px-Den_Gyldene_Freden_2013a.jpg",
+    "w": 800,
+    "h": 567,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Den_Gyldene_Freden_2013a.jpg"
+   }
+  },
+  {
+   "id": "n2988628220",
+   "name": {
+    "de": "Wikingermuseum",
+    "tr": "Stockholm Viking Müzesi",
+    "en": "The Viking Museum"
+   },
+   "lat": 59.32658,
+   "lon": 18.09493,
+   "cats": [
+    "museum"
+   ],
+   "pop": 29,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://thevikingmuseum.com/",
+   "wikidata": "Q31871457",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/The_Viking_Museum_Vikingaliv_-_Djurgarden_Stockholm_01.jpg/960px-The_Viking_Museum_Vikingaliv_-_Djurgarden_Stockholm_01.jpg",
+    "w": 800,
+    "h": 590,
+    "by": "Sinikka Halme",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Viking_Museum_Vikingaliv_-_Djurgarden_Stockholm_01.jpg"
+   }
+  },
+  {
+   "id": "n6584506985",
+   "name": {
+    "de": "Frantzén",
+    "tr": "Frantzén",
+    "en": "Frantzén"
+   },
+   "lat": 59.33389,
+   "lon": 18.05854,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 63,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.restaurantfrantzen.com",
+   "wikidata": "Q5492658",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/AV4A6287_%2825063454437%29.jpg/960px-AV4A6287_%2825063454437%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "City Foodsters",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:AV4A6287_(25063454437).jpg"
+   }
+  },
+  {
+   "id": "n8807421312",
+   "name": {
+    "de": "Hornstull",
+    "tr": "Hornstull",
+    "en": "Hornstull"
+   },
+   "lat": 59.31565,
+   "lon": 18.03393,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 57,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2307064",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Hornstull_2009a.jpg/960px-Hornstull_2009a.jpg",
+    "w": 800,
+    "h": 575,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hornstull_2009a.jpg"
+   }
+  },
+  {
+   "id": "w4968783",
+   "name": {
+    "de": "Berzelii park",
+    "tr": "Berzelii park",
+    "en": "Berzelii park"
+   },
+   "lat": 59.33242,
+   "lon": 18.07457,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 56,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4356825",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Berzelii_park_entrance2.JPG/960px-Berzelii_park_entrance2.JPG",
+    "w": 800,
+    "h": 548,
+    "by": "Helge Høifødt",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Berzelii_park_entrance2.JPG"
+   }
+  },
+  {
+   "id": "w23513690",
+   "name": {
+    "de": "Kirche von Solna",
+    "tr": "Solna kyrka",
+    "en": "Solna Church"
+   },
+   "lat": 59.35302,
+   "lon": 18.02404,
+   "cats": [
+    "religion"
+   ],
+   "pop": 54,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1742944",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Solna_kyrka_view1.jpg/960px-Solna_kyrka_view1.jpg",
+    "w": 800,
+    "h": 758,
+    "by": "Håkan Svensson",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Solna_kyrka_view1.jpg"
+   }
+  },
+  {
+   "id": "w24210274",
+   "name": {
+    "de": "Åhléns City",
+    "tr": "Åhléns",
+    "en": "Åhléns City"
+   },
+   "lat": 59.33234,
+   "lon": 18.0615,
+   "cats": [
+    "monument"
+   ],
+   "pop": 56,
+   "visit": 25,
+   "hours": "Mo-Fr 10:00-20:00; Sa 10:00-19:00; Su 11:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.ahlens.se/varuhus/stockholm-city",
+   "wikidata": "Q10726246",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/%C3%85hl%C3%A9ns_city_2017.jpg/960px-%C3%85hl%C3%A9ns_city_2017.jpg",
+    "w": 800,
+    "h": 556,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%85hl%C3%A9ns_city_2017.jpg"
+   }
+  },
+  {
+   "id": "w46934908",
+   "name": {
+    "de": "Svindersvik",
+    "tr": "Svindersvik",
+    "en": "Svindersvik"
+   },
+   "lat": 59.31022,
+   "lon": 18.1305,
+   "cats": [
+    "museum",
+    "history",
+    "palace"
+   ],
+   "pop": 29,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.nordiskamuseet.se/slott-och-gardar/svindersvik",
+   "wikidata": "Q630822",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Svindersvik_2009.jpg/960px-Svindersvik_2009.jpg",
+    "w": 800,
+    "h": 560,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Svindersvik_2009.jpg"
+   }
+  },
+  {
+   "id": "w120288396",
+   "name": {
+    "de": "Strömparterren",
+    "tr": "Strömparterren",
+    "en": "Strömparterren"
+   },
+   "lat": 59.32825,
+   "lon": 18.07046,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 29,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10682213",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Stromparterren_%2852098%29.jpg/960px-Stromparterren_%2852098%29.jpg",
+    "w": 800,
+    "h": 627,
+    "by": "Rhododendrites",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stromparterren_(52098).jpg"
+   }
+  },
+  {
+   "id": "w124255734",
+   "name": {
+    "de": "Königlicher Hofstall (Stockholm)",
+    "tr": "H M Konungens Hovstall",
+    "en": "Royal Stables"
+   },
+   "lat": 59.33296,
+   "lon": 18.07878,
+   "cats": [
+    "museum"
+   ],
+   "pop": 29,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.kungahuset.se/",
+   "wikidata": "Q10298650",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Hovstallet.jpg/960px-Hovstallet.jpg",
+    "w": 800,
+    "h": 809,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hovstallet.jpg"
+   }
+  },
+  {
+   "id": "w129652671",
+   "name": {
+    "de": "Peterskirche",
+    "tr": "Sankt Peters kyrka",
+    "en": "Saint Peters Church, Stockholm"
+   },
+   "lat": 59.33726,
+   "lon": 18.05426,
+   "cats": [
+    "religion"
+   ],
+   "pop": 29,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.stpeterskyrka.se/",
+   "wikidata": "Q10661476",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Sankt_Peterskyrkan.JPG/960px-Sankt_Peterskyrkan.JPG",
+    "w": 800,
+    "h": 1204,
+    "by": "I99pema",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sankt_Peterskyrkan.JPG"
+   }
+  },
+  {
+   "id": "w331969216",
+   "name": {
+    "de": "Willy-Brandt-Park",
+    "tr": "Willy Brandts park",
+    "en": "Willy Brandts Park"
+   },
+   "lat": 59.29523,
+   "lon": 18.10764,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 29,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q742690",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Willy.Brandt.Stockholm.2007.jpg/960px-Willy.Brandt.Stockholm.2007.jpg",
+    "w": 800,
+    "h": 1170,
+    "by": "Vattkoppa",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Willy.Brandt.Stockholm.2007.jpg"
+   }
+  },
+  {
+   "id": "w358614832",
+   "name": {
+    "de": "Englische Kirche",
+    "tr": "Engelska kyrkan",
+    "en": "The English Church"
+   },
+   "lat": 59.33262,
+   "lon": 18.10239,
+   "cats": [
+    "religion"
+   ],
+   "pop": 29,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1342596",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Engelska_kyrkan_2008r.jpg/960px-Engelska_kyrkan_2008r.jpg",
+    "w": 800,
+    "h": 617,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Engelska_kyrkan_2008r.jpg"
+   }
+  },
+  {
+   "id": "r11489583",
+   "name": {
+    "de": "Vanadislunden",
+    "tr": "Vanadislunden",
+    "en": "Vanadislunden"
+   },
+   "lat": 59.34862,
+   "lon": 18.05378,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 29,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7913923",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Vanadislunden_2008c.jpg/960px-Vanadislunden_2008c.jpg",
+    "w": 800,
+    "h": 574,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vanadislunden_2008c.jpg"
+   }
+  },
+  {
+   "id": "n248913932",
+   "name": {
+    "de": "Carl Eldhs Ateljémuseum",
+    "tr": "Carl Eldhs Ateljémuseum",
+    "en": "Carl Eldh Studio Museum"
+   },
+   "lat": 59.35287,
+   "lon": 18.05162,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Apr,Oct Sa,Su 12:00-16:00; May,Sep Th-Su 12:00-16:00; Jun-Aug Tu-Su 12:00-16:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.eldhsatelje.se",
+   "wikidata": "Q10443031",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Carl_Eldh_2006a.jpg/960px-Carl_Eldh_2006a.jpg",
+    "w": 800,
+    "h": 570,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Carl_Eldh_2006a.jpg"
+   }
+  },
+  {
+   "id": "n280239164",
+   "name": {
+    "de": "Kafé 44",
+    "tr": "Kafé 44",
+    "en": "Kafé 44"
+   },
+   "lat": 59.31594,
+   "lon": 18.08282,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 27,
+   "visit": 40,
+   "hours": "Sa 12:00-16:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://kafe44.org",
+   "wikidata": "Q10542424",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Kaf%C3%A944.JPG/960px-Kaf%C3%A944.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "GodSent 20:13, 18 May 2006 (UTC)",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Kaf%C3%A944.JPG"
+   }
+  },
+  {
+   "id": "n810035242",
+   "name": {
+    "de": "Riksidrottsmuseet",
+    "tr": "Riksidrottsmuseum",
+    "en": "National Sports Museum of Sweden"
+   },
+   "lat": 59.33321,
+   "lon": 18.117,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Tu-Fr 11:00-16:00; Sa,Su 11:00-16:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.riksidrottsmuseum.se/",
+   "wikidata": "Q10655237",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Riksidrottsmuseum_-_20240302_-_06.jpg/960px-Riksidrottsmuseum_-_20240302_-_06.jpg",
+    "w": 800,
+    "h": 602,
+    "by": "AleWi",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Riksidrottsmuseum_-_20240302_-_06.jpg"
+   }
+  },
+  {
+   "id": "n2988582414",
+   "name": {
+    "de": "Twister",
+    "tr": "Twister",
+    "en": "Twister"
+   },
+   "lat": 59.3226,
+   "lon": 18.09523,
+   "cats": [
+    "monument"
+   ],
+   "pop": 27,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2462361",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Twister_Gr%C3%B6na_Lund.jpg/960px-Twister_Gr%C3%B6na_Lund.jpg",
+    "w": 800,
+    "h": 343,
+    "by": "Christophe Badoux",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Twister_Gr%C3%B6na_Lund.jpg"
+   }
+  },
+  {
+   "id": "w4231062",
+   "name": {
+    "de": "Kronobergsparken",
+    "tr": "Kronobergsparken",
+    "en": "Kronobergsparken"
+   },
+   "lat": 59.33218,
+   "lon": 18.03534,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 27,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10549474",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/22/Kronobergsparken.jpg",
+    "w": 800,
+    "h": 589,
+    "by": "Unknown authorUnknown author",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Kronobergsparken.jpg"
+   }
+  },
+  {
+   "id": "w4490129",
+   "name": {
+    "de": "Observatorielunden",
+    "tr": "Observatorielunden",
+    "en": "Observatorielunden"
+   },
+   "lat": 59.3419,
+   "lon": 18.05474,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 27,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7075451",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Observatoriet-2003-05-05.jpg",
+    "w": 800,
+    "h": 594,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Observatoriet-2003-05-05.jpg"
+   }
+  },
+  {
+   "id": "w4491030",
+   "name": {
+    "de": "Bellevueparken",
+    "tr": "Bellevueparken",
+    "en": "Bellevue park"
+   },
+   "lat": 59.35297,
+   "lon": 18.04986,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 27,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4883909",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Bellevueparken%2C_Stockholm%2C_utanf%C3%B6r_Carl_Eldhs_atelj%C3%A9museum%2C_2014b.jpg/960px-Bellevueparken%2C_Stockholm%2C_utanf%C3%B6r_Carl_Eldhs_atelj%C3%A9museum%2C_2014b.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Bysmon",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bellevueparken,_Stockholm,_utanf%C3%B6r_Carl_Eldhs_atelj%C3%A9museum,_2014b.jpg"
+   }
+  },
+  {
+   "id": "w16737328",
+   "name": {
+    "de": "Nytorget",
+    "tr": "Nytorget",
+    "en": "Nytorget"
+   },
+   "lat": 59.31229,
+   "lon": 18.08338,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 27,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7071305",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Nytorget_mars_2014.jpg/960px-Nytorget_mars_2014.jpg",
+    "w": 800,
+    "h": 560,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nytorget_mars_2014.jpg"
+   }
+  },
+  {
+   "id": "w20687433",
+   "name": {
+    "de": "Stureparken",
+    "tr": "Stureparken",
+    "en": "Stureparken"
+   },
+   "lat": 59.34254,
+   "lon": 18.07733,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 27,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1698824",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Stureparken2009a.jpg/960px-Stureparken2009a.jpg",
+    "w": 800,
+    "h": 574,
+    "by": "Ankara",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stureparken2009a.jpg"
+   }
+  },
+  {
+   "id": "w24210043",
+   "name": {
+    "de": "Hjorthagens kyrka",
+    "tr": "Hjorthagens kyrka",
+    "en": "Hjorthagen Church"
+   },
+   "lat": 59.35495,
+   "lon": 18.10333,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10524763",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Hjorthagens_kyrka_Stockholm_mot_norr20060401.jpg/960px-Hjorthagens_kyrka_Stockholm_mot_norr20060401.jpg",
+    "w": 800,
+    "h": 1033,
+    "by": "No machine-readable author provided. FriskoKry~commonswiki assumed (based on cop",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Hjorthagens_kyrka_Stockholm_mot_norr20060401.jpg"
+   }
+  },
+  {
+   "id": "w24606774",
+   "name": {
+    "de": "Mariaberget",
+    "tr": "Mariaberget",
+    "en": "Mariaberget"
+   },
+   "lat": 59.32072,
+   "lon": 18.0601,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 27,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10577219",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Mariaberget_april_2013.jpg/960px-Mariaberget_april_2013.jpg",
+    "w": 800,
+    "h": 582,
+    "by": "Janders",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mariaberget_april_2013.jpg"
+   }
+  },
+  {
+   "id": "w30049682",
+   "name": {
+    "de": "Rålambshovsparken",
+    "tr": "Rålambshovsparken",
+    "en": "Rålambshovsparken"
+   },
+   "lat": 59.32868,
+   "lon": 18.02453,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 27,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7386068",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/R%C3%A5lambshovsparken_syd_2010.jpg/960px-R%C3%A5lambshovsparken_syd_2010.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:R%C3%A5lambshovsparken_syd_2010.jpg"
+   }
+  },
+  {
+   "id": "w31515514",
+   "name": {
+    "de": "Sankt Georgios kyrka",
+    "tr": "Sankt Georgios kyrka",
+    "en": "St. George's Greek Orthodox Cathedral"
+   },
+   "lat": 59.34606,
+   "lon": 18.06287,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4135820",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Trasten_2.JPG/960px-Trasten_2.JPG",
+    "w": 800,
+    "h": 1204,
+    "by": "I99pema",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Trasten_2.JPG"
+   }
+  },
+  {
+   "id": "w135177288",
+   "name": {
+    "de": "Sankt Eriksplan",
+    "tr": "Sankt Eriksplan",
+    "en": "Sankt Eriksplan"
+   },
+   "lat": 59.33937,
+   "lon": 18.03855,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 27,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7418755",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Elin_W%C3%A4gner_h%C3%A5ller_tal_-_Siri_Derkert_02.jpg/960px-Elin_W%C3%A4gner_h%C3%A5ller_tal_-_Siri_Derkert_02.jpg",
+    "w": 800,
+    "h": 1422,
+    "by": "Lokal_Profil",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Elin_W%C3%A4gner_h%C3%A5ller_tal_-_Siri_Derkert_02.jpg"
+   }
+  },
+  {
+   "id": "r8808779",
+   "name": {
+    "de": "Lill-Jansskogen",
+    "tr": "Lill-Jansskogen",
+    "en": "Lill-Jansskogen"
+   },
+   "lat": 59.35155,
+   "lon": 18.073,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 27,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6547932",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Djurgarden_Lilljan_4a.jpg/960px-Djurgarden_Lilljan_4a.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Holger Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Djurgarden_Lilljan_4a.jpg"
+   }
+  },
+  {
+   "id": "r14143346",
+   "name": {
+    "de": "Vita bergen",
+    "tr": "Vita Bergen",
+    "en": "Vita Bergen"
+   },
+   "lat": 59.3114,
+   "lon": 18.08921,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 27,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4356743",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Vitabergsparken_1954.jpg/960px-Vitabergsparken_1954.jpg",
+    "w": 800,
+    "h": 430,
+    "by": "Unknown authorUnknown author",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Vitabergsparken_1954.jpg"
+   }
+  },
+  {
+   "id": "n304574173",
+   "name": {
+    "de": "Olle Olsson Hagalund-museet",
+    "tr": "Olle Olsson Hagalund-museet",
+    "en": "Olle Olsson Hagalund museum"
+   },
+   "lat": 59.36102,
+   "lon": 18.01604,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Jan-May We,Su 12:00-16:00; Jun-Aug Su 12:00-16:00; Sep-Dec We,Su 12:00-16:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [],
+    [],
+    [],
+    [
+     [
+      720,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.solna.se/olleolssonmuseet",
+   "wikidata": "Q18244852",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Olle_Olsson-huset_2010a.jpg/960px-Olle_Olsson-huset_2010a.jpg",
+    "w": 800,
+    "h": 585,
+    "by": "Ankara",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Olle_Olsson-huset_2010a.jpg"
+   }
+  },
+  {
+   "id": "n304586910",
+   "name": {
+    "de": "Färgfabriken",
+    "tr": "Färgfabriken",
+    "en": "Colour Factory"
+   },
+   "lat": 59.31525,
+   "lon": 18.01932,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://fargfabriken.se/",
+   "wikidata": "Q10500816",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Stora_salen.tif/lossless-page1-330px-Stora_salen.tif.png",
+    "w": 800,
+    "h": 819,
+    "by": "Fargfabriken",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stora_salen.tif"
+   }
+  },
+  {
+   "id": "n485959211",
+   "name": {
+    "de": "Operakällaren",
+    "tr": "Operakällaren",
+    "en": "Operakällaren"
+   },
+   "lat": 59.3297,
+   "lon": 18.07127,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": "Mo off; Tu-Sa 18:00-22:00; Su off",
+   "week": [
+    [],
+    [
+     [
+      1080,
+      1320
+     ]
+    ],
+    [
+     [
+      1080,
+      1320
+     ]
+    ],
+    [
+     [
+      1080,
+      1320
+     ]
+    ],
+    [
+     [
+      1080,
+      1320
+     ]
+    ],
+    [
+     [
+      1080,
+      1320
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.operakallaren.se/",
+   "wikidata": "Q10610464",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Operak%C3%A4llaren_2009w.jpg/960px-Operak%C3%A4llaren_2009w.jpg",
+    "w": 800,
+    "h": 601,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Operak%C3%A4llaren_2009w.jpg"
+   }
+  },
+  {
+   "id": "n678831936",
+   "name": {
+    "de": "Sturehof",
+    "tr": "Sturehof",
+    "en": "Sturehof"
+   },
+   "lat": 59.33586,
+   "lon": 18.07331,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": "Mo-Sa 11:30-02:00; Su 12:00-02:00",
+   "week": [
+    [
+     [
+      0,
+      120
+     ],
+     [
+      690,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      690,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      690,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      690,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      690,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      690,
+      1440
+     ]
+    ],
+    [
+     [
+      720,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.sturehof.com/",
+   "wikidata": "Q7628953",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Sturegallerian.jpg/960px-Sturegallerian.jpg",
+    "w": 800,
+    "h": 599,
+    "by": "Nordelch",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sturegallerian.jpg"
+   }
+  },
+  {
+   "id": "n1706341734",
+   "name": {
+    "de": "Fåfängan",
+    "tr": "Fåfängan",
+    "en": "Fåfängan"
+   },
+   "lat": 59.31504,
+   "lon": 18.10123,
+   "cats": [
+    "view",
+    "park",
+    "nature"
+   ],
+   "pop": 24,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10500908",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/F%C3%A5f%C3%A4ngan_2009a.jpg/960px-F%C3%A5f%C3%A4ngan_2009a.jpg",
+    "w": 800,
+    "h": 545,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:F%C3%A5f%C3%A4ngan_2009a.jpg"
+   }
+  },
+  {
+   "id": "n1741554550",
+   "name": {
+    "de": "Wallmans salonger",
+    "tr": "Wallmans salonger",
+    "en": "Wallmans salonger"
+   },
+   "lat": 59.33039,
+   "lon": 18.07748,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.wallmans.com/",
+   "wikidata": "Q10719201",
+   "img": null
+  },
+  {
+   "id": "n1983411622",
+   "name": {
+    "de": "Adat Jeschurun",
+    "tr": "Adat Jeschurun",
+    "en": "Adat Jeschurun"
+   },
+   "lat": 59.3348,
+   "lon": 18.07596,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10400986",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0c/DSC_1737-198.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "Adat Jeschurun",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:DSC_1737-198.jpg"
+   }
+  },
+  {
+   "id": "n2495227494",
+   "name": {
+    "de": "Djurgårdsstaden",
+    "tr": "Djurgårdsstaden",
+    "en": "Djurgårdsstaden"
+   },
+   "lat": 59.32318,
+   "lon": 18.09939,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q959902",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Djurgardsstaden_2007_1.jpg/960px-Djurgardsstaden_2007_1.jpg",
+    "w": 800,
+    "h": 571,
+    "by": "Holger Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Djurgardsstaden_2007_1.jpg"
+   }
+  },
+  {
+   "id": "n2988661755",
+   "name": {
+    "de": "Vilda Musen",
+    "tr": "Vilda musen",
+    "en": "Vilda Musen"
+   },
+   "lat": 59.32332,
+   "lon": 18.09663,
+   "cats": [
+    "monument"
+   ],
+   "pop": 24,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q690302",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Vilda_Musen_at_Gr%C3%B6na_Lund_summer_2007.JPG/960px-Vilda_Musen_at_Gr%C3%B6na_Lund_summer_2007.JPG",
+    "w": 800,
+    "h": 602,
+    "by": "Leo Johannes",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Vilda_Musen_at_Gr%C3%B6na_Lund_summer_2007.JPG"
+   }
+  },
+  {
+   "id": "n3063038228",
+   "name": {
+    "de": "Lärkstaden",
+    "tr": "Lärkstaden",
+    "en": "Lärkstaden"
+   },
+   "lat": 59.34508,
+   "lon": 18.06658,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1709192",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Tyrgatan_3-7.jpg/960px-Tyrgatan_3-7.jpg",
+    "w": 800,
+    "h": 542,
+    "by": "I99pema",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tyrgatan_3-7.jpg"
+   }
+  },
+  {
+   "id": "n3413053658",
+   "name": {
+    "de": "Die Gutswohnung des Stigbergets",
+    "tr": "Stigberget Konağı",
+    "en": "Stigberget manor apartment"
+   },
+   "lat": 59.31722,
+   "lon": 18.08711,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Su 13:00-15:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      780,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://stigbergetsborgarrum.se/",
+   "wikidata": "Q60678330",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Stigbergets_borgarrum%2C_2019a.jpg/960px-Stigbergets_borgarrum%2C_2019a.jpg",
+    "w": 800,
+    "h": 567,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stigbergets_borgarrum,_2019a.jpg"
+   }
+  },
+  {
+   "id": "n6183570011",
+   "name": {
+    "de": "Frescati",
+    "tr": "Frescati",
+    "en": "Frescati"
+   },
+   "lat": 59.36329,
+   "lon": 18.05606,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1455650",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Station_Frescati.JPG/960px-Station_Frescati.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Claespersson",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Station_Frescati.JPG"
+   }
+  },
+  {
+   "id": "n8807421306",
+   "name": {
+    "de": "Lindarängen",
+    "tr": "Lindarängen",
+    "en": "Lindarängen"
+   },
+   "lat": 59.33892,
+   "lon": 18.12478,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15176488",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/59/Lindar%C3%A4ngen_1894.jpg",
+    "w": 800,
+    "h": 585,
+    "by": "Klercker, Karl af.",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Lindar%C3%A4ngen_1894.jpg"
+   }
+  },
+  {
+   "id": "n8807421311",
+   "name": {
+    "de": "Skanstull",
+    "tr": "Skanstull",
+    "en": "Skanstull"
+   },
+   "lat": 59.3072,
+   "lon": 18.07597,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4357073",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Skanstull_2006.jpg/960px-Skanstull_2006.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Holger Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Skanstull_2006.jpg"
+   }
+  },
+  {
+   "id": "n8860280280",
+   "name": {
+    "de": "Wetterling",
+    "tr": "Wetterling Galerisi",
+    "en": "Wetterling Gallery"
+   },
+   "lat": 59.33145,
+   "lon": 18.07026,
+   "cats": [
+    "art"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": "Tu-Fr 11:00-17:30; Sa 13:00-16:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1050
+     ]
+    ],
+    [
+     [
+      660,
+      1050
+     ]
+    ],
+    [
+     [
+      660,
+      1050
+     ]
+    ],
+    [
+     [
+      660,
+      1050
+     ]
+    ],
+    [
+     [
+      780,
+      960
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10719785",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Wetterling_Gallery_May_2011.jpg/960px-Wetterling_Gallery_May_2011.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Ankara",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wetterling_Gallery_May_2011.jpg"
+   }
+  },
+  {
+   "id": "w4490454",
+   "name": {
+    "de": "Spökparken",
+    "tr": "Spökparken",
+    "en": "Spökparken"
+   },
+   "lat": 59.34021,
+   "lon": 18.05626,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 24,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10676780",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Sp%C3%B6kparken_2010x.jpg/960px-Sp%C3%B6kparken_2010x.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sp%C3%B6kparken_2010x.jpg"
+   }
+  },
+  {
+   "id": "w15741374",
+   "name": {
+    "de": "Tantolunden",
+    "tr": "Tantolunden",
+    "en": "Tantolunden"
+   },
+   "lat": 59.31314,
+   "lon": 18.04914,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 24,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4355678",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Tantolunden_2009b.jpg/960px-Tantolunden_2009b.jpg",
+    "w": 800,
+    "h": 577,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tantolunden_2009b.jpg"
+   }
+  },
+  {
+   "id": "w30182034",
+   "name": {
+    "de": "Sankt Görans kyrka",
+    "tr": "Sankt Görans kyrka",
+    "en": "Sankt Göran church"
+   },
+   "lat": 59.33462,
+   "lon": 18.02401,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10661354",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Sankt_G%C3%B6rans_kyrka_2008.jpg/960px-Sankt_G%C3%B6rans_kyrka_2008.jpg",
+    "w": 800,
+    "h": 826,
+    "by": "Udo Schröter",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sankt_G%C3%B6rans_kyrka_2008.jpg"
+   }
+  },
+  {
+   "id": "w33407223",
+   "name": {
+    "de": "Kirche von Seglora, Skansen",
+    "tr": "Seglora kyrka",
+    "en": "Seglora Church"
+   },
+   "lat": 59.32623,
+   "lon": 18.10655,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.skansen.se/sv/seglora-kyrka-ua",
+   "wikidata": "Q10665137",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Seglora_kyrka.JPG/960px-Seglora_kyrka.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "User Hasse A on sv.wikipedia",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Seglora_kyrka.JPG"
+   }
+  },
+  {
+   "id": "n304600134",
+   "name": {
+    "de": "K A Almgrens Seidenweberei",
+    "tr": "Almgrens Sidenväveri & Museum",
+    "en": "Almgren Silk-Weaving Mill & Museum"
+   },
+   "lat": 59.3173,
+   "lon": 18.07068,
+   "cats": [
+    "museum"
+   ],
+   "pop": 21,
+   "visit": 90,
+   "hours": "Mo-Sa 12:00-16:00; Su off",
+   "week": [
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.kasiden.se/",
+   "wikidata": "Q10542299",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/KA_Almgrens_sidenv%C3%A4veri_november_2011.jpg/960px-KA_Almgrens_sidenv%C3%A4veri_november_2011.jpg",
+    "w": 800,
+    "h": 856,
+    "by": "ArildV",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:KA_Almgrens_sidenv%C3%A4veri_november_2011.jpg"
+   }
+  },
+  {
+   "id": "n418322632",
+   "name": {
+    "de": "Zum Franziskaner",
+    "tr": "Zum Franziskaner",
+    "en": "Zum Franziskaner, Stockholm"
+   },
+   "lat": 59.3224,
+   "lon": 18.07415,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 21,
+   "visit": 75,
+   "hours": "Mo 16:00-23:00; Tu-Th 16:00-24:00; Fr-Sa 15:00-24:00; Su 15:00-23:00",
+   "week": [
+    [
+     [
+      960,
+      1380
+     ]
+    ],
+    [
+     [
+      960,
+      1440
+     ]
+    ],
+    [
+     [
+      960,
+      1440
+     ]
+    ],
+    [
+     [
+      960,
+      1440
+     ]
+    ],
+    [
+     [
+      900,
+      1440
+     ]
+    ],
+    [
+     [
+      900,
+      1440
+     ]
+    ],
+    [
+     [
+      900,
+      1380
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://zumen.se/",
+   "wikidata": "Q10725072",
+   "img": null
+  },
+  {
+   "id": "n1354684401",
+   "name": {
+    "de": "Teatergrillen",
+    "tr": "Teatergrillen",
+    "en": "Teatergrillen"
+   },
+   "lat": 59.33371,
+   "lon": 18.07636,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 21,
+   "visit": 75,
+   "hours": "Mo 17:00-24:00;Tu-Sa 17:00-01:00;Su off",
+   "week": [
+    [
+     [
+      1020,
+      1440
+     ]
+    ],
+    [
+     [
+      1020,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      1020,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      1020,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      1020,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      1020,
+      1440
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://teatergrillen.se/",
+   "wikidata": "Q10691670",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Teatergrillen01.jpg/960px-Teatergrillen01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Esquilo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Teatergrillen01.jpg"
+   }
+  },
+  {
+   "id": "n1531271091",
+   "name": {
+    "de": "Åsöberget",
+    "tr": "Åsöberget",
+    "en": "Åsöberget"
+   },
+   "lat": 59.31446,
+   "lon": 18.09583,
+   "cats": [
+    "view"
+   ],
+   "pop": 21,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10726955",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/S%C3%A5gargatan_11_S%C3%B6dermalm_Stockholm_2005-06-13.JPG/960px-S%C3%A5gargatan_11_S%C3%B6dermalm_Stockholm_2005-06-13.JPG",
+    "w": 800,
+    "h": 374,
+    "by": "Jordgubbe",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:S%C3%A5gargatan_11_S%C3%B6dermalm_Stockholm_2005-06-13.JPG"
+   }
+  },
+  {
+   "id": "n1547924215",
+   "name": {
+    "de": "Moragården",
+    "tr": "Moragården",
+    "en": "Mora Farmstead"
+   },
+   "lat": 59.32742,
+   "lon": 18.10497,
+   "cats": [
+    "monument"
+   ],
+   "pop": 21,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.skansen.se/sv/morag%C3%A5rden",
+   "wikidata": "Q16912319",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Morag%C3%A5rden.jpg/960px-Morag%C3%A5rden.jpg",
+    "w": 800,
+    "h": 500,
+    "by": "Esquilo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Morag%C3%A5rden.jpg"
+   }
+  },
+  {
+   "id": "n2988601073",
+   "name": {
+    "de": "Snus- und Streichholzmuseum",
+    "tr": "Tobak- och Tändsticksmuseum",
+    "en": "Snus and Match Museum"
+   },
+   "lat": 59.32485,
+   "lon": 18.1008,
+   "cats": [
+    "museum"
+   ],
+   "pop": 21,
+   "visit": 90,
+   "hours": "Tu-Su 11:00-16:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.tobaksochtandsticksmuseum.se",
+   "wikidata": "Q61456869",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Tobaksmuseet_Skansen_2010.jpg/960px-Tobaksmuseet_Skansen_2010.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tobaksmuseet_Skansen_2010.jpg"
+   }
+  },
+  {
+   "id": "n3067344771",
+   "name": {
+    "de": "Sibirien",
+    "tr": "Sibirien",
+    "en": "Sibirien"
+   },
+   "lat": 59.34684,
+   "lon": 18.05811,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 21,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10667235",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Vanadislunden_1902a.jpg",
+    "w": 800,
+    "h": 522,
+    "by": "Larssons ateljé",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Vanadislunden_1902a.jpg"
+   }
+  },
+  {
+   "id": "n3121414464",
+   "name": {
+    "de": "Röda bergen",
+    "tr": "Röda bergen",
+    "en": "Röda bergen"
+   },
+   "lat": 59.34415,
+   "lon": 18.03571,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 21,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2913691",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/R%C3%B6da_bergen_February_2013_02.jpg/960px-R%C3%B6da_bergen_February_2013_02.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Arild Vågen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:R%C3%B6da_bergen_February_2013_02.jpg"
+   }
+  },
+  {
+   "id": "n7070697619",
+   "name": {
+    "de": "Karlberg",
+    "tr": "Karlberg",
+    "en": "Karlberg"
+   },
+   "lat": 59.34182,
+   "lon": 18.01688,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 21,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10543770",
+   "img": null
+  },
+  {
+   "id": "n8807421310",
+   "name": {
+    "de": "Zinkensdamm",
+    "tr": "Zinkensdamm",
+    "en": "Zinkensdamm"
+   },
+   "lat": 59.31565,
+   "lon": 18.04715,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 21,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q8072424",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Zinkensdamm.jpg/960px-Zinkensdamm.jpg",
+    "w": 800,
+    "h": 545,
+    "by": "Kasper Salin",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Zinkensdamm.jpg"
+   }
+  },
+  {
+   "id": "w34838648",
+   "name": {
+    "de": "AIRA",
+    "tr": "Aira",
+    "en": "Aira"
+   },
+   "lat": 59.32082,
+   "lon": 18.12371,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 21,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://aira.se/",
+   "wikidata": "Q101654536",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Aira%2C_Stockholm_01.jpg/960px-Aira%2C_Stockholm_01.jpg",
+    "w": 800,
+    "h": 595,
+    "by": "I99pema",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aira,_Stockholm_01.jpg"
+   }
+  },
+  {
+   "id": "n277145122",
+   "name": {
+    "de": "Kvarnen",
+    "tr": "Kvarnen",
+    "en": "Kvarnen"
+   },
+   "lat": 59.31483,
+   "lon": 18.07423,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": "Mo-Tu 11:00-23:00; We-Th 11:00-24:00; Fr 11:00-03:00; Sa 11:30-03:00; Su 11:30-23:00",
+   "week": [
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      690,
+      1440
+     ]
+    ],
+    [
+     [
+      690,
+      1380
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.kvarnen.com/",
+   "wikidata": "Q10550905",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Kvarnen_2009.jpg/960px-Kvarnen_2009.jpg",
+    "w": 800,
+    "h": 606,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kvarnen_2009.jpg"
+   }
+  },
+  {
+   "id": "n279804327",
+   "name": {
+    "de": "Bellmanmuséet",
+    "tr": "Bellmanmuséet",
+    "en": "Bellman Exhibition"
+   },
+   "lat": 59.32198,
+   "lon": 18.02577,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.storahenriksvik.se/bellmanmuseet",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n299543796",
+   "name": {
+    "de": "Villa Godthem",
+    "tr": "Villa Godthem",
+    "en": "Villa Godthem"
+   },
+   "lat": 59.32853,
+   "lon": 18.10025,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.villagodthem.se",
+   "wikidata": "Q10715469",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Villa_Godthem_2007.jpg/960px-Villa_Godthem_2007.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Villa_Godthem_2007.jpg"
+   }
+  },
+  {
+   "id": "n304603697",
+   "name": {
+    "de": "Forum för levande historia",
+    "tr": "Forum för levande historia",
+    "en": "Living history forum"
+   },
+   "lat": 59.32496,
+   "lon": 18.06787,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Mo-Fr 12:00-17:00; Sa 12:00-16:00; Su off",
+   "week": [
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.levandehistoria.se/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n304608689",
+   "name": {
+    "de": "Kunstakademien",
+    "tr": "Konstakademien",
+    "en": "Royal Academy of Fine Arts"
+   },
+   "lat": 59.32877,
+   "lon": 18.06437,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Mo,Su off; Tu-Sa 11:00-16:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://konstakademien.se/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n409168670",
+   "name": {
+    "de": "Lux Stockholm",
+    "tr": "Lux",
+    "en": "Lux Stockholm"
+   },
+   "lat": 59.32301,
+   "lon": 18.00714,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": "Tu-Fr 11:30-14:00, 17:00-23:00; Sa 17:00-23:00",
+   "week": [
+    [],
+    [
+     [
+      690,
+      840
+     ],
+     [
+      1020,
+      1380
+     ]
+    ],
+    [
+     [
+      690,
+      840
+     ],
+     [
+      1020,
+      1380
+     ]
+    ],
+    [
+     [
+      690,
+      840
+     ],
+     [
+      1020,
+      1380
+     ]
+    ],
+    [
+     [
+      690,
+      840
+     ],
+     [
+      1020,
+      1380
+     ]
+    ],
+    [
+     [
+      1020,
+      1380
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.luxdagfordag.se/",
+   "wikidata": "Q10571099",
+   "img": null
+  },
+  {
+   "id": "n434482089",
+   "name": {
+    "de": "Tennstopet",
+    "tr": "Restaurang Tennstopet",
+    "en": "Restaurang Tennstopet"
+   },
+   "lat": 59.34178,
+   "lon": 18.04579,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": "Mo 11:30-23:00; Tu-Th 11:30-24:00; Sa 12:00-01:00; Su 12:00-23:00",
+   "week": [
+    [
+     [
+      690,
+      1380
+     ]
+    ],
+    [
+     [
+      690,
+      1440
+     ]
+    ],
+    [
+     [
+      690,
+      1440
+     ]
+    ],
+    [
+     [
+      690,
+      1440
+     ]
+    ],
+    [],
+    [
+     [
+      720,
+      1440
+     ]
+    ],
+    [
+     [
+      720,
+      1380
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.tennstopet.se/",
+   "wikidata": "Q10692708",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Tennstopet_Stockholm.jpg/960px-Tennstopet_Stockholm.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Udo Schröter",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tennstopet_Stockholm.jpg"
+   }
+  },
+  {
+   "id": "n442694428",
+   "name": {
+    "de": "Danviksklippan",
+    "tr": "Danviksklippan",
+    "en": "Danviksklippan"
+   },
+   "lat": 59.31238,
+   "lon": 18.1051,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10466781",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Danviksbron_Danvikskanalen_Danviksklippan_2012.jpg/960px-Danviksbron_Danvikskanalen_Danviksklippan_2012.jpg",
+    "w": 800,
+    "h": 563,
+    "by": "Jan Ainali",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Danviksbron_Danvikskanalen_Danviksklippan_2012.jpg"
+   }
+  },
+  {
+   "id": "n444829122",
+   "name": {
+    "de": "Nils Ericson",
+    "tr": "Nils Ericson",
+    "en": "Nils Ericson"
+   },
+   "lat": 59.33045,
+   "lon": 18.05895,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10600818",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Nils_Ericson_Estaci%C3%B3n_Central_Estocolmo.jpg/960px-Nils_Ericson_Estaci%C3%B3n_Central_Estocolmo.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Montserrat Boix",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Nils_Ericson_Estaci%C3%B3n_Central_Estocolmo.jpg"
+   }
+  },
+  {
+   "id": "n458456387",
+   "name": {
+    "de": "Skanskvarns luftvärnsställning",
+    "tr": "Skanskvarns luftvärnsställning",
+    "en": "Skanskvarns luftvärnsställning"
+   },
+   "lat": 59.29937,
+   "lon": 18.073,
+   "cats": [
+    "history"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10669736",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Skanskvarns_luftv%C3%A4rnsst%C3%A4llning_2011a.jpg/960px-Skanskvarns_luftv%C3%A4rnsst%C3%A4llning_2011a.jpg",
+    "w": 800,
+    "h": 556,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Skanskvarns_luftv%C3%A4rnsst%C3%A4llning_2011a.jpg"
+   }
+  },
+  {
+   "id": "n630743814",
+   "name": {
+    "de": "Pelikan",
+    "tr": "Pelikan",
+    "en": "Restaurang Pelikan"
+   },
+   "lat": 59.31057,
+   "lon": 18.07617,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": "Mo-Su 11:30-01:00",
+   "week": [
+    [
+     [
+      0,
+      60
+     ],
+     [
+      690,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      690,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      690,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      690,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      690,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      690,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      690,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.pelikan.se/",
+   "wikidata": "Q10651265",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/RestaurangPelikan.JPG/960px-RestaurangPelikan.JPG",
+    "w": 800,
+    "h": 558,
+    "by": "Ankara",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:RestaurangPelikan.JPG"
+   }
+  },
+  {
+   "id": "n670786478",
+   "name": {
+    "de": "Café Fix",
+    "tr": "Café Fix",
+    "en": "Café Fix"
+   },
+   "lat": 59.33302,
+   "lon": 18.03137,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": "Mo-Fr 07:00-22:00; Sa-Su 10:00-20:00",
+   "week": [
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.cafefix.se",
+   "wikidata": "Q10439352",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Caf%C3%A9_Fix_01.jpg/960px-Caf%C3%A9_Fix_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Esquilo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_Fix_01.jpg"
+   }
+  },
+  {
+   "id": "n1242413592",
+   "name": {
+    "de": "Wedholms fisk",
+    "tr": "Wedholms fisk",
+    "en": "Wedholms fisk"
+   },
+   "lat": 59.33177,
+   "lon": 18.07526,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": "Tu-Fr 11:30-23:00; Sa 17:00-23:00; Su off; Mo 11:30-14:00,18:00-23:00; PH 17:00-23:00",
+   "week": [
+    [
+     [
+      690,
+      840
+     ],
+     [
+      1080,
+      1380
+     ]
+    ],
+    [
+     [
+      690,
+      1380
+     ]
+    ],
+    [
+     [
+      690,
+      1380
+     ]
+    ],
+    [
+     [
+      690,
+      1380
+     ]
+    ],
+    [
+     [
+      690,
+      1380
+     ]
+    ],
+    [
+     [
+      1020,
+      1380
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://wedholmsfisk.se/",
+   "wikidata": "Q10719508",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Wedholms_fisk_01.jpg/960px-Wedholms_fisk_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Esquilo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wedholms_fisk_01.jpg"
+   }
+  },
+  {
+   "id": "n1400365188",
+   "name": {
+    "de": "Ormberget",
+    "tr": "Ormberget",
+    "en": "Ormberget"
+   },
+   "lat": 59.31706,
+   "lon": 18.00264,
+   "cats": [
+    "view"
+   ],
+   "pop": 16,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10611600",
+   "img": null
+  },
+  {
+   "id": "n1548045603",
+   "name": {
+    "de": "Finngården",
+    "tr": "Finngården",
+    "en": "Finn settlement"
+   },
+   "lat": 59.32648,
+   "lon": 18.10936,
+   "cats": [
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q60195569",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Skansen_finng%C3%A5rden.jpg/960px-Skansen_finng%C3%A5rden.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Zejo",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Skansen_finng%C3%A5rden.jpg"
+   }
+  },
+  {
+   "id": "n1548045731",
+   "name": {
+    "de": "Oktorpsgården",
+    "tr": "Oktorpsgården",
+    "en": "Oktorp Farmstead, Skansen"
+   },
+   "lat": 59.32558,
+   "lon": 18.10784,
+   "cats": [
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q26253129",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Oktorpsg%C3%A5rden_p%C3%A5_Skansen_09.JPG/960px-Oktorpsg%C3%A5rden_p%C3%A5_Skansen_09.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Sniper Zeta",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oktorpsg%C3%A5rden_p%C3%A5_Skansen_09.JPG"
+   }
+  },
+  {
+   "id": "n1576009829",
+   "name": {
+    "de": "Bergrummet",
+    "tr": "Bergrummet",
+    "en": "Skeppsholmen Caverns"
+   },
+   "lat": 59.3265,
+   "lon": 18.08133,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://toymuseum.se/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1588253628",
+   "name": {
+    "de": "Hof Älvrosgården",
+    "tr": "Älvrosgården",
+    "en": "Älvros farmstead"
+   },
+   "lat": 59.32689,
+   "lon": 18.1027,
+   "cats": [
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.skansen.se/sv/%C3%A4lvrosg%C3%A5rden-1",
+   "wikidata": "Q56573825",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/%C3%84lvrosg%C3%A5rden.jpg/960px-%C3%84lvrosg%C3%A5rden.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Anders Bouvin",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%84lvrosg%C3%A5rden.jpg"
+   }
+  },
+  {
+   "id": "n1872294213",
+   "name": {
+    "de": "Ruddammen",
+    "tr": "Ruddammen",
+    "en": "Ruddammen"
+   },
+   "lat": 59.35105,
+   "lon": 18.06217,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10657604",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Ruddammen03.jpg/960px-Ruddammen03.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Esquilo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ruddammen03.jpg"
+   }
+  },
+  {
+   "id": "n1939971506",
+   "name": {
+    "de": "Musik- och teaterbiblioteket",
+    "tr": "Musik- och teaterbiblioteket",
+    "en": "Musik- och teaterbiblioteket"
+   },
+   "lat": 59.34008,
+   "lon": 18.11403,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://musikochteaterbiblioteket.se/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1962273874",
+   "name": {
+    "de": "Ekstedt",
+    "tr": "Ekstedt",
+    "en": "Ekstedt"
+   },
+   "lat": 59.33674,
+   "lon": 18.07484,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": "Mo off; Tu-Th 17:30-01:00; Fr 17:00-01:00; Sa 15:30-01:00",
+   "week": [
+    [],
+    [
+     [
+      1050,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      1050,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      1050,
+      1440
+     ]
+    ],
+    [
+     [
+      1020,
+      1440
+     ]
+    ],
+    [
+     [
+      930,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://ekstedt.nu/",
+   "wikidata": "Q69319048",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Ekstedt_AV4A6593_%2826108441488%29.jpg/960px-Ekstedt_AV4A6593_%2826108441488%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "City Foodsters",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ekstedt_AV4A6593_(26108441488).jpg"
+   }
+  },
+  {
+   "id": "n2242928761",
+   "name": {
+    "de": "Frihetens Port",
+    "tr": "Frihetens Port",
+    "en": "The Freedom Gate"
+   },
+   "lat": 59.32205,
+   "lon": 18.1335,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q42888679",
+   "img": null
+  },
+  {
+   "id": "n2421935296",
+   "name": {
+    "de": "Volt",
+    "tr": "Volt",
+    "en": "Volt"
+   },
+   "lat": 59.33851,
+   "lon": 18.07986,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": "Mo off;Tu-Sa 18:00-24:00;Su off",
+   "week": [
+    [],
+    [
+     [
+      1080,
+      1440
+     ]
+    ],
+    [
+     [
+      1080,
+      1440
+     ]
+    ],
+    [
+     [
+      1080,
+      1440
+     ]
+    ],
+    [
+     [
+      1080,
+      1440
+     ]
+    ],
+    [
+     [
+      1080,
+      1440
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://restaurangvolt.se/",
+   "wikidata": "Q77969413",
+   "img": null
+  },
+  {
+   "id": "n3052502343",
+   "name": {
+    "de": "Villastaden",
+    "tr": "Villastaden",
+    "en": "Villastaden"
+   },
+   "lat": 59.34303,
+   "lon": 18.07488,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10715546",
+   "img": null
+  },
+  {
+   "id": "n3121414462",
+   "name": {
+    "de": "Atlasområdet",
+    "tr": "Atlasområdet",
+    "en": "Atlasområdet"
+   },
+   "lat": 59.33847,
+   "lon": 18.03821,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10421676",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Atlasomr%C3%A5det_2014.jpg/960px-Atlasomr%C3%A5det_2014.jpg",
+    "w": 800,
+    "h": 540,
+    "by": "Holger.Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Atlasomr%C3%A5det_2014.jpg"
+   }
+  },
+  {
+   "id": "n3121414463",
+   "name": {
+    "de": "Birkastaden",
+    "tr": "Birkastan",
+    "en": "Birkastan"
+   },
+   "lat": 59.34163,
+   "lon": 18.03394,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10429951",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Vasataden_2005_1.jpg/960px-Vasataden_2005_1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Holger Ellgaard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vasataden_2005_1.jpg"
+   }
+  },
+  {
+   "id": "n3865874043",
+   "name": {
+    "de": "Sushi Sho",
+    "tr": "Sushi Sho",
+    "en": "Sushi Sho"
+   },
+   "lat": 59.34129,
+   "lon": 18.04967,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": "Tu-Fr 17:30-22:00; Sa 13:00-22:00; Su-Mo off",
+   "week": [
+    [],
+    [
+     [
+      1050,
+      1320
+     ]
+    ],
+    [
+     [
+      1050,
+      1320
+     ]
+    ],
+    [
+     [
+      1050,
+      1320
+     ]
+    ],
+    [
+     [
+      1050,
+      1320
+     ]
+    ],
+    [
+     [
+      780,
+      1320
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.sushisho.se/",
+   "wikidata": "Q78190159",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Sushi_Sho%2C_Stockholm.jpg/960px-Sushi_Sho%2C_Stockholm.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "I99pema",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sushi_Sho,_Stockholm.jpg"
+   }
+  }
+ ],
+ "fingerprint": "93c6df23f049",
+ "updated": "2026-11-29"
+}

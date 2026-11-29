@@ -1,0 +1,5165 @@
+{
+ "slug": "oslo",
+ "country": "NO",
+ "tz": "Europe/Oslo",
+ "demo": false,
+ "name": {
+  "de": "Oslo",
+  "tr": "Oslo",
+  "en": "Oslo"
+ },
+ "center": [
+  59.9169,
+  10.7439
+ ],
+ "pois": [
+  {
+   "id": "w810259696",
+   "name": {
+    "de": "Opernhaus Oslo",
+    "tr": "Operahuset i Oslo",
+    "en": "Oslo Opera House"
+   },
+   "lat": 59.90748,
+   "lon": 10.75268,
+   "cats": [
+    "monument"
+   ],
+   "pop": 96,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://operaen.no/",
+   "wikidata": "Q43280",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Full_Opera_by_night.jpg/960px-Full_Opera_by_night.jpg",
+    "w": 800,
+    "h": 250,
+    "by": "Rafał Konieczny",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Full_Opera_by_night.jpg"
+   }
+  },
+  {
+   "id": "w545260792",
+   "name": {
+    "de": "Munch-Museum Oslo",
+    "tr": "Munch Müzesi",
+    "en": "Munch Museum"
+   },
+   "lat": 59.90572,
+   "lon": 10.75525,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 94,
+   "visit": 90,
+   "hours": "Mo-Tu,Su 10:00-18:00; We-Sa 10:00-21:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.munchmuseet.no/",
+   "wikidata": "Q844926",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Munchmuseet_Oslo_JUN2019.jpg/960px-Munchmuseet_Oslo_JUN2019.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Annikdance",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Munchmuseet_Oslo_JUN2019.jpg"
+   }
+  },
+  {
+   "id": "r13931023",
+   "name": {
+    "de": "Schloss Akershus",
+    "tr": "Akershus Kalesi",
+    "en": "Akershus castle"
+   },
+   "lat": 59.90666,
+   "lon": 10.73611,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 100,
+   "visit": 120,
+   "hours": "Mo-Sa 10:00-16:00; Su 12:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://kultur.forsvaret.no/museer/akershus-slott",
+   "wikidata": "Q644464",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OSLO-NO-02_05_ubt.jpeg/960px-OSLO-NO-02_05_ubt.jpeg",
+    "w": 800,
+    "h": 411,
+    "by": "Photo © 2005 by Tomasz Sienicki [user: tsca, mail: tomasz.sienicki at gmail.com]",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:OSLO-NO-02_05_ubt.jpeg"
+   }
+  },
+  {
+   "id": "w33204291",
+   "name": {
+    "de": "Osloer Dom",
+    "tr": "Oslo domkirke",
+    "en": "Oslo Cathedral"
+   },
+   "lat": 59.91252,
+   "lon": 10.74687,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 96,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.oslodomkirke.no",
+   "wikidata": "Q1063209",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/2012.11.09.Oslodomkirke.jpg/960px-2012.11.09.Oslodomkirke.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Nina-no This photo was taken by Nina-no. Please credit this photo Nina Aldin Thu",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2012.11.09.Oslodomkirke.jpg"
+   }
+  },
+  {
+   "id": "r12267199",
+   "name": {
+    "de": "Königspalast",
+    "tr": "Det kongelige slott",
+    "en": "Royal Palace"
+   },
+   "lat": 59.91719,
+   "lon": 10.72724,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 98,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.kongehuset.no/",
+   "wikidata": "Q863932",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/00_7737_Royal_Palace%2C_Oslo.jpg/960px-00_7737_Royal_Palace%2C_Oslo.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "W. Bulach",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:00_7737_Royal_Palace,_Oslo.jpg"
+   }
+  },
+  {
+   "id": "n8046314379",
+   "name": {
+    "de": "Nobel-Friedenszentrum",
+    "tr": "Nobels Fredssenter",
+    "en": "Nobel Peace Center"
+   },
+   "lat": 59.91161,
+   "lon": 10.7304,
+   "cats": [
+    "museum"
+   ],
+   "pop": 82,
+   "visit": 90,
+   "hours": "Jan 1 off; Jan 2-6 Mo off; Jan 2-6 Tu-Su 11:00-17:00; Jan 7-May 31 Mo off; Jan 7-May 31 Tu 11:00-17:00; Jan 7-May 31 We 11:00-20:00; Jan 7-May 31 Th-Su 11:00-17:00; May 1 11:00-17:00; May 20 11:00-13:00; Jun 1-Aug 31 Mo-Su 10:00-18:00; May 17 off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.nobelpeacecenter.org",
+   "wikidata": "Q941120",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Centro_Nobel_Paz.jpg/960px-Centro_Nobel_Paz.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Canaan",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Centro_Nobel_Paz.jpg"
+   }
+  },
+  {
+   "id": "w24900009",
+   "name": {
+    "de": "Rathaus von Oslo",
+    "tr": "Oslo Belediye Binası",
+    "en": "Oslo City Hall"
+   },
+   "lat": 59.91205,
+   "lon": 10.73369,
+   "cats": [
+    "monument"
+   ],
+   "pop": 88,
+   "visit": 25,
+   "hours": "Mo-Su 09:00-16:00",
+   "week": [
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.oslo.kommune.no/politikk-og-administrasjon/radhuset/",
+   "wikidata": "Q373850",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Oslo_r%C3%A5dhus2.jpg/960px-Oslo_r%C3%A5dhus2.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Ranveig",
+    "lic": "CC SA 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oslo_r%C3%A5dhus2.jpg"
+   }
+  },
+  {
+   "id": "w128980495",
+   "name": {
+    "de": "Fram-Museum",
+    "tr": "Framhuset;Frammuseet",
+    "en": "Fram Museum"
+   },
+   "lat": 59.90336,
+   "lon": 10.69953,
+   "cats": [
+    "museum"
+   ],
+   "pop": 88,
+   "visit": 90,
+   "hours": "Jan-Apr: 10:00-17:00; May; 10:00-18:00; Jun-Aug: 10:00-17:00; Sep: 10:00-18:00; Oct-Dec: 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://frammuseum.no/",
+   "wikidata": "Q941250",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Fram_Museum_in_Oslo.JPG/960px-Fram_Museum_in_Oslo.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Pudelek (Marcin Szala)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fram_Museum_in_Oslo.JPG"
+   }
+  },
+  {
+   "id": "w28475470",
+   "name": {
+    "de": "Vikingskipshuset",
+    "tr": "Vikingskipshuset",
+    "en": "Viking Ship Museum"
+   },
+   "lat": 59.90484,
+   "lon": 10.68448,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 85,
+   "visit": 90,
+   "hours": "closed",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.khm.uio.no/vikingskipshuset/",
+   "wikidata": "Q961220",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Vikingskipshuset_november_2016.jpg/960px-Vikingskipshuset_november_2016.jpg",
+    "w": 800,
+    "h": 530,
+    "by": "Peulle",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vikingskipshuset_november_2016.jpg"
+   }
+  },
+  {
+   "id": "w28476403",
+   "name": {
+    "de": "Kon-Tiki-Museum",
+    "tr": "Kon-Tiki Museet",
+    "en": "Kon-Tiki Museum"
+   },
+   "lat": 59.90349,
+   "lon": 10.69803,
+   "cats": [
+    "museum"
+   ],
+   "pop": 84,
+   "visit": 90,
+   "hours": "May 10:00-18:00; Jun-Aug 09:30-18:00; Sep-Apr 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.kon-tiki.no",
+   "wikidata": "Q1415972",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/The_Kon-Tiki_Museum%2C_Oslo.jpg/960px-The_Kon-Tiki_Museum%2C_Oslo.jpg",
+    "w": 800,
+    "h": 598,
+    "by": "Grzegorz Wysocki",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Kon-Tiki_Museum,_Oslo.jpg"
+   }
+  },
+  {
+   "id": "w134403996",
+   "name": {
+    "de": "Norsk Folkemuseum",
+    "tr": "Norsk Folkemuseum",
+    "en": "The Norwegian Museum of Cultural History"
+   },
+   "lat": 59.90683,
+   "lon": 10.68304,
+   "cats": [
+    "museum"
+   ],
+   "pop": 81,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.norskfolkemuseum.no/",
+   "wikidata": "Q937521",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Norway_Folk_Museum_-_Street_scene.jpg/960px-Norway_Folk_Museum_-_Street_scene.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "P. Hughes",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Norway_Folk_Museum_-_Street_scene.jpg"
+   }
+  },
+  {
+   "id": "w4334023",
+   "name": {
+    "de": "Frognerpark",
+    "tr": "Frognerparken",
+    "en": "Frogner Park"
+   },
+   "lat": 59.92666,
+   "lon": 10.70166,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 85,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1126911",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Frognerpark_water.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "User:Stan Shebs",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frognerpark_water.jpg"
+   }
+  },
+  {
+   "id": "w112290722",
+   "name": {
+    "de": "St. Olav",
+    "tr": "St.Olav Katedrali",
+    "en": "St. Olav's Cathedral"
+   },
+   "lat": 59.91844,
+   "lon": 10.74416,
+   "cats": [
+    "religion"
+   ],
+   "pop": 77,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1552134",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/StOlavsOsloFeb2009.jpg/960px-StOlavsOsloFeb2009.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Asgeir O. Mortensen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:StOlavsOsloFeb2009.jpg"
+   }
+  },
+  {
+   "id": "w111867428",
+   "name": {
+    "de": "Kulturhistorisk Museum",
+    "tr": "Kulturhistorisk museum",
+    "en": "Museum of Cultural History"
+   },
+   "lat": 59.91704,
+   "lon": 10.73457,
+   "cats": [
+    "museum"
+   ],
+   "pop": 71,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.khm.uio.no/",
+   "wikidata": "Q3356148",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Historisk_museum_oslo.jpg/960px-Historisk_museum_oslo.jpg",
+    "w": 800,
+    "h": 460,
+    "by": "Vidariv",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Historisk_museum_oslo.jpg"
+   }
+  },
+  {
+   "id": "n1931359713",
+   "name": {
+    "de": "Astrup Fearnley Museum für moderne Kunst",
+    "tr": "Astrup Fearnley Museet",
+    "en": "Astrup Fearnley Museum"
+   },
+   "lat": 59.90693,
+   "lon": 10.72194,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 74,
+   "visit": 90,
+   "hours": "Tu-We 12:00-17:00; Th 12:00-19:00; Fr 12:00-17:00; Sa-Su 11:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1140
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://afmuseet.no",
+   "wikidata": "Q761048",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Astrup_Fearnley_009.JPG/960px-Astrup_Fearnley_009.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Vidar Iversen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Astrup_Fearnley_009.JPG"
+   }
+  },
+  {
+   "id": "w4045303",
+   "name": {
+    "de": "Botanischer Garten Oslo",
+    "tr": "Oslo Üniversitesi Botanik Bahçesi",
+    "en": "University Botanical Garden"
+   },
+   "lat": 59.91837,
+   "lon": 10.76975,
+   "cats": [
+    "museum",
+    "park",
+    "nature"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.nhm.uio.no/utstillinger/botanisk-hage/index.html",
+   "wikidata": "Q3116396",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Botanisk_hage_Oldemors_have.JPG/960px-Botanisk_hage_Oldemors_have.JPG",
+    "w": 800,
+    "h": 502,
+    "by": "Helge Høifødt",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Botanisk_hage_Oldemors_have.JPG"
+   }
+  },
+  {
+   "id": "w150542667",
+   "name": {
+    "de": "Oskarshall",
+    "tr": "Lystslottet Oscarshall",
+    "en": "Oscarshall palace"
+   },
+   "lat": 59.91027,
+   "lon": 10.69226,
+   "cats": [
+    "museum",
+    "history",
+    "palace"
+   ],
+   "pop": 77,
+   "visit": 120,
+   "hours": "May-Aug Th-Su 11:00-16:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.kongehuset.no/c79771/seksjonstekst/vis.html?tid=79776",
+   "wikidata": "Q1818601",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Oscarshall_20090906-5.JPG/960px-Oscarshall_20090906-5.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Hans A. Rosbach",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oscarshall_20090906-5.JPG"
+   }
+  },
+  {
+   "id": "n5412354900",
+   "name": {
+    "de": "Naturhistorisk Museum",
+    "tr": "Naturhistorisk museum",
+    "en": "Natural History Museum at the University of Oslo"
+   },
+   "lat": 59.91978,
+   "lon": 10.77171,
+   "cats": [
+    "museum"
+   ],
+   "pop": 66,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.nhm.uio.no/",
+   "wikidata": "Q1840963",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Naturhistorisk_museum_-_Museumsinngang.jpg/960px-Naturhistorisk_museum_-_Museumsinngang.jpg",
+    "w": 800,
+    "h": 598,
+    "by": "Tommy Gildseth",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Naturhistorisk_museum_-_Museumsinngang.jpg"
+   }
+  },
+  {
+   "id": "n270315261",
+   "name": {
+    "de": "Norwegisches Heimatfront-Museum",
+    "tr": "Norges hjemmefrontmuseum",
+    "en": "Norway's Resistance Museum"
+   },
+   "lat": 59.9078,
+   "lon": 10.73576,
+   "cats": [
+    "museum"
+   ],
+   "pop": 70,
+   "visit": 90,
+   "hours": "Sep-Apr: Mo-Su 10:00-16:00; May-Aug: Mo-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://kultur.forsvaret.no/museer/norges-hjemmefrontmuseum",
+   "wikidata": "Q1781522",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Hjemmefrontmuseet_Akershus.jpg/960px-Hjemmefrontmuseet_Akershus.jpg",
+    "w": 800,
+    "h": 395,
+    "by": "Mahlum",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Hjemmefrontmuseet_Akershus.jpg"
+   }
+  },
+  {
+   "id": "w32808508",
+   "name": {
+    "de": "Gamle Aker kirke",
+    "tr": "Gamle Aker kirke",
+    "en": "Old Aker Church"
+   },
+   "lat": 59.92371,
+   "lon": 10.74713,
+   "cats": [
+    "religion"
+   ],
+   "pop": 70,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1260032",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Gamle_Aker_kirke_S.jpg/960px-Gamle_Aker_kirke_S.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Mahlum",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Gamle_Aker_kirke_S.jpg"
+   }
+  },
+  {
+   "id": "w113062951",
+   "name": {
+    "de": "Synagoge Olso",
+    "tr": "Synagogen for Det mosaiske trossamfunn i Oslo",
+    "en": "Oslo Synagogue"
+   },
+   "lat": 59.92581,
+   "lon": 10.74329,
+   "cats": [
+    "religion"
+   ],
+   "pop": 67,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q745748",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Synagogue_Oslo_.JPG/960px-Synagogue_Oslo_.JPG",
+    "w": 800,
+    "h": 1195,
+    "by": "ZWGallery",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Synagogue_Oslo_.JPG"
+   }
+  },
+  {
+   "id": "n8777665837",
+   "name": {
+    "de": "Regjeringskvartalet",
+    "tr": "Regjeringskvartalet",
+    "en": "Regjeringskvartalet"
+   },
+   "lat": 59.9155,
+   "lon": 10.74609,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 77,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2512114",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Regjeringsbygget_29_juli_2011_web.jpg",
+    "w": 800,
+    "h": 1203,
+    "by": "Paalso Paal Sørensen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Regjeringsbygget_29_juli_2011_web.jpg"
+   }
+  },
+  {
+   "id": "w30176633",
+   "name": {
+    "de": "Vigeland Museum",
+    "tr": "Vigelandmuseet",
+    "en": "The Vigeland Museum"
+   },
+   "lat": 59.92287,
+   "lon": 10.70006,
+   "cats": [
+    "museum"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": "Tu-Su 12:00-16:00",
+   "week": [
+    [],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://vigeland.museum.no/",
+   "wikidata": "Q7928869",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Vigelandsmuseet.JPG/960px-Vigelandsmuseet.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Helge Høifødt",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Vigelandsmuseet.JPG"
+   }
+  },
+  {
+   "id": "w54830211",
+   "name": {
+    "de": "Verteidigungsmuseum",
+    "tr": "Forsvarsmuseet",
+    "en": "Defence Musuem"
+   },
+   "lat": 59.90451,
+   "lon": 10.74089,
+   "cats": [
+    "museum"
+   ],
+   "pop": 64,
+   "visit": 90,
+   "hours": "May-Aug: Mo-Su 10:00-17:00; Sep-Apr: Mo-Su 10:00-16:00",
+   "week": [
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.forsvarsbygg.no/festningene/Festningene/Akershus-festning/Museer-og-utstillinger/Forsvarsmuseet/",
+   "wikidata": "Q4793001",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Hovedarsenalet_Akershus.jpg/960px-Hovedarsenalet_Akershus.jpg",
+    "w": 800,
+    "h": 343,
+    "by": "Mahlum",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Hovedarsenalet_Akershus.jpg"
+   }
+  },
+  {
+   "id": "n330082033",
+   "name": {
+    "de": "Stadtmuseum Olso",
+    "tr": "Bymuseet",
+    "en": "Oslo City Museum"
+   },
+   "lat": 59.92392,
+   "lon": 10.70301,
+   "cats": [
+    "museum"
+   ],
+   "pop": 59,
+   "visit": 90,
+   "hours": "Tu-Su 11:00-16:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.oslomuseum.no/besok-oss/bymuseet/",
+   "wikidata": "Q2578922",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Frogner_Hovedg%C3%A5rd_20090208.jpg/960px-Frogner_Hovedg%C3%A5rd_20090208.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Hans A. Rosbach",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frogner_Hovedg%C3%A5rd_20090208.jpg"
+   }
+  },
+  {
+   "id": "n8071120191",
+   "name": {
+    "de": "Barcode",
+    "tr": "barkod projesi",
+    "en": "Barcode Project"
+   },
+   "lat": 59.90809,
+   "lon": 10.75956,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 71,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3431150",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Barcode_sett_fra_S%C3%B8renga_bru_februar_2017.jpg/960px-Barcode_sett_fra_S%C3%B8renga_bru_februar_2017.jpg",
+    "w": 800,
+    "h": 482,
+    "by": "Helge Høifødt",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Barcode_sett_fra_S%C3%B8renga_bru_februar_2017.jpg"
+   }
+  },
+  {
+   "id": "w90768996",
+   "name": {
+    "de": "Ibsen-Museum",
+    "tr": "Ibsenmuseet",
+    "en": "The Ibsen Museum"
+   },
+   "lat": 59.91503,
+   "lon": 10.72705,
+   "cats": [
+    "museum"
+   ],
+   "pop": 60,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ibsenmt.no",
+   "wikidata": "Q1519078",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Ibsen_photography.jpg/960px-Ibsen_photography.jpg",
+    "w": 800,
+    "h": 1151,
+    "by": "AnonymousUnknown author",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Ibsen_photography.jpg"
+   }
+  },
+  {
+   "id": "w112401084",
+   "name": {
+    "de": "Jüdisches Museum Oslo",
+    "tr": "Jødisk museum",
+    "en": "Jewish Museum in Oslo"
+   },
+   "lat": 59.91634,
+   "lon": 10.75542,
+   "cats": [
+    "museum"
+   ],
+   "pop": 55,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6189888",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/J%C3%B8disk_Museum_i_Oslo_%282017-01-08_bilde01%29.jpg/960px-J%C3%B8disk_Museum_i_Oslo_%282017-01-08_bilde01%29.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "Kjetil Ree",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:J%C3%B8disk_Museum_i_Oslo_(2017-01-08_bilde01).jpg"
+   }
+  },
+  {
+   "id": "w116409744",
+   "name": {
+    "de": "Kunstnernes Haus",
+    "tr": "Kunstnernes hus",
+    "en": "Kunstnernes Hus"
+   },
+   "lat": 59.91957,
+   "lon": 10.73083,
+   "cats": [
+    "art"
+   ],
+   "pop": 59,
+   "visit": 75,
+   "hours": "Tu,We,Fr-Su 11:00-17:00; Th 11:00-19:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1772519",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Artists_house_oslo.jpg",
+    "w": 800,
+    "h": 606,
+    "by": "Hans-Petter Fjeld",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Artists_house_oslo.jpg"
+   }
+  },
+  {
+   "id": "w70483492",
+   "name": {
+    "de": "Sofienberg kirke",
+    "tr": "Sofienberg kirke",
+    "en": "Sofienberg Church"
+   },
+   "lat": 59.92241,
+   "lon": 10.76614,
+   "cats": [
+    "religion"
+   ],
+   "pop": 56,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10419611",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Sofienberg_kirke.jpg",
+    "w": 800,
+    "h": 605,
+    "by": "User:Mahlum",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Sofienberg_kirke.jpg"
+   }
+  },
+  {
+   "id": "w457724681",
+   "name": {
+    "de": "Kloster Hovedøya",
+    "tr": "Hovedøya kloster",
+    "en": "Hovedøya Abbey"
+   },
+   "lat": 59.89633,
+   "lon": 10.72838,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 62,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1477794",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Hovedoya_monastery.jpg/960px-Hovedoya_monastery.jpg",
+    "w": 800,
+    "h": 536,
+    "by": "Radosław Botev",
+    "lic": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:Hovedoya_monastery.jpg"
+   }
+  },
+  {
+   "id": "w31258136",
+   "name": {
+    "de": "Middelalderparken",
+    "tr": "Middelalderparken",
+    "en": "Middelalderparken"
+   },
+   "lat": 59.90417,
+   "lon": 10.76366,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 58,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6841153",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Middelalderparken_fra_Ekeberg.JPG/960px-Middelalderparken_fra_Ekeberg.JPG",
+    "w": 800,
+    "h": 540,
+    "by": "Helge Høifødt",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Middelalderparken_fra_Ekeberg.JPG"
+   }
+  },
+  {
+   "id": "w89545556",
+   "name": {
+    "de": "Schlosspark",
+    "tr": "Slottsparken",
+    "en": "Palace Park"
+   },
+   "lat": 59.9177,
+   "lon": 10.72847,
+   "cats": [
+    "monument",
+    "park",
+    "nature"
+   ],
+   "pop": 64,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4583462",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Kongespeilet_i_Slottsparken.JPG/960px-Kongespeilet_i_Slottsparken.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Helge Høifødt",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Kongespeilet_i_Slottsparken.JPG"
+   }
+  },
+  {
+   "id": "w111283053",
+   "name": {
+    "de": "Central Jamaat-e Ahl-e Sunnat",
+    "tr": "Central Jamaat-E Ahl-E sunnat Norway",
+    "en": "Central Jamaat-e Ahl-e Sunnat"
+   },
+   "lat": 59.91469,
+   "lon": 10.76388,
+   "cats": [
+    "religion"
+   ],
+   "pop": 57,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11963360",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Central_Jamaat-E_Ahl-E_Sunnat_01.jpg/960px-Central_Jamaat-E_Ahl-E_Sunnat_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Bjoertvedt",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Central_Jamaat-E_Ahl-E_Sunnat_01.jpg"
+   }
+  },
+  {
+   "id": "w113519280",
+   "name": {
+    "de": "Sagene kirke",
+    "tr": "Sagene kirke",
+    "en": "Sagene Church"
+   },
+   "lat": 59.93764,
+   "lon": 10.75312,
+   "cats": [
+    "religion"
+   ],
+   "pop": 55,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2113262",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Sagene_kirke2.JPG/960px-Sagene_kirke2.JPG",
+    "w": 800,
+    "h": 958,
+    "by": "Helge Høifødt",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Sagene_kirke2.JPG"
+   }
+  },
+  {
+   "id": "w132766114",
+   "name": {
+    "de": "Dronning Sonjas kunststall",
+    "tr": "Dronning Sonjas kunststall",
+    "en": "The Queen Sonja Art Stable"
+   },
+   "lat": 59.91617,
+   "lon": 10.72345,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.kongehuset.no/artikkel.html?tid=153246&sek=79786",
+   "wikidata": "Q42023914",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/%22Die_Hauptresidenz_der_K%C3%B6nige_von_Norwegen%22._16.jpg/960px-%22Die_Hauptresidenz_der_K%C3%B6nige_von_Norwegen%22._16.jpg",
+    "w": 800,
+    "h": 424,
+    "by": "Holger Uwe Schmitt",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%22Die_Hauptresidenz_der_K%C3%B6nige_von_Norwegen%22._16.jpg"
+   }
+  },
+  {
+   "id": "w772265973",
+   "name": {
+    "de": "M314 Alta",
+    "tr": "M314 Alta",
+    "en": "HNoMS Alta"
+   },
+   "lat": 59.90907,
+   "lon": 10.73432,
+   "cats": [
+    "museum"
+   ],
+   "pop": 50,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://m314alta.org/",
+   "wikidata": "Q4353317",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/KNM_Alta_steaming_into_Horten_02.jpg/960px-KNM_Alta_steaming_into_Horten_02.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Ulflarsen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:KNM_Alta_steaming_into_Horten_02.jpg"
+   }
+  },
+  {
+   "id": "w841080897",
+   "name": {
+    "de": "Eidsvolls plass",
+    "tr": "Eidsvolls plass",
+    "en": "Eidsvolls plass"
+   },
+   "lat": 59.91333,
+   "lon": 10.739,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 59,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4587553",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Spikersuppa_IMG_1388.JPG/960px-Spikersuppa_IMG_1388.JPG",
+    "w": 800,
+    "h": 404,
+    "by": "Bjoertvedt",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Spikersuppa_IMG_1388.JPG"
+   }
+  },
+  {
+   "id": "n2392586687",
+   "name": {
+    "de": "Maaemo",
+    "tr": "Maaemo",
+    "en": "Maaemo"
+   },
+   "lat": 59.90755,
+   "lon": 10.75818,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 63,
+   "visit": 75,
+   "hours": "Mo-Fr 18:00+",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://maaemo.no/",
+   "wikidata": "Q6721016",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/The_restaurant_Maaemo_in_Oslo%2C_Norway.JPG/960px-The_restaurant_Maaemo_in_Oslo%2C_Norway.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Ulflarsen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_restaurant_Maaemo_in_Oslo,_Norway.JPG"
+   }
+  },
+  {
+   "id": "n3650497118",
+   "name": {
+    "de": "Interkulturelt Museum",
+    "tr": "Interkulturelt museum",
+    "en": "Intercultural Museum"
+   },
+   "lat": 59.91305,
+   "lon": 10.76325,
+   "cats": [
+    "museum"
+   ],
+   "pop": 48,
+   "visit": 90,
+   "hours": "Tu-Su 11:00-16:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.oslomuseum.no/interkulturelt-museum/",
+   "wikidata": "Q18663554",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Gr%C3%B6nland_politistasjon_T%C3%B6yenbekken_1_rk_163562_IMG_8319.JPG/960px-Gr%C3%B6nland_politistasjon_T%C3%B6yenbekken_1_rk_163562_IMG_8319.JPG",
+    "w": 800,
+    "h": 733,
+    "by": "Bjoertvedt",
+    "lic": "CC BY-SA 3.0 no",
+    "page": "https://commons.wikimedia.org/wiki/File:Gr%C3%B6nland_politistasjon_T%C3%B6yenbekken_1_rk_163562_IMG_8319.JPG"
+   }
+  },
+  {
+   "id": "n6780418993",
+   "name": {
+    "de": "Nordisk bibelmuseum",
+    "tr": "Nordisk bibelmuseum",
+    "en": "Nordic Bible Museum"
+   },
+   "lat": 59.91033,
+   "lon": 10.74094,
+   "cats": [
+    "museum"
+   ],
+   "pop": 49,
+   "visit": 90,
+   "hours": "Fr-Su 11:00-16:00; Tu-We 12:00-17:00; Th 11:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://nobimu.no/",
+   "wikidata": "Q65234215",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Nedre_Slottsgate_4C.jpg/960px-Nedre_Slottsgate_4C.jpg",
+    "w": 800,
+    "h": 1419,
+    "by": "Jan-Tore Egge",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nedre_Slottsgate_4C.jpg"
+   }
+  },
+  {
+   "id": "w3236548",
+   "name": {
+    "de": "Olaf Ryes plass",
+    "tr": "Olaf Ryes plass",
+    "en": "Olaf Ryes plass"
+   },
+   "lat": 59.92288,
+   "lon": 10.75826,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 54,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4993079",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Olaf_Ryes_plass_sommer.JPG/960px-Olaf_Ryes_plass_sommer.JPG",
+    "w": 800,
+    "h": 536,
+    "by": "Helge Høifødt",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Olaf_Ryes_plass_sommer.JPG"
+   }
+  },
+  {
+   "id": "w33491576",
+   "name": {
+    "de": "St. Hallvard kirke og kloster",
+    "tr": "St. Hallvard kirke",
+    "en": "St. Hallvard's Church and Monastery"
+   },
+   "lat": 59.91277,
+   "lon": 10.76912,
+   "cats": [
+    "religion"
+   ],
+   "pop": 56,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2596230",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/StHallvard1.JPG/960px-StHallvard1.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "PaulVIF",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:StHallvard1.JPG"
+   }
+  },
+  {
+   "id": "w108567343",
+   "name": {
+    "de": "Fagerborg kirke",
+    "tr": "Fagerborg kirke",
+    "en": "Fagerborg Church"
+   },
+   "lat": 59.9273,
+   "lon": 10.72973,
+   "cats": [
+    "religion"
+   ],
+   "pop": 57,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1391969",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Fagerborg_kyrkje_2.jpg/960px-Fagerborg_kyrkje_2.jpg",
+    "w": 800,
+    "h": 1104,
+    "by": "Bjørn Erik Pedersen",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Fagerborg_kyrkje_2.jpg"
+   }
+  },
+  {
+   "id": "w111376996",
+   "name": {
+    "de": "Grønland kirke",
+    "tr": "Grønland kirke",
+    "en": "Grønland Church"
+   },
+   "lat": 59.91112,
+   "lon": 10.76772,
+   "cats": [
+    "religion"
+   ],
+   "pop": 50,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5612884",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Oslo_groenland_kirke_ID_84441_IMG_5613.JPG/960px-Oslo_groenland_kirke_ID_84441_IMG_5613.JPG",
+    "w": 800,
+    "h": 745,
+    "by": "Bjoertvedt",
+    "lic": "CC BY-SA 3.0 no",
+    "page": "https://commons.wikimedia.org/wiki/File:Oslo_groenland_kirke_ID_84441_IMG_5613.JPG"
+   }
+  },
+  {
+   "id": "w115466995",
+   "name": {
+    "de": "Markus kirke",
+    "tr": "Markus kirke",
+    "en": "Markus Church"
+   },
+   "lat": 59.9239,
+   "lon": 10.73955,
+   "cats": [
+    "religion"
+   ],
+   "pop": 49,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://jesuschurch.no/",
+   "wikidata": "Q10357632",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Markus_kirke.JPG/960px-Markus_kirke.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Helge Høifødt",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Markus_kirke.JPG"
+   }
+  },
+  {
+   "id": "w141513850",
+   "name": {
+    "de": "Bekkelaget kirke",
+    "tr": "Bekkelaget kirke",
+    "en": "Bekkelaget Church"
+   },
+   "lat": 59.88486,
+   "lon": 10.78827,
+   "cats": [
+    "religion"
+   ],
+   "pop": 50,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10297093",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Bekkelaget_kirke_20081026-3.jpg/960px-Bekkelaget_kirke_20081026-3.jpg",
+    "w": 800,
+    "h": 702,
+    "by": "Hans A. Rosbach",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bekkelaget_kirke_20081026-3.jpg"
+   }
+  },
+  {
+   "id": "w161661199",
+   "name": {
+    "de": "Gol stavkirke",
+    "tr": "Gol stavkirke",
+    "en": "Gol stavkirke"
+   },
+   "lat": 59.90801,
+   "lon": 10.68335,
+   "cats": [
+    "religion"
+   ],
+   "pop": 65,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1513478",
+   "img": null
+  },
+  {
+   "id": "n305913819",
+   "name": {
+    "de": "Sporveismuseet Vognhall 5",
+    "tr": "Sporveismuseet",
+    "en": "The Tramway Museum"
+   },
+   "lat": 59.93127,
+   "lon": 10.71636,
+   "cats": [
+    "museum"
+   ],
+   "pop": 69,
+   "visit": 90,
+   "hours": "Sa-Su 11:00-15:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      660,
+      900
+     ]
+    ],
+    [
+     [
+      660,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.sporveismuseet.no/",
+   "wikidata": "Q7107052",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Sporveismuseet_Vognhall_5_Majorstua.jpg/960px-Sporveismuseet_Vognhall_5_Majorstua.jpg",
+    "w": 800,
+    "h": 342,
+    "by": "Mahlum",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Sporveismuseet_Vognhall_5_Majorstua.jpg"
+   }
+  },
+  {
+   "id": "n667383137",
+   "name": {
+    "de": "Engebret Café",
+    "tr": "Engebret Kafé",
+    "en": "Engebret Café"
+   },
+   "lat": 59.90889,
+   "lon": 10.74217,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 60,
+   "visit": 40,
+   "hours": "Mo-Fr 11:30-15:15; Mo-Sa 16:00-23:15; Nov-Dec Mo-Fr 11:30-14:30; Nov-Dec Mo-Sa 16:30-23:15",
+   "week": [
+    [
+     [
+      990,
+      1395
+     ]
+    ],
+    [
+     [
+      990,
+      1395
+     ]
+    ],
+    [
+     [
+      990,
+      1395
+     ]
+    ],
+    [
+     [
+      990,
+      1395
+     ]
+    ],
+    [
+     [
+      990,
+      1395
+     ]
+    ],
+    [
+     [
+      990,
+      1395
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.engebret-cafe.no/",
+   "wikidata": "Q11967476",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Bankplassen_1b_Oslo.jpg/960px-Bankplassen_1b_Oslo.jpg",
+    "w": 800,
+    "h": 449,
+    "by": "User:Mahlum",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Bankplassen_1b_Oslo.jpg"
+   }
+  },
+  {
+   "id": "w111546637",
+   "name": {
+    "de": "Minneparken",
+    "tr": "Minneparken",
+    "en": "Minneparken"
+   },
+   "lat": 59.90616,
+   "lon": 10.76884,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 50,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11989578",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Ruinparken3.JPG/960px-Ruinparken3.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Helge Høifødt",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Ruinparken3.JPG"
+   }
+  },
+  {
+   "id": "w118089563",
+   "name": {
+    "de": "Bakkehaugen kirke",
+    "tr": "Bakkehaugen kirke",
+    "en": "Bakkehaugen Church"
+   },
+   "lat": 59.94896,
+   "lon": 10.75407,
+   "cats": [
+    "religion"
+   ],
+   "pop": 50,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4580047",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Bakkehaugens_kirke-1.jpg/960px-Bakkehaugens_kirke-1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "David Castor (dcastor)",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Bakkehaugens_kirke-1.jpg"
+   }
+  },
+  {
+   "id": "w132155227",
+   "name": {
+    "de": "Kampen kirke",
+    "tr": "Kampen kirke",
+    "en": "Kampen Church"
+   },
+   "lat": 59.91194,
+   "lon": 10.78198,
+   "cats": [
+    "religion"
+   ],
+   "pop": 48,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10297259",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Kampen_kirke.jpg/960px-Kampen_kirke.jpg",
+    "w": 800,
+    "h": 1203,
+    "by": "Wikimedia Commons",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Kampen_kirke.jpg"
+   }
+  },
+  {
+   "id": "w219440002",
+   "name": {
+    "de": "Villa Stenersen",
+    "tr": "Villa Stenersen",
+    "en": "Villa Stenersen"
+   },
+   "lat": 59.93926,
+   "lon": 10.69867,
+   "cats": [
+    "museum"
+   ],
+   "pop": 52,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.nasjonalmuseet.no/besok/visningssteder/villa-stenersen/",
+   "wikidata": "Q14375801",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Villa_Stenersen_IMG_8303_rk_116907.JPG/960px-Villa_Stenersen_IMG_8303_rk_116907.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Bjoertvedt",
+    "lic": "CC BY-SA 3.0 no",
+    "page": "https://commons.wikimedia.org/wiki/File:Villa_Stenersen_IMG_8303_rk_116907.JPG"
+   }
+  },
+  {
+   "id": "w262320927",
+   "name": {
+    "de": "Korskirken",
+    "tr": "Korskirken",
+    "en": "Church of the Cross"
+   },
+   "lat": 59.90703,
+   "lon": 10.76952,
+   "cats": [
+    "history"
+   ],
+   "pop": 49,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11981865",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Ruinparken3.JPG/960px-Ruinparken3.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Helge Høifødt",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Ruinparken3.JPG"
+   }
+  },
+  {
+   "id": "w557799193",
+   "name": {
+    "de": "Gamlebyen kirke",
+    "tr": "Gamlebyen kirke",
+    "en": "Gamlebyen Church"
+   },
+   "lat": 59.90313,
+   "lon": 10.76858,
+   "cats": [
+    "religion"
+   ],
+   "pop": 51,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4580170",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Gmbkrk3.JPG/960px-Gmbkrk3.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "PaulVIF",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gmbkrk3.JPG"
+   }
+  },
+  {
+   "id": "w557799194",
+   "name": {
+    "de": "Frogner kirke",
+    "tr": "Frogner kirke",
+    "en": "Frogner Church"
+   },
+   "lat": 59.91747,
+   "lon": 10.70661,
+   "cats": [
+    "religion"
+   ],
+   "pop": 57,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2113952",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Frogner_kirke_1.JPG/960px-Frogner_kirke_1.JPG",
+    "w": 800,
+    "h": 1193,
+    "by": "Bjørn Erik Pedersen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frogner_kirke_1.JPG"
+   }
+  },
+  {
+   "id": "r1410028",
+   "name": {
+    "de": "Ekebergparken",
+    "tr": "Ekebergskogen",
+    "en": "Ekebergparken Sculpture Park"
+   },
+   "lat": 59.89543,
+   "lon": 10.76857,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 60,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11966924",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Ekebergparken_garden_with_Karlsborg.JPG/960px-Ekebergparken_garden_with_Karlsborg.JPG",
+    "w": 800,
+    "h": 536,
+    "by": "Helge Høifødt",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ekebergparken_garden_with_Karlsborg.JPG"
+   }
+  },
+  {
+   "id": "n1884306864",
+   "name": {
+    "de": "Theatercaféen",
+    "tr": "Theatercaféen",
+    "en": "Theatercaféen"
+   },
+   "lat": 59.91397,
+   "lon": 10.73402,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 53,
+   "visit": 40,
+   "hours": "Mo-Sa 11:00-23:00; Su 15:00-22:00",
+   "week": [
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      900,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.theatercafeen.no",
+   "wikidata": "Q12005986",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Hotel_Continental_Oslo.jpg/960px-Hotel_Continental_Oslo.jpg",
+    "w": 800,
+    "h": 661,
+    "by": "Mahlum",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Hotel_Continental_Oslo.jpg"
+   }
+  },
+  {
+   "id": "w3235895",
+   "name": {
+    "de": "Sofienbergparken",
+    "tr": "Sofienbergparken",
+    "en": "Sofienbergparken"
+   },
+   "lat": 59.92313,
+   "lon": 10.76424,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 46,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12001727",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Sofienbergparken3.JPG/960px-Sofienbergparken3.JPG",
+    "w": 800,
+    "h": 454,
+    "by": "MyName (Helge Høifødt)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sofienbergparken3.JPG"
+   }
+  },
+  {
+   "id": "w3236549",
+   "name": {
+    "de": "Birkelunden",
+    "tr": "Birkelunden",
+    "en": "Birkelunden"
+   },
+   "lat": 59.92635,
+   "lon": 10.76012,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 48,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4916412",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/Birkelunden_%28121153%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Tore Sætre",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Birkelunden_(121153).jpg"
+   }
+  },
+  {
+   "id": "w3426697",
+   "name": {
+    "de": "St. Hanshaugen Park",
+    "tr": "St. Hanshaugen",
+    "en": "St. Hanshaugen Park"
+   },
+   "lat": 59.92726,
+   "lon": 10.74138,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 49,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4566796",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Basseng_og_utsikt_fra_Tarnhuset_pa_St._Hanshaugen.JPG/960px-Basseng_og_utsikt_fra_Tarnhuset_pa_St._Hanshaugen.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "{{Helge Høifødt}}",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Basseng_og_utsikt_fra_Tarnhuset_pa_St._Hanshaugen.JPG"
+   }
+  },
+  {
+   "id": "w26310264",
+   "name": {
+    "de": "Schous plass",
+    "tr": "Schous plass",
+    "en": "Schous plass"
+   },
+   "lat": 59.92057,
+   "lon": 10.76021,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 48,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7432780",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Schous_plass_med_Deichmanske_bibliotek.jpg/960px-Schous_plass_med_Deichmanske_bibliotek.jpg",
+    "w": 800,
+    "h": 459,
+    "by": "Helge Høifødt",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Schous_plass_med_Deichmanske_bibliotek.jpg"
+   }
+  },
+  {
+   "id": "w53047384",
+   "name": {
+    "de": "Manglerud kirke",
+    "tr": "Manglerud kirke",
+    "en": "Manglerud Church"
+   },
+   "lat": 59.89638,
+   "lon": 10.81068,
+   "cats": [
+    "religion"
+   ],
+   "pop": 43,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10357180",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Manglerud_kirke.jpg/960px-Manglerud_kirke.jpg",
+    "w": 800,
+    "h": 493,
+    "by": "Architect: Carl Corwin Photo: Hans-Petter Fjeld",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Manglerud_kirke.jpg"
+   }
+  },
+  {
+   "id": "w81196672",
+   "name": {
+    "de": "Tonsen kirke",
+    "tr": "Tonsen kirke",
+    "en": "Tonsen Church"
+   },
+   "lat": 59.9429,
+   "lon": 10.8051,
+   "cats": [
+    "religion"
+   ],
+   "pop": 46,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10422306",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Tonsen_Kirke_1.jpg/960px-Tonsen_Kirke_1.jpg",
+    "w": 800,
+    "h": 663,
+    "by": "C. Hill",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Tonsen_Kirke_1.jpg"
+   }
+  },
+  {
+   "id": "w103980348",
+   "name": {
+    "de": "Hasle kirke",
+    "tr": "Hasle kirke",
+    "en": "Hasle Church"
+   },
+   "lat": 59.92144,
+   "lon": 10.78426,
+   "cats": [
+    "religion"
+   ],
+   "pop": 44,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10297189",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/68/Hasle_kirke.jpg",
+    "w": 800,
+    "h": 598,
+    "by": "kirkenorge.no",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Hasle_kirke.jpg"
+   }
+  },
+  {
+   "id": "w108570417",
+   "name": {
+    "de": "Uranienborg kirke",
+    "tr": "Uranienborg kirke",
+    "en": "Uranienborg Church"
+   },
+   "lat": 59.92114,
+   "lon": 10.71989,
+   "cats": [
+    "religion"
+   ],
+   "pop": 52,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.uranienborg-kirke.no",
+   "wikidata": "Q6514688",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Uranienborg_kyrkje_5.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Bjørn Erik Pedersen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Uranienborg_kyrkje_5.jpg"
+   }
+  },
+  {
+   "id": "w111548139",
+   "name": {
+    "de": "St. Clement's Kirche",
+    "tr": "Clemenskirken",
+    "en": "St. Clement's Church"
+   },
+   "lat": 59.90432,
+   "lon": 10.76573,
+   "cats": [
+    "history"
+   ],
+   "pop": 52,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7587620",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Clemenskirken1.JPG/960px-Clemenskirken1.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "PaulVIF",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Clemenskirken1.JPG"
+   }
+  },
+  {
+   "id": "w111641730",
+   "name": {
+    "de": "Vålerenga kirke",
+    "tr": "Vålerenga kirke",
+    "en": "Vålerenga Church"
+   },
+   "lat": 59.90678,
+   "lon": 10.78797,
+   "cats": [
+    "religion"
+   ],
+   "pop": 51,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4576471",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/V%C3%A5lerenga_church%2C_Oslo_2.jpg/960px-V%C3%A5lerenga_church%2C_Oslo_2.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Carsten R D",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:V%C3%A5lerenga_church,_Oslo_2.jpg"
+   }
+  },
+  {
+   "id": "w113067814",
+   "name": {
+    "de": "Paulus kirke",
+    "tr": "Paulus kirke",
+    "en": "Paulus Church"
+   },
+   "lat": 59.92636,
+   "lon": 10.75834,
+   "cats": [
+    "religion"
+   ],
+   "pop": 50,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.pauluskirke.org",
+   "wikidata": "Q7155388",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/91/Paulus_kirke_%28154641%29.jpg",
+    "w": 800,
+    "h": 550,
+    "by": "Tore Sætre",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paulus_kirke_(154641).jpg"
+   }
+  },
+  {
+   "id": "w114706150",
+   "name": {
+    "de": "Vestre Aker kirke",
+    "tr": "Vestre Aker kirke",
+    "en": "Vestre Aker Church"
+   },
+   "lat": 59.93666,
+   "lon": 10.72934,
+   "cats": [
+    "religion"
+   ],
+   "pop": 46,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4343578",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/VestreAkerKirke.JPG/960px-VestreAkerKirke.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Hans A. Rosbach",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:VestreAkerKirke.JPG"
+   }
+  },
+  {
+   "id": "w126850692",
+   "name": {
+    "de": "Peer Gynt-parken",
+    "tr": "Peer Gynt-parken",
+    "en": "Peer Gynt Sculpture Park"
+   },
+   "lat": 59.93189,
+   "lon": 10.79229,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 53,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.peergyntparken.no/",
+   "wikidata": "Q7160374",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Bruderovet.JPG/960px-Bruderovet.JPG",
+    "w": 800,
+    "h": 1202,
+    "by": "Jim Dine",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bruderovet.JPG"
+   }
+  },
+  {
+   "id": "w1031550762",
+   "name": {
+    "de": "Villa Paus",
+    "tr": "Villa Paus",
+    "en": "Villa Paus"
+   },
+   "lat": 59.90564,
+   "lon": 10.69453,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 52,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q19385165",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Pausvillaen_Christian_Benneches_vei_6_Bygd%C3%B8y_Oslo.jpeg",
+    "w": 800,
+    "h": 583,
+    "by": "Tor Inge Vormedal",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pausvillaen_Christian_Benneches_vei_6_Bygd%C3%B8y_Oslo.jpeg"
+   }
+  },
+  {
+   "id": "n2785549850",
+   "name": {
+    "de": "22. juli-senteret",
+    "tr": "22. juli-senteret",
+    "en": "22. juli-senteret"
+   },
+   "lat": 59.91525,
+   "lon": 10.74465,
+   "cats": [
+    "museum"
+   ],
+   "pop": 51,
+   "visit": 90,
+   "hours": "Th-Su 11:00-16:00",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20669453",
+   "img": null
+  },
+  {
+   "id": "n743384572",
+   "name": {
+    "de": "Nordre Åsen",
+    "tr": "Nordre Åsen",
+    "en": "Åsen"
+   },
+   "lat": 59.94172,
+   "lon": 10.78421,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 45,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11991944",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Nordre_Asen.JPG/960px-Nordre_Asen.JPG",
+    "w": 800,
+    "h": 409,
+    "by": "Helge Høifødt",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nordre_Asen.JPG"
+   }
+  },
+  {
+   "id": "n1144256836",
+   "name": {
+    "de": "Homansbyen",
+    "tr": "Homansbyen",
+    "en": "Homansbyen"
+   },
+   "lat": 59.92219,
+   "lon": 10.72626,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 51,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5887758",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Homansbyen_random_view.jpg/960px-Homansbyen_random_view.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Victuallers",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Homansbyen_random_view.jpg"
+   }
+  },
+  {
+   "id": "n1364132775",
+   "name": {
+    "de": "Vaterland",
+    "tr": "Vaterland",
+    "en": "Vaterland"
+   },
+   "lat": 59.91348,
+   "lon": 10.7546,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 48,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7917107",
+   "img": null
+  },
+  {
+   "id": "n1881668790",
+   "name": {
+    "de": "Grønlia",
+    "tr": "Grønlia",
+    "en": "Grønlia"
+   },
+   "lat": 59.89964,
+   "lon": 10.75576,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 40,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4574354",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/OB.%C3%9869_1212_Gr%C3%B8nlia.jpg/960px-OB.%C3%9869_1212_Gr%C3%B8nlia.jpg",
+    "w": 800,
+    "h": 634,
+    "by": "Leif Ørnelund / Oslo Museum",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:OB.%C3%9869_1212_Gr%C3%B8nlia.jpg"
+   }
+  },
+  {
+   "id": "n2789321759",
+   "name": {
+    "de": "Arbeidermuseet",
+    "tr": "Arbeidermuseet",
+    "en": "Labour Museum"
+   },
+   "lat": 59.93089,
+   "lon": 10.75576,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Th-Su 11:00-16:00",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.oslomuseum.no/arbeidermuseet/",
+   "wikidata": "Q13577872",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Arbeidermuseet_Oslo.JPG/960px-Arbeidermuseet_Oslo.JPG",
+    "w": 800,
+    "h": 467,
+    "by": "Helge Høifødt",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arbeidermuseet_Oslo.JPG"
+   }
+  },
+  {
+   "id": "w4870612",
+   "name": {
+    "de": "Tøyenparken",
+    "tr": "Tøyenparken",
+    "en": "Tøyen Park"
+   },
+   "lat": 59.91996,
+   "lon": 10.77827,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 48,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7862388",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Toyenparken_med_Bellevue.JPG/960px-Toyenparken_med_Bellevue.JPG",
+    "w": 800,
+    "h": 536,
+    "by": "Helge Høifødt",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Toyenparken_med_Bellevue.JPG"
+   }
+  },
+  {
+   "id": "w4874898",
+   "name": {
+    "de": "Klosterenga",
+    "tr": "Klosterenga",
+    "en": "Klosterenga"
+   },
+   "lat": 59.90827,
+   "lon": 10.77627,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 24,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15091162",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Klosterenga_skulpturpark2.JPG/960px-Klosterenga_skulpturpark2.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Helge Høifødt",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Klosterenga_skulpturpark2.JPG"
+   }
+  },
+  {
+   "id": "w32447891",
+   "name": {
+    "de": "Trefoldighetskirken",
+    "tr": "Trefoldighetskirken",
+    "en": "Trefoldighetskirken"
+   },
+   "lat": 59.91676,
+   "lon": 10.74518,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": "Tu 16:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      960,
+      1080
+     ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2842096",
+   "img": null
+  },
+  {
+   "id": "w110586537",
+   "name": {
+    "de": "Sinsen kirke",
+    "tr": "Sinsen kirke",
+    "en": "Sinsen Church"
+   },
+   "lat": 59.93193,
+   "lon": 10.78743,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.sinsenkirke.no",
+   "wikidata": "Q10419404",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Sinsen_kirke_1_TRS.jpg/960px-Sinsen_kirke_1_TRS.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Trond Strandsberg",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sinsen_kirke_1_TRS.jpg"
+   }
+  },
+  {
+   "id": "w113442993",
+   "name": {
+    "de": "Østre Aker kirke",
+    "tr": "Østre Aker kirke",
+    "en": "Østre Aker Church"
+   },
+   "lat": 59.92215,
+   "lon": 10.82,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10424048",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/%C3%98stre_Aker_kirke_2.jpg/960px-%C3%98stre_Aker_kirke_2.jpg",
+    "w": 800,
+    "h": 1159,
+    "by": "C. Hill",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%98stre_Aker_kirke_2.jpg"
+   }
+  },
+  {
+   "id": "w113696145",
+   "name": {
+    "de": "Iladalen kirke",
+    "tr": "Iladalen kirke",
+    "en": "Iladalen Church"
+   },
+   "lat": 59.93283,
+   "lon": 10.75294,
+   "cats": [
+    "religion"
+   ],
+   "pop": 24,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10297256",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Iladalen_kirke.JPG/960px-Iladalen_kirke.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Helge Høifødt",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Iladalen_kirke.JPG"
+   }
+  },
+  {
+   "id": "w115901265",
+   "name": {
+    "de": "Ekebergrestauranten",
+    "tr": "Ekebergrestauranten",
+    "en": "Ekebergrestauranten"
+   },
+   "lat": 59.89936,
+   "lon": 10.76171,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.ekebergrestauranten.com",
+   "wikidata": "Q11966927",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/08-07-01_Ekebergrestauranten.jpg/960px-08-07-01_Ekebergrestauranten.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Chell Hill",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:08-07-01_Ekebergrestauranten.jpg"
+   }
+  },
+  {
+   "id": "w545698008",
+   "name": {
+    "de": "Kontraskjæret",
+    "tr": "Kontraskjæret",
+    "en": "Kontraskjæret"
+   },
+   "lat": 59.91023,
+   "lon": 10.73651,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 24,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10547827",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Kontraskjaret1.JPG/960px-Kontraskjaret1.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Helge Høifødt",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Kontraskjaret1.JPG"
+   }
+  },
+  {
+   "id": "w1551792576",
+   "name": {
+    "de": "Emanuel Vigeland Museum",
+    "tr": "Emanuel Vigelands museum",
+    "en": "Emanuel Vigeland Museum"
+   },
+   "lat": 59.94712,
+   "lon": 10.69259,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Su 11:30-16:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      690,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.emanuelvigeland.museum.no/",
+   "wikidata": "Q17769549",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Emanuel_Vigelands_Museum.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "YSH0729",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Emanuel_Vigelands_Museum.jpg"
+   }
+  },
+  {
+   "id": "r7076467",
+   "name": {
+    "de": "Stortorvets Gjæstgiveri",
+    "tr": "Stortorvets Gjæstgiveri",
+    "en": "Stortorvets Gjæstgiveri"
+   },
+   "lat": 59.91356,
+   "lon": 10.74493,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 24,
+   "visit": 75,
+   "hours": "Tu,We 12:00-22:00; Th-Sa 12:00-23:00",
+   "week": [
+    [],
+    [
+     [
+      720,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      1380
+     ]
+    ],
+    [
+     [
+      720,
+      1380
+     ]
+    ],
+    [
+     [
+      720,
+      1380
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.stortorvet.no/",
+   "wikidata": "Q12003540",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Grensen_1_OB.F02888.jpg/960px-Grensen_1_OB.F02888.jpg",
+    "w": 800,
+    "h": 584,
+    "by": "Unknown authorUnknown author",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grensen_1_OB.F02888.jpg"
+   }
+  },
+  {
+   "id": "n30310859",
+   "name": {
+    "de": "Det internasjonale barnekunstmuseet",
+    "tr": "Det internasjonale barnekunstmuseet",
+    "en": "The International Museum of Children's Art"
+   },
+   "lat": 59.93575,
+   "lon": 10.71153,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://barnekunst.no/",
+   "wikidata": "Q11960263",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Barnekunstmuseet.jpg/960px-Barnekunstmuseet.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Hellando",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Barnekunstmuseet.jpg"
+   }
+  },
+  {
+   "id": "n1125978057",
+   "name": {
+    "de": "Ullevål hageby",
+    "tr": "Ullevål hageby",
+    "en": "Ullevål Hageby"
+   },
+   "lat": 59.94351,
+   "lon": 10.73375,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7879174",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Ullev%C3%A5l_Hageby_Damplass.jpg/960px-Ullev%C3%A5l_Hageby_Damplass.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Kjetil Ree",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ullev%C3%A5l_Hageby_Damplass.jpg"
+   }
+  },
+  {
+   "id": "n1126928556",
+   "name": {
+    "de": "Bolteløkka",
+    "tr": "Bolteløkka",
+    "en": "Bolteløkka"
+   },
+   "lat": 59.92883,
+   "lon": 10.73403,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4940122",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Boltelokka1.JPG/960px-Boltelokka1.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Helge Høifødt",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Boltelokka1.JPG"
+   }
+  },
+  {
+   "id": "n1127016932",
+   "name": {
+    "de": "Briskeby",
+    "tr": "Briskeby",
+    "en": "Briskeby"
+   },
+   "lat": 59.92115,
+   "lon": 10.71657,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4968679",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Briskebyveien_62_Oslo.jpg/960px-Briskebyveien_62_Oslo.jpg",
+    "w": 800,
+    "h": 567,
+    "by": "Mahlum",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Briskebyveien_62_Oslo.jpg"
+   }
+  },
+  {
+   "id": "n1664967162",
+   "name": {
+    "de": "Statue des Abel",
+    "tr": "Niels Henrik Abel",
+    "en": "Abel Monument, Royal Palace Park, Oslo"
+   },
+   "lat": 59.91556,
+   "lon": 10.73122,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 20,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q23868718",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Abelmonumentet_1.jpg/960px-Abelmonumentet_1.jpg",
+    "w": 800,
+    "h": 1631,
+    "by": "GAD",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Abelmonumentet_1.jpg"
+   }
+  },
+  {
+   "id": "n2045384807",
+   "name": {
+    "de": "Statholdergaarden",
+    "tr": "Statholdergaarden",
+    "en": "Statholdergaarden"
+   },
+   "lat": 59.90952,
+   "lon": 10.74322,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": "Mo-Sa 18:00-24:00",
+   "week": [
+    [
+     [
+      1080,
+      1440
+     ]
+    ],
+    [
+     [
+      1080,
+      1440
+     ]
+    ],
+    [
+     [
+      1080,
+      1440
+     ]
+    ],
+    [
+     [
+      1080,
+      1440
+     ]
+    ],
+    [
+     [
+      1080,
+      1440
+     ]
+    ],
+    [
+     [
+      1080,
+      1440
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.statholdergaarden.no/",
+   "wikidata": "Q22979556",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Statholdergaarden.jpg/960px-Statholdergaarden.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Kjetil Ree",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Statholdergaarden.jpg"
+   }
+  },
+  {
+   "id": "n2772252533",
+   "name": {
+    "de": "Ila",
+    "tr": "Ila",
+    "en": "Ila"
+   },
+   "lat": 59.93067,
+   "lon": 10.74973,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18647185",
+   "img": null
+  },
+  {
+   "id": "n6593517801",
+   "name": {
+    "de": "Tryllemuseet",
+    "tr": "Norsk tryllemuseum",
+    "en": "Tryllemuseet"
+   },
+   "lat": 59.9112,
+   "lon": 10.71995,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11992414",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Norsk_tryllemuseum_19.04.2011.JPG/960px-Norsk_tryllemuseum_19.04.2011.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Vidar Iversen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Norsk_tryllemuseum_19.04.2011.JPG"
+   }
+  },
+  {
+   "id": "n6593517802",
+   "name": {
+    "de": "Oslo skolemuseum",
+    "tr": "Oslo skolemuseum",
+    "en": "Oslo skolemuseum"
+   },
+   "lat": 59.91829,
+   "lon": 10.74991,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://skolemuseum.osloskolen.no",
+   "wikidata": "Q113997590",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Oslo_Skolemuseum_2022_1.jpg/960px-Oslo_Skolemuseum_2022_1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Kimsaka",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oslo_Skolemuseum_2022_1.jpg"
+   }
+  },
+  {
+   "id": "n9820788484",
+   "name": {
+    "de": "Skøytemuseet",
+    "tr": "Skøytemuseet",
+    "en": "The Skating Museum"
+   },
+   "lat": 59.92772,
+   "lon": 10.70945,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://skoytemuseet.no/",
+   "wikidata": "Q12001332",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Frogner_stadion_og_Sk%C3%B8ytemuseet%2C_Middelthuns_gate_i_Oslo.jpg/960px-Frogner_stadion_og_Sk%C3%B8ytemuseet%2C_Middelthuns_gate_i_Oslo.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Ssu",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frogner_stadion_og_Sk%C3%B8ytemuseet,_Middelthuns_gate_i_Oslo.jpg"
+   }
+  },
+  {
+   "id": "w4218904",
+   "name": {
+    "de": "Stensparken",
+    "tr": "Stensparken",
+    "en": "Stensparken"
+   },
+   "lat": 59.92884,
+   "lon": 10.73058,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7703624",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Stensparken1.JPG/960px-Stensparken1.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Helge Høifødt",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Stensparken1.JPG"
+   }
+  },
+  {
+   "id": "w33610051",
+   "name": {
+    "de": "Grev Wedels plass",
+    "tr": "Grev Wedels plass",
+    "en": "Grev Wedels plass"
+   },
+   "lat": 59.90735,
+   "lon": 10.74278,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q17778503",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Grev_Wedels_plass1.JPG/960px-Grev_Wedels_plass1.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Helge Høifødt",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Grev_Wedels_plass1.JPG"
+   }
+  },
+  {
+   "id": "w44660964",
+   "name": {
+    "de": "Skøyenparken",
+    "tr": "Skøyenparken",
+    "en": "Skøyenparken"
+   },
+   "lat": 59.9263,
+   "lon": 10.68874,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4616935",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Sondre_Skoyen_park.JPG/960px-Sondre_Skoyen_park.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Helge Høifødt",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Sondre_Skoyen_park.JPG"
+   }
+  },
+  {
+   "id": "w110586542",
+   "name": {
+    "de": "Sinsenparken",
+    "tr": "Sinsenparken",
+    "en": "Sinsenparken"
+   },
+   "lat": 59.93324,
+   "lon": 10.78588,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q19388524",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Sinsenparken2.JPG/960px-Sinsenparken2.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Ole Anders Flatmo",
+    "lic": "CC BY-SA 3.0 no",
+    "page": "https://commons.wikimedia.org/wiki/File:Sinsenparken2.JPG"
+   }
+  },
+  {
+   "id": "w132604399",
+   "name": {
+    "de": "Kværnerparken",
+    "tr": "Kværnerparken",
+    "en": "Kværnerparken"
+   },
+   "lat": 59.90263,
+   "lon": 10.79319,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q19378602",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Kv%C3%A6rnerparken.JPG/960px-Kv%C3%A6rnerparken.JPG",
+    "w": 800,
+    "h": 536,
+    "by": "Helge Høifødt",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kv%C3%A6rnerparken.JPG"
+   }
+  },
+  {
+   "id": "w338386894",
+   "name": {
+    "de": "Henriette Wegner Pavilion",
+    "tr": "Henriette Wegner Pavilion",
+    "en": "Henriette Wegner pavilion"
+   },
+   "lat": 59.92321,
+   "lon": 10.70511,
+   "cats": [
+    "art"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12008677",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Henriette_Wegners_paviljong%2C_Frognerparken%2C_Oslo.jpg/960px-Henriette_Wegners_paviljong%2C_Frognerparken%2C_Oslo.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "FroVe",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Henriette_Wegners_paviljong,_Frognerparken,_Oslo.jpg"
+   }
+  },
+  {
+   "id": "w583173610",
+   "name": {
+    "de": "Kommandør T.I. Øgrims plass",
+    "tr": "Kommandør T.I. Øgrims plass",
+    "en": "Kommandør T. I. Øgrims plass"
+   },
+   "lat": 59.91737,
+   "lon": 10.74286,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q13848349",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/10/Frelsesarmeen_oslo.jpg",
+    "w": 800,
+    "h": 589,
+    "by": "GAD",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frelsesarmeen_oslo.jpg"
+   }
+  },
+  {
+   "id": "w766738149",
+   "name": {
+    "de": "Sommerroparken",
+    "tr": "Sommerroparken",
+    "en": "Sommerroparken"
+   },
+   "lat": 59.91495,
+   "lon": 10.71876,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12001966",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Sommerroparken.JPG/960px-Sommerroparken.JPG",
+    "w": 800,
+    "h": 536,
+    "by": "Helge Høifødt",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sommerroparken.JPG"
+   }
+  },
+  {
+   "id": "r7951543",
+   "name": {
+    "de": "Grønlands park – Botsparken",
+    "tr": "Botsparken",
+    "en": "Grønlands park – Botsparken"
+   },
+   "lat": 59.90959,
+   "lon": 10.77112,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11973058",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Gronlands_park3.JPG/960px-Gronlands_park3.JPG",
+    "w": 800,
+    "h": 446,
+    "by": "MyName (Helge Høifødt (talk))",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gronlands_park3.JPG"
+   }
+  },
+  {
+   "id": "w257875433",
+   "name": {
+    "de": "Mariakirken",
+    "tr": "Mariakirken",
+    "en": "Mariakirken"
+   },
+   "lat": 59.90349,
+   "lon": 10.7622,
+   "cats": [
+    "history"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1133099",
+   "img": null
+  },
+  {
+   "id": "n311166509",
+   "name": {
+    "de": "Lorry",
+    "tr": "Lorry",
+    "en": "Lorry"
+   },
+   "lat": 59.92076,
+   "lon": 10.72885,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": "Mo 11:00-01:00; Tu-Sa 11:00-03:30; Su 12:00-01:00",
+   "week": [
+    [
+     [
+      0,
+      60
+     ],
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      210
+     ],
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      210
+     ],
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      210
+     ],
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      210
+     ],
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      720,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.lorry.no/",
+   "wikidata": "Q19380173",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Parkveien_12_%282016%29.jpg/960px-Parkveien_12_%282016%29.jpg",
+    "w": 800,
+    "h": 528,
+    "by": "Jan-Tore Egge",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parkveien_12_(2016).jpg"
+   }
+  },
+  {
+   "id": "n667383132",
+   "name": {
+    "de": "Skansen (Oslo)",
+    "tr": "Café Skansen",
+    "en": "Skansen restaurant, Oslo"
+   },
+   "lat": 59.91013,
+   "lon": 10.73884,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": "Mo-Fr 11:30-22:00; Sa 12:00-22:00",
+   "week": [
+    [
+     [
+      690,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      1320
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12000842",
+   "img": null
+  },
+  {
+   "id": "n855363455",
+   "name": {
+    "de": "Nasjonalmuseet - Arkitektur",
+    "tr": "Nasjonalmuseet - Arkitektur",
+    "en": "The National Museum – Architecture"
+   },
+   "lat": 59.90876,
+   "lon": 10.74023,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Tu-We 11:00-17:00; Th 11:00-19:00; Fr 11:00-17:00; Sa-Su 12:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.nasjonalmuseet.no/besok/visningssteder/nasjonalmuseet_arkitektur/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1128795099",
+   "name": {
+    "de": "Hegdehaugen",
+    "tr": "Hegdehaugen",
+    "en": "Hegdehaugen"
+   },
+   "lat": 59.92582,
+   "lon": 10.72644,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5698319",
+   "img": null
+  },
+  {
+   "id": "n1364894485",
+   "name": {
+    "de": "Lindern",
+    "tr": "Lindern",
+    "en": "Lindern"
+   },
+   "lat": 59.93461,
+   "lon": 10.7379,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6552434",
+   "img": null
+  },
+  {
+   "id": "n1370904660",
+   "name": {
+    "de": "Gimle",
+    "tr": "Gimle",
+    "en": "Gimle"
+   },
+   "lat": 59.91635,
+   "lon": 10.70645,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11971979",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Gimle%2C_Skarpsno_%2829._april_2018%29.jpg/960px-Gimle%2C_Skarpsno_%2829._april_2018%29.jpg",
+    "w": 800,
+    "h": 449,
+    "by": "This media was created as part of Wikimedia Norway's drone project.",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gimle,_Skarpsno_(29._april_2018).jpg"
+   }
+  },
+  {
+   "id": "n1390825062",
+   "name": {
+    "de": "Gaustadbekkdalen",
+    "tr": "Gaustadbekkdalen",
+    "en": "Gaustadbekkdalen"
+   },
+   "lat": 59.94281,
+   "lon": 10.71737,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q17775979",
+   "img": null
+  },
+  {
+   "id": "n1424572212",
+   "name": {
+    "de": "Valleløkken",
+    "tr": "Valleløkken",
+    "en": "Valleløkken"
+   },
+   "lat": 59.93026,
+   "lon": 10.73988,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12008898",
+   "img": null
+  },
+  {
+   "id": "n1728456802",
+   "name": {
+    "de": "Popsenteret",
+    "tr": "Popsenteret",
+    "en": "Popsenteret"
+   },
+   "lat": 59.91978,
+   "lon": 10.76103,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "closed",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.popsenteret.no/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2378087697",
+   "name": {
+    "de": "Arctanderbyen",
+    "tr": "Arctanderbyen",
+    "en": "Arctanderbyen"
+   },
+   "lat": 59.90137,
+   "lon": 10.78107,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.arctanderbyen.no/",
+   "wikidata": "Q17194514",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/95_Utsigt_fra_Ekeberg_-_no-nb_digifoto_20151218_00120_bldsa_PK05682.jpg/960px-95_Utsigt_fra_Ekeberg_-_no-nb_digifoto_20151218_00120_bldsa_PK05682.jpg",
+    "w": 800,
+    "h": 504,
+    "by": "Unknown authorUnknown author",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:95_Utsigt_fra_Ekeberg_-_no-nb_digifoto_20151218_00120_bldsa_PK05682.jpg"
+   }
+  },
+  {
+   "id": "n5392213996",
+   "name": {
+    "de": "Nasjonalmonumentet for krigens ofre 1940-45",
+    "tr": "Nasjonalmonumentet for krigens ofre 1940-45",
+    "en": "National Monument for War Victims 1940-45"
+   },
+   "lat": 59.90609,
+   "lon": 10.73873,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q25425430",
+   "img": null
+  },
+  {
+   "id": "n7560960011",
+   "name": {
+    "de": "Baglerbyen",
+    "tr": "Baglerbyen",
+    "en": "Baglerbyen"
+   },
+   "lat": 59.90233,
+   "lon": 10.77362,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11959984",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Baglerbyen.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "Marianne Almås",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Baglerbyen.jpg"
+   }
+  },
+  {
+   "id": "n7996582237",
+   "name": {
+    "de": "Brynseng",
+    "tr": "Brynseng",
+    "en": "Brynseng"
+   },
+   "lat": 59.91033,
+   "lon": 10.81007,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11962458",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Brynseng.jpg/960px-Brynseng.jpg",
+    "w": 800,
+    "h": 535,
+    "by": "Maxxii",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Brynseng.jpg"
+   }
+  },
+  {
+   "id": "n8044390472",
+   "name": {
+    "de": "Madserud gård",
+    "tr": "Madserud gård",
+    "en": "Madserud gård"
+   },
+   "lat": 59.92368,
+   "lon": 10.69476,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q61060592",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/V.Aker._Madserud_all%C3%A9_34_-_NB_MS_G4_0582.jpg/960px-V.Aker._Madserud_all%C3%A9_34_-_NB_MS_G4_0582.jpg",
+    "w": 800,
+    "h": 645,
+    "by": "Marthinius Skøien",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:V.Aker._Madserud_all%C3%A9_34_-_NB_MS_G4_0582.jpg"
+   }
+  },
+  {
+   "id": "n11556022918",
+   "name": {
+    "de": "FLOP museum",
+    "tr": "FLOP museum",
+    "en": "FLOP museum"
+   },
+   "lat": 59.90818,
+   "lon": 10.76116,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://flop.museum/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12331390101",
+   "name": {
+    "de": "Paradox Museum",
+    "tr": "Paradox Museum",
+    "en": "Paradox Museum"
+   },
+   "lat": 59.91434,
+   "lon": 10.73922,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Mo-Tu, Th-Fr 11:00-19:00; Sa-Su 10:00-19:00",
+   "week": [
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.paradoxmuseumoslo.com",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12950198978",
+   "name": {
+    "de": "Norsk Farmasihistorisk Museum",
+    "tr": "Norsk Farmasihistorisk Museum",
+    "en": "Norwegian Pharmacy History Museum"
+   },
+   "lat": 59.90597,
+   "lon": 10.68689,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Su 11:00-16:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      660,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w24591377",
+   "name": {
+    "de": "Lavethuset",
+    "tr": "Lavethuset",
+    "en": "Lavethuset"
+   },
+   "lat": 59.89814,
+   "lon": 10.73121,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Th-Su 12:00-17:00",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w33208853",
+   "name": {
+    "de": "Palmenhaus",
+    "tr": "Palmehuset",
+    "en": "Palmehuset"
+   },
+   "lat": 59.91776,
+   "lon": 10.77138,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Apr-Sep Mo-Su 10:00-21:00; Oct-Mar Mo-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.nhm.uio.no/utstillinger/botanisk-hage/avdelinger/palmehuset/index.html",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w110563171",
+   "name": {
+    "de": "Villa Furulund",
+    "tr": "Villa Furulund",
+    "en": "Villa Furulund"
+   },
+   "lat": 59.92642,
+   "lon": 10.78008,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Mo-Fr 11:00-16:00; Sa-Su 12:00-16:00",
+   "week": [
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.norskbilledhoggerforening.no/foreningenoghuset",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w115660150",
+   "name": {
+    "de": "Museet",
+    "tr": "Museet",
+    "en": "Museet"
+   },
+   "lat": 59.93867,
+   "lon": 10.74072,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Tu,Th 12:00-14:00",
+   "week": [
+    [],
+    [
+     [
+      720,
+      840
+     ]
+    ],
+    [],
+    [
+     [
+      720,
+      840
+     ]
+    ],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w115901299",
+   "name": {
+    "de": "Ekebergparken",
+    "tr": "Ekebergparken",
+    "en": "Ekebergparken"
+   },
+   "lat": 59.8986,
+   "lon": 10.75964,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w1381696499",
+   "name": {
+    "de": "Wehrmacht bunkeren",
+    "tr": "Wehrmacht bunkeren",
+    "en": "Wehrmacht bunkeren"
+   },
+   "lat": 59.9138,
+   "lon": 10.72021,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "\"by appointment\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://ohgbunkeren.osloskolen.no",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "r13920125",
+   "name": {
+    "de": "Nasjonalmuseet",
+    "tr": "Nasjonalmuseet",
+    "en": "National museum of Norway"
+   },
+   "lat": 59.91161,
+   "lon": 10.72882,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Tu-We 10:00-20:00; Th-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.nasjonalmuseet.no/",
+   "wikidata": "Q112339532",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Nye_Nasjonalmuseet_%282022%29_%282%29.jpg/960px-Nye_Nasjonalmuseet_%282022%29_%282%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Premeditated",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nye_Nasjonalmuseet_(2022)_(2).jpg"
+   }
+  },
+  {
+   "id": "n1364892845",
+   "name": {
+    "de": "Lovisenberg",
+    "tr": "Lovisenberg",
+    "en": "Lovisenberg"
+   },
+   "lat": 59.93338,
+   "lon": 10.74735,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 10,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11986869",
+   "img": null
+  },
+  {
+   "id": "n1364901604",
+   "name": {
+    "de": "Fredensborg",
+    "tr": "Fredensborg",
+    "en": "Fredensborg"
+   },
+   "lat": 59.92001,
+   "lon": 10.74977,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 10,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11970013",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Iduns_gate_A.jpg/960px-Iduns_gate_A.jpg",
+    "w": 800,
+    "h": 665,
+    "by": "Jan-Tore Egge",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Iduns_gate_A.jpg"
+   }
+  },
+  {
+   "id": "n1988588025",
+   "name": {
+    "de": "Valkyrien",
+    "tr": "Valkyrien",
+    "en": "Valkyrien Restaurant"
+   },
+   "lat": 59.92959,
+   "lon": 10.71696,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 10,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q89132014",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Valkyrien_restaurant%2C_Oslo.jpg/960px-Valkyrien_restaurant%2C_Oslo.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Ssu",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Valkyrien_restaurant,_Oslo.jpg"
+   }
+  },
+  {
+   "id": "n3664306363",
+   "name": {
+    "de": "Olympen",
+    "tr": "Olympen",
+    "en": "Olympen"
+   },
+   "lat": 59.91226,
+   "lon": 10.76439,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 10,
+   "visit": 75,
+   "hours": "Mo 11:00-24:00; Tu-Th 11:00-01:00; Fr 11:00-03:00; Sa 12:00-03:00; Su 12:00-24:00",
+   "week": [
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      720,
+      1440
+     ]
+    ],
+    [
+     [
+      720,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.olympen.no/",
+   "wikidata": "Q17194961",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Gr%C3%B8nlandsleiret_15_2006.JPG/960px-Gr%C3%B8nlandsleiret_15_2006.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Hansen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gr%C3%B8nlandsleiret_15_2006.JPG"
+   }
+  },
+  {
+   "id": "n4517994500",
+   "name": {
+    "de": "Hos Thea",
+    "tr": "hos Thea",
+    "en": "Hos Thea"
+   },
+   "lat": 59.91275,
+   "lon": 10.70925,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 10,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11975864",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Hos_Thea_-_2010-01-16_at_13-15-22.jpg/960px-Hos_Thea_-_2010-01-16_at_13-15-22.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Kjetil Ree",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hos_Thea_-_2010-01-16_at_13-15-22.jpg"
+   }
+  },
+  {
+   "id": "n2637267243",
+   "name": {
+    "de": "Munchpunktet",
+    "tr": "Munchpunktet",
+    "en": "The Munch Spot"
+   },
+   "lat": 59.90107,
+   "lon": 10.7679,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w111284517",
+   "name": {
+    "de": "Dattera til Hagen",
+    "tr": "Dattera til Hagen",
+    "en": "Dattera til Hagen"
+   },
+   "lat": 59.91331,
+   "lon": 10.76013,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Mo 11:00-24:00, Tu-We 11:00-01:00, Th 11:00-02:00, Fr-Sa 11:00-03:00, Su 12:00-24:00",
+   "week": [
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      180
+     ],
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      180
+     ],
+     [
+      720,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.dattera.no/",
+   "wikidata": "Q72544540",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Front_door_%28Dattera_til_Hagen%29.jpg/960px-Front_door_%28Dattera_til_Hagen%29.jpg",
+    "w": 800,
+    "h": 1422,
+    "by": "Premeditated",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Front_door_(Dattera_til_Hagen).jpg"
+   }
+  }
+ ],
+ "fingerprint": "a16310c92910",
+ "updated": "2026-11-29"
+}

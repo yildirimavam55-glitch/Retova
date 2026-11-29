@@ -1,0 +1,4829 @@
+{
+ "slug": "belgrad",
+ "country": "RS",
+ "tz": "Europe/Belgrade",
+ "demo": false,
+ "name": {
+  "de": "Belgrad",
+  "tr": "Belgrad",
+  "en": "Belgrade"
+ },
+ "center": [
+  44.8087,
+  20.459
+ ],
+ "pois": [
+  {
+   "id": "w89808919",
+   "name": {
+    "de": "Dom des Heiligen Sava",
+    "tr": "Aziz Sava Katedrali",
+    "en": "Saint Sava Cathedral"
+   },
+   "lat": 44.79805,
+   "lon": 20.4692,
+   "cats": [
+    "religion"
+   ],
+   "pop": 100,
+   "visit": 30,
+   "hours": "Mo-Su 07:00-20:00",
+   "week": [
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://hramsvetogsave.rs/",
+   "wikidata": "Q330385",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Church_of_Saint_Sava_4.jpg/960px-Church_of_Saint_Sava_4.jpg",
+    "w": 800,
+    "h": 594,
+    "by": "kallerna",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Sava_4.jpg"
+   }
+  },
+  {
+   "id": "w23067279",
+   "name": {
+    "de": "Serbisches Nationalmuseum",
+    "tr": "Sırbistan Ulusal Müzesi",
+    "en": "National Museum of Serbia"
+   },
+   "lat": 44.81679,
+   "lon": 20.45965,
+   "cats": [
+    "museum"
+   ],
+   "pop": 85,
+   "visit": 90,
+   "hours": "Mo off, Tu,We,Fr,Su 10:00-18:00; Th,Sa 12:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.narodnimuzej.rs",
+   "wikidata": "Q1277393",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/National_Museum_of_Serbia_%28DSC04612%29.jpg/960px-National_Museum_of_Serbia_%28DSC04612%29.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Simon Legner (User:simon04)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Serbia_(DSC04612).jpg"
+   }
+  },
+  {
+   "id": "w166818792",
+   "name": {
+    "de": "Serbische Nationalbibliothek",
+    "tr": "Sırbistan Ulusal Kütüphanesi",
+    "en": "Ruins of National Library from 1941 Nazi bombing"
+   },
+   "lat": 44.81628,
+   "lon": 20.4517,
+   "cats": [
+    "history"
+   ],
+   "pop": 82,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q945496",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Narodna_biblioteka_Srbije...jpg/960px-Narodna_biblioteka_Srbije...jpg",
+    "w": 800,
+    "h": 600,
+    "by": "A.Milenković",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Narodna_biblioteka_Srbije...jpg"
+   }
+  },
+  {
+   "id": "w450824126",
+   "name": {
+    "de": "Festung von Belgrad",
+    "tr": "Belgrad Kalesi",
+    "en": "Belgrade Fortress"
+   },
+   "lat": 44.82351,
+   "lon": 20.44994,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 91,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.beogradskatvrdjava.co.rs/",
+   "wikidata": "Q1409017",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Despotova_kula6.jpg/960px-Despotova_kula6.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "CrniBombarder!!!",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Despotova_kula6.jpg"
+   }
+  },
+  {
+   "id": "w146656819",
+   "name": {
+    "de": "Haus der Blumen",
+    "tr": "Çiçekler Evi",
+    "en": "House of Flowers"
+   },
+   "lat": 44.78676,
+   "lon": 20.45163,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 90,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q734539",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Grob_Josipa_Broza_Tita.jpg/960px-Grob_Josipa_Broza_Tita.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Kenzavi (Cvetanović Igor)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grob_Josipa_Broza_Tita.jpg"
+   }
+  },
+  {
+   "id": "n12845103007",
+   "name": {
+    "de": "Nikola-Tesla-Museum",
+    "tr": "Nikola Tesla Müzesi",
+    "en": "Nikola Tesla Museum"
+   },
+   "lat": 44.8051,
+   "lon": 20.4707,
+   "cats": [
+    "museum"
+   ],
+   "pop": 89,
+   "visit": 90,
+   "hours": "Mo 10:00-18:00; Tu-Su 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://tesla-museum.org/",
+   "wikidata": "Q613201",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Museum_of_Nikola_Tesla%2C_Belgrade%2C_Serbia-cropped.JPG/960px-Museum_of_Nikola_Tesla%2C_Belgrade%2C_Serbia-cropped.JPG",
+    "w": 800,
+    "h": 736,
+    "by": "Museum_of_Nikola_Tesla,_Belgrade,_Serbia.JPG: Rburg87 derivative work: Begoon",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_of_Nikola_Tesla,_Belgrade,_Serbia-cropped.JPG"
+   }
+  },
+  {
+   "id": "w392368105",
+   "name": {
+    "de": "Bajrakli-Moschee (Belgrad)",
+    "tr": "Bayraklı Camii",
+    "en": "Bajrakli Mosque"
+   },
+   "lat": 44.82207,
+   "lon": 20.45733,
+   "cats": [
+    "religion"
+   ],
+   "pop": 84,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q804208",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Bajrakli_d%C5%BEamija_u_Beogradu_0014.JPG/960px-Bajrakli_d%C5%BEamija_u_Beogradu_0014.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Mickey Mystique",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bajrakli_d%C5%BEamija_u_Beogradu_0014.JPG"
+   }
+  },
+  {
+   "id": "n6400528147",
+   "name": {
+    "de": "Semlin Anhaltelager",
+    "tr": "Sajmište Toplama Kampı",
+    "en": "Old Fair Concentration Camp"
+   },
+   "lat": 44.81303,
+   "lon": 20.44221,
+   "cats": [
+    "history"
+   ],
+   "pop": 83,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q701910",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Belgrade_Old_fairground_central_tower_2024.jpg/960px-Belgrade_Old_fairground_central_tower_2024.jpg",
+    "w": 800,
+    "h": 1184,
+    "by": "MareBG",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Belgrade_Old_fairground_central_tower_2024.jpg"
+   }
+  },
+  {
+   "id": "w113034470",
+   "name": {
+    "de": "St.-Markus-Kirche",
+    "tr": "Aziz Mark Kilisesi",
+    "en": "Saint Mark's Church"
+   },
+   "lat": 44.81047,
+   "lon": 20.46896,
+   "cats": [
+    "religion"
+   ],
+   "pop": 81,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.crkvasvetogmarka.rs/index.html",
+   "wikidata": "Q1254795",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Crkva_svetog_Marka%2C_Beograd_%28St._Mark%27s_Church%2C_Belgrade%29.jpg/960px-Crkva_svetog_Marka%2C_Beograd_%28St._Mark%27s_Church%2C_Belgrade%29.jpg",
+    "w": 800,
+    "h": 661,
+    "by": "Petar Milošević",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Crkva_svetog_Marka,_Beograd_(St._Mark%27s_Church,_Belgrade).jpg"
+   }
+  },
+  {
+   "id": "w37052159",
+   "name": {
+    "de": "Kathedrale des Heiligen Erzengel Michael",
+    "tr": "St. Michael Katedrali",
+    "en": "Cathedral Church of St. Michael the Archangel"
+   },
+   "lat": 44.81807,
+   "lon": 20.45217,
+   "cats": [
+    "religion"
+   ],
+   "pop": 80,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1265998",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/SabornaCrkvaBeograd2.jpg/960px-SabornaCrkvaBeograd2.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Lumen roma",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:SabornaCrkvaBeograd2.jpg"
+   }
+  },
+  {
+   "id": "w36005092",
+   "name": {
+    "de": "Museum für zeitgenössische Kunst in Belgrad",
+    "tr": "Çağdaş Sanat Müzesi",
+    "en": "Museum of Contemporary Art"
+   },
+   "lat": 44.81959,
+   "lon": 20.4424,
+   "cats": [
+    "museum"
+   ],
+   "pop": 74,
+   "visit": 90,
+   "hours": "Mo 10:00-18:00; Tu off; We-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://cir.msub.org.rs/",
+   "wikidata": "Q1290510",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Beograd_-_Muzej_Savremene_Umetnosti_%28MoCAB%29_%28crop%29.jpg/960px-Beograd_-_Muzej_Savremene_Umetnosti_%28MoCAB%29_%28crop%29.jpg",
+    "w": 800,
+    "h": 430,
+    "by": "Fred Romero",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Beograd_-_Muzej_Savremene_Umetnosti_(MoCAB)_(crop).jpg"
+   }
+  },
+  {
+   "id": "w603893007",
+   "name": {
+    "de": "Museum der Geschichte Jugoslawiens",
+    "tr": "Yugoslav Tarihi Müzesi",
+    "en": "Museum of Yugoslavia"
+   },
+   "lat": 44.78803,
+   "lon": 20.4527,
+   "cats": [
+    "museum"
+   ],
+   "pop": 79,
+   "visit": 90,
+   "hours": "Mo off; Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.muzej-jugoslavije.org/rs/",
+   "wikidata": "Q2338290",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Museum_of_Yugoslavia.jpg/960px-Museum_of_Yugoslavia.jpg",
+    "w": 800,
+    "h": 505,
+    "by": "kallerna",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_of_Yugoslavia.jpg"
+   }
+  },
+  {
+   "id": "r9466610",
+   "name": {
+    "de": "Militärmuseum",
+    "tr": "Askerî Müze",
+    "en": "Military Museum"
+   },
+   "lat": 44.82192,
+   "lon": 20.45008,
+   "cats": [
+    "museum"
+   ],
+   "pop": 75,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.muzej.mod.gov.rs/",
+   "wikidata": "Q1281959",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/26/Belgrade_Military_Museum.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Bernard Cloutier",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Belgrade_Military_Museum.jpg"
+   }
+  },
+  {
+   "id": "n12001055254",
+   "name": {
+    "de": "Скадарлија",
+    "tr": "Skadarlija",
+    "en": "Skadarlija"
+   },
+   "lat": 44.81785,
+   "lon": 20.46455,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 79,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1264635",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Skadarlija07.jpg/960px-Skadarlija07.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Ванилица",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Skadarlija07.jpg"
+   }
+  },
+  {
+   "id": "w38539623",
+   "name": {
+    "de": "Synagoge",
+    "tr": "Београдска синагога Сукат Шалом",
+    "en": "Belgrade Synagogue Sukkat Shalom"
+   },
+   "lat": 44.81489,
+   "lon": 20.45714,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 71,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q736135",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Beogradska_sinagoga.jpg/960px-Beogradska_sinagoga.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Matija",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Beogradska_sinagoga.jpg"
+   }
+  },
+  {
+   "id": "w38575527",
+   "name": {
+    "de": "Ethnographisches Museum in Belgrad",
+    "tr": "Etnografya Müzesi",
+    "en": "Ethnographic Museum"
+   },
+   "lat": 44.81987,
+   "lon": 20.45627,
+   "cats": [
+    "museum"
+   ],
+   "pop": 69,
+   "visit": 90,
+   "hours": "Th-Tu 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://etnografskimuzej.rs/",
+   "wikidata": "Q1291533",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/26/Mus%C3%A9e_ethnographique_de_Belgrade.jpg",
+    "w": 800,
+    "h": 844,
+    "by": "Original uploader was en:User:BoskoM at en.wikipedia Own work",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_ethnographique_de_Belgrade.jpg"
+   }
+  },
+  {
+   "id": "w23078690",
+   "name": {
+    "de": "Tašmajdan",
+    "tr": "Taşmeydan Parkı",
+    "en": "Tasmajdan Park"
+   },
+   "lat": 44.80921,
+   "lon": 20.4706,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 72,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2062450",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/81/Ta%C5%A1majdan_Park.jpg",
+    "w": 800,
+    "h": 599,
+    "by": "LukaP at en.wikipedia",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ta%C5%A1majdan_Park.jpg"
+   }
+  },
+  {
+   "id": "w38575518",
+   "name": {
+    "de": "Residenz der Fürstin Ljubica",
+    "tr": "Prenses Ljubica'nın Konağı",
+    "en": "Princess Ljubica's Residence"
+   },
+   "lat": 44.8171,
+   "lon": 20.45224,
+   "cats": [
+    "museum"
+   ],
+   "pop": 71,
+   "visit": 90,
+   "hours": "Mo off; Tu-Th 10:00-17:00; Fr 10:00-18:00; Sa 10:00-17:00; Su 10:00-14:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.mgb.org.rs/posetite/konak-kneginje-ljubice",
+   "wikidata": "Q2338245",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Konak_knjeginje_Ljubice_2.JPG/960px-Konak_knjeginje_Ljubice_2.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Original uploader was Goldfinger at sr.wikipedia",
+    "lic": "CC BY-SA 3.0 rs",
+    "page": "https://commons.wikimedia.org/wiki/File:Konak_knjeginje_Ljubice_2.JPG"
+   }
+  },
+  {
+   "id": "w401550537",
+   "name": {
+    "de": "Музеј афричке уметности",
+    "tr": "Afrika Sanatı Müzesi",
+    "en": "Muzei afričke umetnosti"
+   },
+   "lat": 44.78918,
+   "lon": 20.4351,
+   "cats": [
+    "museum"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2291222",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/%D0%9C%D1%83%D0%B7%D0%B5%D1%98_%D0%B0%D1%84%D1%80%D0%B8%D1%87%D0%BA%D0%B5_%D1%83%D0%BC%D0%B5%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8%2C_%D1%83%D0%BB%D0%B0%D0%B7.jpg/960px-%D0%9C%D1%83%D0%B7%D0%B5%D1%98_%D0%B0%D1%84%D1%80%D0%B8%D1%87%D0%BA%D0%B5_%D1%83%D0%BC%D0%B5%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8%2C_%D1%83%D0%BB%D0%B0%D0%B7.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "AnaKnežević",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D0%B5%D1%98_%D0%B0%D1%84%D1%80%D0%B8%D1%87%D0%BA%D0%B5_%D1%83%D0%BC%D0%B5%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8,_%D1%83%D0%BB%D0%B0%D0%B7.jpg"
+   }
+  },
+  {
+   "id": "n12733039095",
+   "name": {
+    "de": "Vuk- und Dositej-Museum",
+    "tr": "Vuk ve Dositej Müzesi",
+    "en": "Museum of Vuk and Dositej"
+   },
+   "lat": 44.82103,
+   "lon": 20.45877,
+   "cats": [
+    "museum"
+   ],
+   "pop": 67,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.narodnimuzej.rs/posetite-nas/muzej-vuka-dositeja/",
+   "wikidata": "Q1775086",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Museum_of_Vuk_and_Dositej%2C_Belgrade%2C_Serbia.jpg/960px-Museum_of_Vuk_and_Dositej%2C_Belgrade%2C_Serbia.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Lumen roma",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_of_Vuk_and_Dositej,_Belgrade,_Serbia.jpg"
+   }
+  },
+  {
+   "id": "w33517093",
+   "name": {
+    "de": "Belgrader Zoo",
+    "tr": "Бео зоо врт",
+    "en": "Belgrade Zoo"
+   },
+   "lat": 44.82592,
+   "lon": 20.45368,
+   "cats": [
+    "park"
+   ],
+   "pop": 73,
+   "visit": 45,
+   "hours": "Mo-Su 08:00-19:30",
+   "week": [
+    [
+     [
+      480,
+      1170
+     ]
+    ],
+    [
+     [
+      480,
+      1170
+     ]
+    ],
+    [
+     [
+      480,
+      1170
+     ]
+    ],
+    [
+     [
+      480,
+      1170
+     ]
+    ],
+    [
+     [
+      480,
+      1170
+     ]
+    ],
+    [
+     [
+      480,
+      1170
+     ]
+    ],
+    [
+     [
+      480,
+      1170
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.beozoovrt.rs/o-nama/",
+   "wikidata": "Q625610",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/%D0%91%D0%B5%D0%BB%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%B8%D0%B9_%D0%B7%D0%BE%D0%BE%D0%BF%D0%B0%D1%80%D0%BA%2C_%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D1%8B%D0%B9_%D0%B2%D1%85%D0%BE%D0%B4.jpg/960px-%D0%91%D0%B5%D0%BB%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%B8%D0%B9_%D0%B7%D0%BE%D0%BE%D0%BF%D0%B0%D1%80%D0%BA%2C_%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D1%8B%D0%B9_%D0%B2%D1%85%D0%BE%D0%B4.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Новик А.Н.",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B5%D0%BB%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%B8%D0%B9_%D0%B7%D0%BE%D0%BE%D0%BF%D0%B0%D1%80%D0%BA,_%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D1%8B%D0%B9_%D0%B2%D1%85%D0%BE%D0%B4.jpg"
+   }
+  },
+  {
+   "id": "w89572129",
+   "name": {
+    "de": "Rosenkirche",
+    "tr": "Црква Ружица",
+    "en": "Little Rose Church"
+   },
+   "lat": 44.82549,
+   "lon": 20.45128,
+   "cats": [
+    "religion"
+   ],
+   "pop": 73,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q383098",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Ru%C5%BEica_church%2C_Belgrade%2C_Serbia.jpg/960px-Ru%C5%BEica_church%2C_Belgrade%2C_Serbia.jpg",
+    "w": 800,
+    "h": 605,
+    "by": "This image was made by White Writer. Please credit this with : \"White Writer, Wi",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ru%C5%BEica_church,_Belgrade,_Serbia.jpg"
+   }
+  },
+  {
+   "id": "w838831036",
+   "name": {
+    "de": "Topčider",
+    "tr": "Topčider",
+    "en": "Topčider park"
+   },
+   "lat": 44.77882,
+   "lon": 20.44011,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 75,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2065016",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Topcider2.jpg/960px-Topcider2.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Lumen roma",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Topcider2.jpg"
+   }
+  },
+  {
+   "id": "w288647306",
+   "name": {
+    "de": "Alexander-Newski-Kirche",
+    "tr": "Alexander Nevsky Katedrali, Belgrad",
+    "en": "Church of Saint Alexander of Neva"
+   },
+   "lat": 44.82044,
+   "lon": 20.46609,
+   "cats": [
+    "religion"
+   ],
+   "pop": 66,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.svaleksandarnevski.com/",
+   "wikidata": "Q167017",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/%D0%A1%D0%B2%D1%98%D0%B5%D1%82%D0%BB%D0%BE%D0%BF%D0%B8%D1%81_%D1%85%D1%80%D0%B0%D0%BC%D0%B0_%D0%A1%D0%B2%D0%B5%D1%82%D0%BE%D0%B3_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0_%D0%9D%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3_%D1%83_%D0%91%D0%B8%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%835.jpg/960px-%D0%A1%D0%B2%D1%98%D0%B5%D1%82%D0%BB%D0%BE%D0%BF%D0%B8%D1%81_%D1%85%D1%80%D0%B0%D0%BC%D0%B0_%D0%A1%D0%B2%D0%B5%D1%82%D0%BE%D0%B3_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0_%D0%9D%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3_%D1%83_%D0%91%D0%B8%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%835.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Andrija12345678",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2%D1%98%D0%B5%D1%82%D0%BB%D0%BE%D0%BF%D0%B8%D1%81_%D1%85%D1%80%D0%B0%D0%BC%D0%B0_%D0%A1%D0%B2%D0%B5%D1%82%D0%BE%D0%B3_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0_%D0%9D%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3_%D1%83_%D0%91%D0%B8%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%835.jpg"
+   }
+  },
+  {
+   "id": "w288912955",
+   "name": {
+    "de": "Конак кнеза Милоша Обреновића",
+    "tr": "Prens Miloš'un Konağı",
+    "en": "Residence of Prince Milos Obrenovic"
+   },
+   "lat": 44.78053,
+   "lon": 20.44241,
+   "cats": [
+    "museum"
+   ],
+   "pop": 67,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1259799",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Konak_Kneza_Milo%C5%A1a%2C_pogled_kroz_platan.jpg/960px-Konak_Kneza_Milo%C5%A1a%2C_pogled_kroz_platan.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "sonjabgd",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Konak_Kneza_Milo%C5%A1a,_pogled_kroz_platan.jpg"
+   }
+  },
+  {
+   "id": "r1347976",
+   "name": {
+    "de": "Botanischer Garten Jevremovac",
+    "tr": "Botanik Bahçe",
+    "en": "Jevremovac Botanical Garden"
+   },
+   "lat": 44.81559,
+   "lon": 20.47323,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 67,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://jevremovac.bio.bg.ac.rs/",
+   "wikidata": "Q894648",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Jevremovac_glavni_ulaz.JPG/960px-Jevremovac_glavni_ulaz.JPG",
+    "w": 800,
+    "h": 492,
+    "by": "Original uploader was Goldfinger at sr.wikipedia",
+    "lic": "CC BY-SA 3.0 rs",
+    "page": "https://commons.wikimedia.org/wiki/File:Jevremovac_glavni_ulaz.JPG"
+   }
+  },
+  {
+   "id": "w1068349390",
+   "name": {
+    "de": "Речни монитор „Сава”",
+    "tr": "Речни монитор „Сава”",
+    "en": "River monitor Sava"
+   },
+   "lat": 44.81575,
+   "lon": 20.44936,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 73,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4048811",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Monitor_Sava_-_05.jpg/960px-Monitor_Sava_-_05.jpg",
+    "w": 800,
+    "h": 509,
+    "by": "Srđan Popović",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Monitor_Sava_-_05.jpg"
+   }
+  },
+  {
+   "id": "n1486059453",
+   "name": {
+    "de": "Dorćol",
+    "tr": "Dorćol",
+    "en": "Dorćol"
+   },
+   "lat": 44.82263,
+   "lon": 20.46148,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 73,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2396145",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/StreetDorcol.jpg/960px-StreetDorcol.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Lumen roma",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:StreetDorcol.jpg"
+   }
+  },
+  {
+   "id": "n1970813761",
+   "name": {
+    "de": "Eisenbahnmuseum Belgrad",
+    "tr": "Demiryolu Müzesi",
+    "en": "Railway Museum"
+   },
+   "lat": 44.80591,
+   "lon": 20.4581,
+   "cats": [
+    "museum"
+   ],
+   "pop": 60,
+   "visit": 90,
+   "hours": "Mo-Fr 09:00-15:00; Sa-Su off",
+   "week": [
+    [
+     [
+      540,
+      900
+     ]
+    ],
+    [
+     [
+      540,
+      900
+     ]
+    ],
+    [
+     [
+      540,
+      900
+     ]
+    ],
+    [
+     [
+      540,
+      900
+     ]
+    ],
+    [
+     [
+      540,
+      900
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.zeleznicesrbije.com/zeleznicki-muzej/",
+   "wikidata": "Q304972",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/%D0%96%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D0%B8%D1%87%D0%BA%D0%B8_%D0%BC%D1%83%D0%B7%D0%B5%D1%98.JPG/960px-%D0%96%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D0%B8%D1%87%D0%BA%D0%B8_%D0%BC%D1%83%D0%B7%D0%B5%D1%98.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Свифт/Svift",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%96%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D0%B8%D1%87%D0%BA%D0%B8_%D0%BC%D1%83%D0%B7%D0%B5%D1%98.JPG"
+   }
+  },
+  {
+   "id": "r6694460",
+   "name": {
+    "de": "Кошутњак",
+    "tr": "Košutnjak",
+    "en": "Košutnjak"
+   },
+   "lat": 44.76678,
+   "lon": 20.43359,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 68,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3107151",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Jesen_u_Kosutnjaku.jpg/960px-Jesen_u_Kosutnjaku.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Magyshadow",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jesen_u_Kosutnjaku.jpg"
+   }
+  },
+  {
+   "id": "w295106065",
+   "name": {
+    "de": "Музеј града Београда",
+    "tr": "Belgrad Şehir Müzesi",
+    "en": "Belgrade City Museum"
+   },
+   "lat": 44.80436,
+   "lon": 20.46098,
+   "cats": [
+    "museum"
+   ],
+   "pop": 61,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2403321",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Zgrada_biblioteka_i_muzeja_grada_Beograda_02.jpg/960px-Zgrada_biblioteka_i_muzeja_grada_Beograda_02.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Nikolina Šepić",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zgrada_biblioteka_i_muzeja_grada_Beograda_02.jpg"
+   }
+  },
+  {
+   "id": "n9282405523",
+   "name": {
+    "de": "Музеј примењене уметности",
+    "tr": "Музеј примењене уметности",
+    "en": "Museum of Applied Arts"
+   },
+   "lat": 44.81697,
+   "lon": 20.45445,
+   "cats": [
+    "museum"
+   ],
+   "pop": 58,
+   "visit": 90,
+   "hours": "Mo-Sa 11:00-19:00",
+   "week": [
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.mpu.rs/",
+   "wikidata": "Q2338260",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/%D0%9C%D1%83%D0%B7%D0%B5%D1%98_%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%9A%D0%B5%D0%BD%D0%B5_%D1%83%D0%BC%D0%B5%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8.JPG/960px-%D0%9C%D1%83%D0%B7%D0%B5%D1%98_%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%9A%D0%B5%D0%BD%D0%B5_%D1%83%D0%BC%D0%B5%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "PedjaNbg",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D0%B5%D1%98_%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%9A%D0%B5%D0%BD%D0%B5_%D1%83%D0%BC%D0%B5%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8.JPG"
+   }
+  },
+  {
+   "id": "w246109612",
+   "name": {
+    "de": "Christi-Himmelfahrtskirche",
+    "tr": "Вазнесењска црква",
+    "en": "Church of the Ascension"
+   },
+   "lat": 44.80793,
+   "lon": 20.46157,
+   "cats": [
+    "religion"
+   ],
+   "pop": 60,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q311642",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%D0%92%D0%B0%D0%B7%D0%BD%D0%B5%D1%81%D0%B5%D1%9A%D1%81%D0%BA%D0%B0_%D1%86%D1%80%D0%BA%D0%B2%D0%B0_%D1%83_%D0%91%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%832.JPG/960px-%D0%92%D0%B0%D0%B7%D0%BD%D0%B5%D1%81%D0%B5%D1%9A%D1%81%D0%BA%D0%B0_%D1%86%D1%80%D0%BA%D0%B2%D0%B0_%D1%83_%D0%91%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%832.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "PedjaNbg",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B0%D0%B7%D0%BD%D0%B5%D1%81%D0%B5%D1%9A%D1%81%D0%BA%D0%B0_%D1%86%D1%80%D0%BA%D0%B2%D0%B0_%D1%83_%D0%91%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%832.JPG"
+   }
+  },
+  {
+   "id": "w392693813",
+   "name": {
+    "de": "Crkva Krista Kralja",
+    "tr": "Црква Криста Краља",
+    "en": "Co-cathedral of Christ the King"
+   },
+   "lat": 44.8076,
+   "lon": 20.46735,
+   "cats": [
+    "religion"
+   ],
+   "pop": 61,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3685981",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/CrkvaKristaKraljaBeograd.jpg/960px-CrkvaKristaKraljaBeograd.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Lumen roma",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:CrkvaKristaKraljaBeograd.jpg"
+   }
+  },
+  {
+   "id": "w148731081",
+   "name": {
+    "de": "Manak-Haus",
+    "tr": "Манакова кућа",
+    "en": "Manak's House"
+   },
+   "lat": 44.81375,
+   "lon": 20.45438,
+   "cats": [
+    "museum"
+   ],
+   "pop": 55,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3279458",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/%D0%9C%D0%B0%D0%BD%D0%B0%D0%BA%D0%BE%D0%B2%D0%B0_%D0%BA%D1%83%D1%9B%D0%B0.JPG/960px-%D0%9C%D0%B0%D0%BD%D0%B0%D0%BA%D0%BE%D0%B2%D0%B0_%D0%BA%D1%83%D1%9B%D0%B0.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "PedjaNbg",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D0%BD%D0%B0%D0%BA%D0%BE%D0%B2%D0%B0_%D0%BA%D1%83%D1%9B%D0%B0.JPG"
+   }
+  },
+  {
+   "id": "n2075053869",
+   "name": {
+    "de": "Banovo brdo",
+    "tr": "Баново брдо",
+    "en": "Banovo brdo"
+   },
+   "lat": 44.7791,
+   "lon": 20.41306,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 62,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q777526",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Banovo_Brdo_at_night_5_%282008-04-14%29.jpg/960px-Banovo_Brdo_at_night_5_%282008-04-14%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Milos Rancic",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Banovo_Brdo_at_night_5_(2008-04-14).jpg"
+   }
+  },
+  {
+   "id": "n2089762188",
+   "name": {
+    "de": "Коњарник",
+    "tr": "Коњарник",
+    "en": "Konjarnik"
+   },
+   "lat": 44.78418,
+   "lon": 20.50556,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 61,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3069493",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Konjarnik_2021.jpg/960px-Konjarnik_2021.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Elserbio00",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Konjarnik_2021.jpg"
+   }
+  },
+  {
+   "id": "n3964096674",
+   "name": {
+    "de": "Музеј Иве Андрића",
+    "tr": "Ivo Andrić Müzesi",
+    "en": "Ivo Andric Museum"
+   },
+   "lat": 44.80965,
+   "lon": 20.46378,
+   "cats": [
+    "museum"
+   ],
+   "pop": 56,
+   "visit": 90,
+   "hours": "Tu-Th,Sa 10:00-17:00; Fr 10:00-18:00; Su 10:00-14:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.mgb.org.rs/visit/details/7",
+   "wikidata": "Q4306134",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Zgrada_Muzeja_Ive_Andri%C4%87a.jpg/960px-Zgrada_Muzeja_Ive_Andri%C4%87a.jpg",
+    "w": 800,
+    "h": 1382,
+    "by": "Nanabaka",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zgrada_Muzeja_Ive_Andri%C4%87a.jpg"
+   }
+  },
+  {
+   "id": "n5243520123",
+   "name": {
+    "de": "Autokomanda",
+    "tr": "Аутокоманда",
+    "en": "Autokomanda"
+   },
+   "lat": 44.7898,
+   "lon": 20.46665,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 62,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2872586",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/%D0%90%D1%83%D1%82%D0%BE%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0.JPG/960px-%D0%90%D1%83%D1%82%D0%BE%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "PedjaNbg",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%90%D1%83%D1%82%D0%BE%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0.JPG"
+   }
+  },
+  {
+   "id": "w156517275",
+   "name": {
+    "de": "Hammam des Fürsten Milošin Belgrad",
+    "tr": "Амам кнеза Милоша",
+    "en": "Hammam of Prince Miloš"
+   },
+   "lat": 44.80765,
+   "lon": 20.46022,
+   "cats": [
+    "museum"
+   ],
+   "pop": 52,
+   "visit": 90,
+   "hours": "off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2879923",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Hamam_kneza_Milo%C5%A1a_u_Beogradu.jpg/960px-Hamam_kneza_Milo%C5%A1a_u_Beogradu.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Sinobador",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hamam_kneza_Milo%C5%A1a_u_Beogradu.jpg"
+   }
+  },
+  {
+   "id": "w644483218",
+   "name": {
+    "de": "Gedenkmuseum von Nadežda und Rastko Petrović",
+    "tr": "Музеј Надежде и Растка Петровића",
+    "en": "Nadežda and Rastko Petrović Museum"
+   },
+   "lat": 44.81454,
+   "lon": 20.47882,
+   "cats": [
+    "museum"
+   ],
+   "pop": 56,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15621551",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/%D0%9C%D0%B5%D0%BC%D0%BE%D1%80%D0%B8%D1%98%D0%B0%D0%BB%D0%BD%D0%B8_%D0%BC%D1%83%D0%B7%D0%B5%D1%98_%D0%9D%D0%B0%D0%B4%D0%B5%D0%B6%D0%B4%D0%B5_%D0%B8_%D0%A0%D0%B0%D1%81%D1%82%D0%BA%D0%B0_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%9B%D0%B0_2012-09-02_14-50-46.jpg/960px-%D0%9C%D0%B5%D0%BC%D0%BE%D1%80%D0%B8%D1%98%D0%B0%D0%BB%D0%BD%D0%B8_%D0%BC%D1%83%D0%B7%D0%B5%D1%98_%D0%9D%D0%B0%D0%B4%D0%B5%D0%B6%D0%B4%D0%B5_%D0%B8_%D0%A0%D0%B0%D1%81%D1%82%D0%BA%D0%B0_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%9B%D0%B0_2012-09-02_14-50-46.jpg",
+    "w": 800,
+    "h": 800,
+    "by": "vygr",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B5%D0%BC%D0%BE%D1%80%D0%B8%D1%98%D0%B0%D0%BB%D0%BD%D0%B8_%D0%BC%D1%83%D0%B7%D0%B5%D1%98_%D0%9D%D0%B0%D0%B4%D0%B5%D0%B6%D0%B4%D0%B5_%D0%B8_%D0%A0%D0%B0%D1%81%D1%82%D0%BA%D0%B0_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%9B%D0%B0_2012-09-02_14-50-46.jpg"
+   }
+  },
+  {
+   "id": "w951239732",
+   "name": {
+    "de": "Pädagogisches Museum",
+    "tr": "Педагошки музеј",
+    "en": "Pedagogical Museum"
+   },
+   "lat": 44.82098,
+   "lon": 20.45481,
+   "cats": [
+    "museum"
+   ],
+   "pop": 33,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1566001",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Nekada%C5%A1nja_Realka.jpg/960px-Nekada%C5%A1nja_Realka.jpg",
+    "w": 800,
+    "h": 504,
+    "by": "Irvaas",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nekada%C5%A1nja_Realka.jpg"
+   }
+  },
+  {
+   "id": "n2089762199",
+   "name": {
+    "de": "Čubura",
+    "tr": "Чубура",
+    "en": "Čubura"
+   },
+   "lat": 44.7981,
+   "lon": 20.47564,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 58,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3078969",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Cubura.jpg/960px-Cubura.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Marko Kudjerski from Toronto, Canada",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cubura.jpg"
+   }
+  },
+  {
+   "id": "n13731088623",
+   "name": {
+    "de": "Београд на води",
+    "tr": "Београд на води",
+    "en": "Belgrade Waterfront"
+   },
+   "lat": 44.8053,
+   "lon": 20.45015,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 71,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16839982",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Belgrade_Waterfront_%28%D0%91%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D0%B4_%D0%BD%D0%B0_%D0%B2%D0%BE%D0%B4%D0%B8%29.jpg/960px-Belgrade_Waterfront_%28%D0%91%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D0%B4_%D0%BD%D0%B0_%D0%B2%D0%BE%D0%B4%D0%B8%29.jpg",
+    "w": 800,
+    "h": 599,
+    "by": "Petar Milošević",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Belgrade_Waterfront_(%D0%91%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D0%B4_%D0%BD%D0%B0_%D0%B2%D0%BE%D0%B4%D0%B8).jpg"
+   }
+  },
+  {
+   "id": "n635725488",
+   "name": {
+    "de": "Историјски музеј Србије",
+    "tr": "Sırbistan Tarihi Müzesi",
+    "en": "Historical Museum of Serbia"
+   },
+   "lat": 44.81249,
+   "lon": 20.46377,
+   "cats": [
+    "museum"
+   ],
+   "pop": 58,
+   "visit": 90,
+   "hours": "Tu-Su 12:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12752424",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Historical_Museum_of_Serbia.jpg/960px-Historical_Museum_of_Serbia.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Oop",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Historical_Museum_of_Serbia.jpg"
+   }
+  },
+  {
+   "id": "n2075053881",
+   "name": {
+    "de": "Сењак",
+    "tr": "Сењак",
+    "en": "Senjak"
+   },
+   "lat": 44.79133,
+   "lon": 20.43587,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 59,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3183106",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/D.Bra%C5%A1ovan_Zgrada_BIGZ-a_1.JPG/960px-D.Bra%C5%A1ovan_Zgrada_BIGZ-a_1.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Original uploader was Nicolo at sr.wikipedia",
+    "lic": "CC BY 3.0 rs",
+    "page": "https://commons.wikimedia.org/wiki/File:D.Bra%C5%A1ovan_Zgrada_BIGZ-a_1.JPG"
+   }
+  },
+  {
+   "id": "n3964539357",
+   "name": {
+    "de": "Музеј Паје Јовановића",
+    "tr": "Музеј Паје Јовановића",
+    "en": "Muzej Paje Jovanovića"
+   },
+   "lat": 44.80749,
+   "lon": 20.46432,
+   "cats": [
+    "museum"
+   ],
+   "pop": 52,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q60748718",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Muzej_Paje_Jovanovi%C4%87a.jpg/960px-Muzej_Paje_Jovanovi%C4%87a.jpg",
+    "w": 800,
+    "h": 1486,
+    "by": "Nanabaka",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Muzej_Paje_Jovanovi%C4%87a.jpg"
+   }
+  },
+  {
+   "id": "n5118266792",
+   "name": {
+    "de": "Postmuseum Belgrad",
+    "tr": "ПТТ музеј",
+    "en": "PTT Museum"
+   },
+   "lat": 44.81258,
+   "lon": 20.46804,
+   "cats": [
+    "museum"
+   ],
+   "pop": 30,
+   "visit": 90,
+   "hours": "Mo off; Tu-We,Fr,Su 10:00-18:00; Th,Sa 12:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.pttmuzej.rs/default.asp",
+   "wikidata": "Q16084958",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Palmoticeva_prosvetljena-1.jpg/960px-Palmoticeva_prosvetljena-1.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Jakša Vlahović",
+    "lic": "CC BY-SA 3.0 rs",
+    "page": "https://commons.wikimedia.org/wiki/File:Palmoticeva_prosvetljena-1.jpg"
+   }
+  },
+  {
+   "id": "n6172598463",
+   "name": {
+    "de": "Topčidersko brdo",
+    "tr": "Топчидерско брдо",
+    "en": "Topčidersko brdo"
+   },
+   "lat": 44.78579,
+   "lon": 20.44972,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 53,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q655022",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Topcider1.jpg/960px-Topcider1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Lumen roma",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Topcider1.jpg"
+   }
+  },
+  {
+   "id": "w23078478",
+   "name": {
+    "de": "Pionierpark",
+    "tr": "Пионирски парк",
+    "en": "Pioneers Park"
+   },
+   "lat": 44.81034,
+   "lon": 20.46442,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 63,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12757290",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Paulownia_u_Pionirskom_parku.jpg/960px-Paulownia_u_Pionirskom_parku.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Gmihail at Serbian Wikipedia",
+    "lic": "CC BY-SA 3.0 rs",
+    "page": "https://commons.wikimedia.org/wiki/File:Paulownia_u_Pionirskom_parku.jpg"
+   }
+  },
+  {
+   "id": "w192156389",
+   "name": {
+    "de": "Врачарски плато",
+    "tr": "Vračar Yaylası",
+    "en": "Vracar Plateau"
+   },
+   "lat": 44.798,
+   "lon": 20.468,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 49,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q962949",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Monument_to_Karadjordje_on_Vracar.jpg/960px-Monument_to_Karadjordje_on_Vracar.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Nikola Smolenski",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Monument_to_Karadjordje_on_Vracar.jpg"
+   }
+  },
+  {
+   "id": "w198474597",
+   "name": {
+    "de": "Park der Freundschaft in Neu Belgrad",
+    "tr": "Парк пријатељства",
+    "en": "Park of Friendship"
+   },
+   "lat": 44.81977,
+   "lon": 20.43692,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 55,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q30037696",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Park_prijateljstva.jpeg/960px-Park_prijateljstva.jpeg",
+    "w": 800,
+    "h": 450,
+    "by": "The original uploader was MareBG at Serbian Wikipedia.",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Park_prijateljstva.jpeg"
+   }
+  },
+  {
+   "id": "w238589774",
+   "name": {
+    "de": "Heim des Jevrem Grujić",
+    "tr": "Дом Јеврема Грујића",
+    "en": "Jevrem Grujić's House"
+   },
+   "lat": 44.81426,
+   "lon": 20.46778,
+   "cats": [
+    "museum"
+   ],
+   "pop": 50,
+   "visit": 90,
+   "hours": "Th-Fr 15:00-20:00; Sa-Su 11:00-16:00",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      900,
+      1200
+     ]
+    ],
+    [
+     [
+      900,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.domjevremagrujica.com/",
+   "wikidata": "Q16086766",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/%D0%94%D0%BE%D0%BC_%D0%88%D0%B5%D0%B2%D1%80%D0%B5%D0%BC%D0%B0_%D0%93%D1%80%D1%83%D1%98%D0%B8%D1%9B%D0%B0_2012-09-12_18-51-16.jpg/960px-%D0%94%D0%BE%D0%BC_%D0%88%D0%B5%D0%B2%D1%80%D0%B5%D0%BC%D0%B0_%D0%93%D1%80%D1%83%D1%98%D0%B8%D1%9B%D0%B0_2012-09-12_18-51-16.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "dejandanailov",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC_%D0%88%D0%B5%D0%B2%D1%80%D0%B5%D0%BC%D0%B0_%D0%93%D1%80%D1%83%D1%98%D0%B8%D1%9B%D0%B0_2012-09-12_18-51-16.jpg"
+   }
+  },
+  {
+   "id": "w386994390",
+   "name": {
+    "de": "Карађорђев парк",
+    "tr": "Карађорђев парк",
+    "en": "Karadjordje's Park"
+   },
+   "lat": 44.79577,
+   "lon": 20.46605,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 51,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3070181",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/%D0%A1%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8%D0%BA_%D0%BA%D0%BD%D0%B5%D0%B7%D1%83_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D1%83_%D0%9A%D0%B0%D1%80%D0%B0%D1%92%D0%BE%D1%80%D1%92%D0%B5%D0%B2%D0%B8%D1%9B%D1%83.JPG/960px-%D0%A1%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8%D0%BA_%D0%BA%D0%BD%D0%B5%D0%B7%D1%83_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D1%83_%D0%9A%D0%B0%D1%80%D0%B0%D1%92%D0%BE%D1%80%D1%92%D0%B5%D0%B2%D0%B8%D1%9B%D1%83.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "PedjaNbg",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8%D0%BA_%D0%BA%D0%BD%D0%B5%D0%B7%D1%83_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D1%83_%D0%9A%D0%B0%D1%80%D0%B0%D1%92%D0%BE%D1%80%D1%92%D0%B5%D0%B2%D0%B8%D1%9B%D1%83.JPG"
+   }
+  },
+  {
+   "id": "w683348683",
+   "name": {
+    "de": "Kanonen-Schuppen",
+    "tr": "Спомен-парк Топовске шупе",
+    "en": "Topovske Šupe Memorial Park"
+   },
+   "lat": 44.78755,
+   "lon": 20.46865,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 55,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1560920",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Topovske_supe.jpg/960px-Topovske_supe.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Orion1964 at Serbian Wikipedia",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Topovske_supe.jpg"
+   }
+  },
+  {
+   "id": "r10315316",
+   "name": {
+    "de": "Лидо",
+    "tr": "Лидо",
+    "en": "Lido"
+   },
+   "lat": 44.83994,
+   "lon": 20.4245,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 53,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3081007",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Lido_VelikoRatnoOstrvo_Beograd.JPG/960px-Lido_VelikoRatnoOstrvo_Beograd.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Zloca1 Zoran Lovrenčić",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lido_VelikoRatnoOstrvo_Beograd.JPG"
+   }
+  },
+  {
+   "id": "n2089762185",
+   "name": {
+    "de": "Душановац",
+    "tr": "Душановац",
+    "en": "Dušanovac"
+   },
+   "lat": 44.78634,
+   "lon": 20.4795,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 51,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3041813",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Dusanovac.jpg/960px-Dusanovac.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "The original uploader was PajaBG at English Wikipedia.",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dusanovac.jpg"
+   }
+  },
+  {
+   "id": "n2089762198",
+   "name": {
+    "de": "Црвени крст",
+    "tr": "Црвени крст",
+    "en": "Crveni krst"
+   },
+   "lat": 44.79815,
+   "lon": 20.48605,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 51,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3005674",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Vozarev_krst.png",
+    "w": 800,
+    "h": 1522,
+    "by": "Alternativefuture",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vozarev_krst.png"
+   }
+  },
+  {
+   "id": "n4419651947",
+   "name": {
+    "de": "Лекино брдо",
+    "tr": "Лекино брдо",
+    "en": "Lekino brdo"
+   },
+   "lat": 44.79013,
+   "lon": 20.48455,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 54,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3373759",
+   "img": null
+  },
+  {
+   "id": "n5472836018",
+   "name": {
+    "de": "Савамала",
+    "tr": "Савамала",
+    "en": "Savamala"
+   },
+   "lat": 44.81281,
+   "lon": 20.45244,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 60,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3474459",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Sava_port_Belgrade.jpg/960px-Sava_port_Belgrade.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Matija",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sava_port_Belgrade.jpg"
+   }
+  },
+  {
+   "id": "n12321218591",
+   "name": {
+    "de": "Вуков споменик",
+    "tr": "Вуков споменик",
+    "en": "Vukov spomenik"
+   },
+   "lat": 44.80469,
+   "lon": 20.4834,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 56,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3563795",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/%D0%92%D1%83%D0%BA%D0%BE%D0%B2_%D1%81%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8%D0%BA2.JPG/960px-%D0%92%D1%83%D0%BA%D0%BE%D0%B2_%D1%81%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8%D0%BA2.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "PedjaNbg",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%92%D1%83%D0%BA%D0%BE%D0%B2_%D1%81%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8%D0%BA2.JPG"
+   }
+  },
+  {
+   "id": "w38575515",
+   "name": {
+    "de": "Studentenpark",
+    "tr": "Академски парк",
+    "en": "Academy Park"
+   },
+   "lat": 44.81949,
+   "lon": 20.45791,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 51,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2413837",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Akademski_park_2014_-_05.jpg/960px-Akademski_park_2014_-_05.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Djordje Stakić",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Akademski_park_2014_-_05.jpg"
+   }
+  },
+  {
+   "id": "n4419651944",
+   "name": {
+    "de": "Маринкова бара",
+    "tr": "Маринкова бара",
+    "en": "Marinkova bara"
+   },
+   "lat": 44.78057,
+   "lon": 20.49224,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 50,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3293292",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Beograd_Vozjdovac_Marinkova_Bara_IMG_7658.JPG/960px-Beograd_Vozjdovac_Marinkova_Bara_IMG_7658.JPG",
+    "w": 800,
+    "h": 334,
+    "by": "Bjoertvedt",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Beograd_Vozjdovac_Marinkova_Bara_IMG_7658.JPG"
+   }
+  },
+  {
+   "id": "n4419651950",
+   "name": {
+    "de": "Ђерам",
+    "tr": "Ђерам",
+    "en": "Đeram"
+   },
+   "lat": 44.80161,
+   "lon": 20.48746,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 45,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2416181",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/06/Lipov_Lad_1.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Alekol at Serbo-Croatian Wikipedia",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Lipov_Lad_1.JPG"
+   }
+  },
+  {
+   "id": "n4419651951",
+   "name": {
+    "de": "Булбулдер",
+    "tr": "Булбулдер",
+    "en": "Bulbulder"
+   },
+   "lat": 44.80251,
+   "lon": 20.49345,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 49,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1251559",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Zapis-0555-Beograd-Restoran-Novi-zapis_20160514_0860.jpg/960px-Zapis-0555-Beograd-Restoran-Novi-zapis_20160514_0860.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "Zblagojevic",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zapis-0555-Beograd-Restoran-Novi-zapis_20160514_0860.jpg"
+   }
+  },
+  {
+   "id": "n4419665330",
+   "name": {
+    "de": "Лион",
+    "tr": "Лион",
+    "en": "Lion"
+   },
+   "lat": 44.79805,
+   "lon": 20.49553,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 49,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1565192",
+   "img": null
+  },
+  {
+   "id": "n4419665344",
+   "name": {
+    "de": "Богословија",
+    "tr": "Богословија",
+    "en": "Bogoslovija"
+   },
+   "lat": 44.81545,
+   "lon": 20.49078,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 48,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2908723",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Ofk_Belgrade_stadion.OFK.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "Vlada Marinković",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ofk_Belgrade_stadion.OFK.jpg"
+   }
+  },
+  {
+   "id": "n4984279821",
+   "name": {
+    "de": "Музеј Цептер",
+    "tr": "Zepter Müzesi",
+    "en": "Zepter Museum"
+   },
+   "lat": 44.81856,
+   "lon": 20.45594,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://zeptermuseum.rs",
+   "wikidata": "Q55339447",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Zepter_Muzej_-_Knez_Mihailova_%2813807537953%29.jpg/960px-Zepter_Muzej_-_Knez_Mihailova_%2813807537953%29.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "Jorge Láscar from Melbourne, Australia",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zepter_Muzej_-_Knez_Mihailova_(13807537953).jpg"
+   }
+  },
+  {
+   "id": "n6060747673",
+   "name": {
+    "de": "Музеј Југословенске кинотеке",
+    "tr": "Музеј Југословенске кинотеке",
+    "en": "Museum of the Yugoslav Film Archive"
+   },
+   "lat": 44.81396,
+   "lon": 20.46402,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12755795",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/%D0%9C%D1%83%D0%B7%D0%B5%D1%98_%D0%88%D1%83%D0%B3%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B5_%D0%BA%D0%B8%D0%BD%D0%BE%D1%82%D0%B5%D0%BA%D0%B5.JPG/960px-%D0%9C%D1%83%D0%B7%D0%B5%D1%98_%D0%88%D1%83%D0%B3%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B5_%D0%BA%D0%B8%D0%BD%D0%BE%D1%82%D0%B5%D0%BA%D0%B5.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "PedjaNbg",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D0%B5%D1%98_%D0%88%D1%83%D0%B3%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B5_%D0%BA%D0%B8%D0%BD%D0%BE%D1%82%D0%B5%D0%BA%D0%B5.JPG"
+   }
+  },
+  {
+   "id": "n7227511386",
+   "name": {
+    "de": "Музеј чоколаде",
+    "tr": "Музеј чоколаде",
+    "en": "Chocolate Museum"
+   },
+   "lat": 44.82237,
+   "lon": 20.45562,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": "Mo off; Tu-Su 10:00-22:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://muzejcokoladebeograd.rs/",
+   "wikidata": "Q97202663",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Muzej_%C4%8Dokolade_u_Beogradu_01.jpg/960px-Muzej_%C4%8Dokolade_u_Beogradu_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Nikolina Šepić",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Muzej_%C4%8Dokolade_u_Beogradu_01.jpg"
+   }
+  },
+  {
+   "id": "n8834975194",
+   "name": {
+    "de": "Савски насип",
+    "tr": "Савски насип",
+    "en": "Savski nasip"
+   },
+   "lat": 44.80321,
+   "lon": 20.43423,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 49,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3474636",
+   "img": null
+  },
+  {
+   "id": "n12856427759",
+   "name": {
+    "de": "Музеј Јована Цвијића",
+    "tr": "Музеј Јована Цвијића",
+    "en": "Museum of Jovan Cvijić"
+   },
+   "lat": 44.81574,
+   "lon": 20.46859,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": "Mo off; Tu-Th 10:00-17:00; Fr 10:00-18:00; Sa 10:00-17:00; Su 10:00-14:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.mgb.org.rs/posetite/muzej-jovana-cvijica",
+   "wikidata": "Q12755136",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Ku%C4%87a_u_kojoj_je_%C5%BEiveo_Jovan_Cviji%C4%87.JPG/960px-Ku%C4%87a_u_kojoj_je_%C5%BEiveo_Jovan_Cviji%C4%87.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "The original uploader was Goldfinger at Serbian Wikipedia.",
+    "lic": "CC BY-SA 3.0 rs",
+    "page": "https://commons.wikimedia.org/wiki/File:Ku%C4%87a_u_kojoj_je_%C5%BEiveo_Jovan_Cviji%C4%87.JPG"
+   }
+  },
+  {
+   "id": "w40298723",
+   "name": {
+    "de": "Belgrader Planetarium",
+    "tr": "Belgrad Planetaryumu",
+    "en": "Belgrade Planetarium"
+   },
+   "lat": 44.82526,
+   "lon": 20.44967,
+   "cats": [
+    "monument"
+   ],
+   "pop": 50,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4882647",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Belgrade_Planetarium_closeup.jpg/960px-Belgrade_Planetarium_closeup.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Nikola Smolenski",
+    "lic": "CC BY-SA 3.0 rs",
+    "page": "https://commons.wikimedia.org/wiki/File:Belgrade_Planetarium_closeup.jpg"
+   }
+  },
+  {
+   "id": "w51547051",
+   "name": {
+    "de": "Pulvermühle",
+    "tr": "Барутана",
+    "en": "Gunpowder Magazine"
+   },
+   "lat": 44.82358,
+   "lon": 20.44755,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12956321",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Big_Barutana_Belgrade_Fortress.IMG_3653.jpg/960px-Big_Barutana_Belgrade_Fortress.IMG_3653.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Intermedichbo - Milorad Dimic M.D.",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Big_Barutana_Belgrade_Fortress.IMG_3653.jpg"
+   }
+  },
+  {
+   "id": "w117826481",
+   "name": {
+    "de": "Музеј науке и технике",
+    "tr": "Музеј науке и технике",
+    "en": "Science & Technology Museum"
+   },
+   "lat": 44.82192,
+   "lon": 20.46512,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.muzejnt.rs",
+   "wikidata": "Q11156422",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Muzej_nauke_i_tehnike_Beograd.jpg/960px-Muzej_nauke_i_tehnike_Beograd.jpg",
+    "w": 800,
+    "h": 392,
+    "by": "Nanabaka",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Muzej_nauke_i_tehnike_Beograd.jpg"
+   }
+  },
+  {
+   "id": "w393169188",
+   "name": {
+    "de": "Музеј илузија",
+    "tr": "İllüzyon Müzesi",
+    "en": "Museum of Illusions"
+   },
+   "lat": 44.81429,
+   "lon": 20.46242,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": "Mo-Su 09:00-21:00",
+   "week": [
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.muzejiluzija.rs/",
+   "wikidata": "Q97200870",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Museum_of_Illusions%2C_Belgrade%2C_Serbia.jpg/960px-Museum_of_Illusions%2C_Belgrade%2C_Serbia.jpg",
+    "w": 800,
+    "h": 800,
+    "by": "Gmihail at Serbian Wikipedia",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_of_Illusions,_Belgrade,_Serbia.jpg"
+   }
+  },
+  {
+   "id": "w400120133",
+   "name": {
+    "de": "Toma Rosandić Museum",
+    "tr": "Toma Rosandić Müzesi",
+    "en": "Museum of Toma Rosandić"
+   },
+   "lat": 44.7929,
+   "lon": 20.44267,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://beogradskonasledje.rs/kd/zavod/savski_venac/muzej_tome_rosandica",
+   "wikidata": "Q3329370",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Muzej_Tome_Rosandi%C4%87a_3.jpg/960px-Muzej_Tome_Rosandi%C4%87a_3.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Dungodung",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Muzej_Tome_Rosandi%C4%87a_3.jpg"
+   }
+  },
+  {
+   "id": "w1074215098",
+   "name": {
+    "de": "Zvezdara-Wald",
+    "tr": "Звездарска шума",
+    "en": "Zvezdara Forest"
+   },
+   "lat": 44.80542,
+   "lon": 20.50958,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 47,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12751926",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Zvezdarska_%C5%A1uma.JPG/960px-Zvezdarska_%C5%A1uma.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Danuberiverchild",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zvezdarska_%C5%A1uma.JPG"
+   }
+  },
+  {
+   "id": "n8952259798",
+   "name": {
+    "de": "Војни бункер",
+    "tr": "Војни бункер",
+    "en": "Military Bunker"
+   },
+   "lat": 44.82339,
+   "lon": 20.44858,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q53678410",
+   "img": null
+  },
+  {
+   "id": "n12853869283",
+   "name": {
+    "de": "Завичајни музеј Земуна",
+    "tr": "Завичајни музеј Земуна",
+    "en": "Zavičajni muzej Zemuna"
+   },
+   "lat": 44.84316,
+   "lon": 20.41219,
+   "cats": [
+    "museum"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q83695420",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/%D0%A8%D0%BF%D0%B8%D1%80%D1%82%D0%B8%D0%BD%D0%B0_%D0%BA%D1%83%D1%9B%D0%B0%2C_%D0%97%D0%B5%D0%BC%D1%83%D0%BD.jpg/960px-%D0%A8%D0%BF%D0%B8%D1%80%D1%82%D0%B8%D0%BD%D0%B0_%D0%BA%D1%83%D1%9B%D0%B0%2C_%D0%97%D0%B5%D0%BC%D1%83%D0%BD.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "BelaSova",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%A8%D0%BF%D0%B8%D1%80%D1%82%D0%B8%D0%BD%D0%B0_%D0%BA%D1%83%D1%9B%D0%B0,_%D0%97%D0%B5%D0%BC%D1%83%D0%BD.jpg"
+   }
+  },
+  {
+   "id": "n13892710174",
+   "name": {
+    "de": "Анатомски музеј",
+    "tr": "Анатомски музеј",
+    "en": "Anatomical Museum"
+   },
+   "lat": 44.79466,
+   "lon": 20.46521,
+   "cats": [
+    "museum"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q61129380",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/FVM_UUB.JPG/960px-FVM_UUB.JPG",
+    "w": 800,
+    "h": 386,
+    "by": "Srđan Popović",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:FVM_UUB.JPG"
+   }
+  },
+  {
+   "id": "w23653994",
+   "name": {
+    "de": "Парк Републике Српске",
+    "tr": "Парк Републике Српске",
+    "en": "Republika Srpska Park"
+   },
+   "lat": 44.80726,
+   "lon": 20.44214,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 23,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3365428",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/%D0%9F%D0%B0%D1%80%D0%BA_%D0%A0%D0%B5%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B5_%D0%A1%D1%80%D0%BF%D1%81%D0%BA%D0%B5_6.JPG/960px-%D0%9F%D0%B0%D1%80%D0%BA_%D0%A0%D0%B5%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B5_%D0%A1%D1%80%D0%BF%D1%81%D0%BA%D0%B5_6.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "PedjaNbg",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D1%80%D0%BA_%D0%A0%D0%B5%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B5_%D0%A1%D1%80%D0%BF%D1%81%D0%BA%D0%B5_6.JPG"
+   }
+  },
+  {
+   "id": "w23786061",
+   "name": {
+    "de": "Парк Мањеж",
+    "tr": "Парк Мањеж",
+    "en": "Manjez Park"
+   },
+   "lat": 44.80482,
+   "lon": 20.46384,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 23,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6750375",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Park_Manje%C5%BE_-_panoramio.jpg/960px-Park_Manje%C5%BE_-_panoramio.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Mister No",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Park_Manje%C5%BE_-_panoramio.jpg"
+   }
+  },
+  {
+   "id": "w40298269",
+   "name": {
+    "de": "Галерија Природњачког музеја",
+    "tr": "Doğal Tarih Müzesi Galerisi",
+    "en": "Gallery of the Natural History Museum"
+   },
+   "lat": 44.82216,
+   "lon": 20.45156,
+   "cats": [
+    "museum"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.nhmbeo.rs/",
+   "wikidata": "Q133540416",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/KalemegdanGalery.JPG/960px-KalemegdanGalery.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Vladimir Alic User:Laessig",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:KalemegdanGalery.JPG"
+   }
+  },
+  {
+   "id": "w946548609",
+   "name": {
+    "de": "Црква Светог архангела Гаврила",
+    "tr": "Црква Светог архангела Гаврила",
+    "en": "Saint Archangel Gabriel Serbian Orthodox Church"
+   },
+   "lat": 44.79025,
+   "lon": 20.45833,
+   "cats": [
+    "religion"
+   ],
+   "pop": 23,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3581508",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Beograd_7672.jpg/960px-Beograd_7672.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "User:Darwinek",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Beograd_7672.jpg"
+   }
+  },
+  {
+   "id": "w1151245384",
+   "name": {
+    "de": "Museum of Selfie & Illusions",
+    "tr": "Museum of Selfie & Illusions",
+    "en": "Museum Selfie Belgrade"
+   },
+   "lat": 44.80428,
+   "lon": 20.44674,
+   "cats": [
+    "museum"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://selfiemuseum.rs",
+   "wikidata": "Q110049949",
+   "img": null
+  },
+  {
+   "id": "r138708",
+   "name": {
+    "de": "СП Бајфордова шума",
+    "tr": "СП Бајфордова шума",
+    "en": "Byford's Forest"
+   },
+   "lat": 44.77032,
+   "lon": 20.47373,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 23,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4855839",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Banji%C4%8Dka_%C5%A1uma_008.jpg/960px-Banji%C4%8Dka_%C5%A1uma_008.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "NenaK",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Banji%C4%8Dka_%C5%A1uma_008.jpg"
+   }
+  },
+  {
+   "id": "r12866781",
+   "name": {
+    "de": "Парк Александров",
+    "tr": "Парк Александров",
+    "en": "Alexandrov Park"
+   },
+   "lat": 44.80997,
+   "lon": 20.46192,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 23,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q30622920",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Devoja%C4%8Dki_park_-_panoramio.jpg/960px-Devoja%C4%8Dki_park_-_panoramio.jpg",
+    "w": 800,
+    "h": 489,
+    "by": "Mister No",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Devoja%C4%8Dki_park_-_panoramio.jpg"
+   }
+  },
+  {
+   "id": "w644145803",
+   "name": {
+    "de": "Музеј ФК Црвена звезда",
+    "tr": "Музеј ФК Црвена звезда",
+    "en": "Muzej FK Crvena zvezda"
+   },
+   "lat": 44.78467,
+   "lon": 20.46342,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q61130902",
+   "img": null
+  },
+  {
+   "id": "n1853279599",
+   "name": {
+    "de": "Венеција",
+    "tr": "Венеција",
+    "en": "Venecija"
+   },
+   "lat": 44.8462,
+   "lon": 20.41559,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q29957341",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Restaurant_Venecija_in_Zemun_2430_%282%29.jpg/960px-Restaurant_Venecija_in_Zemun_2430_%282%29.jpg",
+    "w": 800,
+    "h": 1046,
+    "by": "Intermedichbo - Dr Milorad Dimić, Serbia",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Restaurant_Venecija_in_Zemun_2430_(2).jpg"
+   }
+  },
+  {
+   "id": "n6432984189",
+   "name": {
+    "de": "Музеј Српског лекарског друштва",
+    "tr": "Музеј Српског лекарског друштва",
+    "en": "Serbian Medical Society Museum"
+   },
+   "lat": 44.81633,
+   "lon": 20.4702,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": "Mo off; Tu-Su 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.sld.org.rs/sr/o-nama/muzej/",
+   "wikidata": "Q28922537",
+   "img": null
+  },
+  {
+   "id": "n12844131984",
+   "name": {
+    "de": "Палата науке",
+    "tr": "Палата науке",
+    "en": "Palace of Science"
+   },
+   "lat": 44.80834,
+   "lon": 20.46377,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": "Mo off; Tu-Fr 10:00-18:00; Sa-Su 11:00-19:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://palatanauke.rs",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w31800222",
+   "name": {
+    "de": "Хајд парк",
+    "tr": "Хајд парк",
+    "en": "Hyde Park"
+   },
+   "lat": 44.79164,
+   "lon": 20.44892,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5953580",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Hyde_Park%2C_Belgrade_01.JPG/960px-Hyde_Park%2C_Belgrade_01.JPG",
+    "w": 800,
+    "h": 1203,
+    "by": "Andy Mabbett",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hyde_Park,_Belgrade_01.JPG"
+   }
+  },
+  {
+   "id": "w39700723",
+   "name": {
+    "de": "Каленић пијаца",
+    "tr": "Каленић пијаца",
+    "en": "Kalenic Marketplace"
+   },
+   "lat": 44.80014,
+   "lon": 20.47541,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 20,
+   "visit": 45,
+   "hours": "Mo-Su 06:00-19:00",
+   "week": [
+    [
+     [
+      360,
+      1140
+     ]
+    ],
+    [
+     [
+      360,
+      1140
+     ]
+    ],
+    [
+     [
+      360,
+      1140
+     ]
+    ],
+    [
+     [
+      360,
+      1140
+     ]
+    ],
+    [
+     [
+      360,
+      1140
+     ]
+    ],
+    [
+     [
+      360,
+      1140
+     ]
+    ],
+    [
+     [
+      360,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.bgpijace.rs/market.php?id=167",
+   "wikidata": "Q62922877",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Kaleni%C4%87_pijaca_-_panoramio.jpg/960px-Kaleni%C4%87_pijaca_-_panoramio.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Mister No",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kaleni%C4%87_pijaca_-_panoramio.jpg"
+   }
+  },
+  {
+   "id": "w397836507",
+   "name": {
+    "de": "Прва баптистичка црква",
+    "tr": "Прва баптистичка црква",
+    "en": "First Baptist Church"
+   },
+   "lat": 44.79437,
+   "lon": 20.49963,
+   "cats": [
+    "religion"
+   ],
+   "pop": 20,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://baptisti.rs/",
+   "wikidata": "Q124301701",
+   "img": null
+  },
+  {
+   "id": "w536597437",
+   "name": {
+    "de": "Парк Розали Мортон",
+    "tr": "Парк Розали Мортон",
+    "en": "Rosalie Morton Park"
+   },
+   "lat": 44.77878,
+   "lon": 20.45894,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20434973",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Rosalie_Morton_Park_-_Belgrade-1.jpg/960px-Rosalie_Morton_Park_-_Belgrade-1.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Ivan25",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rosalie_Morton_Park_-_Belgrade-1.jpg"
+   }
+  },
+  {
+   "id": "n465243125",
+   "name": {
+    "de": "Александар клуб Ски стаза",
+    "tr": "Александар клуб Ски стаза",
+    "en": "Aleksandar club Ski staza"
+   },
+   "lat": 44.77812,
+   "lon": 20.42731,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": "Mo-Su 10:00-01:00",
+   "week": [
+    [
+     [
+      0,
+      60
+     ],
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      600,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://m.facebook.com/aleksandarclub.skistaza",
+   "wikidata": "Q110046266",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Aleksandar_club.jpg/960px-Aleksandar_club.jpg",
+    "w": 800,
+    "h": 500,
+    "by": "Antioksidans",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aleksandar_club.jpg"
+   }
+  },
+  {
+   "id": "n513007181",
+   "name": {
+    "de": "Делијска чесма",
+    "tr": "Делијска чесма",
+    "en": "Delijska Fountain"
+   },
+   "lat": 44.81774,
+   "lon": 20.45707,
+   "cats": [
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12750768",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/DelijskaCesma.jpg/960px-DelijskaCesma.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Lumen roma",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:DelijskaCesma.jpg"
+   }
+  },
+  {
+   "id": "n1039015438",
+   "name": {
+    "de": "Königstor",
+    "tr": "Краљ капија",
+    "en": "King Gate"
+   },
+   "lat": 44.82282,
+   "lon": 20.44793,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q92591915",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Kralj_kap.jpg/960px-Kralj_kap.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "No machine-readable author provided. CrniBombarder!!! assumed (based on copyrigh",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Kralj_kap.jpg"
+   }
+  },
+  {
+   "id": "n1782503081",
+   "name": {
+    "de": "Обелиск подигнут у спомен прве конференције Покрета несврстаних земаља 1961. у Београду",
+    "tr": "Обелиск подигнут у спомен прве конференције Покрета несврстаних земаља 1961. у Београду",
+    "en": "Obelisk raised on occasion of the first conference of the non-aligned countries in September 1961"
+   },
+   "lat": 44.81541,
+   "lon": 20.45185,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q85997326",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/%D0%A1%D0%B2%D1%98%D0%B5%D1%82%D0%BB%D0%BE%D0%BF%D0%B8%D1%81_%D0%BE%D0%B1%D0%B5%D0%BB%D0%B8%D1%81%D0%BA%D0%B0_%D0%BD%D0%B5%D1%81%D0%B2%D1%80%D1%81%D1%82%D0%B0%D0%BD%D0%B8%D1%85_%D0%B7%D0%B5%D0%BC%D0%B0%D1%99%D0%B0_%D1%83_%D0%91%D0%B8%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%83.jpg/960px-%D0%A1%D0%B2%D1%98%D0%B5%D1%82%D0%BB%D0%BE%D0%BF%D0%B8%D1%81_%D0%BE%D0%B1%D0%B5%D0%BB%D0%B8%D1%81%D0%BA%D0%B0_%D0%BD%D0%B5%D1%81%D0%B2%D1%80%D1%81%D1%82%D0%B0%D0%BD%D0%B8%D1%85_%D0%B7%D0%B5%D0%BC%D0%B0%D1%99%D0%B0_%D1%83_%D0%91%D0%B8%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%83.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Andrija12345678",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2%D1%98%D0%B5%D1%82%D0%BB%D0%BE%D0%BF%D0%B8%D1%81_%D0%BE%D0%B1%D0%B5%D0%BB%D0%B8%D1%81%D0%BA%D0%B0_%D0%BD%D0%B5%D1%81%D0%B2%D1%80%D1%81%D1%82%D0%B0%D0%BD%D0%B8%D1%85_%D0%B7%D0%B5%D0%BC%D0%B0%D1%99%D0%B0_%D1%83_%D0%91%D0%B8%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%83.jpg"
+   }
+  },
+  {
+   "id": "n2093551505",
+   "name": {
+    "de": "Чарда Стара Колиба",
+    "tr": "Чарда Стара Колиба",
+    "en": "Čarda Stara Koliba"
+   },
+   "lat": 44.82356,
+   "lon": 20.44133,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.starakoliba.rs/",
+   "wikidata": "Q110046275",
+   "img": null
+  },
+  {
+   "id": "n2707208179",
+   "name": {
+    "de": "Шуматовац Бистро",
+    "tr": "Шуматовац Бистро",
+    "en": "Šumatovac Bistro"
+   },
+   "lat": 44.81558,
+   "lon": 20.46518,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": "Mo-Su 09:00-24:00",
+   "week": [
+    [
+     [
+      540,
+      1440
+     ]
+    ],
+    [
+     [
+      540,
+      1440
+     ]
+    ],
+    [
+     [
+      540,
+      1440
+     ]
+    ],
+    [
+     [
+      540,
+      1440
+     ]
+    ],
+    [
+     [
+      540,
+      1440
+     ]
+    ],
+    [
+     [
+      540,
+      1440
+     ]
+    ],
+    [
+     [
+      540,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://restoransumatovac.rs",
+   "wikidata": "Q135992243",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Makedonska_street%2C_Belgrade%2C_Serbia%2C_2019._37.jpg/960px-Makedonska_street%2C_Belgrade%2C_Serbia%2C_2019._37.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Draganapopovic",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Makedonska_street,_Belgrade,_Serbia,_2019._37.jpg"
+   }
+  },
+  {
+   "id": "n6272885112",
+   "name": {
+    "de": "Леп изглед",
+    "tr": "Леп изглед",
+    "en": "Lep izgled"
+   },
+   "lat": 44.79325,
+   "lon": 20.43796,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q110048766",
+   "img": null
+  },
+  {
+   "id": "n6521421385",
+   "name": {
+    "de": "Бистро Трандафиловић",
+    "tr": "Бистро Трандафиловић",
+    "en": "Bistro Trandafilovic"
+   },
+   "lat": 44.79888,
+   "lon": 20.47286,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": "Mo-Th 08:00-00:00; Fr-Sa 08:00-01:00; Su 08:00-00:00",
+   "week": [
+    [
+     [
+      480,
+      1440
+     ]
+    ],
+    [
+     [
+      480,
+      1440
+     ]
+    ],
+    [
+     [
+      480,
+      1440
+     ]
+    ],
+    [
+     [
+      480,
+      1440
+     ]
+    ],
+    [
+     [
+      480,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      480,
+      1440
+     ]
+    ],
+    [
+     [
+      480,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q110046273",
+   "img": null
+  },
+  {
+   "id": "n6740303785",
+   "name": {
+    "de": "Галерија РТС-а",
+    "tr": "Галерија РТС-а",
+    "en": "RTS Gallery"
+   },
+   "lat": 44.81181,
+   "lon": 20.46981,
+   "cats": [
+    "art"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.rts.rs/page/rts/ci/galerija-rts/news/2060/galerija-rts.html",
+   "wikidata": "Q25463469",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Gallery_RTS_Belgrade.2126.jpg/960px-Gallery_RTS_Belgrade.2126.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Dr Milorad Dimić, Serbia",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gallery_RTS_Belgrade.2126.jpg"
+   }
+  },
+  {
+   "id": "n6777588986",
+   "name": {
+    "de": "Ремонт",
+    "tr": "Ремонт",
+    "en": "Remont"
+   },
+   "lat": 44.81472,
+   "lon": 20.45826,
+   "cats": [
+    "art"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.remont.net/",
+   "wikidata": "Q124248002",
+   "img": null
+  },
+  {
+   "id": "n6832993686",
+   "name": {
+    "de": "Полет",
+    "tr": "Полет",
+    "en": "Polet"
+   },
+   "lat": 44.80626,
+   "lon": 20.46485,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": "Su-Th 08:00-00:00; Fr-Sa 08:00-01:00",
+   "week": [
+    [
+     [
+      480,
+      1440
+     ]
+    ],
+    [
+     [
+      480,
+      1440
+     ]
+    ],
+    [
+     [
+      480,
+      1440
+     ]
+    ],
+    [
+     [
+      480,
+      1440
+     ]
+    ],
+    [
+     [
+      480,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      480,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      480,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.poletrestoran.rs/",
+   "wikidata": "Q110046204",
+   "img": null
+  },
+  {
+   "id": "n7827328834",
+   "name": {
+    "de": "Галерија Прогрес",
+    "tr": "Галерија Прогрес",
+    "en": "Gallery Progres"
+   },
+   "lat": 44.81692,
+   "lon": 20.45754,
+   "cats": [
+    "art"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q31181453",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Zmaj_Jovina_10.jpg/960px-Zmaj_Jovina_10.jpg",
+    "w": 800,
+    "h": 887,
+    "by": "Pino",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zmaj_Jovina_10.jpg"
+   }
+  },
+  {
+   "id": "n7885246661",
+   "name": {
+    "de": "Пристанишна капија",
+    "tr": "Пристанишна капија",
+    "en": "Pristanišna Gate"
+   },
+   "lat": 44.82682,
+   "lon": 20.44865,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q92723375",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Port_Gate.jpg/960px-Port_Gate.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Nikola Smolenski",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Port_Gate.jpg"
+   }
+  },
+  {
+   "id": "n9240223672",
+   "name": {
+    "de": "Нова тиха ноћ",
+    "tr": "Нова тиха ноћ",
+    "en": "Nova tiha noć"
+   },
+   "lat": 44.80722,
+   "lon": 20.49868,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": "09:00-23:00",
+   "week": [
+    [
+     [
+      540,
+      1380
+     ]
+    ],
+    [
+     [
+      540,
+      1380
+     ]
+    ],
+    [
+     [
+      540,
+      1380
+     ]
+    ],
+    [
+     [
+      540,
+      1380
+     ]
+    ],
+    [
+     [
+      540,
+      1380
+     ]
+    ],
+    [
+     [
+      540,
+      1380
+     ]
+    ],
+    [
+     [
+      540,
+      1380
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q110046258",
+   "img": null
+  },
+  {
+   "id": "n11711058066",
+   "name": {
+    "de": "Музеј наивне и маргиналне уметности",
+    "tr": "Музеј наивне и маргиналне уметности",
+    "en": "Museum of Naive and Marginal Art"
+   },
+   "lat": 44.80777,
+   "lon": 20.45745,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-17:00; Sa 12:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://mnmu.rs/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12849695826",
+   "name": {
+    "de": "New Moment",
+    "tr": "New Moment",
+    "en": "New moment gallery"
+   },
+   "lat": 44.81516,
+   "lon": 20.46743,
+   "cats": [
+    "art"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q25460450",
+   "img": null
+  },
+  {
+   "id": "n12854321413",
+   "name": {
+    "de": "Artget",
+    "tr": "Artget",
+    "en": "Gallery \"Artget\""
+   },
+   "lat": 44.81552,
+   "lon": 20.45981,
+   "cats": [
+    "art"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.kcb.org.rs/premises/galerija-artget/",
+   "wikidata": "Q116200976",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Galerija_Artget_02.jpg/960px-Galerija_Artget_02.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Nikolina Šepić",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Galerija_Artget_02.jpg"
+   }
+  },
+  {
+   "id": "n13545876644",
+   "name": {
+    "de": "Muzej devedesetih",
+    "tr": "Muzej devedesetih",
+    "en": "Museum of the Nineties"
+   },
+   "lat": 44.80994,
+   "lon": 20.46574,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://museum90.com",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w38973914",
+   "name": {
+    "de": "Чубурски парк",
+    "tr": "Чубурски парк",
+    "en": "Cubura Park"
+   },
+   "lat": 44.79735,
+   "lon": 20.47588,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q65200555",
+   "img": null
+  },
+  {
+   "id": "w43790364",
+   "name": {
+    "de": "Земунска пијаца",
+    "tr": "Земунска пијаца",
+    "en": "Zemun Marketplace"
+   },
+   "lat": 44.84496,
+   "lon": 20.41411,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 16,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q63966888",
+   "img": null
+  },
+  {
+   "id": "w50989875",
+   "name": {
+    "de": "Остаци Митрополитског двора",
+    "tr": "Остаци Митрополитског двора",
+    "en": "Remains of the Metropolitan Residence"
+   },
+   "lat": 44.8246,
+   "lon": 20.44915,
+   "cats": [
+    "history"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q126488506",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/%D0%A1%D0%B2%D1%98%D0%B5%D1%82%D0%BB%D0%BE%D0%BF%D0%B8%D1%81_%D0%BE%D1%81%D1%82%D0%B0%D1%82%D0%B0%D0%BA%D0%B0_%D0%B7%D0%B3%D1%80%D0%B0%D0%B4%D0%B0_%D1%81%D1%82%D0%B0%D1%80%D0%B5_%D0%BC%D0%B8%D1%82%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%98%D0%B5_%D0%BD%D0%B0_%D0%9A%D0%B0%D0%BB%D0%B5%D0%BC%D0%B5%D0%B3%D0%B4%D0%B0%D0%BD%D1%835.jpg/960px-%D0%A1%D0%B2%D1%98%D0%B5%D1%82%D0%BB%D0%BE%D0%BF%D0%B8%D1%81_%D0%BE%D1%81%D1%82%D0%B0%D1%82%D0%B0%D0%BA%D0%B0_%D0%B7%D0%B3%D1%80%D0%B0%D0%B4%D0%B0_%D1%81%D1%82%D0%B0%D1%80%D0%B5_%D0%BC%D0%B8%D1%82%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%98%D0%B5_%D0%BD%D0%B0_%D0%9A%D0%B0%D0%BB%D0%B5%D0%BC%D0%B5%D0%B3%D0%B4%D0%B0%D0%BD%D1%835.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Andrija12345678",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2%D1%98%D0%B5%D1%82%D0%BB%D0%BE%D0%BF%D0%B8%D1%81_%D0%BE%D1%81%D1%82%D0%B0%D1%82%D0%B0%D0%BA%D0%B0_%D0%B7%D0%B3%D1%80%D0%B0%D0%B4%D0%B0_%D1%81%D1%82%D0%B0%D1%80%D0%B5_%D0%BC%D0%B8%D1%82%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%98%D0%B5_%D0%BD%D0%B0_%D0%9A%D0%B0%D0%BB%D0%B5%D0%BC%D0%B5%D0%B3%D0%B4%D0%B0%D0%BD%D1%835.jpg"
+   }
+  },
+  {
+   "id": "w187020032",
+   "name": {
+    "de": "Tor Karls VI.",
+    "tr": "Капија Карла VI",
+    "en": "Gate of Charles VI"
+   },
+   "lat": 44.82608,
+   "lon": 20.4492,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q110046829",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Beogradska_tvrdjava_11.JPG/960px-Beogradska_tvrdjava_11.JPG",
+    "w": 800,
+    "h": 455,
+    "by": "Nemezis",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Beogradska_tvrdjava_11.JPG"
+   }
+  },
+  {
+   "id": "w198474598",
+   "name": {
+    "de": "Парк Ушће",
+    "tr": "Парк Ушће",
+    "en": "Usce Park"
+   },
+   "lat": 44.82174,
+   "lon": 20.43321,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q97330063",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/%D0%9C%D1%83%D0%B7%D0%B5%D1%98_%D1%81%D0%B0%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B5_%D1%83%D0%BC%D0%B5%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8%2C_%D0%9F%D0%B0%D1%80%D0%BA_%D0%A3%D1%88%D1%9B%D0%B5%2C_%D0%9D%D0%BE%D0%B2%D0%B8_%D0%91%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D0%B4_06.jpg/960px-%D0%9C%D1%83%D0%B7%D0%B5%D1%98_%D1%81%D0%B0%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B5_%D1%83%D0%BC%D0%B5%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8%2C_%D0%9F%D0%B0%D1%80%D0%BA_%D0%A3%D1%88%D1%9B%D0%B5%2C_%D0%9D%D0%BE%D0%B2%D0%B8_%D0%91%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D0%B4_06.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Ljiljana Sundać",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D0%B5%D1%98_%D1%81%D0%B0%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B5_%D1%83%D0%BC%D0%B5%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8,_%D0%9F%D0%B0%D1%80%D0%BA_%D0%A3%D1%88%D1%9B%D0%B5,_%D0%9D%D0%BE%D0%B2%D0%B8_%D0%91%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D0%B4_06.jpg"
+   }
+  },
+  {
+   "id": "w393447977",
+   "name": {
+    "de": "Парк српско-грчког пријатељства",
+    "tr": "Парк српско-грчког пријатељства",
+    "en": "Serbian-Greek Friendship Park"
+   },
+   "lat": 44.80132,
+   "lon": 20.47164,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q65200345",
+   "img": null
+  },
+  {
+   "id": "w399380046",
+   "name": {
+    "de": "Јавни акваријум и тропикаријум",
+    "tr": "Јавни акваријум и тропикаријум",
+    "en": "Public Aquarium and Tropicarium"
+   },
+   "lat": 44.78424,
+   "lon": 20.45038,
+   "cats": [
+    "park"
+   ],
+   "pop": 16,
+   "visit": 45,
+   "hours": "Mo-Fr 12:00-20:00; Sa-Su 09:00-16:00",
+   "week": [
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.javniakvarijum.rs/",
+   "wikidata": "Q31182578",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Javni_akvarijum_Beograd_1.jpg/960px-Javni_akvarijum_Beograd_1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Branislav Jakovljević",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Javni_akvarijum_Beograd_1.jpg"
+   }
+  },
+  {
+   "id": "w794688668",
+   "name": {
+    "de": "Црква Светог Петра",
+    "tr": "Црква Светог Петра",
+    "en": "St. Peter's Parrish Church (Jesuit)"
+   },
+   "lat": 44.81596,
+   "lon": 20.46391,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q110048364",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Makedonska_street%2C_Belgrade%2C_Serbia%2C_2019._15.jpg/960px-Makedonska_street%2C_Belgrade%2C_Serbia%2C_2019._15.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Draganapopovic",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Makedonska_street,_Belgrade,_Serbia,_2019._15.jpg"
+   }
+  },
+  {
+   "id": "w839023721",
+   "name": {
+    "de": "Парк Диане Будисављевић",
+    "tr": "Парк Диане Будисављевић",
+    "en": "Diana Budisavljević Park"
+   },
+   "lat": 44.8168,
+   "lon": 20.44943,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q110045866",
+   "img": null
+  },
+  {
+   "id": "w967198782",
+   "name": {
+    "de": "Спољна Сава капија",
+    "tr": "Спољна Сава капија",
+    "en": "Outer Sava Gate"
+   },
+   "lat": 44.82154,
+   "lon": 20.44806,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q89306061",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Outer_Sava_Gate.jpg/960px-Outer_Sava_Gate.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Nikola Smolenski",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Outer_Sava_Gate.jpg"
+   }
+  },
+  {
+   "id": "w967198785",
+   "name": {
+    "de": "Мрачна капија",
+    "tr": "Мрачна капија",
+    "en": "Dark Gate"
+   },
+   "lat": 44.82214,
+   "lon": 20.44712,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q92693048",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Dark_Gate.jpg/960px-Dark_Gate.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Nikola Smolenski",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dark_Gate.jpg"
+   }
+  },
+  {
+   "id": "w967856612",
+   "name": {
+    "de": "Видин капија",
+    "tr": "Видин капија",
+    "en": "Vidin Gate"
+   },
+   "lat": 44.82693,
+   "lon": 20.45167,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q92723077",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Vidin_Gate.jpg/960px-Vidin_Gate.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Nikola Smolenski",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vidin_Gate.jpg"
+   }
+  },
+  {
+   "id": "r13015509",
+   "name": {
+    "de": "Унутрашња Сава капија",
+    "tr": "Унутрашња Сава капија",
+    "en": "Inner Sava Gate"
+   },
+   "lat": 44.82284,
+   "lon": 20.44659,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q89309548",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Inner_Sava_Gate.jpg/960px-Inner_Sava_Gate.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Nikola Smolenski",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Inner_Sava_Gate.jpg"
+   }
+  },
+  {
+   "id": "n6956995899",
+   "name": {
+    "de": "Спомен-костурница бранилаца Београда 1914—1918.",
+    "tr": "Спомен-костурница бранилаца Београда 1914—1918.",
+    "en": "Спомен-костурница бранилаца Београда 1914—1918."
+   },
+   "lat": 44.8074,
+   "lon": 20.49114,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 15,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q25464861",
+   "img": null
+  },
+  {
+   "id": "n13779695445",
+   "name": {
+    "de": "Belgrade 360 Deck",
+    "tr": "Belgrade 360 Deck",
+    "en": "Belgrade 360 Deck"
+   },
+   "lat": 44.8053,
+   "lon": 20.44645,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.belgrade360deck.com/",
+   "wikidata": null,
+   "img": null
+  }
+ ],
+ "fingerprint": "287420a7ba58",
+ "updated": "2026-11-29"
+}

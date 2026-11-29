@@ -1,6 +1,6 @@
 {
   "_hinweis": "Wird vom Daten-Job (tools/sync-pois.mjs) überschrieben. ready=false → Stadt erscheint als 'bald verfügbar'.",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "cities": [
     {
       "slug": "istanbul",
@@ -63,7 +63,7 @@
         "en": "Rome"
       },
       "count": 160,
-      "withHours": 54,
+      "withHours": 55,
       "withImg": 158,
       "img": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Rome_Skyline_%288012016319%29.jpg/1920px-Rome_Skyline_%288012016319%29.jpg",
@@ -86,7 +86,7 @@
         "en": "Paris"
       },
       "count": 160,
-      "withHours": 84,
+      "withHours": 83,
       "withImg": 157,
       "img": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/1920px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg",
@@ -1179,7 +1179,7 @@
     },
     {
       "slug": "ljubljana",
-      "ready": false,
+      "ready": true,
       "country": "SI",
       "name": {
         "de": "Ljubljana",
@@ -1195,11 +1195,14 @@
         "lic": "CC BY-SA 4.0",
         "page": "https://commons.wikimedia.org/wiki/File:2021-07-28_Ljubljana-0881.jpg",
         "file": "2021-07-28 Ljubljana-0881.jpg"
-      }
+      },
+      "count": 74,
+      "withHours": 21,
+      "withImg": 39
     },
     {
       "slug": "zagreb",
-      "ready": false,
+      "ready": true,
       "country": "HR",
       "name": {
         "de": "Zagreb",
@@ -1215,11 +1218,14 @@
         "lic": "CC BY-SA 2.0",
         "page": "https://commons.wikimedia.org/wiki/File:Zagreb_(29255640143).jpg",
         "file": "Zagreb (29255640143).jpg"
-      }
+      },
+      "count": 94,
+      "withHours": 27,
+      "withImg": 48
     },
     {
       "slug": "dubrovnik",
-      "ready": false,
+      "ready": true,
       "country": "HR",
       "name": {
         "de": "Dubrovnik",
@@ -1235,11 +1241,14 @@
         "lic": "CC BY-SA 4.0",
         "page": "https://commons.wikimedia.org/wiki/File:The_walls_of_the_fortress_and_View_of_the_old_city._panorama.jpg",
         "file": "The walls of the fortress and View of the old city. panorama.jpg"
-      }
+      },
+      "count": 33,
+      "withHours": 6,
+      "withImg": 23
     },
     {
       "slug": "split",
-      "ready": false,
+      "ready": true,
       "country": "HR",
       "name": {
         "de": "Split",
@@ -1255,11 +1264,14 @@
         "lic": "CC BY 2.0",
         "page": "https://commons.wikimedia.org/wiki/File:Ferry_Port_of_Split,_Croatia_(48693924822).jpg",
         "file": "Ferry Port of Split, Croatia (48693924822).jpg"
-      }
+      },
+      "count": 53,
+      "withHours": 6,
+      "withImg": 25
     },
     {
       "slug": "belgrad",
-      "ready": false,
+      "ready": true,
       "country": "RS",
       "name": {
         "de": "Belgrad",
@@ -1275,11 +1287,14 @@
         "lic": "CC BY-SA 4.0",
         "page": "https://commons.wikimedia.org/wiki/File:Belgrade._National_Assembly_of_Serbia_building.jpg",
         "file": "Belgrade. National Assembly of Serbia building.jpg"
-      }
+      },
+      "count": 129,
+      "withHours": 33,
+      "withImg": 105
     },
     {
       "slug": "sarajevo",
-      "ready": false,
+      "ready": true,
       "country": "BA",
       "name": {
         "de": "Sarajevo",
@@ -1295,11 +1310,14 @@
         "lic": "CC BY-SA 4.0",
         "page": "https://commons.wikimedia.org/wiki/File:Sarajevo_City_Panorama.JPG",
         "file": "Sarajevo City Panorama.JPG"
-      }
+      },
+      "count": 71,
+      "withHours": 13,
+      "withImg": 51
     },
     {
       "slug": "sofia",
-      "ready": false,
+      "ready": true,
       "country": "BG",
       "name": {
         "de": "Sofia",
@@ -1315,11 +1333,14 @@
         "lic": "CC BY 2.0",
         "page": "https://commons.wikimedia.org/wiki/File:Panoramic_view_over_central_Sofia_and_the_Vitosha_Mountain_2017-10-08.jpg",
         "file": "Panoramic view over central Sofia and the Vitosha Mountain 2017-10-08.jpg"
-      }
+      },
+      "count": 66,
+      "withHours": 31,
+      "withImg": 43
     },
     {
       "slug": "bukarest",
-      "ready": false,
+      "ready": true,
       "country": "RO",
       "name": {
         "de": "Bukarest",
@@ -1335,11 +1356,14 @@
         "lic": "CC BY-SA 2.0",
         "page": "https://commons.wikimedia.org/wiki/File:Bucharest-Skyline-01.jpg",
         "file": "Bucharest-Skyline-01.jpg"
-      }
+      },
+      "count": 145,
+      "withHours": 57,
+      "withImg": 90
     },
     {
       "slug": "athen",
-      "ready": false,
+      "ready": true,
       "country": "GR",
       "name": {
         "de": "Athen",
@@ -1355,22 +1379,42 @@
         "lic": "CC BY-SA 3.0 de",
         "page": "https://commons.wikimedia.org/wiki/File:Akropolis_2015.jpg",
         "file": "Akropolis 2015.jpg"
-      }
+      },
+      "count": 135,
+      "withHours": 43,
+      "withImg": 82
     },
     {
       "slug": "thessaloniki",
-      "ready": false,
+      "ready": true,
       "country": "GR",
       "name": {
         "de": "Thessaloniki",
         "tr": "Selanik",
         "en": "Thessaloniki"
       },
-      "featured": false
+      "featured": false,
+      "count": 81,
+      "withHours": 17,
+      "withImg": 56,
+      "img": {
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Hagios_Demetrios%2C_Thessaloniki_01-edit.jpg/1920px-Hagios_Demetrios%2C_Thessaloniki_01-edit.jpg",
+        "w": 1920,
+        "h": 1393,
+        "by": "DMY, edited by MenkinAlRire",
+        "lic": "CC0",
+        "page": "https://commons.wikimedia.org/wiki/File:Hagios_Demetrios,_Thessaloniki_01-edit.jpg",
+        "file": "Hagios Demetrios, Thessaloniki 01-edit.jpg",
+        "caption": {
+          "de": "Hagios Demetrios",
+          "tr": "Kasımiye Camii",
+          "en": "Hagios Demetrios"
+        }
+      }
     },
     {
       "slug": "porto",
-      "ready": false,
+      "ready": true,
       "country": "PT",
       "name": {
         "de": "Porto",
@@ -1386,11 +1430,14 @@
         "lic": "CC BY-SA 3.0",
         "page": "https://commons.wikimedia.org/wiki/File:O_Porto_(visto_da_Ponte_Dom_Luis_I).jpg",
         "file": "O Porto (visto da Ponte Dom Luis I).jpg"
-      }
+      },
+      "count": 160,
+      "withHours": 68,
+      "withImg": 104
     },
     {
       "slug": "kopenhagen",
-      "ready": false,
+      "ready": true,
       "country": "DK",
       "name": {
         "de": "Kopenhagen",
@@ -1406,11 +1453,14 @@
         "lic": "CC BY-SA 4.0",
         "page": "https://commons.wikimedia.org/wiki/File:Copenhagen_-_view_from_Christiansborg_castle.jpg",
         "file": "Copenhagen - view from Christiansborg castle.jpg"
-      }
+      },
+      "count": 160,
+      "withHours": 53,
+      "withImg": 123
     },
     {
       "slug": "stockholm",
-      "ready": false,
+      "ready": true,
       "country": "SE",
       "name": {
         "de": "Stockholm",
@@ -1426,11 +1476,14 @@
         "lic": "CC BY-SA 3.0",
         "page": "https://commons.wikimedia.org/wiki/File:Stockholm_gamlastan_etc.jpg",
         "file": "Stockholm gamlastan etc.jpg"
-      }
+      },
+      "count": 160,
+      "withHours": 56,
+      "withImg": 147
     },
     {
       "slug": "oslo",
-      "ready": false,
+      "ready": true,
       "country": "NO",
       "name": {
         "de": "Oslo",
@@ -1446,11 +1499,14 @@
         "lic": "CC BY 2.0",
         "page": "https://commons.wikimedia.org/wiki/File:View_from_siloen.jpg",
         "file": "View from siloen.jpg"
-      }
+      },
+      "count": 140,
+      "withHours": 41,
+      "withImg": 115
     },
     {
       "slug": "helsinki",
-      "ready": false,
+      "ready": true,
       "country": "FI",
       "name": {
         "de": "Helsinki",
@@ -1466,11 +1522,14 @@
         "lic": "CC BY-SA 4.0",
         "page": "https://commons.wikimedia.org/wiki/File:Helsinki_Lutheran_Cathedral_(panoraaman%C3%A4k%C3%B6ala)-2_(s%C3%A4%C3%A4t%C3%B6).jpg",
         "file": "Helsinki Lutheran Cathedral (panoraamanäköala)-2 (säätö).jpg"
-      }
+      },
+      "count": 151,
+      "withHours": 48,
+      "withImg": 120
     },
     {
       "slug": "reykjavik",
-      "ready": false,
+      "ready": true,
       "country": "IS",
       "name": {
         "de": "Reykjavík",
@@ -1486,11 +1545,14 @@
         "lic": "CC BY-SA 3.0",
         "page": "https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk_5545_(cropped).JPG",
         "file": "Reykjavík 5545 (cropped).JPG"
-      }
+      },
+      "count": 42,
+      "withHours": 18,
+      "withImg": 24
     },
     {
       "slug": "tallinn",
-      "ready": false,
+      "ready": true,
       "country": "EE",
       "name": {
         "de": "Tallinn",
@@ -1506,11 +1568,14 @@
         "lic": "CC BY-SA 4.0",
         "page": "https://commons.wikimedia.org/wiki/File:Tallinna_vanalinn_2015.jpg",
         "file": "Tallinna vanalinn 2015.jpg"
-      }
+      },
+      "count": 95,
+      "withHours": 41,
+      "withImg": 57
     },
     {
       "slug": "riga",
-      "ready": false,
+      "ready": true,
       "country": "LV",
       "name": {
         "de": "Riga",
@@ -1526,11 +1591,14 @@
         "lic": "CC BY-SA 3.0",
         "page": "https://commons.wikimedia.org/wiki/File:Vistas_desde_la_iglesia_de_San_Pedro,_Riga,_Letonia,_2012-08-07,_DD_12.JPG",
         "file": "Vistas desde la iglesia de San Pedro, Riga, Letonia, 2012-08-07, DD 12.JPG"
-      }
+      },
+      "count": 85,
+      "withHours": 35,
+      "withImg": 57
     },
     {
       "slug": "vilnius",
-      "ready": false,
+      "ready": true,
       "country": "LT",
       "name": {
         "de": "Vilnius",
@@ -1546,11 +1614,14 @@
         "lic": "CC BY-SA 4.0",
         "page": "https://commons.wikimedia.org/wiki/File:Gedimino_pilis_by_Augustas_Didzgalvis.jpg",
         "file": "Gedimino pilis by Augustas Didzgalvis.jpg"
-      }
+      },
+      "count": 121,
+      "withHours": 35,
+      "withImg": 79
     },
     {
       "slug": "valletta",
-      "ready": false,
+      "ready": true,
       "country": "MT",
       "name": {
         "de": "Valletta",
@@ -1566,7 +1637,10 @@
         "lic": "CC BY 3.0",
         "page": "https://commons.wikimedia.org/wiki/File:Malta,_2010_-_panoramio_-_Bengt_Nyman_(23).jpg",
         "file": "Malta, 2010 - panoramio - Bengt Nyman (23).jpg"
-      }
+      },
+      "count": 71,
+      "withHours": 10,
+      "withImg": 56
     }
   ],
   "showcase": {
@@ -1683,19 +1757,19 @@
       }
     },
     "neighbourhoods": {
-      "city": "bordeaux",
+      "city": "kopenhagen",
       "name": {
-        "de": "Port de la Lune",
-        "tr": "Bordeaux, Port de la Lune",
-        "en": "Bordeaux, Port of the Moon"
+        "de": "Freistadt Christiania",
+        "tr": "Hristiyanya",
+        "en": "Freetown Christiania"
       },
       "img": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/La_Grosse_Cloche_%28Bordeaux%29.JPG",
+        "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Christiania_depuis_Notre_Sauveur.jpg/960px-Christiania_depuis_Notre_Sauveur.jpg",
         "w": 800,
-        "h": 1067,
-        "by": "Raptor-kev at French Wikipedia",
-        "lic": "Public domain",
-        "page": "https://commons.wikimedia.org/wiki/File:La_Grosse_Cloche_(Bordeaux).JPG"
+        "h": 1208,
+        "by": "Bruno Jargot",
+        "lic": "CC BY-SA 2.5",
+        "page": "https://commons.wikimedia.org/wiki/File:Christiania_depuis_Notre_Sauveur.jpg"
       }
     },
     "religion": {

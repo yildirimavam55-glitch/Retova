@@ -1,0 +1,3466 @@
+{
+ "slug": "riga",
+ "country": "LV",
+ "tz": "Europe/Riga",
+ "demo": false,
+ "name": {
+  "de": "Riga",
+  "tr": "Riga",
+  "en": "Riga"
+ },
+ "center": [
+  56.9516,
+  24.1083
+ ],
+ "pois": [
+  {
+   "id": "w45105364",
+   "name": {
+    "de": "Dom zu Riga",
+    "tr": "Riga Katedrali",
+    "en": "Riga Cathedral"
+   },
+   "lat": 56.9491,
+   "lon": 24.10482,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 98,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://doms.lv",
+   "wikidata": "Q1133059",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/2025_Riga_Cathedral_%2802%29.jpg/960px-2025_Riga_Cathedral_%2802%29.jpg",
+    "w": 800,
+    "h": 607,
+    "by": "Chris06",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2025_Riga_Cathedral_(02).jpg"
+   }
+  },
+  {
+   "id": "w87182656",
+   "name": {
+    "de": "Freiheitsdenkmal",
+    "tr": "Özgürlük Anıtı",
+    "en": "Freedom Monument"
+   },
+   "lat": 56.9515,
+   "lon": 24.11334,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 100,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q337179",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Freedom_Monument%2C_Riga_%2809.09.2022%29.01.jpg/960px-Freedom_Monument%2C_Riga_%2809.09.2022%29.01.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Nenea hartia",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Freedom_Monument,_Riga_(09.09.2022).01.jpg"
+   }
+  },
+  {
+   "id": "r1393926",
+   "name": {
+    "de": "Rigaer Schloss",
+    "tr": "Riga Kalesi",
+    "en": "Riga Castle"
+   },
+   "lat": 56.95104,
+   "lon": 24.10067,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 94,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q322183",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Riga_Pils_Latvia_%28cropped%29.jpg/960px-Riga_Pils_Latvia_%28cropped%29.jpg",
+    "w": 800,
+    "h": 480,
+    "by": "Jorge Franganillo",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Riga_Pils_Latvia_(cropped).jpg"
+   }
+  },
+  {
+   "id": "w45069779",
+   "name": {
+    "de": "Petrikirche",
+    "tr": "Svētā Pētera baznīca",
+    "en": "St. Peter's Church"
+   },
+   "lat": 56.94752,
+   "lon": 24.10936,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 96,
+   "visit": 30,
+   "hours": "Mo-Th, Su 10:00-18:00; Fr, Sa 10:00-22:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://svpetera.lv/",
+   "wikidata": "Q727809",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Iglesia_de_San_Pedro%2C_Riga%2C_Letonia%2C_2012-08-07%2C_DD_32.JPG/960px-Iglesia_de_San_Pedro%2C_Riga%2C_Letonia%2C_2012-08-07%2C_DD_32.JPG",
+    "w": 800,
+    "h": 1813,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Pedro,_Riga,_Letonia,_2012-08-07,_DD_32.JPG"
+   }
+  },
+  {
+   "id": "w87495471",
+   "name": {
+    "de": "Schwarzhäupterhaus",
+    "tr": "Melngalvju nams",
+    "en": "House of the Black Heads"
+   },
+   "lat": 56.94714,
+   "lon": 24.10691,
+   "cats": [
+    "monument"
+   ],
+   "pop": 100,
+   "visit": 25,
+   "hours": "Su-Th 10:00-17:00; Fr-Sa 10:00-16:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.melngalvjunams.lv/",
+   "wikidata": "Q74736",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/House_of_Blackheads_and_St._Peter%27s_Church_Tower%2C_Riga%2C_Latvia_-_Diliff.jpg/960px-House_of_Blackheads_and_St._Peter%27s_Church_Tower%2C_Riga%2C_Latvia_-_Diliff.jpg",
+    "w": 800,
+    "h": 563,
+    "by": "Diliff",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:House_of_Blackheads_and_St._Peter%27s_Church_Tower,_Riga,_Latvia_-_Diliff.jpg"
+   }
+  },
+  {
+   "id": "w171924063",
+   "name": {
+    "de": "St.-Jakobs-Kathedrale",
+    "tr": "St.James Katedrali, Riga",
+    "en": "St. James's Cathedral"
+   },
+   "lat": 56.95082,
+   "lon": 24.10472,
+   "cats": [
+    "religion"
+   ],
+   "pop": 86,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q654904",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Vistas_desde_la_iglesia_de_San_Pedro%2C_Riga%2C_Letonia%2C_2012-08-07%2C_DD_21_%28cropped%29.JPG/960px-Vistas_desde_la_iglesia_de_San_Pedro%2C_Riga%2C_Letonia%2C_2012-08-07%2C_DD_21_%28cropped%29.JPG",
+    "w": 800,
+    "h": 1204,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vistas_desde_la_iglesia_de_San_Pedro,_Riga,_Letonia,_2012-08-07,_DD_21_(cropped).JPG"
+   }
+  },
+  {
+   "id": "w87872119",
+   "name": {
+    "de": "Geburtskathedrale",
+    "tr": "Kristus Piedzimšanas pareizticīgo katedrāle",
+    "en": "Nativity Cathedral, Riga"
+   },
+   "lat": 56.95392,
+   "lon": 24.11561,
+   "cats": [
+    "religion"
+   ],
+   "pop": 82,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1550015",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/20250820_Geburtskathedrale_Riga_PXL_20250820_180306343.jpg/960px-20250820_Geburtskathedrale_Riga_PXL_20250820_180306343.jpg",
+    "w": 800,
+    "h": 602,
+    "by": "Granada",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20250820_Geburtskathedrale_Riga_PXL_20250820_180306343.jpg"
+   }
+  },
+  {
+   "id": "w92054399",
+   "name": {
+    "de": "Zentralmarkt",
+    "tr": "Centrāltirgus",
+    "en": "Central Market"
+   },
+   "lat": 56.94394,
+   "lon": 24.11666,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 84,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.rct.lv/",
+   "wikidata": "Q190670",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Mercado_Central%2C_Riga%2C_Letonia%2C_2012-08-07%2C_DD_01.JPG/960px-Mercado_Central%2C_Riga%2C_Letonia%2C_2012-08-07%2C_DD_01.JPG",
+    "w": 800,
+    "h": 382,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mercado_Central,_Riga,_Letonia,_2012-08-07,_DD_01.JPG"
+   }
+  },
+  {
+   "id": "r1307300",
+   "name": {
+    "de": "Katzenhaus",
+    "tr": "Kaķu nams",
+    "en": "Cat House"
+   },
+   "lat": 56.95018,
+   "lon": 24.10875,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 81,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2533242",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Building_in_Riga_4.JPG/960px-Building_in_Riga_4.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Horvat",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Building_in_Riga_4.JPG"
+   }
+  },
+  {
+   "id": "n4220818289",
+   "name": {
+    "de": "Schwedentor",
+    "tr": "Zviedru vārti",
+    "en": "Swedish Gate"
+   },
+   "lat": 56.95145,
+   "lon": 24.10638,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 75,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2660396",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Svenskporten_Riga.jpg/960px-Svenskporten_Riga.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Tahbepet",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Svenskporten_Riga.jpg"
+   }
+  },
+  {
+   "id": "w99789495",
+   "name": {
+    "de": "Alexander-Newski-Kirche (Riga)",
+    "tr": "Svētā labticīgā Aleksandra Ņevska pareizticīgo baznīca",
+    "en": "St. Alexander Nevsky Church"
+   },
+   "lat": 56.95603,
+   "lon": 24.12138,
+   "cats": [
+    "religion"
+   ],
+   "pop": 66,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2668017",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Alexander_Nevsky_Church.jpg/960px-Alexander_Nevsky_Church.jpg",
+    "w": 800,
+    "h": 583,
+    "by": "Persusha",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alexander_Nevsky_Church.jpg"
+   }
+  },
+  {
+   "id": "n4246679918",
+   "name": {
+    "de": "Museum Juden in Lettland",
+    "tr": "Jews in Latvia",
+    "en": "Jews in Latvia Museum"
+   },
+   "lat": 56.9564,
+   "lon": 24.11662,
+   "cats": [
+    "museum"
+   ],
+   "pop": 68,
+   "visit": 90,
+   "hours": "Su-Th 11:00-17:00",
+   "week": [
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.jewishmuseum.lv/",
+   "wikidata": "Q15978608",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Riga_Jewish_community_and_the_museum_building.jpg/960px-Riga_Jewish_community_and_the_museum_building.jpg",
+    "w": 800,
+    "h": 535,
+    "by": "JewsInLatvia",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Riga_Jewish_community_and_the_museum_building.jpg"
+   }
+  },
+  {
+   "id": "w38067795",
+   "name": {
+    "de": "Großer Friedhof",
+    "tr": "Rīgas Lielie kapi",
+    "en": "Great Cemetery"
+   },
+   "lat": 56.97172,
+   "lon": 24.14453,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 69,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3036898",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Great_Cemetery_Riga_06.jpg/960px-Great_Cemetery_Riga_06.jpg",
+    "w": 800,
+    "h": 521,
+    "by": "Nikodem Nijaki",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Cemetery_Riga_06.jpg"
+   }
+  },
+  {
+   "id": "n470042272",
+   "name": {
+    "de": "Lettisches Nationalmuseum für Naturkunde",
+    "tr": "Latvijas Nacionālais dabas muzejs",
+    "en": "Latvian National Museum of Natural History"
+   },
+   "lat": 56.94949,
+   "lon": 24.11811,
+   "cats": [
+    "museum"
+   ],
+   "pop": 63,
+   "visit": 90,
+   "hours": "Mo-Tu closed; We-Su 10:00-17:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.dabasmuzejs.gov.lv/",
+   "wikidata": "Q6497382",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Latvijas_Dabas_muzejs.JPG/960px-Latvijas_Dabas_muzejs.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Edgars Košovojs",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Latvijas_Dabas_muzejs.JPG"
+   }
+  },
+  {
+   "id": "w87493950",
+   "name": {
+    "de": "Mutter-Gottes-der-Schmerzen-Kirche",
+    "tr": "Rīgas Sāpju Dievmātes baznīca",
+    "en": "Our Lady of Sorrows Church"
+   },
+   "lat": 56.95029,
+   "lon": 24.10148,
+   "cats": [
+    "religion"
+   ],
+   "pop": 68,
+   "visit": 30,
+   "hours": "Mo closed; Tu-Su 10:00-13:00,14:00-19:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2672158",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Iglesia_de_Nuestra_Se%C3%B1ora_de_las_Lamentaciones%2C_Riga%2C_Letonia%2C_2012-08-07%2C_DD_01.JPG/960px-Iglesia_de_Nuestra_Se%C3%B1ora_de_las_Lamentaciones%2C_Riga%2C_Letonia%2C_2012-08-07%2C_DD_01.JPG",
+    "w": 800,
+    "h": 1226,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Nuestra_Se%C3%B1ora_de_las_Lamentaciones,_Riga,_Letonia,_2012-08-07,_DD_01.JPG"
+   }
+  },
+  {
+   "id": "r1590433",
+   "name": {
+    "de": "Wöhrmannscher Garten",
+    "tr": "Vērmanes dārzs",
+    "en": "Wöhrmann Garden"
+   },
+   "lat": 56.95143,
+   "lon": 24.11869,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 65,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1854781",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Vermanes_Garden_View.jpg",
+    "w": 800,
+    "h": 523,
+    "by": "UnknownUnknown",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Vermanes_Garden_View.jpg"
+   }
+  },
+  {
+   "id": "n12465076866",
+   "name": {
+    "de": "Lettisches Museum für Fotografie",
+    "tr": "Latvijas Fotogrāfijas muzejs",
+    "en": "Latvian Museum of Photography"
+   },
+   "lat": 56.95534,
+   "lon": 24.10417,
+   "cats": [
+    "museum"
+   ],
+   "pop": 59,
+   "visit": 90,
+   "hours": "We,Fr-Su 10:00-17:00; Th 12:00-19:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.rigamuz.lv/lfm/",
+   "wikidata": "Q2047244",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Latvijas_Fotogr%C4%81fijas_muzejs_2.JPG/960px-Latvijas_Fotogr%C4%81fijas_muzejs_2.JPG",
+    "w": 800,
+    "h": 1097,
+    "by": "Smig",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Latvijas_Fotogr%C4%81fijas_muzejs_2.JPG"
+   }
+  },
+  {
+   "id": "w151610925",
+   "name": {
+    "de": "St.-Franziskus-Kirche",
+    "tr": "Rīgas Svētā Franciska Romas katoļu baznīca",
+    "en": "St. Francis Church"
+   },
+   "lat": 56.94438,
+   "lon": 24.1367,
+   "cats": [
+    "religion"
+   ],
+   "pop": 61,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3409339",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Maskavas02.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Peterisvalkis",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Maskavas02.jpg"
+   }
+  },
+  {
+   "id": "n1907311602",
+   "name": {
+    "de": "Pharmaziemuseum",
+    "tr": "Farmācijas muzejs",
+    "en": "Pharmacy Museum"
+   },
+   "lat": 56.94851,
+   "lon": 24.11174,
+   "cats": [
+    "museum"
+   ],
+   "pop": 58,
+   "visit": 90,
+   "hours": "Tu-Sa 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.farmacijasmuzejs.lv/",
+   "wikidata": "Q3013764",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Museum_of_Pharmacy_in_Riga.JPG/960px-Museum_of_Pharmacy_in_Riga.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Alma Pater",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_of_Pharmacy_in_Riga.JPG"
+   }
+  },
+  {
+   "id": "n3733396425",
+   "name": {
+    "de": "Eckiges Haus",
+    "tr": "Stūra māja",
+    "en": "KGB Building \"Corner House\""
+   },
+   "lat": 56.95817,
+   "lon": 24.12421,
+   "cats": [
+    "museum"
+   ],
+   "pop": 73,
+   "visit": 90,
+   "hours": "Mo-Su 10:30-17:30",
+   "week": [
+    [
+     [
+      630,
+      1050
+     ]
+    ],
+    [
+     [
+      630,
+      1050
+     ]
+    ],
+    [
+     [
+      630,
+      1050
+     ]
+    ],
+    [
+     [
+      630,
+      1050
+     ]
+    ],
+    [
+     [
+      630,
+      1050
+     ]
+    ],
+    [
+     [
+      630,
+      1050
+     ]
+    ],
+    [
+     [
+      630,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://sturamaja.lv",
+   "wikidata": "Q4468975",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/2017-07-29-Corner_house_in_Riga-JonasR.jpg/960px-2017-07-29-Corner_house_in_Riga-JonasR.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "Jonas Rogowski",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2017-07-29-Corner_house_in_Riga-JonasR.jpg"
+   }
+  },
+  {
+   "id": "w87410112",
+   "name": {
+    "de": "Thorensberger Kirche",
+    "tr": "Torņakalna baznīca",
+    "en": "Church of Luther"
+   },
+   "lat": 56.92872,
+   "lon": 24.08718,
+   "cats": [
+    "religion"
+   ],
+   "pop": 62,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://luteradraudze.lv/",
+   "wikidata": "Q3405477",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Evangelick%C3%BD_luter%C3%A1nsk%C3%BD_kostel_pobl%C3%AD%C5%BE_%C5%BEelezn%C3%AD%C4%8Dn%C3%AD_stanice_Tornakalns.jpg/960px-Evangelick%C3%BD_luter%C3%A1nsk%C3%BD_kostel_pobl%C3%AD%C5%BE_%C5%BEelezn%C3%AD%C4%8Dn%C3%AD_stanice_Tornakalns.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Dezidor",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Evangelick%C3%BD_luter%C3%A1nsk%C3%BD_kostel_pobl%C3%AD%C5%BE_%C5%BEelezn%C3%AD%C4%8Dn%C3%AD_stanice_Tornakalns.jpg"
+   }
+  },
+  {
+   "id": "w87926206",
+   "name": {
+    "de": "Jesuskirche",
+    "tr": "Jēzus baznīca",
+    "en": "Church of Jesus"
+   },
+   "lat": 56.94158,
+   "lon": 24.12357,
+   "cats": [
+    "religion"
+   ],
+   "pop": 61,
+   "visit": 30,
+   "hours": "Tu, Th 12:00-18:00; We 09:30-15:00; Su 09:00-13:00",
+   "week": [
+    [],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      900
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      540,
+      780
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://jezusdraudze.lv/",
+   "wikidata": "Q2560713",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/2025_Jesus_Church_%28Riga%29_%2803%29.jpg/960px-2025_Jesus_Church_%28Riga%29_%2803%29.jpg",
+    "w": 800,
+    "h": 647,
+    "by": "Chris06",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2025_Jesus_Church_(Riga)_(03).jpg"
+   }
+  },
+  {
+   "id": "w129820711",
+   "name": {
+    "de": "Alte Kirche der Heiligen Gertrud",
+    "tr": "Vecā Ģertrūdes baznīca",
+    "en": "St. Gertrude Old Church"
+   },
+   "lat": 56.95796,
+   "lon": 24.12166,
+   "cats": [
+    "religion"
+   ],
+   "pop": 67,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2672165",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/St._Gertrude_Old_Church%2C_Riga.jpg/960px-St._Gertrude_Old_Church%2C_Riga.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Edgars Košovojs",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Gertrude_Old_Church,_Riga.jpg"
+   }
+  },
+  {
+   "id": "w87672838",
+   "name": {
+    "de": "Rīgas Jaunā Svētās Ģertrūdes baznīca",
+    "tr": "Rīgas Jaunā Svētās Ģertrūdes baznīca",
+    "en": "St. Gertrude New Church"
+   },
+   "lat": 56.96304,
+   "lon": 24.13646,
+   "cats": [
+    "religion"
+   ],
+   "pop": 60,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.jaunagertrudesdraudze.lv/",
+   "wikidata": "Q2084448",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/St._Gertrude_New_Church%2C_Riga.JPG/960px-St._Gertrude_New_Church%2C_Riga.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Edgars Košovojs",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Gertrude_New_Church,_Riga.JPG"
+   }
+  },
+  {
+   "id": "w1474841777",
+   "name": {
+    "de": "Museum des Rigaer Ghettos und des Holocausts in Lettland",
+    "tr": "Rīgas Geto un Latvijas Holokausta muzejs",
+    "en": "Riga Gheto and Latvian Holocaust museum"
+   },
+   "lat": 56.94131,
+   "lon": 24.11761,
+   "cats": [
+    "museum"
+   ],
+   "pop": 36,
+   "visit": 90,
+   "hours": "Su-Fr 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.rgm.lv",
+   "wikidata": "Q4306181",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Riga_Ghetto_museum_%284%29_b.jpg/960px-Riga_Ghetto_museum_%284%29_b.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Avner",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Riga_Ghetto_museum_(4)_b.jpg"
+   }
+  },
+  {
+   "id": "n1691772900",
+   "name": {
+    "de": "Laima Uhr",
+    "tr": "Laimas pulkstenis",
+    "en": "Laima Clock"
+   },
+   "lat": 56.95044,
+   "lon": 24.11198,
+   "cats": [
+    "monument"
+   ],
+   "pop": 64,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4507748",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Reloj_Laima%2C_Riga%2C_Letonia%2C_2012-08-07%2C_DD_01.JPG/960px-Reloj_Laima%2C_Riga%2C_Letonia%2C_2012-08-07%2C_DD_01.JPG",
+    "w": 800,
+    "h": 1313,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Reloj_Laima,_Riga,_Letonia,_2012-08-07,_DD_01.JPG"
+   }
+  },
+  {
+   "id": "w23903974",
+   "name": {
+    "de": "Siegespark",
+    "tr": "Uzvaras parks",
+    "en": "Victory Park"
+   },
+   "lat": 56.93868,
+   "lon": 24.08536,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 62,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4345252",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Pavasaris_uzvaras_parka_-_panoramio.jpg/960px-Pavasaris_uzvaras_parka_-_panoramio.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Dmitrijs Purgalvis",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pavasaris_uzvaras_parka_-_panoramio.jpg"
+   }
+  },
+  {
+   "id": "w45817525",
+   "name": {
+    "de": "Arsenal",
+    "tr": "Izstāžu zāle Arsenāls",
+    "en": "Arsenāls Exhibition Hall"
+   },
+   "lat": 56.9515,
+   "lon": 24.10412,
+   "cats": [
+    "museum"
+   ],
+   "pop": 54,
+   "visit": 90,
+   "hours": "closed",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.lnmm.lv/",
+   "wikidata": "Q4796493",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/The_old_arsenal_Riga.JPG/960px-The_old_arsenal_Riga.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "(WT-shared) Riggwelter at wts.wikivoyage",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_old_arsenal_Riga.JPG"
+   }
+  },
+  {
+   "id": "w117031634",
+   "name": {
+    "de": "Svētā Alberta baznīca",
+    "tr": "Svētā Alberta baznīca",
+    "en": "St. Albert's Church, Riga"
+   },
+   "lat": 56.93035,
+   "lon": 24.0688,
+   "cats": [
+    "religion"
+   ],
+   "pop": 57,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://albertadraudze.lv",
+   "wikidata": "Q7586756",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/R%C4%ABga%2C_Sv._Alberta_kato%C4%BCu_bazn%C4%ABca_2002-11-16.jpg/960px-R%C4%ABga%2C_Sv._Alberta_kato%C4%BCu_bazn%C4%ABca_2002-11-16.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "J. Sedols",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:R%C4%ABga,_Sv._Alberta_kato%C4%BCu_bazn%C4%ABca_2002-11-16.jpg"
+   }
+  },
+  {
+   "id": "w152238179",
+   "name": {
+    "de": "Kirche der Verkündigung Unserer Lieben Frau",
+    "tr": "Vissvētās Dievmātes pasludināšanas baznīca",
+    "en": "Annunciation of Our Most Holy Lady Church"
+   },
+   "lat": 56.94397,
+   "lon": 24.12307,
+   "cats": [
+    "religion"
+   ],
+   "pop": 60,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://pravoslavie.lv/index.php?newid=192",
+   "wikidata": "Q2072254",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/%D0%A6%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D1%8C_%D0%91%D0%BB%D0%B0%D0%B3%D0%BE%D0%B2%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D1%8F_%28%D0%A0%D0%B8%D0%B3%D0%B0%29.JPG/960px-%D0%A6%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D1%8C_%D0%91%D0%BB%D0%B0%D0%B3%D0%BE%D0%B2%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D1%8F_%28%D0%A0%D0%B8%D0%B3%D0%B0%29.JPG",
+    "w": 800,
+    "h": 1200,
+    "by": "User:Smig",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D1%8C_%D0%91%D0%BB%D0%B0%D0%B3%D0%BE%D0%B2%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D1%8F_(%D0%A0%D0%B8%D0%B3%D0%B0).JPG"
+   }
+  },
+  {
+   "id": "w1489445926",
+   "name": {
+    "de": "Martinskirche",
+    "tr": "Rīgas Mārtiņa Evaņģēliski luteriskā baznīca",
+    "en": "St. Martin's Church"
+   },
+   "lat": 56.95024,
+   "lon": 24.07189,
+   "cats": [
+    "religion"
+   ],
+   "pop": 55,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://martinadraudze.lv/",
+   "wikidata": "Q3405258",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Eva%C5%86%C4%A3%C4%93liski_Luterisk%C4%81_M%C4%81rti%C5%86a_bazn%C4%ABca.jpg/960px-Eva%C5%86%C4%A3%C4%93liski_Luterisk%C4%81_M%C4%81rti%C5%86a_bazn%C4%ABca.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Dezidor",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eva%C5%86%C4%A3%C4%93liski_Luterisk%C4%81_M%C4%81rti%C5%86a_bazn%C4%ABca.jpg"
+   }
+  },
+  {
+   "id": "n12239492855",
+   "name": {
+    "de": "Romana Sutas un Aleksandras Beļcovas muzejs",
+    "tr": "Romana Sutas un Aleksandras Beļcovas muzejs",
+    "en": "Museum of Romans Suta and Aleksandra Belcova"
+   },
+   "lat": 56.95406,
+   "lon": 24.11907,
+   "cats": [
+    "museum"
+   ],
+   "pop": 32,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://lnmm.gov.lv/romana-sutas-un-aleksandras-belcovas-muzejs",
+   "wikidata": "Q4306184",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Entrance_to_Romans_Sutas_and_Aleksandra_Be%C4%BCcovas_museum_at_Elizabetes_iela_57a_in_Riga.jpg/960px-Entrance_to_Romans_Sutas_and_Aleksandra_Be%C4%BCcovas_museum_at_Elizabetes_iela_57a_in_Riga.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Sinikka Halme",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Entrance_to_Romans_Sutas_and_Aleksandra_Be%C4%BCcovas_museum_at_Elizabetes_iela_57a_in_Riga.jpg"
+   }
+  },
+  {
+   "id": "w4394233",
+   "name": {
+    "de": "Kronwaldpark",
+    "tr": "Kronvalda parks",
+    "en": "Kronvalda parks"
+   },
+   "lat": 56.95604,
+   "lon": 24.10492,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 32,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4345233",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Riga_Kronvalda_parks_Rotonda_2.jpg/960px-Riga_Kronvalda_parks_Rotonda_2.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "VardeCe",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Riga_Kronvalda_parks_Rotonda_2.jpg"
+   }
+  },
+  {
+   "id": "w87775731",
+   "name": {
+    "de": "Peter-Paul Kirche",
+    "tr": "Svētā Pētera un Pāvila baznīca",
+    "en": "St. Peter and St. Paul Church"
+   },
+   "lat": 56.95508,
+   "lon": 24.10127,
+   "cats": [
+    "religion"
+   ],
+   "pop": 55,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3403080",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Citadel_Church.JPG/960px-Citadel_Church.JPG",
+    "w": 800,
+    "h": 1083,
+    "by": "Ghirlandajo",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Citadel_Church.JPG"
+   }
+  },
+  {
+   "id": "w157820969",
+   "name": {
+    "de": "Mentzendorffhaus",
+    "tr": "Mencendorfa nams",
+    "en": "Mentzendorff House"
+   },
+   "lat": 56.94676,
+   "lon": 24.10825,
+   "cats": [
+    "museum"
+   ],
+   "pop": 32,
+   "visit": 90,
+   "hours": "We-Su 11:00-17:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.rigamuz.lv/mn/",
+   "wikidata": "Q15219362",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/RigaMentzendorffhouse.JPG/960px-RigaMentzendorffhouse.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Boerkevitz at Dutch Wikipedia",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:RigaMentzendorffhouse.JPG"
+   }
+  },
+  {
+   "id": "n457061944",
+   "name": {
+    "de": "Lettisches Brandbekämpfungsmuseum",
+    "tr": "Latvijas Ugunsdzēsības muzejs",
+    "en": "Latvian fire fighting museum"
+   },
+   "lat": 56.96227,
+   "lon": 24.11214,
+   "cats": [
+    "museum"
+   ],
+   "pop": 45,
+   "visit": 90,
+   "hours": "Tu-Sa 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://muzejs.vugd.gov.lv/",
+   "wikidata": "Q4306427",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Fire_fighting_museum_-_panoramio.jpg/960px-Fire_fighting_museum_-_panoramio.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Laima Gūtmane (simka…",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fire_fighting_museum_-_panoramio.jpg"
+   }
+  },
+  {
+   "id": "n1190742833",
+   "name": {
+    "de": "Paula Stradiņš Medizinhistorisches Museum",
+    "tr": "Pauls Stradiņa Medicīnas vēstures muzejs",
+    "en": "Paul Stradins Museum of the History of Medicine"
+   },
+   "lat": 56.95705,
+   "lon": 24.10803,
+   "cats": [
+    "museum"
+   ],
+   "pop": 55,
+   "visit": 90,
+   "hours": "Tu-We, Fr-Sa 11:00-17:00; Th 11:00-19:00; Su 11:00-16:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://mvm.lv",
+   "wikidata": "Q4306334",
+   "img": null
+  },
+  {
+   "id": "w24008513",
+   "name": {
+    "de": "Arkadien-Park",
+    "tr": "Arkādijas parks",
+    "en": "Arcadia Park"
+   },
+   "lat": 56.93207,
+   "lon": 24.08555,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 30,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3069077",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Riga%2C_Ark%C4%81dijas_parks.jpg/960px-Riga%2C_Ark%C4%81dijas_parks.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Dezidor",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Riga,_Ark%C4%81dijas_parks.jpg"
+   }
+  },
+  {
+   "id": "w104407997",
+   "name": {
+    "de": "Auferstehungskirche",
+    "tr": "Augšāmcelšanās luterāņu baznīca",
+    "en": "Church of the Resurrection"
+   },
+   "lat": 56.97179,
+   "lon": 24.14595,
+   "cats": [
+    "religion"
+   ],
+   "pop": 46,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5118036",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/Latvia%2C_Riga%2C_Klus%C4%81_Street%2C_2_-_Riga_Great_Cemetery_WMID1767918795651.jpg",
+    "w": 800,
+    "h": 536,
+    "by": "kloflins",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Latvia,_Riga,_Klus%C4%81_Street,_2_-_Riga_Great_Cemetery_WMID1767918795651.jpg"
+   }
+  },
+  {
+   "id": "w157821178",
+   "name": {
+    "de": "Reformationskirche",
+    "tr": "Reformātu baznīca",
+    "en": "Reformed Church of Riga"
+   },
+   "lat": 56.94642,
+   "lon": 24.11037,
+   "cats": [
+    "religion"
+   ],
+   "pop": 30,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11746094",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Reformed_Church_in_Riga01.JPG/960px-Reformed_Church_in_Riga01.JPG",
+    "w": 800,
+    "h": 1200,
+    "by": "Alma Pater",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Reformed_Church_in_Riga01.JPG"
+   }
+  },
+  {
+   "id": "w727332005",
+   "name": {
+    "de": "Esplanade",
+    "tr": "Esplanāde",
+    "en": "Esplanāde"
+   },
+   "lat": 56.95431,
+   "lon": 24.11364,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 30,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1368285",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Ryga.2007-08-09.jpg/960px-Ryga.2007-08-09.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Original uploader was Algėrds at bat-smg.wikipedia",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ryga.2007-08-09.jpg"
+   }
+  },
+  {
+   "id": "n1066510481",
+   "name": {
+    "de": "Dzegužkalns",
+    "tr": "Dzegužkalns",
+    "en": "Dzegužkalns"
+   },
+   "lat": 56.96226,
+   "lon": 24.06956,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 28,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4160761",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Dzegu%C5%BEkalna_parks.jpg/960px-Dzegu%C5%BEkalna_parks.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Evita wiki",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dzegu%C5%BEkalna_parks.jpg"
+   }
+  },
+  {
+   "id": "n1160803251",
+   "name": {
+    "de": "Rigaer Jugendstilzentrum",
+    "tr": "Rīgas Jūgendstila centrs",
+    "en": "Riga Art Nouveau Centre"
+   },
+   "lat": 56.95961,
+   "lon": 24.10852,
+   "cats": [
+    "museum"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://jugendstils.riga.lv/",
+   "wikidata": "Q51032428",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Alberta_iela_12_Riga.jpg/960px-Alberta_iela_12_Riga.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Sinikka Halme",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alberta_iela_12_Riga.jpg"
+   }
+  },
+  {
+   "id": "n5954279709",
+   "name": {
+    "de": "Krišjāņa Barona muzejs",
+    "tr": "Krišjāņa Barona muzejs",
+    "en": "Krišjānis Barons Memorial Museum"
+   },
+   "lat": 56.95137,
+   "lon": 24.12123,
+   "cats": [
+    "museum"
+   ],
+   "pop": 47,
+   "visit": 90,
+   "hours": "Mo-Tu closed; We 13:00-19:00; Th-Su 11:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      780,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://memorialiemuzeji.lv/museums/krisjana-barona-muzejs/",
+   "wikidata": "Q6438644",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/RigaBarona3Muzejs.jpg/960px-RigaBarona3Muzejs.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Egilus",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:RigaBarona3Muzejs.jpg"
+   }
+  },
+  {
+   "id": "n11514537294",
+   "name": {
+    "de": "Jāņa Akuratera muzejs",
+    "tr": "Jāņa Akuratera muzejs",
+    "en": "The Janis Akuraters Museum"
+   },
+   "lat": 56.92929,
+   "lon": 24.08142,
+   "cats": [
+    "museum"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": "Tu-Sa 11:00-18:00; Jun-Aug We 12:00-19:00; Su-Mo off",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://memorialiemuzeji.lv/museums/jana-akuratera-muzejs/",
+   "wikidata": "Q4306206",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Akuratera_Museum.jpg/960px-Akuratera_Museum.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "MairaVal",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Akuratera_Museum.jpg"
+   }
+  },
+  {
+   "id": "w426317945",
+   "name": {
+    "de": "Āgenskalna tirgus",
+    "tr": "Āgenskalna tirgus",
+    "en": "Āgenskalns Market"
+   },
+   "lat": 56.93596,
+   "lon": 24.07242,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 54,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.agenskalnatirgus.lv/",
+   "wikidata": "Q25389520",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Nomet%C5%86u_iela_64-7.JPG/960px-Nomet%C5%86u_iela_64-7.JPG",
+    "w": 800,
+    "h": 527,
+    "by": "Texaner",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nomet%C5%86u_iela_64-7.JPG"
+   }
+  },
+  {
+   "id": "w1419373599",
+   "name": {
+    "de": "Basteiberg Park",
+    "tr": "Bastejkalna parks",
+    "en": "Bastejkalns Park"
+   },
+   "lat": 56.95162,
+   "lon": 24.11056,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 57,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q810581",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Riga%2C_park_v_centru_m%C4%9Bsta_%284%29.jpg/960px-Riga%2C_park_v_centru_m%C4%9Bsta_%284%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Dezidor",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Riga,_park_v_centru_m%C4%9Bsta_(4).jpg"
+   }
+  },
+  {
+   "id": "w92054276",
+   "name": {
+    "de": "Rīgas Horālā sinagoga",
+    "tr": "Rīgas Horālā sinagoga",
+    "en": "Rīgas Horālā sinagoga"
+   },
+   "lat": 56.9424,
+   "lon": 24.12632,
+   "cats": [
+    "history"
+   ],
+   "pop": 54,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1846204",
+   "img": null
+  },
+  {
+   "id": "n382382211",
+   "name": {
+    "de": "Museum der Barrikaden von 1991",
+    "tr": "1991. gada barikāžu muzejs",
+    "en": "Museum of barricaces of 1991"
+   },
+   "lat": 56.94859,
+   "lon": 24.10588,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Mo-Sa 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "http://barikades.lv",
+   "wikidata": "Q59504500",
+   "img": null
+  },
+  {
+   "id": "w4394232",
+   "name": {
+    "de": "Viesturs-Garten",
+    "tr": "Viestura dārzs",
+    "en": "Viestura dārzs"
+   },
+   "lat": 56.96374,
+   "lon": 24.10091,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4404484",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Viesturdarzs_dikis_Riga.JPG/960px-Viesturdarzs_dikis_Riga.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Viesturdarzs_dikis_Riga.JPG"
+   }
+  },
+  {
+   "id": "w493041111",
+   "name": {
+    "de": "Ziedoņdārzs",
+    "tr": "Ziedoņdārzs",
+    "en": "Ziedoņdārzs"
+   },
+   "lat": 56.95647,
+   "lon": 24.14013,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4191796",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Ziedo%C5%86d%C4%81rzs_01.JPG/960px-Ziedo%C5%86d%C4%81rzs_01.JPG",
+    "w": 800,
+    "h": 577,
+    "by": "Evita wiki",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ziedo%C5%86d%C4%81rzs_01.JPG"
+   }
+  },
+  {
+   "id": "w117031647",
+   "name": {
+    "de": "Svētā Jāzepa katoļu baznīca",
+    "tr": "Svētā Jāzepa katoļu baznīca",
+    "en": "Svētā Jāzepa katoļu baznīca"
+   },
+   "lat": 56.96306,
+   "lon": 24.06805,
+   "cats": [
+    "religion"
+   ],
+   "pop": 38,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7589104",
+   "img": null
+  },
+  {
+   "id": "w114615088",
+   "name": {
+    "de": "Kristus Evanģēliski luteriskā baznīca",
+    "tr": "Kristus Evanģēliski luteriskā baznīca",
+    "en": "Kristus Evanģēliski luteriskā baznīca"
+   },
+   "lat": 56.96879,
+   "lon": 24.13741,
+   "cats": [
+    "religion"
+   ],
+   "pop": 39,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://kristusdraudze.lelb.lv",
+   "wikidata": "Q5116832",
+   "img": null
+  },
+  {
+   "id": "n3318331078",
+   "name": {
+    "de": "Schokoladenmuseum",
+    "tr": "Šokolādes muzejs",
+    "en": "Chocolate Museum"
+   },
+   "lat": 56.96308,
+   "lon": 24.13169,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.laimasokoladesmuzejs.lv",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3815198372",
+   "name": {
+    "de": "Latvenergo Enerģētikas muzeja krātuves",
+    "tr": "Latvenergo Enerģētikas muzeja krātuves",
+    "en": "Latvenergo Enerģētikas muzeja krātuves"
+   },
+   "lat": 56.96632,
+   "lon": 24.09383,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://latvenergo.lv/lat/korporativa_sociala_atbildiba/energetikas_muzejs/muzeja_kratuves_riga/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4692383589",
+   "name": {
+    "de": "Okeānijas salu mākslas muzejs",
+    "tr": "Okeānijas salu mākslas muzejs",
+    "en": "Museum of Pacific and Oceanic Arts"
+   },
+   "lat": 56.96137,
+   "lon": 24.10217,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "We, Fr 17:00-19:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      1020,
+      1140
+     ]
+    ],
+    [],
+    [
+     [
+      1020,
+      1140
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://pacificarts.eu/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4803432121",
+   "name": {
+    "de": "Cosmos Ilūziju Muzejs",
+    "tr": "Cosmos Ilūziju Muzejs",
+    "en": "Cosmos Ilūziju Muzejs"
+   },
+   "lat": 56.9489,
+   "lon": 24.10352,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Su 11:00-21:00",
+   "week": [
+    [
+     [
+      660,
+      1260
+     ]
+    ],
+    [
+     [
+      660,
+      1260
+     ]
+    ],
+    [
+     [
+      660,
+      1260
+     ]
+    ],
+    [
+     [
+      660,
+      1260
+     ]
+    ],
+    [
+     [
+      660,
+      1260
+     ]
+    ],
+    [
+     [
+      660,
+      1260
+     ]
+    ],
+    [
+     [
+      660,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.iluzijumuzejs.lv/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4804651769",
+   "name": {
+    "de": "RIXC",
+    "tr": "RIXC",
+    "en": "RIXC"
+   },
+   "lat": 56.96161,
+   "lon": 24.11003,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://rixc.org",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6043727182",
+   "name": {
+    "de": "Aleksandra Čaka memoriālais dzīvoklis - muzejs",
+    "tr": "Aleksandra Čaka memoriālais dzīvoklis - muzejs",
+    "en": "Aleksandrs Čaks museum"
+   },
+   "lat": 56.95243,
+   "lon": 24.1287,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.cakamuzejs.lv/",
+   "wikidata": "Q59504515",
+   "img": null
+  },
+  {
+   "id": "n6815988866",
+   "name": {
+    "de": "Cepures pasaule",
+    "tr": "Cepures pasaule",
+    "en": "Cepures pasaule"
+   },
+   "lat": 56.96026,
+   "lon": 24.10132,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://worldhat.net/",
+   "wikidata": "Q72793426",
+   "img": null
+  },
+  {
+   "id": "n7116367585",
+   "name": {
+    "de": "Rakstniecības un mūzikas muzejs",
+    "tr": "Rakstniecības un mūzikas muzejs",
+    "en": "Rakstniecības un mūzikas muzejs"
+   },
+   "lat": 56.95842,
+   "lon": 24.0667,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://lnrmm.gov.lv/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n8118627919",
+   "name": {
+    "de": "Mystero",
+    "tr": "Mystero",
+    "en": "Mystero"
+   },
+   "lat": 56.92801,
+   "lon": 24.09133,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://mystero.lv/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n8402599405",
+   "name": {
+    "de": "RSU Anatomijas muzejs",
+    "tr": "RSU Anatomijas muzejs",
+    "en": "RSU Anatomy Museum"
+   },
+   "lat": 56.95779,
+   "lon": 24.09969,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu-We, Fr-Sa 11:00-18:00; Th 13:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      780,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://am.rsu.lv",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n8421296266",
+   "name": {
+    "de": "LU Muzeja Frīdriha Candera un Latvijas astronomijas kolekcija",
+    "tr": "LU Muzeja Frīdriha Candera un Latvijas astronomijas kolekcija",
+    "en": "LU Muzeja Frīdriha Candera un Latvijas astronomijas kolekcija"
+   },
+   "lat": 56.95083,
+   "lon": 24.11578,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.lu.lv/muzejs/kolekcijas/fridriha-candera-un-latvijas-astronomijas-kolekcija/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n9888110318",
+   "name": {
+    "de": "Rīgas Kino muzejs",
+    "tr": "Rīgas Kino muzejs",
+    "en": "Riga Film Museum"
+   },
+   "lat": 56.96655,
+   "lon": 24.13517,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu-Fr 11:00-18:00; Th 11:00-20:00; Sa 11:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.kinomuzejs.lv",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n10708618306",
+   "name": {
+    "de": "TUR telpa",
+    "tr": "TUR telpa",
+    "en": "TUR telpa"
+   },
+   "lat": 56.96416,
+   "lon": 24.13475,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "We-Sa 17:00-22:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      1020,
+      1320
+     ]
+    ],
+    [
+     [
+      1020,
+      1320
+     ]
+    ],
+    [
+     [
+      1020,
+      1320
+     ]
+    ],
+    [
+     [
+      1020,
+      1320
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://turtelpa.lv/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n10729625605",
+   "name": {
+    "de": "Pilot",
+    "tr": "Pilot",
+    "en": "Pilot"
+   },
+   "lat": 56.94901,
+   "lon": 24.11007,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu-Sa 12:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.lma.lv/akademija/pilot",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n11052683705",
+   "name": {
+    "de": "Lielā zāle",
+    "tr": "Lielā zāle",
+    "en": "Lielā zāle"
+   },
+   "lat": 56.96222,
+   "lon": 24.11798,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12595159686",
+   "name": {
+    "de": "Video Game Museum",
+    "tr": "Video Game Museum",
+    "en": "Video Game Museum"
+   },
+   "lat": 56.95522,
+   "lon": 24.12891,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Sa 10:00-20:00; Su 11:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://vgm.lv/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w24008955",
+   "name": {
+    "de": "Jaunatnes dārzs",
+    "tr": "Jaunatnes dārzs",
+    "en": "Jaunatnes garden"
+   },
+   "lat": 56.94025,
+   "lon": 24.069,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20562041",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Jaunatnes_d%C4%81rzs_%282%29.jpg/960px-Jaunatnes_d%C4%81rzs_%282%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Olgerts V",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jaunatnes_d%C4%81rzs_(2).jpg"
+   }
+  },
+  {
+   "id": "w24594356",
+   "name": {
+    "de": "Unabhängigkeitsplatz",
+    "tr": "Neatkarības laukums",
+    "en": "Independence Square"
+   },
+   "lat": 56.9523,
+   "lon": 24.10435,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18857369",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Jekaba_laukums_%28Riga%29.JPG/960px-Jekaba_laukums_%28Riga%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Voll",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jekaba_laukums_(Riga).JPG"
+   }
+  },
+  {
+   "id": "w41213127",
+   "name": {
+    "de": "Māras dārzs",
+    "tr": "Māras dārzs",
+    "en": "Māras pond"
+   },
+   "lat": 56.9301,
+   "lon": 24.0789,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15219408",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/M%C4%81ras_d%C4%AB%C4%B7is_ar_M%C4%81rup%C4%ABtes_izteku_R%C4%ABg%C4%81.jpg/960px-M%C4%81ras_d%C4%AB%C4%B7is_ar_M%C4%81rup%C4%ABtes_izteku_R%C4%ABg%C4%81.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "J. Sedols",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C4%81ras_d%C4%AB%C4%B7is_ar_M%C4%81rup%C4%ABtes_izteku_R%C4%ABg%C4%81.jpg"
+   }
+  },
+  {
+   "id": "w87410111",
+   "name": {
+    "de": "Lettisches Museum für Eisenbahngeschichte",
+    "tr": "Latvijas dzelzceļa vēstures muzejs",
+    "en": "Latvian Railway History Museum"
+   },
+   "lat": 56.94093,
+   "lon": 24.09454,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu-We,Fr-Sa 10:00-17:00; Th 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w87493995",
+   "name": {
+    "de": "Lettisches Kriegsmuseum",
+    "tr": "Latvijas kara muzejs",
+    "en": "Latvian War Museum"
+   },
+   "lat": 56.95118,
+   "lon": 24.10835,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "We-Su 10:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q140421091",
+   "img": null
+  },
+  {
+   "id": "w87971760",
+   "name": {
+    "de": "Lettisches Nationales Kunstmuseum",
+    "tr": "Latvijas Nacionālais Mākslas muzejs",
+    "en": "The Latvian National Museum of Art"
+   },
+   "lat": 56.95578,
+   "lon": 24.11307,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu-Th 10:00-18:00; Fr 10:00-20:00; Sa-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q59504544",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Latvijas_Nacion%C4%81lais_m%C4%81kslas_muzejs_%28LNMM%29.jpg/960px-Latvijas_Nacion%C4%81lais_m%C4%81kslas_muzejs_%28LNMM%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Juriskraulis",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Latvijas_Nacion%C4%81lais_m%C4%81kslas_muzejs_(LNMM).jpg"
+   }
+  },
+  {
+   "id": "w164291461",
+   "name": {
+    "de": "Raiņa un Aspazijas muzejs",
+    "tr": "Raiņa un Aspazijas muzejs",
+    "en": "Raiņa un Aspazijas muzejs"
+   },
+   "lat": 56.95917,
+   "lon": 24.124,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu-Sa 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w165792285",
+   "name": {
+    "de": "Žaņa Lipkes memoriāls",
+    "tr": "Žaņa Lipkes memoriāls",
+    "en": "Žaņa Lipkes memoriāls"
+   },
+   "lat": 56.95402,
+   "lon": 24.08464,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu-We 12:00-18:00; Th 12:00-20:00; Fr-Sa 12:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://lipke.lv/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w205121940",
+   "name": {
+    "de": "Eduarda Smiļģa Teātra muzejs",
+    "tr": "Eduarda Smiļģa Teātra muzejs",
+    "en": "Eduards Smiļģis place of residence"
+   },
+   "lat": 56.93748,
+   "lon": 24.07557,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "We-Sa 11:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.teatramuzejs.lv/",
+   "wikidata": "Q56024886",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/R%C4%ABga%2C_Te%C4%81tra_muzejs_2002-04-27_-_panoramio.jpg/960px-R%C4%ABga%2C_Te%C4%81tra_muzejs_2002-04-27_-_panoramio.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "J. Sedols",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:R%C4%ABga,_Te%C4%81tra_muzejs_2002-04-27_-_panoramio.jpg"
+   }
+  },
+  {
+   "id": "w206689189",
+   "name": {
+    "de": "Berga bazārs",
+    "tr": "Berga bazārs",
+    "en": "Berga bazārs"
+   },
+   "lat": 56.95037,
+   "lon": 24.12283,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 17,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20399575",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Elizabetes_iela_85-2.JPG/960px-Elizabetes_iela_85-2.JPG",
+    "w": 800,
+    "h": 1330,
+    "by": "Texaner",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Elizabetes_iela_85-2.JPG"
+   }
+  },
+  {
+   "id": "r1400235",
+   "name": {
+    "de": "Kobes dārzs",
+    "tr": "Kobes dārzs",
+    "en": "Kobes dārzs"
+   },
+   "lat": 56.93682,
+   "lon": 24.06658,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20403342",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Kobes_d%C4%81rzs_%282%29.jpg/960px-Kobes_d%C4%81rzs_%282%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Olgerts V",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kobes_d%C4%81rzs_(2).jpg"
+   }
+  },
+  {
+   "id": "r9248240",
+   "name": {
+    "de": "Kunstmuseum Rigaer Börse",
+    "tr": "Mākslas muzejs \"Rīgas Birža\"",
+    "en": "Art Museum \"Riga Bourse\""
+   },
+   "lat": 56.95008,
+   "lon": 24.10489,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu-Th,Sa-Su 10:00-18:00; Fr 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q56052228",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Kunstmuseum_Rigaer_B%C3%B6rse_20220628_%282%29.JPG/960px-Kunstmuseum_Rigaer_B%C3%B6rse_20220628_%282%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Hajotthu",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kunstmuseum_Rigaer_B%C3%B6rse_20220628_(2).JPG"
+   }
+  },
+  {
+   "id": "w4394231",
+   "name": {
+    "de": "Washingtonplatz",
+    "tr": "Vašingtona laukums",
+    "en": "Washington Square"
+   },
+   "lat": 56.96224,
+   "lon": 24.09928,
+   "cats": [
+    "park",
+    "nature",
+    "quarter"
+   ],
+   "pop": 11,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q86003871",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Va%C5%A1ingtona_laukums_%283%29.jpg/960px-Va%C5%A1ingtona_laukums_%283%29.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Olgerts V",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Va%C5%A1ingtona_laukums_(3).jpg"
+   }
+  },
+  {
+   "id": "w26747169",
+   "name": {
+    "de": "Klusais dārzs",
+    "tr": "Klusais dārzs",
+    "en": "Klusais dārzs"
+   },
+   "lat": 56.94281,
+   "lon": 24.13887,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 11,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16359971",
+   "img": null
+  },
+  {
+   "id": "n3737876875",
+   "name": {
+    "de": "Rīgas panorāma",
+    "tr": "Rīgas panorāma",
+    "en": "Riga Panorama"
+   },
+   "lat": 56.9432,
+   "lon": 24.12193,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.panoramariga.lv",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w232571355",
+   "name": {
+    "de": "St. Jacob's Cemetery",
+    "tr": "Jēkaba kapi",
+    "en": "St. Jacob's Cemetery"
+   },
+   "lat": 56.9694,
+   "lon": 24.13817,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q118456993",
+   "img": null
+  }
+ ],
+ "fingerprint": "8af445229488",
+ "updated": "2026-11-29"
+}

@@ -1,0 +1,3338 @@
+{
+ "slug": "zagreb",
+ "country": "HR",
+ "tz": "Europe/Zagreb",
+ "demo": false,
+ "name": {
+  "de": "Zagreb",
+  "tr": "Zagreb",
+  "en": "Zagreb"
+ },
+ "center": [
+  45.8091,
+  15.9764
+ ],
+ "pois": [
+  {
+   "id": "w101182644",
+   "name": {
+    "de": "Kathedrale der Himmelfahrt der seligen Jungfrau Maria und der heiligen Stephan und Ladislaus",
+    "tr": "Zagreb Katedrali",
+    "en": "Cathedral of the Assumption of Mary"
+   },
+   "lat": 45.81448,
+   "lon": 15.97987,
+   "cats": [
+    "religion"
+   ],
+   "pop": 100,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q312220",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Z%C3%A1h%C5%99eb%2C_katedr%C3%A1la_1.jpg/960px-Z%C3%A1h%C5%99eb%2C_katedr%C3%A1la_1.jpg",
+    "w": 800,
+    "h": 1100,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Z%C3%A1h%C5%99eb,_katedr%C3%A1la_1.jpg"
+   }
+  },
+  {
+   "id": "n1396431169",
+   "name": {
+    "de": "Museum der zerbrochenen Beziehungen",
+    "tr": "Muzej prekinutih veza",
+    "en": "Museum of Broken Relationships"
+   },
+   "lat": 45.81497,
+   "lon": 15.97353,
+   "cats": [
+    "museum"
+   ],
+   "pop": 94,
+   "visit": 90,
+   "hours": "Jun-Sep Mo-Su 09:00-22:00; Oct-May Mo-Su 09:00-21:00; PH off",
+   "week": [
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://brokenships.com/",
+   "wikidata": "Q1954595",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Museum_of_Broken_Relationships_Zagreb_2012.jpg",
+    "w": 800,
+    "h": 1232,
+    "by": "Waerfelu",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_of_Broken_Relationships_Zagreb_2012.jpg"
+   }
+  },
+  {
+   "id": "w734790615",
+   "name": {
+    "de": "St.-Markus-Kirche",
+    "tr": "crkva svetog Marka evanđelista",
+    "en": "St. Mark's Church"
+   },
+   "lat": 45.81639,
+   "lon": 15.97367,
+   "cats": [
+    "religion"
+   ],
+   "pop": 93,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1637186",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Zagreb_Church_of_St._Mark_%2834411766366%29.jpg/960px-Zagreb_Church_of_St._Mark_%2834411766366%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Jorge Franganillo",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zagreb_Church_of_St._Mark_(34411766366).jpg"
+   }
+  },
+  {
+   "id": "w311979823",
+   "name": {
+    "de": "Zoo Zagreb",
+    "tr": "Zoološki vrt grada Zagreba",
+    "en": "Zagreb Zoo"
+   },
+   "lat": 45.82196,
+   "lon": 16.02189,
+   "cats": [
+    "park"
+   ],
+   "pop": 81,
+   "visit": 45,
+   "hours": "Jan,Nov,Dec 09:00-16:00; Feb 09:00-17:00; Mar,Oct 09:00-18:00; Apr,Sep 09:00-19:00; May-Aug 09:00-20:00",
+   "week": [
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://zoo.hr/",
+   "wikidata": "Q220113",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Maksimir_zoo_entrance.jpg/960px-Maksimir_zoo_entrance.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Janjko",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Maksimir_zoo_entrance.jpg"
+   }
+  },
+  {
+   "id": "w618782388",
+   "name": {
+    "de": "Mimara-Museum",
+    "tr": "Muzej Mimara",
+    "en": "Mimara Museum"
+   },
+   "lat": 45.8082,
+   "lon": 15.96684,
+   "cats": [
+    "museum"
+   ],
+   "pop": 83,
+   "visit": 90,
+   "hours": "Mo-Sa 10:00-18:00 \"zadnji ulazak sat vremena prije zatvaranja\"; PH off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.mimara.hr/",
+   "wikidata": "Q1936046",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Mimara_Museum%2C_Zagreb_02.jpg/960px-Mimara_Museum%2C_Zagreb_02.jpg",
+    "w": 800,
+    "h": 464,
+    "by": "Bernard Gagnon",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mimara_Museum,_Zagreb_02.jpg"
+   }
+  },
+  {
+   "id": "w897965996",
+   "name": {
+    "de": "Standseilbahn Zagreb",
+    "tr": "Zagrebačka uspinjača",
+    "en": "Zagreb Funicular"
+   },
+   "lat": 45.81422,
+   "lon": 15.97309,
+   "cats": [
+    "monument"
+   ],
+   "pop": 83,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q583140",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Cablecar_and_tower_of_Lotrscak%2C_Zagreb%2C_Croatia.jpg/960px-Cablecar_and_tower_of_Lotrscak%2C_Zagreb%2C_Croatia.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Perun",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cablecar_and_tower_of_Lotrscak,_Zagreb,_Croatia.jpg"
+   }
+  },
+  {
+   "id": "n325705511",
+   "name": {
+    "de": "Kroatisches Naturkundemuseum",
+    "tr": "Hrvatski prirodoslovni muzej",
+    "en": "Croatian Natural History Museum"
+   },
+   "lat": 45.81716,
+   "lon": 15.97225,
+   "cats": [
+    "museum"
+   ],
+   "pop": 73,
+   "visit": 90,
+   "hours": "Tu-We,Fr 10:00-17:00; Th 10:00-20:00; Sa 10:00-19:00; Su 10:00-13:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.hpm.hr/",
+   "wikidata": "Q8366704",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Hrvatski_prirodoslovni_muzej.jpg/960px-Hrvatski_prirodoslovni_muzej.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Suradnik13",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hrvatski_prirodoslovni_muzej.jpg"
+   }
+  },
+  {
+   "id": "w392439336",
+   "name": {
+    "de": "Kunstpavillon Zagreb",
+    "tr": "Umjetnički paviljon",
+    "en": "Art pavilion in Zagreb"
+   },
+   "lat": 45.80708,
+   "lon": 15.97863,
+   "cats": [
+    "museum"
+   ],
+   "pop": 79,
+   "visit": 90,
+   "hours": "Tu-Th,Sa-Su 11:00-20:00; Fr 11:00-21:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1260
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.umjetnicki-paviljon.hr/",
+   "wikidata": "Q391613",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Umj-paviljon_01.jpg/960px-Umj-paviljon_01.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Bobonajbolji",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Umj-paviljon_01.jpg"
+   }
+  },
+  {
+   "id": "w35866855",
+   "name": {
+    "de": "Botanischer Garten",
+    "tr": "Botanički vrt",
+    "en": "Zagreb Botanical Garden"
+   },
+   "lat": 45.80484,
+   "lon": 15.97173,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 73,
+   "visit": 60,
+   "hours": "Mo-Tu 09:00-14:30; We-Su 09:00-19:00; Nov-Mar off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://botanickivrt.biol.pmf.hr/",
+   "wikidata": "Q894661",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Jardin_botanique_de_Zagreb%2C_Pavillon.jpg/960px-Jardin_botanique_de_Zagreb%2C_Pavillon.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Jeabapt",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jardin_botanique_de_Zagreb,_Pavillon.jpg"
+   }
+  },
+  {
+   "id": "w97165324",
+   "name": {
+    "de": "Serbisch-orthodoxe Kathedrale in Zagreb",
+    "tr": "Saborna crkva Preobraženja Gospodnjeg",
+    "en": "Cathedral of the Transfiguration of the Lord"
+   },
+   "lat": 45.81262,
+   "lon": 15.9741,
+   "cats": [
+    "religion"
+   ],
+   "pop": 76,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://mitropolija-zagrebacka.org/",
+   "wikidata": "Q1275381",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Z%C3%A1h%C5%99eb%2C_pravoslavn%C3%BD_chr%C3%A1m_4.jpg/960px-Z%C3%A1h%C5%99eb%2C_pravoslavn%C3%BD_chr%C3%A1m_4.jpg",
+    "w": 800,
+    "h": 615,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Z%C3%A1h%C5%99eb,_pravoslavn%C3%BD_chr%C3%A1m_4.jpg"
+   }
+  },
+  {
+   "id": "w289508936",
+   "name": {
+    "de": "Herz-Jesu-Basilika",
+    "tr": "İsa'nın Kalbi Bazilikası, Zagreb",
+    "en": "Basilica of the Heart of Jesus, Zagreb"
+   },
+   "lat": 45.8089,
+   "lon": 15.98241,
+   "cats": [
+    "religion"
+   ],
+   "pop": 71,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.zupa-presvetog-srca-isusova.hr/",
+   "wikidata": "Q18889320",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Bazilika_Srca_Isusovog%2C_Zagreb.jpg/960px-Bazilika_Srca_Isusovog%2C_Zagreb.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Suradnik13",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bazilika_Srca_Isusovog,_Zagreb.jpg"
+   }
+  },
+  {
+   "id": "w477588594",
+   "name": {
+    "de": "Zagrebačka džamija",
+    "tr": "Zagreb Camii",
+    "en": "Zagreb Mosque"
+   },
+   "lat": 45.79123,
+   "lon": 16.01149,
+   "cats": [
+    "religion"
+   ],
+   "pop": 77,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q8064464",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Zagreba%C4%8Dka_d%C5%BEamija_%281987.%29_01.jpg/960px-Zagreba%C4%8Dka_d%C5%BEamija_%281987.%29_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Baltabar",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zagreba%C4%8Dka_d%C5%BEamija_(1987.)_01.jpg"
+   }
+  },
+  {
+   "id": "n10228334563",
+   "name": {
+    "de": "Muzej grada Zagreba",
+    "tr": "Muzej grada Zagreba",
+    "en": "Zagreb City Museum"
+   },
+   "lat": 45.81858,
+   "lon": 15.97502,
+   "cats": [
+    "museum"
+   ],
+   "pop": 72,
+   "visit": 90,
+   "hours": "Tu-Sa 10:00-18:00; Su 10:00-14:00; PH off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://mgz.hr",
+   "wikidata": "Q2618426",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Muzej_grada_Zagreba_-_Opaticka.jpg/960px-Muzej_grada_Zagreba_-_Opaticka.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Suradnik13",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Muzej_grada_Zagreba_-_Opaticka.jpg"
+   }
+  },
+  {
+   "id": "n11963333313",
+   "name": {
+    "de": "Kaptol",
+    "tr": "Kaptol",
+    "en": "Kaptol"
+   },
+   "lat": 45.81467,
+   "lon": 15.97879,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 77,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1542359",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Z%C3%A1h%C5%99eb%2C_Kaptol_a_katedr%C3%A1la_1.jpg/960px-Z%C3%A1h%C5%99eb%2C_Kaptol_a_katedr%C3%A1la_1.jpg",
+    "w": 800,
+    "h": 469,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Z%C3%A1h%C5%99eb,_Kaptol_a_katedr%C3%A1la_1.jpg"
+   }
+  },
+  {
+   "id": "w29233452",
+   "name": {
+    "de": "Nikola Tesla Technikmuseum",
+    "tr": "Tehnički muzej Nikola Tesla",
+    "en": "Nikola Tesla Technical Museum"
+   },
+   "lat": 45.804,
+   "lon": 15.96433,
+   "cats": [
+    "museum"
+   ],
+   "pop": 77,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://tmnt.hr/hr-hr/",
+   "wikidata": "Q2618661",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Technical_Museum_Zagreb_2.jpg/960px-Technical_Museum_Zagreb_2.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Gveret Tered",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Technical_Museum_Zagreb_2.jpg"
+   }
+  },
+  {
+   "id": "w248806370",
+   "name": {
+    "de": "Etnografski muzej",
+    "tr": "Zagreb Etnografya Müzesi",
+    "en": "Ethnographic Museum of Zagreb"
+   },
+   "lat": 45.80835,
+   "lon": 15.96895,
+   "cats": [
+    "museum"
+   ],
+   "pop": 70,
+   "visit": 90,
+   "hours": "Tu-Fr 10:00-18:00; Sa-Su 10:00-13:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://emz.hr/",
+   "wikidata": "Q502157",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Etnografski_muzej_u_Zagrebu_3%2C_2025.jpg/960px-Etnografski_muzej_u_Zagrebu_3%2C_2025.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Koreanovsky",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Etnografski_muzej_u_Zagrebu_3,_2025.jpg"
+   }
+  },
+  {
+   "id": "n2884714406",
+   "name": {
+    "de": "Moderna galerija",
+    "tr": "Moderna galerija",
+    "en": "National Museum of Modern Art"
+   },
+   "lat": 45.80913,
+   "lon": 15.97755,
+   "cats": [
+    "museum"
+   ],
+   "pop": 70,
+   "visit": 90,
+   "hours": "Tu-Fr 11:00-19:00; Sa-Su 11:00-14:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      840
+     ]
+    ],
+    [
+     [
+      660,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.moderna-galerija.hr/",
+   "wikidata": "Q2350879",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Zagreb_-_Pala%C4%8Da_Vranyczany_Moderna_galerija_%2831644745468_cropped%29.jpg/960px-Zagreb_-_Pala%C4%8Da_Vranyczany_Moderna_galerija_%2831644745468_cropped%29.jpg",
+    "w": 800,
+    "h": 480,
+    "by": "Fred Romero from Paris, France",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zagreb_-_Pala%C4%8Da_Vranyczany_Moderna_galerija_(31644745468_cropped).jpg"
+   }
+  },
+  {
+   "id": "w29274051",
+   "name": {
+    "de": "crkva svetog Blaža",
+    "tr": "Aya Blaise Kilisesi, Zagreb",
+    "en": "Blaise of Sebaste Church"
+   },
+   "lat": 45.81116,
+   "lon": 15.9606,
+   "cats": [
+    "religion"
+   ],
+   "pop": 66,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10753710",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Crkva_Sv._Bla%C5%BEa%2C_Zagreb.jpg/960px-Crkva_Sv._Bla%C5%BEa%2C_Zagreb.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Suradnik13",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Crkva_Sv._Bla%C5%BEa,_Zagreb.jpg"
+   }
+  },
+  {
+   "id": "w29354977",
+   "name": {
+    "de": "Muzej za umjetnost i obrt",
+    "tr": "Muzej za umjetnost i obrt",
+    "en": "Museum of Arts and Crafts"
+   },
+   "lat": 45.8094,
+   "lon": 15.96853,
+   "cats": [
+    "museum"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": "Tu-Sa 11:00-20:00; Su 10:00-14:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.muo.hr/",
+   "wikidata": "Q406652",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Arts_and_Crafts_Museum_in_Zagreb_03.jpg/960px-Arts_and_Crafts_Museum_in_Zagreb_03.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Bernard Gagnon",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arts_and_Crafts_Museum_in_Zagreb_03.jpg"
+   }
+  },
+  {
+   "id": "n1711410885",
+   "name": {
+    "de": "Galerija Klovićevi dvori",
+    "tr": "Galerija Klovićevi dvori",
+    "en": "Klovićevi dvori"
+   },
+   "lat": 45.81503,
+   "lon": 15.97464,
+   "cats": [
+    "museum"
+   ],
+   "pop": 63,
+   "visit": 90,
+   "hours": "Tu-Su 11:00-19:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://gkd.hr/",
+   "wikidata": "Q6421422",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Klovi%C4%87evi_dvori.jpg/960px-Klovi%C4%87evi_dvori.jpg",
+    "w": 800,
+    "h": 528,
+    "by": "Suradnik13",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Klovi%C4%87evi_dvori.jpg"
+   }
+  },
+  {
+   "id": "n340403255",
+   "name": {
+    "de": "Stara Trešnjevka",
+    "tr": "Stara Trešnjevka",
+    "en": "Trešnjevka"
+   },
+   "lat": 45.79994,
+   "lon": 15.95392,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 66,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3443873",
+   "img": null
+  },
+  {
+   "id": "w29023160",
+   "name": {
+    "de": "Bundek",
+    "tr": "Bundek",
+    "en": "Bundek"
+   },
+   "lat": 45.78481,
+   "lon": 15.9908,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 62,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.sportskiobjekti.hr/default.aspx?id=8519",
+   "wikidata": "Q4997513",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Zagreb_Bundek_01.jpg/960px-Zagreb_Bundek_01.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Daniel Nikolić",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zagreb_Bundek_01.jpg"
+   }
+  },
+  {
+   "id": "n340402081",
+   "name": {
+    "de": "Trnjanska Savica",
+    "tr": "Savica",
+    "en": "Trnjanska Savica"
+   },
+   "lat": 45.79177,
+   "lon": 15.99832,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 55,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12641819",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Pogled_na_Savicu_01.jpg/960px-Pogled_na_Savicu_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Plamen",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pogled_na_Savicu_01.jpg"
+   }
+  },
+  {
+   "id": "n340402220",
+   "name": {
+    "de": "Knežija",
+    "tr": "Knežija",
+    "en": "Knežija"
+   },
+   "lat": 45.79091,
+   "lon": 15.95069,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 55,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3504984",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Zgrade_na_Kne%C5%BEiji-Zagreb.JPG/960px-Zgrade_na_Kne%C5%BEiji-Zagreb.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Flammard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zgrade_na_Kne%C5%BEiji-Zagreb.JPG"
+   }
+  },
+  {
+   "id": "w735343162",
+   "name": {
+    "de": "Evangelička crkva",
+    "tr": "Evangelička crkva",
+    "en": "Evangelical Church in Zagreb"
+   },
+   "lat": 45.8092,
+   "lon": 15.9718,
+   "cats": [
+    "religion"
+   ],
+   "pop": 58,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://eco-zagreb.hr/",
+   "wikidata": "Q19800041",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Evangeli%C4%8Dka_crkva_sa_%C5%BEupnim_dvorom.jpg/960px-Evangeli%C4%8Dka_crkva_sa_%C5%BEupnim_dvorom.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Miroslav.vajdic",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Evangeli%C4%8Dka_crkva_sa_%C5%BEupnim_dvorom.jpg"
+   }
+  },
+  {
+   "id": "n419207577",
+   "name": {
+    "de": "Arheološki muzej",
+    "tr": "Arheološki muzej",
+    "en": "Arheološki muzej"
+   },
+   "lat": 45.81098,
+   "lon": 15.97729,
+   "cats": [
+    "museum"
+   ],
+   "pop": 61,
+   "visit": 90,
+   "hours": "Tu-We,Fr-Sa 10:00-18:00; Th 10:00-20:00; Su 10:00-13:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.amz.hr/",
+   "wikidata": "Q2986831",
+   "img": null
+  },
+  {
+   "id": "n330731026",
+   "name": {
+    "de": "Zapruđe",
+    "tr": "Zapruđe",
+    "en": "Zapruđe"
+   },
+   "lat": 45.78048,
+   "lon": 15.9961,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 55,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q8066496",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Buildings_in_Zapru%C4%91e%2C_Novi_Zagreb_02.jpg/960px-Buildings_in_Zapru%C4%91e%2C_Novi_Zagreb_02.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Plamen",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Buildings_in_Zapru%C4%91e,_Novi_Zagreb_02.jpg"
+   }
+  },
+  {
+   "id": "n344896577",
+   "name": {
+    "de": "Šalata",
+    "tr": "Šalata",
+    "en": "Šalata"
+   },
+   "lat": 45.8241,
+   "lon": 15.98521,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 59,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3511266",
+   "img": null
+  },
+  {
+   "id": "n1711410842",
+   "name": {
+    "de": "Hrvatski povijesni muzej",
+    "tr": "Hrvatski povijesni muzej",
+    "en": "Hrvatski povijesni muzej"
+   },
+   "lat": 45.81602,
+   "lon": 15.97234,
+   "cats": [
+    "museum"
+   ],
+   "pop": 59,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-18:00; Sa-Su 10:00-13:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.hismus.hr/",
+   "wikidata": "Q2353812",
+   "img": null
+  },
+  {
+   "id": "w1116512971",
+   "name": {
+    "de": "Kapelle Hl. Apostel Peter und Paul auf dem Mirogoj-Friedhof",
+    "tr": "kapela svetih apostola Petra i Pavla",
+    "en": "Holy Apostles Peter and Paul Chapel in Mirogoj"
+   },
+   "lat": 45.83455,
+   "lon": 15.98508,
+   "cats": [
+    "religion"
+   ],
+   "pop": 31,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4507618",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Holy_Apostles_Peter_and_Paul_Chapel%2C_Mirogoj%2C_2026.jpg/960px-Holy_Apostles_Peter_and_Paul_Chapel%2C_Mirogoj%2C_2026.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Runolist",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Holy_Apostles_Peter_and_Paul_Chapel,_Mirogoj,_2026.jpg"
+   }
+  },
+  {
+   "id": "w1452341039",
+   "name": {
+    "de": "Dolac Markt",
+    "tr": "Tržnica Dolac",
+    "en": "Dolac Market"
+   },
+   "lat": 45.81419,
+   "lon": 15.97723,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 65,
+   "visit": 45,
+   "hours": "Mo-Fr 06:30-15:00; Sa 06:30-14:00; Su 06:30-13:00",
+   "week": [
+    [
+     [
+      390,
+      900
+     ]
+    ],
+    [
+     [
+      390,
+      900
+     ]
+    ],
+    [
+     [
+      390,
+      900
+     ]
+    ],
+    [
+     [
+      390,
+      900
+     ]
+    ],
+    [
+     [
+      390,
+      900
+     ]
+    ],
+    [
+     [
+      390,
+      840
+     ]
+    ],
+    [
+     [
+      390,
+      780
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.trznice-zg.hr/default.aspx?id=298",
+   "wikidata": "Q3509156",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Dolac_01.JPG/960px-Dolac_01.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Rilegator",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dolac_01.JPG"
+   }
+  },
+  {
+   "id": "n348771599",
+   "name": {
+    "de": "Pantovčak",
+    "tr": "Pantovčak",
+    "en": "Pantovčak"
+   },
+   "lat": 45.82366,
+   "lon": 15.96055,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 53,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7131922",
+   "img": null
+  },
+  {
+   "id": "n4723956088",
+   "name": {
+    "de": "Medveščak",
+    "tr": "Medveščak",
+    "en": "Medveščak"
+   },
+   "lat": 45.82466,
+   "lon": 15.98013,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 55,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q105997490",
+   "img": null
+  },
+  {
+   "id": "n11752038933",
+   "name": {
+    "de": "Horvati",
+    "tr": "Horvati",
+    "en": "Horvati, Trešnjevka"
+   },
+   "lat": 45.78819,
+   "lon": 15.94584,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 48,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12632399",
+   "img": null
+  },
+  {
+   "id": "w1215060288",
+   "name": {
+    "de": "crkva svete Zlate Meglenske",
+    "tr": "crkva svete Zlate Meglenske",
+    "en": "St. Zlata Meglenska's Church"
+   },
+   "lat": 45.79395,
+   "lon": 15.95491,
+   "cats": [
+    "religion"
+   ],
+   "pop": 55,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q131204698",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Makedonska_Pravoslavna_Crkva_sv_Zlata_Meglenska_-Zagreb.jpg/960px-Makedonska_Pravoslavna_Crkva_sv_Zlata_Meglenska_-Zagreb.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Baltabar",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Makedonska_Pravoslavna_Crkva_sv_Zlata_Meglenska_-Zagreb.jpg"
+   }
+  },
+  {
+   "id": "n330725268",
+   "name": {
+    "de": "Središće",
+    "tr": "Središće",
+    "en": "Središće"
+   },
+   "lat": 45.78015,
+   "lon": 15.98553,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 25,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12642590",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Buildings_in_Sredi%C5%A1%C4%87e%2C_Novi_Zagreb_06.jpg/960px-Buildings_in_Sredi%C5%A1%C4%87e%2C_Novi_Zagreb_06.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Plamen",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Buildings_in_Sredi%C5%A1%C4%87e,_Novi_Zagreb_06.jpg"
+   }
+  },
+  {
+   "id": "n330725679",
+   "name": {
+    "de": "Kajzerica",
+    "tr": "Kajzerica",
+    "en": "Kajzerica"
+   },
+   "lat": 45.78241,
+   "lon": 15.96244,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 52,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6349071",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Kajzerica_table%2C_Novi_Zagreb.jpg/960px-Kajzerica_table%2C_Novi_Zagreb.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Plamen",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kajzerica_table,_Novi_Zagreb.jpg"
+   }
+  },
+  {
+   "id": "n340401702",
+   "name": {
+    "de": "Folnegovićevo naselje",
+    "tr": "Folnegovićevo naselje",
+    "en": "Folnegovićevo naselje"
+   },
+   "lat": 45.79285,
+   "lon": 16.00634,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 45,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q17443093",
+   "img": null
+  },
+  {
+   "id": "n340402088",
+   "name": {
+    "de": "Cvjetno naselje",
+    "tr": "Cvjetno naselje",
+    "en": "Cvjetno naselje"
+   },
+   "lat": 45.79249,
+   "lon": 15.96687,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 45,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12629429",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/01_Zagreb_%2863%29_%2834196798392%29.jpg/960px-01_Zagreb_%2863%29_%2834196798392%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Kévin Veau",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:01_Zagreb_(63)_(34196798392).jpg"
+   }
+  },
+  {
+   "id": "n340402409",
+   "name": {
+    "de": "Srednjaci",
+    "tr": "Srednjaci",
+    "en": "Srednjaci"
+   },
+   "lat": 45.79113,
+   "lon": 15.94126,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 55,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12642589",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Zgrade_na_kri%C5%BEanju_Srednjaka_i_Horva%C4%87anske_ceste%2C_zagreb.JPG/960px-Zgrade_na_kri%C5%BEanju_Srednjaka_i_Horva%C4%87anske_ceste%2C_zagreb.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Flammard",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zgrade_na_kri%C5%BEanju_Srednjaka_i_Horva%C4%87anske_ceste,_zagreb.JPG"
+   }
+  },
+  {
+   "id": "n348778585",
+   "name": {
+    "de": "Borongaj",
+    "tr": "Borongaj",
+    "en": "Borongaj"
+   },
+   "lat": 45.81089,
+   "lon": 16.03192,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 55,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q138035613",
+   "img": null
+  },
+  {
+   "id": "n4297076189",
+   "name": {
+    "de": "Lauba House",
+    "tr": "Lauba House",
+    "en": "Lauba"
+   },
+   "lat": 45.81166,
+   "lon": 15.94041,
+   "cats": [
+    "art"
+   ],
+   "pop": 48,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.lauba.hr/",
+   "wikidata": "Q6497683",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Lauba%2C_Zagreb.jpg/960px-Lauba%2C_Zagreb.jpg",
+    "w": 800,
+    "h": 957,
+    "by": "Vanja Jugovac",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lauba,_Zagreb.jpg"
+   }
+  },
+  {
+   "id": "w587748701",
+   "name": {
+    "de": "Dom hrvatskih likovnih umjetnika",
+    "tr": "Dom hrvatskih likovnih umjetnika",
+    "en": "Home of Croatian Visual Artists"
+   },
+   "lat": 45.80995,
+   "lon": 15.98718,
+   "cats": [
+    "art"
+   ],
+   "pop": 59,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12061727",
+   "img": null
+  },
+  {
+   "id": "n325719627",
+   "name": {
+    "de": "kapela Majke Božje od Kamenitih vrata",
+    "tr": "kapela Majke Božje od Kamenitih vrata",
+    "en": "kapela Majke Božje od Kamenitih vrata"
+   },
+   "lat": 45.81574,
+   "lon": 15.97536,
+   "cats": [
+    "religion"
+   ],
+   "pop": 59,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q603560",
+   "img": null
+  },
+  {
+   "id": "n340401766",
+   "name": {
+    "de": "Sigečica",
+    "tr": "Sigečica",
+    "en": "Sigečica"
+   },
+   "lat": 45.79903,
+   "lon": 16.00434,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 42,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q65133484",
+   "img": null
+  },
+  {
+   "id": "n340403290",
+   "name": {
+    "de": "Vrbik",
+    "tr": "Vrbik",
+    "en": "Vrbik"
+   },
+   "lat": 45.79694,
+   "lon": 15.96744,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 43,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q89215515",
+   "img": null
+  },
+  {
+   "id": "n344897861",
+   "name": {
+    "de": "Volovčica",
+    "tr": "Volovčica",
+    "en": "Volovčica"
+   },
+   "lat": 45.80806,
+   "lon": 16.02172,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 41,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q108906425",
+   "img": null
+  },
+  {
+   "id": "n2058611001",
+   "name": {
+    "de": "Gajevo",
+    "tr": "Gajevo",
+    "en": "Gajevo"
+   },
+   "lat": 45.79086,
+   "lon": 15.93374,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12631332",
+   "img": null
+  },
+  {
+   "id": "n2066881825",
+   "name": {
+    "de": "Tuškanac",
+    "tr": "Tuškanac",
+    "en": "Tuškanac"
+   },
+   "lat": 45.8214,
+   "lon": 15.96962,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 49,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7857321",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Tu%C5%A1kanac%2C_southern_entrance%2C_2025.jpg/960px-Tu%C5%A1kanac%2C_southern_entrance%2C_2025.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Hijerovit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tu%C5%A1kanac,_southern_entrance,_2025.jpg"
+   }
+  },
+  {
+   "id": "w119346045",
+   "name": {
+    "de": "crkva svetog Franje Ksaverskog",
+    "tr": "crkva svetog Franje Ksaverskog",
+    "en": "St. Francis Xavier Church, Zagreb (Ksaver)"
+   },
+   "lat": 45.83977,
+   "lon": 15.97355,
+   "cats": [
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q13598677",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/%C5%BDupna_crkva_sv._Franje_Ksaverskog_u_Zagrebu_%28Ksaver%29_05.jpg/960px-%C5%BDupna_crkva_sv._Franje_Ksaverskog_u_Zagrebu_%28Ksaver%29_05.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Baltabar",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C5%BDupna_crkva_sv._Franje_Ksaverskog_u_Zagrebu_(Ksaver)_05.jpg"
+   }
+  },
+  {
+   "id": "w160357728",
+   "name": {
+    "de": "kapela Corpus Domini",
+    "tr": "kapela Corpus Domini",
+    "en": "Corpus Domini Chapel, Zagreb"
+   },
+   "lat": 45.79466,
+   "lon": 15.94327,
+   "cats": [
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16113427",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Kapela_Corpus_Domini%2C_Zagreb_-_unutra%C5%A1njost_kapele.jpg/960px-Kapela_Corpus_Domini%2C_Zagreb_-_unutra%C5%A1njost_kapele.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Baltabar",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kapela_Corpus_Domini,_Zagreb_-_unutra%C5%A1njost_kapele.jpg"
+   }
+  },
+  {
+   "id": "w272805462",
+   "name": {
+    "de": "Atelijer Meštrović",
+    "tr": "Atelijer Meštrović",
+    "en": "Meštrović Atelier"
+   },
+   "lat": 45.81728,
+   "lon": 15.97346,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Tu-Fr 10:00-18:00; Sa-Su 10:00-14:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mdc.hr/mestrovic/atelijer/index-en.htm",
+   "wikidata": "Q15242282",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Atelijer_Me%C5%A1trovi%C4%87_Zagreb.jpg/960px-Atelijer_Me%C5%A1trovi%C4%87_Zagreb.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Suradnik13",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Atelijer_Me%C5%A1trovi%C4%87_Zagreb.jpg"
+   }
+  },
+  {
+   "id": "w435636894",
+   "name": {
+    "de": "Crkva sv. Vinka Paulskoga i samostan sestara milosrdnica",
+    "tr": "crkva svetog Vinka",
+    "en": "St. Vincent de Paul Church and Convent, Zagreb"
+   },
+   "lat": 45.81122,
+   "lon": 15.96963,
+   "cats": [
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q26256693",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Rektorska_crkva_sv._Vinka_Paulskog_u_Zagrebu_23.jpg/960px-Rektorska_crkva_sv._Vinka_Paulskog_u_Zagrebu_23.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Baltabar",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rektorska_crkva_sv._Vinka_Paulskog_u_Zagrebu_23.jpg"
+   }
+  },
+  {
+   "id": "n987835234",
+   "name": {
+    "de": "Lovački muzej",
+    "tr": "Lovački muzej",
+    "en": "Lovački muzej"
+   },
+   "lat": 45.82127,
+   "lon": 15.96794,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "We, Fr-Sa 08:00-13:00; Tu, Th 12:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      780
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      780
+     ]
+    ],
+    [
+     [
+      480,
+      780
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://hls.com.hr/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n990288980",
+   "name": {
+    "de": "Hrvatski športski muzej",
+    "tr": "Hrvatski športski muzej",
+    "en": "Hrvatski športski muzej"
+   },
+   "lat": 45.81249,
+   "lon": 15.97744,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Fr 08:00-16:00",
+   "week": [
+    [
+     [
+      480,
+      960
+     ]
+    ],
+    [
+     [
+      480,
+      960
+     ]
+    ],
+    [
+     [
+      480,
+      960
+     ]
+    ],
+    [
+     [
+      480,
+      960
+     ]
+    ],
+    [
+     [
+      480,
+      960
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://sportski-muzej.hr/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1718635555",
+   "name": {
+    "de": "Tiflološki muzej",
+    "tr": "Tiflološki muzej",
+    "en": "Tiflološki muzej"
+   },
+   "lat": 45.80619,
+   "lon": 15.98381,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-We,Fr 09:00-16:00; Th 09:00-18:00",
+   "week": [
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.tifloloskimuzej.hr/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3617997605",
+   "name": {
+    "de": "Museum der Illusionen",
+    "tr": "Muzej Iluzija",
+    "en": "Museum of Illusions"
+   },
+   "lat": 45.81311,
+   "lon": 15.96649,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Su 09:00-22:00",
+   "week": [
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://muzejiluzija.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4162680828",
+   "name": {
+    "de": "Muzejsko-memorijalni centar Dražen Petrović",
+    "tr": "Muzejsko-memorijalni centar Dražen Petrović",
+    "en": "Muzejsko-memorijalni centar Dražen Petrović"
+   },
+   "lat": 45.80306,
+   "lon": 15.96357,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-17:00; Sa 10:00-14:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.drazenpetrovic.net/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4281766193",
+   "name": {
+    "de": "Gliptoteka Hrvatske akademije znanosti i umjetnosti",
+    "tr": "Gliptoteka Hrvatske akademije znanosti i umjetnosti",
+    "en": "Gliptoteka Hrvatske akademije znanosti i umjetnosti"
+   },
+   "lat": 45.82211,
+   "lon": 15.97742,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu-Fr 11:00-19:00; Sa-Su 10:00-14:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://gliptoteka.mdc.hr/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4281801489",
+   "name": {
+    "de": "Tortureum - Muzej torture",
+    "tr": "Tortureum - Muzej torture",
+    "en": "Tortureum - Museum of Torture"
+   },
+   "lat": 45.81435,
+   "lon": 15.97587,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Su 11:00-19:00",
+   "week": [
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.tortureum.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n7791063885",
+   "name": {
+    "de": "Greta Gallery",
+    "tr": "Greta Gallery",
+    "en": "Greta Gallery"
+   },
+   "lat": 45.81249,
+   "lon": 15.96413,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n9288095968",
+   "name": {
+    "de": "Muzej Mamurluka",
+    "tr": "Muzej Mamurluka",
+    "en": "Museum of Hangovers"
+   },
+   "lat": 45.81394,
+   "lon": 15.98398,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "10:00-22:00",
+   "week": [
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.muzejmamurluka.com/",
+   "wikidata": "Q136191741",
+   "img": null
+  },
+  {
+   "id": "n9585903724",
+   "name": {
+    "de": "Cannabis museum",
+    "tr": "Cannabis museum",
+    "en": "Cannabis museum"
+   },
+   "lat": 45.80811,
+   "lon": 15.98083,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12194943477",
+   "name": {
+    "de": "Muzej Novog vala",
+    "tr": "Muzej Novog vala",
+    "en": "Muzej Novog vala"
+   },
+   "lat": 45.81396,
+   "lon": 15.98541,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.muzejnovogvala.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12526900479",
+   "name": {
+    "de": "HaHa House - Muzej smijeha",
+    "tr": "HaHa House - Muzej smijeha",
+    "en": "HaHa House - Muzej smijeha"
+   },
+   "lat": 45.81183,
+   "lon": 15.97683,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Su 09:00-21:00",
+   "week": [
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.haha.house/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12588153391",
+   "name": {
+    "de": "Muzej novca Moneterra",
+    "tr": "Muzej novca Moneterra",
+    "en": "Muzej novca Moneterra"
+   },
+   "lat": 45.81305,
+   "lon": 15.97997,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13019212455",
+   "name": {
+    "de": "Muzej povijesti videoigara",
+    "tr": "Muzej povijesti videoigara",
+    "en": "Video Game History Museum"
+   },
+   "lat": 45.81297,
+   "lon": 15.98325,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo off; Tu-Su 10:00-22:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://vghm.hr/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13165320501",
+   "name": {
+    "de": "Muzej zaboravljenih priča",
+    "tr": "Muzej zaboravljenih priča",
+    "en": "Museum of Lost Tales"
+   },
+   "lat": 45.81331,
+   "lon": 15.97244,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Su 09:00-22:00",
+   "week": [
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.muzejprica.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13174113201",
+   "name": {
+    "de": "Museum of Unfinished Art",
+    "tr": "Museum of Unfinished Art",
+    "en": "Museum of Unfinished Art"
+   },
+   "lat": 45.80582,
+   "lon": 15.97385,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13304434100",
+   "name": {
+    "de": "Sinagoga Židovske općine Zagreb",
+    "tr": "Sinagoga Židovske općine Zagreb",
+    "en": "Synagogue of the Jewish Community of Zagreb"
+   },
+   "lat": 45.81156,
+   "lon": 15.9815,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q134706691",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Sinagoga_%C5%BDidovske_op%C4%87ine_Zagreb_15.jpg/960px-Sinagoga_%C5%BDidovske_op%C4%87ine_Zagreb_15.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Baltabar",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sinagoga_%C5%BDidovske_op%C4%87ine_Zagreb_15.jpg"
+   }
+  },
+  {
+   "id": "w82744835",
+   "name": {
+    "de": "crkva svete Barbare",
+    "tr": "crkva svete Barbare",
+    "en": "St. Barbara the Virgin and Martyr Church, Zagreb (Rebro)"
+   },
+   "lat": 45.82468,
+   "lon": 16.00539,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q132086666",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/%C5%BDupna_crkva_sv._Barbare_Djevice_i_Mu%C4%8Denice_u_Zagrebu_%28Rebro%29_04.jpg/960px-%C5%BDupna_crkva_sv._Barbare_Djevice_i_Mu%C4%8Denice_u_Zagrebu_%28Rebro%29_04.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Baltabar",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C5%BDupna_crkva_sv._Barbare_Djevice_i_Mu%C4%8Denice_u_Zagrebu_(Rebro)_04.jpg"
+   }
+  },
+  {
+   "id": "w282584380",
+   "name": {
+    "de": "Čuvaonica Etnografskog muzeja",
+    "tr": "Čuvaonica Etnografskog muzeja",
+    "en": "Čuvaonica Etnografskog muzeja"
+   },
+   "lat": 45.81137,
+   "lon": 15.96473,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://emz.hr/dogadjanja/svecano-je-otvorena-nova-cuvaonica/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w289908834",
+   "name": {
+    "de": "crkva svetog Franje Asiškog",
+    "tr": "crkva svetog Franje Asiškog",
+    "en": "crkva svetog Franje Asiškog"
+   },
+   "lat": 45.81659,
+   "lon": 15.97782,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15634902",
+   "img": null
+  },
+  {
+   "id": "w436208664",
+   "name": {
+    "de": "crkva svetog Maksimilijana Kolbea",
+    "tr": "crkva svetog Maksimilijana Kolbea",
+    "en": "St. Maximilian Kolbe Church, Zagreb"
+   },
+   "lat": 45.83324,
+   "lon": 15.93884,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q132089143",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/%C5%BDupna_crkva_sv._Maksimilijana_Kolbea_u_Zagrebu_03.jpg/960px-%C5%BDupna_crkva_sv._Maksimilijana_Kolbea_u_Zagrebu_03.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Baltabar",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C5%BDupna_crkva_sv._Maksimilijana_Kolbea_u_Zagrebu_03.jpg"
+   }
+  },
+  {
+   "id": "w477593087",
+   "name": {
+    "de": "crkva blaženog Augustina Kažotića",
+    "tr": "crkva blaženog Augustina Kažotića",
+    "en": "Blessed Augustin Kažotić Church, Zagreb"
+   },
+   "lat": 45.80448,
+   "lon": 16.02113,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q108905893",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Katholische_Kirche_Blazeni_Augustin_Kazotic_Zagreb.jpg/960px-Katholische_Kirche_Blazeni_Augustin_Kazotic_Zagreb.jpg",
+    "w": 800,
+    "h": 1068,
+    "by": "Spock1801",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Katholische_Kirche_Blazeni_Augustin_Kazotic_Zagreb.jpg"
+   }
+  },
+  {
+   "id": "w727769343",
+   "name": {
+    "de": "Kapela Svetog Duha u Zagrebu",
+    "tr": "Kapela Svetog Duha u Zagrebu",
+    "en": "Chapel of the Holy Spirit, Zagreb (Sveti Duh)"
+   },
+   "lat": 45.81648,
+   "lon": 15.94103,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q132778493",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Kapela_Svetog_Duha_u_Zagrebu_%28Sveti_Duh%29_05.jpg/960px-Kapela_Svetog_Duha_u_Zagrebu_%28Sveti_Duh%29_05.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Baltabar",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kapela_Svetog_Duha_u_Zagrebu_(Sveti_Duh)_05.jpg"
+   }
+  },
+  {
+   "id": "w882702343",
+   "name": {
+    "de": "Spomenik domovini",
+    "tr": "Spomenik domovini",
+    "en": "Spomenik domovini"
+   },
+   "lat": 45.80087,
+   "lon": 15.97896,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q121636560",
+   "img": null
+  },
+  {
+   "id": "w246443250",
+   "name": {
+    "de": "crkva Blažene Djevice Marije Pomoćnice",
+    "tr": "crkva Blažene Djevice Marije Pomoćnice",
+    "en": "crkva Blažene Djevice Marije Pomoćnice"
+   },
+   "lat": 45.79305,
+   "lon": 15.95245,
+   "cats": [
+    "religion"
+   ],
+   "pop": 35,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q125578862",
+   "img": null
+  },
+  {
+   "id": "w1002264445",
+   "name": {
+    "de": "Manastir svete Petke",
+    "tr": "Manastir svete Petke",
+    "en": "Manastir svete Petke"
+   },
+   "lat": 45.82602,
+   "lon": 15.93859,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://mitropolija-zagrebacka.org/manastir-svete-petke-u-zagrebu/",
+   "wikidata": "Q4301527",
+   "img": null
+  },
+  {
+   "id": "w264951136",
+   "name": {
+    "de": "crkva svetog Josipa",
+    "tr": "crkva svetog Josipa",
+    "en": "crkva svetog Josipa"
+   },
+   "lat": 45.80067,
+   "lon": 15.95397,
+   "cats": [
+    "religion"
+   ],
+   "pop": 14,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12629300",
+   "img": null
+  },
+  {
+   "id": "w384555537",
+   "name": {
+    "de": "crkva Porođenja Kristova",
+    "tr": "crkva Porođenja Kristova",
+    "en": "crkva Porođenja Kristova"
+   },
+   "lat": 45.78097,
+   "lon": 15.96254,
+   "cats": [
+    "religion"
+   ],
+   "pop": 14,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q132078082",
+   "img": null
+  },
+  {
+   "id": "n965934043",
+   "name": {
+    "de": "Kapela Ranjenog Isusa",
+    "tr": "Kapela Ranjenog Isusa",
+    "en": "Kapela Ranjenog Isusa"
+   },
+   "lat": 45.81295,
+   "lon": 15.97573,
+   "cats": [
+    "religion"
+   ],
+   "pop": 13,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q47835658",
+   "img": null
+  },
+  {
+   "id": "n3359178223",
+   "name": {
+    "de": "Pastoralni centar",
+    "tr": "Pastoralni centar",
+    "en": "Pastoralni centar"
+   },
+   "lat": 45.79086,
+   "lon": 15.99603,
+   "cats": [
+    "religion"
+   ],
+   "pop": 13,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.zupa-bl-stepinac.hr/",
+   "wikidata": "Q132201206",
+   "img": null
+  },
+  {
+   "id": "n13304570665",
+   "name": {
+    "de": "crkva svetog Antuna Padovanskog",
+    "tr": "crkva svetog Antuna Padovanskog",
+    "en": "crkva svetog Antuna Padovanskog"
+   },
+   "lat": 45.82229,
+   "lon": 15.98765,
+   "cats": [
+    "religion"
+   ],
+   "pop": 13,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q133457727",
+   "img": null
+  },
+  {
+   "id": "w34708255",
+   "name": {
+    "de": "crkva Krista Kralja",
+    "tr": "crkva Krista Kralja",
+    "en": "crkva Krista Kralja"
+   },
+   "lat": 45.79724,
+   "lon": 15.98528,
+   "cats": [
+    "religion"
+   ],
+   "pop": 13,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q132201295",
+   "img": null
+  },
+  {
+   "id": "w41340646",
+   "name": {
+    "de": "crkva Svete Obitelji",
+    "tr": "crkva Svete Obitelji",
+    "en": "crkva Svete Obitelji"
+   },
+   "lat": 45.80049,
+   "lon": 15.99666,
+   "cats": [
+    "religion"
+   ],
+   "pop": 13,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q132082216",
+   "img": null
+  },
+  {
+   "id": "w142371952",
+   "name": {
+    "de": "Park kralja Petra Svačića",
+    "tr": "Park kralja Petra Svačića",
+    "en": "Petar Svačić Park"
+   },
+   "lat": 45.80696,
+   "lon": 15.97445,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 11,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q109153662",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/De%C4%8Dko_koji_pi%C5%A1ki_na_Sva%C4%8Di%C4%87evom_trgu_Zagreb.jpg/960px-De%C4%8Dko_koji_pi%C5%A1ki_na_Sva%C4%8Di%C4%87evom_trgu_Zagreb.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Suradnik13",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:De%C4%8Dko_koji_pi%C5%A1ki_na_Sva%C4%8Di%C4%87evom_trgu_Zagreb.jpg"
+   }
+  },
+  {
+   "id": "w365523407",
+   "name": {
+    "de": "Glas hrvatske žrtve - Zid boli",
+    "tr": "Glas hrvatske žrtve - Zid boli",
+    "en": "Glas hrvatske žrtve - Zid boli"
+   },
+   "lat": 45.83866,
+   "lon": 15.98351,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 9,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q14469288",
+   "img": null
+  },
+  {
+   "id": "w295425588",
+   "name": {
+    "de": "Sokolska mogila",
+    "tr": "Sokolska mogila",
+    "en": "Sokolska mogila"
+   },
+   "lat": 45.82361,
+   "lon": 16.01558,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q109307519",
+   "img": null
+  },
+  {
+   "id": "n2164248255",
+   "name": {
+    "de": "Noel",
+    "tr": "Noel",
+    "en": "Noel"
+   },
+   "lat": 45.81099,
+   "lon": 15.98828,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Mo-Sa 18:00-24:00",
+   "week": [
+    [
+     [
+      1080,
+      1440
+     ]
+    ],
+    [
+     [
+      1080,
+      1440
+     ]
+    ],
+    [
+     [
+      1080,
+      1440
+     ]
+    ],
+    [
+     [
+      1080,
+      1440
+     ]
+    ],
+    [
+     [
+      1080,
+      1440
+     ]
+    ],
+    [
+     [
+      1080,
+      1440
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://noel.superbexperience.com/",
+   "wikidata": "Q88297540",
+   "img": null
+  },
+  {
+   "id": "w142842421",
+   "name": {
+    "de": "Park Ribnjak",
+    "tr": "Park Ribnjak",
+    "en": "Ribnjak Park"
+   },
+   "lat": 45.81643,
+   "lon": 15.98022,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q109157882",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Ribnjak_Park_Zagreb_20110407_2542.JPG/960px-Ribnjak_Park_Zagreb_20110407_2542.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Branko Radovanović",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ribnjak_Park_Zagreb_20110407_2542.JPG"
+   }
+  },
+  {
+   "id": "w445251213",
+   "name": {
+    "de": "Art park",
+    "tr": "Art park",
+    "en": "Art Park"
+   },
+   "lat": 45.8141,
+   "lon": 15.97192,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q110269891",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Zagreb_-_Art_Park_%2843718430410%29.jpg/960px-Zagreb_-_Art_Park_%2843718430410%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Fred Romero from Paris, France",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zagreb_-_Art_Park_(43718430410).jpg"
+   }
+  },
+  {
+   "id": "w581658851",
+   "name": {
+    "de": "Nikola Tesla 1856-1943",
+    "tr": "Nikola Tesla 1856-1943",
+    "en": "Nikola Tesla Statue"
+   },
+   "lat": 45.81124,
+   "lon": 15.97413,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q125996555",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Spomenik_Nikoli_Tesli_u_Zagrebu.jpg/960px-Spomenik_Nikoli_Tesli_u_Zagrebu.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Wallflower83",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Spomenik_Nikoli_Tesli_u_Zagrebu.jpg"
+   }
+  },
+  {
+   "id": "w1408860976",
+   "name": {
+    "de": "Park Malog princa",
+    "tr": "Park Malog princa",
+    "en": "Little Prince Park"
+   },
+   "lat": 45.81198,
+   "lon": 16.02266,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q135410725",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Little_Prince_Park%2C_Borongaj%2C_2025.jpg/960px-Little_Prince_Park%2C_Borongaj%2C_2025.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Runolist",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Little_Prince_Park,_Borongaj,_2025.jpg"
+   }
+  }
+ ],
+ "fingerprint": "215faf0efb6a",
+ "updated": "2026-11-29"
+}

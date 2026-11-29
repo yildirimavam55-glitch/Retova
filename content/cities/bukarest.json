@@ -1,0 +1,5641 @@
+{
+ "slug": "bukarest",
+ "country": "RO",
+ "tz": "Europe/Bucharest",
+ "demo": false,
+ "name": {
+  "de": "Bukarest",
+  "tr": "Bükreş",
+  "en": "Bucharest"
+ },
+ "center": [
+  44.4392,
+  26.0959
+ ],
+ "pois": [
+  {
+   "id": "r2230391",
+   "name": {
+    "de": "Parlamentspalast",
+    "tr": "Parlamento Sarayı",
+    "en": "Palace of the Parliament"
+   },
+   "lat": 44.42749,
+   "lon": 26.08741,
+   "cats": [
+    "monument"
+   ],
+   "pop": 100,
+   "visit": 25,
+   "hours": "Mar-Oct 09:00-17:00; Nov-Feb 10:00-16:00",
+   "week": [
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://cic.cdep.ro",
+   "wikidata": "Q164150",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Avenida_de_la_Uni%C3%B3n%2C_Bucarest%2C_Ruman%C3%ADa%2C_2016-05-29%2C_DD_57.jpg/960px-Avenida_de_la_Uni%C3%B3n%2C_Bucarest%2C_Ruman%C3%ADa%2C_2016-05-29%2C_DD_57.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Avenida_de_la_Uni%C3%B3n,_Bucarest,_Ruman%C3%ADa,_2016-05-29,_DD_57.jpg"
+   }
+  },
+  {
+   "id": "w232332568",
+   "name": {
+    "de": "Nationalkathedrale",
+    "tr": "Ulusal Katedrali",
+    "en": "National Cathedral"
+   },
+   "lat": 44.42592,
+   "lon": 26.08229,
+   "cats": [
+    "religion"
+   ],
+   "pop": 89,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://catedrala-nationala.ro/",
+   "wikidata": "Q1428093",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/National_Cathedral_of_Romania_%282025_November%29.jpg/960px-National_Cathedral_of_Romania_%282025_November%29.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "MIHAIL",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:National_Cathedral_of_Romania_(2025_November).jpg"
+   }
+  },
+  {
+   "id": "w16291602",
+   "name": {
+    "de": "Rumänisches Atheneum",
+    "tr": "Rumen Athenaeumu",
+    "en": "Romanian Atheneum"
+   },
+   "lat": 44.44137,
+   "lon": 26.09736,
+   "cats": [
+    "monument"
+   ],
+   "pop": 85,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.fge.org.ro",
+   "wikidata": "Q755457",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Ateneo_Rumano%2C_Bucarest%2C_Ruman%C3%ADa%2C_2016-05-29%2C_DD_73.jpg/960px-Ateneo_Rumano%2C_Bucarest%2C_Ruman%C3%ADa%2C_2016-05-29%2C_DD_73.jpg",
+    "w": 800,
+    "h": 602,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ateneo_Rumano,_Bucarest,_Ruman%C3%ADa,_2016-05-29,_DD_73.jpg"
+   }
+  },
+  {
+   "id": "w217851530",
+   "name": {
+    "de": "Triumphbogen",
+    "tr": "Arcul de Triumf",
+    "en": "Triumphal Arch"
+   },
+   "lat": 44.46719,
+   "lon": 26.07813,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 83,
+   "visit": 40,
+   "hours": "Apr-Oct: Tu-Fr 10:00-18:00; Apr-Oct: Sa-Su 11:00-19:00; Nov-Mar: Tu-Su 09:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.monumentfor.ro/monument~46~monument-arcul-de-triumf-bucuresti",
+   "wikidata": "Q638278",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Nicolae_Ionescu_-_Pretzel_vendors_in_uniform_in_front_of_the_Triumph_Arch.jpg",
+    "w": 800,
+    "h": 1043,
+    "by": "Nicolae Ionescu",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Nicolae_Ionescu_-_Pretzel_vendors_in_uniform_in_front_of_the_Triumph_Arch.jpg"
+   }
+  },
+  {
+   "id": "n2634652837",
+   "name": {
+    "de": "Nationales Kunstmuseum von Rumänien",
+    "tr": "Muzeul Național de Artă al României",
+    "en": "National Museum of Art of Romania"
+   },
+   "lat": 44.44007,
+   "lon": 26.09579,
+   "cats": [
+    "museum"
+   ],
+   "pop": 77,
+   "visit": 90,
+   "hours": "Apr-Sep 11:00-19:00; Oct-Mar 10:00-18:00; Mo,Tu closed",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.mnar.arts.ro/",
+   "wikidata": "Q1319192",
+   "img": null
+  },
+  {
+   "id": "n2634652844",
+   "name": {
+    "de": "Nationalmuseum des rumänischen Bauern",
+    "tr": "Romanya Ulusal Köylü Müzesi",
+    "en": "National Museum of the Romanian Peasant"
+   },
+   "lat": 44.45442,
+   "lon": 26.08398,
+   "cats": [
+    "museum"
+   ],
+   "pop": 69,
+   "visit": 90,
+   "hours": "10:00-18:00; Mo closed",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://muzeultaranuluiroman.ro/",
+   "wikidata": "Q623662",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Exterior_of_the_Museum_of_the_Romanian_Peasant_in_Bucharest.jpg/960px-Exterior_of_the_Museum_of_the_Romanian_Peasant_in_Bucharest.jpg",
+    "w": 800,
+    "h": 640,
+    "by": "Neoclassicism Enthusiast",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Museum_of_the_Romanian_Peasant_in_Bucharest.jpg"
+   }
+  },
+  {
+   "id": "w88337012",
+   "name": {
+    "de": "Herăstrău-Park",
+    "tr": "Herăstrău Parkı",
+    "en": "Herăstrău Park"
+   },
+   "lat": 44.48188,
+   "lon": 26.08423,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 72,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2074133",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Parcul_Herastrau.jpg/960px-Parcul_Herastrau.jpg",
+    "w": 800,
+    "h": 599,
+    "by": "Al at Dutch Wikipedia",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Parcul_Herastrau.jpg"
+   }
+  },
+  {
+   "id": "n12601324233",
+   "name": {
+    "de": "Nationales Museum der Rumänischen Geschichte",
+    "tr": "Muzeul Național de Istorie",
+    "en": "National History Museum"
+   },
+   "lat": 44.43149,
+   "lon": 26.09721,
+   "cats": [
+    "museum"
+   ],
+   "pop": 71,
+   "visit": 90,
+   "hours": "Apr-Sep 10:00-18:00; Oct-Mar 09:00-17:00; Mo,Tu closed",
+   "week": [
+    [],
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mnir.ro/",
+   "wikidata": "Q179283",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Museo_Nacional_de_Historia_de_Ruman%C3%ADa%2C_Bucarest%2C_Ruman%C3%ADa%2C_2016-05-29%2C_DD_63.jpg/960px-Museo_Nacional_de_Historia_de_Ruman%C3%ADa%2C_Bucarest%2C_Ruman%C3%ADa%2C_2016-05-29%2C_DD_63.jpg",
+    "w": 800,
+    "h": 498,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_Nacional_de_Historia_de_Ruman%C3%ADa,_Bucarest,_Ruman%C3%ADa,_2016-05-29,_DD_63.jpg"
+   }
+  },
+  {
+   "id": "w232296927",
+   "name": {
+    "de": "Patriarchalkathedrale St. Konstantin und Helena",
+    "tr": "Catedrala Patriarhală \"Sfinții Împărați Constantin și Elena\"",
+    "en": "Romanian Patriarchal Cathedral"
+   },
+   "lat": 44.42456,
+   "lon": 26.09795,
+   "cats": [
+    "religion"
+   ],
+   "pop": 72,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1514860",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Catedrala_Patriarhal%C4%83%2C_Bucure%C8%99ti_%282023%29_-_IMG_02.jpg/960px-Catedrala_Patriarhal%C4%83%2C_Bucure%C8%99ti_%282023%29_-_IMG_02.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Chainwit.",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Catedrala_Patriarhal%C4%83,_Bucure%C8%99ti_(2023)_-_IMG_02.jpg"
+   }
+  },
+  {
+   "id": "w29701978",
+   "name": {
+    "de": "Muzeul Satului",
+    "tr": "Dimitrie Gusti Ulusal Köy Müzesi",
+    "en": "Dimitrie Gusti National Village Museum"
+   },
+   "lat": 44.47132,
+   "lon": 26.07784,
+   "cats": [
+    "museum"
+   ],
+   "pop": 73,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://muzeul-satului.ro/",
+   "wikidata": "Q1956214",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/%282023%29_Biserica_de_lemn_din_Dragomire%C8%99ti%2C_Maramure%C8%99%2C_1722_-_img_18.jpg/960px-%282023%29_Biserica_de_lemn_din_Dragomire%C8%99ti%2C_Maramure%C8%99%2C_1722_-_img_18.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Chainwit.",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:(2023)_Biserica_de_lemn_din_Dragomire%C8%99ti,_Maramure%C8%99,_1722_-_img_18.jpg"
+   }
+  },
+  {
+   "id": "w658220894",
+   "name": {
+    "de": "Curtea Veche",
+    "tr": "Palatul Voievodal Curtea Veche",
+    "en": "The Old Court Princely Palace"
+   },
+   "lat": 44.43008,
+   "lon": 26.10131,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 75,
+   "visit": 40,
+   "hours": "Mo-Su 10:00-22:00",
+   "week": [
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1855757",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Bucharest_Day_1_-_Curtea_Veche_%289330338582%29.jpg/960px-Bucharest_Day_1_-_Curtea_Veche_%289330338582%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Stefan Jurca from Munich, Germany",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bucharest_Day_1_-_Curtea_Veche_(9330338582).jpg"
+   }
+  },
+  {
+   "id": "r2272921",
+   "name": {
+    "de": "Schloss Cotroceni",
+    "tr": "Palatul Cotroceni",
+    "en": "Cotroceni Palace"
+   },
+   "lat": 44.43401,
+   "lon": 26.06165,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 76,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q733838",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/The_Bulgarian_Head_of_State_is_on_a_visit_to_Romania_to_take_part_in_the_Three_Seas_initiative_summit_2018_01.jpg/960px-The_Bulgarian_Head_of_State_is_on_a_visit_to_Romania_to_take_part_in_the_Three_Seas_initiative_summit_2018_01.jpg",
+    "w": 800,
+    "h": 586,
+    "by": "Presidency of Bulgaria",
+    "lic": "CC BY 2.5 bg",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Bulgarian_Head_of_State_is_on_a_visit_to_Romania_to_take_part_in_the_Three_Seas_initiative_summit_2018_01.jpg"
+   }
+  },
+  {
+   "id": "n672149975",
+   "name": {
+    "de": "Kloster Stavropoleos",
+    "tr": "Mănăstirea Stavropoleos",
+    "en": "Stavropoleos Monastery"
+   },
+   "lat": 44.4318,
+   "lon": 26.09871,
+   "cats": [
+    "monument"
+   ],
+   "pop": 75,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3119683",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/4%2C_Strada_Stavropoleos%2C_Bucharest_%28Romania%29.jpg/960px-4%2C_Strada_Stavropoleos%2C_Bucharest_%28Romania%29.jpg",
+    "w": 800,
+    "h": 478,
+    "by": "Neoclassicism Enthusiast",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:4,_Strada_Stavropoleos,_Bucharest_(Romania).jpg"
+   }
+  },
+  {
+   "id": "w237750835",
+   "name": {
+    "de": "Universitätsplatz",
+    "tr": "Üniversite Meydanı",
+    "en": "University Square"
+   },
+   "lat": 44.43498,
+   "lon": 26.1009,
+   "cats": [
+    "monument"
+   ],
+   "pop": 70,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1850614",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Bucharest_%288273345834%29.jpg/960px-Bucharest_%288273345834%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Aleksandr Osipov from Ukraine",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bucharest_(8273345834).jpg"
+   }
+  },
+  {
+   "id": "n2634651900",
+   "name": {
+    "de": "Grădina Botanică",
+    "tr": "Grădina Botanică",
+    "en": "\"Dimitrie Brandza\" Botanic Garden"
+   },
+   "lat": 44.4369,
+   "lon": 26.06636,
+   "cats": [
+    "museum",
+    "park",
+    "nature"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": "Apr-Sep 08:00-19:00; Oct-Mar 09:00-17:00; Mo off",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2616933",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Gradina_Botanica_iunie_2014_IMG_3798_01.JPG/960px-Gradina_Botanica_iunie_2014_IMG_3798_01.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "CristianChirita",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gradina_Botanica_iunie_2014_IMG_3798_01.JPG"
+   }
+  },
+  {
+   "id": "w16291869",
+   "name": {
+    "de": "Cișmigiu-Park",
+    "tr": "Çeşmeci Parkı",
+    "en": "Cișmigiu Gardens"
+   },
+   "lat": 44.43722,
+   "lon": 26.09035,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 68,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q959632",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Cismigiu-Garden-Bucharest-3.jpg/960px-Cismigiu-Garden-Bucharest-3.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Mastermindsro",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cismigiu-Garden-Bucharest-3.jpg"
+   }
+  },
+  {
+   "id": "r19896250",
+   "name": {
+    "de": "Biblioteca Centrală Universitară Carol I",
+    "tr": "Biblioteca Centrală Universitară Carol I",
+    "en": "Carol I Central University Library"
+   },
+   "lat": 44.43981,
+   "lon": 26.09766,
+   "cats": [
+    "monument"
+   ],
+   "pop": 69,
+   "visit": 25,
+   "hours": "Mo-Fr 08:30-20:00; Sa 08:30-16:00",
+   "week": [
+    [
+     [
+      510,
+      1200
+     ]
+    ],
+    [
+     [
+      510,
+      1200
+     ]
+    ],
+    [
+     [
+      510,
+      1200
+     ]
+    ],
+    [
+     [
+      510,
+      1200
+     ]
+    ],
+    [
+     [
+      510,
+      1200
+     ]
+    ],
+    [
+     [
+      510,
+      960
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q622015",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Biblioteca_Central_de_la_Universidad_de_Bucarest%2C_Bucarest%2C_Ruman%C3%ADa%2C_2016-05-29%2C_DD_71.jpg/960px-Biblioteca_Central_de_la_Universidad_de_Bucarest%2C_Bucarest%2C_Ruman%C3%ADa%2C_2016-05-29%2C_DD_71.jpg",
+    "w": 800,
+    "h": 496,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Biblioteca_Central_de_la_Universidad_de_Bucarest,_Bucarest,_Ruman%C3%ADa,_2016-05-29,_DD_71.jpg"
+   }
+  },
+  {
+   "id": "w13853540",
+   "name": {
+    "de": "Carol-Park",
+    "tr": "Carol Parkı",
+    "en": "Carol Park"
+   },
+   "lat": 44.41399,
+   "lon": 26.09647,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 69,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2052075",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Parcul_Carol_din_Bucuresti_-_aleea_principala_vazuta_dinspre_Mausoleu.jpg/960px-Parcul_Carol_din_Bucuresti_-_aleea_principala_vazuta_dinspre_Mausoleu.jpg",
+    "w": 800,
+    "h": 355,
+    "by": "Miehs at Romanian Wikipedia",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Parcul_Carol_din_Bucuresti_-_aleea_principala_vazuta_dinspre_Mausoleu.jpg"
+   }
+  },
+  {
+   "id": "w75481867",
+   "name": {
+    "de": "Kathedrale St. Josef",
+    "tr": "Catedrala romano-catolică Sfântul Iosif",
+    "en": "Cathedral of St Joseph"
+   },
+   "lat": 44.44211,
+   "lon": 26.09138,
+   "cats": [
+    "religion"
+   ],
+   "pop": 64,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1355440",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/19%2C_Strada_General_Henri_Mathias_Berthelot%2C_Bucharest_%28Romania%29.jpg/960px-19%2C_Strada_General_Henri_Mathias_Berthelot%2C_Bucharest_%28Romania%29.jpg",
+    "w": 800,
+    "h": 828,
+    "by": "Neoclassicism Enthusiast",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:19,_Strada_General_Henri_Mathias_Berthelot,_Bucharest_(Romania).jpg"
+   }
+  },
+  {
+   "id": "w102780052",
+   "name": {
+    "de": "Elisabeth-Palast",
+    "tr": "Palatul Elisabeta",
+    "en": "Elisabeta Palace"
+   },
+   "lat": 44.47071,
+   "lon": 26.07961,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 72,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://familiaregala.ro/ro/resedinte/prezentare-2/palatul-elisabeta/",
+   "wikidata": "Q5356931",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Palatul_Elisabeta_-_Pavilionul_Principesei_Mostenitoare.jpg/960px-Palatul_Elisabeta_-_Pavilionul_Principesei_Mostenitoare.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "ES Vic",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palatul_Elisabeta_-_Pavilionul_Principesei_Mostenitoare.jpg"
+   }
+  },
+  {
+   "id": "w1130933459",
+   "name": {
+    "de": "Choral-Tempel",
+    "tr": "Templul Coral",
+    "en": "Templul Coral"
+   },
+   "lat": 44.43102,
+   "lon": 26.10669,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 63,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2778310",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Bucharest_-_%D7%91%D7%99%D7%AA_%D7%94%D7%9B%D7%A0%D7%A1%D7%AA_%D7%94%D7%9B%D7%95%D7%A8%D7%90%D7%9C%D7%99_%D7%A9%D7%9C_%D7%91%D7%95%D7%A7%D7%A8%D7%A9%D7%98_%2828257630823%29.jpg/960px-Bucharest_-_%D7%91%D7%99%D7%AA_%D7%94%D7%9B%D7%A0%D7%A1%D7%AA_%D7%94%D7%9B%D7%95%D7%A8%D7%90%D7%9C%D7%99_%D7%A9%D7%9C_%D7%91%D7%95%D7%A7%D7%A8%D7%A9%D7%98_%2828257630823%29.jpg",
+    "w": 800,
+    "h": 538,
+    "by": "Ștefan Jurcă from Munich, Germany",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bucharest_-_%D7%91%D7%99%D7%AA_%D7%94%D7%9B%D7%A0%D7%A1%D7%AA_%D7%94%D7%9B%D7%95%D7%A8%D7%90%D7%9C%D7%99_%D7%A9%D7%9C_%D7%91%D7%95%D7%A7%D7%A8%D7%A9%D7%98_(28257630823).jpg"
+   }
+  },
+  {
+   "id": "n2634652010",
+   "name": {
+    "de": "Muzeul Militar Național „Regele Ferdinand I“",
+    "tr": "Muzeul Militar Național \"Regele Ferdinand I\"",
+    "en": "\"King Ferdinand I\" National Military Museum"
+   },
+   "lat": 44.44139,
+   "lon": 26.07648,
+   "cats": [
+    "museum"
+   ],
+   "pop": 64,
+   "visit": 90,
+   "hours": "10:00-16:00; Mo,Tu closed",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.muzeulmilitar.ro/en/",
+   "wikidata": "Q3488935",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/NationalMilMusBuc.JPG/960px-NationalMilMusBuc.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Biruitorul",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:NationalMilMusBuc.JPG"
+   }
+  },
+  {
+   "id": "w81580271",
+   "name": {
+    "de": "Große Synagoge (Bukarest)",
+    "tr": "Sinagoga Mare",
+    "en": "Great Synagogue"
+   },
+   "lat": 44.42956,
+   "lon": 26.10861,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 62,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2916042",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Sinagoga_Mare%2C_Bucure%C5%9Fti_01.JPG/960px-Sinagoga_Mare%2C_Bucure%C5%9Fti_01.JPG",
+    "w": 800,
+    "h": 668,
+    "by": "User:DMY",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sinagoga_Mare,_Bucure%C5%9Fti_01.JPG"
+   }
+  },
+  {
+   "id": "w23610985",
+   "name": {
+    "de": "Muzeul Național de Istorie Naturală Grigore Antipa",
+    "tr": "Muzeul Național de Istorie Naturală \"Grigore Antipa\"",
+    "en": "\"Grigore Antipa\" Natural History National Museum"
+   },
+   "lat": 44.4531,
+   "lon": 26.08463,
+   "cats": [
+    "museum"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://antipa.ro/",
+   "wikidata": "Q3330898",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/1%2C_%C8%98oseaua_Pavel_D._Kiseleff%2C_Bucharest_%28Romania%29_1.jpg/960px-1%2C_%C8%98oseaua_Pavel_D._Kiseleff%2C_Bucharest_%28Romania%29_1.jpg",
+    "w": 800,
+    "h": 398,
+    "by": "Neoclassicism Enthusiast",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:1,_%C8%98oseaua_Pavel_D._Kiseleff,_Bucharest_(Romania)_1.jpg"
+   }
+  },
+  {
+   "id": "w38236017",
+   "name": {
+    "de": "Frühlingspalast",
+    "tr": "Palatul Primăverii (fosta locuință a lui Nicolae Ceaușescu)",
+    "en": "Spring Palace"
+   },
+   "lat": 44.46888,
+   "lon": 26.09232,
+   "cats": [
+    "museum"
+   ],
+   "pop": 63,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.palatulprimaverii.ro",
+   "wikidata": "Q28649190",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Palatul_Prim%C7%8Everii-1286-a.jpg/960px-Palatul_Prim%C7%8Everii-1286-a.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Idobi",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palatul_Prim%C7%8Everii-1286-a.jpg"
+   }
+  },
+  {
+   "id": "w39313897",
+   "name": {
+    "de": "Palatul Crețulescu",
+    "tr": "Palatul Crețulescu",
+    "en": "Kretzulescu Palace"
+   },
+   "lat": 44.43953,
+   "lon": 26.08872,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 60,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2684173",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Stamps_of_Romania%2C_2014-105.jpg/960px-Stamps_of_Romania%2C_2014-105.jpg",
+    "w": 800,
+    "h": 368,
+    "by": "Post of Romania",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Stamps_of_Romania,_2014-105.jpg"
+   }
+  },
+  {
+   "id": "w79120485",
+   "name": {
+    "de": "Kathedrale des Heiligen Basilius des Großen",
+    "tr": "Catedrala greco-catolică „Sfântul Vasile cel Mare”",
+    "en": "Cathedral of Saint Basil the Great"
+   },
+   "lat": 44.44954,
+   "lon": 26.10381,
+   "cats": [
+    "religion"
+   ],
+   "pop": 58,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3581066",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Greek_Catholic_Cathedral_St_Basil_in_Bucharest.jpg/960px-Greek_Catholic_Cathedral_St_Basil_in_Bucharest.jpg",
+    "w": 800,
+    "h": 669,
+    "by": "Turgidson (changes by Rabanus Flavus)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Greek_Catholic_Cathedral_St_Basil_in_Bucharest.jpg"
+   }
+  },
+  {
+   "id": "w219710325",
+   "name": {
+    "de": "Platz der Verfassung",
+    "tr": "Piața Constituției",
+    "en": "Constitution Square"
+   },
+   "lat": 44.4273,
+   "lon": 26.0917,
+   "cats": [
+    "monument"
+   ],
+   "pop": 61,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3382271",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Bucuresti_palatul_parlamentului_view.jpg/960px-Bucuresti_palatul_parlamentului_view.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Alessio Damato",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bucuresti_palatul_parlamentului_view.jpg"
+   }
+  },
+  {
+   "id": "n2486324769",
+   "name": {
+    "de": "Hanul Manuc",
+    "tr": "Hanu' lui Manuc",
+    "en": "Manuc's Inn"
+   },
+   "lat": 44.42972,
+   "lon": 26.10235,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 64,
+   "visit": 75,
+   "hours": "Mo-Th,Su 10:00-00:00; Fr-Sa 10:00-02:00",
+   "week": [
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      600,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://hanumanucrestaurant.ro",
+   "wikidata": "Q1159652",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/RO_B_Manuc_Inn.jpg/960px-RO_B_Manuc_Inn.jpg",
+    "w": 800,
+    "h": 537,
+    "by": "Andrei Stroe",
+    "lic": "CC BY-SA 3.0 ro",
+    "page": "https://commons.wikimedia.org/wiki/File:RO_B_Manuc_Inn.jpg"
+   }
+  },
+  {
+   "id": "n2634652838",
+   "name": {
+    "de": "Nationalmuseum für zeitgenössische Kunst",
+    "tr": "Muzeul Național de Artă Contemporană",
+    "en": "National Museum of Contemporary Art"
+   },
+   "lat": 44.42814,
+   "lon": 26.08663,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 59,
+   "visit": 90,
+   "hours": "We-Su 11:00-18:30",
+   "week": [
+    [],
+    [],
+    [
+     [
+      660,
+      1110
+     ]
+    ],
+    [
+     [
+      660,
+      1110
+     ]
+    ],
+    [
+     [
+      660,
+      1110
+     ]
+    ],
+    [
+     [
+      660,
+      1110
+     ]
+    ],
+    [
+     [
+      660,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mnac.ro/",
+   "wikidata": "Q6963033",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Bucarest_musee_national_art_contemporain.jpg/960px-Bucarest_musee_national_art_contemporain.jpg",
+    "w": 800,
+    "h": 630,
+    "by": "Velvet",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bucarest_musee_national_art_contemporain.jpg"
+   }
+  },
+  {
+   "id": "n2634652937",
+   "name": {
+    "de": "Muzeul Zambaccian",
+    "tr": "Muzeul \"K. H. Zambaccian\"",
+    "en": "The \"K.H. Zambaccian\" Museum"
+   },
+   "lat": 44.46087,
+   "lon": 26.09094,
+   "cats": [
+    "museum"
+   ],
+   "pop": 57,
+   "visit": 90,
+   "hours": "We-Fr 10:00-18:00; Sa-Su 11:00-19:00; Mo-Tu off",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://mnar.ro/muzeul-k-h-zambaccian",
+   "wikidata": "Q1956195",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/21A_Strada_Muzeul_Zambaccian%2C_Bucharest_%2801%29.jpg/960px-21A_Strada_Muzeul_Zambaccian%2C_Bucharest_%2801%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Neoclassicism Enthusiast",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:21A_Strada_Muzeul_Zambaccian,_Bucharest_(01).jpg"
+   }
+  },
+  {
+   "id": "w14360895",
+   "name": {
+    "de": "Parcul Tineretului",
+    "tr": "Parcul Tineretului",
+    "en": "Tineretului Park"
+   },
+   "lat": 44.40629,
+   "lon": 26.10934,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 57,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2340319",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Parcul_Tineretului.jpg/960px-Parcul_Tineretului.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Mihai Petre",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parcul_Tineretului.jpg"
+   }
+  },
+  {
+   "id": "w1111015415",
+   "name": {
+    "de": "Sinagoga Eșua Tova",
+    "tr": "Sinagoga Eșua Tova",
+    "en": "Yeshua Tova Synagogue"
+   },
+   "lat": 44.44445,
+   "lon": 26.09741,
+   "cats": [
+    "religion"
+   ],
+   "pop": 56,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.chabadromania.com/",
+   "wikidata": "Q117452",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/9_Strada_Tache_Ionescu%2C_Bucharest_%2801%29.jpg/960px-9_Strada_Tache_Ionescu%2C_Bucharest_%2801%29.jpg",
+    "w": 800,
+    "h": 776,
+    "by": "Neoclassicism Enthusiast",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:9_Strada_Tache_Ionescu,_Bucharest_(01).jpg"
+   }
+  },
+  {
+   "id": "r2230393",
+   "name": {
+    "de": "Nationaler Militärclub",
+    "tr": "Cercul Militar Național",
+    "en": "Palace of the National Military Circle"
+   },
+   "lat": 44.4351,
+   "lon": 26.09709,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 60,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1670223",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Palacio_del_C%C3%ADrculo_Nacional_Militar%2C_Bucarest%2C_Ruman%C3%ADa%2C_2016-05-29%2C_DD_67.jpg/960px-Palacio_del_C%C3%ADrculo_Nacional_Militar%2C_Bucarest%2C_Ruman%C3%ADa%2C_2016-05-29%2C_DD_67.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palacio_del_C%C3%ADrculo_Nacional_Militar,_Bucarest,_Ruman%C3%ADa,_2016-05-29,_DD_67.jpg"
+   }
+  },
+  {
+   "id": "w220667665",
+   "name": {
+    "de": "Muzeul Național Tehnic \"Prof. ing. Dimitrie Leonida\"",
+    "tr": "Muzeul Național Tehnic \"Prof. ing. Dimitrie Leonida\"",
+    "en": "\"Prof. Eng. Dimitrie Leonida\" National Technological Museum"
+   },
+   "lat": 44.41701,
+   "lon": 26.09655,
+   "cats": [
+    "museum"
+   ],
+   "pop": 53,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.mnt-leonida.ro/",
+   "wikidata": "Q3080132",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/RO_B_Dimitrie_Leonida_Tech_Museum_3.jpg/960px-RO_B_Dimitrie_Leonida_Tech_Museum_3.jpg",
+    "w": 800,
+    "h": 536,
+    "by": "Andrei Stroe",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:RO_B_Dimitrie_Leonida_Tech_Museum_3.jpg"
+   }
+  },
+  {
+   "id": "w232472620",
+   "name": {
+    "de": "Konzerthalle",
+    "tr": "Sala Palatului",
+    "en": "Sala Palatului"
+   },
+   "lat": 44.4391,
+   "lon": 26.0951,
+   "cats": [
+    "monument"
+   ],
+   "pop": 60,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://salapalatului.ro/",
+   "wikidata": "Q7403332",
+   "img": null
+  },
+  {
+   "id": "w585981504",
+   "name": {
+    "de": "Russische Kirche Bukarests",
+    "tr": "Biserica Sfântul Nicolae - Ghica",
+    "en": "Saint Nicholas Church - Ghica"
+   },
+   "lat": 44.43379,
+   "lon": 26.10178,
+   "cats": [
+    "religion"
+   ],
+   "pop": 58,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.paraclisuluniversitar.ro/",
+   "wikidata": "Q2502307",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Biserica_rusa_sf_nicolae.jpg/960px-Biserica_rusa_sf_nicolae.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Philipp Strathausen",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Biserica_rusa_sf_nicolae.jpg"
+   }
+  },
+  {
+   "id": "n2634652186",
+   "name": {
+    "de": "Muzeul Colecțiilor de Artă",
+    "tr": "Muzeul Colecțiilor de Artă",
+    "en": "Art Collections Museum"
+   },
+   "lat": 44.44464,
+   "lon": 26.09142,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 54,
+   "visit": 90,
+   "hours": "Apr-Sep 11:00-19:00; Oct-Mar 10:00-18:00; Th,Fr closed",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.mnar.arts.ro/",
+   "wikidata": "Q6940756",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/111-113_Calea_Victoriei%2C_Bucharest_%2803%29.jpg/960px-111-113_Calea_Victoriei%2C_Bucharest_%2803%29.jpg",
+    "w": 800,
+    "h": 618,
+    "by": "Neoclassicism Enthusiast",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:111-113_Calea_Victoriei,_Bucharest_(03).jpg"
+   }
+  },
+  {
+   "id": "w79139872",
+   "name": {
+    "de": "Observatorul Astronomic Municipal \"Amiral Vasile Urseanu\" Bucuresti",
+    "tr": "Observatorul Astronomic Municipal \"Amiral Vasile Urseanu\" Bucuresti",
+    "en": "\"Admiral Vasile Urseanu\" Bucharest City Observatory"
+   },
+   "lat": 44.44853,
+   "lon": 26.09289,
+   "cats": [
+    "museum"
+   ],
+   "pop": 52,
+   "visit": 90,
+   "hours": "17:00-21:00; Mo,Tu closed",
+   "week": [
+    [],
+    [],
+    [
+     [
+      1020,
+      1260
+     ]
+    ],
+    [
+     [
+      1020,
+      1260
+     ]
+    ],
+    [
+     [
+      1020,
+      1260
+     ]
+    ],
+    [
+     [
+      1020,
+      1260
+     ]
+    ],
+    [
+     [
+      1020,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.astro-urseanu.ro",
+   "wikidata": "Q18549593",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/21_Bulevardul_Lasc%C4%83r_Catargiu%2C_Bucharest_%2808%29.jpg/960px-21_Bulevardul_Lasc%C4%83r_Catargiu%2C_Bucharest_%2808%29.jpg",
+    "w": 800,
+    "h": 1129,
+    "by": "Neoclassicism Enthusiast",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:21_Bulevardul_Lasc%C4%83r_Catargiu,_Bucharest_(08).jpg"
+   }
+  },
+  {
+   "id": "w88105780",
+   "name": {
+    "de": "Parcul Natural Văcărești",
+    "tr": "Parcul Natural Văcărești",
+    "en": "Văcărești Nature Park"
+   },
+   "lat": 44.39941,
+   "lon": 26.13357,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 56,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12731895",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Lacul_Vacaresti.jpg/960px-Lacul_Vacaresti.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Mihai Petre",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lacul_Vacaresti.jpg"
+   }
+  },
+  {
+   "id": "w177480402",
+   "name": {
+    "de": "Radu Voda Kloster",
+    "tr": "Mănăstirea Radu Vodă",
+    "en": "Radu Vodă Monastery"
+   },
+   "lat": 44.42396,
+   "lon": 26.10769,
+   "cats": [
+    "religion"
+   ],
+   "pop": 54,
+   "visit": 30,
+   "hours": "Mo-Su 08:00-21:00",
+   "week": [
+    [
+     [
+      480,
+      1260
+     ]
+    ],
+    [
+     [
+      480,
+      1260
+     ]
+    ],
+    [
+     [
+      480,
+      1260
+     ]
+    ],
+    [
+     [
+      480,
+      1260
+     ]
+    ],
+    [
+     [
+      480,
+      1260
+     ]
+    ],
+    [
+     [
+      480,
+      1260
+     ]
+    ],
+    [
+     [
+      480,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3320326",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/RO_B_Radu_Voda_church.jpg/960px-RO_B_Radu_Voda_church.jpg",
+    "w": 800,
+    "h": 751,
+    "by": "Andrei Stroe",
+    "lic": "CC BY-SA 3.0 ro",
+    "page": "https://commons.wikimedia.org/wiki/File:RO_B_Radu_Voda_church.jpg"
+   }
+  },
+  {
+   "id": "n1393030628",
+   "name": {
+    "de": "Memorialul Renașterii",
+    "tr": "Memorialul Renașterii",
+    "en": "Memorial of Rebirth"
+   },
+   "lat": 44.43889,
+   "lon": 26.09745,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 57,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6815562",
+   "img": null
+  },
+  {
+   "id": "w75677194",
+   "name": {
+    "de": "Neue Kirche des Heiligen Spiridon",
+    "tr": "Biserica Ortodoxă „Sfântul Spiridon Nou”",
+    "en": "Saint Spyridon the New Church"
+   },
+   "lat": 44.42388,
+   "lon": 26.1035,
+   "cats": [
+    "religion"
+   ],
+   "pop": 52,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7402183",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/RO_B_new_St_Spyridon_church.jpg/960px-RO_B_new_St_Spyridon_church.jpg",
+    "w": 800,
+    "h": 1342,
+    "by": "Andrei Stroe",
+    "lic": "CC BY-SA 3.0 ro",
+    "page": "https://commons.wikimedia.org/wiki/File:RO_B_new_St_Spyridon_church.jpg"
+   }
+  },
+  {
+   "id": "w78061358",
+   "name": {
+    "de": "Kirche der Heiligen Elefterie",
+    "tr": "Biserica \"Sfântul Elefterie Nou\"",
+    "en": "St. Elefterie Church"
+   },
+   "lat": 44.43349,
+   "lon": 26.07708,
+   "cats": [
+    "religion"
+   ],
+   "pop": 47,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3400403",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Bukure%C5%A1t%2C_Rumunjska_2.8.2025.jpg/960px-Bukure%C5%A1t%2C_Rumunjska_2.8.2025.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "August Dominus",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bukure%C5%A1t,_Rumunjska_2.8.2025.jpg"
+   }
+  },
+  {
+   "id": "w232464795",
+   "name": {
+    "de": "Italienische Kirche",
+    "tr": "Biserica Italiană",
+    "en": "Italian Church of the Most Holy Redeemer"
+   },
+   "lat": 44.43967,
+   "lon": 26.1007,
+   "cats": [
+    "religion"
+   ],
+   "pop": 50,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3405500",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/28_Bulevardul_Nicolae_B%C4%83lcescu%2C_Bucharest_%2801%29.jpg/960px-28_Bulevardul_Nicolae_B%C4%83lcescu%2C_Bucharest_%2801%29.jpg",
+    "w": 800,
+    "h": 689,
+    "by": "Neoclassicism Enthusiast",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:28_Bulevardul_Nicolae_B%C4%83lcescu,_Bucharest_(01).jpg"
+   }
+  },
+  {
+   "id": "w240570775",
+   "name": {
+    "de": "Bukarest/Bucureștii Noi",
+    "tr": "Bucureștii Noi",
+    "en": "Bucureștii Noi"
+   },
+   "lat": 44.49049,
+   "lon": 26.0326,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 54,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4686931",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Bucurestii_noi.jpg/960px-Bucurestii_noi.jpg",
+    "w": 800,
+    "h": 470,
+    "by": "Bucurestinoi",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bucurestii_noi.jpg"
+   }
+  },
+  {
+   "id": "w392466489",
+   "name": {
+    "de": "Muzeul Național al Aviației Române",
+    "tr": "Muzeul Național al Aviației Române",
+    "en": "National Museum of Romanian Aviation"
+   },
+   "lat": 44.47755,
+   "lon": 26.11093,
+   "cats": [
+    "museum"
+   ],
+   "pop": 54,
+   "visit": 90,
+   "hours": "closed",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.roaf.ro/?page_id=854",
+   "wikidata": "Q12736079",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Muzeul_Aviatiei.jpg/960px-Muzeul_Aviatiei.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Mihai Petre",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Muzeul_Aviatiei.jpg"
+   }
+  },
+  {
+   "id": "w1448388407",
+   "name": {
+    "de": "Bărăția Kirche",
+    "tr": "Biserica „Sfânta Maria a Darurilor” - Bărăției",
+    "en": "Bucharest Bărăția Church"
+   },
+   "lat": 44.43132,
+   "lon": 26.10413,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 50,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3409440",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Biserica_Sf._Maria_a_Darurilor_-_B%C4%83r%C4%83%C5%A3iei.jpg/960px-Biserica_Sf._Maria_a_Darurilor_-_B%C4%83r%C4%83%C5%A3iei.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Korinna",
+    "lic": "CC BY-SA 3.0 ro",
+    "page": "https://commons.wikimedia.org/wiki/File:Biserica_Sf._Maria_a_Darurilor_-_B%C4%83r%C4%83%C5%A3iei.jpg"
+   }
+  },
+  {
+   "id": "n559876471",
+   "name": {
+    "de": "Denkmal der Luftheroen",
+    "tr": "Monumentul Eroilor Aerului",
+    "en": "Monument to the Heroes of the Air"
+   },
+   "lat": 44.45977,
+   "lon": 26.08608,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 51,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1187980",
+   "img": null
+  },
+  {
+   "id": "n2634652138",
+   "name": {
+    "de": "Muzeul \"Theodor Pallady\"",
+    "tr": "Muzeul \"Theodor Pallady\"",
+    "en": "\"Theodor Pallady\" Museum"
+   },
+   "lat": 44.43913,
+   "lon": 26.11354,
+   "cats": [
+    "museum"
+   ],
+   "pop": 48,
+   "visit": 90,
+   "hours": "Apr-Sep: 10:00-18:00, Oct-Mar: 10:00-18:00; Mo,Tu off, We-Fr 10:00-18:00, Sa,Su 11:00-19:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.mnar.arts.ro/",
+   "wikidata": "Q7781611",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Flickr_-_fusion-of-horizons_-_Casa_Melik.jpg/960px-Flickr_-_fusion-of-horizons_-_Casa_Melik.jpg",
+    "w": 800,
+    "h": 800,
+    "by": "fusion-of-horizons",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_fusion-of-horizons_-_Casa_Melik.jpg"
+   }
+  },
+  {
+   "id": "n4505417867",
+   "name": {
+    "de": "Suțu Palast",
+    "tr": "Muzeul Municipiului București",
+    "en": "Bucharest Municipality Museum"
+   },
+   "lat": 44.43478,
+   "lon": 26.10239,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "10:00-18:00; Mo closed; Tu \"free admission\"",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://muzeulbucurestiului.ro/",
+   "wikidata": "Q12404278",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Mus%C3%A9e_municipal_de_Bucarest_%281%29.jpg/960px-Mus%C3%A9e_municipal_de_Bucarest_%281%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Goslime",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_municipal_de_Bucarest_(1).jpg"
+   }
+  },
+  {
+   "id": "n6275995659",
+   "name": {
+    "de": "Muzeul Național al Literaturii Române",
+    "tr": "Muzeul Național al Literaturii Române",
+    "en": "National Museum of the Romanian Literature"
+   },
+   "lat": 44.44205,
+   "lon": 26.09526,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Apr-Sep 10:00-18:00; Oct-Mar 09:00-17:00; Mo closed",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.mlr.ro",
+   "wikidata": "Q18542251",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/The_National_Museum_of_Romanian_Literature_from_Bucharest_%28Romania%29.jpg/960px-The_National_Museum_of_Romanian_Literature_from_Bucharest_%28Romania%29.jpg",
+    "w": 800,
+    "h": 781,
+    "by": "Neoclassicism Enthusiast",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_National_Museum_of_Romanian_Literature_from_Bucharest_(Romania).jpg"
+   }
+  },
+  {
+   "id": "w23611090",
+   "name": {
+    "de": "Muzeul Național Geologic",
+    "tr": "Muzeul Național Geologic",
+    "en": "National Geological Museum"
+   },
+   "lat": 44.45482,
+   "lon": 26.08522,
+   "cats": [
+    "museum"
+   ],
+   "pop": 44,
+   "visit": 90,
+   "hours": "10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.geology.ro/",
+   "wikidata": "Q5535333",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/2%2C_%C8%98oseaua_Pavel_D._Kiseleff%2C_Bucharest_%28Romania%29_1.jpg/960px-2%2C_%C8%98oseaua_Pavel_D._Kiseleff%2C_Bucharest_%28Romania%29_1.jpg",
+    "w": 800,
+    "h": 493,
+    "by": "Neoclassicism Enthusiast",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2,_%C8%98oseaua_Pavel_D._Kiseleff,_Bucharest_(Romania)_1.jpg"
+   }
+  },
+  {
+   "id": "w62743951",
+   "name": {
+    "de": "Grădina Icoanei",
+    "tr": "Grădina Icoanei",
+    "en": "Grădina Icoanei"
+   },
+   "lat": 44.4435,
+   "lon": 26.10371,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 47,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5612919",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Parcul_Gradina_Icoanei_-_statuie.jpg/960px-Parcul_Gradina_Icoanei_-_statuie.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "claudiu nh from BUCURESTI, ROMANIA",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parcul_Gradina_Icoanei_-_statuie.jpg"
+   }
+  },
+  {
+   "id": "w215350961",
+   "name": {
+    "de": "Muzeul Tudor Arghezi",
+    "tr": "Muzeul Tudor Arghezi",
+    "en": "Tudor Arghezi House"
+   },
+   "lat": 44.39835,
+   "lon": 26.11847,
+   "cats": [
+    "museum"
+   ],
+   "pop": 47,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20430064",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/RO_B_Arghezi_museum.JPG/960px-RO_B_Arghezi_museum.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Andrei Stroe",
+    "lic": "CC BY-SA 3.0 ro",
+    "page": "https://commons.wikimedia.org/wiki/File:RO_B_Arghezi_museum.JPG"
+   }
+  },
+  {
+   "id": "w232296540",
+   "name": {
+    "de": "Bucur Kirche",
+    "tr": "Biserica Ortodoxă „Bucur Ciobanul”",
+    "en": "Bucur Church"
+   },
+   "lat": 44.4235,
+   "lon": 26.109,
+   "cats": [
+    "religion"
+   ],
+   "pop": 46,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.biserica-bucur.ro/",
+   "wikidata": "Q3400365",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Biserica_Bucur_Pixi.jpg/960px-Biserica_Bucur_Pixi.jpg",
+    "w": 800,
+    "h": 570,
+    "by": "The original uploader was Pixi at Romanian Wikipedia.",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Biserica_Bucur_Pixi.jpg"
+   }
+  },
+  {
+   "id": "w256049811",
+   "name": {
+    "de": "Anglikanische Kirche",
+    "tr": "Biserica Anglicană",
+    "en": "Anglican Church in Bucharest"
+   },
+   "lat": 44.44296,
+   "lon": 26.10263,
+   "cats": [
+    "religion"
+   ],
+   "pop": 51,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.anglicanchurchbucharest.org/",
+   "wikidata": "Q4763440",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Biserica_%E2%80%9E%C3%8Envierii%22_-_Anglican%C4%83.jpg/960px-Biserica_%E2%80%9E%C3%8Envierii%22_-_Anglican%C4%83.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Mihai Petre",
+    "lic": "CC BY-SA 3.0 ro",
+    "page": "https://commons.wikimedia.org/wiki/File:Biserica_%E2%80%9E%C3%8Envierii%22_-_Anglican%C4%83.jpg"
+   }
+  },
+  {
+   "id": "w319731531",
+   "name": {
+    "de": "Biserica \"Sfântul Dumitru\" - Slobozia",
+    "tr": "Biserica \"Sfântul Dumitru\" - Slobozia",
+    "en": "Slobozia Church"
+   },
+   "lat": 44.42181,
+   "lon": 26.10354,
+   "cats": [
+    "religion"
+   ],
+   "pop": 44,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3400391",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Biserica_Slobozia_01.jpg/960px-Biserica_Slobozia_01.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Nicubunu",
+    "lic": "CC BY-SA 3.0 ro",
+    "page": "https://commons.wikimedia.org/wiki/File:Biserica_Slobozia_01.jpg"
+   }
+  },
+  {
+   "id": "w1390056491",
+   "name": {
+    "de": "Biserica Ortodoxă Zlătari - Sfântul Ciprian",
+    "tr": "Biserica Ortodoxă Zlătari - Sfântul Ciprian",
+    "en": "Zlătari Church"
+   },
+   "lat": 44.43231,
+   "lon": 26.09762,
+   "cats": [
+    "religion"
+   ],
+   "pop": 51,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.zlatari.ro",
+   "wikidata": "Q18549841",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/20230426.Ansichten_von_Bukarest.-047.2.jpg/960px-20230426.Ansichten_von_Bukarest.-047.2.jpg",
+    "w": 800,
+    "h": 785,
+    "by": "Bybbisch94, Christian Gebhardt",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20230426.Ansichten_von_Bukarest.-047.2.jpg"
+   }
+  },
+  {
+   "id": "r19932218",
+   "name": {
+    "de": "Gabroveni Inn",
+    "tr": "Hanul Gabroveni",
+    "en": "Gabroveni Inn"
+   },
+   "lat": 44.43146,
+   "lon": 26.10265,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 48,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5516134",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Hanul_Gabroveni_01_-_seen_from_the_north_%28Strada_Lipscani_side%29.jpg/960px-Hanul_Gabroveni_01_-_seen_from_the_north_%28Strada_Lipscani_side%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Joe Mabel",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hanul_Gabroveni_01_-_seen_from_the_north_(Strada_Lipscani_side).jpg"
+   }
+  },
+  {
+   "id": "w1476760553",
+   "name": {
+    "de": "Biserica Ortodoxă \"Crețulescu\"",
+    "tr": "Biserica Ortodoxă \"Crețulescu\"",
+    "en": "Biserica Ortodoxă \"Crețulescu\""
+   },
+   "lat": 44.43812,
+   "lon": 26.09665,
+   "cats": [
+    "religion"
+   ],
+   "pop": 52,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3394199",
+   "img": null
+  },
+  {
+   "id": "n2634651973",
+   "name": {
+    "de": "Muzeul Teatrului Naţional",
+    "tr": "Muzeul Teatrului Naţional",
+    "en": "National Theatre Bucharest Museum"
+   },
+   "lat": 44.43763,
+   "lon": 26.10363,
+   "cats": [
+    "museum"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": "10:00-13:00;Mo 10:00-13:00 || \"during performances closed\"",
+   "week": [
+    [
+     [
+      600,
+      780
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://muzeultnb.ro",
+   "wikidata": "Q18542292",
+   "img": null
+  },
+  {
+   "id": "n2634652026",
+   "name": {
+    "de": "Colecția \"Maria și Dr. George Severeanu\"",
+    "tr": "Colecția \"Maria și Dr. George Severeanu\"",
+    "en": "\"Maria and Dr. George Severeanu\" Collection"
+   },
+   "lat": 44.44742,
+   "lon": 26.09293,
+   "cats": [
+    "museum"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": "closed",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18542254",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/The_George_Severeanu_Museum_from_Bucharest_%28Romania%29.jpg/960px-The_George_Severeanu_Museum_from_Bucharest_%28Romania%29.jpg",
+    "w": 800,
+    "h": 489,
+    "by": "Neoclassicism Enthusiast",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_George_Severeanu_Museum_from_Bucharest_(Romania).jpg"
+   }
+  },
+  {
+   "id": "n2634652840",
+   "name": {
+    "de": "National museum of maps and rare books, Bucharest",
+    "tr": "Muzeul Național al Hărților și Cărții Vechi",
+    "en": "National Museum of Maps and Rare Books"
+   },
+   "lat": 44.45697,
+   "lon": 26.09277,
+   "cats": [
+    "museum"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": "10:00-18:00; Mo; Tu closed",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.muzeulhartilor.ro/",
+   "wikidata": "Q18542278",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/LondraNr39_%282%29.JPG/960px-LondraNr39_%282%29.JPG",
+    "w": 800,
+    "h": 900,
+    "by": "Țetcu Mircea Rareș",
+    "lic": "CC BY-SA 3.0 ro",
+    "page": "https://commons.wikimedia.org/wiki/File:LondraNr39_(2).JPG"
+   }
+  },
+  {
+   "id": "w14262324",
+   "name": {
+    "de": "Parcul Izvor",
+    "tr": "Parcul Izvor",
+    "en": "Izvor Park"
+   },
+   "lat": 44.43181,
+   "lon": 26.08757,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 44,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12737529",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Parcul_Izvor_2016.05.02.1_%2826164817183%29.jpg/960px-Parcul_Izvor_2016.05.02.1_%2826164817183%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "M Marius",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parcul_Izvor_2016.05.02.1_(26164817183).jpg"
+   }
+  },
+  {
+   "id": "w21802163",
+   "name": {
+    "de": "Parcul Drumul Taberei",
+    "tr": "Parcul Drumul Taberei",
+    "en": "Drumul Taberei Park"
+   },
+   "lat": 44.42025,
+   "lon": 26.0315,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 40,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12737518",
+   "img": null
+  },
+  {
+   "id": "w78564921",
+   "name": {
+    "de": "Kirche von Balasa",
+    "tr": "Biserica Domnița Bălașa",
+    "en": "Domnița Bălașa Church"
+   },
+   "lat": 44.42824,
+   "lon": 26.10025,
+   "cats": [
+    "religion"
+   ],
+   "pop": 45,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://domnitabalasa.ro/",
+   "wikidata": "Q12721829",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Biserica_%22%C3%8En%C4%83l%C5%A3area_Domnului%22_-_Domni%C5%A3a_B%C4%83la%C5%9Fa_-_Exterior.jpg/960px-Biserica_%22%C3%8En%C4%83l%C5%A3area_Domnului%22_-_Domni%C5%A3a_B%C4%83la%C5%9Fa_-_Exterior.jpg",
+    "w": 800,
+    "h": 801,
+    "by": "Mihai Petre",
+    "lic": "CC BY-SA 3.0 ro",
+    "page": "https://commons.wikimedia.org/wiki/File:Biserica_%22%C3%8En%C4%83l%C5%A3area_Domnului%22_-_Domni%C5%A3a_B%C4%83la%C5%9Fa_-_Exterior.jpg"
+   }
+  },
+  {
+   "id": "w170953582",
+   "name": {
+    "de": "Monumentul Trupelor de Geniu (Leul)",
+    "tr": "Monumentul Trupelor de Geniu (Leul)",
+    "en": "Monument to the Heroes of the Military Engineers' Army"
+   },
+   "lat": 44.4343,
+   "lon": 26.05875,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 42,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6906897",
+   "img": null
+  },
+  {
+   "id": "w999873708",
+   "name": {
+    "de": "Muzeul CFR",
+    "tr": "Muzeul CFR",
+    "en": "Romanian Railway Museum"
+   },
+   "lat": 44.44831,
+   "lon": 26.073,
+   "cats": [
+    "museum"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": "10:00-16:00; Tu closed",
+   "week": [
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://muzeulcfr.ro/",
+   "wikidata": "Q12736072",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Interior_-_Muzeul_CFR.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Mihai Petre",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Interior_-_Muzeul_CFR.jpg"
+   }
+  },
+  {
+   "id": "r13220503",
+   "name": {
+    "de": "Parcul Bordei",
+    "tr": "Parcul Bordei",
+    "en": "Bordei Park"
+   },
+   "lat": 44.4735,
+   "lon": 26.0921,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 39,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4093496",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Bucharest_-_waterfront_building%2C_Parcul_Bordei.jpg/960px-Bucharest_-_waterfront_building%2C_Parcul_Bordei.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Joe Mabel",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bucharest_-_waterfront_building,_Parcul_Bordei.jpg"
+   }
+  },
+  {
+   "id": "n256669045",
+   "name": {
+    "de": "Biserica Mărcuța",
+    "tr": "Biserica Mărcuța",
+    "en": "Mărcuța Church"
+   },
+   "lat": 44.44414,
+   "lon": 26.17164,
+   "cats": [
+    "religion"
+   ],
+   "pop": 37,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4682370",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Marcuta_Church_back_view.JPG/960px-Marcuta_Church_back_view.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Vlad1918",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marcuta_Church_back_view.JPG"
+   }
+  },
+  {
+   "id": "n2634651903",
+   "name": {
+    "de": "Muzeul Memorial \"Dimitrie și Aurelia Ghiata\"",
+    "tr": "Muzeul Memorial \"Dimitrie și Aurelia Ghiata\"",
+    "en": "\"Dimitrie and Aurelia Ghiata\" Memorial Museum"
+   },
+   "lat": 44.4322,
+   "lon": 26.07409,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": "closed",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18542262",
+   "img": null
+  },
+  {
+   "id": "n2634651941",
+   "name": {
+    "de": "Muzeul Memorial „George Călinescu”",
+    "tr": "Muzeul Memorial \"George Călinescu\"",
+    "en": "\"George Calinescu\" Memorial Museum"
+   },
+   "lat": 44.46216,
+   "lon": 26.09955,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": "Tu,Fr 10:00-14:00; Mo closed",
+   "week": [
+    [],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18542263",
+   "img": null
+  },
+  {
+   "id": "n2634651946",
+   "name": {
+    "de": "Muzeul Național \"George Enescu\"",
+    "tr": "Muzeul Național \"George Enescu\"",
+    "en": "\"George Enescu\" National Museum"
+   },
+   "lat": 44.44871,
+   "lon": 26.08834,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": "10:00-17:00; Mo closed",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.georgeenescu.ro/",
+   "wikidata": "Q12736099",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Bucuresti%2C_Romania%2C_Casa_Memoriala_George_Enescu%2C_Palatul_Cantacuzino%2C_Calea_Victoriei_nr._141%2C_sect._1_%28interior_4%29.JPG/960px-Bucuresti%2C_Romania%2C_Casa_Memoriala_George_Enescu%2C_Palatul_Cantacuzino%2C_Calea_Victoriei_nr._141%2C_sect._1_%28interior_4%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Britchi Mirela",
+    "lic": "CC BY-SA 3.0 ro",
+    "page": "https://commons.wikimedia.org/wiki/File:Bucuresti,_Romania,_Casa_Memoriala_George_Enescu,_Palatul_Cantacuzino,_Calea_Victoriei_nr._141,_sect._1_(interior_4).JPG"
+   }
+  },
+  {
+   "id": "n2634652153",
+   "name": {
+    "de": "Muzeul de Artă \"Vasile Grigore - Pictor și Colecționar\"",
+    "tr": "Muzeul de Artă \"Vasile Grigore - Pictor și Colecționar\"",
+    "en": "\"Vasile Grigore - Painter and Collector\" Art Museum"
+   },
+   "lat": 44.44228,
+   "lon": 26.10806,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": "11:00-16:00; Sa, Su closed",
+   "week": [
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.muzeul-vasile-grigore.ro/",
+   "wikidata": "Q18542200",
+   "img": null
+  },
+  {
+   "id": "n2634652661",
+   "name": {
+    "de": "Museum der Nationalbank",
+    "tr": "Muzeul Băncii Naționale a României",
+    "en": "Museum of the National Bank of Romania"
+   },
+   "lat": 44.43258,
+   "lon": 26.09943,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": "10:00-16:00",
+   "week": [
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.bnro.ro/Muzeu-707.aspx",
+   "wikidata": "Q18542176",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Bucharest_-_BNR_Palace_%28Banca_Na%C8%9Bional%C4%83_Rom%C3%A2n%C4%83%29_%2828450072642%29.jpg/960px-Bucharest_-_BNR_Palace_%28Banca_Na%C8%9Bional%C4%83_Rom%C3%A2n%C4%83%29_%2828450072642%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Ștefan Jurcă from Munich, Germany",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bucharest_-_BNR_Palace_(Banca_Na%C8%9Bional%C4%83_Rom%C3%A2n%C4%83)_(28450072642).jpg"
+   }
+  },
+  {
+   "id": "n2634652846",
+   "name": {
+    "de": "Muzeul Operei Naționale București",
+    "tr": "Muzeul Operei Naționale București",
+    "en": "National Opera House Museum"
+   },
+   "lat": 44.4363,
+   "lon": 26.07958,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18542281",
+   "img": null
+  },
+  {
+   "id": "w23611141",
+   "name": {
+    "de": "Parcul Kiseleff",
+    "tr": "Parcul Kiseleff",
+    "en": "Kiseleff Park, Bucharest"
+   },
+   "lat": 44.4574,
+   "lon": 26.08338,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 41,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12737534",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/2007_Parcul_Kiseleff_B-II-a-B-18982.jpg/960px-2007_Parcul_Kiseleff_B-II-a-B-18982.jpg",
+    "w": 800,
+    "h": 603,
+    "by": "CristianChirita",
+    "lic": "CC BY-SA 3.0 ro",
+    "page": "https://commons.wikimedia.org/wiki/File:2007_Parcul_Kiseleff_B-II-a-B-18982.jpg"
+   }
+  },
+  {
+   "id": "w39340440",
+   "name": {
+    "de": "Sf. Împărați Constantin și Elena",
+    "tr": "Biserica Ortodoxă Sfinții Împărați Constantin și Elena",
+    "en": "Saints Constantine and Helena Church, Bucharest"
+   },
+   "lat": 44.43628,
+   "lon": 26.08484,
+   "cats": [
+    "religion"
+   ],
+   "pop": 39,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q26257268",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/St._Constantine_and_Helena_Church%2C_Calea_Plevnei%2C_Bucharest.jpg/960px-St._Constantine_and_Helena_Church%2C_Calea_Plevnei%2C_Bucharest.jpg",
+    "w": 800,
+    "h": 511,
+    "by": "Gabriel",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Constantine_and_Helena_Church,_Calea_Plevnei,_Bucharest.jpg"
+   }
+  },
+  {
+   "id": "w49589635",
+   "name": {
+    "de": "Biserica Târca-Vitan",
+    "tr": "Biserica Târca-Vitan",
+    "en": "Târca–Vitan Church"
+   },
+   "lat": 44.41363,
+   "lon": 26.13298,
+   "cats": [
+    "religion"
+   ],
+   "pop": 36,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18538058",
+   "img": null
+  },
+  {
+   "id": "w75657638",
+   "name": {
+    "de": "Biserica Sfinții Apostoli",
+    "tr": "Biserica Sfinții Apostoli",
+    "en": "Apostles Peter and Paul Church"
+   },
+   "lat": 44.42945,
+   "lon": 26.09422,
+   "cats": [
+    "religion"
+   ],
+   "pop": 20,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q26257224",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/20140819_Bucure%C8%99ti_02.jpg/960px-20140819_Bucure%C8%99ti_02.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Mark Ahsmann",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20140819_Bucure%C8%99ti_02.jpg"
+   }
+  },
+  {
+   "id": "w75685005",
+   "name": {
+    "de": "Biserica „Sfântul Ilie” - Gorgani",
+    "tr": "Biserica „Sfântul Ilie” - Gorgani",
+    "en": "St. Elijah–Gorgani Church"
+   },
+   "lat": 44.434,
+   "lon": 26.09123,
+   "cats": [
+    "religion"
+   ],
+   "pop": 20,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q28726151",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Buc_Biserica_Sf_Ilie_Gorgani_01.jpg/960px-Buc_Biserica_Sf_Ilie_Gorgani_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Alstyle",
+    "lic": "CC BY-SA 3.0 ro",
+    "page": "https://commons.wikimedia.org/wiki/File:Buc_Biserica_Sf_Ilie_Gorgani_01.jpg"
+   }
+  },
+  {
+   "id": "w76249197",
+   "name": {
+    "de": "Biserica „Schimbarea la Față” - Cuțitul de Argint",
+    "tr": "Biserica „Schimbarea la Față” - Cuțitul de Argint",
+    "en": "Cuțitul de Argint Church"
+   },
+   "lat": 44.41377,
+   "lon": 26.09287,
+   "cats": [
+    "religion"
+   ],
+   "pop": 20,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q26257205",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/1_Strada_Cu%C8%9Bitul_de_Argint%2C_Bucharest_%2802%29.jpg/960px-1_Strada_Cu%C8%9Bitul_de_Argint%2C_Bucharest_%2802%29.jpg",
+    "w": 800,
+    "h": 816,
+    "by": "Neoclassicism Enthusiast",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:1_Strada_Cu%C8%9Bitul_de_Argint,_Bucharest_(02).jpg"
+   }
+  },
+  {
+   "id": "w76255515",
+   "name": {
+    "de": "Biserica Foișor",
+    "tr": "Biserica Foișor",
+    "en": "Foișor Church"
+   },
+   "lat": 44.41478,
+   "lon": 26.12317,
+   "cats": [
+    "religion"
+   ],
+   "pop": 20,
+   "visit": 30,
+   "hours": "Mo-Su 08:00-19:00",
+   "week": [
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q26257203",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Biserica_Foi%C8%99or_02.JPG/960px-Biserica_Foi%C8%99or_02.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Munteanu Anca",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Biserica_Foi%C8%99or_02.JPG"
+   }
+  },
+  {
+   "id": "w76273306",
+   "name": {
+    "de": "Biserica Ortodoxă „Popa Chițu”",
+    "tr": "Biserica Ortodoxă „Popa Chițu”",
+    "en": "Popa Chițu Church"
+   },
+   "lat": 44.44244,
+   "lon": 26.11142,
+   "cats": [
+    "religion"
+   ],
+   "pop": 20,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18538006",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Biserica_Popa_Chi%C8%9Bu_07.JPG/960px-Biserica_Popa_Chi%C8%9Bu_07.JPG",
+    "w": 800,
+    "h": 1200,
+    "by": "Nicubunu",
+    "lic": "CC BY-SA 3.0 ro",
+    "page": "https://commons.wikimedia.org/wiki/File:Biserica_Popa_Chi%C8%9Bu_07.JPG"
+   }
+  },
+  {
+   "id": "w76899367",
+   "name": {
+    "de": "Biserica Ortodoxă \"Batiștei\"",
+    "tr": "Biserica Ortodoxă \"Batiștei\"",
+    "en": "Batiștei Church"
+   },
+   "lat": 44.43906,
+   "lon": 26.10463,
+   "cats": [
+    "religion"
+   ],
+   "pop": 20,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q23128204",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Biserica_%E2%80%9ESf._Nicolae%22_-_Bati%C5%9Fte_-_3.jpg/960px-Biserica_%E2%80%9ESf._Nicolae%22_-_Bati%C5%9Fte_-_3.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Rraduz",
+    "lic": "CC BY-SA 3.0 ro",
+    "page": "https://commons.wikimedia.org/wiki/File:Biserica_%E2%80%9ESf._Nicolae%22_-_Bati%C5%9Fte_-_3.jpg"
+   }
+  },
+  {
+   "id": "w244848005",
+   "name": {
+    "de": "Muzeul de Artă Recentă",
+    "tr": "Muzeul de Artă Recentă",
+    "en": "Museum of Recent Art"
+   },
+   "lat": 44.4679,
+   "lon": 26.08905,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": "Mo,We-Fr 11:00-19:00; Tu off",
+   "week": [
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.mare.ro/",
+   "wikidata": "Q59821493",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/15_Bulevardul_Prim%C4%83verii%2C_Bucharest_%2812%29.jpg/960px-15_Bulevardul_Prim%C4%83verii%2C_Bucharest_%2812%29.jpg",
+    "w": 800,
+    "h": 667,
+    "by": "Neoclassicism Enthusiast",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:15_Bulevardul_Prim%C4%83verii,_Bucharest_(12).jpg"
+   }
+  },
+  {
+   "id": "w586357887",
+   "name": {
+    "de": "Parcul Floreasca",
+    "tr": "Parcul Floreasca",
+    "en": "Floreasca Park"
+   },
+   "lat": 44.46467,
+   "lon": 26.09798,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12737515",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Parcul_Floreasca_-_loc_de_joaca.jpg/960px-Parcul_Floreasca_-_loc_de_joaca.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "--Miehs (discuție) 25 august 2012 13:38 (EEST)",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Parcul_Floreasca_-_loc_de_joaca.jpg"
+   }
+  },
+  {
+   "id": "w1333542840",
+   "name": {
+    "de": "Mânăstirea Plumbuita",
+    "tr": "Mânăstirea Plumbuita",
+    "en": "Plumbuita Monastery"
+   },
+   "lat": 44.47164,
+   "lon": 26.1349,
+   "cats": [
+    "monument"
+   ],
+   "pop": 20,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12736256",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Biserica_m%C4%83n%C4%83stirii_-_vedere_semi-lateral%C4%83.jpg/960px-Biserica_m%C4%83n%C4%83stirii_-_vedere_semi-lateral%C4%83.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "BlueMonday",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Biserica_m%C4%83n%C4%83stirii_-_vedere_semi-lateral%C4%83.jpg"
+   }
+  },
+  {
+   "id": "w1456390102",
+   "name": {
+    "de": "Marmorosch Blank Bankpalast",
+    "tr": "Palatul Băncii Marmorosch Blank",
+    "en": "Marmorosch Blank Bank Palace"
+   },
+   "lat": 44.43363,
+   "lon": 26.09891,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 20,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12737402",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/4%2C_Strada_Doamnei%2C_Bucharest_%28Romania%29_2.jpg/960px-4%2C_Strada_Doamnei%2C_Bucharest_%28Romania%29_2.jpg",
+    "w": 800,
+    "h": 826,
+    "by": "Neoclassicism Enthusiast",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:4,_Strada_Doamnei,_Bucharest_(Romania)_2.jpg"
+   }
+  },
+  {
+   "id": "r8321292",
+   "name": {
+    "de": "Park Alexandru Ioan Cuza",
+    "tr": "Parcul Alexandru Ioan Cuza",
+    "en": "Park Alexandru Ioan Cuza"
+   },
+   "lat": 44.42041,
+   "lon": 26.15526,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12207333",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/2019_Titan_Park_Spring_%2811%29.jpg/960px-2019_Titan_Park_Spring_%2811%29.jpg",
+    "w": 800,
+    "h": 403,
+    "by": "Babu",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2019_Titan_Park_Spring_(11).jpg"
+   }
+  },
+  {
+   "id": "r20781875",
+   "name": {
+    "de": "Tineretului",
+    "tr": "Tineretului",
+    "en": "Tineretului"
+   },
+   "lat": 44.40965,
+   "lon": 26.11081,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7808097",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Vedere_spre_Cartierul_Tineretului.JPG/960px-Vedere_spre_Cartierul_Tineretului.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Ana Zecheru",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Vedere_spre_Cartierul_Tineretului.JPG"
+   }
+  },
+  {
+   "id": "n473428600",
+   "name": {
+    "de": "Rotonda Scriitorilor",
+    "tr": "Rotonda Scriitorilor",
+    "en": "Aleea Scriitorilor"
+   },
+   "lat": 44.43676,
+   "lon": 26.08916,
+   "cats": [
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12739609",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/RondulRom%C3%A2n.JPG/960px-RondulRom%C3%A2n.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Biruitorul",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:RondulRom%C3%A2n.JPG"
+   }
+  },
+  {
+   "id": "n559629028",
+   "name": {
+    "de": "Fântâna Modura",
+    "tr": "Fântâna Modura",
+    "en": "Fantana Modura, Herăstrău"
+   },
+   "lat": 44.468,
+   "lon": 26.08481,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18541978",
+   "img": null
+  },
+  {
+   "id": "n2482381980",
+   "name": {
+    "de": "Monumentul Infanteristului",
+    "tr": "Monumentul Infanteristului",
+    "en": "The Infantryman Monument in Bucharest"
+   },
+   "lat": 44.43819,
+   "lon": 26.06932,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12735929",
+   "img": null
+  },
+  {
+   "id": "n2634651874",
+   "name": {
+    "de": "Muzeul de Istorie a Evreilor din România \"sef rabin Dr. Moses Rosen\"",
+    "tr": "Muzeul de Istorie a Evreilor din România \"sef rabin Dr. Moses Rosen\"",
+    "en": "\"Chief-Rabbi Dr. Moses Rosen\" History Museum of the Jews in Romania"
+   },
+   "lat": 44.42839,
+   "lon": 26.10796,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Mo,We 09:00-13:00; Th 09:00-12:30,15:00-18:00",
+   "week": [
+    [
+     [
+      540,
+      780
+     ]
+    ],
+    [],
+    [
+     [
+      540,
+      780
+     ]
+    ],
+    [
+     [
+      540,
+      750
+     ],
+     [
+      900,
+      1080
+     ]
+    ],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://romanianjewish.org/ro",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2634651890",
+   "name": {
+    "de": "Casa Memorială \"Constantin Joja\"",
+    "tr": "Casa Memorială \"Constantin Joja\"",
+    "en": "\"Constantin Joja\" Memorial House"
+   },
+   "lat": 44.45032,
+   "lon": 26.09645,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "10:00-16:00",
+   "week": [
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2634651916",
+   "name": {
+    "de": "Muzeul Memorial \"Dr. Victor Babeș\"",
+    "tr": "Muzeul Memorial \"Dr. Victor Babeș\"",
+    "en": "\"Dr. Victor Babes\" Memorial Museum"
+   },
+   "lat": 44.46007,
+   "lon": 26.09133,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "10:00-16:00; Mo,Tu closed",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://museum.ici.ro/mbucur/romanian/babes.htm",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2634651950",
+   "name": {
+    "de": "Casa Memorială \"George și Agatha Bacovia\"",
+    "tr": "Casa Memorială \"George și Agatha Bacovia\"",
+    "en": "\"George and Agatha Bacovia\" Memorial House"
+   },
+   "lat": 44.39701,
+   "lon": 26.10124,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "We-Fr 10:00-17:00; Mo,Tu closed",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.mlr.ro/newindex.htm",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2634651951",
+   "name": {
+    "de": "Muzeul Memorial \"Gh. M. Tattarescu\"",
+    "tr": "Muzeul Memorial \"Gh. M. Tattarescu\"",
+    "en": "\"Gh. M. Tattarescu\" Memorial Museum"
+   },
+   "lat": 44.43372,
+   "lon": 26.09518,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "closed",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2634651992",
+   "name": {
+    "de": "Casa Memorială \"Ion Minulescu\"",
+    "tr": "Casa Memorială \"Ion Minulescu\"",
+    "en": "\"Ion Minulescu\" Memorial House"
+   },
+   "lat": 44.43468,
+   "lon": 26.06704,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "10:00-17:00; Mo closed",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.mlr.ro/newindex.htm",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2634652025",
+   "name": {
+    "de": "Colecția Memorială \"Maria Filotti\"",
+    "tr": "Colecția Memorială \"Maria Filotti\"",
+    "en": "\"Maria Filotti\" Memorial Collection"
+   },
+   "lat": 44.43579,
+   "lon": 26.08393,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "unknown",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q42769113",
+   "img": null
+  },
+  {
+   "id": "n2634652031",
+   "name": {
+    "de": "Muzeul \"Mitropolit Antim Ivireanul\"",
+    "tr": "Muzeul \"Mitropolit Antim Ivireanul\"",
+    "en": "\"Metropolitan Bishop Antim Ivireanu\" Museum"
+   },
+   "lat": 44.4261,
+   "lon": 26.09386,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2634652142",
+   "name": {
+    "de": "Casa Memorială \"Tudor Arghezi\"",
+    "tr": "Casa Memorială \"Tudor Arghezi\"",
+    "en": "\"Tudor Arghezi\" Memorial House"
+   },
+   "lat": 44.39724,
+   "lon": 26.11772,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "10:00-18:00; Mo closed",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.mlr.ro/newindex.htm",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2634652183",
+   "name": {
+    "de": "Colecția Muzeală a Episcopiei Armeano-Gregoriene",
+    "tr": "Colecția Muzeală a Episcopiei Armeano-Gregoriene",
+    "en": "Armenian-Gregorian Bishopric Museum Collection"
+   },
+   "lat": 44.43731,
+   "lon": 26.11045,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "unknown",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2634652560",
+   "name": {
+    "de": "Muzeul Sportului",
+    "tr": "Muzeul Sportului",
+    "en": "Museum of Sports Romania"
+   },
+   "lat": 44.46791,
+   "lon": 26.07637,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://muzeulsportuluiromania.ro/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2634652680",
+   "name": {
+    "de": "Muzeul Universității București",
+    "tr": "Muzeul Universității București",
+    "en": "Museum of the University of Bucharest"
+   },
+   "lat": 44.43551,
+   "lon": 26.08205,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2634652940",
+   "name": {
+    "de": "Colecție Muzeală a Aromânilor",
+    "tr": "Colecție Muzeală a Aromânilor",
+    "en": "The Aromanian Museum Collection"
+   },
+   "lat": 44.43856,
+   "lon": 26.10809,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "unknown",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3424574370",
+   "name": {
+    "de": "Muzeul Parfumurilor",
+    "tr": "Muzeul Parfumurilor",
+    "en": "Muzeul Parfumurilor"
+   },
+   "lat": 44.46159,
+   "lon": 26.09447,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-22:00",
+   "week": [
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3645173197",
+   "name": {
+    "de": "Dealul Arsenalului",
+    "tr": "Dealul Arsenalului",
+    "en": "Dealul Arsenalului"
+   },
+   "lat": 44.42575,
+   "lon": 26.07804,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12726477",
+   "img": null
+  },
+  {
+   "id": "n5146804838",
+   "name": {
+    "de": "Muzeul Național al Satului Dimitrie Gusti",
+    "tr": "Muzeul Național al Satului Dimitrie Gusti",
+    "en": "Muzeul Național al Satului Dimitrie Gusti"
+   },
+   "lat": 44.47239,
+   "lon": 26.07663,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Mo 09:00-17:00; Tu-Su 09:00-19:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n7602120502",
+   "name": {
+    "de": "Monumentul Eroilor Artileriști",
+    "tr": "Monumentul Eroilor Artileriști",
+    "en": "Monument to the Artillery Heroes"
+   },
+   "lat": 44.43456,
+   "lon": 26.07236,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12735913",
+   "img": null
+  },
+  {
+   "id": "n8043746985",
+   "name": {
+    "de": "Muzeul Copiilor",
+    "tr": "Muzeul Copiilor",
+    "en": "Muzeul Copiilor"
+   },
+   "lat": 44.42946,
+   "lon": 26.13359,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.proedus.ro/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n10778202977",
+   "name": {
+    "de": "Micul Paris",
+    "tr": "Micul Paris",
+    "en": "Little Paris"
+   },
+   "lat": 44.43205,
+   "lon": 26.10076,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "We-Su 11:00-19:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.facebook.com/muzeulmiculparis",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n10886384891",
+   "name": {
+    "de": "Muzeul Național al Pompierilor",
+    "tr": "Muzeul Național al Pompierilor",
+    "en": "The National Museum of Firefighters"
+   },
+   "lat": 44.44031,
+   "lon": 26.12074,
+   "cats": [
+    "museum",
+    "water"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n10898721104",
+   "name": {
+    "de": "Muzeul Municipiului București",
+    "tr": "Muzeul Municipiului București",
+    "en": "Muzeul Municipiului București"
+   },
+   "lat": 44.45027,
+   "lon": 26.0873,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "We-Su 10:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12288419303",
+   "name": {
+    "de": "Museum of Senses",
+    "tr": "Museum of Senses",
+    "en": "Museum of Senses"
+   },
+   "lat": 44.43136,
+   "lon": 26.0534,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-21:15",
+   "week": [
+    [
+     [
+      600,
+      1275
+     ]
+    ],
+    [
+     [
+      600,
+      1275
+     ]
+    ],
+    [
+     [
+      600,
+      1275
+     ]
+    ],
+    [
+     [
+      600,
+      1275
+     ]
+    ],
+    [
+     [
+      600,
+      1275
+     ]
+    ],
+    [
+     [
+      600,
+      1275
+     ]
+    ],
+    [
+     [
+      600,
+      1275
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museumofsenses.ro/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13824624844",
+   "name": {
+    "de": "Muzeul Recordurilor Românești",
+    "tr": "Muzeul Recordurilor Românești",
+    "en": "Muzeul Recordurilor Românești"
+   },
+   "lat": 44.4286,
+   "lon": 26.11705,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n14052878452",
+   "name": {
+    "de": "Velonova Mirage 3D Museum",
+    "tr": "Velonova Mirage 3D Museum",
+    "en": "Velonova Mirage 3D Museum"
+   },
+   "lat": 44.4357,
+   "lon": 26.09492,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n14181324174",
+   "name": {
+    "de": "Muzeul Ecluza Herăstrău",
+    "tr": "Muzeul Ecluza Herăstrău",
+    "en": "Muzeul Ecluza Herăstrău"
+   },
+   "lat": 44.475,
+   "lon": 26.08915,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w23556233",
+   "name": {
+    "de": "Muzeul Militar",
+    "tr": "Muzeul Militar",
+    "en": "Muzeul Militar"
+   },
+   "lat": 44.44068,
+   "lon": 26.07665,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "We-Su,PH 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w23612226",
+   "name": {
+    "de": "Parcul Circului",
+    "tr": "Parcul Circului",
+    "en": "Circului Park"
+   },
+   "lat": 44.4572,
+   "lon": 26.11052,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18539021",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Afternoon_-_panoramio_-_Mihai_Burlacu_%281%29.jpg/960px-Afternoon_-_panoramio_-_Mihai_Burlacu_%281%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Mihai Burlacu",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Afternoon_-_panoramio_-_Mihai_Burlacu_(1).jpg"
+   }
+  },
+  {
+   "id": "w23705733",
+   "name": {
+    "de": "Parcul Obor",
+    "tr": "Parcul Obor",
+    "en": "Obor park"
+   },
+   "lat": 44.44824,
+   "lon": 26.12679,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18545193",
+   "img": null
+  },
+  {
+   "id": "w23737310",
+   "name": {
+    "de": "Parcul Motodrom",
+    "tr": "Parcul Motodrom",
+    "en": "Parcul Motodrom"
+   },
+   "lat": 44.46797,
+   "lon": 26.14743,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q31180141",
+   "img": null
+  },
+  {
+   "id": "w23751031",
+   "name": {
+    "de": "Parcul Titănel",
+    "tr": "Parcul Titănel",
+    "en": "Titănel Park"
+   },
+   "lat": 44.42073,
+   "lon": 26.1672,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q97195048",
+   "img": null
+  },
+  {
+   "id": "w23770990",
+   "name": {
+    "de": "Parcul Ion Voicu",
+    "tr": "Parcul Ion Voicu",
+    "en": "Parcul Ion Voicu"
+   },
+   "lat": 44.44559,
+   "lon": 26.10477,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12737531",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Parcul_Ioanid.jpg/960px-Parcul_Ioanid.jpg",
+    "w": 800,
+    "h": 602,
+    "by": "Adriana ctin",
+    "lic": "CC BY-SA 3.0 ro",
+    "page": "https://commons.wikimedia.org/wiki/File:Parcul_Ioanid.jpg"
+   }
+  },
+  {
+   "id": "w80192188",
+   "name": {
+    "de": "Palatul Bragadiru",
+    "tr": "Palatul Bragadiru",
+    "en": "Bragadiru Palace"
+   },
+   "lat": 44.42153,
+   "lon": 26.08712,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 16,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.palatulbragadiru.ro/",
+   "wikidata": "Q18545110",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/147-153%2C_Calea_Rahovei%2C_Bucharest_%28Romania%29.jpg/960px-147-153%2C_Calea_Rahovei%2C_Bucharest_%28Romania%29.jpg",
+    "w": 800,
+    "h": 595,
+    "by": "Neoclassicism Enthusiast",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:147-153,_Calea_Rahovei,_Bucharest_(Romania).jpg"
+   }
+  },
+  {
+   "id": "w115715775",
+   "name": {
+    "de": "Moara lui Assan (1853)",
+    "tr": "Moara lui Assan (1853)",
+    "en": "Assan's Mill, Bucharest"
+   },
+   "lat": 44.45302,
+   "lon": 26.12227,
+   "cats": [
+    "history"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18541951",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Moara_lui_Assan_-_Siloz.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Mihai Petre",
+    "lic": "CC BY-SA 3.0 ro",
+    "page": "https://commons.wikimedia.org/wiki/File:Moara_lui_Assan_-_Siloz.jpg"
+   }
+  },
+  {
+   "id": "w131269872",
+   "name": {
+    "de": "Stirbei Palast",
+    "tr": "Palatul Știrbei",
+    "en": "Știrbei Palace"
+   },
+   "lat": 44.44373,
+   "lon": 26.09176,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 16,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q26257349",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Palatul_%C8%98tirbei%2C_Bucuresti.jpg/960px-Palatul_%C8%98tirbei%2C_Bucuresti.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Nicubunu",
+    "lic": "CC BY-SA 3.0 ro",
+    "page": "https://commons.wikimedia.org/wiki/File:Palatul_%C8%98tirbei,_Bucuresti.jpg"
+   }
+  },
+  {
+   "id": "w164369116",
+   "name": {
+    "de": "Grand Hotel Continental",
+    "tr": "Grand Hotel Continental",
+    "en": "Grand Hotel Continental"
+   },
+   "lat": 44.43702,
+   "lon": 26.09816,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 16,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://grand-hotel-continental-bucuresti.continentalhotels.ro/en",
+   "wikidata": "Q42772296",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Bucharest_-_Grand_Hotel_Continental_%2828877800236%29.jpg/960px-Bucharest_-_Grand_Hotel_Continental_%2828877800236%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Ștefan Jurcă from Munich, Germany",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bucharest_-_Grand_Hotel_Continental_(28877800236).jpg"
+   }
+  },
+  {
+   "id": "w179319668",
+   "name": {
+    "de": "Muzeul \"Dr. Ioan si Nicolae Kalinderu\"",
+    "tr": "Muzeul \"Dr. Ioan si Nicolae Kalinderu\"",
+    "en": "\"Dr. Ioan and Nicolae Kalinderu\" Museum"
+   },
+   "lat": 44.43963,
+   "lon": 26.0927,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "closed",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w251129768",
+   "name": {
+    "de": "Muzeul Universității Politehnice",
+    "tr": "Muzeul Universității Politehnice",
+    "en": "Museum of Polytechnical University"
+   },
+   "lat": 44.44906,
+   "lon": 26.07863,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-15:00",
+   "week": [
+    [
+     [
+      600,
+      900
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://upb.ro/muzeul-universitatii-politehnica-din-bucuresti/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w420527738",
+   "name": {
+    "de": "Palatul Noblesse",
+    "tr": "Palatul Noblesse",
+    "en": "Noblesse Palace"
+   },
+   "lat": 44.43562,
+   "lon": 26.10788,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 16,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q42771286",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Noblesse_Palace.jpg/960px-Noblesse_Palace.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Palatulnoblesse",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Noblesse_Palace.jpg"
+   }
+  },
+  {
+   "id": "w551583245",
+   "name": {
+    "de": "Palatul Nunțiaturii Apostolice a Sfântului Scaun din București",
+    "tr": "Palatul Nunțiaturii Apostolice a Sfântului Scaun din București",
+    "en": "Palatul Nunțiaturii Apostolice a Sfântului Scaun din București"
+   },
+   "lat": 44.43913,
+   "lon": 26.08594,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 16,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12737423",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Palatul_Nuntiaturii_Apostolice_a_Sfantului_Scaun%2C_Str._Stahi_Constantin%2C_nr._5-7%2C_Bucuresti%2C_sect._1.JPG/960px-Palatul_Nuntiaturii_Apostolice_a_Sfantului_Scaun%2C_Str._Stahi_Constantin%2C_nr._5-7%2C_Bucuresti%2C_sect._1.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Britchi Mirela",
+    "lic": "CC BY-SA 3.0 ro",
+    "page": "https://commons.wikimedia.org/wiki/File:Palatul_Nuntiaturii_Apostolice_a_Sfantului_Scaun,_Str._Stahi_Constantin,_nr._5-7,_Bucuresti,_sect._1.JPG"
+   }
+  },
+  {
+   "id": "w912686503",
+   "name": {
+    "de": "Casa Memorială Anton Pann",
+    "tr": "Casa Memorială Anton Pann",
+    "en": "Casa Memorială Anton Pann"
+   },
+   "lat": 44.42917,
+   "lon": 26.11303,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w1117479826",
+   "name": {
+    "de": "\"Institutul Revoluției Române din Decembrie 1989\"",
+    "tr": "\"Institutul Revoluției Române din Decembrie 1989\"",
+    "en": "\"Institutul Revoluției Române din Decembrie 1989\""
+   },
+   "lat": 44.44162,
+   "lon": 26.10299,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w1151081671",
+   "name": {
+    "de": "Monumentul Eroilor Sanitari",
+    "tr": "Monumentul Eroilor Sanitari",
+    "en": "Monument to the Sanitary Heroes, Bucharest"
+   },
+   "lat": 44.43456,
+   "lon": 26.07709,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12735912",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Monumentul_Eroilor_Sanitari_din_Bucuresti.jpg/960px-Monumentul_Eroilor_Sanitari_din_Bucuresti.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Miehs",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Monumentul_Eroilor_Sanitari_din_Bucuresti.jpg"
+   }
+  },
+  {
+   "id": "w1456412455",
+   "name": {
+    "de": "Blocul Adriatica-Trieste",
+    "tr": "Blocul Adriatica-Trieste",
+    "en": "Adriatica-Trieste Society Palace"
+   },
+   "lat": 44.43024,
+   "lon": 26.09709,
+   "cats": [
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q26257275",
+   "img": null
+  },
+  {
+   "id": "r21298944",
+   "name": {
+    "de": "Parcul Liniei",
+    "tr": "Parcul Liniei",
+    "en": "Parcul Liniei"
+   },
+   "lat": 44.43095,
+   "lon": 26.03305,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q130493404",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Parcul_Liniei_-_%28Sector_6_-_Bucharest%29_-_Zona_Shopping_Center_Lujerului_%2820%29.jpg/960px-Parcul_Liniei_-_%28Sector_6_-_Bucharest%29_-_Zona_Shopping_Center_Lujerului_%2820%29.jpg",
+    "w": 800,
+    "h": 435,
+    "by": "Miguel Á. Sancha M.",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parcul_Liniei_-_(Sector_6_-_Bucharest)_-_Zona_Shopping_Center_Lujerului_(20).jpg"
+   }
+  },
+  {
+   "id": "w32335381",
+   "name": {
+    "de": "Palatul Bursei de Valori",
+    "tr": "Palatul Bursei de Valori",
+    "en": "Palatul Bursei de Valori"
+   },
+   "lat": 44.43357,
+   "lon": 26.10069,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 13,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18545113",
+   "img": null
+  },
+  {
+   "id": "w105889107",
+   "name": {
+    "de": "Memorialul Eroilor Neamului",
+    "tr": "Memorialul Eroilor Neamului",
+    "en": "Memorial of the Nation's Heroes"
+   },
+   "lat": 44.41124,
+   "lon": 26.09686,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 13,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3301859",
+   "img": null
+  },
+  {
+   "id": "w23583220",
+   "name": {
+    "de": "Parcul Tei",
+    "tr": "Parcul Tei",
+    "en": "Parcul Tei"
+   },
+   "lat": 44.46559,
+   "lon": 26.12359,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 11,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18548495",
+   "img": null
+  },
+  {
+   "id": "n7895768785",
+   "name": {
+    "de": "Tineretului Park Coicioc Lake Overlook",
+    "tr": "Tineretului Park Coicioc Lake Overlook",
+    "en": "Tineretului Park Coicioc Lake Overlook"
+   },
+   "lat": 44.40298,
+   "lon": 26.10716,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12319355967",
+   "name": {
+    "de": "Tucano Coffee",
+    "tr": "Tucano Coffee",
+    "en": "Tucano Coffee"
+   },
+   "lat": 44.43482,
+   "lon": 26.0513,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": "Mo-Fr 08:00-20:00; Sa 09:00-18:00",
+   "week": [
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q141299641",
+   "img": null
+  },
+  {
+   "id": "w977351959",
+   "name": {
+    "de": "Vila Filipescu-Brâncoveanu",
+    "tr": "Vila Filipescu-Brâncoveanu",
+    "en": "Vila Filipescu-Brâncoveanu"
+   },
+   "lat": 44.45691,
+   "lon": 26.08689,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 5,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q42768002",
+   "img": null
+  }
+ ],
+ "fingerprint": "9b2a644faa93",
+ "updated": "2026-11-29"
+}

@@ -1,0 +1,2622 @@
+{
+ "slug": "ljubljana",
+ "country": "SI",
+ "tz": "Europe/Ljubljana",
+ "demo": false,
+ "name": {
+  "de": "Ljubljana",
+  "tr": "Ljubljana",
+  "en": "Ljubljana"
+ },
+ "center": [
+  46.0533,
+  14.5052
+ ],
+ "pois": [
+  {
+   "id": "w5821190",
+   "name": {
+    "de": "Burg von Ljubljana",
+    "tr": "Ljubljana Kalesi",
+    "en": "Ljubljana Castle"
+   },
+   "lat": 46.04885,
+   "lon": 14.50857,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 100,
+   "visit": 120,
+   "hours": "Jan-Apr,Oct-Dec 09:00-19:00; May-Sep 09:00-22:00",
+   "week": [
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.ljubljanskigrad.si/",
+   "wikidata": "Q2075156",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Ljubljanski_grad_in_Grajski_gri%C4%8D.jpg/960px-Ljubljanski_grad_in_Grajski_gri%C4%8D.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "LjGrad",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ljubljanski_grad_in_Grajski_gri%C4%8D.jpg"
+   }
+  },
+  {
+   "id": "w176486012",
+   "name": {
+    "de": "Kathedrale Heiliger Nikolaus",
+    "tr": "Stolnica sv. Nikolaja",
+    "en": "Ljubljana Cathedral"
+   },
+   "lat": 46.05076,
+   "lon": 14.50825,
+   "cats": [
+    "religion"
+   ],
+   "pop": 95,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1236564",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9d/StNicholas-Ljubljana.JPG",
+    "w": 800,
+    "h": 659,
+    "by": "Žiga",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:StNicholas-Ljubljana.JPG"
+   }
+  },
+  {
+   "id": "w24785631",
+   "name": {
+    "de": "Nationalgalerie",
+    "tr": "Narodna galerija",
+    "en": "National Gallery"
+   },
+   "lat": 46.05398,
+   "lon": 14.50025,
+   "cats": [
+    "museum"
+   ],
+   "pop": 86,
+   "visit": 90,
+   "hours": "Tu-We,Fr-Su 10:00-18:00; Th 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.ng-slo.si/si/",
+   "wikidata": "Q1953536",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Lubla%C5%88%2C_N%C3%A1rodn%C3%AD_galerie_1.jpg/960px-Lubla%C5%88%2C_N%C3%A1rodn%C3%AD_galerie_1.jpg",
+    "w": 800,
+    "h": 542,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lubla%C5%88,_N%C3%A1rodn%C3%AD_galerie_1.jpg"
+   }
+  },
+  {
+   "id": "w867533647",
+   "name": {
+    "de": "Drachenbrücke",
+    "tr": "Zmajski most",
+    "en": "Dragon Bridge"
+   },
+   "lat": 46.05195,
+   "lon": 14.51041,
+   "cats": [
+    "monument"
+   ],
+   "pop": 94,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.visitljubljana.com/sl/obiskovalci/aktivnosti/znamenitosti/zmajski-most/",
+   "wikidata": "Q660029",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Laibach_-_Jubil%C3%A4umsbr%C3%BCcke.jpg/960px-Laibach_-_Jubil%C3%A4umsbr%C3%BCcke.jpg",
+    "w": 800,
+    "h": 497,
+    "by": "AnonymousUnknown author",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Laibach_-_Jubil%C3%A4umsbr%C3%BCcke.jpg"
+   }
+  },
+  {
+   "id": "r6583849",
+   "name": {
+    "de": "Drei Brücken",
+    "tr": "Tromostovje",
+    "en": "Triple Bridge"
+   },
+   "lat": 46.0511,
+   "lon": 14.50621,
+   "cats": [
+    "monument"
+   ],
+   "pop": 92,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q676315",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/COVID-19_pandemic_in_Slovenia_%28Ljubljana_downtown%2C_center%29.jpg/960px-COVID-19_pandemic_in_Slovenia_%28Ljubljana_downtown%2C_center%29.jpg",
+    "w": 800,
+    "h": 409,
+    "by": "Petar Milošević",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:COVID-19_pandemic_in_Slovenia_(Ljubljana_downtown,_center).jpg"
+   }
+  },
+  {
+   "id": "r15308063",
+   "name": {
+    "de": "Nationalmuseum Sloweniens",
+    "tr": "Narodni muzej Slovenije – Prešernova",
+    "en": "National Museum of Slovenia - Prešernova"
+   },
+   "lat": 46.05205,
+   "lon": 14.49952,
+   "cats": [
+    "museum"
+   ],
+   "pop": 83,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00; Th 10:00-20:00; Jan 1, May 1, Nov 1, Dec 25 off",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.nms.si/",
+   "wikidata": "Q2033282",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/NarodniMuzej-ljubljana.JPG/960px-NarodniMuzej-ljubljana.JPG",
+    "w": 800,
+    "h": 495,
+    "by": "No machine-readable author provided. Žiga assumed (based on copyright claims).",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:NarodniMuzej-ljubljana.JPG"
+   }
+  },
+  {
+   "id": "r15464136",
+   "name": {
+    "de": "Emona",
+    "tr": "Emona",
+    "en": "Emona"
+   },
+   "lat": 46.04527,
+   "lon": 14.50167,
+   "cats": [
+    "history"
+   ],
+   "pop": 91,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q148327",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Emona_in_ljubljana_osm.jpg",
+    "w": 800,
+    "h": 804,
+    "by": "U5K0",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Emona_in_ljubljana_osm.jpg"
+   }
+  },
+  {
+   "id": "w176487479",
+   "name": {
+    "de": "Franziskaner Mariä-Verkündigung-Kirche",
+    "tr": "Frančiškanska cerkev Marijinega oznanjenja",
+    "en": "Franciscan Church of the Annunciation"
+   },
+   "lat": 46.0519,
+   "lon": 14.50607,
+   "cats": [
+    "religion"
+   ],
+   "pop": 86,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1785618",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Ljubljana_-_Annunciation_Church_2.jpg/960px-Ljubljana_-_Annunciation_Church_2.jpg",
+    "w": 800,
+    "h": 610,
+    "by": "Tiia Monto",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ljubljana_-_Annunciation_Church_2.jpg"
+   }
+  },
+  {
+   "id": "r16162547",
+   "name": {
+    "de": "Zoo Ljubljana",
+    "tr": "Živalski vrt",
+    "en": "Ljubljana ZOO"
+   },
+   "lat": 46.05535,
+   "lon": 14.47205,
+   "cats": [
+    "park"
+   ],
+   "pop": 79,
+   "visit": 45,
+   "hours": "Jan,Dec: 09:00-16:30; Feb-Mar,Nov: 09:00-17:00; Oct: 09:00-18:00; Apr-Sep: 09:00-19:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      990
+     ]
+    ],
+    [
+     [
+      540,
+      990
+     ]
+    ],
+    [
+     [
+      540,
+      990
+     ]
+    ],
+    [
+     [
+      540,
+      990
+     ]
+    ],
+    [
+     [
+      540,
+      990
+     ]
+    ],
+    [
+     [
+      540,
+      990
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.zoo.si/",
+   "wikidata": "Q3436372",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Alpski_kozorog.JPG/960px-Alpski_kozorog.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alpski_kozorog.JPG"
+   }
+  },
+  {
+   "id": "r14958542",
+   "name": {
+    "de": "Tivoli Park",
+    "tr": "Park Tivoli",
+    "en": "Tivoli City Park"
+   },
+   "lat": 46.05514,
+   "lon": 14.49577,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 84,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2428528",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Liubliana_16.jpg/960px-Liubliana_16.jpg",
+    "w": 800,
+    "h": 497,
+    "by": "LBM1948",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Liubliana_16.jpg"
+   }
+  },
+  {
+   "id": "r15308087",
+   "name": {
+    "de": "Slowenisches Museum für Moderne Kunst",
+    "tr": "Moderna Galerija",
+    "en": "Museum of Modern Art"
+   },
+   "lat": 46.05297,
+   "lon": 14.49876,
+   "cats": [
+    "museum"
+   ],
+   "pop": 74,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00; Jul-Aug Th 10:00-20:00; Dec 24,31 10:00-15:00; Jan 01,May 01,Nov 01,Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mg-lj.si/",
+   "wikidata": "Q11234584",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Razstava_v_Moderni_galeriji_ob_dvajseti_obletnici_vstaje_slovenskega_naroda_1961.jpg/960px-Razstava_v_Moderni_galeriji_ob_dvajseti_obletnici_vstaje_slovenskega_naroda_1961.jpg",
+    "w": 800,
+    "h": 515,
+    "by": "Jože Gal",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Razstava_v_Moderni_galeriji_ob_dvajseti_obletnici_vstaje_slovenskega_naroda_1961.jpg"
+   }
+  },
+  {
+   "id": "r15336047",
+   "name": {
+    "de": "Botanischer Garten Ljubljana",
+    "tr": "Botanični vrt Univerze v Ljubljani",
+    "en": "Ljubljana Botanical Garden"
+   },
+   "lat": 46.04032,
+   "lon": 14.51442,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 71,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.botanicni-vrt.si/",
+   "wikidata": "Q3034795",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Botani%C4%8Dni_vrt_Ljubljana_%28I%C5%BEanska%2C_2025%29.jpg/960px-Botani%C4%8Dni_vrt_Ljubljana_%28I%C5%BEanska%2C_2025%29.jpg",
+    "w": 800,
+    "h": 369,
+    "by": "Petar Milošević",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Botani%C4%8Dni_vrt_Ljubljana_(I%C5%BEanska,_2025).jpg"
+   }
+  },
+  {
+   "id": "w527337327",
+   "name": {
+    "de": "Ljubljanska džamija",
+    "tr": "Ljubljana Camii",
+    "en": "Ljubljana Mosque"
+   },
+   "lat": 46.06082,
+   "lon": 14.50216,
+   "cats": [
+    "religion"
+   ],
+   "pop": 77,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6660940",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/D%C5%BEamija_Ljubljana_3.jpg/960px-D%C5%BEamija_Ljubljana_3.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Andrej Jakobčič",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:D%C5%BEamija_Ljubljana_3.jpg"
+   }
+  },
+  {
+   "id": "n1502918208",
+   "name": {
+    "de": "Stadtmuseum Ljubljana",
+    "tr": "Mestni muzej Ljubljana",
+    "en": "City Museum of Ljubljana"
+   },
+   "lat": 46.04697,
+   "lon": 14.50406,
+   "cats": [
+    "museum"
+   ],
+   "pop": 67,
+   "visit": 90,
+   "hours": "Mo off; Tu-Su 10:00-18:00; Dec 25, Dec 26, Jan 1 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://mgml.si/mestni-muzej-ljubljana/",
+   "wikidata": "Q15645583",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/AuerspergovaPalaca-Ljubljana.JPG/960px-AuerspergovaPalaca-Ljubljana.JPG",
+    "w": 800,
+    "h": 669,
+    "by": "No machine-readable author provided. Žiga assumed (based on copyright claims).",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:AuerspergovaPalaca-Ljubljana.JPG"
+   }
+  },
+  {
+   "id": "n3797424410",
+   "name": {
+    "de": "Računalniški muzej",
+    "tr": "Računalniški muzej",
+    "en": "Computer History Museum Slovenia"
+   },
+   "lat": 46.06855,
+   "lon": 14.49035,
+   "cats": [
+    "museum"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": "Th-Fr 16:00-20:00; Sa 10:00-16:00; Su,PH off",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      960,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.racunalniski-muzej.si/",
+   "wikidata": "Q123052474",
+   "img": null
+  },
+  {
+   "id": "w153973212",
+   "name": {
+    "de": "St.-Jakobs-Kirche",
+    "tr": "Župnijska cerkev svetega Jakoba",
+    "en": "St. James' Church"
+   },
+   "lat": 46.04613,
+   "lon": 14.50743,
+   "cats": [
+    "religion"
+   ],
+   "pop": 67,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3394818",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/SentjakobskaCerkev-Ljubljana.JPG/960px-SentjakobskaCerkev-Ljubljana.JPG",
+    "w": 800,
+    "h": 615,
+    "by": "No machine-readable author provided. Žiga assumed (based on copyright claims).",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:SentjakobskaCerkev-Ljubljana.JPG"
+   }
+  },
+  {
+   "id": "w179747118",
+   "name": {
+    "de": "Dreifaltigkeitskirche (Ljubljana)",
+    "tr": "Uršulinska cerkev svete Trojice",
+    "en": "Ursuline Church of the Holy Trinity"
+   },
+   "lat": 46.05003,
+   "lon": 14.50213,
+   "cats": [
+    "religion"
+   ],
+   "pop": 70,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3397488",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Ljubljana_BW_2014-10-09_10-34-05.jpg/960px-Ljubljana_BW_2014-10-09_10-34-05.jpg",
+    "w": 800,
+    "h": 1296,
+    "by": "Berthold Werner",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ljubljana_BW_2014-10-09_10-34-05.jpg"
+   }
+  },
+  {
+   "id": "n1762140246",
+   "name": {
+    "de": "Navje",
+    "tr": "Navje",
+    "en": "Navje"
+   },
+   "lat": 46.06076,
+   "lon": 14.51186,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 63,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11184115",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Navje-Ljubljana.JPG/960px-Navje-Ljubljana.JPG",
+    "w": 800,
+    "h": 596,
+    "by": "Žiga",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Navje-Ljubljana.JPG"
+   }
+  },
+  {
+   "id": "w5803213",
+   "name": {
+    "de": "Haus Tivoli",
+    "tr": "Tivolski grad",
+    "en": "Tivoli Castle"
+   },
+   "lat": 46.05463,
+   "lon": 14.49293,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 69,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3402462",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Grad_Tivoli-Ljubljana.JPG/960px-Grad_Tivoli-Ljubljana.JPG",
+    "w": 800,
+    "h": 595,
+    "by": "No machine-readable author provided. Žiga assumed (based on copyright claims).",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Grad_Tivoli-Ljubljana.JPG"
+   }
+  },
+  {
+   "id": "w186332697",
+   "name": {
+    "de": "Slowenisches Ethnographisches Museum",
+    "tr": "Slovenski etnografski muzej",
+    "en": "Slovenian Ethnographic Museum"
+   },
+   "lat": 46.05498,
+   "lon": 14.51617,
+   "cats": [
+    "museum"
+   ],
+   "pop": 38,
+   "visit": 90,
+   "hours": "Tu,We,Fr-Su 10:00-18:00; Th 10:00-20:00; Mo off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.etno-muzej.si/en",
+   "wikidata": "Q12802993",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Slovenia_Ethnographic_Museum%2C_Ljubljana.jpg/960px-Slovenia_Ethnographic_Museum%2C_Ljubljana.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Mark Iverson",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Slovenia_Ethnographic_Museum,_Ljubljana.jpg"
+   }
+  },
+  {
+   "id": "w1023726466",
+   "name": {
+    "de": "St.-Florians-Kirche (Ljubljana)",
+    "tr": "Cerkev svetega Florijana",
+    "en": "St. Florian's Church"
+   },
+   "lat": 46.04623,
+   "lon": 14.50873,
+   "cats": [
+    "religion"
+   ],
+   "pop": 61,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4348812",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/62/Sentflorjanska_cerkev-Ljubljana.JPG",
+    "w": 800,
+    "h": 1040,
+    "by": "No machine-readable author provided. Žiga assumed (based on copyright claims).",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Sentflorjanska_cerkev-Ljubljana.JPG"
+   }
+  },
+  {
+   "id": "w186332660",
+   "name": {
+    "de": "Museum für Gegenwartskunst Metelkova",
+    "tr": "Muzej sodobne umetnosti Metelkova",
+    "en": "Museum of Contemporary Art Metelkova"
+   },
+   "lat": 46.05589,
+   "lon": 14.51702,
+   "cats": [
+    "art"
+   ],
+   "pop": 36,
+   "visit": 75,
+   "hours": "Tu-Su 10:00-18:00; Jul-Aug Th 10:00-20:00; Dec 24,31 10:00-15:00; Jan 01,May 01,Nov 01,Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mg-lj.si/",
+   "wikidata": "Q19935447",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Place_in_front_of_Muzej_sodobne_umetnosti_Metelkova_%28Museum_of_Contemporary_Art_Metelkova%29_Ljubljana_%2838459409985%29.jpg/960px-Place_in_front_of_Muzej_sodobne_umetnosti_Metelkova_%28Museum_of_Contemporary_Art_Metelkova%29_Ljubljana_%2838459409985%29.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "Marcel Haring from Tirol, Austria",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Place_in_front_of_Muzej_sodobne_umetnosti_Metelkova_(Museum_of_Contemporary_Art_Metelkova)_Ljubljana_(38459409985).jpg"
+   }
+  },
+  {
+   "id": "r15045329",
+   "name": {
+    "de": "Park der Slowenischen Reformation",
+    "tr": "Park slovenske reformacije",
+    "en": "Argentina Park"
+   },
+   "lat": 46.05433,
+   "lon": 14.50287,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 56,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4789286",
+   "img": null
+  },
+  {
+   "id": "n260566308",
+   "name": {
+    "de": "Škuc",
+    "tr": "Škuc",
+    "en": "Škuc Gallery"
+   },
+   "lat": 46.047,
+   "lon": 14.50665,
+   "cats": [
+    "art"
+   ],
+   "pop": 55,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12789566",
+   "img": null
+  },
+  {
+   "id": "w8108484",
+   "name": {
+    "de": "Miklošič-Park",
+    "tr": "Miklošičev park",
+    "en": "Miklošič Park"
+   },
+   "lat": 46.05426,
+   "lon": 14.50653,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 32,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12796565",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Miklo%C5%A1i%C4%8Dev_park_%283%29.JPG/960px-Miklo%C5%A1i%C4%8Dev_park_%283%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Ljuba brank at Slovenian Wikipedia",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Miklo%C5%A1i%C4%8Dev_park_(3).JPG"
+   }
+  },
+  {
+   "id": "w8119565",
+   "name": {
+    "de": "Muzej novejše zgodovine",
+    "tr": "Muzej novejše zgodovine",
+    "en": "National Museum of Contemporary History"
+   },
+   "lat": 46.05906,
+   "lon": 14.49524,
+   "cats": [
+    "museum"
+   ],
+   "pop": 32,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00; Dec 24,31 10:00-15:00; Jan 01,May 01-02,Nov 01,Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.muzej-nz.si/",
+   "wikidata": "Q12797158",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/CekinovGrad-Ljubljana.JPG/960px-CekinovGrad-Ljubljana.JPG",
+    "w": 800,
+    "h": 602,
+    "by": "No machine-readable author provided. Žiga assumed (based on copyright claims).",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:CekinovGrad-Ljubljana.JPG"
+   }
+  },
+  {
+   "id": "w85606955",
+   "name": {
+    "de": "Mariä Heimsuchung (Ljubljana)",
+    "tr": "Cerkev Marijinega obiskanja",
+    "en": "Visitation of Mary Church"
+   },
+   "lat": 46.05511,
+   "lon": 14.47735,
+   "cats": [
+    "religion"
+   ],
+   "pop": 57,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7936314",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Cerkev-MarijinoObiskanje-Ljubljana-Roznik.JPG",
+    "w": 800,
+    "h": 623,
+    "by": "No machine-readable author provided. Žiga assumed (based on copyright claims).",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Cerkev-MarijinoObiskanje-Ljubljana-Roznik.JPG"
+   }
+  },
+  {
+   "id": "w187058677",
+   "name": {
+    "de": "St.-Josef-Kirche (Ljubljana)",
+    "tr": "Sv. Jožef",
+    "en": "St. Joseph"
+   },
+   "lat": 46.04905,
+   "lon": 14.51503,
+   "cats": [
+    "religion"
+   ],
+   "pop": 55,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q13567597",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Saint_Joseph_Church%2C_Ljubljana.jpg/960px-Saint_Joseph_Church%2C_Ljubljana.jpg",
+    "w": 800,
+    "h": 590,
+    "by": "Thomas Ledl",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Saint_Joseph_Church,_Ljubljana.jpg"
+   }
+  },
+  {
+   "id": "n2407395078",
+   "name": {
+    "de": "Rožna Dolina",
+    "tr": "Rožna dolina",
+    "en": "Rožna Dolina"
+   },
+   "lat": 46.04963,
+   "lon": 14.48443,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 57,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18177163",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Rozna_Dolina_Ljubljana_Slovenia_1.JPG/960px-Rozna_Dolina_Ljubljana_Slovenia_1.JPG",
+    "w": 800,
+    "h": 573,
+    "by": "Doremo",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rozna_Dolina_Ljubljana_Slovenia_1.JPG"
+   }
+  },
+  {
+   "id": "w178573747",
+   "name": {
+    "de": "Plečnik-Haus",
+    "tr": "Plečnikova hiša",
+    "en": "Plečnik House"
+   },
+   "lat": 46.04237,
+   "lon": 14.50224,
+   "cats": [
+    "museum"
+   ],
+   "pop": 29,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://mgml.si/sl/plecnikova-hisa/",
+   "wikidata": "Q28788742",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/La_maison_de_Jo%C5%BEe_Ple%C4%8Dnik_%28Ljubljana%29_%289375937247%29.jpg/960px-La_maison_de_Jo%C5%BEe_Ple%C4%8Dnik_%28Ljubljana%29_%289375937247%29.jpg",
+    "w": 800,
+    "h": 535,
+    "by": "dalbera from Paris, France",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:La_maison_de_Jo%C5%BEe_Ple%C4%8Dnik_(Ljubljana)_(9375937247).jpg"
+   }
+  },
+  {
+   "id": "w180644656",
+   "name": {
+    "de": "St.-Bartholomäus-Kirche (Ljubljana)",
+    "tr": "Cerkev sv. Jerneja",
+    "en": "Saint Bartholomew's church"
+   },
+   "lat": 46.06322,
+   "lon": 14.49438,
+   "cats": [
+    "religion"
+   ],
+   "pop": 56,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12786827",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/74/Sv-Jernej-StaraCerkev-Ljubljana.JPG",
+    "w": 800,
+    "h": 1082,
+    "by": "No machine-readable author provided. Žiga assumed (based on copyright claims).",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Sv-Jernej-StaraCerkev-Ljubljana.JPG"
+   }
+  },
+  {
+   "id": "w1091291542",
+   "name": {
+    "de": "Gruberjeva palača",
+    "tr": "Gruberjeva palača",
+    "en": "Gruber Palace"
+   },
+   "lat": 46.04543,
+   "lon": 14.50703,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 54,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5611887",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/GruberjevaPalaca-Ljubljana.JPG/960px-GruberjevaPalaca-Ljubljana.JPG",
+    "w": 800,
+    "h": 593,
+    "by": "No machine-readable author provided. Žiga assumed (based on copyright claims).",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:GruberjevaPalaca-Ljubljana.JPG"
+   }
+  },
+  {
+   "id": "n4369360785",
+   "name": {
+    "de": "Vodmat",
+    "tr": "Vodmat",
+    "en": "Vodmat"
+   },
+   "lat": 46.0553,
+   "lon": 14.52525,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 48,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15618708",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Postcard_of_Ljubljana%2C_Bohori%C4%8D_Street.jpg/960px-Postcard_of_Ljubljana%2C_Bohori%C4%8D_Street.jpg",
+    "w": 800,
+    "h": 517,
+    "by": "Vekoslav Kramarič",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Postcard_of_Ljubljana,_Bohori%C4%8D_Street.jpg"
+   }
+  },
+  {
+   "id": "w225654437",
+   "name": {
+    "de": "Astronomsko geofizikalni observatorij Golovec",
+    "tr": "Astronomsko geofizikalni observatorij Golovec",
+    "en": "Astronomical and Geophysical Observatory in Golovec"
+   },
+   "lat": 46.04383,
+   "lon": 14.52781,
+   "cats": [
+    "monument"
+   ],
+   "pop": 26,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://astro.ago.fmf.uni-lj.si/",
+   "wikidata": "Q4071780",
+   "img": null
+  },
+  {
+   "id": "w1214771238",
+   "name": {
+    "de": "Spodnja Šiška",
+    "tr": "Spodnja Šiška",
+    "en": "Spodnja Šiška"
+   },
+   "lat": 46.06996,
+   "lon": 14.49026,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 49,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q14957184",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Spodnja_Siska_Slovenia.JPG/960px-Spodnja_Siska_Slovenia.JPG",
+    "w": 800,
+    "h": 532,
+    "by": "Doremo",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Spodnja_Siska_Slovenia.JPG"
+   }
+  },
+  {
+   "id": "r13530603",
+   "name": {
+    "de": "BS3",
+    "tr": "BS3",
+    "en": "Nove Stožice"
+   },
+   "lat": 46.07944,
+   "lon": 14.51717,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 51,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7064523",
+   "img": null
+  },
+  {
+   "id": "n10937944841",
+   "name": {
+    "de": "Pot ob žici KT-3: Bežigrad",
+    "tr": "Pot ob žici KT-3: Bežigrad",
+    "en": "Pot ob žici KT-3: Bežigrad"
+   },
+   "lat": 46.07686,
+   "lon": 14.51236,
+   "cats": [
+    "monument"
+   ],
+   "pop": 58,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2363829",
+   "img": null
+  },
+  {
+   "id": "n5879664298",
+   "name": {
+    "de": "MGLC Švicarija",
+    "tr": "MGLC Švicarija",
+    "en": "MGLC Švicarija"
+   },
+   "lat": 46.05533,
+   "lon": 14.49202,
+   "cats": [
+    "art"
+   ],
+   "pop": 47,
+   "visit": 75,
+   "hours": "Tu-Su, PH 10:00-18:00; Dec 24, Dec 31 10:00-14:00; Dec 25, Jan 1 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://mglc.si/en/",
+   "wikidata": "Q23090920",
+   "img": null
+  },
+  {
+   "id": "n2738380074",
+   "name": {
+    "de": "Kodeljevo",
+    "tr": "Kodeljevo",
+    "en": "Kodeljevo"
+   },
+   "lat": 46.05283,
+   "lon": 14.53531,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 23,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q19934311",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Kodeljevo_Castle_02.JPG/960px-Kodeljevo_Castle_02.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Janezdrilc",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kodeljevo_Castle_02.JPG"
+   }
+  },
+  {
+   "id": "n10047334026",
+   "name": {
+    "de": "Muzej bančništva Slovenije",
+    "tr": "Muzej bančništva Slovenije",
+    "en": "Slovenian Banking museum"
+   },
+   "lat": 46.05174,
+   "lon": 14.505,
+   "cats": [
+    "museum"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://nlb-muza.si/",
+   "wikidata": "Q137512537",
+   "img": null
+  },
+  {
+   "id": "w186332655",
+   "name": {
+    "de": "Ambrož-Platz",
+    "tr": "Ambrožev trg",
+    "en": "Ambrož square"
+   },
+   "lat": 46.0499,
+   "lon": 14.51767,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 23,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12784451",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Ambro%C5%BEev_park_%281%29.JPG/960px-Ambro%C5%BEev_park_%281%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Ljuba brank",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ambro%C5%BEev_park_(1).JPG"
+   }
+  },
+  {
+   "id": "w299715489",
+   "name": {
+    "de": "St. Franziskus von Assisi (Ljubljana)",
+    "tr": "Župnijska cerkev svetega Frančiška Asiškega",
+    "en": "St. Francis of Assisi Parish Church"
+   },
+   "lat": 46.06827,
+   "lon": 14.49676,
+   "cats": [
+    "religion"
+   ],
+   "pop": 23,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://zupnija-siska.si/",
+   "wikidata": "Q12808050",
+   "img": null
+  },
+  {
+   "id": "w186330317",
+   "name": {
+    "de": "Cerkev svetega Petra",
+    "tr": "Cerkev svetega Petra",
+    "en": "Cerkev svetega Petra"
+   },
+   "lat": 46.05205,
+   "lon": 14.51874,
+   "cats": [
+    "religion"
+   ],
+   "pop": 48,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3408931",
+   "img": null
+  },
+  {
+   "id": "n4751680421",
+   "name": {
+    "de": "Muzej iluzij",
+    "tr": "Muzej iluzij",
+    "en": "House of Illusions"
+   },
+   "lat": 46.04961,
+   "lon": 14.50351,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Mo-Su 09:00-21:00",
+   "week": [
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://houseofillusions.si/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n5792727153",
+   "name": {
+    "de": "Društvo ljubiteljev železnic “Železna cesta” Ljubljana",
+    "tr": "Društvo ljubiteljev železnic “Železna cesta” Ljubljana",
+    "en": "DLŽ Železna cesta"
+   },
+   "lat": 46.06296,
+   "lon": 14.50286,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "We 06:00-19:30",
+   "week": [
+    [],
+    [],
+    [
+     [
+      360,
+      1170
+     ]
+    ],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://dlz.si/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n7271611485",
+   "name": {
+    "de": "Dessa arhitekturni center",
+    "tr": "Dessa arhitekturni center",
+    "en": "Dessa Gallery"
+   },
+   "lat": 46.04852,
+   "lon": 14.50467,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Tu-Fr 12:00-18:00; PH off",
+   "week": [
+    [],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.dessa.si/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n8729443659",
+   "name": {
+    "de": "Vila Zlatica",
+    "tr": "Vila Zlatica",
+    "en": "Vila Zlatica"
+   },
+   "lat": 46.05301,
+   "lon": 14.48639,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Fr 15:00-18:00; Sa 14:00-18:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      900,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://mgml.si/sl/vila-zlatica/razstave/564/ivan-hribar-in-ljubljansko-mescanstvo/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12337484948",
+   "name": {
+    "de": "Chocolarium",
+    "tr": "Chocolarium",
+    "en": "Chocolarium"
+   },
+   "lat": 46.05361,
+   "lon": 14.50483,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Mo-Sa 10:00-20:00; Su 10:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://chocolarium.si",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13111961214",
+   "name": {
+    "de": "Kolesia",
+    "tr": "Kolezija",
+    "en": "Kolezija"
+   },
+   "lat": 46.04246,
+   "lon": 14.49377,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 18,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12793877",
+   "img": null
+  },
+  {
+   "id": "n14314516323",
+   "name": {
+    "de": "Bullshit Museum",
+    "tr": "Bullshit Museum",
+    "en": "Bullshit Museum"
+   },
+   "lat": 46.04603,
+   "lon": 14.50501,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Tu-Fr 14:00-20:00; Sa,Su,PH 12:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      840,
+      1200
+     ]
+    ],
+    [
+     [
+      840,
+      1200
+     ]
+    ],
+    [
+     [
+      840,
+      1200
+     ]
+    ],
+    [
+     [
+      840,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w186547099",
+   "name": {
+    "de": "Evangelische Kirche Primož Trubar",
+    "tr": "Evangeličanska cerkev Primoža Trubarja",
+    "en": "Primož Trubar Evangelical Church"
+   },
+   "lat": 46.05528,
+   "lon": 14.50271,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://evang.si/",
+   "wikidata": "Q1410977",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Evangelicanska_cerkev_v_Ljubljani_s_parka_1.jpg/960px-Evangelicanska_cerkev_v_Ljubljani_s_parka_1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "PhJ",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Evangelicanska_cerkev_v_Ljubljani_s_parka_1.jpg"
+   }
+  },
+  {
+   "id": "w189773881",
+   "name": {
+    "de": "Hotel Bellevue",
+    "tr": "Hotel Bellevue",
+    "en": "Bellevue Hotel"
+   },
+   "lat": 46.06158,
+   "lon": 14.49469,
+   "cats": [
+    "history"
+   ],
+   "pop": 18,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18562628",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Razglednica_Zaj%C4%8Deve_restavracije_in_kavarne_Bellevue.jpg/960px-Razglednica_Zaj%C4%8Deve_restavracije_in_kavarne_Bellevue.jpg",
+    "w": 800,
+    "h": 511,
+    "by": "Unknown authorUnknown author",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Razglednica_Zaj%C4%8Deve_restavracije_in_kavarne_Bellevue.jpg"
+   }
+  },
+  {
+   "id": "w200914350",
+   "name": {
+    "de": "Šlajmerjev park",
+    "tr": "Šlajmerjev park",
+    "en": "Šlajmer Park"
+   },
+   "lat": 46.05303,
+   "lon": 14.52298,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18396757",
+   "img": null
+  },
+  {
+   "id": "w309317628",
+   "name": {
+    "de": "Mormonska cerkev",
+    "tr": "Mormonska cerkev",
+    "en": "Mormonska cerkev"
+   },
+   "lat": 46.07026,
+   "lon": 14.47903,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12786802",
+   "img": null
+  },
+  {
+   "id": "w320014266",
+   "name": {
+    "de": "Bežigrajska galerija 2",
+    "tr": "Bežigrajska galerija 2",
+    "en": "Bežigrajska galerija 2"
+   },
+   "lat": 46.06611,
+   "lon": 14.50865,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Tu-Fr 10:00-18:00; Sa 10:00-14:00; Dec 24,31 10:00-14:00; Jan 01,Nov 01,Dec 25 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w1462180291",
+   "name": {
+    "de": "Murgle",
+    "tr": "Murgle",
+    "en": "Murgle"
+   },
+   "lat": 46.0345,
+   "lon": 14.49202,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 18,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12797139",
+   "img": null
+  },
+  {
+   "id": "r13216937",
+   "name": {
+    "de": "Gradaščica-Park",
+    "tr": "Park Gradaščica",
+    "en": "Gradaščica Park"
+   },
+   "lat": 46.04365,
+   "lon": 14.4999,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q114961586",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Grada%C5%A1%C4%8Dica_Trnovo_cerkev.jpg/960px-Grada%C5%A1%C4%8Dica_Trnovo_cerkev.jpg",
+    "w": 800,
+    "h": 1225,
+    "by": "This Photo was taken by Miha Peče. Feel free to use my photos, but please mentio",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grada%C5%A1%C4%8Dica_Trnovo_cerkev.jpg"
+   }
+  },
+  {
+   "id": "r17955975",
+   "name": {
+    "de": "Park izbrisanih",
+    "tr": "Park izbrisanih",
+    "en": "Park of the Erased"
+   },
+   "lat": 46.05162,
+   "lon": 14.51553,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 18,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q117003501",
+   "img": null
+  },
+  {
+   "id": "n2504896098",
+   "name": {
+    "de": "Šišenski hrib",
+    "tr": "Šišenski hrib",
+    "en": "Šišenski hrib"
+   },
+   "lat": 46.06037,
+   "lon": 14.48844,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 42,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10977425",
+   "img": null
+  },
+  {
+   "id": "w279828475",
+   "name": {
+    "de": "Župnijska cerkev svetega Antona Padovanskega",
+    "tr": "Župnijska cerkev svetega Antona Padovanskega",
+    "en": "Župnijska cerkev svetega Antona Padovanskega"
+   },
+   "lat": 46.04176,
+   "lon": 14.47807,
+   "cats": [
+    "religion"
+   ],
+   "pop": 31,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.zupnija-vic.si/index.php/content/display/448/20/20",
+   "wikidata": "Q12808052",
+   "img": null
+  },
+  {
+   "id": "w92049759",
+   "name": {
+    "de": "Župnijska cerkev Marije Pomočnice",
+    "tr": "Župnijska cerkev Marije Pomočnice",
+    "en": "Župnijska cerkev Marije Pomočnice"
+   },
+   "lat": 46.03746,
+   "lon": 14.52526,
+   "cats": [
+    "religion"
+   ],
+   "pop": 13,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q66458783",
+   "img": null
+  },
+  {
+   "id": "w197065298",
+   "name": {
+    "de": "Župnijska cerkev svete Terezije deteta Jezusa",
+    "tr": "Župnijska cerkev svete Terezije deteta Jezusa",
+    "en": "Župnijska cerkev svete Terezije deteta Jezusa"
+   },
+   "lat": 46.0542,
+   "lon": 14.53242,
+   "cats": [
+    "religion"
+   ],
+   "pop": 13,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20522810",
+   "img": null
+  },
+  {
+   "id": "w77755395",
+   "name": {
+    "de": "Park Arturo Toscanini",
+    "tr": "Park Arturo Toscanini",
+    "en": "Arturo Toscanini Park"
+   },
+   "lat": 46.04434,
+   "lon": 14.49249,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 11,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12798323",
+   "img": null
+  },
+  {
+   "id": "w180491822",
+   "name": {
+    "de": "Vila Lovšin",
+    "tr": "Vila Lovšin",
+    "en": "Lovšin Villa"
+   },
+   "lat": 46.05093,
+   "lon": 14.49049,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 11,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18552422",
+   "img": null
+  },
+  {
+   "id": "w187081080",
+   "name": {
+    "de": "Grad Kodeljevo",
+    "tr": "Grad Kodeljevo",
+    "en": "Kodeljevo castle"
+   },
+   "lat": 46.05025,
+   "lon": 14.53097,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 11,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12790232",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/GradKodeljevo-Ljubljana.JPG/960px-GradKodeljevo-Ljubljana.JPG",
+    "w": 800,
+    "h": 634,
+    "by": "No machine-readable author provided. Žiga assumed (based on copyright claims).",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:GradKodeljevo-Ljubljana.JPG"
+   }
+  },
+  {
+   "id": "r14984783",
+   "name": {
+    "de": "Maistrov park",
+    "tr": "Maistrov park",
+    "en": "Maister park"
+   },
+   "lat": 46.05723,
+   "lon": 14.51101,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 11,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20521502",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Maistrov_park_Ljubljana_2026-01-22_01.jpg/960px-Maistrov_park_Ljubljana_2026-01-22_01.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Leonhard Lenz",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Maistrov_park_Ljubljana_2026-01-22_01.jpg"
+   }
+  },
+  {
+   "id": "r14984827",
+   "name": {
+    "de": "Park Tabor",
+    "tr": "Park Tabor",
+    "en": "Park Tabor"
+   },
+   "lat": 46.05438,
+   "lon": 14.51551,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 11,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12798316",
+   "img": null
+  },
+  {
+   "id": "r14995312",
+   "name": {
+    "de": "Park Sveta Evrope",
+    "tr": "Park Sveta Evrope",
+    "en": "Council of Europe park"
+   },
+   "lat": 46.05012,
+   "lon": 14.49834,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 11,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12793651",
+   "img": null
+  },
+  {
+   "id": "n46502981",
+   "name": {
+    "de": "Spomenik revolucije",
+    "tr": "Spomenik revolucije",
+    "en": "Spomenik revolucije"
+   },
+   "lat": 46.05104,
+   "lon": 14.5,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q60356221",
+   "img": null
+  },
+  {
+   "id": "n3179104286",
+   "name": {
+    "de": "Hotel Cubo",
+    "tr": "Hotel Cubo",
+    "en": "Hotel Cubo"
+   },
+   "lat": 46.04922,
+   "lon": 14.50187,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Mo-Su,PH 00:00-24:00",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q111413413",
+   "img": null
+  },
+  {
+   "id": "n7539127206",
+   "name": {
+    "de": "spomenik Gabrijelu Gruberju in osuševanju Barja",
+    "tr": "spomenik Gabrijelu Gruberju in osuševanju Barja",
+    "en": "Monument to Gabriel Gruber and the drainage of the Barje marshlands"
+   },
+   "lat": 46.04204,
+   "lon": 14.51388,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q60357097",
+   "img": null
+  },
+  {
+   "id": "w174012296",
+   "name": {
+    "de": "Župnijska cerkev svetega Križa",
+    "tr": "Župnijska cerkev svetega Križa",
+    "en": "Church of the Holy Cross"
+   },
+   "lat": 46.06873,
+   "lon": 14.52986,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q66458847",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Zale%2C_old_church_of_Holy_Cross.JPG/960px-Zale%2C_old_church_of_Holy_Cross.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Ajznponar",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zale,_old_church_of_Holy_Cross.JPG"
+   }
+  },
+  {
+   "id": "w197203108",
+   "name": {
+    "de": "Župnijska cerkev sv. Družine",
+    "tr": "Župnijska cerkev sv. Družine",
+    "en": "Župnijska cerkev sv. Družine"
+   },
+   "lat": 46.05719,
+   "lon": 14.53203,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q78220803",
+   "img": null
+  },
+  {
+   "id": "r14557689",
+   "name": {
+    "de": "Spomenik železničarjem",
+    "tr": "Spomenik železničarjem",
+    "en": "Spomenik železničarjem"
+   },
+   "lat": 46.05315,
+   "lon": 14.52461,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q60356131",
+   "img": null
+  }
+ ],
+ "fingerprint": "6f6aa178f0a5",
+ "updated": "2026-11-29"
+}

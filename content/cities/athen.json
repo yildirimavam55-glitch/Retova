@@ -1,0 +1,5063 @@
+{
+ "slug": "athen",
+ "country": "GR",
+ "tz": "Europe/Athens",
+ "demo": false,
+ "name": {
+  "de": "Athen",
+  "tr": "Atina",
+  "en": "Athens"
+ },
+ "center": [
+  37.9759,
+  23.7309
+ ],
+ "pois": [
+  {
+   "id": "w910010406",
+   "name": {
+    "de": "Parthenon",
+    "tr": "Partenon",
+    "en": "Parthenon"
+   },
+   "lat": 37.9715,
+   "lon": 23.72662,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 100,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10288",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/The_Parthenon_in_Athens.jpg/960px-The_Parthenon_in_Athens.jpg",
+    "w": 800,
+    "h": 562,
+    "by": "Steve Swayne",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg"
+   }
+  },
+  {
+   "id": "n3343545896",
+   "name": {
+    "de": "Archäologische Stätte der Akademie von Plato",
+    "tr": "Platon Akademisi",
+    "en": "Plato's Academy Archaeological Site"
+   },
+   "lat": 37.99137,
+   "lon": 23.70838,
+   "cats": [
+    "history"
+   ],
+   "pop": 85,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q193093",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Plato%27s_Academy_mosaic_from_Pompeii.jpg/960px-Plato%27s_Academy_mosaic_from_Pompeii.jpg",
+    "w": 800,
+    "h": 819,
+    "by": "Unknown authorUnknown author",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Plato%27s_Academy_mosaic_from_Pompeii.jpg"
+   }
+  },
+  {
+   "id": "n3242492950",
+   "name": {
+    "de": "Areopag",
+    "tr": "Ares Tepesi",
+    "en": "Areopagus"
+   },
+   "lat": 37.97241,
+   "lon": 23.7231,
+   "cats": [
+    "history",
+    "park",
+    "nature"
+   ],
+   "pop": 82,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q202487",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Areopagus_from_the_Acropolis.jpg/960px-Areopagus_from_the_Acropolis.jpg",
+    "w": 800,
+    "h": 572,
+    "by": "ajbear AKA KiltBear https://www.flickr.com/photos/ajbear/",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Areopagus_from_the_Acropolis.jpg"
+   }
+  },
+  {
+   "id": "r5688115",
+   "name": {
+    "de": "Antikes Athen",
+    "tr": "Antik Atina",
+    "en": "Classical Athens"
+   },
+   "lat": 37.9696,
+   "lon": 23.72454,
+   "cats": [
+    "history"
+   ],
+   "pop": 85,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q844930",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/View_of_the_Acropolis_Athens_%28pixinn.net%29.jpg/960px-View_of_the_Acropolis_Athens_%28pixinn.net%29.jpg",
+    "w": 800,
+    "h": 382,
+    "by": "Christophe Meneboeuf",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_the_Acropolis_Athens_(pixinn.net).jpg"
+   }
+  },
+  {
+   "id": "r19023844",
+   "name": {
+    "de": "Panathinaiko-Stadion",
+    "tr": "Panathinaiko Stadyumu",
+    "en": "Panathenaic Stadium"
+   },
+   "lat": 37.96834,
+   "lon": 23.74096,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 82,
+   "visit": 40,
+   "hours": "Mar-Oct: 08:00-19:00, Nov-Feb: 08:00-17:00",
+   "week": [
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.panathenaicstadium.gr/Default.aspx?tabid=84&language=en-US",
+   "wikidata": "Q208811",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/GR-athen-panathinaiko-stadion.jpg/960px-GR-athen-panathinaiko-stadion.jpg",
+    "w": 800,
+    "h": 231,
+    "by": "Bgabel",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:GR-athen-panathinaiko-stadion.jpg"
+   }
+  },
+  {
+   "id": "r2828",
+   "name": {
+    "de": "Archäologisches Nationalmuseum",
+    "tr": "Ulusal Arkeoloji Müzesi (Atina)",
+    "en": "National Archaeological Museum"
+   },
+   "lat": 37.989,
+   "lon": 23.73265,
+   "cats": [
+    "museum"
+   ],
+   "pop": 76,
+   "visit": 90,
+   "hours": "Nov 01-Mar 31 08:30-15:30; Nov 01-Mar 31,Apr 01-May 13,May 03-Nov 15 Tu 13:00-20:00; Apr 01-May 13 09:00-16:00; May 03-Nov 15 08:00-20:00; Jan 01 off; Mar 25 off; May 01 off; Dec 25-26 off \"Orthodox Easter off\"",
+   "week": [
+    [
+     [
+      510,
+      930
+     ]
+    ],
+    [
+     [
+      780,
+      1200
+     ]
+    ],
+    [
+     [
+      510,
+      930
+     ]
+    ],
+    [
+     [
+      510,
+      930
+     ]
+    ],
+    [
+     [
+      510,
+      930
+     ]
+    ],
+    [
+     [
+      510,
+      930
+     ]
+    ],
+    [
+     [
+      510,
+      930
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://namuseum.gr/",
+   "wikidata": "Q637187",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Arch%C3%A4ologisches_Nationalmuseum_Athen.jpg/960px-Arch%C3%A4ologisches_Nationalmuseum_Athen.jpg",
+    "w": 800,
+    "h": 423,
+    "by": "Thomas Wolf, www.foto-tw.de",
+    "lic": "CC BY-SA 3.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Arch%C3%A4ologisches_Nationalmuseum_Athen.jpg"
+   }
+  },
+  {
+   "id": "w82150737",
+   "name": {
+    "de": "Lykeion",
+    "tr": "Lykeion",
+    "en": "Aristotle's Lyceum"
+   },
+   "lat": 37.97403,
+   "lon": 23.7434,
+   "cats": [
+    "history"
+   ],
+   "pop": 77,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1160664",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Athens_Lyceum_Archaeological_Site_2.jpg/960px-Athens_Lyceum_Archaeological_Site_2.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Tomisti",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Athens_Lyceum_Archaeological_Site_2.jpg"
+   }
+  },
+  {
+   "id": "r12352554",
+   "name": {
+    "de": "Tempel der Athena Nike",
+    "tr": "Athena-Nike Tapınağı",
+    "en": "Athena Nike Temple"
+   },
+   "lat": 37.97153,
+   "lon": 23.72489,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 79,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q384813",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Temple_of_Athena_Nik%C3%A8_from_Propylaea%2C_Acropolis%2C_Athens%2C_Greece.jpg/960px-Temple_of_Athena_Nik%C3%A8_from_Propylaea%2C_Acropolis%2C_Athens%2C_Greece.jpg",
+    "w": 800,
+    "h": 556,
+    "by": "Jebulon",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Athena_Nik%C3%A8_from_Propylaea,_Acropolis,_Athens,_Greece.jpg"
+   }
+  },
+  {
+   "id": "w983921252",
+   "name": {
+    "de": "Akropolismuseum",
+    "tr": "Akropolis Müzesi",
+    "en": "Acropolis Museum"
+   },
+   "lat": 37.96852,
+   "lon": 23.72849,
+   "cats": [
+    "museum"
+   ],
+   "pop": 75,
+   "visit": 90,
+   "hours": "Mo 08:00-16:00; Tu-Th, Sa-Su 08:00-20:00; Fr 08:00-22:00",
+   "week": [
+    [
+     [
+      480,
+      960
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1320
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.theacropolismuseum.gr/",
+   "wikidata": "Q421084",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/View_of_the_Acropolis_Museum_from_the_Acropolis_in_Athens.jpg/960px-View_of_the_Acropolis_Museum_from_the_Acropolis_in_Athens.jpg",
+    "w": 800,
+    "h": 379,
+    "by": "Yair-haklai",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_the_Acropolis_Museum_from_the_Acropolis_in_Athens.jpg"
+   }
+  },
+  {
+   "id": "n835178426",
+   "name": {
+    "de": "Lykabettus",
+    "tr": "Likavittos",
+    "en": "Lykavitos"
+   },
+   "lat": 37.98187,
+   "lon": 23.74324,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 76,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1357713",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Mount_Lycabettus_from_the_Areopagus_on_June_7%2C_2020.jpg/960px-Mount_Lycabettus_from_the_Areopagus_on_June_7%2C_2020.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "George E. Koronaios",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mount_Lycabettus_from_the_Areopagus_on_June_7,_2020.jpg"
+   }
+  },
+  {
+   "id": "w27917370",
+   "name": {
+    "de": "Tempel des Hephaistos",
+    "tr": "Hephaistos Tapınağı",
+    "en": "Temple of Hephaestus"
+   },
+   "lat": 37.9756,
+   "lon": 23.72141,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 77,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q756824",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Greece-0176_%282215880732%29.jpg/960px-Greece-0176_%282215880732%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Dennis G. Jarvis",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Greece-0176_(2215880732).jpg"
+   }
+  },
+  {
+   "id": "w63765671",
+   "name": {
+    "de": "Tempel des Olympischen Zeus",
+    "tr": "Olimpos Zeus Tapınağı",
+    "en": "Temple of Olympian Zeus"
+   },
+   "lat": 37.96937,
+   "lon": 23.73309,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 78,
+   "visit": 40,
+   "hours": "Mo-Su 08:00-18:30",
+   "week": [
+    [
+     [
+      480,
+      1110
+     ]
+    ],
+    [
+     [
+      480,
+      1110
+     ]
+    ],
+    [
+     [
+      480,
+      1110
+     ]
+    ],
+    [
+     [
+      480,
+      1110
+     ]
+    ],
+    [
+     [
+      480,
+      1110
+     ]
+    ],
+    [
+     [
+      480,
+      1110
+     ]
+    ],
+    [
+     [
+      480,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1123019",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Temple_of_Olympian_Zeus_Athens_Greece_1.jpg/960px-Temple_of_Olympian_Zeus_Athens_Greece_1.jpg",
+    "w": 800,
+    "h": 537,
+    "by": "Ava Βabili",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Olympian_Zeus_Athens_Greece_1.jpg"
+   }
+  },
+  {
+   "id": "r11199493",
+   "name": {
+    "de": "Turm der Winde",
+    "tr": "Rüzgâr Kulesi",
+    "en": "Tower of the Winds"
+   },
+   "lat": 37.9742,
+   "lon": 23.72703,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 74,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q372717",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%CE%A4%CE%BF_%CE%A9%CF%81%CE%BF%CE%BB%CF%8C%CE%B3%CE%B9%CE%BF%CE%BD_%CF%84%CE%BF%CF%85_%CE%91%CE%BD%CE%B4%CF%81%CE%BF%CE%BD%CE%AF%CE%BA%CE%BF%CF%85_%CE%9A%CF%85%CF%81%CF%81%CE%AE%CF%83%CF%84%CE%BF%CF%85_%CF%83%CF%84%CE%B9%CF%82_16_%CE%A3%CE%B5%CF%80%CF%84%CE%B5%CE%BC%CE%B2%CF%81%CE%AF%CE%BF%CF%85_2019.jpg/960px-%CE%A4%CE%BF_%CE%A9%CF%81%CE%BF%CE%BB%CF%8C%CE%B3%CE%B9%CE%BF%CE%BD_%CF%84%CE%BF%CF%85_%CE%91%CE%BD%CE%B4%CF%81%CE%BF%CE%BD%CE%AF%CE%BA%CE%BF%CF%85_%CE%9A%CF%85%CF%81%CF%81%CE%AE%CF%83%CF%84%CE%BF%CF%85_%CF%83%CF%84%CE%B9%CF%82_16_%CE%A3%CE%B5%CF%80%CF%84%CE%B5%CE%BC%CE%B2%CF%81%CE%AF%CE%BF%CF%85_2019.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "George E. Koronaios",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:%CE%A4%CE%BF_%CE%A9%CF%81%CE%BF%CE%BB%CF%8C%CE%B3%CE%B9%CE%BF%CE%BD_%CF%84%CE%BF%CF%85_%CE%91%CE%BD%CE%B4%CF%81%CE%BF%CE%BD%CE%AF%CE%BA%CE%BF%CF%85_%CE%9A%CF%85%CF%81%CF%81%CE%AE%CF%83%CF%84%CE%BF%CF%85_%CF%83%CF%84%CE%B9%CF%82_16_%CE%A3%CE%B5%CF%80%CF%84%CE%B5%CE%BC%CE%B2%CF%81%CE%AF%CE%BF%CF%85_2019.jpg"
+   }
+  },
+  {
+   "id": "r13139942",
+   "name": {
+    "de": "Agora",
+    "tr": "Atina Agorası",
+    "en": "Ancient Agora of Athens"
+   },
+   "lat": 37.97471,
+   "lon": 23.7228,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 78,
+   "visit": 40,
+   "hours": "Mo-Su 08:00-20:00",
+   "week": [
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q395367",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/AncientAgoraofAthensColour.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "https://www.flickr.com/people/jonezes/",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:AncientAgoraofAthensColour.jpg"
+   }
+  },
+  {
+   "id": "r16363966",
+   "name": {
+    "de": "Syntagma-Platz",
+    "tr": "Sintagma Meydanı",
+    "en": "Syntagma Square"
+   },
+   "lat": 37.97553,
+   "lon": 23.73486,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 73,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1137997",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/%CE%A0%CE%BB%CE%B1%CF%84%CE%B5%CE%AF%CE%B1_%CE%A3%CF%85%CE%BD%CF%84%CE%AC%CE%B3%CE%BC%CE%B1%CF%84%CE%BF%CF%82_6386.jpg/960px-%CE%A0%CE%BB%CE%B1%CF%84%CE%B5%CE%AF%CE%B1_%CE%A3%CF%85%CE%BD%CF%84%CE%AC%CE%B3%CE%BC%CE%B1%CF%84%CE%BF%CF%82_6386.jpg",
+    "w": 800,
+    "h": 598,
+    "by": "C messier",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%CE%A0%CE%BB%CE%B1%CF%84%CE%B5%CE%AF%CE%B1_%CE%A3%CF%85%CE%BD%CF%84%CE%AC%CE%B3%CE%BC%CE%B1%CF%84%CE%BF%CF%82_6386.jpg"
+   }
+  },
+  {
+   "id": "w10973697",
+   "name": {
+    "de": "Dionysostheater",
+    "tr": "Dionisos Tiyatrosu",
+    "en": "Theatre of Dionysus"
+   },
+   "lat": 37.97059,
+   "lon": 23.72772,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 75,
+   "visit": 40,
+   "hours": "Mo-Su 08:00-19:00",
+   "week": [
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1227044",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Theatre_of_Dionysus_1.jpg/960px-Theatre_of_Dionysus_1.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Rrburke",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Theatre_of_Dionysus_1.jpg"
+   }
+  },
+  {
+   "id": "r13249184",
+   "name": {
+    "de": "Theater des Herodes",
+    "tr": "Herodes Attikus Odeonu",
+    "en": "Odeon of Herodes Atticus"
+   },
+   "lat": 37.97082,
+   "lon": 23.72454,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 75,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1328165",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Wall_Theatre_Herodes_Atticus_Acropolis_Athens_Greece.jpg/960px-Wall_Theatre_Herodes_Atticus_Acropolis_Athens_Greece.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Jebulon",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wall_Theatre_Herodes_Atticus_Acropolis_Athens_Greece.jpg"
+   }
+  },
+  {
+   "id": "n2096172464",
+   "name": {
+    "de": "Kerameikos",
+    "tr": "Kerami",
+    "en": "Kerameikos"
+   },
+   "lat": 37.97873,
+   "lon": 23.71951,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 70,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q630974",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Kerameikos_Cemetery_from_Melidone_Street_on_June_19%2C_2020.jpg/960px-Kerameikos_Cemetery_from_Melidone_Street_on_June_19%2C_2020.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "George E. Koronaios",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kerameikos_Cemetery_from_Melidone_Street_on_June_19,_2020.jpg"
+   }
+  },
+  {
+   "id": "w23183030",
+   "name": {
+    "de": "Benaki-Museum",
+    "tr": "Benaki Müzesi",
+    "en": "Benaki Museum"
+   },
+   "lat": 37.97602,
+   "lon": 23.74034,
+   "cats": [
+    "museum"
+   ],
+   "pop": 69,
+   "visit": 90,
+   "hours": "Tu off; Mo,We,Fr,Sa 10:00-18:00; Th 10:00-24:00; Su 10:00-16:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.benaki.gr/",
+   "wikidata": "Q816669",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Benaki_Museum_Athens.JPG/960px-Benaki_Museum_Athens.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Dimboukas",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Benaki_Museum_Athens.JPG"
+   }
+  },
+  {
+   "id": "w317915132",
+   "name": {
+    "de": "Pnyx",
+    "tr": "Pnyx",
+    "en": "Pnyx"
+   },
+   "lat": 37.97147,
+   "lon": 23.71945,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 73,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1125096",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Pnyx-berg2.png/960px-Pnyx-berg2.png",
+    "w": 800,
+    "h": 590,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pnyx-berg2.png"
+   }
+  },
+  {
+   "id": "w729674865",
+   "name": {
+    "de": "Hadriansbibliothek",
+    "tr": "Hadrianus Kütüphanesi",
+    "en": "Hadrian's Library"
+   },
+   "lat": 37.9754,
+   "lon": 23.72655,
+   "cats": [
+    "history"
+   ],
+   "pop": 69,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1455447",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/%CE%92%CE%B9%CE%B2%CE%BB%CE%B9%CE%BF%CE%B8%CE%AE%CE%BA%CE%B7_%CE%91%CE%B4%CF%81%CE%B9%CE%B1%CE%BD%CE%BF%CF%8D_4165.jpg/960px-%CE%92%CE%B9%CE%B2%CE%BB%CE%B9%CE%BF%CE%B8%CE%AE%CE%BA%CE%B7_%CE%91%CE%B4%CF%81%CE%B9%CE%B1%CE%BD%CE%BF%CF%8D_4165.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "C messier",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%CE%92%CE%B9%CE%B2%CE%BB%CE%B9%CE%BF%CE%B8%CE%AE%CE%BA%CE%B7_%CE%91%CE%B4%CF%81%CE%B9%CE%B1%CE%BD%CE%BF%CF%8D_4165.jpg"
+   }
+  },
+  {
+   "id": "w713354220",
+   "name": {
+    "de": "Kathedrale Mariä Verkündigung",
+    "tr": "Atina Metropol Katedrali",
+    "en": "Metropolitan Cathedral of Athens"
+   },
+   "lat": 37.97531,
+   "lon": 23.73007,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 70,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q981372",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/%CE%9C%CE%B7%CF%84%CF%81%CF%8C%CF%80%CE%BF%CE%BB%CE%B7_%CE%91%CE%B8%CE%B7%CE%BD%CF%8E%CE%BD_3321.jpg/960px-%CE%9C%CE%B7%CF%84%CF%81%CF%8C%CF%80%CE%BF%CE%BB%CE%B7_%CE%91%CE%B8%CE%B7%CE%BD%CF%8E%CE%BD_3321.jpg",
+    "w": 800,
+    "h": 728,
+    "by": "C messier",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%CE%9C%CE%B7%CF%84%CF%81%CF%8C%CF%80%CE%BF%CE%BB%CE%B7_%CE%91%CE%B8%CE%B7%CE%BD%CF%8E%CE%BD_3321.jpg"
+   }
+  },
+  {
+   "id": "w157180174",
+   "name": {
+    "de": "Lysikratesmonument",
+    "tr": "Lisikrat Anıtı",
+    "en": "Choragic Monument of Lysicrates"
+   },
+   "lat": 37.97108,
+   "lon": 23.72994,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 68,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1160691",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Choragic_Monument_of_Lysicrates.jpg/960px-Choragic_Monument_of_Lysicrates.jpg",
+    "w": 800,
+    "h": 1128,
+    "by": "User:Greenshed",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Choragic_Monument_of_Lysicrates.jpg"
+   }
+  },
+  {
+   "id": "n2096080283",
+   "name": {
+    "de": "Monastiraki",
+    "tr": "Manastıraki",
+    "en": "Monastiraki"
+   },
+   "lat": 37.97643,
+   "lon": 23.72591,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 68,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1235440",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Monastiraki-square.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Dimorsitanos",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Monastiraki-square.jpg"
+   }
+  },
+  {
+   "id": "w220890927",
+   "name": {
+    "de": "Museum für kykladische Kunst",
+    "tr": "Kiklad Sanat Müzesi",
+    "en": "Museum of Cycladic Art"
+   },
+   "lat": 37.97571,
+   "lon": 23.74231,
+   "cats": [
+    "museum"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "Mo,We,Fr,Sa 10:00-17:00; Th 10:00-20:00; Su 11:00-17:00; Tu off",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.cycladic.gr/",
+   "wikidata": "Q1230253",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Cycladic_female_figurine_2.jpg",
+    "w": 800,
+    "h": 1673,
+    "by": "User:Mountain",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Cycladic_female_figurine_2.jpg"
+   }
+  },
+  {
+   "id": "n952120095",
+   "name": {
+    "de": "Plaka",
+    "tr": "Plaka, Atina",
+    "en": "Plaka"
+   },
+   "lat": 37.97285,
+   "lon": 23.73006,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 68,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1231816",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Carrer_del_barri_de_Plaka%2C_Atenes.JPG/960px-Carrer_del_barri_de_Plaka%2C_Atenes.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Joanbanjo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Carrer_del_barri_de_Plaka,_Atenes.JPG"
+   }
+  },
+  {
+   "id": "w442128059",
+   "name": {
+    "de": "Philopapposdenkmal",
+    "tr": "Filopappos Anıtı",
+    "en": "Philopappos Monument"
+   },
+   "lat": 37.96736,
+   "lon": 23.72137,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 66,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1760491",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Philopappos_monument.jpg/960px-Philopappos_monument.jpg",
+    "w": 800,
+    "h": 1040,
+    "by": "Calidius",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Philopappos_monument.jpg"
+   }
+  },
+  {
+   "id": "r11505137",
+   "name": {
+    "de": "Nationalgarten",
+    "tr": "Ulusal Bahçe",
+    "en": "National Garden"
+   },
+   "lat": 37.97358,
+   "lon": 23.73747,
+   "cats": [
+    "park",
+    "nature",
+    "quarter"
+   ],
+   "pop": 65,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q646284",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/20140410_60_Athens_National_Gardens_%2813824726745%29.jpg/960px-20140410_60_Athens_National_Gardens_%2813824726745%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Sjaak Kempe from Groningen, The Netherlands",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20140410_60_Athens_National_Gardens_(13824726745).jpg"
+   }
+  },
+  {
+   "id": "n3844131091",
+   "name": {
+    "de": "Numismatisches Museum",
+    "tr": "Atina Nümismatik Müzesi",
+    "en": "Numismatic Museum"
+   },
+   "lat": 37.97783,
+   "lon": 23.73539,
+   "cats": [
+    "museum"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "Tu-Su 09:00-16:00; Mo off; PH off",
+   "week": [
+    [],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q658339",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/%CE%99%CE%BB%CE%AF%CE%BF%CF%85_%CE%9C%CE%AD%CE%BB%CE%B1%CE%B8%CF%81%CE%BF%CE%BD_6649.jpg/960px-%CE%99%CE%BB%CE%AF%CE%BF%CF%85_%CE%9C%CE%AD%CE%BB%CE%B1%CE%B8%CF%81%CE%BF%CE%BD_6649.jpg",
+    "w": 800,
+    "h": 597,
+    "by": "C messier",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%CE%99%CE%BB%CE%AF%CE%BF%CF%85_%CE%9C%CE%AD%CE%BB%CE%B1%CE%B8%CF%81%CE%BF%CE%BD_6649.jpg"
+   }
+  },
+  {
+   "id": "w318587297",
+   "name": {
+    "de": "Byzantinisches und Christliches Museum",
+    "tr": "Bizans ve Hristiyan Müzesi",
+    "en": "Byzantine and Christian Museum"
+   },
+   "lat": 37.97501,
+   "lon": 23.74469,
+   "cats": [
+    "museum"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "Mo,We-Su 09:00-16:00",
+   "week": [
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.byzantinemuseum.gr",
+   "wikidata": "Q1018775",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/BCMA_Villa_Ilissia.jpg/960px-BCMA_Villa_Ilissia.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Marsyas",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:BCMA_Villa_Ilissia.jpg"
+   }
+  },
+  {
+   "id": "w175107932",
+   "name": {
+    "de": "Hadrianstor",
+    "tr": "Hadrianus Kemeri",
+    "en": "Arch of Hadrian"
+   },
+   "lat": 37.97019,
+   "lon": 23.73201,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 68,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1567576",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Attica_06-13_Athens_24_Arch_of_Hadrian.jpg/960px-Attica_06-13_Athens_24_Arch_of_Hadrian.jpg",
+    "w": 800,
+    "h": 939,
+    "by": "A.Savin",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Attica_06-13_Athens_24_Arch_of_Hadrian.jpg"
+   }
+  },
+  {
+   "id": "r8405749",
+   "name": {
+    "de": "Exarchia",
+    "tr": "Eksarhia",
+    "en": "Exarcheia"
+   },
+   "lat": 37.98604,
+   "lon": 23.73441,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 67,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q531602",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Exarcheia%2C_Athens_03.jpg/960px-Exarcheia%2C_Athens_03.jpg",
+    "w": 800,
+    "h": 552,
+    "by": "Stolbovsky",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Exarcheia,_Athens_03.jpg"
+   }
+  },
+  {
+   "id": "w10974079",
+   "name": {
+    "de": "Kirche der heiligen Apostel",
+    "tr": "Kutsal Havariler Kilisesi, Atina",
+    "en": "Holy Apostles"
+   },
+   "lat": 37.97409,
+   "lon": 23.72393,
+   "cats": [
+    "religion"
+   ],
+   "pop": 66,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2615369",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Attica_06-13_Athens_21_View_from_Acropolis_Hill_-_Agia_Apostoli.jpg/960px-Attica_06-13_Athens_21_View_from_Acropolis_Hill_-_Agia_Apostoli.jpg",
+    "w": 800,
+    "h": 550,
+    "by": "A.Savin",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Attica_06-13_Athens_21_View_from_Acropolis_Hill_-_Agia_Apostoli.jpg"
+   }
+  },
+  {
+   "id": "w144928419",
+   "name": {
+    "de": "Stoa des Eumenes",
+    "tr": "Eumenes Stoası",
+    "en": "Stoa of Eumenes"
+   },
+   "lat": 37.97053,
+   "lon": 23.72599,
+   "cats": [
+    "history"
+   ],
+   "pop": 59,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1905296",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/The_Stoa_of_Eumenes_in_Athens_on_March_6%2C_2021.jpg/960px-The_Stoa_of_Eumenes_in_Athens_on_March_6%2C_2021.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "George E. Koronaios",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Stoa_of_Eumenes_in_Athens_on_March_6,_2021.jpg"
+   }
+  },
+  {
+   "id": "w217268333",
+   "name": {
+    "de": "Museum Keramikos",
+    "tr": "Keramikos Arkeoloji Müzesi",
+    "en": "Kerameikos Archaeological Museum"
+   },
+   "lat": 37.97799,
+   "lon": 23.71677,
+   "cats": [
+    "museum"
+   ],
+   "pop": 57,
+   "visit": 90,
+   "hours": "Nov-Mar Mo, Th-Su 08:00-17:00; Nov-Mar Tu 10:00-17:00; Apr-Oct Mo, Th-Su 08:00-20:00; Apr-Oct Tu 10:00-20:00",
+   "week": [
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2574469",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/KAMA_Fa%C3%A7ade_mus%C3%A9e.jpg",
+    "w": 800,
+    "h": 492,
+    "by": "Marsyas",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:KAMA_Fa%C3%A7ade_mus%C3%A9e.jpg"
+   }
+  },
+  {
+   "id": "w771404754",
+   "name": {
+    "de": "Kapnikarea-Kirche",
+    "tr": "Panaya Kapnikarea Kilisesi",
+    "en": "Kapnikarea"
+   },
+   "lat": 37.97639,
+   "lon": 23.72861,
+   "cats": [
+    "religion"
+   ],
+   "pop": 65,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1728667",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Athen_kirche.png",
+    "w": 800,
+    "h": 600,
+    "by": "Don Vincenzo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Athen_kirche.png"
+   }
+  },
+  {
+   "id": "w771034664",
+   "name": {
+    "de": "Kathedrale St. Dionysius Areopagita",
+    "tr": "Aziz Dionysius Areopagite Katedrali",
+    "en": "Saint Dionysius"
+   },
+   "lat": 37.97913,
+   "lon": 23.73468,
+   "cats": [
+    "religion"
+   ],
+   "pop": 61,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1628075",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/%CE%86%CE%B3%CE%B9%CE%BF%CF%82_%CE%94%CE%B9%CE%BF%CE%BD%CF%8D%CF%83%CE%B9%CE%BF%CF%82_%CE%91%CE%B5%CF%81%CE%BF%CF%80%CE%B1%CE%B3%CE%AF%CF%84%CE%B7%CF%82_6648.jpg/960px-%CE%86%CE%B3%CE%B9%CE%BF%CF%82_%CE%94%CE%B9%CE%BF%CE%BD%CF%8D%CF%83%CE%B9%CE%BF%CF%82_%CE%91%CE%B5%CF%81%CE%BF%CF%80%CE%B1%CE%B3%CE%AF%CF%84%CE%B7%CF%82_6648.jpg",
+    "w": 800,
+    "h": 598,
+    "by": "C messier",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%CE%86%CE%B3%CE%B9%CE%BF%CF%82_%CE%94%CE%B9%CE%BF%CE%BD%CF%8D%CF%83%CE%B9%CE%BF%CF%82_%CE%91%CE%B5%CF%81%CE%BF%CF%80%CE%B1%CE%B3%CE%AF%CF%84%CE%B7%CF%82_6648.jpg"
+   }
+  },
+  {
+   "id": "w145662934",
+   "name": {
+    "de": "Eleusinion",
+    "tr": "Ἐλευσίνιον",
+    "en": "Eleusinion"
+   },
+   "lat": 37.97331,
+   "lon": 23.72491,
+   "cats": [
+    "history"
+   ],
+   "pop": 58,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1349784",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Remains_of_the_Eleusinion_and_the_Late_Roman_Wall_of_Athens_on_December_3%2C_2020.jpg/960px-Remains_of_the_Eleusinion_and_the_Late_Roman_Wall_of_Athens_on_December_3%2C_2020.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "George E. Koronaios",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Remains_of_the_Eleusinion_and_the_Late_Roman_Wall_of_Athens_on_December_3,_2020.jpg"
+   }
+  },
+  {
+   "id": "n10655452393",
+   "name": {
+    "de": "Agora-Museum",
+    "tr": "Μουσείο Αρχαίας Αγοράς",
+    "en": "Museum of the Ancient Agora"
+   },
+   "lat": 37.97502,
+   "lon": 23.72419,
+   "cats": [
+    "museum"
+   ],
+   "pop": 50,
+   "visit": 90,
+   "hours": "Nov-Mar Mo, Th-Su 08:00-17:00; Nov-Mar Tu 10:00-17:00; Apr-Oct Mo, Th-Su 08:00-20:00; Apr-Oct Tu 10:00-20:00",
+   "week": [
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2383284",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Stoa_of_Attalus_Ath.7.JPG/960px-Stoa_of_Attalus_Ath.7.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Χρήστης Templar52 Original uploader was Templar52 at el.wikipedia",
+    "lic": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:Stoa_of_Attalus_Ath.7.JPG"
+   }
+  },
+  {
+   "id": "w144928418",
+   "name": {
+    "de": "Arrephorion",
+    "tr": "Αρρηφόριον",
+    "en": "Arriforion"
+   },
+   "lat": 37.9722,
+   "lon": 23.7259,
+   "cats": [
+    "history"
+   ],
+   "pop": 54,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q699480",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c9/AcropolisatathensSitePlan.png",
+    "w": 800,
+    "h": 510,
+    "by": "Madmedea.",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:AcropolisatathensSitePlan.png"
+   }
+  },
+  {
+   "id": "n3828340298",
+   "name": {
+    "de": "Anafiotika",
+    "tr": "Anaphiotica",
+    "en": "Anafiotika"
+   },
+   "lat": 37.97241,
+   "lon": 23.72813,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 61,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q483891",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Anafiotika.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Antonio Fajardo i López",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Anafiotika.JPG"
+   }
+  },
+  {
+   "id": "w265733746",
+   "name": {
+    "de": "Kulturzentrum der Stavros-Niarchos-Stiftung",
+    "tr": "Κέντρο Πολιτισμού Ίδρυμα Σταύρος Νιάρχος",
+    "en": "Stavros Niarchos Foundation Cultural Center"
+   },
+   "lat": 37.94098,
+   "lon": 23.69307,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 60,
+   "visit": 60,
+   "hours": "06:00-24:00",
+   "week": [
+    [
+     [
+      360,
+      1440
+     ]
+    ],
+    [
+     [
+      360,
+      1440
+     ]
+    ],
+    [
+     [
+      360,
+      1440
+     ]
+    ],
+    [
+     [
+      360,
+      1440
+     ]
+    ],
+    [
+     [
+      360,
+      1440
+     ]
+    ],
+    [
+     [
+      360,
+      1440
+     ]
+    ],
+    [
+     [
+      360,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.snfcc.org/",
+   "wikidata": "Q17511186",
+   "img": null
+  },
+  {
+   "id": "w888247880",
+   "name": {
+    "de": "Athener Moschee",
+    "tr": "Atina Camii",
+    "en": "Mosque of Athens"
+   },
+   "lat": 37.98708,
+   "lon": 23.69971,
+   "cats": [
+    "religion"
+   ],
+   "pop": 57,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q28465243",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Athens_Mosque.jpg/960px-Athens_Mosque.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "NikosLikomitros",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Athens_Mosque.jpg"
+   }
+  },
+  {
+   "id": "w1566325327",
+   "name": {
+    "de": "Pedio tou Areos",
+    "tr": "Πεδίον Άρεως",
+    "en": "Pedion Areos"
+   },
+   "lat": 37.99339,
+   "lon": 23.73688,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 56,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q932606",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Pedion_Areos08_25_05_623000.jpeg/960px-Pedion_Areos08_25_05_623000.jpeg",
+    "w": 800,
+    "h": 600,
+    "by": "Sp!ros",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pedion_Areos08_25_05_623000.jpeg"
+   }
+  },
+  {
+   "id": "n952125497",
+   "name": {
+    "de": "Kolonos",
+    "tr": "Κολωνός",
+    "en": "Kolonos"
+   },
+   "lat": 37.99607,
+   "lon": 23.71622,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 55,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1235930",
+   "img": null
+  },
+  {
+   "id": "w1342487235",
+   "name": {
+    "de": "Olympias",
+    "tr": "Τριήρης Ολυμπιάς",
+    "en": "Trireme Olympias"
+   },
+   "lat": 37.93444,
+   "lon": 23.68476,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 62,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2069593",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Olympias.1.JPG/960px-Olympias.1.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Χρήστης Templar52",
+    "lic": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:Olympias.1.JPG"
+   }
+  },
+  {
+   "id": "n651910976",
+   "name": {
+    "de": "Akadimia Platonos",
+    "tr": "Ακαδημία Πλάτωνος",
+    "en": "Akadimia Platonos"
+   },
+   "lat": 37.99192,
+   "lon": 23.70977,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 51,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q415066",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Athens_Akadimia_Platonos_1.jpg/960px-Athens_Akadimia_Platonos_1.jpg",
+    "w": 800,
+    "h": 595,
+    "by": "Tomisti",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Athens_Akadimia_Platonos_1.jpg"
+   }
+  },
+  {
+   "id": "n2096082898",
+   "name": {
+    "de": "Omonia",
+    "tr": "Ομόνοια",
+    "en": "Omonoia"
+   },
+   "lat": 37.98418,
+   "lon": 23.7283,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 56,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2336229",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Omonia_square_-_panoramio.jpg/960px-Omonia_square_-_panoramio.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Peiragmeno paidi",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Omonia_square_-_panoramio.jpg"
+   }
+  },
+  {
+   "id": "w144928414",
+   "name": {
+    "de": "Heiligtum des Pandion",
+    "tr": "Πάνδιον",
+    "en": "Pandion"
+   },
+   "lat": 37.97152,
+   "lon": 23.72789,
+   "cats": [
+    "history"
+   ],
+   "pop": 52,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3818592",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c9/AcropolisatathensSitePlan.png",
+    "w": 800,
+    "h": 510,
+    "by": "Madmedea.",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:AcropolisatathensSitePlan.png"
+   }
+  },
+  {
+   "id": "w145662889",
+   "name": {
+    "de": "Zwölfgötter- Altar",
+    "tr": "Βωμός 12 θεών",
+    "en": "Altar of the 12 Gods"
+   },
+   "lat": 37.97572,
+   "lon": 23.72273,
+   "cats": [
+    "history"
+   ],
+   "pop": 56,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2872376",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/80/AgoraAthens5thcentury.png",
+    "w": 800,
+    "h": 713,
+    "by": "User:Madmedea, key corrected by User:LlywelynII",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:AgoraAthens5thcentury.png"
+   }
+  },
+  {
+   "id": "w219302363",
+   "name": {
+    "de": "Beth Shalom-Synagoge",
+    "tr": "Beth Shalom Sinagogu, Atina",
+    "en": "Beth Shalom Synagogue"
+   },
+   "lat": 37.97816,
+   "lon": 23.72031,
+   "cats": [
+    "religion"
+   ],
+   "pop": 50,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4897633",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Beth_Shalom_Synagogue_%28Athens%29.JPG/960px-Beth_Shalom_Synagogue_%28Athens%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "NYC2TLV",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Beth_Shalom_Synagogue_(Athens).JPG"
+   }
+  },
+  {
+   "id": "r9396485",
+   "name": {
+    "de": "Kolokynthou",
+    "tr": "Συνοικία Κολοκυνθούς",
+    "en": "Kolokyntou District"
+   },
+   "lat": 38.0004,
+   "lon": 23.7106,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 46,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2336869",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/The_Athens_Central_Bus_Station_in_Kifisos._In_the_station.jpg/960px-The_Athens_Central_Bus_Station_in_Kifisos._In_the_station.jpg",
+    "w": 800,
+    "h": 537,
+    "by": "George E. Koronaios",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Athens_Central_Bus_Station_in_Kifisos._In_the_station.jpg"
+   }
+  },
+  {
+   "id": "n2103445759",
+   "name": {
+    "de": "Ilisia",
+    "tr": "Iλίσια",
+    "en": "Ilissia"
+   },
+   "lat": 37.97543,
+   "lon": 23.75453,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 49,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2614306",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/42/Ilisia-2.jpg",
+    "w": 800,
+    "h": 509,
+    "by": "Dimorsitanos",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ilisia-2.jpg"
+   }
+  },
+  {
+   "id": "w285129067",
+   "name": {
+    "de": "Athener Stadtmuseum",
+    "tr": "Μουσείον της Πόλεως των Αθηνών",
+    "en": "Museum of the City of Athens"
+   },
+   "lat": 37.97888,
+   "lon": 23.73157,
+   "cats": [
+    "museum"
+   ],
+   "pop": 48,
+   "visit": 90,
+   "hours": "Mo-Fr 09:00-16:00; Tu off; Sa,Su 10:00-15:00",
+   "week": [
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6941076",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/04/Museum_of_the_City_of_Athens.jpg",
+    "w": 800,
+    "h": 680,
+    "by": "Hoverfish",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_of_the_City_of_Athens.jpg"
+   }
+  },
+  {
+   "id": "w815455437",
+   "name": {
+    "de": "Πύλη Αρχηγέτιδος Αθηνάς",
+    "tr": "Athena Archegetis Kapısı",
+    "en": "Gate of Athena Archegetis"
+   },
+   "lat": 37.97453,
+   "lon": 23.72557,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 51,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5527012",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/The_entrance_to_the_Roman_Agora_of_Athens._1st_cent._B.C.jpg/960px-The_entrance_to_the_Roman_Agora_of_Athens._1st_cent._B.C.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "George E. Koronaios",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_entrance_to_the_Roman_Agora_of_Athens._1st_cent._B.C.jpg"
+   }
+  },
+  {
+   "id": "n952058759",
+   "name": {
+    "de": "Agios Pandeleimon (Athen)",
+    "tr": "Άγιος Παντελεήμονας",
+    "en": "Agios Panteleimonas"
+   },
+   "lat": 37.99656,
+   "lon": 23.72696,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 49,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q394004",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Saint_Panteleimon_Acharnon.jpg/960px-Saint_Panteleimon_Acharnon.jpg",
+    "w": 800,
+    "h": 520,
+    "by": "Peloponnisios",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Saint_Panteleimon_Acharnon.jpg"
+   }
+  },
+  {
+   "id": "n10992115218",
+   "name": {
+    "de": "Theatermuseum",
+    "tr": "Μουσείο Μελέτης Ελληνικού Θεάτρου",
+    "en": "Museum and Study Centre of the Greek Theatre"
+   },
+   "lat": 37.98137,
+   "lon": 23.73531,
+   "cats": [
+    "museum"
+   ],
+   "pop": 41,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1584857",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/%CE%A0%CE%BD%CE%B5%CF%85%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CF%8C_%CE%9A%CE%AD%CE%BD%CF%84%CF%81%CE%BF_%CF%84%CE%BF%CF%85_%CE%94%CE%AE%CE%BC%CE%BF%CF%85_%CE%91%CE%B8%CE%B7%CE%BD%CE%B1%CE%AF%CF%89%CE%BD_6645.jpg/960px-%CE%A0%CE%BD%CE%B5%CF%85%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CF%8C_%CE%9A%CE%AD%CE%BD%CF%84%CF%81%CE%BF_%CF%84%CE%BF%CF%85_%CE%94%CE%AE%CE%BC%CE%BF%CF%85_%CE%91%CE%B8%CE%B7%CE%BD%CE%B1%CE%AF%CF%89%CE%BD_6645.jpg",
+    "w": 800,
+    "h": 538,
+    "by": "C messier",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%CE%A0%CE%BD%CE%B5%CF%85%CE%BC%CE%B1%CF%84%CE%B9%CE%BA%CF%8C_%CE%9A%CE%AD%CE%BD%CF%84%CF%81%CE%BF_%CF%84%CE%BF%CF%85_%CE%94%CE%AE%CE%BC%CE%BF%CF%85_%CE%91%CE%B8%CE%B7%CE%BD%CE%B1%CE%AF%CF%89%CE%BD_6645.jpg"
+   }
+  },
+  {
+   "id": "w220926060",
+   "name": {
+    "de": "Theocharakis-Stiftung",
+    "tr": "Ίδρυμα Εικαστικών Τεχνών και Μουσικής Β&Μ Θεοχαράκη",
+    "en": "B&M Theocharakis Foundation for the Fine Arts and Music"
+   },
+   "lat": 37.97623,
+   "lon": 23.73836,
+   "cats": [
+    "museum"
+   ],
+   "pop": 42,
+   "visit": 90,
+   "hours": "Fr-We 10:00-18:00, Th 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://thf.gr/",
+   "wikidata": "Q104527429",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Building_during_the_day_%28B._%26_M._Theocharakis_Foundation_for_the_Fine_Arts_and_Music%29.jpg/960px-Building_during_the_day_%28B._%26_M._Theocharakis_Foundation_for_the_Fine_Arts_and_Music%29.jpg",
+    "w": 800,
+    "h": 1195,
+    "by": "B &amp; M Theocharakis Foundation for the Fine Arts and Music.",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Building_during_the_day_(B._%26_M._Theocharakis_Foundation_for_the_Fine_Arts_and_Music).jpg"
+   }
+  },
+  {
+   "id": "w400456875",
+   "name": {
+    "de": "Museum der Basil & Elise Goulandris Foundation",
+    "tr": "Goulandris Çağdaş Sanat Müzesi",
+    "en": "Basil & Elise Goulandris Foundation"
+   },
+   "lat": 37.9698,
+   "lon": 23.74279,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 51,
+   "visit": 90,
+   "hours": "We-Th, Sa-Mo 10:00-18:00; Fr 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://goulandris.gr/",
+   "wikidata": "Q33119180",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Building_of_the_Basil_%26_Elise_Goulandris_Foundation_%28cropped%29.jpg/960px-Building_of_the_Basil_%26_Elise_Goulandris_Foundation_%28cropped%29.jpg",
+    "w": 800,
+    "h": 626,
+    "by": "Rlbberlin",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Building_of_the_Basil_%26_Elise_Goulandris_Foundation_(cropped).jpg"
+   }
+  },
+  {
+   "id": "w583517959",
+   "name": {
+    "de": "Mets (Athen)",
+    "tr": "Μετς",
+    "en": "Mets"
+   },
+   "lat": 37.96432,
+   "lon": 23.73746,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 48,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2614301",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Mets-athens.jpg",
+    "w": 800,
+    "h": 480,
+    "by": "Dimorsitanos",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mets-athens.jpg"
+   }
+  },
+  {
+   "id": "w851609464",
+   "name": {
+    "de": "Μουσείο Ιστορίας Πανεπιστημίου Αθηνών",
+    "tr": "Μουσείο Ιστορίας Πανεπιστημίου Αθηνών",
+    "en": "Athens University History Museum"
+   },
+   "lat": 37.97315,
+   "lon": 23.72692,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 45,
+   "visit": 90,
+   "hours": "Mo-Fr 09:30-14:30",
+   "week": [
+    [
+     [
+      570,
+      870
+     ]
+    ],
+    [
+     [
+      570,
+      870
+     ]
+    ],
+    [
+     [
+      570,
+      870
+     ]
+    ],
+    [
+     [
+      570,
+      870
+     ]
+    ],
+    [
+     [
+      570,
+      870
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://history-museum.uoa.gr/",
+   "wikidata": "Q3555557",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/%CE%9C%CE%BF%CF%85%CF%83%CE%B5%CE%AF%CE%BF_%CE%99%CF%83%CF%84%CE%BF%CF%81%CE%AF%CE%B1%CF%82_%CE%A0%CE%B1%CE%BD%CE%B5%CF%80%CE%B9%CF%83%CF%84%CE%B7%CE%BC%CE%AF%CE%BF%CF%85_%CE%91%CE%B8%CE%B7%CE%BD%CF%8E%CE%BD_4257.jpg/960px-%CE%9C%CE%BF%CF%85%CF%83%CE%B5%CE%AF%CE%BF_%CE%99%CF%83%CF%84%CE%BF%CF%81%CE%AF%CE%B1%CF%82_%CE%A0%CE%B1%CE%BD%CE%B5%CF%80%CE%B9%CF%83%CF%84%CE%B7%CE%BC%CE%AF%CE%BF%CF%85_%CE%91%CE%B8%CE%B7%CE%BD%CF%8E%CE%BD_4257.jpg",
+    "w": 800,
+    "h": 630,
+    "by": "C messier",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%CE%9C%CE%BF%CF%85%CF%83%CE%B5%CE%AF%CE%BF_%CE%99%CF%83%CF%84%CE%BF%CF%81%CE%AF%CE%B1%CF%82_%CE%A0%CE%B1%CE%BD%CE%B5%CF%80%CE%B9%CF%83%CF%84%CE%B7%CE%BC%CE%AF%CE%BF%CF%85_%CE%91%CE%B8%CE%B7%CE%BD%CF%8E%CE%BD_4257.jpg"
+   }
+  },
+  {
+   "id": "r9870641",
+   "name": {
+    "de": "Risoupoli",
+    "tr": "Συνοικία Ριζουπόλεως",
+    "en": "Rizoupoli District"
+   },
+   "lat": 38.02562,
+   "lon": 23.74607,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 47,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2614266",
+   "img": null
+  },
+  {
+   "id": "n2851314423",
+   "name": {
+    "de": "Girokomio",
+    "tr": "Γηροκομείο",
+    "en": "Girokomeio"
+   },
+   "lat": 37.99739,
+   "lon": 23.76456,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 45,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3559293",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Giorokomio.jpg",
+    "w": 800,
+    "h": 476,
+    "by": "Dimorsitanos",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Giorokomio.jpg"
+   }
+  },
+  {
+   "id": "w316768543",
+   "name": {
+    "de": "Hellenic Motor Museum",
+    "tr": "Ελληνικό Μουσείο Αυτοκινήτου",
+    "en": "Hellenic Motor Museum"
+   },
+   "lat": 37.99118,
+   "lon": 23.73024,
+   "cats": [
+    "museum"
+   ],
+   "pop": 45,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-17:00, Sa,Su 11:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.hellenicmotormuseum.gr",
+   "wikidata": "Q1163632",
+   "img": null
+  },
+  {
+   "id": "w844542083",
+   "name": {
+    "de": "Grab des unbekannten Soldaten",
+    "tr": "Μνημείο Αγνώστου Στρατιώτου",
+    "en": "Tomb of Unknown Soldier"
+   },
+   "lat": 37.97535,
+   "lon": 23.73637,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 55,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3531128",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Tomb_of_Unknown_at_Syntagma_Square.jpg/960px-Tomb_of_Unknown_at_Syntagma_Square.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Юкатан",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tomb_of_Unknown_at_Syntagma_Square.jpg"
+   }
+  },
+  {
+   "id": "r11231110",
+   "name": {
+    "de": "Rouf",
+    "tr": "Συνοικία Ρουφ",
+    "en": "Rouf District"
+   },
+   "lat": 37.97968,
+   "lon": 23.71279,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 47,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1889962",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/%CE%99.%CE%9D._%CE%91%CE%B3%CE%AF%CE%BF%CF%85_%CE%92%CE%B1%CF%83%CE%B9%CE%BB%CE%B5%CE%AF%CE%BF%CF%85.jpg/960px-%CE%99.%CE%9D._%CE%91%CE%B3%CE%AF%CE%BF%CF%85_%CE%92%CE%B1%CF%83%CE%B9%CE%BB%CE%B5%CE%AF%CE%BF%CF%85.jpg",
+    "w": 800,
+    "h": 800,
+    "by": "Artemco",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%CE%99.%CE%9D._%CE%91%CE%B3%CE%AF%CE%BF%CF%85_%CE%92%CE%B1%CF%83%CE%B9%CE%BB%CE%B5%CE%AF%CE%BF%CF%85.jpg"
+   }
+  },
+  {
+   "id": "n2096058929",
+   "name": {
+    "de": "Athen/Akropolis",
+    "tr": "Ακρόπολη",
+    "en": "Akropoli"
+   },
+   "lat": 37.96843,
+   "lon": 23.72556,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 32,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2336187",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Attica_06-13_Athens_55_View_from_Philopappos.jpg/960px-Attica_06-13_Athens_55_View_from_Philopappos.jpg",
+    "w": 800,
+    "h": 459,
+    "by": "A.Savin",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Attica_06-13_Athens_55_View_from_Philopappos.jpg"
+   }
+  },
+  {
+   "id": "w177282540",
+   "name": {
+    "de": "Μουσείο Φρυσίρα",
+    "tr": "Μουσείο Φρυσίρα",
+    "en": "Frissiras Museum"
+   },
+   "lat": 37.97206,
+   "lon": 23.73257,
+   "cats": [
+    "museum"
+   ],
+   "pop": 41,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://frissirasmuseum.gr",
+   "wikidata": "Q5504730",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/10/Frissiras_Museum.jpg",
+    "w": 800,
+    "h": 1120,
+    "by": "Hoverfish",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Frissiras_Museum.jpg"
+   }
+  },
+  {
+   "id": "w219472242",
+   "name": {
+    "de": "Kommunale Galerie Athen",
+    "tr": "Παλιά Πινακοθήκη Δήμου Αθηναίων",
+    "en": "Municipal Gallery of Athens"
+   },
+   "lat": 37.98086,
+   "lon": 23.7214,
+   "cats": [
+    "museum"
+   ],
+   "pop": 43,
+   "visit": 90,
+   "hours": "\"Λειτουργεί μόνον όταν υπάρχει έκθεση\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1576793",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Municipal_Gallery_of_Athens_002.jpg/960px-Municipal_Gallery_of_Athens_002.jpg",
+    "w": 800,
+    "h": 593,
+    "by": "KathyB111",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Municipal_Gallery_of_Athens_002.jpg"
+   }
+  },
+  {
+   "id": "w769278591",
+   "name": {
+    "de": "Αγία Τριάς",
+    "tr": "Soteira Lykodemos Kilisesi",
+    "en": "Holy Trinity"
+   },
+   "lat": 37.97325,
+   "lon": 23.73403,
+   "cats": [
+    "religion"
+   ],
+   "pop": 49,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4400515",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/%CE%A1%CF%89%CF%83%CE%B9%CE%BA%CE%AE_%CE%B5%CE%BA%CE%BA%CE%BB%CE%B7%CF%83%CE%AF%CE%B1_%CE%91%CE%B8%CE%B7%CE%BD%CF%8E%CE%BD_1025.jpg/960px-%CE%A1%CF%89%CF%83%CE%B9%CE%BA%CE%AE_%CE%B5%CE%BA%CE%BA%CE%BB%CE%B7%CF%83%CE%AF%CE%B1_%CE%91%CE%B8%CE%B7%CE%BD%CF%8E%CE%BD_1025.jpg",
+    "w": 800,
+    "h": 651,
+    "by": "C messier",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%CE%A1%CF%89%CF%83%CE%B9%CE%BA%CE%AE_%CE%B5%CE%BA%CE%BA%CE%BB%CE%B7%CF%83%CE%AF%CE%B1_%CE%91%CE%B8%CE%B7%CE%BD%CF%8E%CE%BD_1025.jpg"
+   }
+  },
+  {
+   "id": "w197644358",
+   "name": {
+    "de": "Μουσείο Μαρίκας Κοτοπούλη",
+    "tr": "Μουσείο Μαρίκας Κοτοπούλη",
+    "en": "Marika Kotopouli Museum"
+   },
+   "lat": 37.97983,
+   "lon": 23.76961,
+   "cats": [
+    "museum"
+   ],
+   "pop": 40,
+   "visit": 90,
+   "hours": "08:30-15:00",
+   "week": [
+    [
+     [
+      510,
+      900
+     ]
+    ],
+    [
+     [
+      510,
+      900
+     ]
+    ],
+    [
+     [
+      510,
+      900
+     ]
+    ],
+    [
+     [
+      510,
+      900
+     ]
+    ],
+    [
+     [
+      510,
+      900
+     ]
+    ],
+    [
+     [
+      510,
+      900
+     ]
+    ],
+    [
+     [
+      510,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6763409",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/%CE%9Couseio_kotopouli_Zografou_entrance.jpg/960px-%CE%9Couseio_kotopouli_Zografou_entrance.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "User:FocalPoint",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%CE%9Couseio_kotopouli_Zografou_entrance.jpg"
+   }
+  },
+  {
+   "id": "w267551016",
+   "name": {
+    "de": "Μουσείο Κοσμήματος Ηλία Λαλαούνη",
+    "tr": "Μουσείο Κοσμήματος Ηλία Λαλαούνη",
+    "en": "Ilias Lalaounis Jewelry Museum"
+   },
+   "lat": 37.96932,
+   "lon": 23.72667,
+   "cats": [
+    "museum"
+   ],
+   "pop": 42,
+   "visit": 90,
+   "hours": "Tu-Fr 09:00-15:00; We,Sa 10:00-18:00; PH off",
+   "week": [
+    [],
+    [
+     [
+      540,
+      900
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      900
+     ]
+    ],
+    [
+     [
+      540,
+      900
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.lalaounis-jewelrymuseum.gr/",
+   "wikidata": "Q15051919",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Ilias_Lalaounis_Jewelry_Museum.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Hoverfish",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Ilias_Lalaounis_Jewelry_Museum.jpg"
+   }
+  },
+  {
+   "id": "r19040143",
+   "name": {
+    "de": "Nationales Historisches Museum",
+    "tr": "Εθνικό Ιστορικό Μουσείο",
+    "en": "National Historic Museum"
+   },
+   "lat": 37.97763,
+   "lon": 23.73283,
+   "cats": [
+    "museum"
+   ],
+   "pop": 47,
+   "visit": 90,
+   "hours": "Tu-Su 08:30-14:30",
+   "week": [
+    [],
+    [
+     [
+      510,
+      870
+     ]
+    ],
+    [
+     [
+      510,
+      870
+     ]
+    ],
+    [
+     [
+      510,
+      870
+     ]
+    ],
+    [
+     [
+      510,
+      870
+     ]
+    ],
+    [
+     [
+      510,
+      870
+     ]
+    ],
+    [
+     [
+      510,
+      870
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.nhmuseum.gr/",
+   "wikidata": "Q19363322",
+   "img": null
+  },
+  {
+   "id": "w86494182",
+   "name": {
+    "de": "Άγιοι Ασώματοι",
+    "tr": "Άγιοι Ασώματοι",
+    "en": "Agioi Asomatoi"
+   },
+   "lat": 37.97768,
+   "lon": 23.72113,
+   "cats": [
+    "religion"
+   ],
+   "pop": 40,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q23794646",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/%CE%86%CE%B3%CE%B9%CE%BF%CE%B9_%CE%91%CF%83%CF%8E%CE%BC%CE%B1%CF%84%CE%BF%CE%B9_%CE%98%CE%B7%CF%83%CE%B5%CE%AF%CE%BF_6361.jpg/960px-%CE%86%CE%B3%CE%B9%CE%BF%CE%B9_%CE%91%CF%83%CF%8E%CE%BC%CE%B1%CF%84%CE%BF%CE%B9_%CE%98%CE%B7%CF%83%CE%B5%CE%AF%CE%BF_6361.jpg",
+    "w": 800,
+    "h": 672,
+    "by": "C messier",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%CE%86%CE%B3%CE%B9%CE%BF%CE%B9_%CE%91%CF%83%CF%8E%CE%BC%CE%B1%CF%84%CE%BF%CE%B9_%CE%98%CE%B7%CF%83%CE%B5%CE%AF%CE%BF_6361.jpg"
+   }
+  },
+  {
+   "id": "w146815833",
+   "name": {
+    "de": "Δελφίνιον",
+    "tr": "Δελφίνιον",
+    "en": "Temple of Apollo Delphinios"
+   },
+   "lat": 37.96857,
+   "lon": 23.73299,
+   "cats": [
+    "history"
+   ],
+   "pop": 21,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q97206898",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Temple_of_Apollo_Delphinios_Athens_1.jpg/960px-Temple_of_Apollo_Delphinios_Athens_1.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Tomisti",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Apollo_Delphinios_Athens_1.jpg"
+   }
+  },
+  {
+   "id": "w302592510",
+   "name": {
+    "de": "Μουσείο Αφής",
+    "tr": "Μουσείο Αφής",
+    "en": "Tactual Museum"
+   },
+   "lat": 37.94546,
+   "lon": 23.70002,
+   "cats": [
+    "museum"
+   ],
+   "pop": 38,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.tactualmuseum.gr/",
+   "wikidata": "Q7674145",
+   "img": null
+  },
+  {
+   "id": "w914492222",
+   "name": {
+    "de": "Αρχοντικό Μπενιζέλων",
+    "tr": "Αρχοντικό Μπενιζέλων",
+    "en": "Benizelos Mansion"
+   },
+   "lat": 37.97413,
+   "lon": 23.72905,
+   "cats": [
+    "museum"
+   ],
+   "pop": 21,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://archontiko-mpenizelon.gr/",
+   "wikidata": "Q12874094",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/%CE%91%CF%81%CF%87%CE%BF%CE%BD%CF%84%CE%B9%CE%BA%CF%8C_%CE%9C%CF%80%CE%B5%CE%BD%CE%B9%CE%B6%CE%AD%CE%BB%CE%BF%CF%85_6545.jpg/960px-%CE%91%CF%81%CF%87%CE%BF%CE%BD%CF%84%CE%B9%CE%BA%CF%8C_%CE%9C%CF%80%CE%B5%CE%BD%CE%B9%CE%B6%CE%AD%CE%BB%CE%BF%CF%85_6545.jpg",
+    "w": 800,
+    "h": 571,
+    "by": "C messier",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%CE%91%CF%81%CF%87%CE%BF%CE%BD%CF%84%CE%B9%CE%BA%CF%8C_%CE%9C%CF%80%CE%B5%CE%BD%CE%B9%CE%B6%CE%AD%CE%BB%CE%BF%CF%85_6545.jpg"
+   }
+  },
+  {
+   "id": "n4686010702",
+   "name": {
+    "de": "Heiligtum von Eros und Aphrodite",
+    "tr": "Ιερό Έρωτα και Αφροδίτης",
+    "en": "Sanctuary of Eros and Aphrodite"
+   },
+   "lat": 37.97225,
+   "lon": 23.72702,
+   "cats": [
+    "history"
+   ],
+   "pop": 19,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q24204702",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Sanctuary_of_Aphrodite_and_Eros_7233938_cropped.jpg/960px-Sanctuary_of_Aphrodite_and_Eros_7233938_cropped.jpg",
+    "w": 800,
+    "h": 610,
+    "by": "C messier",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sanctuary_of_Aphrodite_and_Eros_7233938_cropped.jpg"
+   }
+  },
+  {
+   "id": "w70241707",
+   "name": {
+    "de": "Mavili-Platz",
+    "tr": "Πλατεία Μαβίλη",
+    "en": "Mavili Square"
+   },
+   "lat": 37.98269,
+   "lon": 23.75661,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16332817",
+   "img": null
+  },
+  {
+   "id": "w132639902",
+   "name": {
+    "de": "Μουσείο \"Ελευθέριος Βενιζέλος\"",
+    "tr": "Μουσείο \"Ελευθέριος Βενιζέλος\"",
+    "en": "\"Eleftherios Venizelos\" Museum"
+   },
+   "lat": 37.9807,
+   "lon": 23.75186,
+   "cats": [
+    "museum"
+   ],
+   "pop": 30,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5358633",
+   "img": null
+  },
+  {
+   "id": "w223874917",
+   "name": {
+    "de": "Μουσείο Ιστορίας της Ελληνικής Ενδυμασίας",
+    "tr": "Μουσείο Ιστορίας της Ελληνικής Ενδυμασίας",
+    "en": "Museum of the History of the Greek Costume"
+   },
+   "lat": 37.9788,
+   "lon": 23.73752,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Jan 1 off; Jan Mo-Fr 10:00-14:00; Aug off; Mar 25 off; Jan 1 off; Jan 6 off; Dec 25-26 off; May 1 off; Oct 25 off; PH off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6941089",
+   "img": null
+  },
+  {
+   "id": "w321114256",
+   "name": {
+    "de": "Μουσείο Μπενάκη Ισλαμικής Τέχνης",
+    "tr": "Μουσείο Μπενάκη Ισλαμικής Τέχνης",
+    "en": "Benaki's Museum of Islamic Art"
+   },
+   "lat": 37.97923,
+   "lon": 23.72034,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Th-Su 10:00-18:00",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.benaki.gr/",
+   "wikidata": "Q59165188",
+   "img": null
+  },
+  {
+   "id": "w479255983",
+   "name": {
+    "de": "Heiligtum der Artemis Agrotera",
+    "tr": "Ναός Αγροτέρας Αρτέμιδος",
+    "en": "Temple of Artemis Agrotera"
+   },
+   "lat": 37.96753,
+   "lon": 23.73547,
+   "cats": [
+    "history"
+   ],
+   "pop": 19,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.artemisagrotera.org",
+   "wikidata": "Q20084335",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Southward_side_of_the_Ionic_Temple_on_the_Ilissus_in_its_present_condition_The_figures_represent_the_Vaiwode%2C_or_Turkish_-_Stuart_James_And_Nicholas_Revett_-_1762.jpg/960px-thumbnail.jpg",
+    "w": 800,
+    "h": 535,
+    "by": "James Stuart / Nicholas Revett",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Southward_side_of_the_Ionic_Temple_on_the_Ilissus_in_its_present_condition_The_figures_represent_the_Vaiwode,_or_Turkish_-_Stuart_James_And_Nicholas_Revett_-_1762.jpg"
+   }
+  },
+  {
+   "id": "w717287866",
+   "name": {
+    "de": "Αγία Ειρήνη",
+    "tr": "Aya İrini Kilisesi, Atina",
+    "en": "Saint Irene"
+   },
+   "lat": 37.97708,
+   "lon": 23.72801,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q28802717",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Agia_Eirini_Aiolou_exterior_01.jpg/960px-Agia_Eirini_Aiolou_exterior_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "FocalPoint",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Agia_Eirini_Aiolou_exterior_01.jpg"
+   }
+  },
+  {
+   "id": "w909793331",
+   "name": {
+    "de": "Πάνθεον",
+    "tr": "Πάνθεον",
+    "en": "Pantheon"
+   },
+   "lat": 37.97457,
+   "lon": 23.72794,
+   "cats": [
+    "history"
+   ],
+   "pop": 19,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q24204370",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/The_partially_restored_Hadrianic_Pantheon%2C_a_three-aisled_basilica_near_the_Library_of_Hadrian_and_the_Roman_Agora%2C_Athens%2C_Greece_%2814021502594%29.jpg/960px-The_partially_restored_Hadrianic_Pantheon%2C_a_three-aisled_basilica_near_the_Library_of_Hadrian_and_the_Roman_Agora%2C_Athens%2C_Greece_%2814021502594%29.jpg",
+    "w": 800,
+    "h": 530,
+    "by": "Carole Raddato from FRANKFURT, Germany",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_partially_restored_Hadrianic_Pantheon,_a_three-aisled_basilica_near_the_Library_of_Hadrian_and_the_Roman_Agora,_Athens,_Greece_(14021502594).jpg"
+   }
+  },
+  {
+   "id": "r6693233",
+   "name": {
+    "de": "Νέο Ψηφιακό Πλανητάριο Ιδρύματος Ευγενίδου",
+    "tr": "Νέο Ψηφιακό Πλανητάριο Ιδρύματος Ευγενίδου",
+    "en": "Eugenides Foundation New Digital Planetarium"
+   },
+   "lat": 37.94009,
+   "lon": 23.69648,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Mo-Th 08:30-20:00, Fr-Sa 08:30-15:30",
+   "week": [
+    [
+     [
+      510,
+      1200
+     ]
+    ],
+    [
+     [
+      510,
+      1200
+     ]
+    ],
+    [
+     [
+      510,
+      1200
+     ]
+    ],
+    [
+     [
+      510,
+      1200
+     ]
+    ],
+    [
+     [
+      510,
+      930
+     ]
+    ],
+    [
+     [
+      510,
+      930
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.eef.edu.gr",
+   "wikidata": "Q12877355",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/EugenFound-019.jpg/960px-EugenFound-019.jpg",
+    "w": 800,
+    "h": 549,
+    "by": "multiple",
+    "lic": "CC BY-SA 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:EugenFound-019.jpg"
+   }
+  },
+  {
+   "id": "n2096026721",
+   "name": {
+    "de": "Ψυρρή",
+    "tr": "Ψυρρή",
+    "en": "Psiri"
+   },
+   "lat": 37.97842,
+   "lon": 23.72494,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 18,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2984834",
+   "img": null
+  },
+  {
+   "id": "n2096164822",
+   "name": {
+    "de": "Γκάζι",
+    "tr": "Γκάζι",
+    "en": "Gkazi"
+   },
+   "lat": 37.97782,
+   "lon": 23.71388,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 18,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1496656",
+   "img": null
+  },
+  {
+   "id": "n12609191254",
+   "name": {
+    "de": "Badminton",
+    "tr": "Badminton",
+    "en": "Badminton"
+   },
+   "lat": 37.98713,
+   "lon": 23.7744,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 16,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1224979",
+   "img": null
+  },
+  {
+   "id": "w152257802",
+   "name": {
+    "de": "Zentralmarkt Athen",
+    "tr": "Varvakeios Merkez Pazar Yeri",
+    "en": "Varvakios Market"
+   },
+   "lat": 37.98038,
+   "lon": 23.72763,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 16,
+   "visit": 45,
+   "hours": "Mo-Sa 07:00-18:00",
+   "week": [
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q755345",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/%CE%92%CE%B1%CF%81%CE%B2%CE%AC%CE%BA%CE%B5%CE%B9%CE%BF%CF%82_%CE%91%CE%B3%CE%BF%CF%81%CE%AC_7959.JPG/960px-%CE%92%CE%B1%CF%81%CE%B2%CE%AC%CE%BA%CE%B5%CE%B9%CE%BF%CF%82_%CE%91%CE%B3%CE%BF%CF%81%CE%AC_7959.JPG",
+    "w": 800,
+    "h": 562,
+    "by": "C messier",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%CE%92%CE%B1%CF%81%CE%B2%CE%AC%CE%BA%CE%B5%CE%B9%CE%BF%CF%82_%CE%91%CE%B3%CE%BF%CF%81%CE%AC_7959.JPG"
+   }
+  },
+  {
+   "id": "w175877498",
+   "name": {
+    "de": "Μουσείο Ηρακλειδών",
+    "tr": "Μουσείο Ηρακλειδών",
+    "en": "Herakleidon Museum"
+   },
+   "lat": 37.97527,
+   "lon": 23.71863,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "We-Su 10:00-17:15; Jan 1 off; Easter off; Aug 15 off; Dec 25-26 off",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1035
+     ]
+    ],
+    [
+     [
+      600,
+      1035
+     ]
+    ],
+    [
+     [
+      600,
+      1035
+     ]
+    ],
+    [
+     [
+      600,
+      1035
+     ]
+    ],
+    [
+     [
+      600,
+      1035
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://herakleidon.org",
+   "wikidata": "Q16252571",
+   "img": null
+  },
+  {
+   "id": "w241550163",
+   "name": {
+    "de": "EMST Museum für Zeitgenössische Kunst",
+    "tr": "Εθνικό Μουσείο Σύγχρονης Τέχνης",
+    "en": "National Museum of Contemporary Art"
+   },
+   "lat": 37.96304,
+   "lon": 23.7253,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Tu-We,Fr-Su 11:00-19:00; Th 11:00-22:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1320
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.emst.gr/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w834539464",
+   "name": {
+    "de": "Μουσείο Λαϊκής Τέχνης και Παράδοσης",
+    "tr": "Μουσείο Λαϊκής Τέχνης και Παράδοσης",
+    "en": "Museum of Folk Art and Tradition"
+   },
+   "lat": 37.97265,
+   "lon": 23.73119,
+   "cats": [
+    "museum"
+   ],
+   "pop": 14,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12882149",
+   "img": null
+  },
+  {
+   "id": "n3279145579",
+   "name": {
+    "de": "Ιδιωτική Συλλογή Έργων Τέχνης Εθνικής Τραπέζης",
+    "tr": "Ιδιωτική Συλλογή Έργων Τέχνης Εθνικής Τραπέζης",
+    "en": "Art Collection of National Bank of Greece"
+   },
+   "lat": 37.98178,
+   "lon": 23.72895,
+   "cats": [
+    "museum"
+   ],
+   "pop": 13,
+   "visit": 90,
+   "hours": "08:30-15:00",
+   "week": [
+    [
+     [
+      510,
+      900
+     ]
+    ],
+    [
+     [
+      510,
+      900
+     ]
+    ],
+    [
+     [
+      510,
+      900
+     ]
+    ],
+    [
+     [
+      510,
+      900
+     ]
+    ],
+    [
+     [
+      510,
+      900
+     ]
+    ],
+    [
+     [
+      510,
+      900
+     ]
+    ],
+    [
+     [
+      510,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4262198430",
+   "name": {
+    "de": "Μουσείο Ηρακλειδών (Παράρτημα)",
+    "tr": "Μουσείο Ηρακλειδών (Παράρτημα)",
+    "en": "Herakleidon Museum (Annex - Now closed)"
+   },
+   "lat": 37.97496,
+   "lon": 23.71956,
+   "cats": [
+    "museum"
+   ],
+   "pop": 13,
+   "visit": 90,
+   "hours": "10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://herakleidon-art.gr/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4568351771",
+   "name": {
+    "de": "Μουσείο Γλυπτών & Ομοιωμάτων",
+    "tr": "Μουσείο Γλυπτών & Ομοιωμάτων",
+    "en": "Museum Sculptures and Effigies"
+   },
+   "lat": 37.96613,
+   "lon": 23.73442,
+   "cats": [
+    "museum"
+   ],
+   "pop": 13,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q98609805",
+   "img": null
+  },
+  {
+   "id": "n4773049839",
+   "name": {
+    "de": "Πάρκο Ελευθερίας",
+    "tr": "Πάρκο Ελευθερίας",
+    "en": "Athens Municipality Arts Center, Parko Eleftherias"
+   },
+   "lat": 38.00473,
+   "lon": 23.75595,
+   "cats": [
+    "museum"
+   ],
+   "pop": 13,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4773051728",
+   "name": {
+    "de": "Διατηρητέο Σταυροπούλου 15",
+    "tr": "Διατηρητέο Σταυροπούλου 15",
+    "en": "Διατηρητέο Σταυροπούλου 15"
+   },
+   "lat": 38.00172,
+   "lon": 23.73048,
+   "cats": [
+    "museum"
+   ],
+   "pop": 13,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6534260972",
+   "name": {
+    "de": "Μουσείο των ψευδαισθήσεων",
+    "tr": "Μουσείο των ψευδαισθήσεων",
+    "en": "Museum of Illusions"
+   },
+   "lat": 37.97682,
+   "lon": 23.72276,
+   "cats": [
+    "museum"
+   ],
+   "pop": 13,
+   "visit": 90,
+   "hours": "10:00-22:00",
+   "week": [
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://museumofillusions.gr",
+   "wikidata": "Q108674606",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/20211104_athenes368.jpg/960px-20211104_athenes368.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Jean Housen",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:20211104_athenes368.jpg"
+   }
+  },
+  {
+   "id": "n7518713430",
+   "name": {
+    "de": "Κέντρο Σύγχρονης Τέχνης Ιλεάνα Τούντα",
+    "tr": "Κέντρο Σύγχρονης Τέχνης Ιλεάνα Τούντα",
+    "en": "Ileana Tounta Contemporary Art Center"
+   },
+   "lat": 37.98695,
+   "lon": 23.75215,
+   "cats": [
+    "museum"
+   ],
+   "pop": 13,
+   "visit": 90,
+   "hours": "Tu,Th 15:00-20:00; We,Fr 12:00-20:00; Sa 12:00-16:00",
+   "week": [
+    [],
+    [
+     [
+      900,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      900,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://art-tounta.gr/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n7899630085",
+   "name": {
+    "de": "Blank Wall Gallery",
+    "tr": "Blank Wall Gallery",
+    "en": "Blank Wall Gallery"
+   },
+   "lat": 38.00193,
+   "lon": 23.73978,
+   "cats": [
+    "museum"
+   ],
+   "pop": 13,
+   "visit": 90,
+   "hours": "Mo-Fr 18:00-21:30",
+   "week": [
+    [
+     [
+      1080,
+      1290
+     ]
+    ],
+    [
+     [
+      1080,
+      1290
+     ]
+    ],
+    [
+     [
+      1080,
+      1290
+     ]
+    ],
+    [
+     [
+      1080,
+      1290
+     ]
+    ],
+    [
+     [
+      1080,
+      1290
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.blankwallgallery.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n9166221049",
+   "name": {
+    "de": "Κάστρο Οδού Μπιζανίου (Μάχης 23ης - 24ης Ιουλίου 1944)",
+    "tr": "Κάστρο Οδού Μπιζανίου (Μάχης 23ης - 24ης Ιουλίου 1944)",
+    "en": "Bizaniou Street Fort (of July 23 - 24, 1944 Battle)"
+   },
+   "lat": 37.96125,
+   "lon": 23.70538,
+   "cats": [
+    "museum"
+   ],
+   "pop": 13,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n11210896979",
+   "name": {
+    "de": "Μουσείο Σκίτσου",
+    "tr": "Μουσείο Σκίτσου",
+    "en": "Sketch Museum"
+   },
+   "lat": 37.98832,
+   "lon": 23.72462,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 13,
+   "visit": 90,
+   "hours": "Nov-Mar 08:30-15:00",
+   "week": [
+    [
+     [
+      510,
+      900
+     ]
+    ],
+    [
+     [
+      510,
+      900
+     ]
+    ],
+    [
+     [
+      510,
+      900
+     ]
+    ],
+    [
+     [
+      510,
+      900
+     ]
+    ],
+    [
+     [
+      510,
+      900
+     ]
+    ],
+    [
+     [
+      510,
+      900
+     ]
+    ],
+    [
+     [
+      510,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n11377308267",
+   "name": {
+    "de": "Μουσείο Αρχαίας Ελληνικής Τεχνολογίας Κοτσανά",
+    "tr": "Μουσείο Αρχαίας Ελληνικής Τεχνολογίας Κοτσανά",
+    "en": "Museum of Ancient Greek Technology Kotsanas"
+   },
+   "lat": 37.97768,
+   "lon": 23.73822,
+   "cats": [
+    "museum"
+   ],
+   "pop": 13,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://kotsanas.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13716229558",
+   "name": {
+    "de": "Mini Greece Miniature Museum",
+    "tr": "Mini Greece Miniature Museum",
+    "en": "Mini Greece Miniature Museum"
+   },
+   "lat": 37.98706,
+   "lon": 23.72703,
+   "cats": [
+    "museum"
+   ],
+   "pop": 13,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w60438321",
+   "name": {
+    "de": "Εθνική Πινακοθήκη - Μουσείο Αλέξανδρου Σούτσου",
+    "tr": "Εθνική Πινακοθήκη - Μουσείο Αλέξανδρου Σούτσου",
+    "en": "National Gallery - Alexandros Soutsos Museum"
+   },
+   "lat": 37.97562,
+   "lon": 23.74937,
+   "cats": [
+    "museum"
+   ],
+   "pop": 13,
+   "visit": 90,
+   "hours": "Th-Mo 10:00-18:00; We 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.nationalgallery.gr/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w193395906",
+   "name": {
+    "de": "Μουσείο Χαρακτικής και Γραφικών Τεχνών",
+    "tr": "Μουσείο Χαρακτικής και Γραφικών Τεχνών",
+    "en": "Museum of Engravings and Graphic Arts"
+   },
+   "lat": 37.97414,
+   "lon": 23.73004,
+   "cats": [
+    "museum"
+   ],
+   "pop": 13,
+   "visit": 90,
+   "hours": "Mo-Su 08:30-15:00",
+   "week": [
+    [
+     [
+      510,
+      900
+     ]
+    ],
+    [
+     [
+      510,
+      900
+     ]
+    ],
+    [
+     [
+      510,
+      900
+     ]
+    ],
+    [
+     [
+      510,
+      900
+     ]
+    ],
+    [
+     [
+      510,
+      900
+     ]
+    ],
+    [
+     [
+      510,
+      900
+     ]
+    ],
+    [
+     [
+      510,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w195310549",
+   "name": {
+    "de": "Μουσείο της Τράπεζας της Ελλάδος",
+    "tr": "Μουσείο της Τράπεζας της Ελλάδος",
+    "en": "Museum of the Bank of Greece"
+   },
+   "lat": 37.97795,
+   "lon": 23.73414,
+   "cats": [
+    "museum"
+   ],
+   "pop": 13,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q111245509",
+   "img": null
+  },
+  {
+   "id": "w220948825",
+   "name": {
+    "de": "Πινακοθήκη Νίκου Χατζηκυριάκου - Γκίκα",
+    "tr": "Πινακοθήκη Νίκου Χατζηκυριάκου - Γκίκα",
+    "en": "Nikos Hadjikyriakos - Ghika Gallery"
+   },
+   "lat": 37.97726,
+   "lon": 23.73637,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 13,
+   "visit": 90,
+   "hours": "Fr-Sa 10:00-18:00; Aug off; Mar 25 off; May 1 off; Aug 15 off; Oct 28 off; Dec 25-26 off; Jan 1 off; Jan 6 off; PH off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.benaki.gr/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w223325133",
+   "name": {
+    "de": "MΟΥΣΕΙΟΝ - ΒΙΒΛΙΟΘΗΚΗ ΙΣΤΟΡΙΚΗΣ ΜΝΗΜΗΣ ΕΛ. ΒΕΝΙΧΕΛΟΥ",
+    "tr": "MΟΥΣΕΙΟΝ - ΒΙΒΛΙΟΘΗΚΗ ΙΣΤΟΡΙΚΗΣ ΜΝΗΜΗΣ ΕΛ. ΒΕΝΙΧΕΛΟΥ",
+    "en": "MΟΥΣΕΙΟΝ - ΒΙΒΛΙΟΘΗΚΗ ΙΣΤΟΡΙΚΗΣ ΜΝΗΜΗΣ ΕΛ. ΒΕΝΙΧΕΛΟΥ"
+   },
+   "lat": 37.97825,
+   "lon": 23.73217,
+   "cats": [
+    "museum"
+   ],
+   "pop": 13,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w317013390",
+   "name": {
+    "de": "Εργαστήριο Γιάννη Παππά",
+    "tr": "Εργαστήριο Γιάννη Παππά",
+    "en": "Yannis Pappas Studio"
+   },
+   "lat": 37.97596,
+   "lon": 23.76961,
+   "cats": [
+    "museum"
+   ],
+   "pop": 13,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-14:00; We off; Th off; Sa off; PH off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.benaki.gr/",
+   "wikidata": "Q93213417",
+   "img": null
+  },
+  {
+   "id": "w320782652",
+   "name": {
+    "de": "Μουσείο Γιώργου Γουναρόπουλου",
+    "tr": "Μουσείο Γιώργου Γουναρόπουλου",
+    "en": "Museum of George Gounaropoulos"
+   },
+   "lat": 37.97494,
+   "lon": 23.76176,
+   "cats": [
+    "museum"
+   ],
+   "pop": 13,
+   "visit": 90,
+   "hours": "Tu-We 09:00-13:30,17:00-20:00; Th-Sa 09:00-15:00; Jun-Aug Tu-We 09:00-13:30,18:00-21:00; Mo off; Su off",
+   "week": [
+    [],
+    [
+     [
+      540,
+      810
+     ],
+     [
+      1020,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      810
+     ],
+     [
+      1020,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      900
+     ]
+    ],
+    [
+     [
+      540,
+      900
+     ]
+    ],
+    [
+     [
+      540,
+      900
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.gounaropoulos.gr/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w451699264",
+   "name": {
+    "de": "Άγιος Δημήτριος Λουμπαρδιάρης",
+    "tr": "Άγιος Δημήτριος Λουμπαρδιάρης",
+    "en": "Church of Agios Dimitrios Loumbardiaris"
+   },
+   "lat": 37.97006,
+   "lon": 23.72033,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 13,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q104473775",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/The_Church_of_Saint_Demetrius_Loumbardiaris_on_May_28%2C_2020.jpg/960px-The_Church_of_Saint_Demetrius_Loumbardiaris_on_May_28%2C_2020.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "George E. Koronaios",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Church_of_Saint_Demetrius_Loumbardiaris_on_May_28,_2020.jpg"
+   }
+  },
+  {
+   "id": "w1553268578",
+   "name": {
+    "de": "Μουσείο Νεότερου Ελληνικού Πολιτισμού",
+    "tr": "Μουσείο Νεότερου Ελληνικού Πολιτισμού",
+    "en": "Museum of Modern Greek Culture"
+   },
+   "lat": 37.97539,
+   "lon": 23.72508,
+   "cats": [
+    "museum"
+   ],
+   "pop": 13,
+   "visit": 90,
+   "hours": "Mo-Fr 09:30-16:30; Tu off; We-Su 08:00-20:00",
+   "week": [
+    [
+     [
+      570,
+      990
+     ]
+    ],
+    [],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mnep.gr",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "r11505131",
+   "name": {
+    "de": "Βοτανικό Μουσείο",
+    "tr": "Βοτανικό Μουσείο",
+    "en": "Botanical Museum"
+   },
+   "lat": 37.97406,
+   "lon": 23.7389,
+   "cats": [
+    "museum"
+   ],
+   "pop": 13,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "r14333294",
+   "name": {
+    "de": "Museum of Zoology",
+    "tr": "Museum of Zoology",
+    "en": "Museum of Zoology"
+   },
+   "lat": 37.96644,
+   "lon": 23.78566,
+   "cats": [
+    "museum"
+   ],
+   "pop": 13,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "r18178715",
+   "name": {
+    "de": "Νέα Πινακοθήκη Δήμου Αθηναίων",
+    "tr": "Νέα Πινακοθήκη Δήμου Αθηναίων",
+    "en": "New Athens Municipal Gallery"
+   },
+   "lat": 37.98326,
+   "lon": 23.71922,
+   "cats": [
+    "museum"
+   ],
+   "pop": 13,
+   "visit": 90,
+   "hours": "Tu 10:00-21:00; We-Sa 10:00-19:00; Su 10:00-15:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w858712708",
+   "name": {
+    "de": "Αγία Αικατερίνη",
+    "tr": "Αγία Αικατερίνη",
+    "en": "Saint Catherine"
+   },
+   "lat": 37.97109,
+   "lon": 23.73099,
+   "cats": [
+    "religion"
+   ],
+   "pop": 10,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q27981490",
+   "img": null
+  },
+  {
+   "id": "n778533784",
+   "name": {
+    "de": "Gefängnis von Sokrates",
+    "tr": "Φυλακή του Σωκράτη",
+    "en": "Prison of Socrates"
+   },
+   "lat": 37.96938,
+   "lon": 23.72081,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 8,
+   "visit": 40,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q47524277",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Fylakes_Sokratous_7234124.JPG/960px-Fylakes_Sokratous_7234124.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "C messier",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fylakes_Sokratous_7234124.JPG"
+   }
+  },
+  {
+   "id": "w82043198",
+   "name": {
+    "de": "Αγία Μαρίνα Θησείου",
+    "tr": "Αγία Μαρίνα Θησείου",
+    "en": "St. Marina"
+   },
+   "lat": 37.9737,
+   "lon": 23.71898,
+   "cats": [
+    "religion"
+   ],
+   "pop": 8,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q14732771",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/The_Church_of_Saint_Marina_%28Hill_of_the_Nymphs%29_on_August_10%2C_2020.jpg/960px-The_Church_of_Saint_Marina_%28Hill_of_the_Nymphs%29_on_August_10%2C_2020.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "George E. Koronaios",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Church_of_Saint_Marina_(Hill_of_the_Nymphs)_on_August_10,_2020.jpg"
+   }
+  },
+  {
+   "id": "w713910732",
+   "name": {
+    "de": "Άγιος Παύλος",
+    "tr": "Άγιος Παύλος",
+    "en": "Saint Paul"
+   },
+   "lat": 37.97231,
+   "lon": 23.7337,
+   "cats": [
+    "religion"
+   ],
+   "pop": 8,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12872955",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Attica_06-13_Athens_11_Anglican_Church.jpg/960px-Attica_06-13_Athens_11_Anglican_Church.jpg",
+    "w": 800,
+    "h": 1091,
+    "by": "A.Savin",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Attica_06-13_Athens_11_Anglican_Church.jpg"
+   }
+  },
+  {
+   "id": "w844274501",
+   "name": {
+    "de": "Άγιος Παντελεήμων",
+    "tr": "Άγιος Παντελεήμων",
+    "en": "Saint Pantaleon"
+   },
+   "lat": 37.96513,
+   "lon": 23.72996,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 8,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q96143785",
+   "img": null
+  },
+  {
+   "id": "r1741088",
+   "name": {
+    "de": "Αττικό Άλσος",
+    "tr": "Αττικό Άλσος",
+    "en": "Attiko Alsos park"
+   },
+   "lat": 38.00412,
+   "lon": 23.75762,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 8,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q25163821",
+   "img": null
+  },
+  {
+   "id": "w82123930",
+   "name": {
+    "de": "Άγιος Νικόλαος",
+    "tr": "Άγιος Νικόλαος",
+    "en": "Agios Nikolaos"
+   },
+   "lat": 37.98338,
+   "lon": 23.73891,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q115244179",
+   "img": null
+  },
+  {
+   "id": "w25111549",
+   "name": {
+    "de": "Άλσος Παγκρατίου",
+    "tr": "Άλσος Παγκρατίου",
+    "en": "Alsos Pagkratiou"
+   },
+   "lat": 37.96905,
+   "lon": 23.74636,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q119844201",
+   "img": null
+  },
+  {
+   "id": "w82126907",
+   "name": {
+    "de": "Άγιος Σώστης",
+    "tr": "Άγιος Σώστης",
+    "en": "Ayios Sostis"
+   },
+   "lat": 37.95556,
+   "lon": 23.71594,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q56304708",
+   "img": null
+  },
+  {
+   "id": "n1294347322",
+   "name": {
+    "de": "Topcon",
+    "tr": "Topcon",
+    "en": "Topcon"
+   },
+   "lat": 37.93446,
+   "lon": 23.69861,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2651969795",
+   "name": {
+    "de": "Spondi",
+    "tr": "Spondi",
+    "en": "Spondi"
+   },
+   "lat": 37.96503,
+   "lon": 23.74304,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q88396443",
+   "img": null
+  },
+  {
+   "id": "n7328943632",
+   "name": {
+    "de": "Τσιμέντο με θέα",
+    "tr": "Τσιμέντο με θέα",
+    "en": "View from old cement building"
+   },
+   "lat": 38.0236,
+   "lon": 23.76784,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n9581685717",
+   "name": {
+    "de": "Hytra",
+    "tr": "Hytra",
+    "en": "Hytra"
+   },
+   "lat": 37.95801,
+   "lon": 23.71896,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://hytra.gr/",
+   "wikidata": "Q88393459",
+   "img": null
+  },
+  {
+   "id": "n13087055286",
+   "name": {
+    "de": "Makri St. peristyle (Athens)",
+    "tr": "Makri St. peristyle (Athens)",
+    "en": "Makri 8"
+   },
+   "lat": 37.96873,
+   "lon": 23.7303,
+   "cats": [
+    "history"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q110808213",
+   "img": null
+  },
+  {
+   "id": "w382365831",
+   "name": {
+    "de": "Δυτικοί λόφοι Αθηνών",
+    "tr": "Δυτικοί λόφοι Αθηνών",
+    "en": "Western hills of Athens"
+   },
+   "lat": 37.9696,
+   "lon": 23.7192,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q38279507",
+   "img": null
+  },
+  {
+   "id": "w980960028",
+   "name": {
+    "de": "Αγία Δύναμις",
+    "tr": "Αγία Δύναμις",
+    "en": "Holy Power"
+   },
+   "lat": 37.97519,
+   "lon": 23.73202,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q38284225",
+   "img": null
+  },
+  {
+   "id": "w983660754",
+   "name": {
+    "de": "Παναγία Ρόμβη",
+    "tr": "Παναγία Ρόμβη",
+    "en": "Mary of Romvi"
+   },
+   "lat": 37.9765,
+   "lon": 23.7297,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://panagiaromvi.blogspot.com/p/blog-page.html",
+   "wikidata": "Q38284279",
+   "img": null
+  },
+  {
+   "id": "w1298527737",
+   "name": {
+    "de": "Άγιος Γεώργιος Κουταλάς",
+    "tr": "Άγιος Γεώργιος Κουταλάς",
+    "en": "Saint George Koutalas"
+   },
+   "lat": 37.95239,
+   "lon": 23.78433,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q98809859",
+   "img": null
+  }
+ ],
+ "fingerprint": "ef4f0fa8751e",
+ "updated": "2026-11-29"
+}

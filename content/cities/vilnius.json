@@ -1,0 +1,4417 @@
+{
+ "slug": "vilnius",
+ "country": "LT",
+ "tz": "Europe/Vilnius",
+ "demo": false,
+ "name": {
+  "de": "Vilnius",
+  "tr": "Vilnius",
+  "en": "Vilnius"
+ },
+ "center": [
+  54.6846,
+  25.2838
+ ],
+ "pois": [
+  {
+   "id": "n32872718",
+   "name": {
+    "de": "Užupis",
+    "tr": "Užupis",
+    "en": "Užupis"
+   },
+   "lat": 54.68128,
+   "lon": 25.29938,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 100,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q945499",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Uzupio_by_Augustas_Didzgalvis.jpg/960px-Uzupio_by_Augustas_Didzgalvis.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Augustas Didžgalvis",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Uzupio_by_Augustas_Didzgalvis.jpg"
+   }
+  },
+  {
+   "id": "w4870323",
+   "name": {
+    "de": "Vilniusser Kathedrale St. Stanislaus und St. Ladislaus",
+    "tr": "Vilniaus Šv. Stanislovo ir Šv. Vladislovo arkikatedra bazilika",
+    "en": "Cathedral Basilica of St Stanislaus and St Vladislav"
+   },
+   "lat": 54.68589,
+   "lon": 25.2878,
+   "cats": [
+    "religion"
+   ],
+   "pop": 96,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1281237",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Vilnius_-_Cathedral_01.jpg/960px-Vilnius_-_Cathedral_01.jpg",
+    "w": 800,
+    "h": 977,
+    "by": "Lestat (Jan Mehlich)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vilnius_-_Cathedral_01.jpg"
+   }
+  },
+  {
+   "id": "w112746030",
+   "name": {
+    "de": "Tor der Morgenröte",
+    "tr": "Aušros Vartai",
+    "en": "Gate of Dawn"
+   },
+   "lat": 54.67435,
+   "lon": 25.28955,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 90,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q937212",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Ausros_vartai.jpg/960px-Ausros_vartai.jpg",
+    "w": 800,
+    "h": 460,
+    "by": "Kontis Šatūnas",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Ausros_vartai.jpg"
+   }
+  },
+  {
+   "id": "w24569579",
+   "name": {
+    "de": "Präsidentenpalast der Republik Litauen",
+    "tr": "Lietuvos Respublikos prezidentūra",
+    "en": "Presidential Palace of the Republic of Lithuania"
+   },
+   "lat": 54.68296,
+   "lon": 25.28593,
+   "cats": [
+    "monument"
+   ],
+   "pop": 86,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1577652",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Vilnius_presidential_palace.jpg/960px-Vilnius_presidential_palace.jpg",
+    "w": 800,
+    "h": 247,
+    "by": "Marcin Białek",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vilnius_presidential_palace.jpg"
+   }
+  },
+  {
+   "id": "w387669997",
+   "name": {
+    "de": "St. Anne und Bernhardine",
+    "tr": "Šv. Onos bažnyčia",
+    "en": "St. Anne's Church"
+   },
+   "lat": 54.68304,
+   "lon": 25.29326,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 88,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q937290",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/St._Anne%27s_Church_Exterior_3%2C_Vilnius%2C_Lithuania_-_Diliff.jpg/960px-St._Anne%27s_Church_Exterior_3%2C_Vilnius%2C_Lithuania_-_Diliff.jpg",
+    "w": 800,
+    "h": 1144,
+    "by": "Diliff",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Anne%27s_Church_Exterior_3,_Vilnius,_Lithuania_-_Diliff.jpg"
+   }
+  },
+  {
+   "id": "w24598347",
+   "name": {
+    "de": "Litauisches Nationalmuseum",
+    "tr": "Lietuvos nacionalinis muziejus",
+    "en": "National Museum of Lithuania"
+   },
+   "lat": 54.68736,
+   "lon": 25.28915,
+   "cats": [
+    "museum"
+   ],
+   "pop": 79,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.lnm.lt/",
+   "wikidata": "Q1790447",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/LNM_by_Augustas_Didzgalvis.jpg/960px-LNM_by_Augustas_Didzgalvis.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Augustas Didžgalvis",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:LNM_by_Augustas_Didzgalvis.jpg"
+   }
+  },
+  {
+   "id": "w88534413",
+   "name": {
+    "de": "Kirche der Heiligen Apostel Peter und Paul",
+    "tr": "Šv. apaštalų Petro ir Povilo bažnyčia",
+    "en": "St. Peter and St. Paul's Church"
+   },
+   "lat": 54.69412,
+   "lon": 25.30621,
+   "cats": [
+    "religion"
+   ],
+   "pop": 49,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1283798",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Vilnius_Sts_Peter_et_Paul_Church_01.jpg/960px-Vilnius_Sts_Peter_et_Paul_Church_01.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Scotch Mist",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vilnius_Sts_Peter_et_Paul_Church_01.jpg"
+   }
+  },
+  {
+   "id": "n325083016",
+   "name": {
+    "de": "Trys kryžiai",
+    "tr": "Trys kryžiai",
+    "en": "The Hill of the Three Crosses"
+   },
+   "lat": 54.68674,
+   "lon": 25.29755,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 81,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q83238",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/The_Hill_of_Three_Crosses%2C_Vilnius_%2855176284797%29.jpg/960px-The_Hill_of_Three_Crosses%2C_Vilnius_%2855176284797%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Matka voi alkaa",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Hill_of_Three_Crosses,_Vilnius_(55176284797).jpg"
+   }
+  },
+  {
+   "id": "w52710382",
+   "name": {
+    "de": "Großfürstliches Schloss",
+    "tr": "Valdovų rūmai",
+    "en": "Palace of the Grand Dukes of Lithuania"
+   },
+   "lat": 54.6862,
+   "lon": 25.28905,
+   "cats": [
+    "museum",
+    "history",
+    "palace"
+   ],
+   "pop": 85,
+   "visit": 120,
+   "hours": "Tu-Fr 10:00-18:00; Sa-Su 10:00-16:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.valdovurumai.lt/",
+   "wikidata": "Q1284847",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Valdovu_by_Augustas_Didzgalvis.jpg/960px-Valdovu_by_Augustas_Didzgalvis.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Augustas Didžgalvis",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Valdovu_by_Augustas_Didzgalvis.jpg"
+   }
+  },
+  {
+   "id": "n427910141",
+   "name": {
+    "de": "Museum der Opfer des Genozids",
+    "tr": "Okupacijų ir laisvės kovų muziejus",
+    "en": "Museum of Occupations and Freedom Fights"
+   },
+   "lat": 54.68802,
+   "lon": 25.27069,
+   "cats": [
+    "museum"
+   ],
+   "pop": 81,
+   "visit": 90,
+   "hours": "We-Sa 10:00-18:00; Su 10:00-17:00; Mo-Tu off",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://genocid.lt/muziejus/",
+   "wikidata": "Q323860",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Vilnius%2C_Gedimino_prospektas_40_%283%29.jpg/960px-Vilnius%2C_Gedimino_prospektas_40_%283%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Terminator216",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vilnius,_Gedimino_prospektas_40_(3).jpg"
+   }
+  },
+  {
+   "id": "n3259759997",
+   "name": {
+    "de": "Signatarenhaus",
+    "tr": "İmzacılar Evi",
+    "en": "House of the Signatories"
+   },
+   "lat": 54.68232,
+   "lon": 25.28927,
+   "cats": [
+    "museum"
+   ],
+   "pop": 72,
+   "visit": 90,
+   "hours": "Tu-Fr 10:00-18:00; Sa,Su 12:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://lnm.lt/muziejai/signataru-namai/",
+   "wikidata": "Q5915642",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/ff/House_of_Signatories.jpg",
+    "w": 800,
+    "h": 1343,
+    "by": "Julius",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:House_of_Signatories.jpg"
+   }
+  },
+  {
+   "id": "w29503299",
+   "name": {
+    "de": "Choral-Synagoge",
+    "tr": "Vilniaus choralinė sinagoga",
+    "en": "Choral Synagogue, Vilnius"
+   },
+   "lat": 54.67605,
+   "lon": 25.28143,
+   "cats": [
+    "religion"
+   ],
+   "pop": 76,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1076328",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Vilniaus_sinagoga.jpg/960px-Vilniaus_sinagoga.jpg",
+    "w": 800,
+    "h": 693,
+    "by": "Kontis Šatūnas",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Vilniaus_sinagoga.jpg"
+   }
+  },
+  {
+   "id": "w343751993",
+   "name": {
+    "de": "Kathedrale der Himmelfahrt der Gottesmutter",
+    "tr": "Vilniaus Dievo Motinos Ėmimo į Dangų katedra",
+    "en": "Cathedral of the Theotokos"
+   },
+   "lat": 54.68109,
+   "lon": 25.29232,
+   "cats": [
+    "religion"
+   ],
+   "pop": 76,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1736161",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Cathedral_of_the_Theotokos_by_Augustas_Didzgalvis.jpg/960px-Cathedral_of_the_Theotokos_by_Augustas_Didzgalvis.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "BigHead",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cathedral_of_the_Theotokos_by_Augustas_Didzgalvis.jpg"
+   }
+  },
+  {
+   "id": "w29503660",
+   "name": {
+    "de": "St. Kasimir-Kirche",
+    "tr": "Šv. Kazimiero bažnyčia",
+    "en": "St. Casimir's Church"
+   },
+   "lat": 54.67767,
+   "lon": 25.28859,
+   "cats": [
+    "religion"
+   ],
+   "pop": 76,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1539380",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Church_of_St._Casimir_in_Vilnius_%28Wilno%29.JPG/960px-Church_of_St._Casimir_in_Vilnius_%28Wilno%29.JPG",
+    "w": 800,
+    "h": 1170,
+    "by": "Pudelek (Marcin Szala)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Church_of_St._Casimir_in_Vilnius_(Wilno).JPG"
+   }
+  },
+  {
+   "id": "w81298425",
+   "name": {
+    "de": "St.-Ignatius-Kirche",
+    "tr": "Vilniaus Šv. Ignoto bažnyčia",
+    "en": "St. Ignatius Church"
+   },
+   "lat": 54.6827,
+   "lon": 25.2821,
+   "cats": [
+    "religion"
+   ],
+   "pop": 66,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3581823",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Church_of_St_Ignatius_in_Vilnius2.jpg/960px-Church_of_St_Ignatius_in_Vilnius2.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Alma Pater",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Church_of_St_Ignatius_in_Vilnius2.jpg"
+   }
+  },
+  {
+   "id": "n3254847269",
+   "name": {
+    "de": "Litauisches Kunstmuseum",
+    "tr": "Lietuvos dailės muziejus",
+    "en": "Lithuanian art museum"
+   },
+   "lat": 54.68073,
+   "lon": 25.29011,
+   "cats": [
+    "museum"
+   ],
+   "pop": 70,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.ldm.lt/",
+   "wikidata": "Q1865041",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Lietuvos_nacionalinis_dail%C4%97s_muziejus.jpg/960px-Lietuvos_nacionalinis_dail%C4%97s_muziejus.jpg",
+    "w": 800,
+    "h": 522,
+    "by": "Gintarė Grigėnaite",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lietuvos_nacionalinis_dail%C4%97s_muziejus.jpg"
+   }
+  },
+  {
+   "id": "w81434371",
+   "name": {
+    "de": "Heilig-Geist-Kirche",
+    "tr": "Šventosios Dvasios bažnyčia",
+    "en": "Dominican Church of the Holy Spirit"
+   },
+   "lat": 54.68121,
+   "lon": 25.28443,
+   "cats": [
+    "religion"
+   ],
+   "pop": 70,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1522363",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Dominikon%C5%B3_Street_in_Vilnius%2C_Lithuania_in_2007.jpg/960px-Dominikon%C5%B3_Street_in_Vilnius%2C_Lithuania_in_2007.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Umnik",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Dominikon%C5%B3_Street_in_Vilnius,_Lithuania_in_2007.jpg"
+   }
+  },
+  {
+   "id": "w112958867",
+   "name": {
+    "de": "Samuel Bak Museum",
+    "tr": "Samuelio Bako muziejus",
+    "en": "Samuel Bak Museum"
+   },
+   "lat": 54.67719,
+   "lon": 25.27724,
+   "cats": [
+    "museum"
+   ],
+   "pop": 69,
+   "visit": 90,
+   "hours": "Tu-Fr 10:00-18:00; Sa-Su 11:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.jmuseum.lt/samuelio-bako-muziejus/",
+   "wikidata": "Q3013998",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Tolerancijos_by_Augustas_Didzgalvis.jpg/960px-Tolerancijos_by_Augustas_Didzgalvis.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Augustas Didžgalvis",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tolerancijos_by_Augustas_Didzgalvis.jpg"
+   }
+  },
+  {
+   "id": "n5013540325",
+   "name": {
+    "de": "Radziwiłł-Palast",
+    "tr": "Radvilų rūmai",
+    "en": "Radziwiłł Palace"
+   },
+   "lat": 54.68384,
+   "lon": 25.27989,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 67,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3544858",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Wilno_Radziwi%C5%82%C5%82_Palace_Januszowski_2025_%28cropped%29.jpg/960px-Wilno_Radziwi%C5%82%C5%82_Palace_Januszowski_2025_%28cropped%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Bornholm",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wilno_Radziwi%C5%82%C5%82_Palace_Januszowski_2025_(cropped).jpg"
+   }
+  },
+  {
+   "id": "w55443728",
+   "name": {
+    "de": "Visų Šventųjų bažnyčia",
+    "tr": "Visų Šventųjų bažnyčia",
+    "en": "All Saints Church"
+   },
+   "lat": 54.67566,
+   "lon": 25.28437,
+   "cats": [
+    "religion"
+   ],
+   "pop": 67,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2390932",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Church_of_All_Saints_in_Vilnius%2C_Lithuania_in_2007.jpg/960px-Church_of_All_Saints_in_Vilnius%2C_Lithuania_in_2007.jpg",
+    "w": 800,
+    "h": 1074,
+    "by": "Umnik",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Church_of_All_Saints_in_Vilnius,_Lithuania_in_2007.jpg"
+   }
+  },
+  {
+   "id": "w48954340",
+   "name": {
+    "de": "Orthodoxe Heilig-Geist-Kirche",
+    "tr": "Vilniaus Šv. Dvasios cerkvė",
+    "en": "Orthodox Church of the Holy Spirit"
+   },
+   "lat": 54.67553,
+   "lon": 25.29067,
+   "cats": [
+    "religion"
+   ],
+   "pop": 71,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1640381",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Orthodox_Church_of_the_Holy_Spirit_in_Vilnius2.JPG/960px-Orthodox_Church_of_the_Holy_Spirit_in_Vilnius2.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Alma Pater",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Orthodox_Church_of_the_Holy_Spirit_in_Vilnius2.JPG"
+   }
+  },
+  {
+   "id": "w112746080",
+   "name": {
+    "de": "Kloster der Heiligen Dreifaltigkeit",
+    "tr": "Švč. Trejybės Graikų apeigų katalikų bažnyčia",
+    "en": "Monastery of the Holy Trinity"
+   },
+   "lat": 54.67523,
+   "lon": 25.2883,
+   "cats": [
+    "religion"
+   ],
+   "pop": 70,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2576518",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Vilnia%2C_Trajeckaja._%D0%92%D1%96%D0%BB%D1%8C%D0%BD%D1%8F%2C_%D0%A2%D1%80%D0%B0%D0%B5%D1%86%D0%BA%D0%B0%D1%8F_%28I._Trutnev%2C_1870%29.jpg/960px-Vilnia%2C_Trajeckaja._%D0%92%D1%96%D0%BB%D1%8C%D0%BD%D1%8F%2C_%D0%A2%D1%80%D0%B0%D0%B5%D1%86%D0%BA%D0%B0%D1%8F_%28I._Trutnev%2C_1870%29.jpg",
+    "w": 800,
+    "h": 1059,
+    "by": "Ivan Trutnev",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Vilnia,_Trajeckaja._%D0%92%D1%96%D0%BB%D1%8C%D0%BD%D1%8F,_%D0%A2%D1%80%D0%B0%D0%B5%D1%86%D0%BA%D0%B0%D1%8F_(I._Trutnev,_1870).jpg"
+   }
+  },
+  {
+   "id": "w40221014",
+   "name": {
+    "de": "Kirche der Heiligen Apostel Philippus und Jakobus",
+    "tr": "Šv. apaštalų Pilypo ir Jokūbo bažnyčia",
+    "en": "Church of St. Apostles Philip and James"
+   },
+   "lat": 54.69068,
+   "lon": 25.272,
+   "cats": [
+    "religion"
+   ],
+   "pop": 65,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2026142",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/JacobPhilip1.jpg/960px-JacobPhilip1.jpg",
+    "w": 800,
+    "h": 1310,
+    "by": "Alma Pater",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:JacobPhilip1.jpg"
+   }
+  },
+  {
+   "id": "r3662657",
+   "name": {
+    "de": "Vingis-Park",
+    "tr": "Vingio parkas",
+    "en": "Vingis Park"
+   },
+   "lat": 54.68303,
+   "lon": 25.24092,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 74,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2509362",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Vingio_parkas%E2%80%932019_08_%281%29.jpg/960px-Vingio_parkas%E2%80%932019_08_%281%29.jpg",
+    "w": 800,
+    "h": 594,
+    "by": "Stroncis",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vingio_parkas%E2%80%932019_08_(1).jpg"
+   }
+  },
+  {
+   "id": "w26282675",
+   "name": {
+    "de": "Vilniaus Viešpaties Dangun Žengimo bažnyčia",
+    "tr": "Vilniaus Viešpaties Dangun Žengimo bažnyčia",
+    "en": "Church of Ascension in Vilnius"
+   },
+   "lat": 54.67682,
+   "lon": 25.29613,
+   "cats": [
+    "religion"
+   ],
+   "pop": 62,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2026134",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Ascension_church_in_Vilnius_2026.jpg/960px-Ascension_church_in_Vilnius_2026.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "user:CD",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ascension_church_in_Vilnius_2026.jpg"
+   }
+  },
+  {
+   "id": "w51998637",
+   "name": {
+    "de": "Sapiegų rūmai",
+    "tr": "Sapiegų rūmai",
+    "en": "Sapieha Palace"
+   },
+   "lat": 54.69858,
+   "lon": 25.31404,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://kvr.kpd.lt/#/static-heritage-detail/23119021-386D-4E9E-8E84-DAF3CCD0A15F",
+   "wikidata": "Q3113788",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Main_fa%C3%A7ade_of_the_Sapiegos_Palace_in_Antakalnis_eldership_in_Vilnius%2C_Lithuania_in_2024.jpg/960px-Main_fa%C3%A7ade_of_the_Sapiegos_Palace_in_Antakalnis_eldership_in_Vilnius%2C_Lithuania_in_2024.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Pofka",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Main_fa%C3%A7ade_of_the_Sapiegos_Palace_in_Antakalnis_eldership_in_Vilnius,_Lithuania_in_2024.jpg"
+   }
+  },
+  {
+   "id": "w52461050",
+   "name": {
+    "de": "St. Michael und Konstantin",
+    "tr": "Vilniaus Šv. Konstantino ir Michailo cerkvė",
+    "en": "Church of St. Constantine and St. Michael"
+   },
+   "lat": 54.68218,
+   "lon": 25.26849,
+   "cats": [
+    "religion"
+   ],
+   "pop": 64,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1627627",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Romanov_church_in_Vilnius.jpg",
+    "w": 800,
+    "h": 1224,
+    "by": "Maurice",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Romanov_church_in_Vilnius.jpg"
+   }
+  },
+  {
+   "id": "w55447894",
+   "name": {
+    "de": "Franziskanerkirche",
+    "tr": "Vilniaus Švč. Mergelės Marijos Ėmimo į dangų bažnyčia",
+    "en": "Church of the Assumption of the Blessed Virgin Mary, Vilnius"
+   },
+   "lat": 54.67952,
+   "lon": 25.28078,
+   "cats": [
+    "religion"
+   ],
+   "pop": 63,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2660850",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Church_of_the_Assumption_of_the_Blessed_Virgin_Mary_in_Vilnius%2C_Lithuania_in_2007.jpg/960px-Church_of_the_Assumption_of_the_Blessed_Virgin_Mary_in_Vilnius%2C_Lithuania_in_2007.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Juliux",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Church_of_the_Assumption_of_the_Blessed_Virgin_Mary_in_Vilnius,_Lithuania_in_2007.jpg"
+   }
+  },
+  {
+   "id": "w55450403",
+   "name": {
+    "de": "Kenesa",
+    "tr": "Vilniaus kenesa",
+    "en": "Vilnius Kenesa"
+   },
+   "lat": 54.68874,
+   "lon": 25.25543,
+   "cats": [
+    "religion"
+   ],
+   "pop": 64,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q585335",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Karaite_Kenesa_Vilnius.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "User:Juliux",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Karaite_Kenesa_Vilnius.jpg"
+   }
+  },
+  {
+   "id": "w61979743",
+   "name": {
+    "de": "Kirche der Überführung der Reliquien des Heiligen Nikolaus des Wundertäters",
+    "tr": "Vilniaus Šv. Mikolajaus Stebukladario palaikų Pernešimo cerkvė",
+    "en": "Orthodox Church of St. Nicholas"
+   },
+   "lat": 54.67992,
+   "lon": 25.2887,
+   "cats": [
+    "religion"
+   ],
+   "pop": 64,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1982066",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/St._Nicholas_Orthodox_Church%2C_Vilnius%2C_Lithuania_-_Diliff.jpg/960px-St._Nicholas_Orthodox_Church%2C_Vilnius%2C_Lithuania_-_Diliff.jpg",
+    "w": 800,
+    "h": 1031,
+    "by": "Diliff",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Nicholas_Orthodox_Church,_Vilnius,_Lithuania_-_Diliff.jpg"
+   }
+  },
+  {
+   "id": "w68586429",
+   "name": {
+    "de": "Energiewirtschaftsmuseum Litauens",
+    "tr": "Energetikos ir technikos muziejus",
+    "en": "Energy and technology museum"
+   },
+   "lat": 54.69035,
+   "lon": 25.28763,
+   "cats": [
+    "museum"
+   ],
+   "pop": 61,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:30",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ],
+    [
+     [
+      600,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://etm.lt/",
+   "wikidata": "Q5377018",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Technikosmuziejus1.JPG/960px-Technikosmuziejus1.JPG",
+    "w": 800,
+    "h": 571,
+    "by": "Rimantas Lazdynas",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Technikosmuziejus1.JPG"
+   }
+  },
+  {
+   "id": "r1469436",
+   "name": {
+    "de": "Lukiškės-Platz",
+    "tr": "Lukiškių aikštė",
+    "en": "Lukiškės Square"
+   },
+   "lat": 54.68975,
+   "lon": 25.2708,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 67,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1877087",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Lukiskiu_aikste_by_Augustas_Didzgalvis.jpg/960px-Lukiskiu_aikste_by_Augustas_Didzgalvis.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "BigHead",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lukiskiu_aikste_by_Augustas_Didzgalvis.jpg"
+   }
+  },
+  {
+   "id": "w62045041",
+   "name": {
+    "de": "St.-Raphael-Kirche",
+    "tr": "Šv. Arkangelo Rapolo bažnyčia",
+    "en": "Church of St. Raphael the Archangel"
+   },
+   "lat": 54.69275,
+   "lon": 25.27877,
+   "cats": [
+    "religion"
+   ],
+   "pop": 61,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1984637",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/af/Church_of_the_St_Raphael_the_Archangel_in_Vilnius12.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "lt:Naudotojas:Algirdas",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Church_of_the_St_Raphael_the_Archangel_in_Vilnius12.jpg"
+   }
+  },
+  {
+   "id": "w341297196",
+   "name": {
+    "de": "Vilniaus Išganytojo bažnyčia",
+    "tr": "Vilniaus Išganytojo bažnyčia",
+    "en": "Church of Jesus the Redeemer, Vilnius"
+   },
+   "lat": 54.70052,
+   "lon": 25.31238,
+   "cats": [
+    "religion"
+   ],
+   "pop": 58,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11043843",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Baroque_Church_of_Christ_the_Remeeder_in_Antakalnis%2C_Vilnius%2C_Lithuania.JPG/960px-Baroque_Church_of_Christ_the_Remeeder_in_Antakalnis%2C_Vilnius%2C_Lithuania.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Gytismenomyletojas",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Baroque_Church_of_Christ_the_Remeeder_in_Antakalnis,_Vilnius,_Lithuania.JPG"
+   }
+  },
+  {
+   "id": "n325130082",
+   "name": {
+    "de": "Obere Burg Wilna",
+    "tr": "Vilniaus aukštutinė pilis",
+    "en": "Vilnius Upper Castle"
+   },
+   "lat": 54.68688,
+   "lon": 25.29102,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 71,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1497616",
+   "img": null
+  },
+  {
+   "id": "n1660654788",
+   "name": {
+    "de": "Litauisches Theater-, Musik- und Kinomuseum",
+    "tr": "Lietuvos teatro, muzikos ir kino muziejus",
+    "en": "Lithuanian Theater, Music and Cinema Museum"
+   },
+   "lat": 54.68132,
+   "lon": 25.28099,
+   "cats": [
+    "museum"
+   ],
+   "pop": 55,
+   "visit": 90,
+   "hours": "We-Sa 10:00-18:00; Su 10:00-16:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.ltmkm.lt/",
+   "wikidata": "Q15504073",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/OskierkiPalac2.jpg/960px-OskierkiPalac2.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Alma Pater",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:OskierkiPalac2.jpg"
+   }
+  },
+  {
+   "id": "n2788680246",
+   "name": {
+    "de": "Hilarijus Raduškevičius' Palast",
+    "tr": "Hilarijaus Raduškevičiaus rūmai",
+    "en": "Hilary Raduszkiewicz palace"
+   },
+   "lat": 54.69232,
+   "lon": 25.28149,
+   "cats": [
+    "monument"
+   ],
+   "pop": 60,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?lang=lt&MC=1037",
+   "wikidata": "Q12670672",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Raduszkiewicz_House_in_Vilnius2.jpg/960px-Raduszkiewicz_House_in_Vilnius2.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Alma Pater",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Raduszkiewicz_House_in_Vilnius2.jpg"
+   }
+  },
+  {
+   "id": "n3765354477",
+   "name": {
+    "de": "Litauisches Eisenbahnmuseum",
+    "tr": "Geležinkelių muziejus",
+    "en": "Railway Museum"
+   },
+   "lat": 54.67026,
+   "lon": 25.28423,
+   "cats": [
+    "museum"
+   ],
+   "pop": 34,
+   "visit": 90,
+   "hours": "Tu-Fr 09:00-18:00; Sa 10:00-18:00; PH off",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://ltgmuziejus.lt",
+   "wikidata": "Q15925128",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Lithuanian_Railway_Museum_1.JPG/960px-Lithuanian_Railway_Museum_1.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Alma Pater",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lithuanian_Railway_Museum_1.JPG"
+   }
+  },
+  {
+   "id": "n11891963716",
+   "name": {
+    "de": "Lukiškės",
+    "tr": "Lukiškės",
+    "en": "Lukiškės"
+   },
+   "lat": 54.69144,
+   "lon": 25.2664,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 34,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18130939",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Vilnius_Luki%C5%A1k%C4%97s_Square.jpg/960px-Vilnius_Luki%C5%A1k%C4%97s_Square.jpg",
+    "w": 800,
+    "h": 530,
+    "by": "Marcin Białek",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vilnius_Luki%C5%A1k%C4%97s_Square.jpg"
+   }
+  },
+  {
+   "id": "w56160343",
+   "name": {
+    "de": "Vilniaus Šv. Aleksandro Neviškio cerkvė",
+    "tr": "Vilniaus Šv. Aleksandro Neviškio cerkvė",
+    "en": "Church of St. Alexander Nevsky"
+   },
+   "lat": 54.66589,
+   "lon": 25.28708,
+   "cats": [
+    "religion"
+   ],
+   "pop": 57,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2091687",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Naujininkai_Church.jpg/960px-Naujininkai_Church.jpg",
+    "w": 800,
+    "h": 935,
+    "by": "Juliux",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Naujininkai_Church.jpg"
+   }
+  },
+  {
+   "id": "w66508079",
+   "name": {
+    "de": "St. Stephan Kirche",
+    "tr": "Šv. diakono Stepono bažnyčia",
+    "en": "Church of Saint Stephen in Vilnius"
+   },
+   "lat": 54.66932,
+   "lon": 25.27627,
+   "cats": [
+    "religion"
+   ],
+   "pop": 55,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4235771",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/03/Church_of_St._Stephen_in_Vilnius_%282010%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "bunifacij",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Church_of_St._Stephen_in_Vilnius_(2010).jpg"
+   }
+  },
+  {
+   "id": "w81426541",
+   "name": {
+    "de": "Vilniaus Šv. apaštalo Baltramiejaus bažnyčia",
+    "tr": "Vilniaus Šv. apaštalo Baltramiejaus bažnyčia",
+    "en": "Church of St. Bartholomew, Vilnius"
+   },
+   "lat": 54.68028,
+   "lon": 25.29759,
+   "cats": [
+    "religion"
+   ],
+   "pop": 55,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2393863",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Lithuania_Vilnius_St._Batholomew_church.jpg/960px-Lithuania_Vilnius_St._Batholomew_church.jpg",
+    "w": 800,
+    "h": 1196,
+    "by": "Wojsyl",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lithuania_Vilnius_St._Batholomew_church.jpg"
+   }
+  },
+  {
+   "id": "w81437593",
+   "name": {
+    "de": "Vilniaus Švč. Jėzaus Širdies bažnyčia",
+    "tr": "Vilniaus Švč. Jėzaus Širdies bažnyčia",
+    "en": "Church of the Sacred Heart of Jesus, Vilnius"
+   },
+   "lat": 54.67579,
+   "lon": 25.29735,
+   "cats": [
+    "religion"
+   ],
+   "pop": 56,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2091739",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/JesusHeartChurchVilnius.jpg/960px-JesusHeartChurchVilnius.jpg",
+    "w": 800,
+    "h": 688,
+    "by": "Alma Pater",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:JesusHeartChurchVilnius.jpg"
+   }
+  },
+  {
+   "id": "n325183533",
+   "name": {
+    "de": "Adam-Mickevičius-Museum",
+    "tr": "Adomo Mickevičiaus memorialinis muziejus",
+    "en": "Adam Mickiewicz Memorial Apartment"
+   },
+   "lat": 54.68337,
+   "lon": 25.2917,
+   "cats": [
+    "museum"
+   ],
+   "pop": 32,
+   "visit": 90,
+   "hours": "Tu-Fr 10:00-17:00; Sa-Su 10:00-14:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.muziejus.vu.lt/padaliniai/amm",
+   "wikidata": "Q4306097",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Adam_Mickiewicz_Museum_in_Vilnius_02.jpg/960px-Adam_Mickiewicz_Museum_in_Vilnius_02.jpg",
+    "w": 800,
+    "h": 360,
+    "by": "Derbrauni",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Adam_Mickiewicz_Museum_in_Vilnius_02.jpg"
+   }
+  },
+  {
+   "id": "w25963535",
+   "name": {
+    "de": "MO Museum",
+    "tr": "MO muziejus",
+    "en": "MO Museum"
+   },
+   "lat": 54.67935,
+   "lon": 25.2775,
+   "cats": [
+    "museum"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "We-Mo 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://mo.lt/",
+   "wikidata": "Q16464897",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Mo_Museum%2C_Vilnius.jpg/960px-Mo_Museum%2C_Vilnius.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Felix Winkelnkemper",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mo_Museum,_Vilnius.jpg"
+   }
+  },
+  {
+   "id": "n266979128",
+   "name": {
+    "de": "Markučiai",
+    "tr": "Markučiai",
+    "en": "Markučiai"
+   },
+   "lat": 54.67258,
+   "lon": 25.31354,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 30,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16459928",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Marku%C4%8Diai_1.JPG/960px-Marku%C4%8Diai_1.JPG",
+    "w": 800,
+    "h": 459,
+    "by": "User:Hugo.arg",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Marku%C4%8Diai_1.JPG"
+   }
+  },
+  {
+   "id": "n3997697975",
+   "name": {
+    "de": "Piromontas",
+    "tr": "Piromontas",
+    "en": "Piromontas"
+   },
+   "lat": 54.69314,
+   "lon": 25.28478,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 30,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20504034",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Piromontas%2C_Juozapavi%C4%8Diaus_g.JPG/960px-Piromontas%2C_Juozapavi%C4%8Diaus_g.JPG",
+    "w": 800,
+    "h": 498,
+    "by": "Šarūnas Šimkus",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Piromontas,_Juozapavi%C4%8Diaus_g.JPG"
+   }
+  },
+  {
+   "id": "w24569949",
+   "name": {
+    "de": "Nationalgalerie Vilnius",
+    "tr": "Nacionalinė dailės galerija",
+    "en": "National Art Gallery"
+   },
+   "lat": 54.69699,
+   "lon": 25.27073,
+   "cats": [
+    "museum"
+   ],
+   "pop": 30,
+   "visit": 90,
+   "hours": "Tu,We,Fr,Sa 11:00-19:00; Th 12:00-20:00; Su 11:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.ndg.lt/lt.aspx",
+   "wikidata": "Q18405651",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/NDG_by_Augustas_Didzgalvis.jpg/960px-NDG_by_Augustas_Didzgalvis.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "BigHead",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:NDG_by_Augustas_Didzgalvis.jpg"
+   }
+  },
+  {
+   "id": "w51680727",
+   "name": {
+    "de": "Vilniaus Dievo Apvaizdos bažnyčia",
+    "tr": "Vilniaus Dievo Apvaizdos bažnyčia",
+    "en": "Church of the Providence of God in Vilnius"
+   },
+   "lat": 54.66955,
+   "lon": 25.24454,
+   "cats": [
+    "religion"
+   ],
+   "pop": 48,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q665467",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Church_of_the_Providence_of_God_in_Vilnius1.JPG/960px-Church_of_the_Providence_of_God_in_Vilnius1.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Alma Pater",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Church_of_the_Providence_of_God_in_Vilnius1.JPG"
+   }
+  },
+  {
+   "id": "w58887819",
+   "name": {
+    "de": "Reformierte Kirche",
+    "tr": "Vilniaus evangelikų reformatų bažnyčia",
+    "en": "Reformed Church"
+   },
+   "lat": 54.68137,
+   "lon": 25.27787,
+   "cats": [
+    "religion"
+   ],
+   "pop": 54,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3586134",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Vilniaus_evangelik%C5%B3_reformat%C5%B3_ba%C5%BEny%C4%8Dia.JPG/960px-Vilniaus_evangelik%C5%B3_reformat%C5%B3_ba%C5%BEny%C4%8Dia.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Bearas",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vilniaus_evangelik%C5%B3_reformat%C5%B3_ba%C5%BEny%C4%8Dia.JPG"
+   }
+  },
+  {
+   "id": "w81299633",
+   "name": {
+    "de": "St.-Georgs-Kirche",
+    "tr": "Vilniaus Šv. Jurgio bažnyčia",
+    "en": "Saint-George Catholic church"
+   },
+   "lat": 54.68765,
+   "lon": 25.28247,
+   "cats": [
+    "religion"
+   ],
+   "pop": 53,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11746894",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/St_George%2C_Vilnius.jpg/960px-St_George%2C_Vilnius.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Juliux",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St_George,_Vilnius.jpg"
+   }
+  },
+  {
+   "id": "w112892333",
+   "name": {
+    "de": "Evangelisch-Lutherische Kirche",
+    "tr": "Vilniaus evangelikų liuteronų bažnyčia",
+    "en": "Evangelical Lutheran Church in Vilnius"
+   },
+   "lat": 54.67912,
+   "lon": 25.28283,
+   "cats": [
+    "religion"
+   ],
+   "pop": 55,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://velb.lt/",
+   "wikidata": "Q3586026",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Evangelical_Lutheran_Church_in_Vilnius.jpg/960px-Evangelical_Lutheran_Church_in_Vilnius.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Alma Pater",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Evangelical_Lutheran_Church_in_Vilnius.jpg"
+   }
+  },
+  {
+   "id": "r8031046",
+   "name": {
+    "de": "Bernardinų sodas",
+    "tr": "Bernardinų sodas",
+    "en": "Bernardinai Garden"
+   },
+   "lat": 54.68368,
+   "lon": 25.2962,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 56,
+   "visit": 60,
+   "hours": "Nov-Mar: 07:00-22:00; Apr-Oct: 06:00-23:00",
+   "week": [
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ],
+    [
+     [
+      420,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7453082",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Bernardinai_garden.jpg/960px-Bernardinai_garden.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Pofka",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bernardinai_garden.jpg"
+   }
+  },
+  {
+   "id": "n1885116687",
+   "name": {
+    "de": "Geldmuseum",
+    "tr": "Lietuvos banko Pinigų muziejus",
+    "en": "Bank of Lithuania Money Museum"
+   },
+   "lat": 54.68651,
+   "lon": 25.28246,
+   "cats": [
+    "museum"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": "Tu-Fr 10:00-19:00; Sa 11:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.pinigumuziejus.lt/",
+   "wikidata": "Q16469722",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Pinig%C5%B3_muziejus_nuo_Gedimino_prospekto%2C_Vilnius.JPG",
+    "w": 800,
+    "h": 626,
+    "by": "Bearas",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pinig%C5%B3_muziejus_nuo_Gedimino_prospekto,_Vilnius.JPG"
+   }
+  },
+  {
+   "id": "n2591563063",
+   "name": {
+    "de": "Tuskulėnų dvaras",
+    "tr": "Tuskulėnų dvaras",
+    "en": "Tuskulėnai Manor Palace"
+   },
+   "lat": 54.699,
+   "lon": 25.30274,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 55,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7856804",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Tuskulenai_2008.jpg/960px-Tuskulenai_2008.jpg",
+    "w": 800,
+    "h": 555,
+    "by": "Juliux",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tuskulenai_2008.jpg"
+   }
+  },
+  {
+   "id": "n3488363281",
+   "name": {
+    "de": "Marija und Jurgis Šlapeliai Hausmuseum",
+    "tr": "Marijos ir Jurgio Šlapelių namas-muziejus",
+    "en": "Marija and Jurgis Šapelis home museum"
+   },
+   "lat": 54.68146,
+   "lon": 25.28939,
+   "cats": [
+    "museum"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": "We-Sa 11:00-17:00; Su 11:00-16:00; Mo,Tu off",
+   "week": [
+    [],
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.slapeliumuziejus.lt/",
+   "wikidata": "Q4165208",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Marija_and_Jurgis_Slapelis_House_and_Museum.JPG/960px-Marija_and_Jurgis_Slapelis_House_and_Museum.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Alma Pater",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Marija_and_Jurgis_Slapelis_House_and_Museum.JPG"
+   }
+  },
+  {
+   "id": "n9592894334",
+   "name": {
+    "de": "Paupys",
+    "tr": "Paupys",
+    "en": "Paupys"
+   },
+   "lat": 54.67925,
+   "lon": 25.30284,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 28,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16469036",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Suba%C4%8Diaus_g_Vilniuje.JPG/960px-Suba%C4%8Diaus_g_Vilniuje.JPG",
+    "w": 800,
+    "h": 544,
+    "by": "Šarūnas Šimkus",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Suba%C4%8Diaus_g_Vilniuje.JPG"
+   }
+  },
+  {
+   "id": "n11187842384",
+   "name": {
+    "de": "Vilniaus Ivano Lukievičiaus baltarusių muziejus",
+    "tr": "Vilniaus Ivano Lukievičiaus baltarusių muziejus",
+    "en": "Vilniaus Ivano Lukievičiaus baltarusių muziejus"
+   },
+   "lat": 54.68463,
+   "lon": 25.27983,
+   "cats": [
+    "museum"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.vilnia.com/",
+   "wikidata": "Q122459434",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/%D0%A6%D1%8D%D0%BD%D1%82%D1%80_%D0%B1%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D0%BA%D0%B0%D0%B9_%D1%81%D1%83%D0%BF%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%81%D1%86%D1%96_%D1%96_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D1%8B_%D1%9E_%D0%92%D1%96%D0%BB%D1%8C%D0%BD%D1%96_02.jpg/960px-%D0%A6%D1%8D%D0%BD%D1%82%D1%80_%D0%B1%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D0%BA%D0%B0%D0%B9_%D1%81%D1%83%D0%BF%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%81%D1%86%D1%96_%D1%96_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D1%8B_%D1%9E_%D0%92%D1%96%D0%BB%D1%8C%D0%BD%D1%96_02.jpg",
+    "w": 800,
+    "h": 1421,
+    "by": "Чаховіч Уладзіслаў",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%A6%D1%8D%D0%BD%D1%82%D1%80_%D0%B1%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D0%BA%D0%B0%D0%B9_%D1%81%D1%83%D0%BF%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%81%D1%86%D1%96_%D1%96_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D1%8B_%D1%9E_%D0%92%D1%96%D0%BB%D1%8C%D0%BD%D1%96_02.jpg"
+   }
+  },
+  {
+   "id": "n11882118196",
+   "name": {
+    "de": "Tuskulėnai",
+    "tr": "Tuskulėnai",
+    "en": "Tuskulėnai"
+   },
+   "lat": 54.70168,
+   "lon": 25.29771,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 28,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12675450",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Tuskulenai_2008.jpg/960px-Tuskulenai_2008.jpg",
+    "w": 800,
+    "h": 555,
+    "by": "Juliux",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tuskulenai_2008.jpg"
+   }
+  },
+  {
+   "id": "n14131195433",
+   "name": {
+    "de": "Rasų kolonija",
+    "tr": "Rasų kolonija",
+    "en": "Rasų kolonija"
+   },
+   "lat": 54.67344,
+   "lon": 25.30148,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 28,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20504294",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Balstog%C4%97s_gatv%C4%97%2C_Ras%C5%B3_Kolonija%2C_Vilnius.JPG/960px-Balstog%C4%97s_gatv%C4%97%2C_Ras%C5%B3_Kolonija%2C_Vilnius.JPG",
+    "w": 800,
+    "h": 530,
+    "by": "Šarūnas",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Balstog%C4%97s_gatv%C4%97,_Ras%C5%B3_Kolonija,_Vilnius.JPG"
+   }
+  },
+  {
+   "id": "w24570269",
+   "name": {
+    "de": "Zentrum zeitgenössischer Kunst",
+    "tr": "Šiuolaikinio meno centras",
+    "en": "Contemporary Art Center"
+   },
+   "lat": 54.67802,
+   "lon": 25.28575,
+   "cats": [
+    "museum"
+   ],
+   "pop": 52,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.cac.lt/",
+   "wikidata": "Q20504412",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/SMC_by_Augustas_Didzgalvis.jpg/960px-SMC_by_Augustas_Didzgalvis.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Augustas Didžgalvis",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:SMC_by_Augustas_Didzgalvis.jpg"
+   }
+  },
+  {
+   "id": "w25963398",
+   "name": {
+    "de": "Kunstmuseum von Vytautas Kasiulis",
+    "tr": "Vytauto Kasiulio dailės muziejus",
+    "en": "Vytautas Kasiulis Museum of Art"
+   },
+   "lat": 54.69017,
+   "lon": 25.27829,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": "Tu-We,Fr 10:00-18:00; Th 11:00-20:00; Sa-Su 10:00-17:00; PH off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.lndm.lt/vkdm/",
+   "wikidata": "Q16714941",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Palac_Towarzystwa_Przyjaciol_Nauk_in_Vilnius.JPG/960px-Palac_Towarzystwa_Przyjaciol_Nauk_in_Vilnius.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Alma Pater",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palac_Towarzystwa_Przyjaciol_Nauk_in_Vilnius.JPG"
+   }
+  },
+  {
+   "id": "w52710380",
+   "name": {
+    "de": "Museum für angewandte Kunst",
+    "tr": "Taikomosios dailės muziejus",
+    "en": "Museum of Applied Art"
+   },
+   "lat": 54.68806,
+   "lon": 25.29228,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": "Tu,We,Fr,Sa 10:00-18:00; Su 11:00-16:00; Th 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.ldm.lt/tdm/",
+   "wikidata": "Q12674518",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Taikomosios_dailes_muziejus%2C_2006-08-08.jpg/960px-Taikomosios_dailes_muziejus%2C_2006-08-08.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Algirdas at Lithuanian Wikipedia",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Taikomosios_dailes_muziejus,_2006-08-08.jpg"
+   }
+  },
+  {
+   "id": "r3222101",
+   "name": {
+    "de": "Park der Berge",
+    "tr": "Kalnų parkas",
+    "en": "Park of Hills"
+   },
+   "lat": 54.68649,
+   "lon": 25.30032,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 57,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6354128",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/318_vilnius_Old_Town_%2821019708031%29.jpg/960px-318_vilnius_Old_Town_%2821019708031%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Brian Toward from London, United Kingdom",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:318_vilnius_Old_Town_(21019708031).jpg"
+   }
+  },
+  {
+   "id": "n3997697548",
+   "name": {
+    "de": "Skansenas",
+    "tr": "Skansenas",
+    "en": "Skansenas"
+   },
+   "lat": 54.69971,
+   "lon": 25.27966,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 25,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20504235",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Skansenas.jpg/960px-Skansenas.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Tom Lindstrand",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Skansenas.jpg"
+   }
+  },
+  {
+   "id": "n5663341891",
+   "name": {
+    "de": "Saltoniškės",
+    "tr": "Saltoniškės",
+    "en": "Saltoniškės"
+   },
+   "lat": 54.70135,
+   "lon": 25.25675,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 25,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12672261",
+   "img": null
+  },
+  {
+   "id": "w4853623",
+   "name": {
+    "de": "Vincas-Kudirka-Platz",
+    "tr": "Vinco Kudirkos aikštė",
+    "en": "Vincas Kudirka square"
+   },
+   "lat": 54.68759,
+   "lon": 25.2806,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 25,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15674400",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Vincas_Kudirka_Square%2C_Vilnius_-_52576839433.jpg/960px-Vincas_Kudirka_Square%2C_Vilnius_-_52576839433.jpg",
+    "w": 800,
+    "h": 482,
+    "by": "Felix Winkelnkemper",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vincas_Kudirka_Square,_Vilnius_-_52576839433.jpg"
+   }
+  },
+  {
+   "id": "w8024341",
+   "name": {
+    "de": "Kalvarijų-Markt",
+    "tr": "Kalvarijų turgavietė",
+    "en": "Kalvarija Market"
+   },
+   "lat": 54.70033,
+   "lon": 25.28432,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 25,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11277739",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Kalvarij%C5%B3_turgus.jpg/960px-Kalvarij%C5%B3_turgus.jpg",
+    "w": 800,
+    "h": 519,
+    "by": "Guillaume Speurt",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kalvarij%C5%B3_turgus.jpg"
+   }
+  },
+  {
+   "id": "w26282639",
+   "name": {
+    "de": "Halės turgus",
+    "tr": "Halės turgus",
+    "en": "Halė Market"
+   },
+   "lat": 54.67337,
+   "lon": 25.28651,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 25,
+   "visit": 45,
+   "hours": "Tu-Th 07:00-18:00; Fr 07:00-19:00; Sa 07:00-18:00; Su 07:00-16:00; Mo off",
+   "week": [
+    [],
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1080
+     ]
+    ],
+    [
+     [
+      420,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11264737",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Hales_Market_-_panoramio.jpg/960px-Hales_Market_-_panoramio.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "holmsius",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hales_Market_-_panoramio.jpg"
+   }
+  },
+  {
+   "id": "w1386286056",
+   "name": {
+    "de": "Bastion der Wehrmauer von Vilnius",
+    "tr": "Vilniaus gynybinės sienos Bastėja",
+    "en": "The Bastion of the Vilnius Defence Wall"
+   },
+   "lat": 54.67709,
+   "lon": 25.29267,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://lnm.lt/muziejai/vilniaus-gynybines-sienos-basteja/",
+   "wikidata": "Q12677539",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Vilnius_%2812663951805%29.jpg/960px-Vilnius_%2812663951805%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "xorge",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vilnius_(12663951805).jpg"
+   }
+  },
+  {
+   "id": "n3629146556",
+   "name": {
+    "de": "Jono Meko vizualiųjų menų centras",
+    "tr": "Jono Meko vizualiųjų menų centras",
+    "en": "Jono Meko vizualiųjų menų centras"
+   },
+   "lat": 54.6812,
+   "lon": 25.29447,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 51,
+   "visit": 90,
+   "hours": "Tu-Fr 15:00-19:00; Sa 12:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://mekas.lt/",
+   "wikidata": "Q6272184",
+   "img": null
+  },
+  {
+   "id": "n2590470265",
+   "name": {
+    "de": "Bekešo kalnas",
+    "tr": "Bekešo kalnas",
+    "en": "Bekes Hill"
+   },
+   "lat": 54.6859,
+   "lon": 25.29836,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.vilniauspilys.lt/bekeso-kalva/",
+   "wikidata": "Q12650618",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Bekesh_Hill.jpg",
+    "w": 800,
+    "h": 640,
+    "by": "Józef Czechowicz (1819–1888)",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Bekesh_Hill.jpg"
+   }
+  },
+  {
+   "id": "n10928045131",
+   "name": {
+    "de": "Automuziejus Vilnius",
+    "tr": "Automuziejus Vilnius",
+    "en": "Automuziejus Vilnius"
+   },
+   "lat": 54.66506,
+   "lon": 25.27382,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Mo 10:00-19:00; We-Su 10:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://automuziejus.lt/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "r8724733",
+   "name": {
+    "de": "Landschaftsschutzgebiet Karoliniškės",
+    "tr": "Karoliniškių kraštovaizdžio draustinis",
+    "en": "Karoliniškės landscape nature reserve"
+   },
+   "lat": 54.69405,
+   "lon": 25.2321,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20503759",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Karolini%C5%A1ki%C5%B3_draustinis.JPG/960px-Karolini%C5%A1ki%C5%B3_draustinis.JPG",
+    "w": 800,
+    "h": 530,
+    "by": "Šarūnas Šimkus",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Karolini%C5%A1ki%C5%B3_draustinis.JPG"
+   }
+  },
+  {
+   "id": "n3472732637",
+   "name": {
+    "de": "Pamėnkalnio vila",
+    "tr": "Pamėnkalnio vila",
+    "en": "Pamėnkalnio vila"
+   },
+   "lat": 54.68614,
+   "lon": 25.27349,
+   "cats": [
+    "museum"
+   ],
+   "pop": 21,
+   "visit": 90,
+   "hours": "Mo-Fr 09:00-18:00",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.vilniusliterature.lt/pamenkalnio-vila/",
+   "wikidata": "Q4165235",
+   "img": null
+  },
+  {
+   "id": "n836234960",
+   "name": {
+    "de": "Lietuvos geležinkelių muziejus",
+    "tr": "Lietuvos geležinkelių muziejus",
+    "en": "Railway Museum of Lithuania"
+   },
+   "lat": 54.67709,
+   "lon": 25.27384,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu-Fr 09:00-18:00; Sa-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://ltg.lt/tvarumas/tvarumo-projektai/gelezinkeliu-muziejus/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1690265434",
+   "name": {
+    "de": "Stalo kalnas",
+    "tr": "Stalo kalnas",
+    "en": "Table Hill"
+   },
+   "lat": 54.68719,
+   "lon": 25.30131,
+   "cats": [
+    "history",
+    "monument",
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://piliakalniai.lt/objektai/851",
+   "wikidata": "Q16473044",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Stalo_kalnas%2C_Vilnius.jpg/960px-Stalo_kalnas%2C_Vilnius.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Andrej Kuźniečyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stalo_kalnas,_Vilnius.jpg"
+   }
+  },
+  {
+   "id": "n2335224199",
+   "name": {
+    "de": "Žaislų muziejus",
+    "tr": "Žaislų muziejus",
+    "en": "Toy museum"
+   },
+   "lat": 54.68492,
+   "lon": 25.29168,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "We-Fr 15:00-20:00; Sa-Su 11:00-16:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      900,
+      1200
+     ]
+    ],
+    [
+     [
+      900,
+      1200
+     ]
+    ],
+    [
+     [
+      900,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://zaislumuziejus.lt/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2811970427",
+   "name": {
+    "de": "Museum der Illusionen",
+    "tr": "Iliuzijų muziejus",
+    "en": "Museum of Illusions"
+   },
+   "lat": 54.67853,
+   "lon": 25.28464,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-19:00; Sa 10:00-20:00; Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.vilnil.lt/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3259752814",
+   "name": {
+    "de": "Kazio Varnelio namai-muziejus",
+    "tr": "Kazio Varnelio namai-muziejus",
+    "en": "Kazio Varnelio namai-muziejus"
+   },
+   "lat": 54.67835,
+   "lon": 25.28783,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "We-Su 10:00-16:00; Mo,Tu off",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.lnm.lt/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3459082435",
+   "name": {
+    "de": "Profesorių namas",
+    "tr": "Profesorių namas",
+    "en": "Profesorių namas"
+   },
+   "lat": 54.68603,
+   "lon": 25.27198,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu 12:00-20:00; We-Fr 09:00-18:00; Sa 10:00-15:00",
+   "week": [
+    [],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.vilniusliterature.lt/profesoriu-namas/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3461138847",
+   "name": {
+    "de": "Beatričės Haus",
+    "tr": "B. Grincevičiutės memorialinis butas-muziejus Beatričės namai",
+    "en": "Beatričė’s House"
+   },
+   "lat": 54.68974,
+   "lon": 25.27729,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu-Fr 15:00-19:00; Sa-Su 11:00-19:00",
+   "week": [
+    [],
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://bn.vilniausmuziejus.lt/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3512258776",
+   "name": {
+    "de": "Stasio Vainiūno namai-muziejus",
+    "tr": "Stasio Vainiūno namai-muziejus",
+    "en": "Stasio Vainiūno namai-muziejus"
+   },
+   "lat": 54.69079,
+   "lon": 25.27669,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://muziejai.lt/Vilnius/vainiuno_muz.htm",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3512299556",
+   "name": {
+    "de": "Lituanistikos židinys",
+    "tr": "Lituanistikos židinys",
+    "en": "Lituanistikos židinys"
+   },
+   "lat": 54.69545,
+   "lon": 25.30438,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://lki.lt/muziejus-lituanistikos-zidinys/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3512342301",
+   "name": {
+    "de": "Lietuvos aklųjų istorijos muziejus",
+    "tr": "Lietuvos aklųjų istorijos muziejus",
+    "en": "Lietuvos aklųjų istorijos muziejus"
+   },
+   "lat": 54.66986,
+   "lon": 25.25661,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://muziejai.lt/Vilnius/akluju_muziejus.htm",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3529939323",
+   "name": {
+    "de": "Vilniaus universiteto Lietuvos matematikų muziejus",
+    "tr": "Vilniaus universiteto Lietuvos matematikų muziejus",
+    "en": "Vilniaus universiteto Lietuvos matematikų muziejus"
+   },
+   "lat": 54.67513,
+   "lon": 25.27355,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.matmuziejus.mif.vu.lt/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3529939324",
+   "name": {
+    "de": "Museum für Medizingeschichte der Medizinischen Fakultät der Universität Vilnius",
+    "tr": "Vilniaus universiteto Medicinos fakulteto medicinos istorijos muziejus",
+    "en": "Museum of medical history at the Faculty of Medicine, Vilnius University"
+   },
+   "lat": 54.68252,
+   "lon": 25.25971,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Fr 8:00-17:00",
+   "week": [
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.mf.vu.lt/galimybes/muziejus",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3571601993",
+   "name": {
+    "de": "Generolo Jono Žemaičio Lietuvos karo akademijos muziejus",
+    "tr": "Generolo Jono Žemaičio Lietuvos karo akademijos muziejus",
+    "en": "Generolo Jono Žemaičio Lietuvos karo akademijos muziejus"
+   },
+   "lat": 54.70394,
+   "lon": 25.31312,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.limis.lt/muzieju-kontaktai/-/museumSearch/view/806248?page=1&rowsOnPage=0",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3571601997",
+   "name": {
+    "de": "Lietuvos radijo ir televizijos muziejus",
+    "tr": "Lietuvos radijo ir televizijos muziejus",
+    "en": "Lietuvos radijo ir televizijos muziejus"
+   },
+   "lat": 54.67767,
+   "lon": 25.24997,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Th 10:00-17:00; Fr 10:00-15:45",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      945
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://apie.lrt.lt/naudinga-informacija/muziejus",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3571602003",
+   "name": {
+    "de": "Vilniaus universiteto Zoologijos muziejus",
+    "tr": "Vilniaus universiteto Zoologijos muziejus",
+    "en": "Vilniaus universiteto Zoologijos muziejus"
+   },
+   "lat": 54.68251,
+   "lon": 25.26105,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://muziejai.lt/Vilnius/Zoologijos_muz.htm",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3629190466",
+   "name": {
+    "de": "Ivano Luckevičiaus vardo gudų muziejus",
+    "tr": "Ivano Luckevičiaus vardo gudų muziejus",
+    "en": "Ivano Luckevičiaus vardo gudų muziejus"
+   },
+   "lat": 54.67346,
+   "lon": 25.2787,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4196636053",
+   "name": {
+    "de": "Valstybės pažinimo centras",
+    "tr": "Valstybės pažinimo centras",
+    "en": "The Centre for Civil Education"
+   },
+   "lat": 54.68261,
+   "lon": 25.28394,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu-Fr 09:00-16:00; Sa,Su 11:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://pazinkvalstybe.lt",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4260300589",
+   "name": {
+    "de": "Vilniaus grafikos meno centras",
+    "tr": "Vilniaus grafikos meno centras",
+    "en": "Vilniaus grafikos meno centras"
+   },
+   "lat": 54.68135,
+   "lon": 25.29102,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Fr 11:00-18:00; Sa 11:00-15:00",
+   "week": [
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      900
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.graphic.lt/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4896973081",
+   "name": {
+    "de": "Aštuonių klevų ratas Vileišių sodyboje",
+    "tr": "Aštuonių klevų ratas Vileišių sodyboje",
+    "en": "Aštuonių klevų ratas Vileišių sodyboje"
+   },
+   "lat": 54.6949,
+   "lon": 25.30534,
+   "cats": [
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18737338",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/A%C5%A1tuoni%C5%B3_klev%C5%B3_ratas.JPG/960px-A%C5%A1tuoni%C5%B3_klev%C5%B3_ratas.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Vilensija",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A%C5%A1tuoni%C5%B3_klev%C5%B3_ratas.JPG"
+   }
+  },
+  {
+   "id": "n5573151294",
+   "name": {
+    "de": "Šnipiškių bunkeriai",
+    "tr": "Šnipiškių bunkeriai",
+    "en": "Šnipiškės bunkers"
+   },
+   "lat": 54.70523,
+   "lon": 25.26577,
+   "cats": [
+    "monument"
+   ],
+   "pop": 17,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20504446",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Snipiskiu-bunkeriai2016_01.jpg/960px-Snipiskiu-bunkeriai2016_01.jpg",
+    "w": 800,
+    "h": 436,
+    "by": "Anaiptol",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Snipiskiu-bunkeriai2016_01.jpg"
+   }
+  },
+  {
+   "id": "n5649497180",
+   "name": {
+    "de": "Ekspozicija „Tuskulėnų dvaro paslaptys“",
+    "tr": "Ekspozicija „Tuskulėnų dvaro paslaptys“",
+    "en": "Ekspozicija „Tuskulėnų dvaro paslaptys“"
+   },
+   "lat": 54.69677,
+   "lon": 25.30188,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "We-Sa 10:00-18:00; Su 10:00-17:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://genocid.lt/tuskulenai/lt/1453/a/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6449265034",
+   "name": {
+    "de": "Vandentiekio istorijos muziejus",
+    "tr": "Vandentiekio istorijos muziejus",
+    "en": "Waterworks History Museum"
+   },
+   "lat": 54.68292,
+   "lon": 25.29578,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.vilniusgo.lt/2018/10/04/vandentiekio-istorijos-muziejus/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12008087515",
+   "name": {
+    "de": "Vingriai",
+    "tr": "Vingriai",
+    "en": "Vingriai"
+   },
+   "lat": 54.67712,
+   "lon": 25.27892,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 17,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q117542354",
+   "img": null
+  },
+  {
+   "id": "n12016532952",
+   "name": {
+    "de": "Lietuvos kulinarinio paveldo muziejus",
+    "tr": "Lietuvos kulinarinio paveldo muziejus",
+    "en": "Lietuvos kulinarinio paveldo muziejus"
+   },
+   "lat": 54.67994,
+   "lon": 25.29044,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Th 11:00-15:00",
+   "week": [
+    [
+     [
+      660,
+      900
+     ]
+    ],
+    [
+     [
+      660,
+      900
+     ]
+    ],
+    [
+     [
+      660,
+      900
+     ]
+    ],
+    [
+     [
+      660,
+      900
+     ]
+    ],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://culinarymuseumvilnius.lt/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w24610695",
+   "name": {
+    "de": "Reformatų parkas",
+    "tr": "Reformatų parkas",
+    "en": "Reformers Square"
+   },
+   "lat": 54.68154,
+   "lon": 25.27604,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20504339",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Reformatu_square_in_Vilnius_%288123278437%29.jpg/960px-Reformatu_square_in_Vilnius_%288123278437%29.jpg",
+    "w": 800,
+    "h": 1170,
+    "by": "Guillaume Speurt from Vilnius, Lithuania",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Reformatu_square_in_Vilnius_(8123278437).jpg"
+   }
+  },
+  {
+   "id": "w25963457",
+   "name": {
+    "de": "Žemaitės skv.",
+    "tr": "Žemaitės skv.",
+    "en": "Žemaite Square"
+   },
+   "lat": 54.68847,
+   "lon": 25.27413,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q25494573",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/%C5%BDemait%C4%97_Square%2C_Vilnius%2C_April_2015_%2801%29.JPG/960px-%C5%BDemait%C4%97_Square%2C_Vilnius%2C_April_2015_%2801%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Ardfern",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C5%BDemait%C4%97_Square,_Vilnius,_April_2015_(01).JPG"
+   }
+  },
+  {
+   "id": "w26282658",
+   "name": {
+    "de": "Šv. Juozapo a.",
+    "tr": "Šv. Juozapo a.",
+    "en": "Šv. Juozapo a."
+   },
+   "lat": 54.67563,
+   "lon": 25.28564,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q25494568",
+   "img": null
+  },
+  {
+   "id": "w29360548",
+   "name": {
+    "de": "S. Moniuškos skveras",
+    "tr": "S. Moniuškos skveras",
+    "en": "S. Moniuškos skveras"
+   },
+   "lat": 54.68212,
+   "lon": 25.28053,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q25494546",
+   "img": null
+  },
+  {
+   "id": "w235201882",
+   "name": {
+    "de": "Medinės architektūros muziejus",
+    "tr": "Medinės architektūros muziejus",
+    "en": "Medinės architektūros muziejus"
+   },
+   "lat": 54.68224,
+   "lon": 25.31146,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu-Sa 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://mmam.lt/",
+   "wikidata": "Q115439725",
+   "img": null
+  },
+  {
+   "id": "w338481681",
+   "name": {
+    "de": "Šv. Faustinos namelis",
+    "tr": "Šv. Faustinos namelis",
+    "en": "Šv. Faustinos namelis"
+   },
+   "lat": 54.7052,
+   "lon": 25.31814,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://cityofmercy.lt/en_GB/objektai/sv-faustinos-namelis/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "r3254972",
+   "name": {
+    "de": "Sapiegų rūmų parkas",
+    "tr": "Sapiegų rūmų parkas",
+    "en": "Sapieha Palace Park"
+   },
+   "lat": 54.6992,
+   "lon": 25.31131,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20503996",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Sapieg%C5%B3_r%C5%ABm%C5%B3_parkas_2018.jpg/960px-Sapieg%C5%B3_r%C5%ABm%C5%B3_parkas_2018.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Dubysa",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sapieg%C5%B3_r%C5%ABm%C5%B3_parkas_2018.jpg"
+   }
+  },
+  {
+   "id": "r6598072",
+   "name": {
+    "de": "P. Cvirkos a.",
+    "tr": "P. Cvirkos a.",
+    "en": "Petro Cvirkos Square"
+   },
+   "lat": 54.6842,
+   "lon": 25.2761,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q25494547",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Cvirkos_by_Augustas_Didzgalvis.jpg/960px-Cvirkos_by_Augustas_Didzgalvis.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Augustas Didžgalvis",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cvirkos_by_Augustas_Didzgalvis.jpg"
+   }
+  },
+  {
+   "id": "w738932087",
+   "name": {
+    "de": "Šv. Jackaus koplytėlė",
+    "tr": "Šv. Jackaus koplytėlė",
+    "en": "Šv. Jackaus koplytėlė"
+   },
+   "lat": 54.68078,
+   "lon": 25.26185,
+   "cats": [
+    "monument"
+   ],
+   "pop": 14,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?lang=lt&MC=287",
+   "wikidata": "Q4507623",
+   "img": null
+  },
+  {
+   "id": "n1690265435",
+   "name": {
+    "de": "Gedimino kapo kalnas",
+    "tr": "Gedimino kapo kalnas",
+    "en": "Hill of Gediminas's Grave"
+   },
+   "lat": 54.68478,
+   "lon": 25.30296,
+   "cats": [
+    "history",
+    "monument",
+    "park",
+    "nature"
+   ],
+   "pop": 11,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://piliakalniai.lt/objektai/750",
+   "wikidata": "Q31199241",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Gedimino_kapo_kalnas._%D0%93%D0%B0%D1%80%D0%B0_%D0%9C%D0%B0%D0%B3%D1%96%D0%BB%D0%B0_%D0%93%D0%B5%D0%B4%D1%8B%D0%BC%D1%96%D0%BD%D0%B0_-_panoramio.jpg/960px-Gedimino_kapo_kalnas._%D0%93%D0%B0%D1%80%D0%B0_%D0%9C%D0%B0%D0%B3%D1%96%D0%BB%D0%B0_%D0%93%D0%B5%D0%B4%D1%8B%D0%BC%D1%96%D0%BD%D0%B0_-_panoramio.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Andrej Kuźniečyk",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gedimino_kapo_kalnas._%D0%93%D0%B0%D1%80%D0%B0_%D0%9C%D0%B0%D0%B3%D1%96%D0%BB%D0%B0_%D0%93%D0%B5%D0%B4%D1%8B%D0%BC%D1%96%D0%BD%D0%B0_-_panoramio.jpg"
+   }
+  },
+  {
+   "id": "w8018413",
+   "name": {
+    "de": "Malkų turgaus skveras",
+    "tr": "Malkų turgaus skveras",
+    "en": "Malkų turgaus skveras"
+   },
+   "lat": 54.67818,
+   "lon": 25.27824,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 6,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20504127",
+   "img": null
+  },
+  {
+   "id": "n31319735",
+   "name": {
+    "de": "Frank Zappa",
+    "tr": "Frank Zappa",
+    "en": "Frank Zappa memorial"
+   },
+   "lat": 54.683,
+   "lon": 25.2759,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q110468664",
+   "img": null
+  },
+  {
+   "id": "n477399208",
+   "name": {
+    "de": "Aussichtsspunkt Subačius",
+    "tr": "Subačiaus g. apžvalgos aikštelė",
+    "en": "Subačiaus g. apžvalgos aikštelė"
+   },
+   "lat": 54.67757,
+   "lon": 25.30023,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.vilnius-tourism.lt/turizmas/lankytinos-vietos/panoramos/subaciaus-gatves-apzvalgos-aikstele/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n674111736",
+   "name": {
+    "de": "Barbakano apžvalgos aikštelė",
+    "tr": "Barbakano apžvalgos aikštelė",
+    "en": "Barbakano apžvalgos aikštelė"
+   },
+   "lat": 54.67737,
+   "lon": 25.29396,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1416904471",
+   "name": {
+    "de": "Altanos kalno regykla",
+    "tr": "Altanos kalno regykla",
+    "en": "Altanos kalno regykla"
+   },
+   "lat": 54.68333,
+   "lon": 25.30049,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1731566102",
+   "name": {
+    "de": "Vilniaus senamiesčio vaizdas",
+    "tr": "Vilniaus senamiesčio vaizdas",
+    "en": "Vilniaus senamiesčio vaizdas"
+   },
+   "lat": 54.67846,
+   "lon": 25.2745,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2022625859",
+   "name": {
+    "de": "Terasa",
+    "tr": "Terasa",
+    "en": "Terasa"
+   },
+   "lat": 54.6955,
+   "lon": 25.27378,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2470948927",
+   "name": {
+    "de": "Miesto panorama",
+    "tr": "Miesto panorama",
+    "en": "Miesto panorama"
+   },
+   "lat": 54.70638,
+   "lon": 25.25612,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3169074463",
+   "name": {
+    "de": "Riverfront terasa",
+    "tr": "Riverfront terasa",
+    "en": "Riverfront terasa"
+   },
+   "lat": 54.69505,
+   "lon": 25.25992,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4340144872",
+   "name": {
+    "de": "Tauro kalno panorama",
+    "tr": "Tauro kalno panorama",
+    "en": "Tauro kalno panorama"
+   },
+   "lat": 54.68574,
+   "lon": 25.26909,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n9825526067",
+   "name": {
+    "de": "Čiurlionio gatvės regykla",
+    "tr": "Čiurlionio gatvės regykla",
+    "en": "Čiurlionio gatvės regykla"
+   },
+   "lat": 54.68332,
+   "lon": 25.25486,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w487135883",
+   "name": {
+    "de": "Chiune Sugihara Sakura-Park",
+    "tr": "Č. Sugiharos sakurų parkas",
+    "en": "Chiune Sugihara Sakura Park"
+   },
+   "lat": 54.69584,
+   "lon": 25.2713,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q52194860",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/LTU-VNO_Sugihara_Park_sakura_cherry_trees_2022.jpg/960px-LTU-VNO_Sugihara_Park_sakura_cherry_trees_2022.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Q8682",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:LTU-VNO_Sugihara_Park_sakura_cherry_trees_2022.jpg"
+   }
+  }
+ ],
+ "fingerprint": "cffa034f5ce9",
+ "updated": "2026-11-29"
+}

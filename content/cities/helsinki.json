@@ -1,0 +1,5852 @@
+{
+ "slug": "helsinki",
+ "country": "FI",
+ "tz": "Europe/Helsinki",
+ "demo": false,
+ "name": {
+  "de": "Helsinki",
+  "tr": "Helsinki",
+  "en": "Helsinki"
+ },
+ "center": [
+  60.1748,
+  24.9426
+ ],
+ "pois": [
+  {
+   "id": "r1622785",
+   "name": {
+    "de": "Suomenlinna",
+    "tr": "Suomenlinna",
+    "en": "Fortress of Suomenlinna"
+   },
+   "lat": 60.14464,
+   "lon": 24.97956,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 100,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1292442",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Suomenlinna.jpg/960px-Suomenlinna.jpg",
+    "w": 800,
+    "h": 601,
+    "by": "Michal Pise, Michal.Pise",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Suomenlinna.jpg"
+   }
+  },
+  {
+   "id": "n4371604494",
+   "name": {
+    "de": "Dom von Helsinki",
+    "tr": "Helsinki Katedrali",
+    "en": "The Crypt of the Helsinki Cathedral"
+   },
+   "lat": 60.17068,
+   "lon": 24.95211,
+   "cats": [
+    "monument"
+   ],
+   "pop": 98,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://helsingintuomiokirkko.fi/index/cafekrypta.html",
+   "wikidata": "Q738015",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Lutheran_Cathedral_Helsinki.jpg/960px-Lutheran_Cathedral_Helsinki.jpg",
+    "w": 800,
+    "h": 890,
+    "by": "Hans Hillewaert",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lutheran_Cathedral_Helsinki.jpg"
+   }
+  },
+  {
+   "id": "w8033120",
+   "name": {
+    "de": "Ateneum",
+    "tr": "Ateneum (müze)",
+    "en": "Ateneum"
+   },
+   "lat": 60.17002,
+   "lon": 24.94407,
+   "cats": [
+    "art"
+   ],
+   "pop": 86,
+   "visit": 75,
+   "hours": "Tu 10:00-18:00; We-Th 10:00-20:00; Fr 10:00-18:00; Sa-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://ateneum.fi/",
+   "wikidata": "Q754507",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Art_museum_Ateneum_in_Kluuvi%2C_Helsinki%2C_Finland%2C_2014.jpg/960px-Art_museum_Ateneum_in_Kluuvi%2C_Helsinki%2C_Finland%2C_2014.jpg",
+    "w": 800,
+    "h": 545,
+    "by": "Finnish National Gallery",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Art_museum_Ateneum_in_Kluuvi,_Helsinki,_Finland,_2014.jpg"
+   }
+  },
+  {
+   "id": "r6635",
+   "name": {
+    "de": "Finnisches Nationalmuseum",
+    "tr": "Finlandiya Ulusal Müzesi",
+    "en": "The National Museum of Finland"
+   },
+   "lat": 60.17496,
+   "lon": 24.9316,
+   "cats": [
+    "museum"
+   ],
+   "pop": 84,
+   "visit": 90,
+   "hours": "off \"Closed until 2027\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.kansallismuseo.fi/",
+   "wikidata": "Q1418136",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/FinlandNationalMuseum.jpg/960px-FinlandNationalMuseum.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "No machine-readable author provided. Thermos assumed (based on copyright claims)",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:FinlandNationalMuseum.jpg"
+   }
+  },
+  {
+   "id": "w124143121",
+   "name": {
+    "de": "Temppeliaukio-Kirche",
+    "tr": "Temppeliaukio Kilisesi",
+    "en": "Temppeliaukio Church"
+   },
+   "lat": 60.17297,
+   "lon": 24.9252,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 89,
+   "visit": 30,
+   "hours": "Mo,We-Fr 09:00-17:00; Tu,Su 12:00-17:00; Sa 09:00-11:45,12:45-13:15,14:15-14:45,15:45-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      705
+     ],
+     [
+      765,
+      795
+     ],
+     [
+      855,
+      885
+     ],
+     [
+      945,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.temppeliaukionkirkko.fi/",
+   "wikidata": "Q1132809",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Temppeliaukio_Church_3.jpg/960px-Temppeliaukio_Church_3.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Pertsaboy",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Temppeliaukio_Church_3.jpg"
+   }
+  },
+  {
+   "id": "w15242921",
+   "name": {
+    "de": "Uspenski-Kathedrale",
+    "tr": "Uspenski Katedrali",
+    "en": "Uspenski Cathedral"
+   },
+   "lat": 60.16846,
+   "lon": 24.95995,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 87,
+   "visit": 30,
+   "hours": "Tu-Fr 09:30-16:00; Sa 10:00-15:00; Su 12:00-15:00",
+   "week": [
+    [],
+    [
+     [
+      570,
+      960
+     ]
+    ],
+    [
+     [
+      570,
+      960
+     ]
+    ],
+    [
+     [
+      570,
+      960
+     ]
+    ],
+    [
+     [
+      570,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ],
+    [
+     [
+      720,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://hos.fi/fi/uspenskin-katedraali",
+   "wikidata": "Q1355001",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/11-07-31-helsinki-by-RalfR-135.jpg/960px-11-07-31-helsinki-by-RalfR-135.jpg",
+    "w": 800,
+    "h": 800,
+    "by": "Ralf Roletschek (talk) - Fahrradtechnik auf fahrradmonteur.de",
+    "lic": "FAL",
+    "page": "https://commons.wikimedia.org/wiki/File:11-07-31-helsinki-by-RalfR-135.jpg"
+   }
+  },
+  {
+   "id": "n25290864",
+   "name": {
+    "de": "Sibelius-Denkmal",
+    "tr": "Sibelius Anıtı",
+    "en": "Sibelius Monument"
+   },
+   "lat": 60.18203,
+   "lon": 24.91342,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 85,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.hamhelsinki.fi/veistos/sibelius-monumentti/",
+   "wikidata": "Q2584017",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Sibelius-monumentin-paljastus.jpg/960px-Sibelius-monumentin-paljastus.jpg",
+    "w": 800,
+    "h": 812,
+    "by": "Aarne Tynnilä / Pietinen Mainosvalokuvaamo",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Sibelius-monumentin-paljastus.jpg"
+   }
+  },
+  {
+   "id": "w22467530",
+   "name": {
+    "de": "Henrik-Kathedrale",
+    "tr": "Aziz Henry Katedrali",
+    "en": "St. Henry's Cathedral"
+   },
+   "lat": 60.15918,
+   "lon": 24.95436,
+   "cats": [
+    "religion"
+   ],
+   "pop": 78,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://henrik.katolinen.fi/",
+   "wikidata": "Q31204",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Saint_Henry%27s_Cathedral_Helsinki_2.jpg/960px-Saint_Henry%27s_Cathedral_Helsinki_2.jpg",
+    "w": 800,
+    "h": 691,
+    "by": "Saint_Henry's_Cathedral_Helsinki.jpg: Tomisti derivative work: Rabanus Flavus (t",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Saint_Henry%27s_Cathedral_Helsinki_2.jpg"
+   }
+  },
+  {
+   "id": "r2123871",
+   "name": {
+    "de": "Präsidentenpalais",
+    "tr": "Cumhurbaşkanlığı Sarayı (Finlandiya)",
+    "en": "Presidential Palace"
+   },
+   "lat": 60.16843,
+   "lon": 24.95631,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 81,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q608346",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Helsinki_Presidential_Palace_02.jpg/960px-Helsinki_Presidential_Palace_02.jpg",
+    "w": 800,
+    "h": 520,
+    "by": "Ad Meskens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Helsinki_Presidential_Palace_02.jpg"
+   }
+  },
+  {
+   "id": "w89323894",
+   "name": {
+    "de": "Tamminiemi",
+    "tr": "Tamminiemi",
+    "en": "Tamminiemi"
+   },
+   "lat": 60.18949,
+   "lon": 24.88311,
+   "cats": [
+    "museum"
+   ],
+   "pop": 74,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.kansallismuseo.fi/fi/tamminiemi",
+   "wikidata": "Q2459334",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Tamminiemi_%2815950987534%29.jpg/960px-Tamminiemi_%2815950987534%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Jukka from HELSINKI, Finland",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tamminiemi_(15950987534).jpg"
+   }
+  },
+  {
+   "id": "w457948795",
+   "name": {
+    "de": "Kauppatori",
+    "tr": "Pazar Meydanı (Helsinki)",
+    "en": "Market Square"
+   },
+   "lat": 60.16719,
+   "lon": 24.95433,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 75,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q541933",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Market_Square_in_Helsinki%2C_Finland%2C_2024_May.jpg/960px-Market_Square_in_Helsinki%2C_Finland%2C_2024_May.jpg",
+    "w": 800,
+    "h": 509,
+    "by": "Tuula Sipilä",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Market_Square_in_Helsinki,_Finland,_2024_May.jpg"
+   }
+  },
+  {
+   "id": "r20999637",
+   "name": {
+    "de": "Esplanadi",
+    "tr": "Esplanadi Parkı",
+    "en": "Esplanadi Park"
+   },
+   "lat": 60.16746,
+   "lon": 24.94755,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 75,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1368319",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Statue_of_Johan_Ludvig_Runeberg_in_Helsinki_-_DSC03903.JPG/960px-Statue_of_Johan_Ludvig_Runeberg_in_Helsinki_-_DSC03903.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Daderot",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Johan_Ludvig_Runeberg_in_Helsinki_-_DSC03903.JPG"
+   }
+  },
+  {
+   "id": "w89533459",
+   "name": {
+    "de": "Eduskuntatalo",
+    "tr": "Eduskuntatalo",
+    "en": "Parliament House"
+   },
+   "lat": 60.17254,
+   "lon": 24.93294,
+   "cats": [
+    "monument"
+   ],
+   "pop": 78,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.eduskunta.fi/FI/tietoaeduskunnasta/eduskunnan_talot_ja_taide/Sivut/default.aspx",
+   "wikidata": "Q2744984",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Helsinki_July_2013-21.jpg/960px-Helsinki_July_2013-21.jpg",
+    "w": 800,
+    "h": 502,
+    "by": "Alvesgaspar",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Helsinki_July_2013-21.jpg"
+   }
+  },
+  {
+   "id": "w20013689",
+   "name": {
+    "de": "Kirche von Kallio",
+    "tr": "Kallio Kilisesi",
+    "en": "Kallio Church"
+   },
+   "lat": 60.18427,
+   "lon": 24.94936,
+   "cats": [
+    "religion"
+   ],
+   "pop": 73,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.helsinginkirkot.fi/fi/kirkot/kallion-kirkko",
+   "wikidata": "Q2981697",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/Kallio_church%2C_Helsinki_2004-06.jpg",
+    "w": 800,
+    "h": 1140,
+    "by": "Jonik",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kallio_church,_Helsinki_2004-06.jpg"
+   }
+  },
+  {
+   "id": "n1373284808",
+   "name": {
+    "de": "Kriegsmuseum",
+    "tr": "Sotamuseon Maneesi",
+    "en": "Military Museum"
+   },
+   "lat": 60.14577,
+   "lon": 24.98896,
+   "cats": [
+    "museum"
+   ],
+   "pop": 70,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.suomenlinna.fi/",
+   "wikidata": "Q283140",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Sotamuseon_Maneesi.jpg/960px-Sotamuseon_Maneesi.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Kuusim",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sotamuseon_Maneesi.jpg"
+   }
+  },
+  {
+   "id": "w123034962",
+   "name": {
+    "de": "Vesikko",
+    "tr": "Vesikko",
+    "en": "Vesikko"
+   },
+   "lat": 60.14256,
+   "lon": 24.9896,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 77,
+   "visit": 90,
+   "hours": "May-Sep Mo-Su 11:00-18:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://sotamuseo.fi/sukellusvene-vesikko",
+   "wikidata": "Q1312530",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Vesikkoa.jpg/960px-Vesikkoa.jpg",
+    "w": 800,
+    "h": 243,
+    "by": "Unknown authorUnknown author",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Vesikkoa.jpg"
+   }
+  },
+  {
+   "id": "w123901485",
+   "name": {
+    "de": "Johanniskirche",
+    "tr": "Johanneskyrkan",
+    "en": "St. John's Church"
+   },
+   "lat": 60.16183,
+   "lon": 24.94506,
+   "cats": [
+    "religion"
+   ],
+   "pop": 74,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.helsingforsforsamlingar.fi/index/forsamlingar/johannes.html",
+   "wikidata": "Q1698940",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Johanneksen_kirkko_Johannes_church_crop.jpg/960px-Johanneksen_kirkko_Johannes_church_crop.jpg",
+    "w": 800,
+    "h": 1181,
+    "by": "Jisis",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Johanneksen_kirkko_Johannes_church_crop.jpg"
+   }
+  },
+  {
+   "id": "w1057110311",
+   "name": {
+    "de": "Korkeasaari Zoo",
+    "tr": "Korkeasaari Hayvanat Bahçesi",
+    "en": "Korkeasaari Zoo"
+   },
+   "lat": 60.17457,
+   "lon": 24.98609,
+   "cats": [
+    "park"
+   ],
+   "pop": 71,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.korkeasaari.fi/",
+   "wikidata": "Q220045",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Helsinki_2009_PD_0257.JPG/960px-Helsinki_2009_PD_0257.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Bin im Garten",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Helsinki_2009_PD_0257.JPG"
+   }
+  },
+  {
+   "id": "w185401488",
+   "name": {
+    "de": "Kamppi-Kapelle",
+    "tr": "Kampin kappeli",
+    "en": "Kamppi Chapel"
+   },
+   "lat": 60.16945,
+   "lon": 24.93592,
+   "cats": [
+    "religion"
+   ],
+   "pop": 72,
+   "visit": 30,
+   "hours": "Mo,Su off; Tu-Fr 08:00-20:00; Sa 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.kampinkappeli.fi/",
+   "wikidata": "Q322921",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Kamppi_Chapel_2020.jpg/960px-Kamppi_Chapel_2020.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Vadelmavene",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kamppi_Chapel_2020.jpg"
+   }
+  },
+  {
+   "id": "w495923233",
+   "name": {
+    "de": "Sinebrychoff-Kunstmuseum",
+    "tr": "Sinebrychoffin taidemuseo",
+    "en": "Sinebrychoff Art Museum"
+   },
+   "lat": 60.16253,
+   "lon": 24.93254,
+   "cats": [
+    "art"
+   ],
+   "pop": 68,
+   "visit": 75,
+   "hours": "Mo off; Tu,Th-Fr 11:00-18:00; We 10:00-20:00; Sa-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.sinebrychoffintaidemuseo.fi/",
+   "wikidata": "Q1393952",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sinebrychoffin_taidemuseo.jpg/960px-Sinebrychoffin_taidemuseo.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Samuli Lintula",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Sinebrychoffin_taidemuseo.jpg"
+   }
+  },
+  {
+   "id": "n4723948808",
+   "name": {
+    "de": "Stadtmuseum Helsinki",
+    "tr": "Helsingin kaupunginmuseo",
+    "en": "Helsinki City Museum"
+   },
+   "lat": 60.16876,
+   "lon": 24.95403,
+   "cats": [
+    "museum"
+   ],
+   "pop": 66,
+   "visit": 90,
+   "hours": "Mo-Fr 11:00-19:00; Sa-Su 11:00-17:00",
+   "week": [
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.helsinginkaupunginmuseo.fi/",
+   "wikidata": "Q2031357",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Kaupunginmuseo2.jpg/960px-Kaupunginmuseo2.jpg",
+    "w": 800,
+    "h": 513,
+    "by": "Laurakakkonen",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kaupunginmuseo2.jpg"
+   }
+  },
+  {
+   "id": "w123525345",
+   "name": {
+    "de": "Alte Kirche",
+    "tr": "Vanha kirkko",
+    "en": "Helsinki Old Church"
+   },
+   "lat": 60.16641,
+   "lon": 24.93929,
+   "cats": [
+    "religion"
+   ],
+   "pop": 67,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.helsinginseurakunnat.fi/seurakunnat/tuomiokirkkoseurakunta/yhteystiedot_0/kirkot/vanhakirkko.html",
+   "wikidata": "Q435712",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/I.K._Inha%2C_Helsinki_d2005_132_645_%2816185284757%29.jpg/960px-I.K._Inha%2C_Helsinki_d2005_132_645_%2816185284757%29.jpg",
+    "w": 800,
+    "h": 599,
+    "by": "I. K. Inha",
+    "lic": "No restrictions",
+    "page": "https://commons.wikimedia.org/wiki/File:I.K._Inha,_Helsinki_d2005_132_645_(16185284757).jpg"
+   }
+  },
+  {
+   "id": "w123832057",
+   "name": {
+    "de": "Mikael Agricola kirche",
+    "tr": "Mikael Agricolan kirkko",
+    "en": "Mikael Agricola Church"
+   },
+   "lat": 60.15835,
+   "lon": 24.93879,
+   "cats": [
+    "religion"
+   ],
+   "pop": 66,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.helsinginseurakunnat.fi/seurakunnat/tuomiokirkkoseurakunta/yhteystiedot_0/kirkot/mikaelagricolankirkko.html",
+   "wikidata": "Q3068506",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Helsinki_Mikael_Agricola_church.jpg/960px-Helsinki_Mikael_Agricola_church.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Tomisti",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Helsinki_Mikael_Agricola_church.jpg"
+   }
+  },
+  {
+   "id": "w481680523",
+   "name": {
+    "de": "Helsingin synagoga",
+    "tr": "Helsingin synagoga",
+    "en": "Helsinki Synagogue"
+   },
+   "lat": 60.16759,
+   "lon": 24.92857,
+   "cats": [
+    "religion"
+   ],
+   "pop": 66,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2614280",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Helsingin_synagoga_-_G39087_-_hkm.HKMS000005-km0000p68w.jpg/960px-Helsingin_synagoga_-_G39087_-_hkm.HKMS000005-km0000p68w.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Matti Similä",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Helsingin_synagoga_-_G39087_-_hkm.HKMS000005-km0000p68w.jpg"
+   }
+  },
+  {
+   "id": "n60072165",
+   "name": {
+    "de": "Kristuskyrkan",
+    "tr": "Kristuskyrkan",
+    "en": "Kristuskyrkan"
+   },
+   "lat": 60.17592,
+   "lon": 24.92727,
+   "cats": [
+    "religion"
+   ],
+   "pop": 58,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://helsingfors.metodistkyrkan.fi/",
+   "wikidata": "Q10549299",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/KristusKyrkanHelsinki.jpg/960px-KristusKyrkanHelsinki.jpg",
+    "w": 800,
+    "h": 1550,
+    "by": "Thermos",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:KristusKyrkanHelsinki.jpg"
+   }
+  },
+  {
+   "id": "w22562853",
+   "name": {
+    "de": "Mannerheim-museo",
+    "tr": "Mannerheim-museo",
+    "en": "Mannerheim Museum"
+   },
+   "lat": 60.15887,
+   "lon": 24.96047,
+   "cats": [
+    "museum"
+   ],
+   "pop": 67,
+   "visit": 90,
+   "hours": "Fr-Su 11:00-17:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mannerheim-museo.fi/",
+   "wikidata": "Q3741344",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Mannerheim_Museum.jpg/960px-Mannerheim_Museum.jpg",
+    "w": 800,
+    "h": 598,
+    "by": "Tomisti",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mannerheim_Museum.jpg"
+   }
+  },
+  {
+   "id": "w117426288",
+   "name": {
+    "de": "Suomenlinna Kirche",
+    "tr": "Suomenlinnan kirkko",
+    "en": "Suomenlinna Church"
+   },
+   "lat": 60.14786,
+   "lon": 24.98637,
+   "cats": [
+    "religion"
+   ],
+   "pop": 64,
+   "visit": 30,
+   "hours": "Jun-Aug Mo-Su 10:00-16:00; Sep-May We 11:30-13:30; Sep-May Th-Tu 12:00-16:00",
+   "week": [
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      690,
+      810
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.helsinginkirkot.fi/fi/kirkot/suomenlinnan-kirkko",
+   "wikidata": "Q3100829",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Visit-suomi-2009-05-by-RalfR-167.jpg/960px-Visit-suomi-2009-05-by-RalfR-167.jpg",
+    "w": 800,
+    "h": 1203,
+    "by": "Ralf Roletschek",
+    "lic": "GFDL 1.2",
+    "page": "https://commons.wikimedia.org/wiki/File:Visit-suomi-2009-05-by-RalfR-167.jpg"
+   }
+  },
+  {
+   "id": "w208985860",
+   "name": {
+    "de": "Helsingin keskuspuisto",
+    "tr": "Helsinki Merkez Parkı",
+    "en": "Helsinki Central Park"
+   },
+   "lat": 60.23439,
+   "lon": 24.93293,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 63,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://citynature.eu/fi/kohde/keskuspuisto/",
+   "wikidata": "Q3041034",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Helsingin_keskuspuisto_in_Laakso_2022-09-19_09.jpg/960px-Helsingin_keskuspuisto_in_Laakso_2022-09-19_09.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Leonhard Lenz",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Helsingin_keskuspuisto_in_Laakso_2022-09-19_09.jpg"
+   }
+  },
+  {
+   "id": "n606949808",
+   "name": {
+    "de": "Tiedemuseo Liekki",
+    "tr": "Tiedemuseo Liekki",
+    "en": "Helsinki University Museum Flame"
+   },
+   "lat": 60.16973,
+   "lon": 24.94955,
+   "cats": [
+    "museum"
+   ],
+   "pop": 58,
+   "visit": 90,
+   "hours": "Mo,Su off; Tu-We,Fr-Sa 12:00-16:00; Th 12:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      1200
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    [
+     [
+      720,
+      960
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.helsinki.fi/fi/tiedemuseo-liekki/tiedemuseo-liekin-nayttelykeskus",
+   "wikidata": "Q3329065",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Helsinki_University_Museum.jpg/960px-Helsinki_University_Museum.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Welshentag",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Helsinki_University_Museum.jpg"
+   }
+  },
+  {
+   "id": "n1381017823",
+   "name": {
+    "de": "Naturhistorisches Museum",
+    "tr": "Luonnontieteellinen museo",
+    "en": "Natural History Museum"
+   },
+   "lat": 60.17144,
+   "lon": 24.93122,
+   "cats": [
+    "museum"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": "Su 10:00-16:00; Sa 10:00-18:00; Tu-Fr 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.luomus.fi/",
+   "wikidata": "Q3330830",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Luonnontieteellinen_museo_2020.jpg/960px-Luonnontieteellinen_museo_2020.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Vadelmavene",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Luonnontieteellinen_museo_2020.jpg"
+   }
+  },
+  {
+   "id": "w27705480",
+   "name": {
+    "de": "Alvar Aallon Ateljee",
+    "tr": "Alvar Aallon Ateljee",
+    "en": "Studio Aalto"
+   },
+   "lat": 60.19819,
+   "lon": 24.86952,
+   "cats": [
+    "museum"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q17380008",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Studio_Aalto_exterior_2014.jpg/960px-Studio_Aalto_exterior_2014.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Trogain",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Studio_Aalto_exterior_2014.jpg"
+   }
+  },
+  {
+   "id": "w122869880",
+   "name": {
+    "de": "Kaisaniemen puisto",
+    "tr": "Kaisaniemenpuisto",
+    "en": "Kaisaniemi Park"
+   },
+   "lat": 60.17497,
+   "lon": 24.94571,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 62,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3062877",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Kaisaniemen_puisto_%28panoraama%29.jpg/960px-Kaisaniemen_puisto_%28panoraama%29.jpg",
+    "w": 800,
+    "h": 197,
+    "by": "No machine-readable author provided. Lumijaguaari assumed (based on copyright cl",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Kaisaniemen_puisto_(panoraama).jpg"
+   }
+  },
+  {
+   "id": "n11734288431",
+   "name": {
+    "de": "Pyhien lapsimarttyyrien Pistiksen, Elpiksen, Agapen ja heidän äitinsä Sofian kirkko",
+    "tr": "Pyhien lapsimarttyyrien Pistiksen, Elpiksen, Agapen ja heidän äitinsä Sofian kirkko",
+    "en": "Pyhien lapsimarttyyrien Pistiksen, Elpiksen, Agapen ja heidän äitinsä Sofian kirkko"
+   },
+   "lat": 60.18987,
+   "lon": 24.96512,
+   "cats": [
+    "religion"
+   ],
+   "pop": 73,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.hos.fi/kirkot/helenan-vanhainkodin-kirkko/?area=all&church=Hoiva-%20ja%20palvelukoti%20Helenan%20kirkko&month=03",
+   "wikidata": "Q752470",
+   "img": null
+  },
+  {
+   "id": "w23233917",
+   "name": {
+    "de": "Ratikkamuseo",
+    "tr": "Ratikkamuseo",
+    "en": "Tram Museum"
+   },
+   "lat": 60.18405,
+   "lon": 24.92051,
+   "cats": [
+    "museum"
+   ],
+   "pop": 35,
+   "visit": 90,
+   "hours": "Mo-Su 11:00-17:00",
+   "week": [
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://trammuseum.fi/",
+   "wikidata": "Q11890140",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Ratikkamuseo_2025-9-Marit_Henriksson.jpg/960px-Ratikkamuseo_2025-9-Marit_Henriksson.jpg",
+    "w": 800,
+    "h": 689,
+    "by": "Marit Henriksson",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ratikkamuseo_2025-9-Marit_Henriksson.jpg"
+   }
+  },
+  {
+   "id": "w123811631",
+   "name": {
+    "de": "Tähtitorninvuori",
+    "tr": "Tähtitorninvuori",
+    "en": "Tähtitorninvuori"
+   },
+   "lat": 60.16227,
+   "lon": 24.95231,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 57,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q656092",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/T%C3%A4htitorninm%C3%A4ki_Helsinki.jpg/960px-T%C3%A4htitorninm%C3%A4ki_Helsinki.jpg",
+    "w": 800,
+    "h": 398,
+    "by": "MyName (Mahlum)",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:T%C3%A4htitorninm%C3%A4ki_Helsinki.jpg"
+   }
+  },
+  {
+   "id": "n1381017855",
+   "name": {
+    "de": "Kunstmuseum Helsinki",
+    "tr": "Helsingin taidemuseo HAM",
+    "en": "Helsinki Art Museum HAM"
+   },
+   "lat": 60.16978,
+   "lon": 24.93023,
+   "cats": [
+    "art"
+   ],
+   "pop": 61,
+   "visit": 75,
+   "hours": "Tu-Su 11:00-19:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://hamhelsinki.fi/",
+   "wikidata": "Q5710459",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Tennispalatsi_Helsinki.jpg/960px-Tennispalatsi_Helsinki.jpg",
+    "w": 800,
+    "h": 522,
+    "by": "Arkkipuudeli",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tennispalatsi_Helsinki.jpg"
+   }
+  },
+  {
+   "id": "n5887336141",
+   "name": {
+    "de": "Amos Rex",
+    "tr": "Amos Rex",
+    "en": "Amos Rex"
+   },
+   "lat": 60.17069,
+   "lon": 24.93644,
+   "cats": [
+    "art"
+   ],
+   "pop": 65,
+   "visit": 75,
+   "hours": "Mo,We-Fr 11:00-20:00; Tu off; Sa-Su 11:00-17:00",
+   "week": [
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://amosrex.fi",
+   "wikidata": "Q22662489",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Lasipalatsi.jpg/960px-Lasipalatsi.jpg",
+    "w": 800,
+    "h": 341,
+    "by": "Mahlum",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Lasipalatsi.jpg"
+   }
+  },
+  {
+   "id": "r6597333",
+   "name": {
+    "de": "Sibelius Park",
+    "tr": "Sibeliuksenpuisto",
+    "en": "Sibelius Park"
+   },
+   "lat": 60.18133,
+   "lon": 24.91516,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 59,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5406924",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Sibelius_park3.jpg/960px-Sibelius_park3.jpg",
+    "w": 800,
+    "h": 551,
+    "by": "Tappinen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sibelius_park3.jpg"
+   }
+  },
+  {
+   "id": "n2073275701",
+   "name": {
+    "de": "Hotel- und Restaurantmuseum",
+    "tr": "Hotelli- ja ravintolamuseo",
+    "en": "The Hotel and Restaurant Museum"
+   },
+   "lat": 60.16185,
+   "lon": 24.90576,
+   "cats": [
+    "museum"
+   ],
+   "pop": 53,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.hotellijaravintolamuseo.fi/",
+   "wikidata": "Q11863662",
+   "img": null
+  },
+  {
+   "id": "n3854093772",
+   "name": {
+    "de": "Alppila",
+    "tr": "Alppila",
+    "en": "Alppila"
+   },
+   "lat": 60.19187,
+   "lon": 24.94264,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 55,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2840133",
+   "img": null
+  },
+  {
+   "id": "w8035346",
+   "name": {
+    "de": "Hietaranta",
+    "tr": "Hietaranta",
+    "en": "Hietaniemi Beach"
+   },
+   "lat": 60.17399,
+   "lon": 24.90558,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 58,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2041018",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Beach_volley_at_Hietsu_2013.jpg/960px-Beach_volley_at_Hietsu_2013.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Jonik",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Beach_volley_at_Hietsu_2013.jpg"
+   }
+  },
+  {
+   "id": "w124697240",
+   "name": {
+    "de": "Hakasalmen huvila",
+    "tr": "Hakasalmen huvila",
+    "en": "Villa Hakasalmi"
+   },
+   "lat": 60.17467,
+   "lon": 24.93413,
+   "cats": [
+    "museum"
+   ],
+   "pop": 56,
+   "visit": 90,
+   "hours": "Tu 11:00-19:00; We-Su 11:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://hakasalmivilla.fi/",
+   "wikidata": "Q10715474",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Hakasalmen_huvila-Marit_Henriksson.jpg/960px-Hakasalmen_huvila-Marit_Henriksson.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Marit Henriksson",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hakasalmen_huvila-Marit_Henriksson.jpg"
+   }
+  },
+  {
+   "id": "n25240388",
+   "name": {
+    "de": "Pikku Huopalahti",
+    "tr": "Pikku Huopalahti",
+    "en": "Pikku Huopalahti"
+   },
+   "lat": 60.20269,
+   "lon": 24.89362,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 55,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3135412",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Pikku_Huopalahti_pano_2020-04-18.jpg/960px-Pikku_Huopalahti_pano_2020-04-18.jpg",
+    "w": 800,
+    "h": 255,
+    "by": "Joneikifi",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pikku_Huopalahti_pano_2020-04-18.jpg"
+   }
+  },
+  {
+   "id": "n1816026938",
+   "name": {
+    "de": "Ehrensvärd-museo",
+    "tr": "Ehrensvärd-museo",
+    "en": "Ehrensvärd Museum"
+   },
+   "lat": 60.14419,
+   "lon": 24.98553,
+   "cats": [
+    "museum"
+   ],
+   "pop": 30,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.suomenlinna.fi/kavijalle/museot/ehrensvard-museo/",
+   "wikidata": "Q11856942",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Ehrensvard-museo.jpg/960px-Ehrensvard-museo.jpg",
+    "w": 800,
+    "h": 525,
+    "by": "Jisis",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ehrensvard-museo.jpg"
+   }
+  },
+  {
+   "id": "n3854079580",
+   "name": {
+    "de": "Harju",
+    "tr": "Harju",
+    "en": "Harju"
+   },
+   "lat": 60.18838,
+   "lon": 24.95594,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 53,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3068689",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Ebeneser_House_in_Harju%2C_Helsinki%2C_Finland%2C_2021_-_03.jpg/960px-Ebeneser_House_in_Harju%2C_Helsinki%2C_Finland%2C_2021_-_03.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Aukusti Heinonen",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ebeneser_House_in_Harju,_Helsinki,_Finland,_2021_-_03.jpg"
+   }
+  },
+  {
+   "id": "n10905764290",
+   "name": {
+    "de": "Lapinlahti",
+    "tr": "Lapinlahti",
+    "en": "Lapinlahti"
+   },
+   "lat": 60.16665,
+   "lon": 24.91628,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 53,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3069129",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Lapinlahti-Lappviken.sijainti-l%C3%A4ge.svg/960px-Lapinlahti-Lappviken.sijainti-l%C3%A4ge.svg.png",
+    "w": 800,
+    "h": 660,
+    "by": "Helsinki_districts.svg: Ningyou *derivative work: Stadscykel (talk)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lapinlahti-Lappviken.sijainti-l%C3%A4ge.svg"
+   }
+  },
+  {
+   "id": "w12118154",
+   "name": {
+    "de": "Vuoristorata",
+    "tr": "Vuoristorata",
+    "en": "Vuoristorata"
+   },
+   "lat": 60.18873,
+   "lon": 24.94156,
+   "cats": [
+    "monument"
+   ],
+   "pop": 63,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1127867",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Linnanm%C3%A4ki_roller_coaster.jpg",
+    "w": 800,
+    "h": 477,
+    "by": "J-P Kärnä",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Linnanm%C3%A4ki_roller_coaster.jpg"
+   }
+  },
+  {
+   "id": "w22498190",
+   "name": {
+    "de": "Deutsche Kirche",
+    "tr": "Deutsche Kirche",
+    "en": "Helsinki German Church"
+   },
+   "lat": 60.16332,
+   "lon": 24.95202,
+   "cats": [
+    "religion"
+   ],
+   "pop": 30,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://deutschegemeinde.fi/",
+   "wikidata": "Q656088",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/German_church_Helsinki.jpg/960px-German_church_Helsinki.jpg",
+    "w": 800,
+    "h": 1058,
+    "by": "Tomisti",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:German_church_Helsinki.jpg"
+   }
+  },
+  {
+   "id": "w23129797",
+   "name": {
+    "de": "Pyhän Marian kirkko",
+    "tr": "Pyhän Marian kirkko",
+    "en": "St. Mary Church"
+   },
+   "lat": 60.19165,
+   "lon": 24.90018,
+   "cats": [
+    "religion"
+   ],
+   "pop": 57,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.pyhamaria.fi/",
+   "wikidata": "Q5405456",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Pyh%C3%A4n_Marian_kirkko_-_Helsinki.jpg",
+    "w": 800,
+    "h": 573,
+    "by": "Paju",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pyh%C3%A4n_Marian_kirkko_-_Helsinki.jpg"
+   }
+  },
+  {
+   "id": "w23172019",
+   "name": {
+    "de": "Töölön kirkko",
+    "tr": "Töölön kirkko",
+    "en": "Töölö Church"
+   },
+   "lat": 60.17966,
+   "lon": 24.92128,
+   "cats": [
+    "religion"
+   ],
+   "pop": 55,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10708171",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/T%C3%B6%C3%B6l%C3%B6_Church_2018_-02.jpg/960px-T%C3%B6%C3%B6l%C3%B6_Church_2018_-02.jpg",
+    "w": 800,
+    "h": 643,
+    "by": "I99pema",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:T%C3%B6%C3%B6l%C3%B6_Church_2018_-02.jpg"
+   }
+  },
+  {
+   "id": "w34937117",
+   "name": {
+    "de": "Ruiskumestarin talo",
+    "tr": "Ruiskumestarin talo",
+    "en": "Burgher's house"
+   },
+   "lat": 60.17548,
+   "lon": 24.95609,
+   "cats": [
+    "museum"
+   ],
+   "pop": 30,
+   "visit": 90,
+   "hours": "Nov 26-Dec 21 We-Fr 13:00-18:00; Nov 26-Dec 21 Sa,Su 11:00-17:00; Dec 22-Jan 08 We-Fr 11:00-17:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://ruiskumestarintalo.fi",
+   "wikidata": "Q15280777",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Ruiskumestarin_talo_-_Marit_Henriksson.jpg/960px-Ruiskumestarin_talo_-_Marit_Henriksson.jpg",
+    "w": 800,
+    "h": 611,
+    "by": "Marit Henriksson",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ruiskumestarin_talo_-_Marit_Henriksson.jpg"
+   }
+  },
+  {
+   "id": "w123814071",
+   "name": {
+    "de": "Alte Markthalle",
+    "tr": "Vanha kauppahalli",
+    "en": "Old Market Hall"
+   },
+   "lat": 60.16616,
+   "lon": 24.95278,
+   "cats": [
+    "monument",
+    "market",
+    "food"
+   ],
+   "pop": 59,
+   "visit": 45,
+   "hours": "Mo-Sa 08:00-18:00; Su 10:00-17:00",
+   "week": [
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://vanhakauppahalli.fi/",
+   "wikidata": "Q3557940",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Antiguo_Mercado_de_Helsinki%2C_Finlandia%2C_2012-08-14%2C_DD_01.JPG/960px-Antiguo_Mercado_de_Helsinki%2C_Finlandia%2C_2012-08-14%2C_DD_01.JPG",
+    "w": 800,
+    "h": 353,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Antiguo_Mercado_de_Helsinki,_Finlandia,_2012-08-14,_DD_01.JPG"
+   }
+  },
+  {
+   "id": "n175546212",
+   "name": {
+    "de": "Länsi-Pasila",
+    "tr": "Länsi-Pasila",
+    "en": "Länsi-Pasila"
+   },
+   "lat": 60.1987,
+   "lon": 24.92425,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 47,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3068703",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Palkkatilantori_in_L%C3%A4nsi-Pasila%2C_Helsinki%2C_Finland%2C_2022_May.jpg/960px-Palkkatilantori_in_L%C3%A4nsi-Pasila%2C_Helsinki%2C_Finland%2C_2022_May.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Ximonic (Simo Räsänen)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palkkatilantori_in_L%C3%A4nsi-Pasila,_Helsinki,_Finland,_2022_May.jpg"
+   }
+  },
+  {
+   "id": "n247359926",
+   "name": {
+    "de": "Viiskulma",
+    "tr": "Viiskulma",
+    "en": "Viiskulma"
+   },
+   "lat": 60.16079,
+   "lon": 24.94199,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 48,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q17444930",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Viiskulma_Helsinki_2022-09-18_02.jpg/960px-Viiskulma_Helsinki_2022-09-18_02.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Leonhard Lenz",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Viiskulma_Helsinki_2022-09-18_02.jpg"
+   }
+  },
+  {
+   "id": "n287564778",
+   "name": {
+    "de": "Kirnu",
+    "tr": "Kirnu",
+    "en": "Kirnu"
+   },
+   "lat": 60.18826,
+   "lon": 24.93999,
+   "cats": [
+    "monument"
+   ],
+   "pop": 57,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q826735",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/11/Kirnu_linnanm%C3%A4ki.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Matias Laine",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Kirnu_linnanm%C3%A4ki.jpg"
+   }
+  },
+  {
+   "id": "n313273613",
+   "name": {
+    "de": "Merihaka",
+    "tr": "Merihaka",
+    "en": "Merihaka"
+   },
+   "lat": 60.17883,
+   "lon": 24.96181,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 56,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q476125",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/N%C3%A4kym%C3%A4_Merihakaan_2024_%28202429%3B%2BG78300%29.jpg/960px-N%C3%A4kym%C3%A4_Merihakaan_2024_%28202429%3B%2BG78300%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Pekka Vyhtinen",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:N%C3%A4kym%C3%A4_Merihakaan_2024_(202429;%2BG78300).jpg"
+   }
+  },
+  {
+   "id": "n3854099357",
+   "name": {
+    "de": "Torkkelinmäki",
+    "tr": "Torkkelinmäki",
+    "en": "Torkkelinmäki"
+   },
+   "lat": 60.18541,
+   "lon": 24.95749,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 52,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2749924",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Torkkelinpuistikko_2025-9B-Marit_Henriksson.jpg/960px-Torkkelinpuistikko_2025-9B-Marit_Henriksson.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Marit Henriksson",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Torkkelinpuistikko_2025-9B-Marit_Henriksson.jpg"
+   }
+  },
+  {
+   "id": "n3856552571",
+   "name": {
+    "de": "Linjat",
+    "tr": "Linjat",
+    "en": "Linjat"
+   },
+   "lat": 60.18309,
+   "lon": 24.94759,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 49,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q515435",
+   "img": null
+  },
+  {
+   "id": "n3858948600",
+   "name": {
+    "de": "Eläintarha",
+    "tr": "Eläintarha",
+    "en": "Eläintarha"
+   },
+   "lat": 60.18899,
+   "lon": 24.92921,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 58,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3070506",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/T%C3%B6%C3%B6l%C3%B6nlahden_rantatie_el%C3%A4intarhassa.JPG/960px-T%C3%B6%C3%B6l%C3%B6nlahden_rantatie_el%C3%A4intarhassa.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Urjanhai",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:T%C3%B6%C3%B6l%C3%B6nlahden_rantatie_el%C3%A4intarhassa.JPG"
+   }
+  },
+  {
+   "id": "n4412982882",
+   "name": {
+    "de": "Keski-Pasila",
+    "tr": "Keski-Pasila",
+    "en": "Keski-Pasila"
+   },
+   "lat": 60.20084,
+   "lon": 24.93115,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 47,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3068449",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Tripla_2020-03-30.jpg/960px-Tripla_2020-03-30.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Joneikifi",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tripla_2020-03-30.jpg"
+   }
+  },
+  {
+   "id": "n4551252286",
+   "name": {
+    "de": "Kaisaniemi",
+    "tr": "Kaisaniemi",
+    "en": "Kaisaniemi"
+   },
+   "lat": 60.17318,
+   "lon": 24.9464,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 53,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1721504",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Kaisaniemenkatu_in_the_evening.jpg/960px-Kaisaniemenkatu_in_the_evening.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "JIP",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kaisaniemenkatu_in_the_evening.jpg"
+   }
+  },
+  {
+   "id": "n4777841321",
+   "name": {
+    "de": "Urheilun ja liikunnan kulttuurikeskus TAHTO",
+    "tr": "Urheilun ja liikunnan kulttuurikeskus TAHTO",
+    "en": "TAHTO Center for Finnish Sports Culture"
+   },
+   "lat": 60.18736,
+   "lon": 24.92529,
+   "cats": [
+    "museum"
+   ],
+   "pop": 50,
+   "visit": 90,
+   "hours": "Mo, We, Fr 09:00-16:00; Tu, Th 09:00-19:00",
+   "week": [
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      960
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://tahto.com/",
+   "wikidata": "Q11894947",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Sports_Museum_of_Finland.jpg/960px-Sports_Museum_of_Finland.jpg",
+    "w": 800,
+    "h": 1201,
+    "by": "Thermos",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sports_Museum_of_Finland.jpg"
+   }
+  },
+  {
+   "id": "n9378905595",
+   "name": {
+    "de": "Hietalahti",
+    "tr": "Hietalahti",
+    "en": "Hietalahti"
+   },
+   "lat": 60.16282,
+   "lon": 24.92976,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 52,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3070494",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Hietalahden_allas_-_panoramio.jpg/960px-Hietalahden_allas_-_panoramio.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Алексей Решетников",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hietalahden_allas_-_panoramio.jpg"
+   }
+  },
+  {
+   "id": "w127286563",
+   "name": {
+    "de": "Talvipuutarha",
+    "tr": "Talvipuutarha",
+    "en": "Winter Garden"
+   },
+   "lat": 60.18612,
+   "lon": 24.93173,
+   "cats": [
+    "monument",
+    "park",
+    "nature"
+   ],
+   "pop": 28,
+   "visit": 60,
+   "hours": "Mo-Th 10:00-16:00; Sa-Su 10:00-16:00; Fr off",
+   "week": [
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.hel.fi/fi/kulttuuri-ja-vapaa-aika/ulkoilu-puistot-ja-luontokohteet/puistot/talvipuutarha",
+   "wikidata": "Q3162448",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Jardind%27hiverd%27Helsinki.jpg/960px-Jardind%27hiverd%27Helsinki.jpg",
+    "w": 800,
+    "h": 388,
+    "by": "Paasikivi",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jardind%27hiverd%27Helsinki.jpg"
+   }
+  },
+  {
+   "id": "n289564286",
+   "name": {
+    "de": "Sompasaari",
+    "tr": "Sompasaari",
+    "en": "Sompasaari"
+   },
+   "lat": 60.18106,
+   "lon": 24.97652,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 49,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11894073",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Apartment_buildings_by_Aallonhalkoja_street_in_Sompasaari%2C_Helsinki%2C_Finland%2C_2020_November.jpg/960px-Apartment_buildings_by_Aallonhalkoja_street_in_Sompasaari%2C_Helsinki%2C_Finland%2C_2020_November.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Tuula Sipilä",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Apartment_buildings_by_Aallonhalkoja_street_in_Sompasaari,_Helsinki,_Finland,_2020_November.jpg"
+   }
+  },
+  {
+   "id": "n445773469",
+   "name": {
+    "de": "Vattuniemi",
+    "tr": "Vattuniemi",
+    "en": "Vattuniemi"
+   },
+   "lat": 60.15054,
+   "lon": 24.88128,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2741041",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Vattuniemi.jpg/960px-Vattuniemi.jpg",
+    "w": 800,
+    "h": 412,
+    "by": "Tiia Monto",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vattuniemi.jpg"
+   }
+  },
+  {
+   "id": "n1221210297",
+   "name": {
+    "de": "Merkki",
+    "tr": "Merkki",
+    "en": "Merkki"
+   },
+   "lat": 60.1657,
+   "lon": 24.94534,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": "Mo-Su 11:00-17:00",
+   "week": [
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.merkkiin.fi/",
+   "wikidata": "Q5402351",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/P%C3%A4iv%C3%A4lehden_museo_ulkoa.jpg/960px-P%C3%A4iv%C3%A4lehden_museo_ulkoa.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Annika Johansson",
+    "lic": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:P%C3%A4iv%C3%A4lehden_museo_ulkoa.jpg"
+   }
+  },
+  {
+   "id": "n4746033830",
+   "name": {
+    "de": "Nihti",
+    "tr": "Nihti",
+    "en": "Nihti"
+   },
+   "lat": 60.17785,
+   "lon": 24.97415,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 47,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q105882514",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Nihti_lokakuussa_2024.jpg/960px-Nihti_lokakuussa_2024.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Taavi Väänänen",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nihti_lokakuussa_2024.jpg"
+   }
+  },
+  {
+   "id": "n11759145369",
+   "name": {
+    "de": "Munkkisaari",
+    "tr": "Munkkisaari",
+    "en": "Munkkisaari"
+   },
+   "lat": 60.15633,
+   "lon": 24.93021,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 26,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3069416",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Munkkisaari_ilmasta.JPG/960px-Munkkisaari_ilmasta.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "MKFI",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Munkkisaari_ilmasta.JPG"
+   }
+  },
+  {
+   "id": "w22500092",
+   "name": {
+    "de": "Arkkitehtuuri- ja designmuseo",
+    "tr": "Arkkitehtuuri- ja designmuseo",
+    "en": "Architecture & Design Museum"
+   },
+   "lat": 60.16309,
+   "lon": 24.94661,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": "11:00-18:00; PH off",
+   "week": [
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.admuseo.fi/",
+   "wikidata": "Q78724098",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Konstmuseet_Sinebrychoff_01.JPG/960px-Konstmuseet_Sinebrychoff_01.JPG",
+    "w": 800,
+    "h": 530,
+    "by": "Bengt Oberger",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Konstmuseet_Sinebrychoff_01.JPG"
+   }
+  },
+  {
+   "id": "w27484138",
+   "name": {
+    "de": "Paavalinkirkko",
+    "tr": "Paavalinkirkko",
+    "en": "St Paul's Church"
+   },
+   "lat": 60.19743,
+   "lon": 24.9599,
+   "cats": [
+    "religion"
+   ],
+   "pop": 47,
+   "visit": 30,
+   "hours": "Mo-Th 11:00-15:00, Th 17:00-19:00",
+   "week": [
+    [
+     [
+      660,
+      900
+     ]
+    ],
+    [
+     [
+      660,
+      900
+     ]
+    ],
+    [
+     [
+      660,
+      900
+     ]
+    ],
+    [
+     [
+      660,
+      900
+     ],
+     [
+      1020,
+      1140
+     ]
+    ],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.helsinginkirkot.fi/fi/kirkot/paavalinkirkko",
+   "wikidata": "Q15575496",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Paavalinkirkko_2009.jpg/960px-Paavalinkirkko_2009.jpg",
+    "w": 800,
+    "h": 1008,
+    "by": "own work",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Paavalinkirkko_2009.jpg"
+   }
+  },
+  {
+   "id": "w40492456",
+   "name": {
+    "de": "Lenininpuisto",
+    "tr": "Lenininpuisto",
+    "en": "Lenin Park"
+   },
+   "lat": 60.18964,
+   "lon": 24.94324,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 26,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18660536",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/70/Lenininpuisto6%2C_Helsinki.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "No machine-readable author provided. Skorpion87 assumed (based on copyright clai",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Lenininpuisto6,_Helsinki.JPG"
+   }
+  },
+  {
+   "id": "w123911186",
+   "name": {
+    "de": "Kolmikulma",
+    "tr": "Kolmikulma",
+    "en": "Kolmikulma"
+   },
+   "lat": 60.165,
+   "lon": 24.94345,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 46,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16947298",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Kolmikulma_1.jpg/960px-Kolmikulma_1.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Motopark",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kolmikulma_1.jpg"
+   }
+  },
+  {
+   "id": "w139499388",
+   "name": {
+    "de": "Hakaniemen Markthalle",
+    "tr": "Hakaniemen kauppahalli",
+    "en": "Hakaniemi Market Hall"
+   },
+   "lat": 60.18007,
+   "lon": 24.95134,
+   "cats": [
+    "monument",
+    "market",
+    "food"
+   ],
+   "pop": 48,
+   "visit": 45,
+   "hours": "Mo-Fr 08:00-18:00; Sa 08:00-16:00",
+   "week": [
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      1080
+     ]
+    ],
+    [
+     [
+      480,
+      960
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.hakaniemenkauppahalli.fi/",
+   "wikidata": "Q3126107",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Hakaniemen_kauppahallin_dokumentointi_-_G27893_-_hkm.HKMS000005-km0000ofat.jpg/960px-Hakaniemen_kauppahallin_dokumentointi_-_G27893_-_hkm.HKMS000005-km0000ofat.jpg",
+    "w": 800,
+    "h": 463,
+    "by": "Juho Nurmi",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hakaniemen_kauppahallin_dokumentointi_-_G27893_-_hkm.HKMS000005-km0000ofat.jpg"
+   }
+  },
+  {
+   "id": "r18372379",
+   "name": {
+    "de": "Sinebrychoffinpuisto",
+    "tr": "Sinebrychoffinpuisto",
+    "en": "Sinebrychoff park"
+   },
+   "lat": 60.16136,
+   "lon": 24.93354,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 47,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3363915",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Punavuori.jpg/960px-Punavuori.jpg",
+    "w": 800,
+    "h": 463,
+    "by": "MyName (Mahlum)",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Punavuori.jpg"
+   }
+  },
+  {
+   "id": "n33980425",
+   "name": {
+    "de": "Kurvi",
+    "tr": "Kurvi",
+    "en": "Kurvi"
+   },
+   "lat": 60.18758,
+   "lon": 24.96174,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 45,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q13570678",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/H%C3%A4meentie_near_S%C3%B6rn%C3%A4inen_metro_station_in_the_morning.jpg/960px-H%C3%A4meentie_near_S%C3%B6rn%C3%A4inen_metro_station_in_the_morning.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "JIP",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%C3%A4meentie_near_S%C3%B6rn%C3%A4inen_metro_station_in_the_morning.jpg"
+   }
+  },
+  {
+   "id": "n151006533",
+   "name": {
+    "de": "Cafe Ekberg",
+    "tr": "Cafe Ekberg",
+    "en": "Café Ekberg"
+   },
+   "lat": 60.16474,
+   "lon": 24.93777,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 53,
+   "visit": 40,
+   "hours": "Mo-Fr 07:30-19:00; Sa 09:00-17:00; Su 09:00-17:00",
+   "week": [
+    [
+     [
+      450,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.ekberg.fi/",
+   "wikidata": "Q11857235",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Cafe_Ekberg_-_Bulevardi_9_-_Kamppi_-_Helsinki_-_m.jpg/960px-Cafe_Ekberg_-_Bulevardi_9_-_Kamppi_-_Helsinki_-_m.jpg",
+    "w": 800,
+    "h": 522,
+    "by": "Paju~commonswiki",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cafe_Ekberg_-_Bulevardi_9_-_Kamppi_-_Helsinki_-_m.jpg"
+   }
+  },
+  {
+   "id": "n287563234",
+   "name": {
+    "de": "Tulireki",
+    "tr": "Tulireki",
+    "en": "Tulireki"
+   },
+   "lat": 60.18776,
+   "lon": 24.93842,
+   "cats": [
+    "monument"
+   ],
+   "pop": 47,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1501063",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tulireki.JPG/960px-Tulireki.JPG",
+    "w": 800,
+    "h": 555,
+    "by": "kallerna",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tulireki.JPG"
+   }
+  },
+  {
+   "id": "n1375995144",
+   "name": {
+    "de": "Väestönsuojelumuseo",
+    "tr": "Väestönsuojelumuseo",
+    "en": "Museum of Civil Defence"
+   },
+   "lat": 60.17644,
+   "lon": 24.95407,
+   "cats": [
+    "museum"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": "Sep-May: Sa 10:00-14:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://hvssy.fi/vaestonsuojelumuseo/",
+   "wikidata": "Q42904286",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Helsingin_v%C3%A4est%C3%B6nsuojelumuseo.tif/lossy-page1-960px-Helsingin_v%C3%A4est%C3%B6nsuojelumuseo.tif.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Sakari Kiuru",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Helsingin_v%C3%A4est%C3%B6nsuojelumuseo.tif"
+   }
+  },
+  {
+   "id": "n1406349479",
+   "name": {
+    "de": "Lastentarhamuseo",
+    "tr": "Lastentarhamuseo",
+    "en": "The Kindergarten Museum"
+   },
+   "lat": 60.18771,
+   "lon": 24.95822,
+   "cats": [
+    "museum"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": "We 12:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://lastentarhamuseo.fi/",
+   "wikidata": "Q58786691",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/The_Kindergarten_Museum_in_Harju%2C_Helsinki%2C_Finland%2C_2021.jpg/960px-The_Kindergarten_Museum_in_Harju%2C_Helsinki%2C_Finland%2C_2021.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Aukusti Heinonen",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Kindergarten_Museum_in_Harju,_Helsinki,_Finland,_2021.jpg"
+   }
+  },
+  {
+   "id": "n2327491291",
+   "name": {
+    "de": "Suomenlinna-museo",
+    "tr": "Suomenlinna-museo",
+    "en": "Suomenlinna Museum"
+   },
+   "lat": 60.14507,
+   "lon": 24.98794,
+   "cats": [
+    "museum"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": "Mo-Su 10:30-17:00",
+   "week": [
+    [
+     [
+      630,
+      1020
+     ]
+    ],
+    [
+     [
+      630,
+      1020
+     ]
+    ],
+    [
+     [
+      630,
+      1020
+     ]
+    ],
+    [
+     [
+      630,
+      1020
+     ]
+    ],
+    [
+     [
+      630,
+      1020
+     ]
+    ],
+    [
+     [
+      630,
+      1020
+     ]
+    ],
+    [
+     [
+      630,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.suomenlinna.fi/",
+   "wikidata": "Q17347150",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Suomenlinna_visitor_centre.jpg/960px-Suomenlinna_visitor_centre.jpg",
+    "w": 800,
+    "h": 329,
+    "by": "The Cosmonaut",
+    "lic": "CC BY-SA 2.5 ca",
+    "page": "https://commons.wikimedia.org/wiki/File:Suomenlinna_visitor_centre.jpg"
+   }
+  },
+  {
+   "id": "n3612497706",
+   "name": {
+    "de": "Sompasauna",
+    "tr": "Sompasauna",
+    "en": "Sompasauna"
+   },
+   "lat": 60.18075,
+   "lon": 24.99888,
+   "cats": [
+    "monument"
+   ],
+   "pop": 23,
+   "visit": 25,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.sompasauna.fi/",
+   "wikidata": "Q26203275",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Sompasauna_November_2018_01.jpg/960px-Sompasauna_November_2018_01.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Olimar",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sompasauna_November_2018_01.jpg"
+   }
+  },
+  {
+   "id": "n3856987533",
+   "name": {
+    "de": "Kyläsaari",
+    "tr": "Kyläsaari",
+    "en": "Kyläsaari"
+   },
+   "lat": 60.19887,
+   "lon": 24.97478,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 23,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11873967",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Kyl%C3%A4saari_quarter_in_Helsinki%2C_Finland%2C_2020_September.jpg/960px-Kyl%C3%A4saari_quarter_in_Helsinki%2C_Finland%2C_2020_September.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Yehia Eweis",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kyl%C3%A4saari_quarter_in_Helsinki,_Finland,_2020_September.jpg"
+   }
+  },
+  {
+   "id": "n14297294406",
+   "name": {
+    "de": "Kallion tietokonemuseo",
+    "tr": "Kallion tietokonemuseo",
+    "en": "Computer Museum of Kallio"
+   },
+   "lat": 60.18561,
+   "lon": 24.94656,
+   "cats": [
+    "museum"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.kalliontietokonemuseo.fi",
+   "wikidata": "Q135682645",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Kallion_tietokonemuseo.jpg/960px-Kallion_tietokonemuseo.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Koskiniva",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kallion_tietokonemuseo.jpg"
+   }
+  },
+  {
+   "id": "w5094757",
+   "name": {
+    "de": "Kumtähden kenttä",
+    "tr": "Kumtähden kenttä",
+    "en": "Kumtähden kenttä"
+   },
+   "lat": 60.20408,
+   "lon": 24.96742,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 23,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10510772",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Kumtahden_kentta.jpg/960px-Kumtahden_kentta.jpg",
+    "w": 800,
+    "h": 536,
+    "by": "Leena Tarjamo",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kumtahden_kentta.jpg"
+   }
+  },
+  {
+   "id": "w8034528",
+   "name": {
+    "de": "Töölöntori",
+    "tr": "Töölöntori",
+    "en": "Töölöntori"
+   },
+   "lat": 60.17902,
+   "lon": 24.92429,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 23,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q56399905",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Toolontoria.jpg",
+    "w": 800,
+    "h": 590,
+    "by": "Härdell",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Toolontoria.jpg"
+   }
+  },
+  {
+   "id": "w15242906",
+   "name": {
+    "de": "Katajanokan kasino",
+    "tr": "Katajanokan kasino",
+    "en": "Katajanokka Casino"
+   },
+   "lat": 60.16926,
+   "lon": 24.96515,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 23,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.royalravintolat.com/katajanokka/",
+   "wikidata": "Q6375016",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Skatuddskasinot.jpg/960px-Skatuddskasinot.jpg",
+    "w": 800,
+    "h": 393,
+    "by": "MyName (Mahlum)",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Skatuddskasinot.jpg"
+   }
+  },
+  {
+   "id": "w27484158",
+   "name": {
+    "de": "Alppilan kirkko",
+    "tr": "Alppilan kirkko",
+    "en": "Alppila Church"
+   },
+   "lat": 60.19151,
+   "lon": 24.94081,
+   "cats": [
+    "religion"
+   ],
+   "pop": 23,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11851035",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Alppila_church.jpg/960px-Alppila_church.jpg",
+    "w": 800,
+    "h": 489,
+    "by": "Htm",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alppila_church.jpg"
+   }
+  },
+  {
+   "id": "w37553859",
+   "name": {
+    "de": "Munkkiniemen kirkko",
+    "tr": "Munkkiniemen kirkko",
+    "en": "Munkkiniemi Church"
+   },
+   "lat": 60.1975,
+   "lon": 24.87336,
+   "cats": [
+    "religion"
+   ],
+   "pop": 23,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11883389",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Munkkiniemi_Church_2022-04-30.jpg/960px-Munkkiniemi_Church_2022-04-30.jpg",
+    "w": 800,
+    "h": 598,
+    "by": "Niera",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Munkkiniemi_Church_2022-04-30.jpg"
+   }
+  },
+  {
+   "id": "w93949051",
+   "name": {
+    "de": "Café Regatta",
+    "tr": "Cafe Regatta",
+    "en": "Cafe Regatta"
+   },
+   "lat": 60.18017,
+   "lon": 24.91179,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 23,
+   "visit": 40,
+   "hours": "09:00-22:00",
+   "week": [
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://caferegatta.fi",
+   "wikidata": "Q18913085",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Cafe_Regatta_in_Helsinki.jpg/960px-Cafe_Regatta_in_Helsinki.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Alicia Fagerving",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cafe_Regatta_in_Helsinki.jpg"
+   }
+  },
+  {
+   "id": "w122595277",
+   "name": {
+    "de": "Vltava",
+    "tr": "Vltava",
+    "en": "Vltava"
+   },
+   "lat": 60.17143,
+   "lon": 24.93963,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 23,
+   "visit": 75,
+   "hours": "Mo 11:00-24:00, Tu-Th 11:00-02:00, Sa 10:00-04:00, Su 11:00-24:00, Fr 11:00-04:00",
+   "week": [
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      120
+     ],
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      240
+     ],
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      240
+     ],
+     [
+      660,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.vltava.fi/",
+   "wikidata": "Q11901817",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Asemaaukio_Helsinki.jpg/960px-Asemaaukio_Helsinki.jpg",
+    "w": 800,
+    "h": 727,
+    "by": "Argus fin",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Asemaaukio_Helsinki.jpg"
+   }
+  },
+  {
+   "id": "w122869882",
+   "name": {
+    "de": "Botanischer Garten Kaisaniemi",
+    "tr": "Kaisaniemen kasvitieteellinen puutarha",
+    "en": "Kaisaniemi Botanical Garden"
+   },
+   "lat": 60.17533,
+   "lon": 24.94712,
+   "cats": [
+    "monument",
+    "park",
+    "nature"
+   ],
+   "pop": 23,
+   "visit": 60,
+   "hours": "Mo-Su 09:00-20:00",
+   "week": [
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.luomus.fi/fi/kaisaniemen-kasvitieteellinen-puutarha",
+   "wikidata": "Q3075676",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/HelsinkiGateUniversityGardens.jpg/960px-HelsinkiGateUniversityGardens.jpg",
+    "w": 800,
+    "h": 1201,
+    "by": "Thermos",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:HelsinkiGateUniversityGardens.jpg"
+   }
+  },
+  {
+   "id": "w123367029",
+   "name": {
+    "de": "Tove Janssonin puisto",
+    "tr": "Tove Janssonin puisto",
+    "en": "Tove Jansson Park"
+   },
+   "lat": 60.16777,
+   "lon": 24.96098,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 23,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11870310",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Tove_Jansson_park_-_Marit_Henriksson.jpg/960px-Tove_Jansson_park_-_Marit_Henriksson.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Viktor Malmberg",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Tove_Jansson_park_-_Marit_Henriksson.jpg"
+   }
+  },
+  {
+   "id": "w123528854",
+   "name": {
+    "de": "Luther-kirkko",
+    "tr": "Luther-kirkko",
+    "en": "Luther Church, Helsinki"
+   },
+   "lat": 60.16687,
+   "lon": 24.93274,
+   "cats": [
+    "religion"
+   ],
+   "pop": 23,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.lutherkirkko.fi/",
+   "wikidata": "Q18660657",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Luther-kirkko%2C_sis%C3%A4%C3%A4nk%C3%A4ynti%2C_Fredrikinkatu_42.jpg/960px-Luther-kirkko%2C_sis%C3%A4%C3%A4nk%C3%A4ynti%2C_Fredrikinkatu_42.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Abc10",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Luther-kirkko,_sis%C3%A4%C3%A4nk%C3%A4ynti,_Fredrikinkatu_42.jpg"
+   }
+  },
+  {
+   "id": "w139189888",
+   "name": {
+    "de": "Dallapé Park",
+    "tr": "Dallapénpuisto",
+    "en": "Dallapé Park"
+   },
+   "lat": 60.18992,
+   "lon": 24.9588,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 23,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11855725",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Helsinki_025.JPG/960px-Helsinki_025.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Dmitry G",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Helsinki_025.JPG"
+   }
+  },
+  {
+   "id": "w139217741",
+   "name": {
+    "de": "Karhupuisto",
+    "tr": "Karhupuisto",
+    "en": "Karhupuisto"
+   },
+   "lat": 60.18386,
+   "lon": 24.9524,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 23,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q14230411",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Karhupuisto_Helsinki.jpg",
+    "w": 800,
+    "h": 474,
+    "by": "Mahlum",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Karhupuisto_Helsinki.jpg"
+   }
+  },
+  {
+   "id": "w139225433",
+   "name": {
+    "de": "Matti Heleniuksen puisto",
+    "tr": "Matti Heleniuksen puisto",
+    "en": "Matti Helenius park"
+   },
+   "lat": 60.18392,
+   "lon": 24.95398,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 23,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q25452056",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Matti_Heleniuksen_puisto_Matti_Helenius_park_Helsinki_Helsingfors_2016_05_09.png/960px-Matti_Heleniuksen_puisto_Matti_Helenius_park_Helsinki_Helsingfors_2016_05_09.png",
+    "w": 800,
+    "h": 533,
+    "by": "Drefer",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Matti_Heleniuksen_puisto_Matti_Helenius_park_Helsinki_Helsingfors_2016_05_09.png"
+   }
+  },
+  {
+   "id": "w625576876",
+   "name": {
+    "de": "Löyly",
+    "tr": "Löyly",
+    "en": "Löyly"
+   },
+   "lat": 60.15215,
+   "lon": 24.93042,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 23,
+   "visit": 75,
+   "hours": "Mo-Th 11:00-23:00; Fr-Sa 11:00-00:00; Su 11:00-22:00",
+   "week": [
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      660,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.loylyhelsinki.fi/en",
+   "wikidata": "Q25461975",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/L%C3%B6yly_Helsinki_2.jpg/960px-L%C3%B6yly_Helsinki_2.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Lasse Keskinen",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:L%C3%B6yly_Helsinki_2.jpg"
+   }
+  },
+  {
+   "id": "r14653575",
+   "name": {
+    "de": "Alppipuisto",
+    "tr": "Alppipuisto",
+    "en": "Alppipuisto"
+   },
+   "lat": 60.18928,
+   "lon": 24.93862,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 23,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11851036",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Alppipuisto_fountain.JPG/960px-Alppipuisto_fountain.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Tappinen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alppipuisto_fountain.JPG"
+   }
+  },
+  {
+   "id": "n2026095895",
+   "name": {
+    "de": "Päivikki ja Sakari Sohlbergin kotimuseo",
+    "tr": "Päivikki ja Sakari Sohlbergin kotimuseo",
+    "en": "Päivikki and Sakari Sohlberg Home Museum"
+   },
+   "lat": 60.16724,
+   "lon": 24.96731,
+   "cats": [
+    "museum"
+   ],
+   "pop": 21,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://pss-saatio.fi/kotimuseo/",
+   "wikidata": "Q17383985",
+   "img": null
+  },
+  {
+   "id": "n151007310",
+   "name": {
+    "de": "Fila Church Helsinki",
+    "tr": "Fila Church Helsinki",
+    "en": "Fila Church Helsinki"
+   },
+   "lat": 60.165,
+   "lon": 24.93255,
+   "cats": [
+    "religion"
+   ],
+   "pop": 20,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.filahelsinki.fi/",
+   "wikidata": "Q110311410",
+   "img": null
+  },
+  {
+   "id": "n287561405",
+   "name": {
+    "de": "Salama",
+    "tr": "Salama",
+    "en": "Salama"
+   },
+   "lat": 60.18724,
+   "lon": 24.93948,
+   "cats": [
+    "monument"
+   ],
+   "pop": 20,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7403532",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Helsinki%2C_Finland_-_panoramio_%2895%29.jpg/960px-Helsinki%2C_Finland_-_panoramio_%2895%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Jyri Moisio",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Helsinki,_Finland_-_panoramio_(95).jpg"
+   }
+  },
+  {
+   "id": "n408081448",
+   "name": {
+    "de": "Helsingin metodistiseurakunta",
+    "tr": "Helsingin metodistiseurakunta",
+    "en": "Helsinki Finnish Methodist Church"
+   },
+   "lat": 60.16166,
+   "lon": 24.93982,
+   "cats": [
+    "religion"
+   ],
+   "pop": 20,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.helsinginmetodistiseurakunta.fi",
+   "wikidata": "Q116743943",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Corner_of_Fredrikintori_and_Punavuorenkatu_in_Punavuori%2C_Helsinki%2C_Finland%2C_2021_June.jpg/960px-Corner_of_Fredrikintori_and_Punavuorenkatu_in_Punavuori%2C_Helsinki%2C_Finland%2C_2021_June.jpg",
+    "w": 800,
+    "h": 657,
+    "by": "Ximonic (Simo Räsänen)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Corner_of_Fredrikintori_and_Punavuorenkatu_in_Punavuori,_Helsinki,_Finland,_2021_June.jpg"
+   }
+  },
+  {
+   "id": "n600394447",
+   "name": {
+    "de": "Olo",
+    "tr": "Olo",
+    "en": "Olo"
+   },
+   "lat": 60.1681,
+   "lon": 24.95488,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://olo-ravintola.fi/",
+   "wikidata": "Q82844",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Ravintola_Olo.JPG/960px-Ravintola_Olo.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Sblöbö",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ravintola_Olo.JPG"
+   }
+  },
+  {
+   "id": "n611033680",
+   "name": {
+    "de": "Kotiharjun sauna",
+    "tr": "Kotiharjun sauna",
+    "en": "Kotiharju sauna"
+   },
+   "lat": 60.18651,
+   "lon": 24.95734,
+   "cats": [
+    "monument"
+   ],
+   "pop": 20,
+   "visit": 25,
+   "hours": "Tu-Su 14:00-21:30",
+   "week": [
+    [],
+    [
+     [
+      840,
+      1290
+     ]
+    ],
+    [
+     [
+      840,
+      1290
+     ]
+    ],
+    [
+     [
+      840,
+      1290
+     ]
+    ],
+    [
+     [
+      840,
+      1290
+     ]
+    ],
+    [
+     [
+      840,
+      1290
+     ]
+    ],
+    [
+     [
+      840,
+      1290
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.kotiharjunsauna.fi/",
+   "wikidata": "Q18660201",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Kotiharjun_yleinen_sauna_%28Kotiharju_public_sauna_in_Helsinki%29_Helsingin_Torkkelinm%C3%A4ell%C3%A4_Kalliossa_03.jpg/960px-Kotiharjun_yleinen_sauna_%28Kotiharju_public_sauna_in_Helsinki%29_Helsingin_Torkkelinm%C3%A4ell%C3%A4_Kalliossa_03.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Paasikivi",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kotiharjun_yleinen_sauna_(Kotiharju_public_sauna_in_Helsinki)_Helsingin_Torkkelinm%C3%A4ell%C3%A4_Kalliossa_03.jpg"
+   }
+  },
+  {
+   "id": "n1323450839",
+   "name": {
+    "de": "Tullimuseo",
+    "tr": "Tullimuseo",
+    "en": "Customs Museum"
+   },
+   "lat": 60.14426,
+   "lon": 24.98163,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://tulli.fi/tutustu-tulliin/tullimuseo",
+   "wikidata": "Q58786704",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Tullimuseo%2C_Suomenlinna%2C_Helsiki%2C_Finsko_03.jpg/960px-Tullimuseo%2C_Suomenlinna%2C_Helsiki%2C_Finsko_03.jpg",
+    "w": 800,
+    "h": 1065,
+    "by": "Fry72, Karel Frydrýšek",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tullimuseo,_Suomenlinna,_Helsiki,_Finsko_03.jpg"
+   }
+  },
+  {
+   "id": "n1379557486",
+   "name": {
+    "de": "Sea Horse",
+    "tr": "Sea Horse",
+    "en": "Sea Horse"
+   },
+   "lat": 60.15876,
+   "lon": 24.94656,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": "Mo-Th 10:30-24:00; Fr 10:30-01:00; Sa 12:00-01:00; Su 12:00-24:00; PH off",
+   "week": [
+    [
+     [
+      630,
+      1440
+     ]
+    ],
+    [
+     [
+      630,
+      1440
+     ]
+    ],
+    [
+     [
+      630,
+      1440
+     ]
+    ],
+    [
+     [
+      630,
+      1440
+     ]
+    ],
+    [
+     [
+      630,
+      1440
+     ]
+    ],
+    [
+     [
+      720,
+      1440
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.seahorse.fi/",
+   "wikidata": "Q7439915",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Ravintola_Sea_Horse_Helsinki.JPG/960px-Ravintola_Sea_Horse_Helsinki.JPG",
+    "w": 800,
+    "h": 1200,
+    "by": "Lakritsa",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ravintola_Sea_Horse_Helsinki.JPG"
+   }
+  },
+  {
+   "id": "n1387035820",
+   "name": {
+    "de": "Elite",
+    "tr": "Elite",
+    "en": "Elite"
+   },
+   "lat": 60.17656,
+   "lon": 24.92306,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": "Mo-Tu 12:00-22:00; We-Fr 12:00-23:00; Sa 13:00-23:00; Su 13:00-22:00",
+   "week": [
+    [
+     [
+      720,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      1320
+     ]
+    ],
+    [
+     [
+      720,
+      1380
+     ]
+    ],
+    [
+     [
+      720,
+      1380
+     ]
+    ],
+    [
+     [
+      720,
+      1380
+     ]
+    ],
+    [
+     [
+      780,
+      1380
+     ]
+    ],
+    [
+     [
+      780,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11857460",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Ravintolaelite.JPG/960px-Ravintolaelite.JPG",
+    "w": 800,
+    "h": 567,
+    "by": "Jisis",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ravintolaelite.JPG"
+   }
+  },
+  {
+   "id": "n3465869220",
+   "name": {
+    "de": "Tropicario",
+    "tr": "Tropicario",
+    "en": "Tropicario"
+   },
+   "lat": 60.1938,
+   "lon": 24.95598,
+   "cats": [
+    "park"
+   ],
+   "pop": 20,
+   "visit": 45,
+   "hours": "Mo-Su 10:00-19:00; Dec 24-25 off",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://tropicario.com/",
+   "wikidata": "Q18619542",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Elaphe_obsoleta_rossalleni_Tropicario.JPG/960px-Elaphe_obsoleta_rossalleni_Tropicario.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "MKFI",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Elaphe_obsoleta_rossalleni_Tropicario.JPG"
+   }
+  },
+  {
+   "id": "n5240070521",
+   "name": {
+    "de": "Valon tuoja - Talvisodan kansallinen muistomerkki",
+    "tr": "Valon tuoja - Talvisodan kansallinen muistomerkki",
+    "en": "Lightbringer - National Memorial to the Winter War"
+   },
+   "lat": 60.165,
+   "lon": 24.94897,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 20,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.hamhelsinki.fi/veistos/talvisodan-kansallinen-muistomerkki/",
+   "wikidata": "Q48075469",
+   "img": null
+  },
+  {
+   "id": "w4554131",
+   "name": {
+    "de": "Munkinpuisto",
+    "tr": "Munkinpuisto",
+    "en": "Munkinpuisto"
+   },
+   "lat": 60.20002,
+   "lon": 24.86745,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18693522",
+   "img": null
+  },
+  {
+   "id": "w8082540",
+   "name": {
+    "de": "Ilolanpuisto",
+    "tr": "Ilolanpuisto",
+    "en": "Ilolanpuisto"
+   },
+   "lat": 60.18206,
+   "lon": 24.94483,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q26723865",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Ilolanpuisto_Kallio_Helsinki_130516_b.png/960px-Ilolanpuisto_Kallio_Helsinki_130516_b.png",
+    "w": 800,
+    "h": 534,
+    "by": "Drefer",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ilolanpuisto_Kallio_Helsinki_130516_b.png"
+   }
+  },
+  {
+   "id": "w15218739",
+   "name": {
+    "de": "Lastenlehto",
+    "tr": "Lastenlehto",
+    "en": "Lastenlehto Park"
+   },
+   "lat": 60.16629,
+   "lon": 24.92843,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18660505",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Lastenlehto1.JPG/960px-Lastenlehto1.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "KLS",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Lastenlehto1.JPG"
+   }
+  },
+  {
+   "id": "w15223911",
+   "name": {
+    "de": "Lapinlahden puistikko",
+    "tr": "Lapinlahden puistikko",
+    "en": "Lapinlahti park"
+   },
+   "lat": 60.16613,
+   "lon": 24.93146,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18660481",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Lapinlahden_puistikko1.jpg/960px-Lapinlahden_puistikko1.jpg",
+    "w": 800,
+    "h": 487,
+    "by": "Tappinen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lapinlahden_puistikko1.jpg"
+   }
+  },
+  {
+   "id": "w15868477",
+   "name": {
+    "de": "Liisanpuistikko",
+    "tr": "Liisanpuistikko",
+    "en": "Liisanpuistikko"
+   },
+   "lat": 60.17383,
+   "lon": 24.96063,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 20,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10481563",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Liisanpuisto.jpg/960px-Liisanpuisto.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Motopark",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Liisanpuisto.jpg"
+   }
+  },
+  {
+   "id": "w17038654",
+   "name": {
+    "de": "Kulosaaren Casino",
+    "tr": "Kulosaaren Casino",
+    "en": "Kulosaaren Casino"
+   },
+   "lat": 60.18076,
+   "lon": 25.00642,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 20,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11873284",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Kulosaaricasino.jpg/960px-Kulosaaricasino.jpg",
+    "w": 800,
+    "h": 325,
+    "by": "Paasikivi",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kulosaaricasino.jpg"
+   }
+  },
+  {
+   "id": "w23130536",
+   "name": {
+    "de": "Meilahden kirkko",
+    "tr": "Meilahden kirkko",
+    "en": "Meilahti church"
+   },
+   "lat": 60.19289,
+   "lon": 24.90416,
+   "cats": [
+    "religion"
+   ],
+   "pop": 20,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10580061",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Meilahti_church-Helsinki2.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Paju, Finland.",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Meilahti_church-Helsinki2.jpg"
+   }
+  },
+  {
+   "id": "w23346368",
+   "name": {
+    "de": "Olaus Petrin kirkko",
+    "tr": "Olaus Petrin kirkko",
+    "en": "Olaus Petri Church"
+   },
+   "lat": 60.17599,
+   "lon": 24.92427,
+   "cats": [
+    "religion"
+   ],
+   "pop": 20,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10608171",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Olaus_petri_hki.jpg/960px-Olaus_petri_hki.jpg",
+    "w": 800,
+    "h": 710,
+    "by": "Tappinen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Olaus_petri_hki.jpg"
+   }
+  },
+  {
+   "id": "w25891166",
+   "name": {
+    "de": "Cajsan Helmi",
+    "tr": "Cajsan Helmi",
+    "en": "Kaisaniemen puistokuja 6"
+   },
+   "lat": 60.17682,
+   "lon": 24.9413,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 20,
+   "visit": 40,
+   "hours": "Mo-Sa 11:00-19:00; Su 11:00-18:00",
+   "week": [
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q23040282",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Ravintola_Kaisaniemi.jpg/960px-Ravintola_Kaisaniemi.jpg",
+    "w": 800,
+    "h": 483,
+    "by": "Jisis",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ravintola_Kaisaniemi.jpg"
+   }
+  },
+  {
+   "id": "w27634542",
+   "name": {
+    "de": "Alvar Aallon kotitalo",
+    "tr": "Alvar Aallon kotitalo",
+    "en": "Alvar Aalto's home"
+   },
+   "lat": 60.19674,
+   "lon": 24.8764,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.alvaraalto.fi/kohde/alvar-aallon-kotitalo/",
+   "wikidata": "Q30510168",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Lisa_Johansson-Pape_Belle_1961.jpg/960px-Lisa_Johansson-Pape_Belle_1961.jpg",
+    "w": 800,
+    "h": 958,
+    "by": "Teemu",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lisa_Johansson-Pape_Belle_1961.jpg"
+   }
+  },
+  {
+   "id": "w87377255",
+   "name": {
+    "de": "Helsingin Saalem",
+    "tr": "Helsingin Saalem",
+    "en": "Salem Helsinki"
+   },
+   "lat": 60.18037,
+   "lon": 24.95369,
+   "cats": [
+    "religion"
+   ],
+   "pop": 20,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://saalem.fi",
+   "wikidata": "Q11862124",
+   "img": null
+  },
+  {
+   "id": "w165079827",
+   "name": {
+    "de": "Karunan vanha kirkko",
+    "tr": "Karunan vanha kirkko",
+    "en": "Karuna Old Church"
+   },
+   "lat": 60.18268,
+   "lon": 24.88697,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 20,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10544129",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Seurasaari_Karuna_Church.jpg/960px-Seurasaari_Karuna_Church.jpg",
+    "w": 800,
+    "h": 535,
+    "by": "dalbera",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Seurasaari_Karuna_Church.jpg"
+   }
+  },
+  {
+   "id": "w204717315",
+   "name": {
+    "de": "Pyhän Nikolauksen kirkko",
+    "tr": "Pyhän Nikolauksen kirkko",
+    "en": "Pyhän Nikolauksen kirkko"
+   },
+   "lat": 60.17408,
+   "lon": 24.91386,
+   "cats": [
+    "religion"
+   ],
+   "pop": 20,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11889265",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Saint_Nicholas_church%2C_Helsinki_01.jpg/960px-Saint_Nicholas_church%2C_Helsinki_01.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Upp75",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Saint_Nicholas_church,_Helsinki_01.jpg"
+   }
+  },
+  {
+   "id": "n60072037",
+   "name": {
+    "de": "Rautakautinen kauppakylä",
+    "tr": "Rautakautinen kauppakylä",
+    "en": "Rautakautinen kauppakylä"
+   },
+   "lat": 60.18789,
+   "lon": 24.8811,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.seurasaarisaatio.fi/wp/seurasaari/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n60242198",
+   "name": {
+    "de": "Merenkulkijoiden ja mereen menehtyneiden muistomerkki",
+    "tr": "Merenkulkijoiden ja mereen menehtyneiden muistomerkki",
+    "en": "Memorial for Seafarers"
+   },
+   "lat": 60.15409,
+   "lon": 24.93843,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.hamhelsinki.fi/veistos/merenkulkijoiden-ja-mereen-menehtyneiden-muistomerkki/",
+   "wikidata": "Q11882089",
+   "img": null
+  },
+  {
+   "id": "n75794367",
+   "name": {
+    "de": "ESY Church",
+    "tr": "ESY Church",
+    "en": "ESY Church"
+   },
+   "lat": 60.19973,
+   "lon": 24.9376,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.elavasana.net/",
+   "wikidata": "Q11857721",
+   "img": null
+  },
+  {
+   "id": "n384826797",
+   "name": {
+    "de": "Helsingfors Adventkyrka",
+    "tr": "Helsingfors Adventkyrka",
+    "en": "Helsingfors Adventkyrka"
+   },
+   "lat": 60.1638,
+   "lon": 24.94161,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://fsa.adventist.fi/kirke/helsingfors-adventkyrka/",
+   "wikidata": "Q118108746",
+   "img": null
+  },
+  {
+   "id": "n448156834",
+   "name": {
+    "de": "Ravintola EMO",
+    "tr": "Ravintola EMO",
+    "en": "Ravintola EMO"
+   },
+   "lat": 60.16624,
+   "lon": 24.94752,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": "Mo-Fr 11:30-00:00; Sa 14:00-01:00",
+   "week": [
+    [
+     [
+      690,
+      1440
+     ]
+    ],
+    [
+     [
+      690,
+      1440
+     ]
+    ],
+    [
+     [
+      690,
+      1440
+     ]
+    ],
+    [
+     [
+      690,
+      1440
+     ]
+    ],
+    [
+     [
+      690,
+      1440
+     ]
+    ],
+    [
+     [
+      840,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://emo-ravintola.fi/",
+   "wikidata": "Q50276335",
+   "img": null
+  },
+  {
+   "id": "n1369465701",
+   "name": {
+    "de": "Zetor",
+    "tr": "Zetor",
+    "en": "Zetor"
+   },
+   "lat": 60.16939,
+   "lon": 24.94081,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": "Mo-Th 15:00-00:30; Fr-Sa 13:00-04:30; Su 13:00-22:00",
+   "week": [
+    [
+     [
+      900,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      30
+     ],
+     [
+      900,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      30
+     ],
+     [
+      900,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      30
+     ],
+     [
+      900,
+      1440
+     ]
+    ],
+    [
+     [
+      780,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      270
+     ],
+     [
+      780,
+      1440
+     ]
+    ],
+    [
+     [
+      780,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.zetor.net/",
+   "wikidata": "Q18663125",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Zetor_%28restaurant%29%2C_2006_%2802%29.jpg/960px-Zetor_%28restaurant%29%2C_2006_%2802%29.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Bahnfrend",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zetor_(restaurant),_2006_(02).jpg"
+   }
+  },
+  {
+   "id": "n2459419440",
+   "name": {
+    "de": "Duunarimuseo",
+    "tr": "Duunarimuseo",
+    "en": "Worker's Museum"
+   },
+   "lat": 60.18941,
+   "lon": 24.94583,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Apr 15-Nov 01: We-Su 11:00-17:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://tyovaenasuntomuseo.fi",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4635228914",
+   "name": {
+    "de": "Puhelinmuseo",
+    "tr": "Puhelinmuseo",
+    "en": "Puhelinmuseo"
+   },
+   "lat": 60.17589,
+   "lon": 24.92237,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "by appointment",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://elisa.fi/yhtiotieto/tietoa-elisasta/historia/puhelinmuseo/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n5851428302",
+   "name": {
+    "de": "Inari",
+    "tr": "Inari",
+    "en": "Inari"
+   },
+   "lat": 60.16265,
+   "lon": 24.9359,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": "We - Fr 17:00-24:00; Sa 14:00-24:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      1020,
+      1440
+     ]
+    ],
+    [
+     [
+      1020,
+      1440
+     ]
+    ],
+    [
+     [
+      1020,
+      1440
+     ]
+    ],
+    [
+     [
+      840,
+      1440
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://ravintolainari.fi/",
+   "wikidata": "Q88308893",
+   "img": null
+  },
+  {
+   "id": "n8078689567",
+   "name": {
+    "de": "Geologiset kokoelmat",
+    "tr": "Geologiset kokoelmat",
+    "en": "Geologiset kokoelmat"
+   },
+   "lat": 60.20207,
+   "lon": 24.95731,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.luomus.fi/fi/geologiset-kokoelmat",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n9726213641",
+   "name": {
+    "de": "Vallilan siirtolapuutarhamuseo",
+    "tr": "Vallilan siirtolapuutarhamuseo",
+    "en": "Vallilan siirtolapuutarhamuseo"
+   },
+   "lat": 60.20036,
+   "lon": 24.95638,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.vallilanspy.fi/museo/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12740546199",
+   "name": {
+    "de": "Paradox Museum Helsinki",
+    "tr": "Paradox Museum Helsinki",
+    "en": "Paradox Museum Helsinki"
+   },
+   "lat": 60.16826,
+   "lon": 24.94966,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": "Mo-Fr 11:00-20:00; Sa 10:00-20:00; Su 10:00-19:00",
+   "week": [
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://paradoxmuseumhelsinki.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13011282681",
+   "name": {
+    "de": "Virkki kotimuseo",
+    "tr": "Virkki kotimuseo",
+    "en": "Virkki kotimuseo"
+   },
+   "lat": 60.17712,
+   "lon": 24.91404,
+   "cats": [
+    "museum"
+   ],
+   "pop": 16,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.virkkimuseo.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13335806334",
+   "name": {
+    "de": "Demo",
+    "tr": "Demo",
+    "en": "Demo"
+   },
+   "lat": 60.16332,
+   "lon": 24.90586,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": "Mo 11:00-15:00; Tu-Fr 11:00-15:00,18:00-23:00; Sa 17:00-23:00",
+   "week": [
+    [
+     [
+      660,
+      900
+     ]
+    ],
+    [
+     [
+      660,
+      900
+     ],
+     [
+      1080,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      900
+     ],
+     [
+      1080,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      900
+     ],
+     [
+      1080,
+      1380
+     ]
+    ],
+    [
+     [
+      660,
+      900
+     ],
+     [
+      1080,
+      1380
+     ]
+    ],
+    [
+     [
+      1020,
+      1380
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.restaurantdemo.fi/",
+   "wikidata": "Q18658722",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Restaurant_Demo_-_Helsinki_-_14.12.2017_at_15.21_-_by_Paju-m.jpg/960px-Restaurant_Demo_-_Helsinki_-_14.12.2017_at_15.21_-_by_Paju-m.jpg",
+    "w": 800,
+    "h": 625,
+    "by": "Paju~commonswiki",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Restaurant_Demo_-_Helsinki_-_14.12.2017_at_15.21_-_by_Paju-m.jpg"
+   }
+  },
+  {
+   "id": "w8042215",
+   "name": {
+    "de": "Kiasma-Gebäude",
+    "tr": "Kiasma",
+    "en": "Kiasma building"
+   },
+   "lat": 60.17204,
+   "lon": 24.93658,
+   "cats": [
+    "art"
+   ],
+   "pop": 16,
+   "visit": 75,
+   "hours": "Tu 10:00-17:00; We-Fr 10:00-20:30; Sa-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1230
+     ]
+    ],
+    [
+     [
+      600,
+      1230
+     ]
+    ],
+    [
+     [
+      600,
+      1230
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://kiasma.fi/",
+   "wikidata": "Q11871262",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Kiasma_1.jpg/960px-Kiasma_1.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Finnish National Gallery / Central Art Archives / Petri Virtanen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kiasma_1.jpg"
+   }
+  },
+  {
+   "id": "w988146106",
+   "name": {
+    "de": "Panoraama",
+    "tr": "Panoraama",
+    "en": "Panoraama"
+   },
+   "lat": 60.18759,
+   "lon": 24.9411,
+   "cats": [
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7131483",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Panorama_Linnanm%C3%A4ki_Helsinki.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Skorpion87",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Panorama_Linnanm%C3%A4ki_Helsinki.JPG"
+   }
+  },
+  {
+   "id": "n425169817",
+   "name": {
+    "de": "Suomenlinnan kuivatelakan katseluterassi",
+    "tr": "Suomenlinnan kuivatelakan katseluterassi",
+    "en": "Dry dock observation deck"
+   },
+   "lat": 60.14471,
+   "lon": 24.98434,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q131471605",
+   "img": null
+  },
+  {
+   "id": "n1263607765",
+   "name": {
+    "de": "Sinisen huvilan kahvila",
+    "tr": "Sinisen huvilan kahvila",
+    "en": "Sinisen huvilan kahvila"
+   },
+   "lat": 60.18131,
+   "lon": 24.93694,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1263607781",
+   "name": {
+    "de": "Linnunlaulu",
+    "tr": "Linnunlaulu",
+    "en": "Linnunlaulu"
+   },
+   "lat": 60.18168,
+   "lon": 24.93842,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4731566223",
+   "name": {
+    "de": "Isoisänsilta",
+    "tr": "Isoisänsilta",
+    "en": "Isoisänsilta"
+   },
+   "lat": 60.18203,
+   "lon": 24.9827,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13428979094",
+   "name": {
+    "de": "Kruunuvuorensilta",
+    "tr": "Kruunuvuorensilta",
+    "en": "Kruunuvuorensilta"
+   },
+   "lat": 60.1742,
+   "lon": 25.00178,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w24916976",
+   "name": {
+    "de": "Cafe Piper",
+    "tr": "Cafe Piper",
+    "en": "Café Piper"
+   },
+   "lat": 60.14215,
+   "lon": 24.98479,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": "Mo-Su 11:00-18:00",
+   "week": [
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://suomenlinnatours.com/kahvila-piper",
+   "wikidata": "Q111635271",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Suomenlinna_2020-09-29_52.jpg/960px-Suomenlinna_2020-09-29_52.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Eteil",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Suomenlinna_2020-09-29_52.jpg"
+   }
+  },
+  {
+   "id": "w37699880",
+   "name": {
+    "de": "Kahvila Mieritz",
+    "tr": "Kahvila Mieritz",
+    "en": "Seurasaaren kahvila"
+   },
+   "lat": 60.1859,
+   "lon": 24.88425,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": "Mo,Tu 12:00-17:00; We-Su 12:00-19:00",
+   "week": [
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1140
+     ]
+    ],
+    [
+     [
+      720,
+      1140
+     ]
+    ],
+    [
+     [
+      720,
+      1140
+     ]
+    ],
+    [
+     [
+      720,
+      1140
+     ]
+    ],
+    [
+     [
+      720,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.seurasaarisaatio.fi/wp/kahvila-ja-grilli/",
+   "wikidata": "Q98432559",
+   "img": null
+  },
+  {
+   "id": "w191828785",
+   "name": {
+    "de": "Näköalatorni",
+    "tr": "Näköalatorni",
+    "en": "Observation tower"
+   },
+   "lat": 60.17383,
+   "lon": 24.98016,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w507783840",
+   "name": {
+    "de": "Aleksanterinkierros",
+    "tr": "Aleksanterinkierros",
+    "en": "Aleksanterinkierros"
+   },
+   "lat": 60.13544,
+   "lon": 25.00148,
+   "cats": [
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://vallisaari.fi/fi_FI/nahtavyydet/lehmuskuja",
+   "wikidata": "Q131392647",
+   "img": null
+  },
+  {
+   "id": "w578231656",
+   "name": {
+    "de": "Cafe Iisi",
+    "tr": "Cafe Iisi",
+    "en": "cafe Iisi"
+   },
+   "lat": 60.13987,
+   "lon": 25.00434,
+   "cats": [
+    "cafe"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q131431638",
+   "img": null
+  },
+  {
+   "id": "r6505870",
+   "name": {
+    "de": "Halkolaituri",
+    "tr": "Halkolaituri",
+    "en": "Halkolaituri"
+   },
+   "lat": 60.17126,
+   "lon": 24.96165,
+   "cats": [
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://palvelukartta.hel.fi/fi/unit/46034",
+   "wikidata": "Q105616826",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Halkolaituri_Helsinki_2022-09-16_02.jpg/960px-Halkolaituri_Helsinki_2022-09-16_02.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Leonhard Lenz",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Halkolaituri_Helsinki_2022-09-16_02.jpg"
+   }
+  },
+  {
+   "id": "r15865567",
+   "name": {
+    "de": "Näköalatasanne",
+    "tr": "Näköalatasanne",
+    "en": "Näköalatasanne"
+   },
+   "lat": 60.15621,
+   "lon": 24.92102,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.verkkokauppa.com/",
+   "wikidata": null,
+   "img": null
+  }
+ ],
+ "fingerprint": "6f9797d4522e",
+ "updated": "2026-11-29"
+}

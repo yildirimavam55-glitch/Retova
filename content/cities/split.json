@@ -1,0 +1,1565 @@
+{
+ "slug": "split",
+ "country": "HR",
+ "tz": "Europe/Zagreb",
+ "demo": false,
+ "name": {
+  "de": "Split",
+  "tr": "Split",
+  "en": "Split"
+ },
+ "center": [
+  43.5107,
+  16.4399
+ ],
+ "pois": [
+  {
+   "id": "w124205148",
+   "name": {
+    "de": "Diokletianspalast",
+    "tr": "Diocletianus Sarayı",
+    "en": "Diocletian's Palace"
+   },
+   "lat": 43.50834,
+   "lon": 16.44024,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 100,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q322287",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Diocletian%27s_Palace_%28original_appearance%29.jpg/960px-Diocletian%27s_Palace_%28original_appearance%29.jpg",
+    "w": 800,
+    "h": 493,
+    "by": "Ernest Hébrard (recoloured by DIREKTOR)",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Diocletian%27s_Palace_(original_appearance).jpg"
+   }
+  },
+  {
+   "id": "r1706926",
+   "name": {
+    "de": "Kunstgalerie Split",
+    "tr": "Galerija umjetnina",
+    "en": "Museum of Fine Arts"
+   },
+   "lat": 43.50996,
+   "lon": 16.44021,
+   "cats": [
+    "museum"
+   ],
+   "pop": 56,
+   "visit": 90,
+   "hours": "Mo 11:00-16:00; Tu-Fr 11:00-19:00; Sa 11:00-15:00",
+   "week": [
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      900
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5519009",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Split_-_Gallery_of_Fine_Arts.JPG/960px-Split_-_Gallery_of_Fine_Arts.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "JoJan",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Split_-_Gallery_of_Fine_Arts.JPG"
+   }
+  },
+  {
+   "id": "n12075375310",
+   "name": {
+    "de": "Synagoge Split",
+    "tr": "Splitska sinagoga",
+    "en": "Split Synagogue"
+   },
+   "lat": 43.50905,
+   "lon": 16.43944,
+   "cats": [
+    "religion"
+   ],
+   "pop": 58,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q26256587",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/%D7%90%D7%91%D7%99%D7%A9%D7%99_%D7%98%D7%99%D7%99%D7%9B%D7%A8_159.jpg/960px-%D7%90%D7%91%D7%99%D7%A9%D7%99_%D7%98%D7%99%D7%99%D7%9B%D7%A8_159.jpg",
+    "w": 800,
+    "h": 579,
+    "by": "Avishai Teicher",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:%D7%90%D7%91%D7%99%D7%A9%D7%99_%D7%98%D7%99%D7%99%D7%9B%D7%A8_159.jpg"
+   }
+  },
+  {
+   "id": "w142921077",
+   "name": {
+    "de": "Platz der Republik",
+    "tr": "Trg Republike",
+    "en": "Republic square"
+   },
+   "lat": 43.50904,
+   "lon": 16.43643,
+   "cats": [
+    "monument"
+   ],
+   "pop": 31,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1564354",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Split_trg_Republike.jpg",
+    "w": 800,
+    "h": 549,
+    "by": "Airin",
+    "lic": "CC BY-SA 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Split_trg_Republike.jpg"
+   }
+  },
+  {
+   "id": "n327191536",
+   "name": {
+    "de": "Goldene Tor",
+    "tr": "Zlatna vrata",
+    "en": "Golden Gate"
+   },
+   "lat": 43.50918,
+   "lon": 16.44065,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 60,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3908683",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/J32_370_Diokletianspalast%2C_%C2%BBGoldenes_Tor%C2%AB.jpg/960px-J32_370_Diokletianspalast%2C_%C2%BBGoldenes_Tor%C2%AB.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Falk2",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:J32_370_Diokletianspalast,_%C2%BBGoldenes_Tor%C2%AB.jpg"
+   }
+  },
+  {
+   "id": "w84629308",
+   "name": {
+    "de": "Muzeji Ivana Meštrovića",
+    "tr": "Galerija Meštrović",
+    "en": "Ivan Meštrović Gallery"
+   },
+   "lat": 43.5049,
+   "lon": 16.41794,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 58,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6096967",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Split-Mestrovic-Galerie-02.jpg/960px-Split-Mestrovic-Galerie-02.jpg",
+    "w": 800,
+    "h": 339,
+    "by": "SchiDD",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Split-Mestrovic-Galerie-02.jpg"
+   }
+  },
+  {
+   "id": "n1563641456",
+   "name": {
+    "de": "Varoš",
+    "tr": "Varoš",
+    "en": "Varoš"
+   },
+   "lat": 43.50969,
+   "lon": 16.4338,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 27,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q973952",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Varo%C5%A1ke_skaline.jpg/960px-Varo%C5%A1ke_skaline.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Kaiser87",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Varo%C5%A1ke_skaline.jpg"
+   }
+  },
+  {
+   "id": "n1630034561",
+   "name": {
+    "de": "Poljud",
+    "tr": "Poljud",
+    "en": "Poljud"
+   },
+   "lat": 43.51781,
+   "lon": 16.43105,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 27,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6592028",
+   "img": null
+  },
+  {
+   "id": "w122043726",
+   "name": {
+    "de": "crkva Gospe od Zdravlja",
+    "tr": "crkva Gospe od Zdravlja",
+    "en": "church of Our Lady of Good Health"
+   },
+   "lat": 43.51129,
+   "lon": 16.43786,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12629266",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Split_-_Flickr_-_jns001_%2846%29.jpg/960px-Split_-_Flickr_-_jns001_%2846%29.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "János Tamás",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Split_-_Flickr_-_jns001_(46).jpg"
+   }
+  },
+  {
+   "id": "w125506924",
+   "name": {
+    "de": "Nadbiskupska palača",
+    "tr": "Nadbiskupska palača",
+    "en": "archbishop's palace of Split"
+   },
+   "lat": 43.5067,
+   "lon": 16.4426,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 27,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16112384",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Split_Arcibiskupsk%C3%BD_pal%C3%A1c_1.jpg/960px-Split_Arcibiskupsk%C3%BD_pal%C3%A1c_1.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Split_Arcibiskupsk%C3%BD_pal%C3%A1c_1.jpg"
+   }
+  },
+  {
+   "id": "n1630034508",
+   "name": {
+    "de": "Bačvice",
+    "tr": "Bačvice",
+    "en": "Bačvice"
+   },
+   "lat": 43.50384,
+   "lon": 16.44723,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 25,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6471233",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Bacvice.jpg/960px-Bacvice.jpg",
+    "w": 800,
+    "h": 408,
+    "by": "Airin",
+    "lic": "CC BY-SA 1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bacvice.jpg"
+   }
+  },
+  {
+   "id": "n1630051476",
+   "name": {
+    "de": "Brda",
+    "tr": "Brda",
+    "en": "Brda"
+   },
+   "lat": 43.52404,
+   "lon": 16.4685,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 25,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11688782",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Brda_District_%28Split%29.svg/960px-Brda_District_%28Split%29.svg.png",
+    "w": 800,
+    "h": 306,
+    "by": "E.coli",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Brda_District_(Split).svg"
+   }
+  },
+  {
+   "id": "n1630051527",
+   "name": {
+    "de": "Ravne njive",
+    "tr": "Ravne njive",
+    "en": "Ravne njive"
+   },
+   "lat": 43.52081,
+   "lon": 16.46648,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 25,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9304700",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Split_West_Gate_Tower_2.jpg/960px-Split_West_Gate_Tower_2.jpg",
+    "w": 800,
+    "h": 1098,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Split_West_Gate_Tower_2.jpg"
+   }
+  },
+  {
+   "id": "n1631745861",
+   "name": {
+    "de": "Split 3",
+    "tr": "Split 3",
+    "en": "Split 3"
+   },
+   "lat": 43.51047,
+   "lon": 16.46866,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 25,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9340352",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Krstarica_2.JPG/960px-Krstarica_2.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Armchoir",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Krstarica_2.JPG"
+   }
+  },
+  {
+   "id": "n7596939271",
+   "name": {
+    "de": "Lučac-Manuš",
+    "tr": "Lučac-Manuš",
+    "en": "Lučac-Manuš"
+   },
+   "lat": 43.5092,
+   "lon": 16.44597,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 25,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15279032",
+   "img": null
+  },
+  {
+   "id": "n8857605118",
+   "name": {
+    "de": "Podrumi Dioklecijanove palače",
+    "tr": "Podrumi Dioklecijanove palače",
+    "en": "Basement Halls of Diocletian's Palace"
+   },
+   "lat": 43.50758,
+   "lon": 16.43979,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 57,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12639925",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/63/Diokletian_Palace.JPG",
+    "w": 800,
+    "h": 531,
+    "by": "Alecconnell",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Diokletian_Palace.JPG"
+   }
+  },
+  {
+   "id": "w142932112",
+   "name": {
+    "de": "Utvrda Gripe",
+    "tr": "Tvrđava Gripe",
+    "en": "Fortress Gripe"
+   },
+   "lat": 43.50866,
+   "lon": 16.44741,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 25,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15013540",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Topovi_na_tvr%C4%91avi_Gripe.JPG/960px-Topovi_na_tvr%C4%91avi_Gripe.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Kaiser87",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Topovi_na_tvr%C4%91avi_Gripe.JPG"
+   }
+  },
+  {
+   "id": "w118154598",
+   "name": {
+    "de": "Arheološki muzej",
+    "tr": "Arheološki muzej",
+    "en": "Arheološki muzej"
+   },
+   "lat": 43.51587,
+   "lon": 16.43486,
+   "cats": [
+    "museum"
+   ],
+   "pop": 50,
+   "visit": 90,
+   "hours": "Mo-Sa 09:00-14:00; Mo-Fr 15:00-20:00",
+   "week": [
+    [
+     [
+      900,
+      1200
+     ]
+    ],
+    [
+     [
+      900,
+      1200
+     ]
+    ],
+    [
+     [
+      900,
+      1200
+     ]
+    ],
+    [
+     [
+      900,
+      1200
+     ]
+    ],
+    [
+     [
+      900,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      840
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q598800",
+   "img": null
+  },
+  {
+   "id": "n1360705444",
+   "name": {
+    "de": "Spinut",
+    "tr": "Spinut",
+    "en": "Spinut"
+   },
+   "lat": 43.51498,
+   "lon": 16.43233,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9396986",
+   "img": null
+  },
+  {
+   "id": "n1630034521",
+   "name": {
+    "de": "Kman",
+    "tr": "Kman",
+    "en": "Kman"
+   },
+   "lat": 43.51829,
+   "lon": 16.4563,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11740399",
+   "img": null
+  },
+  {
+   "id": "n1630034556",
+   "name": {
+    "de": "Plokite",
+    "tr": "Plokite",
+    "en": "Plokite"
+   },
+   "lat": 43.51387,
+   "lon": 16.45628,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11819743",
+   "img": null
+  },
+  {
+   "id": "n1630034600",
+   "name": {
+    "de": "Sućidar",
+    "tr": "Sućidar",
+    "en": "Sućidar"
+   },
+   "lat": 43.51554,
+   "lon": 16.46344,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9348517",
+   "img": null
+  },
+  {
+   "id": "n1631722396",
+   "name": {
+    "de": "Bol",
+    "tr": "Bol",
+    "en": "Bol"
+   },
+   "lat": 43.51474,
+   "lon": 16.44898,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9176480",
+   "img": null
+  },
+  {
+   "id": "n1631745798",
+   "name": {
+    "de": "Kocunar",
+    "tr": "Kocunar",
+    "en": "Kocunar"
+   },
+   "lat": 43.5184,
+   "lon": 16.46633,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11740737",
+   "img": null
+  },
+  {
+   "id": "n1631745821",
+   "name": {
+    "de": "Lovret",
+    "tr": "Lovret",
+    "en": "Lovret"
+   },
+   "lat": 43.51526,
+   "lon": 16.44015,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11762900",
+   "img": null
+  },
+  {
+   "id": "n1631752749",
+   "name": {
+    "de": "Meje",
+    "tr": "Meje",
+    "en": "Meje"
+   },
+   "lat": 43.50475,
+   "lon": 16.42346,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11776988",
+   "img": null
+  },
+  {
+   "id": "n2035223064",
+   "name": {
+    "de": "Lokve",
+    "tr": "Lokve",
+    "en": "Lokve"
+   },
+   "lat": 43.51028,
+   "lon": 16.45839,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11762483",
+   "img": null
+  },
+  {
+   "id": "n7246307714",
+   "name": {
+    "de": "Blatine-Škrape",
+    "tr": "Blatine-Škrape",
+    "en": "Blatine-Škrape"
+   },
+   "lat": 43.50738,
+   "lon": 16.46016,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9174276",
+   "img": null
+  },
+  {
+   "id": "n7579853522",
+   "name": {
+    "de": "Gripe",
+    "tr": "Gripe",
+    "en": "Gripe"
+   },
+   "lat": 43.5081,
+   "lon": 16.45266,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9276373",
+   "img": null
+  },
+  {
+   "id": "n9965551240",
+   "name": {
+    "de": "Muzej Iluzija",
+    "tr": "Muzej Iluzija",
+    "en": "Museum of Illusions"
+   },
+   "lat": 43.51091,
+   "lon": 16.43927,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Mo-Su 09:00-22:00",
+   "week": [
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ],
+    [
+     [
+      540,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://split.muzejiluzija.com/",
+   "wikidata": "Q106076508",
+   "img": null
+  },
+  {
+   "id": "w82164642",
+   "name": {
+    "de": "Sustipan",
+    "tr": "Sustipan",
+    "en": "Sustipan"
+   },
+   "lat": 43.50132,
+   "lon": 16.42602,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 44,
+   "visit": 60,
+   "hours": "Mo-Su 05:00-23:00",
+   "week": [
+    [
+     [
+      300,
+      1380
+     ]
+    ],
+    [
+     [
+      300,
+      1380
+     ]
+    ],
+    [
+     [
+      300,
+      1380
+     ]
+    ],
+    [
+     [
+      300,
+      1380
+     ]
+    ],
+    [
+     [
+      300,
+      1380
+     ]
+    ],
+    [
+     [
+      300,
+      1380
+     ]
+    ],
+    [
+     [
+      300,
+      1380
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20526980",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/SPLIT-Adam_city_view.jpg/960px-SPLIT-Adam_city_view.jpg",
+    "w": 800,
+    "h": 328,
+    "by": "Wikimedia Commons",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:SPLIT-Adam_city_view.jpg"
+   }
+  },
+  {
+   "id": "w121541658",
+   "name": {
+    "de": "Muzej vode u Splitu",
+    "tr": "Muzej vode u Splitu",
+    "en": "Muzej vode u Splitu"
+   },
+   "lat": 43.51315,
+   "lon": 16.44249,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q65152431",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Zgrada_starog_vodovoda_u_Splitu_20210427_001.jpg/960px-Zgrada_starog_vodovoda_u_Splitu_20210427_001.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Argo Navis",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zgrada_starog_vodovoda_u_Splitu_20210427_001.jpg"
+   }
+  },
+  {
+   "id": "n1631745833",
+   "name": {
+    "de": "Skalice",
+    "tr": "Skalice",
+    "en": "Skalice"
+   },
+   "lat": 43.51851,
+   "lon": 16.43715,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 19,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12642203",
+   "img": null
+  },
+  {
+   "id": "n1748360392",
+   "name": {
+    "de": "Kirche Unserer Lieben Frau von Dobrić",
+    "tr": "crkva Gospe od Dobrića",
+    "en": "Church of Our Lady of Dobrić"
+   },
+   "lat": 43.50849,
+   "lon": 16.43802,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q65152277",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Split_kostel_Panny_Marie_Dobri%C4%8Dsk%C3%A9_1.jpg/960px-Split_kostel_Panny_Marie_Dobri%C4%8Dsk%C3%A9_1.jpg",
+    "w": 800,
+    "h": 1312,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Split_kostel_Panny_Marie_Dobri%C4%8Dsk%C3%A9_1.jpg"
+   }
+  },
+  {
+   "id": "n2334803924",
+   "name": {
+    "de": "Manuš",
+    "tr": "Manuš",
+    "en": "Manuš"
+   },
+   "lat": 43.51133,
+   "lon": 16.44497,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 19,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11764398",
+   "img": null
+  },
+  {
+   "id": "n6612952014",
+   "name": {
+    "de": "Froggyland",
+    "tr": "Froggyland",
+    "en": "Froggyland"
+   },
+   "lat": 43.51009,
+   "lon": 16.43803,
+   "cats": [
+    "art"
+   ],
+   "pop": 47,
+   "visit": 75,
+   "hours": "Mo-Su 10:00-22:00",
+   "week": [
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://froggyland.net/",
+   "wikidata": "Q111536257",
+   "img": null
+  },
+  {
+   "id": "w125506969",
+   "name": {
+    "de": "Dominikanska crkva sv. Katarine Aleksandrijske",
+    "tr": "Dominikanska crkva sv. Katarine Aleksandrijske",
+    "en": "Dominican Church and Monastery of St Catherine of Alexandria"
+   },
+   "lat": 43.50789,
+   "lon": 16.44149,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q65151862",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Split_dominik%C3%A1nsk%C3%BD_kl%C3%A1%C5%A1ter_sv._Kate%C5%99iny.jpg/960px-Split_dominik%C3%A1nsk%C3%BD_kl%C3%A1%C5%A1ter_sv._Kate%C5%99iny.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Split_dominik%C3%A1nsk%C3%BD_kl%C3%A1%C5%A1ter_sv._Kate%C5%99iny.jpg"
+   }
+  },
+  {
+   "id": "r1734733",
+   "name": {
+    "de": "Crkva i samostan Sv. Frane",
+    "tr": "Crkva i samostan Sv. Frane",
+    "en": "Saint Francis Monastery and Church"
+   },
+   "lat": 43.50821,
+   "lon": 16.43528,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q65152763",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Split_kostel_sv._Franti%C5%A1ka_a_kl%C3%A1%C5%A1ter_1.jpg/960px-Split_kostel_sv._Franti%C5%A1ka_a_kl%C3%A1%C5%A1ter_1.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Split_kostel_sv._Franti%C5%A1ka_a_kl%C3%A1%C5%A1ter_1.jpg"
+   }
+  },
+  {
+   "id": "w127395370",
+   "name": {
+    "de": "crkva Svete Trojice",
+    "tr": "crkva Svete Trojice",
+    "en": "crkva Svete Trojice"
+   },
+   "lat": 43.52091,
+   "lon": 16.4358,
+   "cats": [
+    "religion"
+   ],
+   "pop": 36,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12629316",
+   "img": null
+  },
+  {
+   "id": "n1468617243",
+   "name": {
+    "de": "Labirint",
+    "tr": "Labirint",
+    "en": "Labirint"
+   },
+   "lat": 43.51144,
+   "lon": 16.4127,
+   "cats": [
+    "monument"
+   ],
+   "pop": 15,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q97215284",
+   "img": null
+  },
+  {
+   "id": "n10114107817",
+   "name": {
+    "de": "Diocletians Dream Virtual Reality",
+    "tr": "Diocletians Dream Virtual Reality",
+    "en": "Diocletians Dream Virtual Reality"
+   },
+   "lat": 43.51028,
+   "lon": 16.44146,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12372434391",
+   "name": {
+    "de": "Hajduk Split Museum",
+    "tr": "Hajduk Split Museum",
+    "en": "Hajduk Split Museum"
+   },
+   "lat": 43.52012,
+   "lon": 16.43062,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://hajduk.hr",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w69719802",
+   "name": {
+    "de": "crkva Gospe od Pojišana",
+    "tr": "crkva Gospe od Pojišana",
+    "en": "Church of Our Lady of Pojišan"
+   },
+   "lat": 43.50439,
+   "lon": 16.45043,
+   "cats": [
+    "religion"
+   ],
+   "pop": 15,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12629265",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Pro%C4%8Delje_Gospe_od_Poji%C5%A1ana.JPG/960px-Pro%C4%8Delje_Gospe_od_Poji%C5%A1ana.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "The original uploader was Walter9 at Croatian Wikipedia.",
+    "lic": "GFDL",
+    "page": "https://commons.wikimedia.org/wiki/File:Pro%C4%8Delje_Gospe_od_Poji%C5%A1ana.JPG"
+   }
+  },
+  {
+   "id": "w83238358",
+   "name": {
+    "de": "Muzej hrvatskih arheoloških spomenika",
+    "tr": "Muzej hrvatskih arheoloških spomenika",
+    "en": "Muzej hrvatskih arheoloških spomenika"
+   },
+   "lat": 43.50442,
+   "lon": 16.42212,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w127566487",
+   "name": {
+    "de": "Crkva Sv. Križa",
+    "tr": "Crkva Sv. Križa",
+    "en": "Church of the Holy Cross"
+   },
+   "lat": 43.50973,
+   "lon": 16.4349,
+   "cats": [
+    "religion"
+   ],
+   "pop": 15,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q65151316",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Split_kostel_sv._K%C5%99%C3%AD%C5%BEe_3.jpg/960px-Split_kostel_sv._K%C5%99%C3%AD%C5%BEe_3.jpg",
+    "w": 800,
+    "h": 985,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Split_kostel_sv._K%C5%99%C3%AD%C5%BEe_3.jpg"
+   }
+  },
+  {
+   "id": "w158669017",
+   "name": {
+    "de": "Crkva Sv. Nikole Putnika",
+    "tr": "Crkva Sv. Nikole Putnika",
+    "en": "Church of St. Nicholas on Marjan"
+   },
+   "lat": 43.50737,
+   "lon": 16.42711,
+   "cats": [
+    "religion"
+   ],
+   "pop": 15,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q65152299",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Split-Marjan-Cirkva-svNikole-.jpg/960px-Split-Marjan-Cirkva-svNikole-.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "SchiDD",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Split-Marjan-Cirkva-svNikole-.jpg"
+   }
+  },
+  {
+   "id": "n2335318052",
+   "name": {
+    "de": "Milenijski Križ",
+    "tr": "Milenijski Križ",
+    "en": "Milenijski Križ"
+   },
+   "lat": 43.50853,
+   "lon": 16.41842,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 11,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q57662195",
+   "img": null
+  },
+  {
+   "id": "w142955242",
+   "name": {
+    "de": "Firule",
+    "tr": "Firule",
+    "en": "Firule Beach"
+   },
+   "lat": 43.50036,
+   "lon": 16.45323,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 10,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q115103830",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Firule_Beach_with_a_view_to_Marina_Zenta_in_Split%2C_Croatia_%2848608227168%29.jpg/960px-Firule_Beach_with_a_view_to_Marina_Zenta_in_Split%2C_Croatia_%2848608227168%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "dronepicr",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Firule_Beach_with_a_view_to_Marina_Zenta_in_Split,_Croatia_(48608227168).jpg"
+   }
+  },
+  {
+   "id": "r2198002",
+   "name": {
+    "de": "Meštrovićeve Crikvine-Kaštilac",
+    "tr": "Kaštelet Meštrović",
+    "en": "Meštrović's Crikvine-Kaštilac"
+   },
+   "lat": 43.50337,
+   "lon": 16.41329,
+   "cats": [
+    "monument"
+   ],
+   "pop": 10,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20526724",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Split-Mestrovic-Galerie-02.jpg/960px-Split-Mestrovic-Galerie-02.jpg",
+    "w": 800,
+    "h": 339,
+    "by": "SchiDD",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Split-Mestrovic-Galerie-02.jpg"
+   }
+  },
+  {
+   "id": "n850150112",
+   "name": {
+    "de": "Prva vidilica",
+    "tr": "Prva vidilica",
+    "en": "Prva vidilica"
+   },
+   "lat": 43.50771,
+   "lon": 16.43033,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n941642022",
+   "name": {
+    "de": "Vidilica",
+    "tr": "Vidilica",
+    "en": "Vidilica"
+   },
+   "lat": 43.50831,
+   "lon": 16.41722,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n942568964",
+   "name": {
+    "de": "Kaštelanska vidilica",
+    "tr": "Kaštelanska vidilica",
+    "en": "Kaštelanska vidilica"
+   },
+   "lat": 43.51069,
+   "lon": 16.42145,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1478011498",
+   "name": {
+    "de": "Spinutska vidilica",
+    "tr": "Spinutska vidilica",
+    "en": "Spinutska vidilica"
+   },
+   "lat": 43.50961,
+   "lon": 16.42534,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  }
+ ],
+ "fingerprint": "b3c4bc4430ee",
+ "updated": "2026-11-29"
+}

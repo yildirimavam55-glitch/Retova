@@ -1,0 +1,6201 @@
+{
+ "slug": "kopenhagen",
+ "country": "DK",
+ "tz": "Europe/Copenhagen",
+ "demo": false,
+ "name": {
+  "de": "Kopenhagen",
+  "tr": "Kopenhag",
+  "en": "Copenhagen"
+ },
+ "center": [
+  55.68,
+  12.5722
+ ],
+ "pois": [
+  {
+   "id": "w250989045",
+   "name": {
+    "de": "Freistadt Christiania",
+    "tr": "Hristiyanya",
+    "en": "Freetown Christiania"
+   },
+   "lat": 55.67721,
+   "lon": 12.60533,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 100,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.christiania.org/",
+   "wikidata": "Q202206",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Christiania_depuis_Notre_Sauveur.jpg/960px-Christiania_depuis_Notre_Sauveur.jpg",
+    "w": 800,
+    "h": 1208,
+    "by": "Bruno Jargot",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Christiania_depuis_Notre_Sauveur.jpg"
+   }
+  },
+  {
+   "id": "w378106484",
+   "name": {
+    "de": "Schloss Amalienborg",
+    "tr": "Amalienborg",
+    "en": "Amalienborg"
+   },
+   "lat": 55.68398,
+   "lon": 12.59314,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 91,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q211053",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Amalienborg_panorama_juli_2013.jpg/960px-Amalienborg_panorama_juli_2013.jpg",
+    "w": 800,
+    "h": 176,
+    "by": "Janeway666",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Amalienborg_panorama_juli_2013.jpg"
+   }
+  },
+  {
+   "id": "w25992657",
+   "name": {
+    "de": "Schloss Christiansborg",
+    "tr": "Christiansborg Sarayı",
+    "en": "Christiansborg Palace"
+   },
+   "lat": 55.67565,
+   "lon": 12.57906,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 91,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://denkongeligesamling.dk/christiansborg-slot/",
+   "wikidata": "Q940733",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Christiansborg_Slot.jpg/960px-Christiansborg_Slot.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "eimoberg from Changwon, South Korea",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Christiansborg_Slot.jpg"
+   }
+  },
+  {
+   "id": "w25524592",
+   "name": {
+    "de": "Schloss Rosenborg",
+    "tr": "Rosenborg Slot",
+    "en": "Rosenborg Castle"
+   },
+   "lat": 55.68569,
+   "lon": 12.57743,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 89,
+   "visit": 120,
+   "hours": "Mo-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.kongernessamling.dk/rosenborg/",
+   "wikidata": "Q206101",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Rosenborg_Castle_Copenhagen_1.jpg/960px-Rosenborg_Castle_Copenhagen_1.jpg",
+    "w": 800,
+    "h": 1149,
+    "by": "kallerna",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rosenborg_Castle_Copenhagen_1.jpg"
+   }
+  },
+  {
+   "id": "w25466204",
+   "name": {
+    "de": "Börse",
+    "tr": "Børsen",
+    "en": "The Stock Exchange building"
+   },
+   "lat": 55.67552,
+   "lon": 12.58403,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 84,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q326528",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/B%C3%B8rsen_-_The_Stock_Exchange_%2834621560292%29.jpg/960px-B%C3%B8rsen_-_The_Stock_Exchange_%2834621560292%29.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "Jorge Láscar from Melbourne, Australia",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:B%C3%B8rsen_-_The_Stock_Exchange_(34621560292).jpg"
+   }
+  },
+  {
+   "id": "r1989714",
+   "name": {
+    "de": "Dänisches Nationalmuseum",
+    "tr": "Danimarka Millî Müzesi",
+    "en": "National Museum of Denmark"
+   },
+   "lat": 55.67471,
+   "lon": 12.5748,
+   "cats": [
+    "museum"
+   ],
+   "pop": 83,
+   "visit": 90,
+   "hours": "Apr-Oct Mo-Su,PH 10:00-17:00; Nov-Mar Mo closed, Tu-Su,PH 10:00-17:00; Dec 24,25,31 off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.nationalmuseet.dk/",
+   "wikidata": "Q648166",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/66/Nationalmuseet_kbh.jpg",
+    "w": 800,
+    "h": 372,
+    "by": "No machine-readable author provided. Nico-dk assumed (based on copyright claims)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nationalmuseet_kbh.jpg"
+   }
+  },
+  {
+   "id": "w25451395",
+   "name": {
+    "de": "Staatliches Kunstmuseum",
+    "tr": "SMK - Statens Museum for Kunst",
+    "en": "National Gallery of Art"
+   },
+   "lat": 55.68875,
+   "lon": 12.57837,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 82,
+   "visit": 90,
+   "hours": "Tu, Th-Su 10:00-18:00; We 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.smk.dk/",
+   "wikidata": "Q671384",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Statens_Museum_for_Kunst%2C_K%C3%B8benhavn.jpg/960px-Statens_Museum_for_Kunst%2C_K%C3%B8benhavn.jpg",
+    "w": 800,
+    "h": 400,
+    "by": "Jiří Komárek",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Statens_Museum_for_Kunst,_K%C3%B8benhavn.jpg"
+   }
+  },
+  {
+   "id": "r1322262",
+   "name": {
+    "de": "Ny Carlsberg Glyptotek",
+    "tr": "Yeni Carlsberg Glyptotek",
+    "en": "Ny Carlsberg Glyptotek"
+   },
+   "lat": 55.67253,
+   "lon": 12.57193,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 87,
+   "visit": 90,
+   "hours": "Tu-We, Fr-Su 10:00-17:00; Th 10:00-21:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.glyptoteket.dk/",
+   "wikidata": "Q1140507",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Main_entrance%2C_Ny_Carlsberg_Glyptotek.jpg/960px-Main_entrance%2C_Ny_Carlsberg_Glyptotek.jpg",
+    "w": 800,
+    "h": 536,
+    "by": "xiquinhosilva",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Main_entrance,_Ny_Carlsberg_Glyptotek.jpg"
+   }
+  },
+  {
+   "id": "w1088494374",
+   "name": {
+    "de": "Königliche Oper",
+    "tr": "Operaen",
+    "en": "Copenhagen Opera House"
+   },
+   "lat": 55.68199,
+   "lon": 12.60074,
+   "cats": [
+    "monument"
+   ],
+   "pop": 82,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://kglteater.dk/",
+   "wikidata": "Q838297",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Copenhagen_Opera_House_2014_04.jpg/960px-Copenhagen_Opera_House_2014_04.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Julian Herzog (Website)",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Copenhagen_Opera_House_2014_04.jpg"
+   }
+  },
+  {
+   "id": "r6476337",
+   "name": {
+    "de": "Nyhavn",
+    "tr": "Nyhavn",
+    "en": "Nyhavn"
+   },
+   "lat": 55.67974,
+   "lon": 12.59091,
+   "cats": [
+    "history",
+    "monument",
+    "water"
+   ],
+   "pop": 87,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q943946",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Nyhavn_Copenhagen_2.jpg/960px-Nyhavn_Copenhagen_2.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "kallerna",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nyhavn_Copenhagen_2.jpg"
+   }
+  },
+  {
+   "id": "w1011492033",
+   "name": {
+    "de": "Runder Turm",
+    "tr": "Rundetårn",
+    "en": "Round Tower"
+   },
+   "lat": 55.68136,
+   "lon": 12.57579,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 83,
+   "visit": 40,
+   "hours": "May 01-Sep 30; Mo-Su 10:00-20:00; Oct 01-Apr 30; Mo,Th-Su 10:00-18:00; Tu,We 10:00-21:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.rundetaarn.dk/",
+   "wikidata": "Q1140534",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Copenhagen_-_Rundet%C3%A5rn_-_2013.jpg/960px-Copenhagen_-_Rundet%C3%A5rn_-_2013.jpg",
+    "w": 800,
+    "h": 1258,
+    "by": "Avda",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Copenhagen_-_Rundet%C3%A5rn_-_2013.jpg"
+   }
+  },
+  {
+   "id": "r2351676",
+   "name": {
+    "de": "Thorvaldsen-Museum",
+    "tr": "Thorvaldsens Museum",
+    "en": "Thorvaldsen Museum"
+   },
+   "lat": 55.67675,
+   "lon": 12.5784,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 76,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.thorvaldsensmuseum.dk/",
+   "wikidata": "Q1992413",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Thorvaldsens_Museum_back_01.jpg/960px-Thorvaldsens_Museum_back_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Leif Jørgensen",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Thorvaldsens_Museum_back_01.jpg"
+   }
+  },
+  {
+   "id": "n5416925514",
+   "name": {
+    "de": "Noma",
+    "tr": "Noma",
+    "en": "Noma"
+   },
+   "lat": 55.68251,
+   "lon": 12.61079,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 88,
+   "visit": 75,
+   "hours": "Tu-Th 17:00-23:00; Fr 12:30-17:30,18:00-23:30; Sa-Mo off",
+   "week": [
+    [],
+    [
+     [
+      1020,
+      1380
+     ]
+    ],
+    [
+     [
+      1020,
+      1380
+     ]
+    ],
+    [
+     [
+      1020,
+      1380
+     ]
+    ],
+    [
+     [
+      750,
+      1050
+     ],
+     [
+      1080,
+      1410
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://noma.dk/",
+   "wikidata": "Q48592",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Noma_entrance.jpg/960px-Noma_entrance.jpg",
+    "w": 800,
+    "h": 451,
+    "by": "paz.ca",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Noma_entrance.jpg"
+   }
+  },
+  {
+   "id": "w25524833",
+   "name": {
+    "de": "Marmorkirche",
+    "tr": "Marmorkirken",
+    "en": "Marble Church"
+   },
+   "lat": 55.68498,
+   "lon": 12.58957,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 83,
+   "visit": 40,
+   "hours": "Mo-Th 10:00-17:00; Fr 12:00-17:00; Sa 10:00-17:00; Su 13:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://marmorkirken.dk/",
+   "wikidata": "Q1321231",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Frederik%27s_Church%2C_Copenhagen%2C_20220617_0853_6680.jpg/960px-Frederik%27s_Church%2C_Copenhagen%2C_20220617_0853_6680.jpg",
+    "w": 800,
+    "h": 1198,
+    "by": "Jakub Hałun",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frederik%27s_Church,_Copenhagen,_20220617_0853_6680.jpg"
+   }
+  },
+  {
+   "id": "w25451190",
+   "name": {
+    "de": "Liebfrauenkirche",
+    "tr": "Vor Frue Kirke",
+    "en": "Church of Our Lady"
+   },
+   "lat": 55.67938,
+   "lon": 12.57273,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 77,
+   "visit": 40,
+   "hours": "Mo-Sa 08:00-17:00",
+   "week": [
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    [
+     [
+      480,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.domkirken.dk/",
+   "wikidata": "Q1451811",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Rundet%C3%A5rn_view_2_new_version.jpg/960px-Rundet%C3%A5rn_view_2_new_version.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Thue",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Rundet%C3%A5rn_view_2_new_version.jpg"
+   }
+  },
+  {
+   "id": "w25466133",
+   "name": {
+    "de": "Det Kongelige Teater",
+    "tr": "Det Kongelige Teater",
+    "en": "Royal Danish Theatre"
+   },
+   "lat": 55.67906,
+   "lon": 12.58645,
+   "cats": [
+    "monument"
+   ],
+   "pop": 75,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.kgl-teater.dk/",
+   "wikidata": "Q607681",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Royal_Danish_Theatre%2C_Copenhagen.jpg/960px-Royal_Danish_Theatre%2C_Copenhagen.jpg",
+    "w": 800,
+    "h": 634,
+    "by": "Axel Kuhlmann",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Royal_Danish_Theatre,_Copenhagen.jpg"
+   }
+  },
+  {
+   "id": "w25607908",
+   "name": {
+    "de": "Erlöserkirche",
+    "tr": "Vor Frelsers Kirke",
+    "en": "Church of Our Saviour, Copenhagen"
+   },
+   "lat": 55.67291,
+   "lon": 12.59425,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 79,
+   "visit": 40,
+   "hours": "Mo-Su 11:00-15:30",
+   "week": [
+    [
+     [
+      660,
+      930
+     ]
+    ],
+    [
+     [
+      660,
+      930
+     ]
+    ],
+    [
+     [
+      660,
+      930
+     ]
+    ],
+    [
+     [
+      660,
+      930
+     ]
+    ],
+    [
+     [
+      660,
+      930
+     ]
+    ],
+    [
+     [
+      660,
+      930
+     ]
+    ],
+    [
+     [
+      660,
+      930
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://vorfrelserskirke.dk/",
+   "wikidata": "Q29157",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Copenhagen_-_Church_of_Our_Saviour_-_2013.jpg/960px-Copenhagen_-_Church_of_Our_Saviour_-_2013.jpg",
+    "w": 800,
+    "h": 1246,
+    "by": "Avda",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Copenhagen_-_Church_of_Our_Saviour_-_2013.jpg"
+   }
+  },
+  {
+   "id": "r52142",
+   "name": {
+    "de": "Kopenhagener Rathaus",
+    "tr": "Kopenhag Belediye Binası",
+    "en": "Copenhagen City Hall"
+   },
+   "lat": 55.67527,
+   "lon": 12.57032,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 76,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2010247",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/K%C3%B8benhavns_R%C3%A5dhus_2013_%28cropped%29.jpg/960px-K%C3%B8benhavns_R%C3%A5dhus_2013_%28cropped%29.jpg",
+    "w": 800,
+    "h": 640,
+    "by": "Jenny Andersson / News Oresund",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:K%C3%B8benhavns_R%C3%A5dhus_2013_(cropped).jpg"
+   }
+  },
+  {
+   "id": "w175208408",
+   "name": {
+    "de": "Kastell",
+    "tr": "Kastellet",
+    "en": "Kastellet"
+   },
+   "lat": 55.6914,
+   "lon": 12.59426,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 80,
+   "visit": 40,
+   "hours": "Mo-Su 06:00-22:00",
+   "week": [
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ],
+    [
+     [
+      360,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q221812",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Kastellet_Norgesporten_Copenhagen.jpg/960px-Kastellet_Norgesporten_Copenhagen.jpg",
+    "w": 800,
+    "h": 472,
+    "by": "Ib Rasmussen",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Kastellet_Norgesporten_Copenhagen.jpg"
+   }
+  },
+  {
+   "id": "r55955",
+   "name": {
+    "de": "Schloss Frederiksberg",
+    "tr": "Frederiksberg Slot",
+    "en": "Frederiksberg Palace"
+   },
+   "lat": 55.67183,
+   "lon": 12.52527,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 73,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q665954",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Frederiksberg_Palace_in_Frederiksberg%2C_Denmark%2C_20220617_1624_6907.jpg/960px-Frederiksberg_Palace_in_Frederiksberg%2C_Denmark%2C_20220617_1624_6907.jpg",
+    "w": 800,
+    "h": 528,
+    "by": "Jakub Hałun",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Frederiksberg_Palace_in_Frederiksberg,_Denmark,_20220617_1624_6907.jpg"
+   }
+  },
+  {
+   "id": "r1629331",
+   "name": {
+    "de": "Strøget",
+    "tr": "Strøget",
+    "en": "Strøget"
+   },
+   "lat": 55.67834,
+   "lon": 12.57709,
+   "cats": [
+    "monument"
+   ],
+   "pop": 75,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1347634",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Str%C3%B8get_-_Gucci_shop_IM8165_C.JPG/960px-Str%C3%B8get_-_Gucci_shop_IM8165_C.JPG",
+    "w": 800,
+    "h": 547,
+    "by": "Anneli Salo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Str%C3%B8get_-_Gucci_shop_IM8165_C.JPG"
+   }
+  },
+  {
+   "id": "w3098803",
+   "name": {
+    "de": "Botanischer Garten",
+    "tr": "Botanisk Have",
+    "en": "Botanical Garden"
+   },
+   "lat": 55.68694,
+   "lon": 12.574,
+   "cats": [
+    "history",
+    "monument",
+    "park",
+    "nature"
+   ],
+   "pop": 68,
+   "visit": 60,
+   "hours": "Apr-Sep: 08:30-18:00, Oct-Mar: 08:30-16:00",
+   "week": [
+    [
+     [
+      510,
+      960
+     ]
+    ],
+    [
+     [
+      510,
+      960
+     ]
+    ],
+    [
+     [
+      510,
+      960
+     ]
+    ],
+    [
+     [
+      510,
+      960
+     ]
+    ],
+    [
+     [
+      510,
+      960
+     ]
+    ],
+    [
+     [
+      510,
+      960
+     ]
+    ],
+    [
+     [
+      510,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://snm.dk/en/botanical-garden",
+   "wikidata": "Q892711",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Botanisk_have_drivhus_1.jpg/960px-Botanisk_have_drivhus_1.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Thue",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Botanisk_have_drivhus_1.jpg"
+   }
+  },
+  {
+   "id": "w304697944",
+   "name": {
+    "de": "Kongens Nytorv",
+    "tr": "Kongens Nytorv",
+    "en": "Kongens Nytorv"
+   },
+   "lat": 55.68043,
+   "lon": 12.58627,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 73,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1589941",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/City_Circle_Line_being_built_-_Kongens_Nytorv.jpg/960px-City_Circle_Line_being_built_-_Kongens_Nytorv.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Dragør Luftfoto ( http://www.dragoerluftfoto.dk/ )",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:City_Circle_Line_being_built_-_Kongens_Nytorv.jpg"
+   }
+  },
+  {
+   "id": "w25451373",
+   "name": {
+    "de": "Die Sammlung Hirschsprung",
+    "tr": "Den Hirschsprungske Samling",
+    "en": "Hirschsprung Collection"
+   },
+   "lat": 55.68991,
+   "lon": 12.57748,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 67,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://hirschsprung.dk/",
+   "wikidata": "Q2982867",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Den_Hirschsprungske_Samling_-_DSC07321.JPG/960px-Den_Hirschsprungske_Samling_-_DSC07321.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Daderot",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Den_Hirschsprungske_Samling_-_DSC07321.JPG"
+   }
+  },
+  {
+   "id": "w133986381",
+   "name": {
+    "de": "Domkirche Sankt Ansgar",
+    "tr": "St.Ansgar Katedrali",
+    "en": "St. Ansgar's Cathedral"
+   },
+   "lat": 55.68611,
+   "lon": 12.59227,
+   "cats": [
+    "religion"
+   ],
+   "pop": 68,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.sanktansgar.dk/",
+   "wikidata": "Q1238512",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/SanktAnsgar01.jpg/960px-SanktAnsgar01.jpg",
+    "w": 800,
+    "h": 1194,
+    "by": "Jørgen Jespersen",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:SanktAnsgar01.jpg"
+   }
+  },
+  {
+   "id": "w264362254",
+   "name": {
+    "de": "Holmenskirche",
+    "tr": "Holmens Kirke",
+    "en": "Church of Holmen"
+   },
+   "lat": 55.67662,
+   "lon": 12.58351,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 68,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q284914",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Holmens_Kirke.jpg/960px-Holmens_Kirke.jpg",
+    "w": 800,
+    "h": 717,
+    "by": "Grayswoodsurrey",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Holmens_Kirke.jpg"
+   }
+  },
+  {
+   "id": "w549543686",
+   "name": {
+    "de": "Rathausplatz",
+    "tr": "City Hall Square",
+    "en": "City Hall Square"
+   },
+   "lat": 55.67604,
+   "lon": 12.56883,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 69,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2178686",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Copenhagen_Town_Hall_Square.jpg/960px-Copenhagen_Town_Hall_Square.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Bill Ebbesen",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Copenhagen_Town_Hall_Square.jpg"
+   }
+  },
+  {
+   "id": "r3538243",
+   "name": {
+    "de": "Superkilen",
+    "tr": "Superkilen",
+    "en": "Superkilen"
+   },
+   "lat": 55.70173,
+   "lon": 12.54338,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 72,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3466525",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Superkilen_hill-top_view.jpg/960px-Superkilen_hill-top_view.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Emily",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Superkilen_hill-top_view.jpg"
+   }
+  },
+  {
+   "id": "n1866592699",
+   "name": {
+    "de": "Frederiksstaden",
+    "tr": "Frederiksstaden",
+    "en": "Frederiksstaden"
+   },
+   "lat": 55.68565,
+   "lon": 12.59345,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 69,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3045356",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Amalienborg.JPG/960px-Amalienborg.JPG",
+    "w": 800,
+    "h": 277,
+    "by": "Martin Manscher",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Amalienborg.JPG"
+   }
+  },
+  {
+   "id": "w26363619",
+   "name": {
+    "de": "Große Synagoge Kopenhagen",
+    "tr": "Synagogen",
+    "en": "Great Synagogue"
+   },
+   "lat": 55.68113,
+   "lon": 12.57352,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 67,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4346882",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/THE_GREAT_SYNAGOGUE%2CCOPENHAGEN%2C_DENMARK.jpg/960px-THE_GREAT_SYNAGOGUE%2CCOPENHAGEN%2C_DENMARK.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "JERRYE &amp; ROY KLOTZ MD",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:THE_GREAT_SYNAGOGUE,COPENHAGEN,_DENMARK.jpg"
+   }
+  },
+  {
+   "id": "w313161162",
+   "name": {
+    "de": "Imam-Ali-Moschee",
+    "tr": "Imam Ali Moskeen",
+    "en": "Imam Ali Mosque"
+   },
+   "lat": 55.70006,
+   "lon": 12.53194,
+   "cats": [
+    "religion"
+   ],
+   "pop": 61,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.imamalimoske.dk/",
+   "wikidata": "Q12318161",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/ImamAliMoskeCph.jpg/960px-ImamAliMoskeCph.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Bjørg Sigrid Lund",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ImamAliMoskeCph.jpg"
+   }
+  },
+  {
+   "id": "r5693118",
+   "name": {
+    "de": "Designmuseum Danmark",
+    "tr": "Designmuseum Danmark",
+    "en": "Danish Museum of Art & Design"
+   },
+   "lat": 55.68637,
+   "lon": 12.59354,
+   "cats": [
+    "museum"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": "Tu-We, Fr-Su 10:00-18:00; Th 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://designmuseum.dk",
+   "wikidata": "Q834603",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Designmuseum_Danmark.jpg/960px-Designmuseum_Danmark.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Patti Manolis",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Designmuseum_Danmark.jpg"
+   }
+  },
+  {
+   "id": "w118353598",
+   "name": {
+    "de": "Königsgarten",
+    "tr": "Kongens Have",
+    "en": "King's Garden"
+   },
+   "lat": 55.68509,
+   "lon": 12.57986,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 66,
+   "visit": 60,
+   "hours": "07:00-17:00; Mar 07:00-19:00; Apr 07:00-21:00; May-Aug 07:00-22:00; Sep 07:00-21:00; Oct 07:00-19:00",
+   "week": [
+    [
+     [
+      420,
+      1020
+     ]
+    ],
+    [
+     [
+      420,
+      1020
+     ]
+    ],
+    [
+     [
+      420,
+      1020
+     ]
+    ],
+    [
+     [
+      420,
+      1020
+     ]
+    ],
+    [
+     [
+      420,
+      1020
+     ]
+    ],
+    [
+     [
+      420,
+      1020
+     ]
+    ],
+    [
+     [
+      420,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.parkmuseerne.dk/parker/kongens-have",
+   "wikidata": "Q1898947",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Kbh_Rosenborg_Slott_2.jpg/960px-Kbh_Rosenborg_Slott_2.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Christian Bickel",
+    "lic": "CC BY-SA 2.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Kbh_Rosenborg_Slott_2.jpg"
+   }
+  },
+  {
+   "id": "w148223101",
+   "name": {
+    "de": "Københavns Bymuseum‏",
+    "tr": "Københavns Museum",
+    "en": "Museum of Copenhagen"
+   },
+   "lat": 55.67438,
+   "lon": 12.57248,
+   "cats": [
+    "museum"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "Mo-We,Fr 10:00-17:00; Th 10:00-20:00; Sa-Su 11:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://cphmuseum.kk.dk/",
+   "wikidata": "Q2398527",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Overformynderiet_%28Vester_Voldgade%29.jpg/960px-Overformynderiet_%28Vester_Voldgade%29.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Lauren Friedman",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Overformynderiet_(Vester_Voldgade).jpg"
+   }
+  },
+  {
+   "id": "n1291394245",
+   "name": {
+    "de": "David Collection",
+    "tr": "Davids Samling",
+    "en": "The David Collection"
+   },
+   "lat": 55.68428,
+   "lon": 12.58238,
+   "cats": [
+    "museum"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": "Mo off; Tu,Th-Su 10:00-17:00; We 10:00-21:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.davidmus.dk/",
+   "wikidata": "Q536499",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Davids_Samling.JPG/960px-Davids_Samling.JPG",
+    "w": 800,
+    "h": 585,
+    "by": "Orf3us",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Davids_Samling.JPG"
+   }
+  },
+  {
+   "id": "w36790389",
+   "name": {
+    "de": "St. Alban’s Church",
+    "tr": "Den Engelske Kirke",
+    "en": "St Alban's Anglican Church"
+   },
+   "lat": 55.68918,
+   "lon": 12.59698,
+   "cats": [
+    "religion"
+   ],
+   "pop": 66,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3580820",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/St_Albans_Church_Copenhagen_%281%29.jpg/960px-St_Albans_Church_Copenhagen_%281%29.jpg",
+    "w": 800,
+    "h": 646,
+    "by": "Chris06",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Albans_Church_Copenhagen_(1).jpg"
+   }
+  },
+  {
+   "id": "w26436022",
+   "name": {
+    "de": "Sankt-Petri-Kirche",
+    "tr": "Sankt Petri Kirke",
+    "en": "Saint Peter's Church"
+   },
+   "lat": 55.68002,
+   "lon": 12.57083,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 63,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.sankt-petri.dk/",
+   "wikidata": "Q1433264",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Sankt_Petri_Kirke_%28N%C3%B8rregade%29.jpg/960px-Sankt_Petri_Kirke_%28N%C3%B8rregade%29.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Orf3us",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sankt_Petri_Kirke_(N%C3%B8rregade).jpg"
+   }
+  },
+  {
+   "id": "w40106991",
+   "name": {
+    "de": "Christianskirche",
+    "tr": "Christians Kirke",
+    "en": "Christian's Church"
+   },
+   "lat": 55.67234,
+   "lon": 12.58715,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 62,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.christianskirke.com",
+   "wikidata": "Q1082978",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Christians_Kirke_Copenhagen.jpg/960px-Christians_Kirke_Copenhagen.jpg",
+    "w": 800,
+    "h": 976,
+    "by": "Ib Rasmussen",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Christians_Kirke_Copenhagen.jpg"
+   }
+  },
+  {
+   "id": "w862967576",
+   "name": {
+    "de": "Staatliches Naturkundemuseum Dänemarks",
+    "tr": "Statens Naturhistoriske Museum",
+    "en": "Danish Natural History Museum"
+   },
+   "lat": 55.68739,
+   "lon": 12.57699,
+   "cats": [
+    "museum"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "Mo-Tu 10:00-17:00, We 10:00-21:00, Th-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://snm.ku.dk/",
+   "wikidata": "Q978464",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Geologisk_museum.jpg/960px-Geologisk_museum.jpg",
+    "w": 800,
+    "h": 596,
+    "by": "Wikimedia Commons",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Geologisk_museum.jpg"
+   }
+  },
+  {
+   "id": "w25451113",
+   "name": {
+    "de": "Zeughausmuseum",
+    "tr": "Krigsmuseet",
+    "en": "Danish War Museum"
+   },
+   "lat": 55.67426,
+   "lon": 12.5803,
+   "cats": [
+    "museum"
+   ],
+   "pop": 61,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://krigsmuseet.dk/",
+   "wikidata": "Q653100",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Arsenal_Museum_Copenhagen_backend.jpg/960px-Arsenal_Museum_Copenhagen_backend.jpg",
+    "w": 800,
+    "h": 459,
+    "by": "Ib Rasmussen",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Arsenal_Museum_Copenhagen_backend.jpg"
+   }
+  },
+  {
+   "id": "w36917748",
+   "name": {
+    "de": "Deutsch-reformierte Kirche (Kopenhagen)",
+    "tr": "Den Tyske Reformerte Kirke",
+    "en": "Reformed Church"
+   },
+   "lat": 55.68379,
+   "lon": 12.57515,
+   "cats": [
+    "religion"
+   ],
+   "pop": 56,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4994203",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Reformert_Kirke.jpg/960px-Reformert_Kirke.jpg",
+    "w": 800,
+    "h": 631,
+    "by": "Orf3us",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Reformert_Kirke.jpg"
+   }
+  },
+  {
+   "id": "w55601707",
+   "name": {
+    "de": "Alexander-Newski-Kirche",
+    "tr": "Sankt Aleksander Nevskij Kirke",
+    "en": "Alexander Nevsky Church"
+   },
+   "lat": 55.68526,
+   "lon": 12.59075,
+   "cats": [
+    "religion"
+   ],
+   "pop": 63,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2661965",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Alexander_Nevsky_Church-Copenhagen_%28cropped%29.jpg/960px-Alexander_Nevsky_Church-Copenhagen_%28cropped%29.jpg",
+    "w": 800,
+    "h": 1065,
+    "by": "Yair Haklai",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alexander_Nevsky_Church-Copenhagen_(cropped).jpg"
+   }
+  },
+  {
+   "id": "w218537939",
+   "name": {
+    "de": "Fælledparken",
+    "tr": "Fælledparken",
+    "en": "Fælledparken"
+   },
+   "lat": 55.70198,
+   "lon": 12.56857,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 60,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2562401",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Filosofgangen.jpg/960px-Filosofgangen.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Leif Jørgensen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Filosofgangen.jpg"
+   }
+  },
+  {
+   "id": "r8688373",
+   "name": {
+    "de": "Refshaleøen",
+    "tr": "Refshaleøen, Kopenhag",
+    "en": "Refshaleøen"
+   },
+   "lat": 55.70106,
+   "lon": 12.62716,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 66,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4563258",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Refshale%C3%B8en_%288963753548%29.jpg/960px-Refshale%C3%B8en_%288963753548%29.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Karen Mardahl",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Refshale%C3%B8en_(8963753548).jpg"
+   }
+  },
+  {
+   "id": "n738986844",
+   "name": {
+    "de": "Dänisches Jüdisches Museum",
+    "tr": "Dansk Jødisk Museum",
+    "en": "Danish Jewish Museum"
+   },
+   "lat": 55.67437,
+   "lon": 12.5823,
+   "cats": [
+    "museum"
+   ],
+   "pop": 58,
+   "visit": 90,
+   "hours": "We-Su 11:00-17:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://jewmus.dk/",
+   "wikidata": "Q872947",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Dansk_joedisk_museum.JPG/960px-Dansk_joedisk_museum.JPG",
+    "w": 800,
+    "h": 589,
+    "by": "Orfeus",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Dansk_joedisk_museum.JPG"
+   }
+  },
+  {
+   "id": "w3098756",
+   "name": {
+    "de": "Ørstedsparken",
+    "tr": "Ørstedsparken",
+    "en": "Ørstedsparken"
+   },
+   "lat": 55.68111,
+   "lon": 12.56656,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 60,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2686981",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/%C3%98rstedsparken_sommer_1.jpg/960px-%C3%98rstedsparken_sommer_1.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Thue",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%98rstedsparken_sommer_1.jpg"
+   }
+  },
+  {
+   "id": "w25544203",
+   "name": {
+    "de": "Jesuskirken",
+    "tr": "Jesuskirken",
+    "en": "Jesuskirken"
+   },
+   "lat": 55.66528,
+   "lon": 12.52217,
+   "cats": [
+    "religion"
+   ],
+   "pop": 59,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3428442",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Jesuskirken_Copenhagen.jpg/960px-Jesuskirken_Copenhagen.jpg",
+    "w": 800,
+    "h": 1119,
+    "by": "Ib Rasmussen",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Jesuskirken_Copenhagen.jpg"
+   }
+  },
+  {
+   "id": "w45894028",
+   "name": {
+    "de": "Arbeitermuseum",
+    "tr": "Arbejdermuseet",
+    "en": "Worker's Museum"
+   },
+   "lat": 55.68481,
+   "lon": 12.57032,
+   "cats": [
+    "museum"
+   ],
+   "pop": 57,
+   "visit": 90,
+   "hours": "Mo-We 10:00-17:00; Th 10:00-20:00; Fr-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.arbejdermuseet.dk/",
+   "wikidata": "Q3365660",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Arbejdermuseet_Copenhagen_courtyard.jpg/960px-Arbejdermuseet_Copenhagen_courtyard.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Ib Rasmussen",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Arbejdermuseet_Copenhagen_courtyard.jpg"
+   }
+  },
+  {
+   "id": "w103177331",
+   "name": {
+    "de": "Kopenhagen-Tempel",
+    "tr": "Templet i København",
+    "en": "Copenhagen Denmark Temple"
+   },
+   "lat": 55.69272,
+   "lon": 12.53394,
+   "cats": [
+    "religion"
+   ],
+   "pop": 59,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.churchofjesuschrist.org/temples/details/copenhagen-denmark-temple?lang=dan",
+   "wikidata": "Q1783903",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Mormon_Tempel_Copenhagen.jpg/960px-Mormon_Tempel_Copenhagen.jpg",
+    "w": 800,
+    "h": 911,
+    "by": "Ib Rasmussen",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Mormon_Tempel_Copenhagen.jpg"
+   }
+  },
+  {
+   "id": "w113974090",
+   "name": {
+    "de": "Den Frie Udstilling",
+    "tr": "Den Frie",
+    "en": "Den Frie Udstilling"
+   },
+   "lat": 55.69144,
+   "lon": 12.58723,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 56,
+   "visit": 90,
+   "hours": "Mo-Tu off; We,Fr 12:00-18:00; Th 12:00-21:00; Sa-Su 10:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1260
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://denfrie.dk/da/",
+   "wikidata": "Q3022270",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Den_frie_Udstillings_bygning_K%C3%B8benhavn.jpg/960px-Den_frie_Udstillings_bygning_K%C3%B8benhavn.jpg",
+    "w": 800,
+    "h": 462,
+    "by": "Mahlum",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Den_frie_Udstillings_bygning_K%C3%B8benhavn.jpg"
+   }
+  },
+  {
+   "id": "w118330089",
+   "name": {
+    "de": "Østre Anlæg",
+    "tr": "Østre Anlæg",
+    "en": "Østre Anlæg"
+   },
+   "lat": 55.69031,
+   "lon": 12.5807,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 54,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3089054",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/%C3%98stre_Anl%C3%A6g_K%C3%B8benhavn.jpg/960px-%C3%98stre_Anl%C3%A6g_K%C3%B8benhavn.jpg",
+    "w": 800,
+    "h": 547,
+    "by": "Mahlum",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%98stre_Anl%C3%A6g_K%C3%B8benhavn.jpg"
+   }
+  },
+  {
+   "id": "w24721845",
+   "name": {
+    "de": "Amagertorv",
+    "tr": "Amagertorv",
+    "en": "Amagertorv"
+   },
+   "lat": 55.67879,
+   "lon": 12.57828,
+   "cats": [
+    "history",
+    "monument",
+    "quarter"
+   ],
+   "pop": 60,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4572749",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Amagertorv_2011-06.jpg/960px-Amagertorv_2011-06.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Tanya Dedyukhina",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Amagertorv_2011-06.jpg"
+   }
+  },
+  {
+   "id": "w29416223",
+   "name": {
+    "de": "Peder Skram",
+    "tr": "HDMS Peder Skram",
+    "en": "HDMS Peder Skram"
+   },
+   "lat": 55.68853,
+   "lon": 12.60483,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 64,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3378551",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Fregatten_Peder_Skram.jpg/960px-Fregatten_Peder_Skram.jpg",
+    "w": 800,
+    "h": 398,
+    "by": "Mahlum",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Fregatten_Peder_Skram.jpg"
+   }
+  },
+  {
+   "id": "w118369545",
+   "name": {
+    "de": "Frederiksberg Have",
+    "tr": "Frederiksberg Have",
+    "en": "Frederiksberg Park"
+   },
+   "lat": 55.6747,
+   "lon": 12.52544,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 60,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q513382",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Tehus.jpg/960px-Tehus.jpg",
+    "w": 800,
+    "h": 549,
+    "by": "Daniel Stello",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tehus.jpg"
+   }
+  },
+  {
+   "id": "w166353794",
+   "name": {
+    "de": "Cisternerne",
+    "tr": "Cisternerne",
+    "en": "Cisternerne"
+   },
+   "lat": 55.66958,
+   "lon": 12.52419,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 59,
+   "visit": 90,
+   "hours": "Mo 11:00-18:00; Tu 11:00-18:00; We-Th 11:00-20:00; Fr-Su 11:00-18:00; Oct-Nov Mo off",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://frederiksbergmuseerne.dk/da/cisternerne/",
+   "wikidata": "Q3432620",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Cisternerne_Copenhagen_entrance_frontview.jpg/960px-Cisternerne_Copenhagen_entrance_frontview.jpg",
+    "w": 800,
+    "h": 957,
+    "by": "Ib Rasmussen",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Cisternerne_Copenhagen_entrance_frontview.jpg"
+   }
+  },
+  {
+   "id": "w305473012",
+   "name": {
+    "de": "Trekroner",
+    "tr": "Trekroner",
+    "en": "Trekroner Fort"
+   },
+   "lat": 55.70276,
+   "lon": 12.61347,
+   "cats": [
+    "history",
+    "palace",
+    "quarter"
+   ],
+   "pop": 62,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1126084",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Trekroner_seafort_at_Copenhagen_aerial_2.jpg/960px-Trekroner_seafort_at_Copenhagen_aerial_2.jpg",
+    "w": 800,
+    "h": 536,
+    "by": "Thue C. Leibrandt",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Trekroner_seafort_at_Copenhagen_aerial_2.jpg"
+   }
+  },
+  {
+   "id": "n1674345539",
+   "name": {
+    "de": "Geranium",
+    "tr": "Geranium",
+    "en": "Geranium"
+   },
+   "lat": 55.70371,
+   "lon": 12.57204,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 65,
+   "visit": 75,
+   "hours": "We 18:30-24:00; Th-Sa 12:00-15:30,18:30-24:00 \"last reservation 13:30 for lunch, 21:00 for dinner\"",
+   "week": [
+    [],
+    [],
+    [
+     [
+      1110,
+      1440
+     ]
+    ],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.geranium.dk/",
+   "wikidata": "Q15573853",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Per_Henrik_Lings_All%C3%A9_03.JPG/960px-Per_Henrik_Lings_All%C3%A9_03.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Leif Jørgensen",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Per_Henrik_Lings_All%C3%A9_03.JPG"
+   }
+  },
+  {
+   "id": "n3320620824",
+   "name": {
+    "de": "Teglholmen",
+    "tr": "Teglholmen",
+    "en": "Teglholmen"
+   },
+   "lat": 55.65077,
+   "lon": 12.55175,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 55,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3375964",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Teglv%C3%A6rkshavnen_housing_2008.jpg/960px-Teglv%C3%A6rkshavnen_housing_2008.jpg",
+    "w": 800,
+    "h": 1063,
+    "by": "seier seier",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Teglv%C3%A6rkshavnen_housing_2008.jpg"
+   }
+  },
+  {
+   "id": "n4331285861",
+   "name": {
+    "de": "Nordatlantens Brygge",
+    "tr": "Nordatlantens Brygge",
+    "en": "North Atlantic House"
+   },
+   "lat": 55.6776,
+   "lon": 12.59667,
+   "cats": [
+    "museum"
+   ],
+   "pop": 55,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-17:00; Sa-Su 12:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.nordatlantens.dk/",
+   "wikidata": "Q841018",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Nordatlantens_Brygge_01.jpg/960px-Nordatlantens_Brygge_01.jpg",
+    "w": 800,
+    "h": 535,
+    "by": "Paul May",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nordatlantens_Brygge_01.jpg"
+   }
+  },
+  {
+   "id": "w25822563",
+   "name": {
+    "de": "Alter Markt",
+    "tr": "Gammeltorv",
+    "en": "Old Market"
+   },
+   "lat": 55.67814,
+   "lon": 12.57208,
+   "cats": [
+    "history",
+    "monument",
+    "quarter"
+   ],
+   "pop": 57,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3289837",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Gammeltorv%2C_Copenhagen.jpg/960px-Gammeltorv%2C_Copenhagen.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Daniel from Galashiels, United Kingdom",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gammeltorv,_Copenhagen.jpg"
+   }
+  },
+  {
+   "id": "w26435422",
+   "name": {
+    "de": "Jarmers Tårn",
+    "tr": "Jarmers Tårn",
+    "en": "Jarmers Tower"
+   },
+   "lat": 55.67882,
+   "lon": 12.56568,
+   "cats": [
+    "history"
+   ],
+   "pop": 52,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3437098",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/N%C3%B8rre_port.jpg/960px-N%C3%B8rre_port.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "No machine-readable author provided. EPO assumed (based on copyright claims).",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:N%C3%B8rre_port.jpg"
+   }
+  },
+  {
+   "id": "w26604470",
+   "name": {
+    "de": "St.-Pauls-Kirche",
+    "tr": "Sankt Pauls Kirke",
+    "en": "Saint Paul's Church"
+   },
+   "lat": 55.68786,
+   "lon": 12.58698,
+   "cats": [
+    "religion"
+   ],
+   "pop": 53,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.sanktpauls.dk/",
+   "wikidata": "Q7591041",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Sankt_Pauls_Kirke_Copenhagen.jpg/960px-Sankt_Pauls_Kirke_Copenhagen.jpg",
+    "w": 800,
+    "h": 802,
+    "by": "Ib Rasmussen",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Sankt_Pauls_Kirke_Copenhagen.jpg"
+   }
+  },
+  {
+   "id": "w114114440",
+   "name": {
+    "de": "Jakobskirche",
+    "tr": "Sankt Jakobs Kirke",
+    "en": "St. James's Church"
+   },
+   "lat": 55.7035,
+   "lon": 12.57633,
+   "cats": [
+    "religion"
+   ],
+   "pop": 50,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7588414",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Sankt_Jakobs_Kirke_Copenhagen_rear.jpg/960px-Sankt_Jakobs_Kirke_Copenhagen_rear.jpg",
+    "w": 800,
+    "h": 616,
+    "by": "Ib Rasmussen",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Sankt_Jakobs_Kirke_Copenhagen_rear.jpg"
+   }
+  },
+  {
+   "id": "w121774096",
+   "name": {
+    "de": "HDMS Sælen",
+    "tr": "HDMS Sælen",
+    "en": "HDMS Sælen"
+   },
+   "lat": 55.68683,
+   "lon": 12.60546,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 57,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3362299",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Submarine_S%C3%86LEN_pic-002.JPG/960px-Submarine_S%C3%86LEN_pic-002.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Alf van Beem",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Submarine_S%C3%86LEN_pic-002.JPG"
+   }
+  },
+  {
+   "id": "w133940335",
+   "name": {
+    "de": "Garnisonskirche",
+    "tr": "Garnisonskirken",
+    "en": "Garrison Church"
+   },
+   "lat": 55.68172,
+   "lon": 12.58949,
+   "cats": [
+    "religion"
+   ],
+   "pop": 54,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3428195",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Garnisons_Kirke_Copenhagen.jpg/960px-Garnisons_Kirke_Copenhagen.jpg",
+    "w": 800,
+    "h": 665,
+    "by": "Ib Rasmussen",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Garnisons_Kirke_Copenhagen.jpg"
+   }
+  },
+  {
+   "id": "w150092019",
+   "name": {
+    "de": "Bakkehusmuseet",
+    "tr": "Bakkehusmuseet",
+    "en": "Bakkehuset"
+   },
+   "lat": 55.6683,
+   "lon": 12.53196,
+   "cats": [
+    "museum"
+   ],
+   "pop": 51,
+   "visit": 90,
+   "hours": "11:00-18:00; Sa-Su 11:00-17:00; Mo off",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://frederiksbergmuseerne.dk/da/bakkehuset/",
+   "wikidata": "Q3434260",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Bakkehuset_1.JPG/960px-Bakkehuset_1.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Ramblersen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bakkehuset_1.JPG"
+   }
+  },
+  {
+   "id": "w549182399",
+   "name": {
+    "de": "Højbro Plads",
+    "tr": "Højbro Plads",
+    "en": "Højbro Plads"
+   },
+   "lat": 55.67835,
+   "lon": 12.57989,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 57,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3434130",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/H%C3%B8jbro_Plads_%28Copenhagen%29.jpg/960px-H%C3%B8jbro_Plads_%28Copenhagen%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "cofiem from Brisbane, Australia",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%C3%B8jbro_Plads_(Copenhagen).jpg"
+   }
+  },
+  {
+   "id": "n3320620823",
+   "name": {
+    "de": "Sluseholmen",
+    "tr": "Sluseholmen",
+    "en": "Sluseholmen"
+   },
+   "lat": 55.64627,
+   "lon": 12.54898,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 53,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7542351",
+   "img": null
+  },
+  {
+   "id": "w1881380",
+   "name": {
+    "de": "Gråbrødretorv",
+    "tr": "Gråbrødretorv",
+    "en": "Gråbrødretorv"
+   },
+   "lat": 55.67986,
+   "lon": 12.57591,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 54,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4572693",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Gr%C3%A5br%C3%B8dretorv_K%C3%B8benhavn.jpg/960px-Gr%C3%A5br%C3%B8dretorv_K%C3%B8benhavn.jpg",
+    "w": 800,
+    "h": 399,
+    "by": "Mahlum",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Gr%C3%A5br%C3%B8dretorv_K%C3%B8benhavn.jpg"
+   }
+  },
+  {
+   "id": "w25813625",
+   "name": {
+    "de": "Kastelskirken",
+    "tr": "Kastelskirken",
+    "en": "Citadel Church"
+   },
+   "lat": 55.69139,
+   "lon": 12.59283,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 52,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q751541",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Kastelskirken_Copenhagen.jpg/960px-Kastelskirken_Copenhagen.jpg",
+    "w": 800,
+    "h": 474,
+    "by": "Ib Rasmussen",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Kastelskirken_Copenhagen.jpg"
+   }
+  },
+  {
+   "id": "w26950604",
+   "name": {
+    "de": "Bibliothek der Universität Kopenhagen",
+    "tr": "Københavns Universitetsbibliotek Fiolstræde",
+    "en": "Copenhagen University Library"
+   },
+   "lat": 55.68033,
+   "lon": 12.57292,
+   "cats": [
+    "monument"
+   ],
+   "pop": 58,
+   "visit": 25,
+   "hours": "Tu,We,Fr,Sa 10:00-17:00; Th 10:00-16:30",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      990
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q621273",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Fiolstr%C3%A6de2.jpg/960px-Fiolstr%C3%A6de2.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "No machine-readable author provided. Thue assumed (based on copyright claims).",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Fiolstr%C3%A6de2.jpg"
+   }
+  },
+  {
+   "id": "w104564097",
+   "name": {
+    "de": "Lille Mølle",
+    "tr": "Lille Mølle",
+    "en": "Lille Mølle"
+   },
+   "lat": 55.6715,
+   "lon": 12.59629,
+   "cats": [
+    "museum"
+   ],
+   "pop": 50,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://lillemølle.dk/",
+   "wikidata": "Q12061168",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/CphLilleMolle.jpg/960px-CphLilleMolle.jpg",
+    "w": 800,
+    "h": 599,
+    "by": "Niels Elgaard Larsen - User: (WT-shared) Elgaard at wts wikivoyage",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:CphLilleMolle.jpg"
+   }
+  },
+  {
+   "id": "w134471983",
+   "name": {
+    "de": "Jerusalemskirche",
+    "tr": "Jerusalemskirken",
+    "en": "Jerusalem Church"
+   },
+   "lat": 55.68894,
+   "lon": 12.58359,
+   "cats": [
+    "religion"
+   ],
+   "pop": 50,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10540002",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Jerusalemskirken_in_Copenhagen_2.JPG/960px-Jerusalemskirken_in_Copenhagen_2.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Андрей Романенко",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jerusalemskirken_in_Copenhagen_2.JPG"
+   }
+  },
+  {
+   "id": "w184070826",
+   "name": {
+    "de": "DieselHouse",
+    "tr": "DieselHouse",
+    "en": "DieselHouse"
+   },
+   "lat": 55.65649,
+   "lon": 12.55523,
+   "cats": [
+    "museum"
+   ],
+   "pop": 54,
+   "visit": 90,
+   "hours": "Tu-Fr 10:00-16:00; Su 10:00-13:30; PH,Su off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.dieselhouse.dk/",
+   "wikidata": "Q5275006",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/H.C._%C3%98rsted_engine.JPG/960px-H.C._%C3%98rsted_engine.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Work With Sounds",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H.C._%C3%98rsted_engine.JPG"
+   }
+  },
+  {
+   "id": "w221123091",
+   "name": {
+    "de": "Sankt Matthæus Kirke",
+    "tr": "Sankt Matthæus Kirke",
+    "en": "St. Matthew's Church"
+   },
+   "lat": 55.66948,
+   "lon": 12.54809,
+   "cats": [
+    "religion"
+   ],
+   "pop": 50,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.matthaeuskirken.dk/",
+   "wikidata": "Q3642673",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Sankt_Matthaeus_Kirke_Copenhagen_%282%29.jpg/960px-Sankt_Matthaeus_Kirke_Copenhagen_%282%29.jpg",
+    "w": 800,
+    "h": 1051,
+    "by": "Chris06",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sankt_Matthaeus_Kirke_Copenhagen_(2).jpg"
+   }
+  },
+  {
+   "id": "r6388844",
+   "name": {
+    "de": "Zoologisk Have København",
+    "tr": "Zoologisk Have København",
+    "en": "Zoologisk Have København"
+   },
+   "lat": 55.67205,
+   "lon": 12.52133,
+   "cats": [
+    "park"
+   ],
+   "pop": 60,
+   "visit": 45,
+   "hours": "Jan-Mar 10:00-16:00; Apr-May: 09:00-17:00; Jun: 09:00-18:00; Jul-Aug 10: 09:00-20:00; Aug 11-Sep: 09:00-18:00; Oct: 09:00-17:00; Nov-Dec: 10:00-16:00; Dec 24: 10:00-14:00; Dec 31: 10:00-14:00",
+   "week": null,
+   "desc": null,
+   "web": "https://www.zoo.dk/",
+   "wikidata": "Q220057",
+   "img": null
+  },
+  {
+   "id": "n496535337",
+   "name": {
+    "de": "Brumleby",
+    "tr": "Brumleby",
+    "en": "Brumleby"
+   },
+   "lat": 55.70109,
+   "lon": 12.57523,
+   "cats": [
+    "monument"
+   ],
+   "pop": 52,
+   "visit": 25,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3432228",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Brumleby_02.JPG/960px-Brumleby_02.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Ramblersen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Brumleby_02.JPG"
+   }
+  },
+  {
+   "id": "n4315966262",
+   "name": {
+    "de": "Kongernes Lapidarium",
+    "tr": "Kongernes Lapidarium",
+    "en": "The Lapidarium of Kings"
+   },
+   "lat": 55.67313,
+   "lon": 12.57974,
+   "cats": [
+    "museum"
+   ],
+   "pop": 46,
+   "visit": 90,
+   "hours": "May 17-Aug 31 Tu-Su 12:00-16:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.kongerneslapidarium.dk/",
+   "wikidata": "Q17166231",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Lods_fra_Mandal_%28Kongernes_Lapidarium%29.jpg/960px-Lods_fra_Mandal_%28Kongernes_Lapidarium%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Orf3us",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lods_fra_Mandal_(Kongernes_Lapidarium).jpg"
+   }
+  },
+  {
+   "id": "n5951744375",
+   "name": {
+    "de": "Copenhagen Contemporary",
+    "tr": "Copenhagen Contemporary",
+    "en": "Copenhagen Contemporary"
+   },
+   "lat": 55.69341,
+   "lon": 12.6136,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Tu,We,Fr-Su 11:00-18:00; Th 11:00-21:00; Mo off",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1260
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://cphco.org/",
+   "wikidata": "Q62623077",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Copenhagen_Contemporary_Refshale%C3%B8en.jpg/960px-Copenhagen_Contemporary_Refshale%C3%B8en.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Orf3us",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Copenhagen_Contemporary_Refshale%C3%B8en.jpg"
+   }
+  },
+  {
+   "id": "n8345807809",
+   "name": {
+    "de": "Nyboder",
+    "tr": "Nyboder",
+    "en": "Nyboder"
+   },
+   "lat": 55.6892,
+   "lon": 12.58676,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 59,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4572827",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Nyboder.JPG/960px-Nyboder.JPG",
+    "w": 800,
+    "h": 535,
+    "by": "Jesper Hertel",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nyboder.JPG"
+   }
+  },
+  {
+   "id": "n9747492611",
+   "name": {
+    "de": "Den Kongelige Afstøbningssamling",
+    "tr": "Den Kongelige Afstøbningssamling",
+    "en": "Royal Cast Collection"
+   },
+   "lat": 55.6861,
+   "lon": 12.5974,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.smk.dk/article/den-kgl-afstoebningssamling/",
+   "wikidata": "Q11965101",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Den_Kongelige_Afst%C3%B8bningssamling.JPG/960px-Den_Kongelige_Afst%C3%B8bningssamling.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Orf3us",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Den_Kongelige_Afst%C3%B8bningssamling.JPG"
+   }
+  },
+  {
+   "id": "w25769810",
+   "name": {
+    "de": "Sankt-Markus-Kirche",
+    "tr": "Sankt Markus Kirke",
+    "en": "Saint Mark's Church"
+   },
+   "lat": 55.67992,
+   "lon": 12.55267,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7589910",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Sankt_Markus_Kirke_Copenhagen.jpg/960px-Sankt_Markus_Kirke_Copenhagen.jpg",
+    "w": 800,
+    "h": 683,
+    "by": "Ib Rasmussen",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Sankt_Markus_Kirke_Copenhagen.jpg"
+   }
+  },
+  {
+   "id": "w33196806",
+   "name": {
+    "de": "Møstings Hus",
+    "tr": "Møstings Hus",
+    "en": "Møstings Hus"
+   },
+   "lat": 55.67837,
+   "lon": 12.52776,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.moestingshus.dk",
+   "wikidata": "Q12328148",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/M%C3%B8stings_Hus_in_2018_02.jpg/960px-M%C3%B8stings_Hus_in_2018_02.jpg",
+    "w": 800,
+    "h": 536,
+    "by": "Kim Bach",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%B8stings_Hus_in_2018_02.jpg"
+   }
+  },
+  {
+   "id": "w41252796",
+   "name": {
+    "de": "Sankt Johannes Kirke",
+    "tr": "Sankt Johannes Kirke",
+    "en": "Saint John's Church"
+   },
+   "lat": 55.69193,
+   "lon": 12.56187,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.sanktjohanneskirke.dk/",
+   "wikidata": "Q7588612",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Sankt_Johannes_Kirke_Copenhagen_front.jpg/960px-Sankt_Johannes_Kirke_Copenhagen_front.jpg",
+    "w": 800,
+    "h": 1096,
+    "by": "Ib Rasmussen",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Sankt_Johannes_Kirke_Copenhagen_front.jpg"
+   }
+  },
+  {
+   "id": "w96963560",
+   "name": {
+    "de": "Anna Kirke",
+    "tr": "Anna Kirke",
+    "en": "Anna Church"
+   },
+   "lat": 55.69298,
+   "lon": 12.54424,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4766922",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Anna_Kirke_Copenhagen.jpg/960px-Anna_Kirke_Copenhagen.jpg",
+    "w": 800,
+    "h": 346,
+    "by": "Ib Rasmussen",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Anna_Kirke_Copenhagen.jpg"
+   }
+  },
+  {
+   "id": "w111489992",
+   "name": {
+    "de": "Hans Tausens Kirke",
+    "tr": "Hans Tausens Kirke",
+    "en": "Hans Tausen's Church"
+   },
+   "lat": 55.66466,
+   "lon": 12.57686,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q11974133",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Hans_Tausens_Kirke_Copenhagen.jpg/960px-Hans_Tausens_Kirke_Copenhagen.jpg",
+    "w": 800,
+    "h": 586,
+    "by": "Ib Rasmussen",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Hans_Tausens_Kirke_Copenhagen.jpg"
+   }
+  },
+  {
+   "id": "w114076929",
+   "name": {
+    "de": "Bethlehemskirken",
+    "tr": "Bethlehemskirken",
+    "en": "Bethlehem Church"
+   },
+   "lat": 55.6831,
+   "lon": 12.55686,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3380307",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Nordenskirker_Bethlehem%2801%29.jpg",
+    "w": 800,
+    "h": 1146,
+    "by": "Hideko Bondesen",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Nordenskirker_Bethlehem(01).jpg"
+   }
+  },
+  {
+   "id": "w141759582",
+   "name": {
+    "de": "Frederiksberg Kirke",
+    "tr": "Frederiksberg Kirke",
+    "en": "Frederiksberg Church"
+   },
+   "lat": 55.67427,
+   "lon": 12.5328,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3428484",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Frederiksberg_Kirke.jpg/960px-Frederiksberg_Kirke.jpg",
+    "w": 800,
+    "h": 891,
+    "by": "No machine-readable author provided. Alphalphi~commonswiki assumed (based on cop",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Frederiksberg_Kirke.jpg"
+   }
+  },
+  {
+   "id": "w264195567",
+   "name": {
+    "de": "Simon Peters Kirke",
+    "tr": "Simon Peters Kirke",
+    "en": "Simon Peter's Church"
+   },
+   "lat": 55.64711,
+   "lon": 12.62411,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12335362",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Simon_Peters_Kirke_Copenhagen.jpg/960px-Simon_Peters_Kirke_Copenhagen.jpg",
+    "w": 800,
+    "h": 504,
+    "by": "Jan Rasmussen",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Simon_Peters_Kirke_Copenhagen.jpg"
+   }
+  },
+  {
+   "id": "w439211609",
+   "name": {
+    "de": "Hafenpark Islands Brygge",
+    "tr": "Havneparken",
+    "en": "Havneparken"
+   },
+   "lat": 55.6653,
+   "lon": 12.57388,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 27,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3430665",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Islandsbrygge_waterfront.jpg/960px-Islandsbrygge_waterfront.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Jacob Friis Saxberg from Denmark",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Islandsbrygge_waterfront.jpg"
+   }
+  },
+  {
+   "id": "r1614059",
+   "name": {
+    "de": "Solvang Kirke",
+    "tr": "Solvang Kirke",
+    "en": "Solvang Church"
+   },
+   "lat": 55.64878,
+   "lon": 12.59481,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12001896",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Solvang_Kirke.jpg/960px-Solvang_Kirke.jpg",
+    "w": 800,
+    "h": 546,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Solvang_Kirke.jpg"
+   }
+  },
+  {
+   "id": "r1782421",
+   "name": {
+    "de": "Utterslev Mose",
+    "tr": "Utterslev Mose",
+    "en": "Utterslev Mose"
+   },
+   "lat": 55.7157,
+   "lon": 12.50762,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 27,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3375626",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Utterslev_Mose.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "USer:Nico-dk / Nils Jepsen",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Utterslev_Mose.jpg"
+   }
+  },
+  {
+   "id": "n1517820296",
+   "name": {
+    "de": "Politimuseet",
+    "tr": "Politimuseet",
+    "en": "Danish Police Museum"
+   },
+   "lat": 55.69003,
+   "lon": 12.56085,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Mo,We,Fr,Sa off; Tu,Th,Su 11:00-16:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      660,
+      960
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://politi.dk/politimuseet",
+   "wikidata": "Q11995980",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Danish_Police_Museum.JPG/960px-Danish_Police_Museum.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Ramblersen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Danish_Police_Museum.JPG"
+   }
+  },
+  {
+   "id": "n3574418994",
+   "name": {
+    "de": "Bellahøj",
+    "tr": "Bellahøj",
+    "en": "Bellahøj"
+   },
+   "lat": 55.70334,
+   "lon": 12.51046,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 25,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4883422",
+   "img": null
+  },
+  {
+   "id": "n4329579150",
+   "name": {
+    "de": "Magasin du Nord Museum",
+    "tr": "Magasin du Nord Museum",
+    "en": "Magasin du Nord Museum"
+   },
+   "lat": 55.67875,
+   "lon": 12.58401,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Th-Fr 13:00-15:00, Sa-Su 11:00-17:00",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      780,
+      900
+     ]
+    ],
+    [
+     [
+      780,
+      900
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://magasinmuseum.dk/",
+   "wikidata": "Q26225437",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Magasin_du_Nord_Museum_04.jpg/960px-Magasin_du_Nord_Museum_04.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Leif Jørgensen",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Magasin_du_Nord_Museum_04.jpg"
+   }
+  },
+  {
+   "id": "w4248461",
+   "name": {
+    "de": "Kalvebod Fälled",
+    "tr": "Kalvebod Fælled",
+    "en": "Kalvebod Fælled"
+   },
+   "lat": 55.60679,
+   "lon": 12.54373,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 25,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q13583164",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Kalvebod_F%C3%A6lled.JPG/960px-Kalvebod_F%C3%A6lled.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "SantaC",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Kalvebod_F%C3%A6lled.JPG"
+   }
+  },
+  {
+   "id": "w25422014",
+   "name": {
+    "de": "Enghaveparken",
+    "tr": "Enghaveparken",
+    "en": "Enghaveparken"
+   },
+   "lat": 55.66715,
+   "lon": 12.54215,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 25,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5377611",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/01/Enghaveparken_-_pigeons.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Jane Mejdahl from Copenhagen, Denmark",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Enghaveparken_-_pigeons.jpg"
+   }
+  },
+  {
+   "id": "w25451864",
+   "name": {
+    "de": "Lindevangsparken",
+    "tr": "Lindevangsparken",
+    "en": "Lindevangsparken"
+   },
+   "lat": 55.68055,
+   "lon": 12.51147,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 25,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q22693329",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Lindevangsparken_08.jpg/960px-Lindevangsparken_08.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Ramblersen",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lindevangsparken_08.jpg"
+   }
+  },
+  {
+   "id": "w26654635",
+   "name": {
+    "de": "Churchillparken",
+    "tr": "Churchillparken",
+    "en": "Churchillparken"
+   },
+   "lat": 55.68853,
+   "lon": 12.59515,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 25,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3375933",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Denmark._Capital_Region._Copenhagen_278.JPG/960px-Denmark._Capital_Region._Copenhagen_278.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Albertyanks - Albert Jankowski",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Denmark._Capital_Region._Copenhagen_278.JPG"
+   }
+  },
+  {
+   "id": "w27147906",
+   "name": {
+    "de": "Folkets Park",
+    "tr": "Folkets Park",
+    "en": "Folkets park"
+   },
+   "lat": 55.68754,
+   "lon": 12.55467,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 25,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5464544",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Folkets_Park_%28N%C3%B8rrebro%29.jpg/960px-Folkets_Park_%28N%C3%B8rrebro%29.jpg",
+    "w": 800,
+    "h": 602,
+    "by": "Orf3us",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Folkets_Park_(N%C3%B8rrebro).jpg"
+   }
+  },
+  {
+   "id": "w104486877",
+   "name": {
+    "de": "OXA",
+    "tr": "OXA",
+    "en": "OXA"
+   },
+   "lat": 55.68778,
+   "lon": 12.6074,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.oxa.dk/",
+   "wikidata": "Q11993007",
+   "img": null
+  },
+  {
+   "id": "w155770924",
+   "name": {
+    "de": "Amaliehaven",
+    "tr": "Amaliehaven",
+    "en": "Amaliehaven"
+   },
+   "lat": 55.68344,
+   "lon": 12.59499,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 25,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3434243",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Amalienborg_and_Marble_Church_view.jpg/960px-Amalienborg_and_Marble_Church_view.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "Martin Nikolaj Christensen from Sorø, Denmark",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Amalienborg_and_Marble_Church_view.jpg"
+   }
+  },
+  {
+   "id": "w176714013",
+   "name": {
+    "de": "Enigma",
+    "tr": "Enigma",
+    "en": "Enigma"
+   },
+   "lat": 55.69989,
+   "lon": 12.57451,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.enigma.dk/",
+   "wikidata": "Q28226147",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Enigma%2C_%C3%98ster_All%C3%A9_01.jpg/960px-Enigma%2C_%C3%98ster_All%C3%A9_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Leif Jørgensen",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Enigma,_%C3%98ster_All%C3%A9_01.jpg"
+   }
+  },
+  {
+   "id": "r18378308",
+   "name": {
+    "de": "Lergravsparken",
+    "tr": "Lergravsparken",
+    "en": "Lergravsparken"
+   },
+   "lat": 55.66241,
+   "lon": 12.61968,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 25,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q23754075",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Margueritter_metrostation_Lergravsvej.jpg/960px-Margueritter_metrostation_Lergravsvej.jpg",
+    "w": 800,
+    "h": 602,
+    "by": "Orf3us",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Margueritter_metrostation_Lergravsvej.jpg"
+   }
+  },
+  {
+   "id": "n5936280185",
+   "name": {
+    "de": "Dansk Arkitektur Center",
+    "tr": "Dansk Arkitektur Center",
+    "en": "Dansk Arkitektur Center"
+   },
+   "lat": 55.67199,
+   "lon": 12.57906,
+   "cats": [
+    "museum"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": "Mo,Th,Fr 10:00-21:00; Tu,We,Sa,Su 10:00-18:00; Dec 24-25 off; Dec 31 off; Jan 1 off",
+   "week": [
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.dac.dk/",
+   "wikidata": "Q3434214",
+   "img": null
+  },
+  {
+   "id": "n2473702013",
+   "name": {
+    "de": "Overgaden",
+    "tr": "Overgaden",
+    "en": "Overgaden"
+   },
+   "lat": 55.67247,
+   "lon": 12.5902,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "Tu-Su 13:00-17:00; Th 13:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1200
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://overgaden.org/",
+   "wikidata": "Q12330704",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Ovengaden_Neden_Vandet_17-19.jpg/960px-Ovengaden_Neden_Vandet_17-19.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Janus Bahs Jacquet from Copenhagen, Danmark",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ovengaden_Neden_Vandet_17-19.jpg"
+   }
+  },
+  {
+   "id": "w3099109",
+   "name": {
+    "de": "Nørrebroparken",
+    "tr": "Nørrebroparken",
+    "en": "Nørrebroparken"
+   },
+   "lat": 55.69536,
+   "lon": 12.54191,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4993439",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/PlaneplaygroundN%C3%B8rrebroparken.jpg/960px-PlaneplaygroundN%C3%B8rrebroparken.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "xmacex",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:PlaneplaygroundN%C3%B8rrebroparken.jpg"
+   }
+  },
+  {
+   "id": "w25109004",
+   "name": {
+    "de": "Classens Have",
+    "tr": "Classens Have",
+    "en": "Classens Have"
+   },
+   "lat": 55.69784,
+   "lon": 12.58882,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10454587",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Classens_Have_07.jpg/960px-Classens_Have_07.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Leif Jørgensen",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Classens_Have_07.jpg"
+   }
+  },
+  {
+   "id": "w25524570",
+   "name": {
+    "de": "Botanisches Museum",
+    "tr": "Botanisk Museum",
+    "en": "Botanical Museum"
+   },
+   "lat": 55.68515,
+   "lon": 12.57277,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5168497",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Botanisk_Museum.JPG/960px-Botanisk_Museum.JPG",
+    "w": 800,
+    "h": 536,
+    "by": "Helge Høifødt",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Botanisk_Museum.JPG"
+   }
+  },
+  {
+   "id": "w33508489",
+   "name": {
+    "de": "Valby Park",
+    "tr": "Valbyparken",
+    "en": "Valby Park"
+   },
+   "lat": 55.64004,
+   "lon": 12.51685,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12008828",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Valbyparken-perennial-garden.jpg/960px-Valbyparken-perennial-garden.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Sten",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Valbyparken-perennial-garden.jpg"
+   }
+  },
+  {
+   "id": "w148941761",
+   "name": {
+    "de": "Aksel Møllers Have",
+    "tr": "Aksel Møllers Have",
+    "en": "Aksel Møllers Have"
+   },
+   "lat": 55.68545,
+   "lon": 12.53296,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q23754124",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/ba/City_Circle_Line_being_built_October_2015_-_Aksel_M%C3%B8llers_Have.jpg",
+    "w": 800,
+    "h": 602,
+    "by": "Dragør Luftfoto",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:City_Circle_Line_being_built_October_2015_-_Aksel_M%C3%B8llers_Have.jpg"
+   }
+  },
+  {
+   "id": "w246489323",
+   "name": {
+    "de": "Grøften",
+    "tr": "Grøften",
+    "en": "Grøften"
+   },
+   "lat": 55.67434,
+   "lon": 12.56686,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": "\"in Tivoli season\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.groeften.dk/",
+   "wikidata": "Q12314472",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Gr%C3%B8ften_%28Tivoli%29.jpg/960px-Gr%C3%B8ften_%28Tivoli%29.jpg",
+    "w": 800,
+    "h": 603,
+    "by": "Orf3us",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gr%C3%B8ften_(Tivoli).jpg"
+   }
+  },
+  {
+   "id": "r8303264",
+   "name": {
+    "de": "Christianshavns Vold",
+    "tr": "Christianshavns Vold",
+    "en": "Christianshavns Vold"
+   },
+   "lat": 55.67593,
+   "lon": 12.59677,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5110643",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Stradsgraven_footbridge.jpg/960px-Stradsgraven_footbridge.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Lauren Friedman",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stradsgraven_footbridge.jpg"
+   }
+  },
+  {
+   "id": "w25701472",
+   "name": {
+    "de": "Skuespilhuset",
+    "tr": "Skuespilhuset",
+    "en": "Skuespilhuset"
+   },
+   "lat": 55.68007,
+   "lon": 12.5947,
+   "cats": [
+    "monument"
+   ],
+   "pop": 21,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://kglteater.dk/",
+   "wikidata": "Q4568402",
+   "img": null
+  },
+  {
+   "id": "n2272546552",
+   "name": {
+    "de": "Humleby",
+    "tr": "Humleby",
+    "en": "Humleby"
+   },
+   "lat": 55.66793,
+   "lon": 12.53829,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 19,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12317420",
+   "img": null
+  },
+  {
+   "id": "n2713744916",
+   "name": {
+    "de": "Marchal",
+    "tr": "Marchal",
+    "en": "Marchal"
+   },
+   "lat": 55.68038,
+   "lon": 12.58473,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 19,
+   "visit": 75,
+   "hours": "Mo-Th 07:30-10:00,12:00-16:30,18:00-22:00; Fr-Sa 07:30-10:00,12:00-16:30,18:00-23:00; Su 07:30-10:00,12:00-16:30,18:00-22:00",
+   "week": [
+    [
+     [
+      450,
+      600
+     ],
+     [
+      720,
+      990
+     ],
+     [
+      1080,
+      1320
+     ]
+    ],
+    [
+     [
+      450,
+      600
+     ],
+     [
+      720,
+      990
+     ],
+     [
+      1080,
+      1320
+     ]
+    ],
+    [
+     [
+      450,
+      600
+     ],
+     [
+      720,
+      990
+     ],
+     [
+      1080,
+      1320
+     ]
+    ],
+    [
+     [
+      450,
+      600
+     ],
+     [
+      720,
+      990
+     ],
+     [
+      1080,
+      1320
+     ]
+    ],
+    [
+     [
+      450,
+      600
+     ],
+     [
+      720,
+      990
+     ],
+     [
+      1080,
+      1380
+     ]
+    ],
+    [
+     [
+      450,
+      600
+     ],
+     [
+      720,
+      990
+     ],
+     [
+      1080,
+      1380
+     ]
+    ],
+    [
+     [
+      450,
+      600
+     ],
+     [
+      720,
+      990
+     ],
+     [
+      1080,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.marchal.dk/",
+   "wikidata": "Q23010101",
+   "img": null
+  },
+  {
+   "id": "n3320620499",
+   "name": {
+    "de": "Enghave Brygge",
+    "tr": "Enghave Brygge",
+    "en": "Enghave Brygge"
+   },
+   "lat": 55.65493,
+   "lon": 12.55797,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 19,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12310137",
+   "img": null
+  },
+  {
+   "id": "n3404320834",
+   "name": {
+    "de": "Jónshús",
+    "tr": "Jónshús",
+    "en": "Jónshús"
+   },
+   "lat": 55.68921,
+   "lon": 12.58231,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.jonshus.dk/",
+   "wikidata": "Q16429794",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Kbh_Stokhusgade_1.jpg/960px-Kbh_Stokhusgade_1.jpg",
+    "w": 800,
+    "h": 800,
+    "by": "Christian Bickel",
+    "lic": "CC BY-SA 2.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Kbh_Stokhusgade_1.jpg"
+   }
+  },
+  {
+   "id": "n3447337164",
+   "name": {
+    "de": "Henrettelsesskur",
+    "tr": "Henrettelsesskur",
+    "en": "Henrettelsesskur"
+   },
+   "lat": 55.67991,
+   "lon": 12.61361,
+   "cats": [
+    "history"
+   ],
+   "pop": 19,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12316275",
+   "img": null
+  },
+  {
+   "id": "n4886228802",
+   "name": {
+    "de": "Galerie Birch",
+    "tr": "Galerie Birch",
+    "en": "Galerie Birch"
+   },
+   "lat": 55.68139,
+   "lon": 12.58807,
+   "cats": [
+    "art"
+   ],
+   "pop": 19,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12313434",
+   "img": null
+  },
+  {
+   "id": "n5287480022",
+   "name": {
+    "de": "Indre Østerbro",
+    "tr": "Indre Østerbro",
+    "en": "Indre Østerbro"
+   },
+   "lat": 55.70525,
+   "lon": 12.58105,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 19,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3428597",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Langelinie_2005-02.jpg/960px-Langelinie_2005-02.jpg",
+    "w": 800,
+    "h": 599,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Langelinie_2005-02.jpg"
+   }
+  },
+  {
+   "id": "w25421990",
+   "name": {
+    "de": "Skydebanehaven",
+    "tr": "Skydebanehaven",
+    "en": "Skydebanehaven"
+   },
+   "lat": 55.67055,
+   "lon": 12.5538,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16324474",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Skydebanehaven_%288902901690%29.jpg/960px-Skydebanehaven_%288902901690%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Lisa Risager from Denmark",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Skydebanehaven_(8902901690).jpg"
+   }
+  },
+  {
+   "id": "w25607785",
+   "name": {
+    "de": "Gammel Dok Pakhus",
+    "tr": "Gammel Dok Pakhus",
+    "en": "Gammel Dok Pakhus"
+   },
+   "lat": 55.6758,
+   "lon": 12.59124,
+   "cats": [
+    "monument"
+   ],
+   "pop": 19,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q61018958",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Gammel_Dok_Pakhus.jpg/960px-Gammel_Dok_Pakhus.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Jeff Reuben",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gammel_Dok_Pakhus.jpg"
+   }
+  },
+  {
+   "id": "w26440246",
+   "name": {
+    "de": "Hans Tavsens Park",
+    "tr": "Hans Tavsens Park",
+    "en": "Hans Tavsens Park"
+   },
+   "lat": 55.68916,
+   "lon": 12.54779,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q19373582",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Artemisspringvandet.jpg/960px-Artemisspringvandet.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Ramblersen2",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Artemisspringvandet.jpg"
+   }
+  },
+  {
+   "id": "w27226058",
+   "name": {
+    "de": "Frihedsstøtten",
+    "tr": "Frihedsstøtten",
+    "en": "Frihedsstøtten"
+   },
+   "lat": 55.6742,
+   "lon": 12.56329,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 19,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.kulturarv.dk/1001fortaellinger/da_DK/frihedsstoetten-vesterbrogade-koebenhavn",
+   "wikidata": "Q3441954",
+   "img": null
+  },
+  {
+   "id": "w77037963",
+   "name": {
+    "de": "Torvehallerne",
+    "tr": "Torvehallerne",
+    "en": "Torvehallerne Street Market"
+   },
+   "lat": 55.68388,
+   "lon": 12.56957,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 19,
+   "visit": 45,
+   "hours": "Mo-Th 10:00-19:00; Fr 10:00-20:00; Sa 10:00-18:00; Su 11:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://torvehallernekbh.dk/",
+   "wikidata": "Q19409991",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Torvehallerne_2011-09-09.jpg/960px-Torvehallerne_2011-09-09.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Knud Winckelmann",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Torvehallerne_2011-09-09.jpg"
+   }
+  },
+  {
+   "id": "w272394153",
+   "name": {
+    "de": "Faste Batteri",
+    "tr": "Faste Batteri",
+    "en": "Faste Batteri"
+   },
+   "lat": 55.66479,
+   "lon": 12.58644,
+   "cats": [
+    "history"
+   ],
+   "pop": 19,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12311121",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Faste_Batteri-3.jpg/960px-Faste_Batteri-3.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Praeceptor",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Faste_Batteri-3.jpg"
+   }
+  },
+  {
+   "id": "w380346232",
+   "name": {
+    "de": "Kalvebod Bølge",
+    "tr": "Kalvebod Bølge",
+    "en": "Kalvebod Wave"
+   },
+   "lat": 55.66893,
+   "lon": 12.57478,
+   "cats": [
+    "monument"
+   ],
+   "pop": 19,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12321153",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Kalvebod_B%C3%B8lge_recreational_walkway.jpg/960px-Kalvebod_B%C3%B8lge_recreational_walkway.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Naotake Murayama from San Francisco, CA, USA",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kalvebod_B%C3%B8lge_recreational_walkway.jpg"
+   }
+  },
+  {
+   "id": "w432987476",
+   "name": {
+    "de": "Seefahrtsdenkmal",
+    "tr": "Søfartsmonumentet",
+    "en": "The Maritime Memorial"
+   },
+   "lat": 55.69398,
+   "lon": 12.59745,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 19,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q26037130",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/S%C3%B8fartsmonumentet_-_Copenhagen_-_DSC07227.JPG/960px-S%C3%B8fartsmonumentet_-_Copenhagen_-_DSC07227.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Daderot",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:S%C3%B8fartsmonumentet_-_Copenhagen_-_DSC07227.JPG"
+   }
+  },
+  {
+   "id": "n496564342",
+   "name": {
+    "de": "Nyboder Mindestuer",
+    "tr": "Nyboder Mindestuer",
+    "en": "Nyboder Mindestuer"
+   },
+   "lat": 55.68737,
+   "lon": 12.58805,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://nybodersmindestuer.dk",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n573418986",
+   "name": {
+    "de": "Morgenstedet",
+    "tr": "Morgenstedet",
+    "en": "Morgenstedet"
+   },
+   "lat": 55.67375,
+   "lon": 12.60319,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 15,
+   "visit": 75,
+   "hours": "Tu-Su 12:00-21:00",
+   "week": [
+    [],
+    [
+     [
+      720,
+      1260
+     ]
+    ],
+    [
+     [
+      720,
+      1260
+     ]
+    ],
+    [
+     [
+      720,
+      1260
+     ]
+    ],
+    [
+     [
+      720,
+      1260
+     ]
+    ],
+    [
+     [
+      720,
+      1260
+     ]
+    ],
+    [
+     [
+      720,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://morgenstedet.dk",
+   "wikidata": "Q12327614",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Morgenstedet_%28Christiania%29.jpeg",
+    "w": 800,
+    "h": 647,
+    "by": "Royal Export",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Morgenstedet_(Christiania).jpeg"
+   }
+  },
+  {
+   "id": "n624518502",
+   "name": {
+    "de": "Kiin Kiin",
+    "tr": "Kiin Kiin",
+    "en": "Kiin Kiin"
+   },
+   "lat": 55.69185,
+   "lon": 12.5573,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 15,
+   "visit": 75,
+   "hours": "Mo-Sa 17:30-24:00",
+   "week": [
+    [
+     [
+      1050,
+      1440
+     ]
+    ],
+    [
+     [
+      1050,
+      1440
+     ]
+    ],
+    [
+     [
+      1050,
+      1440
+     ]
+    ],
+    [
+     [
+      1050,
+      1440
+     ]
+    ],
+    [
+     [
+      1050,
+      1440
+     ]
+    ],
+    [
+     [
+      1050,
+      1440
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.kiin.dk/",
+   "wikidata": "Q22983542",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Kiin_Kiin_IMG_1107_%2823174703603%29.jpg/960px-Kiin_Kiin_IMG_1107_%2823174703603%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "City Foodsters",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kiin_Kiin_IMG_1107_(23174703603).jpg"
+   }
+  },
+  {
+   "id": "n1224762659",
+   "name": {
+    "de": "Spejdermuseet",
+    "tr": "Spejdermuseet",
+    "en": "Spejdermuseet"
+   },
+   "lat": 55.67521,
+   "lon": 12.60234,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://spejdermuseet.dk/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1538103622",
+   "name": {
+    "de": "Restaurant Lumskebuksen",
+    "tr": "Restaurant Lumskebuksen",
+    "en": "Restaurant Lumskebuksen"
+   },
+   "lat": 55.68838,
+   "lon": 12.59801,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 15,
+   "visit": 75,
+   "hours": "Mo-Tu 11:30-15:00; We-Sa 11:30-15:00,17:30-22:00",
+   "week": [
+    [
+     [
+      690,
+      900
+     ]
+    ],
+    [
+     [
+      690,
+      900
+     ]
+    ],
+    [
+     [
+      690,
+      900
+     ],
+     [
+      1050,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      900
+     ],
+     [
+      1050,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      900
+     ],
+     [
+      1050,
+      1320
+     ]
+    ],
+    [
+     [
+      690,
+      900
+     ],
+     [
+      1050,
+      1320
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.lumskebugten.dk/",
+   "wikidata": "Q23869156",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Restaurant_Lumskebugten_%282012%29.jpeg/960px-Restaurant_Lumskebugten_%282012%29.jpeg",
+    "w": 800,
+    "h": 508,
+    "by": "Royal Export",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Restaurant_Lumskebugten_(2012).jpeg"
+   }
+  },
+  {
+   "id": "n2712714149",
+   "name": {
+    "de": "Væggen",
+    "tr": "Væggen",
+    "en": "The Wall"
+   },
+   "lat": 55.6763,
+   "lon": 12.56406,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://vaeggen.copenhagen.dk/en/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2713759585",
+   "name": {
+    "de": "Kadeau København",
+    "tr": "Kadeau København",
+    "en": "Kadeau København"
+   },
+   "lat": 55.67225,
+   "lon": 12.58886,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 15,
+   "visit": 75,
+   "hours": "Tu-We 18:00+; Th-Sa 12:00-13:30,18:00+",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      720,
+      810
+     ]
+    ],
+    [
+     [
+      720,
+      810
+     ]
+    ],
+    [
+     [
+      720,
+      810
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.kadeau.dk",
+   "wikidata": "Q23010103",
+   "img": null
+  },
+  {
+   "id": "n3404321018",
+   "name": {
+    "de": "Musikmuseet",
+    "tr": "Musikmuseet",
+    "en": "The Danish Music Museum"
+   },
+   "lat": 55.68231,
+   "lon": 12.55238,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://natmus.dk/museer-og-slotte/musikmuseet/",
+   "wikidata": "Q21107738",
+   "img": null
+  },
+  {
+   "id": "n3491726139",
+   "name": {
+    "de": "Barbie Museum",
+    "tr": "Barbie Museum",
+    "en": "Barbie Museum"
+   },
+   "lat": 55.69727,
+   "lon": 12.52557,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "\"on appointment\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://barbiemuseum.dk",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3908208867",
+   "name": {
+    "de": "Østerbro lille Museum",
+    "tr": "Østerbro lille Museum",
+    "en": "Østerbro lille Museum"
+   },
+   "lat": 55.70985,
+   "lon": 12.57843,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "Fr 11:00-15:00; Sa-Th off; Dec 16-Jan 10 off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      660,
+      900
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://detlillemuseum.dk/",
+   "wikidata": "Q84940121",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/%C3%98sterbro_lille_Museum_-_Interi%C3%B8r_02.jpg/960px-%C3%98sterbro_lille_Museum_-_Interi%C3%B8r_02.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Leif Jørgensen",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%98sterbro_lille_Museum_-_Interi%C3%B8r_02.jpg"
+   }
+  },
+  {
+   "id": "n4010329494",
+   "name": {
+    "de": "Børnemuseet",
+    "tr": "Børnemuseet",
+    "en": "Børnemuseet"
+   },
+   "lat": 55.6754,
+   "lon": 12.55047,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "Tu-Th 10:00-17:30; Fr-Su 10:00-18:00; Mo off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://boernemuseet.dk/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4575935485",
+   "name": {
+    "de": "H.C. Andersen Museum",
+    "tr": "H.C. Andersen Museum",
+    "en": "H.C. Andersen Museum"
+   },
+   "lat": 55.67625,
+   "lon": 12.57015,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.ripleys.com/copenhagen/hc-andersen/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4596217357",
+   "name": {
+    "de": "Brumleby Museum",
+    "tr": "Brumleby Museum",
+    "en": "Brumleby Museum"
+   },
+   "lat": 55.70192,
+   "lon": 12.57561,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "Su 11:00-15:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      660,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.brumlebymuseum.dk/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4881558364",
+   "name": {
+    "de": "Himmel og Hav",
+    "tr": "Himmel og Hav",
+    "en": "Himmel og Hav"
+   },
+   "lat": 55.7082,
+   "lon": 12.59792,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.nordhavnen.dk/oplev+nordhavnen/udstilling.aspx",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4959567012",
+   "name": {
+    "de": "Mosaic - Gallery og Cafe",
+    "tr": "Mosaic - Gallery og Cafe",
+    "en": "Mosaic - Gallery og Cafe"
+   },
+   "lat": 55.67169,
+   "lon": 12.54961,
+   "cats": [
+    "museum",
+    "cafe"
+   ],
+   "pop": 15,
+   "visit": 40,
+   "hours": "09:00-18:00; Sa-Su 11:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.artandcolour.dk/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n5424355522",
+   "name": {
+    "de": "Gallopperiet",
+    "tr": "Gallopperiet",
+    "en": "Christiania Art Gallery"
+   },
+   "lat": 55.67378,
+   "lon": 12.59696,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "Tu-Su 14:00-19:00",
+   "week": [
+    [],
+    [
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      840,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.gallopperiet.dk/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6372863355",
+   "name": {
+    "de": "Edition Copenhagen",
+    "tr": "Edition Copenhagen",
+    "en": "Edition Copenhagen"
+   },
+   "lat": 55.67622,
+   "lon": 12.59415,
+   "cats": [
+    "art"
+   ],
+   "pop": 15,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.editioncopenhagen.com/",
+   "wikidata": "Q12309356",
+   "img": null
+  },
+  {
+   "id": "n7711597531",
+   "name": {
+    "de": "Lykkemuseet",
+    "tr": "Lykkemuseet",
+    "en": "Lykkemuseet"
+   },
+   "lat": 55.67796,
+   "lon": 12.58197,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://da.thehappinessmuseum.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n9090526686",
+   "name": {
+    "de": "Museum of Illusions Copenhagen",
+    "tr": "Museum of Illusions Copenhagen",
+    "en": "Museum of Illusions Copenhagen"
+   },
+   "lat": 55.67717,
+   "lon": 12.57067,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-22:00",
+   "week": [
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://moicopenhagen.com/",
+   "wikidata": "Q125510981",
+   "img": null
+  },
+  {
+   "id": "n9155970835",
+   "name": {
+    "de": "Postbyen",
+    "tr": "Postbyen",
+    "en": "Postbyen"
+   },
+   "lat": 55.66937,
+   "lon": 12.56792,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 15,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://postbyen.dk/",
+   "wikidata": "Q107525611",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Postbyen_set_fra_Dybb%C3%B8lsbro.jpg/960px-Postbyen_set_fra_Dybb%C3%B8lsbro.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Leif Jørgensen",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Postbyen_set_fra_Dybb%C3%B8lsbro.jpg"
+   }
+  },
+  {
+   "id": "n10558988509",
+   "name": {
+    "de": "Valby Maskinfabrik",
+    "tr": "Valby Maskinfabrik",
+    "en": "Valby Maskinfabrik"
+   },
+   "lat": 55.65984,
+   "lon": 12.5133,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 15,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.valbymaskinfabrik.dk",
+   "wikidata": "Q48803287",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/0f/F.L._Smidt_Balby_1940.jpg",
+    "w": 800,
+    "h": 591,
+    "by": "Unknown authorUnknown author",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:F.L._Smidt_Balby_1940.jpg"
+   }
+  },
+  {
+   "id": "n10911741236",
+   "name": {
+    "de": "Carlsberg Museum og Business center",
+    "tr": "Carlsberg Museum og Business center",
+    "en": "Carlsberg Museum og Business center"
+   },
+   "lat": 55.66732,
+   "lon": 12.5306,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.carlsbergvenues.dk/carlsberg-museum-business-centre/carlsberg-museum-business-centre/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n11039991212",
+   "name": {
+    "de": "Museumsbunkeren på Madvigs Allé",
+    "tr": "Museumsbunkeren på Madvigs Allé",
+    "en": "Museumsbunkeren på Madvigs Allé"
+   },
+   "lat": 55.67526,
+   "lon": 12.54084,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://stadsarkivet.frederiksberg.dk/brug-stadsarkivet/kommandocentralen-og-bunkeren-paa-madvigs-alle",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n11425109669",
+   "name": {
+    "de": "Sydhavn Station Ausstellung",
+    "tr": "Udstillingsstedet Sydhavn Station",
+    "en": "Exhibition Sydhavn Station"
+   },
+   "lat": 55.6548,
+   "lon": 12.5372,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "Th-Su 13:00-17:00",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ],
+    [
+     [
+      780,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.sydhavnstation.info",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12238969069",
+   "name": {
+    "de": "Home of Carlsberg",
+    "tr": "Home of Carlsberg",
+    "en": "Home of Carlsberg"
+   },
+   "lat": 55.66459,
+   "lon": 12.53026,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://homeofcarlsberg.com",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12462811458",
+   "name": {
+    "de": "Veterinærhistorisk Museum",
+    "tr": "Veterinærhistorisk Museum",
+    "en": "Veterinærhistorisk Museum"
+   },
+   "lat": 55.67929,
+   "lon": 12.54066,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "\"not open for the public\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://dvs.ku.dk",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12954791142",
+   "name": {
+    "de": "Christiansborg Ruinen",
+    "tr": "Christiansborg Ruinen",
+    "en": "Christiansborg Ruinen"
+   },
+   "lat": 55.67678,
+   "lon": 12.57999,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://denkongeligesamling.dk/christiansborg-slot/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12959841022",
+   "name": {
+    "de": "MACA Museum",
+    "tr": "MACA Museum",
+    "en": "MACA Museum"
+   },
+   "lat": 55.68042,
+   "lon": 12.59213,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.macamuseum.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13811045545",
+   "name": {
+    "de": "Brandmuseet",
+    "tr": "Brandmuseet",
+    "en": "Brandmuseet"
+   },
+   "lat": 55.65696,
+   "lon": 12.53801,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "Mo,We-Fr,Su off; Tu,Sa 10:00-14:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13848509944",
+   "name": {
+    "de": "Nationalmuseets Klunkehjem",
+    "tr": "Nationalmuseets Klunkehjem",
+    "en": "Nationalmuseets Klunkehjem"
+   },
+   "lat": 55.67433,
+   "lon": 12.57677,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://nationalmuseet.dk/begivenheder/klunkehjemmet",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w27129475",
+   "name": {
+    "de": "Institut für Biologie",
+    "tr": "Institut for Biologi",
+    "en": "Institut for Biologi"
+   },
+   "lat": 55.6887,
+   "lon": 12.5747,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  }
+ ],
+ "fingerprint": "844c88f8b086",
+ "updated": "2026-11-29"
+}

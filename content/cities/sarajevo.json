@@ -1,0 +1,2412 @@
+{
+ "slug": "sarajevo",
+ "country": "BA",
+ "tz": "Europe/Sarajevo",
+ "demo": false,
+ "name": {
+  "de": "Sarajevo",
+  "tr": "Saraybosna",
+  "en": "Sarajevo"
+ },
+ "center": [
+  43.857,
+  18.4254
+ ],
+ "pois": [
+  {
+   "id": "w609903435",
+   "name": {
+    "de": "Gazi Husrev-Beg Moschee",
+    "tr": "Gazi Hüsrev Bey Camii",
+    "en": "Gazi Husrev-beg Mosque"
+   },
+   "lat": 43.85915,
+   "lon": 18.42903,
+   "cats": [
+    "religion"
+   ],
+   "pop": 100,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1255835",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Gazi_Husrev-beg%27s_Mosque_IMG_9523_sarajevo.jpg/960px-Gazi_Husrev-beg%27s_Mosque_IMG_9523_sarajevo.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Bjoertvedt",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gazi_Husrev-beg%27s_Mosque_IMG_9523_sarajevo.jpg"
+   }
+  },
+  {
+   "id": "r7328446",
+   "name": {
+    "de": "Nationalmuseum von Bosnien und Herzegowina",
+    "tr": "Bosna-Hersek Ulusal Müzesi",
+    "en": "National Museum of Bosnia and Herzegovina"
+   },
+   "lat": 43.85448,
+   "lon": 18.40271,
+   "cats": [
+    "museum"
+   ],
+   "pop": 93,
+   "visit": 90,
+   "hours": "Tu-Fr 10:00-19:00; Sa-Su 10:00-14:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.zemaljskimuzej.ba/",
+   "wikidata": "Q568938",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/National_Museum_of_BiH_Aerial.JPG/960px-National_Museum_of_BiH_Aerial.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "Julian Nyča",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:National_Museum_of_BiH_Aerial.JPG"
+   }
+  },
+  {
+   "id": "w474428386",
+   "name": {
+    "de": "Herz-Jesu-Kathedrale",
+    "tr": "Kutsal Kalp Katedrali",
+    "en": "Sacred Heart Cathedral"
+   },
+   "lat": 43.85942,
+   "lon": 18.42536,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 96,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://katedrala-sarajevo.com/",
+   "wikidata": "Q1267112",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/23/JesusesHearthCathedral.jpg",
+    "w": 800,
+    "h": 1277,
+    "by": "The original uploader was BloodSaric at English Wikipedia.",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:JesusesHearthCathedral.jpg"
+   }
+  },
+  {
+   "id": "w203591409",
+   "name": {
+    "de": "Muzej ratnog djetinjstva",
+    "tr": "Savaş Çocukluk Müzesi",
+    "en": "War childhood museum"
+   },
+   "lat": 43.86195,
+   "lon": 18.42854,
+   "cats": [
+    "museum"
+   ],
+   "pop": 86,
+   "visit": 90,
+   "hours": "Mo-Su 11:00-19:00",
+   "week": [
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ],
+    [
+     [
+      660,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://warchildhood.org/museum",
+   "wikidata": "Q28654544",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/War_Childhood_Museum.jpg/960px-War_Childhood_Museum.jpg",
+    "w": 800,
+    "h": 766,
+    "by": "Anida Krečo",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:War_Childhood_Museum.jpg"
+   }
+  },
+  {
+   "id": "w157329998",
+   "name": {
+    "de": "Mariä-Geburt-Kathedrale",
+    "tr": "Saraybosna Sırp Ortodoks Katedrali",
+    "en": "Orthodox Cathedral in Sarajevo"
+   },
+   "lat": 43.85822,
+   "lon": 18.42519,
+   "cats": [
+    "religion"
+   ],
+   "pop": 91,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1271286",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Saborna_crkva_u_Sarajevu.jpg/960px-Saborna_crkva_u_Sarajevu.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Bakir123",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Saborna_crkva_u_Sarajevu.jpg"
+   }
+  },
+  {
+   "id": "w23723663",
+   "name": {
+    "de": "Rathaus von Sarajevo",
+    "tr": "Saraybosna Belediye Binası",
+    "en": "City Hall"
+   },
+   "lat": 43.85917,
+   "lon": 18.43338,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 93,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16831150",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Sarajevsk%C3%A1_radnice_Vije%C4%87nica.jpg/960px-Sarajevsk%C3%A1_radnice_Vije%C4%87nica.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Ladislav Boháč",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sarajevsk%C3%A1_radnice_Vije%C4%87nica.jpg"
+   }
+  },
+  {
+   "id": "w190122879",
+   "name": {
+    "de": "Synagoge",
+    "tr": "Aşkenaz Sinagogu",
+    "en": "Ashkenazi Synagogue"
+   },
+   "lat": 43.85631,
+   "lon": 18.42508,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 88,
+   "visit": 40,
+   "hours": "Mo-Fr 10:00-14:00",
+   "week": [
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [
+     [
+      600,
+      840
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1268899",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Ashkenazi_Synagogue_Sarajevo.jpg/960px-Ashkenazi_Synagogue_Sarajevo.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Desemeus",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ashkenazi_Synagogue_Sarajevo.jpg"
+   }
+  },
+  {
+   "id": "w191300821",
+   "name": {
+    "de": "Ferhadija Moschee",
+    "tr": "Ferhad Paşa Camii, Saraybosna",
+    "en": "Ferhadija Mosque"
+   },
+   "lat": 43.85889,
+   "lon": 18.4271,
+   "cats": [
+    "religion"
+   ],
+   "pop": 79,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1261159",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Sarajevo_20250225_03.jpg/960px-Sarajevo_20250225_03.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Argo Navis",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sarajevo_20250225_03.jpg"
+   }
+  },
+  {
+   "id": "w23724296",
+   "name": {
+    "de": "Historisches Museum von Bosnien und Herzegowina",
+    "tr": "Bosna Hersek Tarih Müzesi",
+    "en": "Historical Museum of Bosnia & Herzegovina"
+   },
+   "lat": 43.85497,
+   "lon": 18.40087,
+   "cats": [
+    "museum"
+   ],
+   "pop": 80,
+   "visit": 90,
+   "hours": "Mo-Su 09:00-19:00",
+   "week": [
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://muzej.ba/",
+   "wikidata": "Q1621007",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Sarajevo_Historical_Museum_of_BiH_1.jpg/960px-Sarajevo_Historical_Museum_of_BiH_1.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Julian Nyča",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sarajevo_Historical_Museum_of_BiH_1.jpg"
+   }
+  },
+  {
+   "id": "w191143734",
+   "name": {
+    "de": "Džamija Hasan Čoban Zade",
+    "tr": "Çoban Camii",
+    "en": "Čobanija Mosque"
+   },
+   "lat": 43.85527,
+   "lon": 18.42091,
+   "cats": [
+    "religion"
+   ],
+   "pop": 73,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12960739",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/D%C5%BEamija%C4%8Cobanija_03.jpg/960px-D%C5%BEamija%C4%8Cobanija_03.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Aleksandra Đuričić",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:D%C5%BEamija%C4%8Cobanija_03.jpg"
+   }
+  },
+  {
+   "id": "w190229481",
+   "name": {
+    "de": "Despića kuća",
+    "tr": "Despić Evi",
+    "en": "The Despić House"
+   },
+   "lat": 43.85763,
+   "lon": 18.42737,
+   "cats": [
+    "museum"
+   ],
+   "pop": 74,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-18:00; Sa 10:00-15:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1272929",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Despi%C4%87a_Ku%C4%87a_2026.png/960px-Despi%C4%87a_Ku%C4%87a_2026.png",
+    "w": 800,
+    "h": 600,
+    "by": "Akir-toj",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Despi%C4%87a_Ku%C4%87a_2026.png"
+   }
+  },
+  {
+   "id": "w190229535",
+   "name": {
+    "de": "Museum von Sarajevo 1878–1918",
+    "tr": "Saraybosna Müzesi 1878-1918",
+    "en": "Museum of Sarajevo 1878-1918"
+   },
+   "lat": 43.85798,
+   "lon": 18.42899,
+   "cats": [
+    "museum"
+   ],
+   "pop": 73,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://muzejsarajeva.ba/",
+   "wikidata": "Q700606",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Muzej_Sarajevo_1878-1918.jpg/960px-Muzej_Sarajevo_1878-1918.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Smooth_O (talk · contribs)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Muzej_Sarajevo_1878-1918.jpg"
+   }
+  },
+  {
+   "id": "w169784094",
+   "name": {
+    "de": "Stara pravoslavna crkva",
+    "tr": "Kutsal Başmelekler Mikail ve Cebrail Kilisesi (Saraybosna)",
+    "en": "Old Orthodox Church"
+   },
+   "lat": 43.86026,
+   "lon": 18.43,
+   "cats": [
+    "religion"
+   ],
+   "pop": 78,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1283757",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Stara_pravoslavna_crkva_u_Sarajevu%2C_2023.01.22_4.jpg/960px-Stara_pravoslavna_crkva_u_Sarajevu%2C_2023.01.22_4.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Niegodzisie",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stara_pravoslavna_crkva_u_Sarajevu,_2023.01.22_4.jpg"
+   }
+  },
+  {
+   "id": "r5926966",
+   "name": {
+    "de": "Olympische Bob- und Schlittenbahn in Sarajevo",
+    "tr": "Sarajevo Olympic Bobsleigh Track",
+    "en": "Sarajevo Olympic Bobsleigh and Luge Track"
+   },
+   "lat": 43.84096,
+   "lon": 18.44356,
+   "cats": [
+    "monument"
+   ],
+   "pop": 84,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7422989",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Sarajevo_Bobbahn_Olympia_84.JPG/960px-Sarajevo_Bobbahn_Olympia_84.JPG",
+    "w": 800,
+    "h": 534,
+    "by": "Julian Nyča",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sarajevo_Bobbahn_Olympia_84.JPG"
+   }
+  },
+  {
+   "id": "n1588411957",
+   "name": {
+    "de": "Ewige Flamme",
+    "tr": "Sönmeyen Ateş Anıtı",
+    "en": "Eternal flame"
+   },
+   "lat": 43.85881,
+   "lon": 18.42182,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 81,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3490665",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Sarajevo_-_Bosnia_-_War_Memorial.jpg/960px-Sarajevo_-_Bosnia_-_War_Memorial.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Adam Jones Adam63",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sarajevo_-_Bosnia_-_War_Memorial.jpg"
+   }
+  },
+  {
+   "id": "w203586371",
+   "name": {
+    "de": "Svrzina kuća",
+    "tr": "Svrzo’nun Evi",
+    "en": "Svrzo's House"
+   },
+   "lat": 43.86245,
+   "lon": 18.42932,
+   "cats": [
+    "museum"
+   ],
+   "pop": 73,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-16:00; Sa 10:00-15:00; Su off",
+   "week": [
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1397958",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/BiH%2C_Sarajevo_-_Svrzina_ku%C4%87a_1.jpg/960px-BiH%2C_Sarajevo_-_Svrzina_ku%C4%87a_1.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Matěj Baťha",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:BiH,_Sarajevo_-_Svrzina_ku%C4%87a_1.jpg"
+   }
+  },
+  {
+   "id": "w220557529",
+   "name": {
+    "de": "Čekrekčinica-Moschee",
+    "tr": "Muslihuddin Çekrekçi Camii",
+    "en": "Muslihudin Čekrekčija Mosque"
+   },
+   "lat": 43.85989,
+   "lon": 18.43195,
+   "cats": [
+    "religion"
+   ],
+   "pop": 72,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12630328",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Sarajevo_-_%C4%8Cekrek%C4%8Dijina_d%C5%BEamija_%2849104242762%29.jpg/960px-Sarajevo_-_%C4%8Cekrek%C4%8Dijina_d%C5%BEamija_%2849104242762%29.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Fred Romero from Paris, France",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sarajevo_-_%C4%8Cekrek%C4%8Dijina_d%C5%BEamija_(49104242762).jpg"
+   }
+  },
+  {
+   "id": "w480938269",
+   "name": {
+    "de": "Bahnhof Bistrik",
+    "tr": "Bistrik Tren İstasyonu",
+    "en": "Bistrik train station"
+   },
+   "lat": 43.85273,
+   "lon": 18.43278,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 67,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20581091",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Zgrada_%C5%BEeljezni%C4%8Dke_stanice_Bistrik_Sarajevo.png/960px-Zgrada_%C5%BEeljezni%C4%8Dke_stanice_Bistrik_Sarajevo.png",
+    "w": 800,
+    "h": 497,
+    "by": "Akir-toj",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zgrada_%C5%BEeljezni%C4%8Dke_stanice_Bistrik_Sarajevo.png"
+   }
+  },
+  {
+   "id": "w118942247",
+   "name": {
+    "de": "Kirche St. Joseph",
+    "tr": "Aziz Joseph Kilisesi, Saraybosna",
+    "en": "Saint Joseph's Church"
+   },
+   "lat": 43.8565,
+   "lon": 18.40696,
+   "cats": [
+    "religion"
+   ],
+   "pop": 68,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3509703",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Sarajevo_Saint-Joseph-Church_2011-10-19_%282%29.jpg/960px-Sarajevo_Saint-Joseph-Church_2011-10-19_%282%29.jpg",
+    "w": 800,
+    "h": 1203,
+    "by": "Milan Suvajac",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sarajevo_Saint-Joseph-Church_2011-10-19_(2).jpg"
+   }
+  },
+  {
+   "id": "w23697320",
+   "name": {
+    "de": "Gedenkpark Vraca",
+    "tr": "Spomen-park Vraca",
+    "en": "Vraca Memorial Park"
+   },
+   "lat": 43.84354,
+   "lon": 18.3991,
+   "cats": [
+    "history",
+    "park",
+    "nature"
+   ],
+   "pop": 71,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1278015",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Vraca_Park.JPG/960px-Vraca_Park.JPG",
+    "w": 800,
+    "h": 531,
+    "by": "MOs810",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vraca_Park.JPG"
+   }
+  },
+  {
+   "id": "w169760856",
+   "name": {
+    "de": "Brusa Bezistan",
+    "tr": "Bursa Bedesteni",
+    "en": "The Brusa Bezistan"
+   },
+   "lat": 43.8588,
+   "lon": 18.43039,
+   "cats": [
+    "museum"
+   ],
+   "pop": 68,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1564450",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Bascarsija.jpg/960px-Bascarsija.jpg",
+    "w": 800,
+    "h": 524,
+    "by": "Kathleen Franklin from Marysville, CA, USA",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bascarsija.jpg"
+   }
+  },
+  {
+   "id": "w803900285",
+   "name": {
+    "de": "St. Antonius von Padua",
+    "tr": "Crkva svetog Antuna Padovanskog",
+    "en": "Church of Saint Anthony of Padua"
+   },
+   "lat": 43.85596,
+   "lon": 18.4316,
+   "cats": [
+    "religion"
+   ],
+   "pop": 40,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1564359",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Sarajevo_Antoniuskirche1.jpg/960px-Sarajevo_Antoniuskirche1.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Christian Bickel",
+    "lic": "CC BY-SA 2.0 de",
+    "page": "https://commons.wikimedia.org/wiki/File:Sarajevo_Antoniuskirche1.jpg"
+   }
+  },
+  {
+   "id": "w531075621",
+   "name": {
+    "de": "Sarajevo Markthalle",
+    "tr": "Saraybosna Pazar Hali",
+    "en": "Sarajevo Market Hall (Markale)"
+   },
+   "lat": 43.85902,
+   "lon": 18.42335,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 38,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1282405",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Sarajevo_Markale_2011-10-28.jpg/960px-Sarajevo_Markale_2011-10-28.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Milan Suvajac",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sarajevo_Markale_2011-10-28.jpg"
+   }
+  },
+  {
+   "id": "r5926964",
+   "name": {
+    "de": "Observatorium Bistrik kula",
+    "tr": "Bistrik Kula",
+    "en": "Observatory Bistrik kula"
+   },
+   "lat": 43.84225,
+   "lon": 18.43811,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 36,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q21734898",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Bistrik_kula_observatory_in_Sarajevo_01.jpg/960px-Bistrik_kula_observatory_in_Sarajevo_01.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Adam Harangozó",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bistrik_kula_observatory_in_Sarajevo_01.jpg"
+   }
+  },
+  {
+   "id": "r12252889",
+   "name": {
+    "de": "Žuta Tabija",
+    "tr": "Sarı Tabya",
+    "en": "Žuta Tabija"
+   },
+   "lat": 43.86146,
+   "lon": 18.43773,
+   "cats": [
+    "view",
+    "history",
+    "palace"
+   ],
+   "pop": 74,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q8502697",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Zuta_tabija.jpg/960px-Zuta_tabija.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Damien Smith from London, United Kingdom",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zuta_tabija.jpg"
+   }
+  },
+  {
+   "id": "w224229079",
+   "name": {
+    "de": "Careva džamija",
+    "tr": "Careva džamija",
+    "en": "Careva džamija"
+   },
+   "lat": 43.85743,
+   "lon": 18.43067,
+   "cats": [
+    "religion"
+   ],
+   "pop": 74,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1628496",
+   "img": null
+  },
+  {
+   "id": "w388406341",
+   "name": {
+    "de": "Kapela Vidovdanskih heroja",
+    "tr": "Kapela Vidovdanskih heroja",
+    "en": "Vidovdan Heroes chapel"
+   },
+   "lat": 43.86681,
+   "lon": 18.4115,
+   "cats": [
+    "religion"
+   ],
+   "pop": 75,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20435981",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Kapela_Vidovdanskih_heroja.jpg/960px-Kapela_Vidovdanskih_heroja.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Marko Sarajevo",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Kapela_Vidovdanskih_heroja.jpg"
+   }
+  },
+  {
+   "id": "w224364263",
+   "name": {
+    "de": "Alipašina džamija",
+    "tr": "Alipašina džamija",
+    "en": "Alipašina džamija"
+   },
+   "lat": 43.85795,
+   "lon": 18.41276,
+   "cats": [
+    "religion"
+   ],
+   "pop": 68,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1246674",
+   "img": null
+  },
+  {
+   "id": "n704412254",
+   "name": {
+    "de": "Konak",
+    "tr": "Saraybosna Hükümet Konağı",
+    "en": "Konak"
+   },
+   "lat": 43.85633,
+   "lon": 18.43074,
+   "cats": [
+    "monument"
+   ],
+   "pop": 32,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q613667",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Konak_sarajevo.jpg/960px-Konak_sarajevo.jpg",
+    "w": 800,
+    "h": 527,
+    "by": "Vrtleska225",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Konak_sarajevo.jpg"
+   }
+  },
+  {
+   "id": "w23480580",
+   "name": {
+    "de": "Zoološki vrt Pionirska dolina",
+    "tr": "Zoološki vrt Pionirska dolina",
+    "en": "Pionirska dolina"
+   },
+   "lat": 43.87945,
+   "lon": 18.4122,
+   "cats": [
+    "park"
+   ],
+   "pop": 60,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.park.ba/?page_id=9931",
+   "wikidata": "Q6593348",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Pionirska_dolina_15.jpg/960px-Pionirska_dolina_15.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Smooth_O (talk · contribs)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pionirska_dolina_15.jpg"
+   }
+  },
+  {
+   "id": "w191388836",
+   "name": {
+    "de": "Inat kuća",
+    "tr": "İnat Evi",
+    "en": "Inat house"
+   },
+   "lat": 43.85856,
+   "lon": 18.43425,
+   "cats": [
+    "monument",
+    "restaurant",
+    "food"
+   ],
+   "pop": 32,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1257066",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/RestaurantInatKu%C4%87aSarajevo_%282%29.JPG/960px-RestaurantInatKu%C4%87aSarajevo_%282%29.JPG",
+    "w": 800,
+    "h": 512,
+    "by": "CeeGee",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:RestaurantInatKu%C4%87aSarajevo_(2).JPG"
+   }
+  },
+  {
+   "id": "w191991997",
+   "name": {
+    "de": "Baščaršija-Moschee",
+    "tr": "Başçarşı Camii",
+    "en": "Baščaršija Mosque"
+   },
+   "lat": 43.85915,
+   "lon": 18.43127,
+   "cats": [
+    "religion"
+   ],
+   "pop": 32,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.islamskazajednica.ba/",
+   "wikidata": "Q1257094",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Sarajevo_%E2%80%93_Ba%C5%A1%C4%8Dar%C5%A1ija_mosque.jpg/960px-Sarajevo_%E2%80%93_Ba%C5%A1%C4%8Dar%C5%A1ija_mosque.jpg",
+    "w": 800,
+    "h": 1199,
+    "by": "Julian Nyča",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sarajevo_%E2%80%93_Ba%C5%A1%C4%8Dar%C5%A1ija_mosque.jpg"
+   }
+  },
+  {
+   "id": "n5776566121",
+   "name": {
+    "de": "Muzej Jevreja BiH",
+    "tr": "Bosna Hersek Yahudileri Müzesi",
+    "en": "Museum of the Jews of Bosnia and Herzegovina"
+   },
+   "lat": 43.85978,
+   "lon": 18.42781,
+   "cats": [
+    "museum"
+   ],
+   "pop": 57,
+   "visit": 90,
+   "hours": "Apr 15-Sep 15: Mo-Fr 10:00-18:00; Sa off; Su 10:00-13:00; Sep 15-Apr 15: Mo-Fr 10:00-16:00; Sa off; Su 10:00-13:00",
+   "week": [
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      780
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1257060",
+   "img": null
+  },
+  {
+   "id": "n7843662122",
+   "name": {
+    "de": "Miljevići",
+    "tr": "Miljeviçi",
+    "en": "Miljevići"
+   },
+   "lat": 43.84431,
+   "lon": 18.40323,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 30,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q19951129",
+   "img": null
+  },
+  {
+   "id": "n747043184",
+   "name": {
+    "de": "Muzej Alije Izetbegovića",
+    "tr": "Muzej Alije Izetbegovića",
+    "en": "Museum \"Alija Izetbegović\""
+   },
+   "lat": 43.86316,
+   "lon": 18.43662,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://muzejalijaizetbegovic.ba/",
+   "wikidata": "Q20573889",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Sarajevo%2C_muezum_Alije_Izetbegovi%C4%87e.jpg/960px-Sarajevo%2C_muezum_Alije_Izetbegovi%C4%87e.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "I would appreciate being notified if you use my work outside Wikimedia. More of ",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sarajevo,_muezum_Alije_Izetbegovi%C4%87e.jpg"
+   }
+  },
+  {
+   "id": "w23480870",
+   "name": {
+    "de": "Trg oslobođenja - Alija Izetbegović",
+    "tr": "Trg oslobođenja - Alija Izetbegović",
+    "en": "Trg Oslobođenja - Alija Izetbegović"
+   },
+   "lat": 43.85836,
+   "lon": 18.42419,
+   "cats": [
+    "park",
+    "nature",
+    "quarter"
+   ],
+   "pop": 54,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q57080514",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Multicultural_man_and_Serbian_Orthodox_Church_in_Sarajevo_%2855019540274%29.jpg/960px-Multicultural_man_and_Serbian_Orthodox_Church_in_Sarajevo_%2855019540274%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Filip Maljković from Belgrade, Serbia",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Multicultural_man_and_Serbian_Orthodox_Church_in_Sarajevo_(55019540274).jpg"
+   }
+  },
+  {
+   "id": "w191212052",
+   "name": {
+    "de": "Magribija",
+    "tr": "Şeyh Mağribî Camii",
+    "en": "Magribija Mosque"
+   },
+   "lat": 43.85716,
+   "lon": 18.40925,
+   "cats": [
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12630329",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Magribija_04.jpg/960px-Magribija_04.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Smooth O",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Magribija_04.jpg"
+   }
+  },
+  {
+   "id": "w889239595",
+   "name": {
+    "de": "Saburina kuća",
+    "tr": "Saburina kuća",
+    "en": "Saburina kuća"
+   },
+   "lat": 43.86381,
+   "lon": 18.43581,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q61362467",
+   "img": null
+  },
+  {
+   "id": "w118942248",
+   "name": {
+    "de": "Hram Preobraženja Gospodnjeg",
+    "tr": "Hram Preobraženja Gospodnjeg",
+    "en": "Hram Preobraženja Gospodnjeg"
+   },
+   "lat": 43.85333,
+   "lon": 18.39096,
+   "cats": [
+    "religion"
+   ],
+   "pop": 53,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2080391",
+   "img": null
+  },
+  {
+   "id": "n11915843174",
+   "name": {
+    "de": "Džidžikovac",
+    "tr": "Džidžikovac",
+    "en": "Džidžikovac"
+   },
+   "lat": 43.86165,
+   "lon": 18.41639,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 51,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q30595666",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Shot_up_building_in_Sarajevo%2C_Bosnia_%283801776873%29.jpg/960px-Shot_up_building_in_Sarajevo%2C_Bosnia_%283801776873%29.jpg",
+    "w": 800,
+    "h": 523,
+    "by": "Peretz Partensky from San Francisco, USA",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Shot_up_building_in_Sarajevo,_Bosnia_(3801776873).jpg"
+   }
+  },
+  {
+   "id": "w191388948",
+   "name": {
+    "de": "Bakarević-Moschee",
+    "tr": "Kekeki Sinan Camii",
+    "en": "Kekeki Sinan Bakarević Mosque"
+   },
+   "lat": 43.85508,
+   "lon": 18.43112,
+   "cats": [
+    "religion"
+   ],
+   "pop": 23,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q65303108",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Bakarevi%C4%87_Mosque_05.jpg/960px-Bakarevi%C4%87_Mosque_05.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Smooth O",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bakarevi%C4%87_Mosque_05.jpg"
+   }
+  },
+  {
+   "id": "w203591655",
+   "name": {
+    "de": "At mejdan",
+    "tr": "At mejdan",
+    "en": "At Mejdan (Hippodrome), the archaeological site"
+   },
+   "lat": 43.85668,
+   "lon": 18.42723,
+   "cats": [
+    "history"
+   ],
+   "pop": 23,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q43954247",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/AdmejdanSarajevo.JPG/960px-AdmejdanSarajevo.JPG",
+    "w": 800,
+    "h": 522,
+    "by": "CeeGee",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:AdmejdanSarajevo.JPG"
+   }
+  },
+  {
+   "id": "r17321260",
+   "name": {
+    "de": "Veliki park",
+    "tr": "Veliki park",
+    "en": "Grand Park"
+   },
+   "lat": 43.86002,
+   "lon": 18.41635,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 54,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q25382999",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Sarajevo_Veliki_park.jpg/960px-Sarajevo_Veliki_park.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Julian Nyča",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sarajevo_Veliki_park.jpg"
+   }
+  },
+  {
+   "id": "w190196410",
+   "name": {
+    "de": "Crkva svetog Vinka Paulskoga",
+    "tr": "Crkva svetog Vinka Paulskoga",
+    "en": "Crkva svetog Vinka Paulskoga"
+   },
+   "lat": 43.85867,
+   "lon": 18.41886,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3441650",
+   "img": null
+  },
+  {
+   "id": "n5016408125",
+   "name": {
+    "de": "Muzej Ars Aevi",
+    "tr": "Ars Aevi Modern Sanat Müzesi",
+    "en": "Ars Aevi Collection"
+   },
+   "lat": 43.85511,
+   "lon": 18.41476,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Mo-Sa 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n5300871542",
+   "name": {
+    "de": "Olimpijski muzej Sarajevo",
+    "tr": "Olimpijski muzej Sarajevo",
+    "en": "Olympic Museum"
+   },
+   "lat": 43.86031,
+   "lon": 18.42276,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://gradskimuzeji.ba/gradski-muzeji/olimpijski-muzej/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n9906030547",
+   "name": {
+    "de": "Ratni muzej",
+    "tr": "Ratni muzej",
+    "en": "War museum 1992 Sarajevo"
+   },
+   "lat": 43.85632,
+   "lon": 18.43494,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Mo-Su 09:00-20:00",
+   "week": [
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ],
+    [
+     [
+      540,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://warmuseumsarajevo1992.com/",
+   "wikidata": "Q113234344",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/War_museum_1992_Sarajevo.jpg/960px-War_museum_1992_Sarajevo.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Duesseljan",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:War_museum_1992_Sarajevo.jpg"
+   }
+  },
+  {
+   "id": "n9944207870",
+   "name": {
+    "de": "Muzej Optičkih iluzija",
+    "tr": "Muzej Optičkih iluzija",
+    "en": "Muzej Optičkih iluzija"
+   },
+   "lat": 43.85474,
+   "lon": 18.41871,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13061406201",
+   "name": {
+    "de": "Sarajevo 80s Museum",
+    "tr": "Sarajevo 80s Museum",
+    "en": "Sarajevo 80s Museum"
+   },
+   "lat": 43.85833,
+   "lon": 18.42645,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": "Mo-Su 09:00-21:00",
+   "week": [
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
+    [
+     [
+      540,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w191212087",
+   "name": {
+    "de": "Park prof. dr. Nijaza Durakovića",
+    "tr": "Park prof. dr. Nijaza Durakovića",
+    "en": "Prof. Dr. Nijaz Duraković Park"
+   },
+   "lat": 43.85732,
+   "lon": 18.4105,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 44,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q62024540",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Hastahana_Park%2C_Sarajevo.jpg/960px-Hastahana_Park%2C_Sarajevo.jpg",
+    "w": 800,
+    "h": 222,
+    "by": "BiHVolim",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hastahana_Park,_Sarajevo.jpg"
+   }
+  },
+  {
+   "id": "w191218780",
+   "name": {
+    "de": "Žagrići-Moschee",
+    "tr": "Žagrići Camii",
+    "en": "Žagrići Mosque"
+   },
+   "lat": 43.85321,
+   "lon": 18.42377,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20581733",
+   "img": null
+  },
+  {
+   "id": "w191316833",
+   "name": {
+    "de": "Brdo-Moschee",
+    "tr": "Kadı Hasan Efendi Camii, Saraybosna",
+    "en": "Kadı Hasan Efendi Mosque (Sarajevo)"
+   },
+   "lat": 43.85415,
+   "lon": 18.42793,
+   "cats": [
+    "religion"
+   ],
+   "pop": 18,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q17997343",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Sarajevo_%E2%80%93_Brdo_d%C5%BEamija.jpg/960px-Sarajevo_%E2%80%93_Brdo_d%C5%BEamija.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Julian Nyča",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sarajevo_%E2%80%93_Brdo_d%C5%BEamija.jpg"
+   }
+  },
+  {
+   "id": "w191813272",
+   "name": {
+    "de": "Merhemića vila",
+    "tr": "Merhemića vila",
+    "en": "Merhemića vila"
+   },
+   "lat": 43.86194,
+   "lon": 18.39977,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w593770347",
+   "name": {
+    "de": "Kuća Alije Đerzeleza",
+    "tr": "Kuća Alije Đerzeleza",
+    "en": "Alija Ðerzelez house, the architectural ensemble"
+   },
+   "lat": 43.86443,
+   "lon": 18.4296,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 18,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q43957396",
+   "img": null
+  },
+  {
+   "id": "w637352550",
+   "name": {
+    "de": "Panjina kula",
+    "tr": "Panjina kula",
+    "en": "Panjina kula"
+   },
+   "lat": 43.87313,
+   "lon": 18.42877,
+   "cats": [
+    "museum"
+   ],
+   "pop": 18,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w889000979",
+   "name": {
+    "de": "Bijela džamija",
+    "tr": "Bijela džamija",
+    "en": "Bijela džamija"
+   },
+   "lat": 43.8611,
+   "lon": 18.44045,
+   "cats": [
+    "religion"
+   ],
+   "pop": 13,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1564477",
+   "img": null
+  },
+  {
+   "id": "w191357009",
+   "name": {
+    "de": "Gazi-Mehmed-Beg-Moschee",
+    "tr": "Gazi Mehmet Bey İshakoviç Camii",
+    "en": "Gazi Mehmed-bey Isaković Mosque"
+   },
+   "lat": 43.85332,
+   "lon": 18.43117,
+   "cats": [
+    "religion"
+   ],
+   "pop": 11,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q137924130",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Bistrik_d%C5%BEamija.jpg/960px-Bistrik_d%C5%BEamija.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Tarikh11",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bistrik_d%C5%BEamija.jpg"
+   }
+  },
+  {
+   "id": "w220230956",
+   "name": {
+    "de": "Kučuk-Kjatib-Mujhudin-Moschee",
+    "tr": "Küçük Kâtib Muhyiddin Camii",
+    "en": "Kučuk Kjatib Mujhudin Mosque"
+   },
+   "lat": 43.86012,
+   "lon": 18.43499,
+   "cats": [
+    "religion"
+   ],
+   "pop": 11,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q139009334",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Sarajevo_-_Ku%C4%8Duk_Katib_Muhijdinova_d%C5%BEamija_%2849127276583%29.jpg/960px-Sarajevo_-_Ku%C4%8Duk_Katib_Muhijdinova_d%C5%BEamija_%2849127276583%29.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Fred Romero from Paris, France",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sarajevo_-_Ku%C4%8Duk_Katib_Muhijdinova_d%C5%BEamija_(49127276583).jpg"
+   }
+  },
+  {
+   "id": "w220309721",
+   "name": {
+    "de": "Jakub-Pascha-Moschee",
+    "tr": "Yakup Paşa Camii",
+    "en": "Jakub-pasha Mosque"
+   },
+   "lat": 43.85611,
+   "lon": 18.43621,
+   "cats": [
+    "religion"
+   ],
+   "pop": 11,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q113531776",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Jakub-pa%C5%A1ina_d%C5%BEamija_Sarajevo.jpg/960px-Jakub-pa%C5%A1ina_d%C5%BEamija_Sarajevo.jpg",
+    "w": 800,
+    "h": 1075,
+    "by": "Mrjazz123",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jakub-pa%C5%A1ina_d%C5%BEamija_Sarajevo.jpg"
+   }
+  },
+  {
+   "id": "w549418924",
+   "name": {
+    "de": "Mišćina-Moschee",
+    "tr": "Kebkebir Hacı Ahmed Camii",
+    "en": "Mišćina Mosque"
+   },
+   "lat": 43.8626,
+   "lon": 18.43551,
+   "cats": [
+    "religion"
+   ],
+   "pop": 11,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q43957489",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Mi%C5%A1%C4%87ina_%28Kebkebir_had%C5%BEi_Ahmedova%29_d%C5%BEamija_u_Sarajevu_na_Kova%C4%8Dima.jpg/960px-Mi%C5%A1%C4%87ina_%28Kebkebir_had%C5%BEi_Ahmedova%29_d%C5%BEamija_u_Sarajevu_na_Kova%C4%8Dima.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Mrjazz123",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mi%C5%A1%C4%87ina_(Kebkebir_had%C5%BEi_Ahmedova)_d%C5%BEamija_u_Sarajevu_na_Kova%C4%8Dima.jpg"
+   }
+  },
+  {
+   "id": "r11741687",
+   "name": {
+    "de": "Stari grad Vratnik",
+    "tr": "Vratnik Kalesi",
+    "en": "Walled city of Vratnik"
+   },
+   "lat": 43.8631,
+   "lon": 18.44139,
+   "cats": [
+    "history",
+    "quarter"
+   ],
+   "pop": 41,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q43958640",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Stari_grad_Vratnik_mapa.jpg/960px-Stari_grad_Vratnik_mapa.jpg",
+    "w": 800,
+    "h": 343,
+    "by": "BiHVolim",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Stari_grad_Vratnik_mapa.jpg"
+   }
+  },
+  {
+   "id": "w191316782",
+   "name": {
+    "de": "Džamija Balibegovića",
+    "tr": "Džamija Balibegovića",
+    "en": "Džamija Balibegovića"
+   },
+   "lat": 43.8529,
+   "lon": 18.42891,
+   "cats": [
+    "religion"
+   ],
+   "pop": 7,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q113481355",
+   "img": null
+  },
+  {
+   "id": "n375762263",
+   "name": {
+    "de": "Zmajevac",
+    "tr": "Zmajevac",
+    "en": "Zmajevac"
+   },
+   "lat": 43.86695,
+   "lon": 18.44189,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1383439998",
+   "name": {
+    "de": "Park Princeva",
+    "tr": "Park Princeva",
+    "en": "Park Princeva"
+   },
+   "lat": 43.85396,
+   "lon": 18.43624,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w10417743",
+   "name": {
+    "de": "Mali park",
+    "tr": "Mali park",
+    "en": "Mali Park"
+   },
+   "lat": 43.85902,
+   "lon": 18.41387,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q65038024",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Sarajevo_-_Biste_S.S._Kranj%C4%8Devi%C4%87a_i_Dervi%C5%A1a_Su%C5%A1i%C4%87a.jpg/960px-Sarajevo_-_Biste_S.S._Kranj%C4%8Devi%C4%87a_i_Dervi%C5%A1a_Su%C5%A1i%C4%87a.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Zavičajac",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sarajevo_-_Biste_S.S._Kranj%C4%8Devi%C4%87a_i_Dervi%C5%A1a_Su%C5%A1i%C4%87a.jpg"
+   }
+  },
+  {
+   "id": "w23480518",
+   "name": {
+    "de": "Trg Prvog korpusa Armije Republike Bosne i Hercegovine",
+    "tr": "Trg Prvog korpusa Armije Republike Bosne i Hercegovine",
+    "en": "Trg Prvog korpusa Armije RBiH"
+   },
+   "lat": 43.85677,
+   "lon": 18.41363,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q66297487",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Duro_Dakovic_01_%2823907918405%29.jpg/960px-Duro_Dakovic_01_%2823907918405%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "sundeviljeff",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Duro_Dakovic_01_(23907918405).jpg"
+   }
+  },
+  {
+   "id": "w169785839",
+   "name": {
+    "de": "Širokac kula",
+    "tr": "Sirokac Kulesi",
+    "en": "Širokac kula"
+   },
+   "lat": 43.86233,
+   "lon": 18.43706,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q60534887",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Sarajevo_Vratnik_%C5%A0irokac_kula.jpg/960px-Sarajevo_Vratnik_%C5%A0irokac_kula.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Julian Nyča",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sarajevo_Vratnik_%C5%A0irokac_kula.jpg"
+   }
+  },
+  {
+   "id": "w191119560",
+   "name": {
+    "de": "Soukbunar-Moschee",
+    "tr": "Soukbunar džamija",
+    "en": "Soukbunar Mosque"
+   },
+   "lat": 43.84928,
+   "lon": 18.41496,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q139029037",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Sarajevo_%E2%80%93_Soukbunar_d%C5%BEamija.jpg/960px-Sarajevo_%E2%80%93_Soukbunar_d%C5%BEamija.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Julian Nyča",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sarajevo_%E2%80%93_Soukbunar_d%C5%BEamija.jpg"
+   }
+  },
+  {
+   "id": "w191218099",
+   "name": {
+    "de": "Sinan-Halife-Voloder-Moschee",
+    "tr": "Džamija Sinan Halife Voloder",
+    "en": "Sinan Halife Voloder Mosque"
+   },
+   "lat": 43.85121,
+   "lon": 18.42625,
+   "cats": [
+    "religion"
+   ],
+   "pop": 5,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q139009489",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Sarajevo_%E2%80%93_Goloderica_d%C5%BEamija.jpg/960px-Sarajevo_%E2%80%93_Goloderica_d%C5%BEamija.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Julian Nyča",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sarajevo_%E2%80%93_Goloderica_d%C5%BEamija.jpg"
+   }
+  },
+  {
+   "id": "w482102074",
+   "name": {
+    "de": "Kula Palež",
+    "tr": "Palež kula",
+    "en": "Kula Palež"
+   },
+   "lat": 43.83818,
+   "lon": 18.42647,
+   "cats": [
+    "history"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q64788718",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Trebevi%C4%87_Kula_Pale%C5%BE_3.jpg/960px-Trebevi%C4%87_Kula_Pale%C5%BE_3.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Julian Nyča",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Trebevi%C4%87_Kula_Pale%C5%BE_3.jpg"
+   }
+  },
+  {
+   "id": "r14636381",
+   "name": {
+    "de": "Naturpark Trebević",
+    "tr": "Park prirode Trebević",
+    "en": "Trebević Nature Park"
+   },
+   "lat": 43.81471,
+   "lon": 18.47587,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q123631414",
+   "img": null
+  }
+ ],
+ "fingerprint": "29fcf8165b47",
+ "updated": "2026-11-29"
+}

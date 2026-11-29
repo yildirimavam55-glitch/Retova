@@ -1,0 +1,3875 @@
+{
+ "slug": "tallinn",
+ "country": "EE",
+ "tz": "Europe/Tallinn",
+ "demo": false,
+ "name": {
+  "de": "Tallinn",
+  "tr": "Tallinn",
+  "en": "Tallinn"
+ },
+ "center": [
+  59.4385,
+  24.7507
+ ],
+ "pois": [
+  {
+   "id": "r3502552",
+   "name": {
+    "de": "Burg Tallinn",
+    "tr": "Toompea Kalesi",
+    "en": "Toompea Castle"
+   },
+   "lat": 59.43575,
+   "lon": 24.73739,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 99,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q859010",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Toompea_linnus.jpg/960px-Toompea_linnus.jpg",
+    "w": 800,
+    "h": 356,
+    "by": "Ivar Leidus",
+    "lic": "CC BY-SA 3.0 ee",
+    "page": "https://commons.wikimedia.org/wiki/File:Toompea_linnus.jpg"
+   }
+  },
+  {
+   "id": "w26899255",
+   "name": {
+    "de": "Alexander-Newski-Kathedrale",
+    "tr": "Aleksandr Nevski Katedrali (Tallinn)",
+    "en": "Alexander Nevsky Cathedral"
+   },
+   "lat": 59.43573,
+   "lon": 24.73932,
+   "cats": [
+    "religion"
+   ],
+   "pop": 100,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q568214",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Alexander-Newski-Kathedrale_full_pc.jpg/960px-Alexander-Newski-Kathedrale_full_pc.jpg",
+    "w": 800,
+    "h": 800,
+    "by": "Georg Mittenecker, perspektivisch entzerrt von User:Ikiwaner",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Alexander-Newski-Kathedrale_full_pc.jpg"
+   }
+  },
+  {
+   "id": "w26889447",
+   "name": {
+    "de": "Nikolaikirche",
+    "tr": "Aziz Nicholas Kilisesi (Tallinn)",
+    "en": "St. Nicholas Church"
+   },
+   "lat": 59.4359,
+   "lon": 24.74279,
+   "cats": [
+    "museum"
+   ],
+   "pop": 95,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://nigulistemuuseum.ekm.ee/en/",
+   "wikidata": "Q613788",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Tallinna_Niguliste_kirik_22-03-2013.jpg/960px-Tallinna_Niguliste_kirik_22-03-2013.jpg",
+    "w": 800,
+    "h": 634,
+    "by": "Ivar Leidus",
+    "lic": "CC BY-SA 3.0 ee",
+    "page": "https://commons.wikimedia.org/wiki/File:Tallinna_Niguliste_kirik_22-03-2013.jpg"
+   }
+  },
+  {
+   "id": "w26889368",
+   "name": {
+    "de": "Olaikirche",
+    "tr": "Aziz Olaf Kilisesi",
+    "en": "St Olaf's Church"
+   },
+   "lat": 59.4413,
+   "lon": 24.7479,
+   "cats": [
+    "religion"
+   ],
+   "pop": 97,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://oleviste.ee/",
+   "wikidata": "Q834511",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/St_Olaf%27s_church%2C_Tallinn%2C_July_2008.jpg/960px-St_Olaf%27s_church%2C_Tallinn%2C_July_2008.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Olga Itenberg",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St_Olaf%27s_church,_Tallinn,_July_2008.jpg"
+   }
+  },
+  {
+   "id": "n2664569900",
+   "name": {
+    "de": "Domberg",
+    "tr": "Toompea",
+    "en": "Toompea"
+   },
+   "lat": 59.4368,
+   "lon": 24.73968,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 93,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q171196",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Tallinn_Toompea_Upper_Old_Town_2013.jpg/960px-Tallinn_Toompea_Upper_Old_Town_2013.jpg",
+    "w": 800,
+    "h": 259,
+    "by": "Ivar Leidus",
+    "lic": "CC BY-SA 3.0 ee",
+    "page": "https://commons.wikimedia.org/wiki/File:Tallinn_Toompea_Upper_Old_Town_2013.jpg"
+   }
+  },
+  {
+   "id": "w8073278",
+   "name": {
+    "de": "Schloss Katharinental",
+    "tr": "Kadriorg Sarayı",
+    "en": "Kadriorg Palace"
+   },
+   "lat": 59.43849,
+   "lon": 24.79102,
+   "cats": [
+    "museum",
+    "history",
+    "palace"
+   ],
+   "pop": 95,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7722735",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Tallinn_asv2022-04_img55_Kadriorg_Palace.jpg/960px-Tallinn_asv2022-04_img55_Kadriorg_Palace.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "A.Savin",
+    "lic": "FAL",
+    "page": "https://commons.wikimedia.org/wiki/File:Tallinn_asv2022-04_img55_Kadriorg_Palace.jpg"
+   }
+  },
+  {
+   "id": "w26882906",
+   "name": {
+    "de": "Kumu",
+    "tr": "Kumu",
+    "en": "Kumu Art Museum"
+   },
+   "lat": 59.43633,
+   "lon": 24.79629,
+   "cats": [
+    "museum"
+   ],
+   "pop": 89,
+   "visit": 90,
+   "hours": "Th 10:00-20:00; Tu-We,Fr-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://kumu.ekm.ee/",
+   "wikidata": "Q919611",
+   "img": null
+  },
+  {
+   "id": "w28264569",
+   "name": {
+    "de": "Stenbock-Haus",
+    "tr": "Stenbock Evi",
+    "en": "Stenbock House"
+   },
+   "lat": 59.43834,
+   "lon": 24.74026,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 89,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://valitsus.ee/et",
+   "wikidata": "Q2045993",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Stenbocki_maja_30-04-2013.jpg/960px-Stenbocki_maja_30-04-2013.jpg",
+    "w": 800,
+    "h": 384,
+    "by": "Ivar Leidus",
+    "lic": "CC BY-SA 3.0 ee",
+    "page": "https://commons.wikimedia.org/wiki/File:Stenbocki_maja_30-04-2013.jpg"
+   }
+  },
+  {
+   "id": "n687057482",
+   "name": {
+    "de": "Estnisches Seefahrtsmuseum",
+    "tr": "Estonya Denizcilik Müzesi",
+    "en": "Estonian Maritime Museum"
+   },
+   "lat": 59.44244,
+   "lon": 24.7494,
+   "cats": [
+    "museum"
+   ],
+   "pop": 87,
+   "visit": 90,
+   "hours": "May-Sep Mo-Su 10:00-19:00; Oct-Apr Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://meremuuseum.ee/paksmargareeta",
+   "wikidata": "Q223373",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Gran_Puerta_Costera%2C_Tallinn%2C_Estonia%2C_2012-08-05%2C_DD_08.JPG/960px-Gran_Puerta_Costera%2C_Tallinn%2C_Estonia%2C_2012-08-05%2C_DD_08.JPG",
+    "w": 800,
+    "h": 605,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gran_Puerta_Costera,_Tallinn,_Estonia,_2012-08-05,_DD_08.JPG"
+   }
+  },
+  {
+   "id": "r3518935",
+   "name": {
+    "de": "Kiek in de Kök",
+    "tr": "Kiek in de Kök",
+    "en": "Kiek in de Kök"
+   },
+   "lat": 59.4347,
+   "lon": 24.74127,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 86,
+   "visit": 40,
+   "hours": "May-Sep Mo-Su 11:00-18:00; Oct-Apr Tu-Su 11:00-18:00; PH off",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://linnamuuseum.ee/kiek-de-kok/",
+   "wikidata": "Q914562",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Kiek_in_de_K%C3%B6k%2C_Tallin%2C_Estonia%2C_2012-08-05%2C_DD_01.JPG/960px-Kiek_in_de_K%C3%B6k%2C_Tallin%2C_Estonia%2C_2012-08-05%2C_DD_01.JPG",
+    "w": 800,
+    "h": 1235,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kiek_in_de_K%C3%B6k,_Tallin,_Estonia,_2012-08-05,_DD_01.JPG"
+   }
+  },
+  {
+   "id": "n687057489",
+   "name": {
+    "de": "Geschichte der Juden in Estland",
+    "tr": "Eesti Juudi muuseum",
+    "en": "Estonian Jewish Museum"
+   },
+   "lat": 59.43871,
+   "lon": 24.76609,
+   "cats": [
+    "museum"
+   ],
+   "pop": 88,
+   "visit": 90,
+   "hours": "Mo-Th 11:00-17:00; Su 11:00-15:00",
+   "week": [
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      660,
+      900
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1516798",
+   "img": null
+  },
+  {
+   "id": "w26885900",
+   "name": {
+    "de": "St. Peter und Paul",
+    "tr": "Aziz Petrus ve Pavlus Katedrali (Tallinn)",
+    "en": "St. Peter and St. Paul’s Cathedral"
+   },
+   "lat": 59.43804,
+   "lon": 24.74895,
+   "cats": [
+    "religion"
+   ],
+   "pop": 82,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2322737",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Reval-8425.jpg/960px-Reval-8425.jpg",
+    "w": 800,
+    "h": 602,
+    "by": "Hedwig Storch",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Reval-8425.jpg"
+   }
+  },
+  {
+   "id": "n600228722",
+   "name": {
+    "de": "Ratsapotheke",
+    "tr": "Raeapteek",
+    "en": "Town Hall Pharmacy"
+   },
+   "lat": 59.43773,
+   "lon": 24.74594,
+   "cats": [
+    "museum"
+   ],
+   "pop": 83,
+   "visit": 90,
+   "hours": "Mo-Sa 10:00-18:00; Su off",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.raeapteek.ee/",
+   "wikidata": "Q1841234",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Farmacia_del_Ayuntamiento%2C_Tallin%2C_Estonia%2C_2012-08-05%2C_DD_01.JPG/960px-Farmacia_del_Ayuntamiento%2C_Tallin%2C_Estonia%2C_2012-08-05%2C_DD_01.JPG",
+    "w": 800,
+    "h": 531,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Farmacia_del_Ayuntamiento,_Tallin,_Estonia,_2012-08-05,_DD_01.JPG"
+   }
+  },
+  {
+   "id": "n687057447",
+   "name": {
+    "de": "Estländisches Historisches Museum",
+    "tr": "Estonya Tarih Müzesi",
+    "en": "Estonian History Museum"
+   },
+   "lat": 59.43837,
+   "lon": 24.74517,
+   "cats": [
+    "museum"
+   ],
+   "pop": 76,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://ajaloomuuseum.ee/suurgildi-hoone",
+   "wikidata": "Q2064821",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Museo_Estonio_de_Historia%2C_Tallin%2C_Estonia%2C_2012-08-05%2C_DD_05.JPG/960px-Museo_Estonio_de_Historia%2C_Tallin%2C_Estonia%2C_2012-08-05%2C_DD_05.JPG",
+    "w": 800,
+    "h": 1342,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_Estonio_de_Historia,_Tallin,_Estonia,_2012-08-05,_DD_05.JPG"
+   }
+  },
+  {
+   "id": "n687057487",
+   "name": {
+    "de": "Estonisches Architekturmuseum",
+    "tr": "Estonya Mimarlık Müzesi",
+    "en": "Museum of Estonian Architecture"
+   },
+   "lat": 59.44036,
+   "lon": 24.75625,
+   "cats": [
+    "museum"
+   ],
+   "pop": 75,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-18:00; Sa-Su 11:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.arhitektuurimuuseum.ee/",
+   "wikidata": "Q16409050",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Tallinn_asv2022-04_img47_Architecture_Museum.jpg/960px-Tallinn_asv2022-04_img47_Architecture_Museum.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "A.Savin",
+    "lic": "FAL",
+    "page": "https://commons.wikimedia.org/wiki/File:Tallinn_asv2022-04_img47_Architecture_Museum.jpg"
+   }
+  },
+  {
+   "id": "n687057496",
+   "name": {
+    "de": "Mikkel Museum",
+    "tr": "Mikkel Müzesi",
+    "en": "Mikkel Museum"
+   },
+   "lat": 59.43747,
+   "lon": 24.79146,
+   "cats": [
+    "museum"
+   ],
+   "pop": 73,
+   "visit": 90,
+   "hours": "Tu, Th-Su 10:00-18:00; We 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q6849935",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/A._Weizenbergi_28%2C_Kadrioru_lossi_k%C3%B6%C3%B6gihoone.jpg/960px-A._Weizenbergi_28%2C_Kadrioru_lossi_k%C3%B6%C3%B6gihoone.jpg",
+    "w": 800,
+    "h": 536,
+    "by": "Ren12",
+    "lic": "CC BY-SA 3.0 ee",
+    "page": "https://commons.wikimedia.org/wiki/File:A._Weizenbergi_28,_Kadrioru_lossi_k%C3%B6%C3%B6gihoone.jpg"
+   }
+  },
+  {
+   "id": "n687057382",
+   "name": {
+    "de": "Okkupationsmuseum",
+    "tr": "Vabamu İşgaller ve Özgürlük Müzesi",
+    "en": "Museum of Occupations"
+   },
+   "lat": 59.4326,
+   "lon": 24.73942,
+   "cats": [
+    "museum"
+   ],
+   "pop": 78,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://vabamu.ee/",
+   "wikidata": "Q625590",
+   "img": null
+  },
+  {
+   "id": "n687057023",
+   "name": {
+    "de": "Estnisches Naturmuseum",
+    "tr": "Eesti Loodusmuuseum",
+    "en": "Estonian Museum Of Natural History"
+   },
+   "lat": 59.44081,
+   "lon": 24.74523,
+   "cats": [
+    "museum"
+   ],
+   "pop": 72,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://loodusmuuseum.ee",
+   "wikidata": "Q12361299",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/N%C3%A4itus_%22M%C3%BCstiline_%C3%BCrgmeri%22.jpg/960px-N%C3%A4itus_%22M%C3%BCstiline_%C3%BCrgmeri%22.jpg",
+    "w": 800,
+    "h": 530,
+    "by": "Jüri Lõun",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:N%C3%A4itus_%22M%C3%BCstiline_%C3%BCrgmeri%22.jpg"
+   }
+  },
+  {
+   "id": "n13588245127",
+   "name": {
+    "de": "Lembit (1937)",
+    "tr": "EML Lembit",
+    "en": "EML Lembit"
+   },
+   "lat": 59.45177,
+   "lon": 24.73844,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 81,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q845200",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Vesilennukite_angaar_1.jpg/960px-Vesilennukite_angaar_1.jpg",
+    "w": 800,
+    "h": 536,
+    "by": "Andrusu",
+    "lic": "CC BY-SA 3.0 ee",
+    "page": "https://commons.wikimedia.org/wiki/File:Vesilennukite_angaar_1.jpg"
+   }
+  },
+  {
+   "id": "w26889455",
+   "name": {
+    "de": "St. Johanniskirche",
+    "tr": "Jaani kirik",
+    "en": "St. John's Church"
+   },
+   "lat": 59.43372,
+   "lon": 24.74542,
+   "cats": [
+    "religion"
+   ],
+   "pop": 72,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3136517",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Tallinn_asv2022-04_img13_StJohn_Church.jpg/960px-Tallinn_asv2022-04_img13_StJohn_Church.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "A.Savin",
+    "lic": "FAL",
+    "page": "https://commons.wikimedia.org/wiki/File:Tallinn_asv2022-04_img13_StJohn_Church.jpg"
+   }
+  },
+  {
+   "id": "n674368418",
+   "name": {
+    "de": "Pelgulinn",
+    "tr": "Pelgulinn",
+    "en": "Pelgulinn"
+   },
+   "lat": 59.44073,
+   "lon": 24.71332,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 66,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.tallinn.ee/et/pohja",
+   "wikidata": "Q1023605",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Tallinn-pelgulinn-preesi-2008-10-11.JPG/960px-Tallinn-pelgulinn-preesi-2008-10-11.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Flying Saucer",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tallinn-pelgulinn-preesi-2008-10-11.JPG"
+   }
+  },
+  {
+   "id": "n687057397",
+   "name": {
+    "de": "Eesti Teatri- ja Muusikamuuseum",
+    "tr": "Eesti Teatri- ja Muusikamuuseum",
+    "en": "Estonian Theatre And Music Museum"
+   },
+   "lat": 59.4348,
+   "lon": 24.7451,
+   "cats": [
+    "museum"
+   ],
+   "pop": 60,
+   "visit": 90,
+   "hours": "Oct-Mar: We-Su 10:00-18:00; Apr-Sep: Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.tmm.ee/",
+   "wikidata": "Q16413289",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Assauwe_torn_Myyrivahe_t%C3%A4naval%2C_vaade_Harju_t%C3%A4nava_poolt%2C_8._august_2011.jpg/960px-Assauwe_torn_Myyrivahe_t%C3%A4naval%2C_vaade_Harju_t%C3%A4nava_poolt%2C_8._august_2011.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Oop",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Assauwe_torn_Myyrivahe_t%C3%A4naval,_vaade_Harju_t%C3%A4nava_poolt,_8._august_2011.jpg"
+   }
+  },
+  {
+   "id": "n687057448",
+   "name": {
+    "de": "Tallinner Stadtmuseum",
+    "tr": "Tallinna Linnamuuseum",
+    "en": "Tallinn City Museum"
+   },
+   "lat": 59.43869,
+   "lon": 24.74815,
+   "cats": [
+    "museum"
+   ],
+   "pop": 63,
+   "visit": 90,
+   "hours": "11:00-18:00",
+   "week": [
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://linnamuuseum.ee/linnaelumuuseum/",
+   "wikidata": "Q18625832",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Tallinna_Linnamuuseum_Vene_t%C3%A4naval%2C_8._august_2011.jpg/960px-Tallinna_Linnamuuseum_Vene_t%C3%A4naval%2C_8._august_2011.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Oop",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tallinna_Linnamuuseum_Vene_t%C3%A4naval,_8._august_2011.jpg"
+   }
+  },
+  {
+   "id": "w308215003",
+   "name": {
+    "de": "Wolynez",
+    "tr": "Suur Tõll",
+    "en": "Suur Tõll"
+   },
+   "lat": 59.45308,
+   "lon": 24.73867,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 73,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q720876",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Suur_Toll.jpg/960px-Suur_Toll.jpg",
+    "w": 800,
+    "h": 466,
+    "by": "Original uploader: et:Kasutaja:Boy (Estonian language wikipedia).",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Suur_Toll.jpg"
+   }
+  },
+  {
+   "id": "r9259639",
+   "name": {
+    "de": "Katharinenpark",
+    "tr": "Kadrioru park",
+    "en": "Kadriorg Park"
+   },
+   "lat": 59.43847,
+   "lon": 24.79333,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 69,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12365996",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Kadrioru_pargi_Jaapani_aed.jpg/960px-Kadrioru_pargi_Jaapani_aed.jpg",
+    "w": 800,
+    "h": 405,
+    "by": "Ilme Parik",
+    "lic": "CC BY-SA 3.0 ee",
+    "page": "https://commons.wikimedia.org/wiki/File:Kadrioru_pargi_Jaapani_aed.jpg"
+   }
+  },
+  {
+   "id": "n904922454",
+   "name": {
+    "de": "Maakri",
+    "tr": "Maakri",
+    "en": "Maakri"
+   },
+   "lat": 59.43227,
+   "lon": 24.75887,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 68,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1025903",
+   "img": null
+  },
+  {
+   "id": "w261990030",
+   "name": {
+    "de": "Garten des Dänischen Königs",
+    "tr": "Taani kuninga aed",
+    "en": "Danish King's garden"
+   },
+   "lat": 59.43553,
+   "lon": 24.74095,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 67,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q4404493",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Kiek_in_de_K%C3%B6ki_Kindlustustemuuseum.jpg/960px-Kiek_in_de_K%C3%B6ki_Kindlustustemuuseum.jpg",
+    "w": 800,
+    "h": 448,
+    "by": "Meemareti",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kiek_in_de_K%C3%B6ki_Kindlustustemuuseum.jpg"
+   }
+  },
+  {
+   "id": "w34049150",
+   "name": {
+    "de": "Hirvepark",
+    "tr": "Hirvepark",
+    "en": "Hirvepark"
+   },
+   "lat": 59.43375,
+   "lon": 24.73656,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 57,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12364012",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Hirvepark_2013_%281%29.jpg/960px-Hirvepark_2013_%281%29.jpg",
+    "w": 800,
+    "h": 515,
+    "by": "Guillaume Speurt",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hirvepark_2013_(1).jpg"
+   }
+  },
+  {
+   "id": "r6522415",
+   "name": {
+    "de": "Lehmpforte",
+    "tr": "Viru värav",
+    "en": "Viru Gate"
+   },
+   "lat": 59.43654,
+   "lon": 24.75027,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 61,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12378759",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Tallinn_asv2022-04_img30_Viru_Gate.jpg/960px-Tallinn_asv2022-04_img30_Viru_Gate.jpg",
+    "w": 800,
+    "h": 500,
+    "by": "A.Savin",
+    "lic": "FAL",
+    "page": "https://commons.wikimedia.org/wiki/File:Tallinn_asv2022-04_img30_Viru_Gate.jpg"
+   }
+  },
+  {
+   "id": "w26902322",
+   "name": {
+    "de": "St. Simeon und St. Anna",
+    "tr": "Tallinna Püha Siimeoni ja Naisprohvet Hanna kirik",
+    "en": "Church of St. Simeon and the Prophetess Hanna"
+   },
+   "lat": 59.44006,
+   "lon": 24.76043,
+   "cats": [
+    "religion"
+   ],
+   "pop": 56,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.eoc.ee/kogudus/kogudus-1/",
+   "wikidata": "Q4338776",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Tallinn%2C_P%C3%BCha_Siimeoni_kirik%2C_1752-55%2C_1870_%281%29.jpg/960px-Tallinn%2C_P%C3%BCha_Siimeoni_kirik%2C_1752-55%2C_1870_%281%29.jpg",
+    "w": 800,
+    "h": 621,
+    "by": "Iifar",
+    "lic": "CC BY-SA 3.0 ee",
+    "page": "https://commons.wikimedia.org/wiki/File:Tallinn,_P%C3%BCha_Siimeoni_kirik,_1752-55,_1870_(1).jpg"
+   }
+  },
+  {
+   "id": "w308214997",
+   "name": {
+    "de": "EML Kalev",
+    "tr": "Kalev (M414)",
+    "en": "EML Kalev"
+   },
+   "lat": 59.45281,
+   "lon": 24.73559,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 59,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q753194",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/EML_Kalev_%28M414%29%2C_ship.JPG/960px-EML_Kalev_%28M414%29%2C_ship.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Pudelek (Marcin Szala)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:EML_Kalev_(M414),_ship.JPG"
+   }
+  },
+  {
+   "id": "n679898565",
+   "name": {
+    "de": "A. H. Tammsaare Muuseum Tallinnas",
+    "tr": "A. H. Tammsaare Muuseum Tallinnas",
+    "en": "A. H. Tammsaare Museum in Tallinn"
+   },
+   "lat": 59.43779,
+   "lon": 24.77857,
+   "cats": [
+    "museum"
+   ],
+   "pop": 31,
+   "visit": 90,
+   "hours": "We-Mo 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://kirjanduskeskus.ee/tammsaare-muuseum/",
+   "wikidata": "Q12357985",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/A.H._Tammsaare_museum_Tallinn.jpg/960px-A.H._Tammsaare_museum_Tallinn.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Kukkaspoika73",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A.H._Tammsaare_museum_Tallinn.jpg"
+   }
+  },
+  {
+   "id": "n687057494",
+   "name": {
+    "de": "Eduard Vilde muuseum",
+    "tr": "Eduard Vilde muuseum",
+    "en": "Eduard Vilde Museum"
+   },
+   "lat": 59.43653,
+   "lon": 24.78534,
+   "cats": [
+    "museum"
+   ],
+   "pop": 31,
+   "visit": 90,
+   "hours": "Tu-Sa 11:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://kirjanduskeskus.ee/vilde-muuseum/",
+   "wikidata": "Q16408857",
+   "img": null
+  },
+  {
+   "id": "w24803370",
+   "name": {
+    "de": "Friedhofspark Kalamaja",
+    "tr": "Kalamaja kalmistupark",
+    "en": "Kalamaja Cemetery Park"
+   },
+   "lat": 59.44919,
+   "lon": 24.73026,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 31,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q23890580",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Estonia_-_Tallinn...Kalamaja_Cemetery_Park_-_panoramio_%281%29.jpg/960px-Estonia_-_Tallinn...Kalamaja_Cemetery_Park_-_panoramio_%281%29.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Arto J",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Estonia_-_Tallinn...Kalamaja_Cemetery_Park_-_panoramio_(1).jpg"
+   }
+  },
+  {
+   "id": "w25663684",
+   "name": {
+    "de": "Platz der Türme",
+    "tr": "Tornide väljak",
+    "en": "Towers Square"
+   },
+   "lat": 59.4406,
+   "lon": 24.7423,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 31,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15429221",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Tornide_v%C3%A4ljakul_lillefestivali_aiake.JPG/960px-Tornide_v%C3%A4ljakul_lillefestivali_aiake.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Trjlsk",
+    "lic": "CC BY-SA 3.0 ee",
+    "page": "https://commons.wikimedia.org/wiki/File:Tornide_v%C3%A4ljakul_lillefestivali_aiake.JPG"
+   }
+  },
+  {
+   "id": "w34049217",
+   "name": {
+    "de": "Harjumägi",
+    "tr": "Harjumägi",
+    "en": "Harjumägi"
+   },
+   "lat": 59.43398,
+   "lon": 24.74109,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 51,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12363473",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/All-linna_kindlustused_%281%29.jpg/960px-All-linna_kindlustused_%281%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Vamps",
+    "lic": "CC BY-SA 3.0 ee",
+    "page": "https://commons.wikimedia.org/wiki/File:All-linna_kindlustused_(1).jpg"
+   }
+  },
+  {
+   "id": "w308215000",
+   "name": {
+    "de": "EML Grif (P401)",
+    "tr": "Grif (P401)",
+    "en": "P401 Grif"
+   },
+   "lat": 59.45271,
+   "lon": 24.73734,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 31,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12363088",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/P401_Grif_Tallinn_Lennusadam_2015_1.jpg/960px-P401_Grif_Tallinn_Lennusadam_2015_1.jpg",
+    "w": 800,
+    "h": 483,
+    "by": "VargaA",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:P401_Grif_Tallinn_Lennusadam_2015_1.jpg"
+   }
+  },
+  {
+   "id": "r5192770",
+   "name": {
+    "de": "Westbatterie",
+    "tr": "Patarei merekindlus",
+    "en": "Patarei Sea Fortress"
+   },
+   "lat": 59.45035,
+   "lon": 24.74214,
+   "cats": [
+    "history"
+   ],
+   "pop": 31,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://merekindlus.ee/",
+   "wikidata": "Q14954945",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Keskvanlga_Tallinn_2018.jpg/960px-Keskvanlga_Tallinn_2018.jpg",
+    "w": 800,
+    "h": 499,
+    "by": "VargaA",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Keskvanlga_Tallinn_2018.jpg"
+   }
+  },
+  {
+   "id": "r14391994",
+   "name": {
+    "de": "Tammsaare park",
+    "tr": "Tammsaare park",
+    "en": "Tammsaare Park"
+   },
+   "lat": 59.43573,
+   "lon": 24.75191,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 31,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12376309",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Tammsaare_park_linnulennult.jpg/960px-Tammsaare_park_linnulennult.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "maigi",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tammsaare_park_linnulennult.jpg"
+   }
+  },
+  {
+   "id": "n436193431",
+   "name": {
+    "de": "Olde Hansa",
+    "tr": "Olde Hansa",
+    "en": "Olde Hansa"
+   },
+   "lat": 59.43668,
+   "lon": 24.74598,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 60,
+   "visit": 75,
+   "hours": "Mo-Fr 12:00-24:00; Sa,Su 11:00-24:00",
+   "week": [
+    [
+     [
+      720,
+      1440
+     ]
+    ],
+    [
+     [
+      720,
+      1440
+     ]
+    ],
+    [
+     [
+      720,
+      1440
+     ]
+    ],
+    [
+     [
+      720,
+      1440
+     ]
+    ],
+    [
+     [
+      720,
+      1440
+     ]
+    ],
+    [
+     [
+      660,
+      1440
+     ]
+    ],
+    [
+     [
+      660,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.oldehansa.ee/",
+   "wikidata": "Q4045710",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Tallinn-2007-rr-010.jpg/960px-Tallinn-2007-rr-010.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Marcela (Ralf Roletschek) Fahrradmonteur.de (talk)",
+    "lic": "GFDL 1.2",
+    "page": "https://commons.wikimedia.org/wiki/File:Tallinn-2007-rr-010.jpg"
+   }
+  },
+  {
+   "id": "w8101399",
+   "name": {
+    "de": "Dompark",
+    "tr": "Toompark",
+    "en": "Toompark"
+   },
+   "lat": 59.43756,
+   "lon": 24.7369,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 28,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18626470",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Tallinn_snelli_tiik.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Samurai",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Tallinn_snelli_tiik.jpg"
+   }
+  },
+  {
+   "id": "w43735045",
+   "name": {
+    "de": "Islandi väljak",
+    "tr": "Islandi väljak",
+    "en": "Islandi väljak"
+   },
+   "lat": 59.43296,
+   "lon": 24.75352,
+   "cats": [
+    "park",
+    "nature",
+    "quarter"
+   ],
+   "pop": 54,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12364695",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Toiduturg_Islandi_v%C3%A4ljakul.jpg/960px-Toiduturg_Islandi_v%C3%A4ljakul.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Estonian Foreign Ministry",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Toiduturg_Islandi_v%C3%A4ljakul.jpg"
+   }
+  },
+  {
+   "id": "w64302192",
+   "name": {
+    "de": "Rehgarten",
+    "tr": "Kitseaed",
+    "en": "Kitseaed"
+   },
+   "lat": 59.43813,
+   "lon": 24.74251,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 28,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q42367978",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/14-08-14-Tallinn-RalfR-104.jpg/960px-14-08-14-Tallinn-RalfR-104.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "Ralf Roletschek",
+    "lic": "GFDL 1.2",
+    "page": "https://commons.wikimedia.org/wiki/File:14-08-14-Tallinn-RalfR-104.jpg"
+   }
+  },
+  {
+   "id": "n687057497",
+   "name": {
+    "de": "Lastemuuseum Miiamilla",
+    "tr": "Lastemuuseum Miiamilla",
+    "en": "Cildrens Museum Miiamilla"
+   },
+   "lat": 59.43667,
+   "lon": 24.78947,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Tu-Su 12:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16413393",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Lastemuuseum_Miiamilla.jpg/960px-Lastemuuseum_Miiamilla.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Meemareti",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lastemuuseum_Miiamilla.jpg"
+   }
+  },
+  {
+   "id": "n6685135686",
+   "name": {
+    "de": "Fotografiska",
+    "tr": "Fotografiska",
+    "en": "Fotografiska Tallinn"
+   },
+   "lat": 59.43835,
+   "lon": 24.72846,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Mo,Tu 10:00-21:00; We-Sa 10:00-22:00; Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1260
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1320
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://tallinn.fotografiska.com/",
+   "wikidata": "Q73396972",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Fotografiska_tallinn_telliskivi_exterior1_-_2019.jpg/960px-Fotografiska_tallinn_telliskivi_exterior1_-_2019.jpg",
+    "w": 800,
+    "h": 592,
+    "by": "Sinikka Halme",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Fotografiska_tallinn_telliskivi_exterior1_-_2019.jpg"
+   }
+  },
+  {
+   "id": "n6772830291",
+   "name": {
+    "de": "PROTO Avastustehas",
+    "tr": "PROTO Avastustehas",
+    "en": "PROTO Invention Factory"
+   },
+   "lat": 59.45146,
+   "lon": 24.73055,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Tu-Su 11:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.prototehas.ee/",
+   "wikidata": "Q73408616",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Noblessner_proto_invention_factory_tallinn_interior_3_-_2019.jpg/960px-Noblessner_proto_invention_factory_tallinn_interior_3_-_2019.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Sinikka Halme",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Noblessner_proto_invention_factory_tallinn_interior_3_-_2019.jpg"
+   }
+  },
+  {
+   "id": "w37371490",
+   "name": {
+    "de": "Grüner Markt",
+    "tr": "Roheline turg",
+    "en": "Green Market"
+   },
+   "lat": 59.43946,
+   "lon": 24.74714,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 25,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.tallinn.ee/est/Roheline-turg",
+   "wikidata": "Q16411407",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/2024_Tallinn_Roheline_turg.jpg/960px-2024_Tallinn_Roheline_turg.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Liilia Moroz",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2024_Tallinn_Roheline_turg.jpg"
+   }
+  },
+  {
+   "id": "w47007745",
+   "name": {
+    "de": "Pferdemühle",
+    "tr": "Hobuveski",
+    "en": "Horse Mill"
+   },
+   "lat": 59.44205,
+   "lon": 24.74732,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12376219",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Hobuveski_%28Kenny_McFly%29.jpg/960px-Hobuveski_%28Kenny_McFly%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Kenny McFly",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hobuveski_(Kenny_McFly).jpg"
+   }
+  },
+  {
+   "id": "r13071591",
+   "name": {
+    "de": "Kanutigarten",
+    "tr": "Kanuti aed",
+    "en": "Canute's Garden"
+   },
+   "lat": 59.4395,
+   "lon": 24.75263,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 25,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16409553",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/At_Tallinn_2024_367.jpg/960px-At_Tallinn_2024_367.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Photograph by Mike Peel (www.mikepeel.net).",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:At_Tallinn_2024_367.jpg"
+   }
+  },
+  {
+   "id": "r14615288",
+   "name": {
+    "de": "Gouverneursgarten",
+    "tr": "Kuberneri aed",
+    "en": "Governor's Garden"
+   },
+   "lat": 59.43508,
+   "lon": 24.73791,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 25,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q42557820",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Gobierno_de_Estonia%2C_Tallinn%2C_Estonia%2C_2012-08-05%2C_DD_03.JPG/960px-Gobierno_de_Estonia%2C_Tallinn%2C_Estonia%2C_2012-08-05%2C_DD_03.JPG",
+    "w": 800,
+    "h": 491,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gobierno_de_Estonia,_Tallinn,_Estonia,_2012-08-05,_DD_03.JPG"
+   }
+  },
+  {
+   "id": "n687057400",
+   "name": {
+    "de": "Museum der Estnischen Bank",
+    "tr": "Eesti Panga muuseum",
+    "en": "Eesti Pank Museum"
+   },
+   "lat": 59.4334,
+   "lon": 24.7498,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": "We-Fr 12:00-17:00; Sa 11:00-16:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      960
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.eestipank.ee/muuseum",
+   "wikidata": "Q12361396",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Eesti_Pank_Museum_%28Banco_Estonio%29%2C_Tallin%2C_Estonia%2C_2012-08-05%2C_DD_03.JPG/960px-Eesti_Pank_Museum_%28Banco_Estonio%29%2C_Tallin%2C_Estonia%2C_2012-08-05%2C_DD_03.JPG",
+    "w": 800,
+    "h": 1358,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Eesti_Pank_Museum_(Banco_Estonio),_Tallin,_Estonia,_2012-08-05,_DD_03.JPG"
+   }
+  },
+  {
+   "id": "n1966385812",
+   "name": {
+    "de": "Restoran Moon",
+    "tr": "Restoran Moon",
+    "en": "Restaurant Moon"
+   },
+   "lat": 59.43967,
+   "lon": 24.73187,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": "Mo-Th 12:00-23:00; Fr,Sa 12:00-24:00; Su 13:00-21:00",
+   "week": [
+    [
+     [
+      720,
+      1380
+     ]
+    ],
+    [
+     [
+      720,
+      1380
+     ]
+    ],
+    [
+     [
+      720,
+      1380
+     ]
+    ],
+    [
+     [
+      720,
+      1380
+     ]
+    ],
+    [
+     [
+      720,
+      1440
+     ]
+    ],
+    [
+     [
+      720,
+      1440
+     ]
+    ],
+    [
+     [
+      780,
+      1260
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://restoranmoon.ee/",
+   "wikidata": "Q6426166",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Restaurant_Moon_Tallinn_interior_2025.jpg/960px-Restaurant_Moon_Tallinn_interior_2025.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Greibike",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Restaurant_Moon_Tallinn_interior_2025.jpg"
+   }
+  },
+  {
+   "id": "w8671893",
+   "name": {
+    "de": "Falgi park",
+    "tr": "Falgi park",
+    "en": "Falgi Park"
+   },
+   "lat": 59.43293,
+   "lon": 24.73277,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12362546",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Falgi_park_Tallinn.jpg/960px-Falgi_park_Tallinn.jpg",
+    "w": 800,
+    "h": 534,
+    "by": "Samurai",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Falgi_park_Tallinn.jpg"
+   }
+  },
+  {
+   "id": "w22929983",
+   "name": {
+    "de": "Rannamägi",
+    "tr": "Rannamägi",
+    "en": "Rannamägi"
+   },
+   "lat": 59.44279,
+   "lon": 24.74637,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12373559",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/MuldTallinn_Skoone_01.jpg/960px-MuldTallinn_Skoone_01.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Melilac",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:MuldTallinn_Skoone_01.jpg"
+   }
+  },
+  {
+   "id": "w26885196",
+   "name": {
+    "de": "Tallinna Kalju baptistikoguduse kirik",
+    "tr": "Tallinna Kalju baptistikoguduse kirik",
+    "en": "Tallinn Kalju Baptist Church"
+   },
+   "lat": 59.44621,
+   "lon": 24.73591,
+   "cats": [
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q14956083",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/49/Tallinna_Kalju_baptistikoguduse_kiriku_peasissek%C3%A4ik.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Boy",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Tallinna_Kalju_baptistikoguduse_kiriku_peasissek%C3%A4ik.jpg"
+   }
+  },
+  {
+   "id": "w26889130",
+   "name": {
+    "de": "Tallinna metodisti kirik",
+    "tr": "Tallinna metodisti kirik",
+    "en": "Tallinn Methodist Church"
+   },
+   "lat": 59.43981,
+   "lon": 24.77582,
+   "cats": [
+    "religion"
+   ],
+   "pop": 22,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.metodistikirik.ee/index.php/kogudus/tallinn",
+   "wikidata": "Q12376174",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Estonian_Methodist_Church_-_Eesti_Metodisti_kirik_-_panoramio.jpg/960px-Estonian_Methodist_Church_-_Eesti_Metodisti_kirik_-_panoramio.jpg",
+    "w": 800,
+    "h": 942,
+    "by": "Edgar El",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Estonian_Methodist_Church_-_Eesti_Metodisti_kirik_-_panoramio.jpg"
+   }
+  },
+  {
+   "id": "w26897429",
+   "name": {
+    "de": "Tallinna vanausuliste palvemaja",
+    "tr": "Tallinna vanausuliste palvemaja",
+    "en": "Tallinn Old Believers Chapel"
+   },
+   "lat": 59.43076,
+   "lon": 24.71595,
+   "cats": [
+    "religion"
+   ],
+   "pop": 42,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.starover.ee/est/kirikud/tallinn.html",
+   "wikidata": "Q24031306",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Tallinna_vanausuliste_palvela.jpg/960px-Tallinna_vanausuliste_palvela.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Iifar",
+    "lic": "CC BY-SA 3.0 ee",
+    "page": "https://commons.wikimedia.org/wiki/File:Tallinna_vanausuliste_palvela.jpg"
+   }
+  },
+  {
+   "id": "w43734366",
+   "name": {
+    "de": "Teatri väljak",
+    "tr": "Teatri väljak",
+    "en": "Teatri väljak"
+   },
+   "lat": 59.43354,
+   "lon": 24.75258,
+   "cats": [
+    "park",
+    "nature",
+    "quarter"
+   ],
+   "pop": 22,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18626351",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Teatri_v%C3%A4ljak_Estonia_poolt.jpg/960px-Teatri_v%C3%A4ljak_Estonia_poolt.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Taivo Pungas",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Teatri_v%C3%A4ljak_Estonia_poolt.jpg"
+   }
+  },
+  {
+   "id": "w1134118565",
+   "name": {
+    "de": "Tallinna vana juudi kalmistu",
+    "tr": "Tallinna vana juudi kalmistu",
+    "en": "Old Jewish Cemetery in Tallinn"
+   },
+   "lat": 59.42374,
+   "lon": 24.75544,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 22,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q25519157",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Magasini-2024-09-28.jpg/960px-Magasini-2024-09-28.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Velirand",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Magasini-2024-09-28.jpg"
+   }
+  },
+  {
+   "id": "w26888895",
+   "name": {
+    "de": "Spitalkirche zu St. Johann",
+    "tr": "Jaani Seegi kirik",
+    "en": "Jaani Seegi kirik"
+   },
+   "lat": 59.43376,
+   "lon": 24.76174,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 43,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12376146",
+   "img": null
+  },
+  {
+   "id": "n10633411717",
+   "name": {
+    "de": "Eesti Filmiarhiiv",
+    "tr": "Eesti Filmiarhiiv",
+    "en": "Eesti Filmiarhiiv"
+   },
+   "lat": 59.44673,
+   "lon": 24.71086,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16409195",
+   "img": null
+  },
+  {
+   "id": "w26889132",
+   "name": {
+    "de": "Issanda Muutmise peakirik",
+    "tr": "Issanda Muutmise peakirik",
+    "en": "Issanda Muutmise peakirik"
+   },
+   "lat": 59.43976,
+   "lon": 24.74365,
+   "cats": [
+    "religion"
+   ],
+   "pop": 45,
+   "visit": 30,
+   "hours": "Su 09:00-14:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      540,
+      840
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.eoc.ee/kogudus/kogudus-3/",
+   "wikidata": "Q14956094",
+   "img": null
+  },
+  {
+   "id": "n599655454",
+   "name": {
+    "de": "Ehemalige KGB-Gefängniszellen",
+    "tr": "KGB vangikongid",
+    "en": "KGB Prison Cells"
+   },
+   "lat": 59.44053,
+   "lon": 24.74758,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.vabamu.ee/kgb",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n649898434",
+   "name": {
+    "de": "Tuletõrjemuuseum",
+    "tr": "Tuletõrjemuuseum",
+    "en": "Tuletõrjemuuseum"
+   },
+   "lat": 59.43706,
+   "lon": 24.75267,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.tuletorjemuuseum.ee",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n655291554",
+   "name": {
+    "de": "Estnisches Museum für angewandte Kunst und Design",
+    "tr": "Tarbekunsti- ja Disainimuuseum",
+    "en": "Applied Art and Design Museum"
+   },
+   "lat": 59.43971,
+   "lon": 24.74516,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "We,Fr-Su 11:00-18:00; Th 11:00-20:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.etdm.ee/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n687057414",
+   "name": {
+    "de": "Kindlustuse Muuseum",
+    "tr": "Kindlustuse Muuseum",
+    "en": "Insurance Musem"
+   },
+   "lat": 59.43337,
+   "lon": 24.76421,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-16:00 \"Preannounce visit\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n687057491",
+   "name": {
+    "de": "Eesti Pedagoogika Arhiivmuuseum",
+    "tr": "Eesti Pedagoogika Arhiivmuuseum",
+    "en": "Archival Museum Of Estonian Pedagogy"
+   },
+   "lat": 59.43908,
+   "lon": 24.77209,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-16:00",
+   "week": [
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n1104932270",
+   "name": {
+    "de": "Raidkivimuuseum",
+    "tr": "Raidkivimuuseum",
+    "en": "Carved Stone Museum"
+   },
+   "lat": 59.43411,
+   "lon": 24.74345,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu-Su 10:30-18:00",
+   "week": [
+    [],
+    [
+     [
+      630,
+      1080
+     ]
+    ],
+    [
+     [
+      630,
+      1080
+     ]
+    ],
+    [
+     [
+      630,
+      1080
+     ]
+    ],
+    [
+     [
+      630,
+      1080
+     ]
+    ],
+    [
+     [
+      630,
+      1080
+     ]
+    ],
+    [
+     [
+      630,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://linnamuuseum.ee/raidkivimuuseum-kok/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4187742714",
+   "name": {
+    "de": "KGB Museum",
+    "tr": "KGB Museum",
+    "en": "KGB Museum"
+   },
+   "lat": 59.43659,
+   "lon": 24.75468,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Su,PH 10:00-15:30",
+   "week": [
+    [
+     [
+      600,
+      930
+     ]
+    ],
+    [
+     [
+      600,
+      930
+     ]
+    ],
+    [
+     [
+      600,
+      930
+     ]
+    ],
+    [
+     [
+      600,
+      930
+     ]
+    ],
+    [
+     [
+      600,
+      930
+     ]
+    ],
+    [
+     [
+      600,
+      930
+     ]
+    ],
+    [
+     [
+      600,
+      930
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.visitestonia.com/en/hotel-viru-and-kgb-museum",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6499945487",
+   "name": {
+    "de": "Tallinn Design House",
+    "tr": "Tallinn Design House",
+    "en": "Tallinn Design House"
+   },
+   "lat": 59.43908,
+   "lon": 24.75743,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Sa 10:00-18:00; Su off",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.tallinndesignhouse.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6975078560",
+   "name": {
+    "de": "EMK Uue Alguse Kogudus",
+    "tr": "EMK Uue Alguse Kogudus",
+    "en": "EMC Uue Alguse  congregation"
+   },
+   "lat": 59.43763,
+   "lon": 24.71339,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.metodistikirik.ee/index.php/kogudus/uue-alguse-kogudus",
+   "wikidata": "Q31277228",
+   "img": null
+  },
+  {
+   "id": "n7264857801",
+   "name": {
+    "de": "Lore Bistroo",
+    "tr": "Lore Bistroo",
+    "en": "Lore Bistroo"
+   },
+   "lat": 59.45244,
+   "lon": 24.73073,
+   "cats": [
+    "museum",
+    "art",
+    "restaurant",
+    "food"
+   ],
+   "pop": 17,
+   "visit": 75,
+   "hours": "Mo-Sa 12:00-23:00; Su 12:00-22:00",
+   "week": [
+    [
+     [
+      720,
+      1380
+     ]
+    ],
+    [
+     [
+      720,
+      1380
+     ]
+    ],
+    [
+     [
+      720,
+      1380
+     ]
+    ],
+    [
+     [
+      720,
+      1380
+     ]
+    ],
+    [
+     [
+      720,
+      1380
+     ]
+    ],
+    [
+     [
+      720,
+      1380
+     ]
+    ],
+    [
+     [
+      720,
+      1320
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.lorebistroo.ee",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n7855330253",
+   "name": {
+    "de": "#patarei",
+    "tr": "#patarei",
+    "en": "#patarei"
+   },
+   "lat": 59.44959,
+   "lon": 24.74315,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://patareiprison.org",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n8890247351",
+   "name": {
+    "de": "Mati Undi muuseum",
+    "tr": "Mati Undi muuseum",
+    "en": "The Museum of Mati Unt"
+   },
+   "lat": 59.43765,
+   "lon": 24.78382,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "We 11:00-18:00; Th-Sa 11:00-17:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://kirjanduskeskus.ee/matiunt/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n9079373758",
+   "name": {
+    "de": "LVLup! interaktiivne videomängude muuseum",
+    "tr": "LVLup! interaktiivne videomängude muuseum",
+    "en": "LVLup! Interactive Video Game Exhibition"
+   },
+   "lat": 59.4376,
+   "lon": 24.76395,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Sa 12:00-18:00",
+   "week": [
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    [
+     [
+      720,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.rara.ee/en/events/interactive-video-game-museum-lvlup/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n9761035241",
+   "name": {
+    "de": "Tsoon",
+    "tr": "Tsoon",
+    "en": "Tsoon"
+   },
+   "lat": 59.45076,
+   "lon": 24.72532,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "on appointment",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.stalkerthemepark.ee",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12842694811",
+   "name": {
+    "de": "VR Tallinn 1939/44",
+    "tr": "VR Tallinn 1939/44",
+    "en": "VR Tallinn 1939/44"
+   },
+   "lat": 59.43303,
+   "lon": 24.74331,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu-Su 11:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://vrhistory.eu",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13241383362",
+   "name": {
+    "de": "Euroopa Elamuskeskus",
+    "tr": "Euroopa Elamuskeskus",
+    "en": "Euroopa Elamuskeskus"
+   },
+   "lat": 59.43425,
+   "lon": 24.75827,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-18:00; Sa 10:00-15:00; Su off",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://visiting.europarl.europa.eu/et/visitor-offer/other-locations/europa-experience",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n14065641522",
+   "name": {
+    "de": "Ikoonimuuseum",
+    "tr": "Ikoonimuuseum",
+    "en": "Ikoonimuuseum"
+   },
+   "lat": 59.43722,
+   "lon": 24.7482,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "\"by appointment only\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://ikoonimuuseum.ee/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n14159421670",
+   "name": {
+    "de": "Energia Avastuskeskus",
+    "tr": "Energia Avastuskeskus",
+    "en": "Energy Discovery Centre"
+   },
+   "lat": 59.44412,
+   "lon": 24.74965,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-18:00; Sa-Su 11:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.energiakeskus.ee/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w26887383",
+   "name": {
+    "de": "Peeter I majamuuseum",
+    "tr": "Peeter I majamuuseum",
+    "en": "Peter I House Museum"
+   },
+   "lat": 59.43763,
+   "lon": 24.79623,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "We-Su 11:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16410029",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Tallinn_asv2022-04_img52_House_of_Peter_I.jpg/960px-Tallinn_asv2022-04_img52_House_of_Peter_I.jpg",
+    "w": 800,
+    "h": 500,
+    "by": "A.Savin",
+    "lic": "FAL",
+    "page": "https://commons.wikimedia.org/wiki/File:Tallinn_asv2022-04_img52_House_of_Peter_I.jpg"
+   }
+  },
+  {
+   "id": "w26903304",
+   "name": {
+    "de": "Tallinna adventkirik",
+    "tr": "Tallinna adventkirik",
+    "en": "Tallinn Adventist Church"
+   },
+   "lat": 59.43795,
+   "lon": 24.75295,
+   "cats": [
+    "religion"
+   ],
+   "pop": 17,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18625739",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Tallinna_Seitsmenda_p%C3%A4eva_adventistide_palvela_%282%29.jpg/960px-Tallinna_Seitsmenda_p%C3%A4eva_adventistide_palvela_%282%29.jpg",
+    "w": 800,
+    "h": 613,
+    "by": "Iifar",
+    "lic": "CC BY-SA 3.0 ee",
+    "page": "https://commons.wikimedia.org/wiki/File:Tallinna_Seitsmenda_p%C3%A4eva_adventistide_palvela_(2).jpg"
+   }
+  },
+  {
+   "id": "w26903474",
+   "name": {
+    "de": "Kadrioru Pargi muuseum-raamatukogu",
+    "tr": "Kadrioru Pargi muuseum-raamatukogu",
+    "en": "Kadrioru Pargi muuseum-raamatukogu"
+   },
+   "lat": 59.43769,
+   "lon": 24.79005,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "\"by appointment\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w26903727",
+   "name": {
+    "de": "Kalamaja Muuseum",
+    "tr": "Kalamaja Muuseum",
+    "en": "Kalamaja Museum"
+   },
+   "lat": 59.44283,
+   "lon": 24.73688,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Th 13:00-20:00; Fr-Su 11:00-18:00",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      780,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w26904802",
+   "name": {
+    "de": "Eesti Kaasaegse Kunsti Muuseum (EKKM)",
+    "tr": "Eesti Kaasaegse Kunsti Muuseum (EKKM)",
+    "en": "Contemporary Art Museum of Estonia (EKKM)"
+   },
+   "lat": 59.44512,
+   "lon": 24.75133,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w88590404",
+   "name": {
+    "de": "Cederhelmi park",
+    "tr": "Cederhelmi park",
+    "en": "Cederhelm park"
+   },
+   "lat": 59.42655,
+   "lon": 24.71051,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.tallinn.ee/est/keskkond/Cederhilmi-park",
+   "wikidata": "Q31271996",
+   "img": null
+  },
+  {
+   "id": "w182916318",
+   "name": {
+    "de": "Karjamaa park",
+    "tr": "Karjamaa park",
+    "en": "Karjamaa Park"
+   },
+   "lat": 59.45258,
+   "lon": 24.70996,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q61391403",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Karjamaa_park.jpg/960px-Karjamaa_park.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Teet Koitjärv",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Karjamaa_park.jpg"
+   }
+  },
+  {
+   "id": "w394700896",
+   "name": {
+    "de": "Poolamägi",
+    "tr": "Poolamägi",
+    "en": "Poolamägi"
+   },
+   "lat": 59.42568,
+   "lon": 24.76021,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q61400336",
+   "img": null
+  },
+  {
+   "id": "w588657508",
+   "name": {
+    "de": "Fahle aed",
+    "tr": "Fahle aed",
+    "en": "Fahle park"
+   },
+   "lat": 59.44438,
+   "lon": 24.7993,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12362543",
+   "img": null
+  },
+  {
+   "id": "w665786621",
+   "name": {
+    "de": "Vana-Lõuna haljak",
+    "tr": "Vana-Lõuna haljak",
+    "en": "Vana-Lõuna haljak"
+   },
+   "lat": 59.42098,
+   "lon": 24.74348,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 17,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q105519139",
+   "img": null
+  },
+  {
+   "id": "w26897507",
+   "name": {
+    "de": "Kaasani kirik",
+    "tr": "Kaasani kirik",
+    "en": "Kaasani kirik"
+   },
+   "lat": 59.43037,
+   "lon": 24.76006,
+   "cats": [
+    "religion"
+   ],
+   "pop": 14,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12376144",
+   "img": null
+  },
+  {
+   "id": "w34048373",
+   "name": {
+    "de": "Politseiaed",
+    "tr": "Politseiaed",
+    "en": "Politseiaed"
+   },
+   "lat": 59.43402,
+   "lon": 24.76623,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 14,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12372631",
+   "img": null
+  },
+  {
+   "id": "w26898836",
+   "name": {
+    "de": "Poska maja",
+    "tr": "Poska maja",
+    "en": "Poska House"
+   },
+   "lat": 59.4344,
+   "lon": 24.77965,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 11,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q42406890",
+   "img": null
+  },
+  {
+   "id": "w61009054",
+   "name": {
+    "de": "Pae park",
+    "tr": "Pae park",
+    "en": "Pae park"
+   },
+   "lat": 59.43242,
+   "lon": 24.8018,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 6,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q12371795",
+   "img": null
+  },
+  {
+   "id": "n11107028998",
+   "name": {
+    "de": "Kolm Sibulat",
+    "tr": "Kolm Sibulat",
+    "en": "Kolm Sibulat"
+   },
+   "lat": 59.43349,
+   "lon": 24.75982,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": "Mo-Fr 11:30-23:00; Sa 13:00-23:00",
+   "week": [
+    [
+     [
+      690,
+      1380
+     ]
+    ],
+    [
+     [
+      690,
+      1380
+     ]
+    ],
+    [
+     [
+      690,
+      1380
+     ]
+    ],
+    [
+     [
+      690,
+      1380
+     ]
+    ],
+    [
+     [
+      690,
+      1380
+     ]
+    ],
+    [
+     [
+      780,
+      1380
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://kolmsibulat.eu/",
+   "wikidata": "Q142120975",
+   "img": null
+  }
+ ],
+ "fingerprint": "2d8b3aa66c06",
+ "updated": "2026-11-29"
+}

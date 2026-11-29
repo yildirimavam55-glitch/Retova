@@ -9,8 +9,8 @@
   "en": "Rome"
  },
  "center": [
-  41.897,
-  12.4843
+  41.8971,
+  12.4844
  ],
  "pois": [
   {
@@ -4646,6 +4646,72 @@
    }
   },
   {
+   "id": "n7012887885",
+   "name": {
+    "de": "Accademia di San Luca",
+    "tr": "Accademia di San Luca",
+    "en": "Accademia di San Luca"
+   },
+   "lat": 41.90162,
+   "lon": 12.48368,
+   "cats": [
+    "museum"
+   ],
+   "pop": 37,
+   "visit": 90,
+   "hours": "Mo-Sa 09:00-18:00",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q338523",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Acc.San_Luca_Rop.jpg/960px-Acc.San_Luca_Rop.jpg",
+    "w": 800,
+    "h": 871,
+    "by": "Warburg",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Acc.San_Luca_Rop.jpg"
+   }
+  },
+  {
    "id": "n13460785710",
    "name": {
     "de": "Museo Nazionale Etrusco di Villa Giulia",
@@ -7038,36 +7104,8 @@
     "lic": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Le_mus%C3%A9e_de_la_centrale_Montemartini_(Rome)_(34321364485).jpg"
    }
-  },
-  {
-   "id": "r5660515",
-   "name": {
-    "de": "Emporium",
-    "tr": "Emporium",
-    "en": "Emporium"
-   },
-   "lat": 41.88235,
-   "lon": 12.47467,
-   "cats": [
-    "history"
-   ],
-   "pop": 26,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": "https://www.turismoroma.it/it/luoghi/emporium-antico-porto-fluviale-di-testaccio",
-   "wikidata": "Q3053354",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Testaccio_-_porticus_Aemilia_1120517.JPG/960px-Testaccio_-_porticus_Aemilia_1120517.JPG",
-    "w": 800,
-    "h": 600,
-    "by": "Lalupa",
-    "lic": "CC BY-SA 3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Testaccio_-_porticus_Aemilia_1120517.JPG"
-   }
   }
  ],
- "fingerprint": "efcde7a4325b",
- "updated": "2026-11-28"
+ "fingerprint": "aca37d5567a0",
+ "updated": "2026-11-29"
 }

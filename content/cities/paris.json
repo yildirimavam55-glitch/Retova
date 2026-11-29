@@ -9,8 +9,8 @@
   "en": "Paris"
  },
  "center": [
-  48.8597,
-  2.3358
+  48.8596,
+  2.3352
  ],
  "pois": [
   {
@@ -7562,6 +7562,34 @@
    }
   },
   {
+   "id": "n2143873485",
+   "name": {
+    "de": "Grenelle",
+    "tr": "Grenelle",
+    "en": "Grenelle"
+   },
+   "lat": 48.84651,
+   "lon": 2.2907,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 29,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q376896",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/%C3%89glise_Saint-Jean-Baptiste_de_Grenelle_%28Paris%29_19.jpg/960px-%C3%89glise_Saint-Jean-Baptiste_de_Grenelle_%28Paris%29_19.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "This illustration was made by Peter Potrowl. Please credit this with : © Peter P",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-Jean-Baptiste_de_Grenelle_(Paris)_19.jpg"
+   }
+  },
+  {
    "id": "w19856722",
    "name": {
     "de": "Bourse de commerce",
@@ -7916,59 +7944,8 @@
     "lic": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Paris_1er_arrondissement_-_Quartiers.svg"
    }
-  },
-  {
-   "id": "n252211317",
-   "name": {
-    "de": "Musée Édith Piaf",
-    "tr": "Musée Edith Piaf",
-    "en": "Musée Édith Piaf"
-   },
-   "lat": 48.86624,
-   "lon": 2.38174,
-   "cats": [
-    "museum"
-   ],
-   "pop": 28,
-   "visit": 90,
-   "hours": "Mo-We 13:00-18:00; Th 10:00-12:00 \"mandatory reservation by phone\"",
-   "week": [
-    [
-     [
-      780,
-      1080
-     ]
-    ],
-    [
-     [
-      780,
-      1080
-     ]
-    ],
-    [
-     [
-      780,
-      1080
-     ]
-    ],
-    [],
-    [],
-    [],
-    []
-   ],
-   "desc": null,
-   "web": "https://www.parisinfo.com/musee-monument-paris/71402/Musee-Edith-Piaf",
-   "wikidata": "Q3055415",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Mus%C3%A9e_%C3%89dith_Piaf.jpg/960px-Mus%C3%A9e_%C3%89dith_Piaf.jpg",
-    "w": 800,
-    "h": 725,
-    "by": "Amadalvarez",
-    "lic": "CC BY-SA 3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_%C3%89dith_Piaf.jpg"
-   }
   }
  ],
- "fingerprint": "3b944e2fb808",
- "updated": "2026-11-28"
+ "fingerprint": "3e6073bdab64",
+ "updated": "2026-11-29"
 }

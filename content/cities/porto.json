@@ -1,0 +1,7055 @@
+{
+ "slug": "porto",
+ "country": "PT",
+ "tz": "Europe/Lisbon",
+ "demo": false,
+ "name": {
+  "de": "Porto",
+  "tr": "Porto",
+  "en": "Porto"
+ },
+ "center": [
+  41.1491,
+  -8.6146
+ ],
+ "pois": [
+  {
+   "id": "w603359226",
+   "name": {
+    "de": "Casa da Música",
+    "tr": "Casa da Música",
+    "en": "Casa da Música"
+   },
+   "lat": 41.15888,
+   "lon": -8.63078,
+   "cats": [
+    "monument"
+   ],
+   "pop": 97,
+   "visit": 25,
+   "hours": "Mo-Su 09:30-18:00",
+   "week": [
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.casadamusica.com/",
+   "wikidata": "Q917274",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/86724-Porto_%2849052540207%29.jpg/960px-86724-Porto_%2849052540207%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "xiquinhosilva from Cacau",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:86724-Porto_(49052540207).jpg"
+   }
+  },
+  {
+   "id": "n2478836067",
+   "name": {
+    "de": "Palácio da Bolsa - Bolsapalast",
+    "tr": "MÜZE",
+    "en": "Palácio da Bolsa"
+   },
+   "lat": 41.14141,
+   "lon": -8.61573,
+   "cats": [
+    "museum"
+   ],
+   "pop": 97,
+   "visit": 90,
+   "hours": "Nov-Mar: Mo-Su 09:00-12:30,14:00-17:30; Apr-Oct: Mo-Su 09:00-18:30; Dec 25 off; Jan 1 off",
+   "week": [
+    [
+     [
+      540,
+      750
+     ],
+     [
+      840,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      750
+     ],
+     [
+      840,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      750
+     ],
+     [
+      840,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      750
+     ],
+     [
+      840,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      750
+     ],
+     [
+      840,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      750
+     ],
+     [
+      840,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      750
+     ],
+     [
+      840,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.palaciodabolsa.com",
+   "wikidata": "Q1371109",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Palacio_da_Bolsa_%28Porto%29.JPG/960px-Palacio_da_Bolsa_%28Porto%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Manuel de Sousa",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Palacio_da_Bolsa_(Porto).JPG"
+   }
+  },
+  {
+   "id": "w210461448",
+   "name": {
+    "de": "Kathedrale von Porto",
+    "tr": "Porto Katedrali",
+    "en": "Porto Cathedral"
+   },
+   "lat": 41.1428,
+   "lon": -8.61121,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 100,
+   "visit": 30,
+   "hours": "Apr-Oct 09:00-18:30; Nov-Mar 09:00-17:30",
+   "week": [
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
+    [
+     [
+      540,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1441255",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Catedral_de_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_13.JPG/960px-Catedral_de_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_13.JPG",
+    "w": 800,
+    "h": 1205,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Catedral_de_Oporto,_Portugal,_2012-05-09,_DD_13.JPG"
+   }
+  },
+  {
+   "id": "n12514092225",
+   "name": {
+    "de": "Livraria Lello",
+    "tr": "Livraria Lello & Irmão",
+    "en": "Lello & Irmao Bookstore"
+   },
+   "lat": 41.14683,
+   "lon": -8.61485,
+   "cats": [
+    "monument"
+   ],
+   "pop": 98,
+   "visit": 25,
+   "hours": "Mo-Su 09:30-19:00",
+   "week": [
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.livrarialello.pt/",
+   "wikidata": "Q3408689",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Livraria_Lello%2C_Porto.jpg/960px-Livraria_Lello%2C_Porto.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Bene Riobó",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Livraria_Lello,_Porto.jpg"
+   }
+  },
+  {
+   "id": "w1159533444",
+   "name": {
+    "de": "Bahnhof Porto São Bento",
+    "tr": "Estação de São Bento",
+    "en": "São Bento railway station"
+   },
+   "lat": 41.14548,
+   "lon": -8.60952,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 97,
+   "visit": 40,
+   "hours": "Mo-Fr 00:00-00:45,04:15-24:00; Sa,Su 00:00-00:45,05:20-24:00",
+   "week": [
+    [
+     [
+      0,
+      45
+     ],
+     [
+      255,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      45
+     ],
+     [
+      255,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      45
+     ],
+     [
+      255,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      45
+     ],
+     [
+      255,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      45
+     ],
+     [
+      255,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      45
+     ],
+     [
+      320,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      45
+     ],
+     [
+      320,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.cp.pt/passageiros/pt/consultar-horarios/estacoes/porto-sao-bento",
+   "wikidata": "Q579250",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Esta%C3%A7%C3%A3o_S%C3%A3o_Bento_Porto.JPG",
+    "w": 800,
+    "h": 716,
+    "by": "Jose Goncalves / Joseolgon at Portuguese Wikipedia",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_S%C3%A3o_Bento_Porto.JPG"
+   }
+  },
+  {
+   "id": "w213578739",
+   "name": {
+    "de": "Igreja de Santo Ildefonso",
+    "tr": "Igreja de Santo Ildefonso",
+    "en": "Igreja de Santo Ildefonso"
+   },
+   "lat": 41.14622,
+   "lon": -8.60657,
+   "cats": [
+    "religion"
+   ],
+   "pop": 92,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2781524",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Main_facade_of_the_Igreja_de_Santo_Ildefonso_47.jpg/960px-Main_facade_of_the_Igreja_de_Santo_Ildefonso_47.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Kent Wang",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Main_facade_of_the_Igreja_de_Santo_Ildefonso_47.jpg"
+   }
+  },
+  {
+   "id": "w223780953",
+   "name": {
+    "de": "Igreja dos Clérigos",
+    "tr": "Igreja dos Clérigos",
+    "en": "Clérigos Church"
+   },
+   "lat": 41.14581,
+   "lon": -8.61404,
+   "cats": [
+    "religion"
+   ],
+   "pop": 92,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q18642",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Igreja_dos_Clerigos_in_Porto_%281%29.jpg/960px-Igreja_dos_Clerigos_in_Porto_%281%29.jpg",
+    "w": 800,
+    "h": 1389,
+    "by": "Krzysztof Golik",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Igreja_dos_Clerigos_in_Porto_(1).jpg"
+   }
+  },
+  {
+   "id": "n2208349773",
+   "name": {
+    "de": "Freguesia de São Nicolau",
+    "tr": "São Nicolau",
+    "en": "São Nicolau"
+   },
+   "lat": 41.14044,
+   "lon": -8.61634,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 69,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1973533",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Cais_da_Ribeira%2C_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_28.JPG/960px-Cais_da_Ribeira%2C_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_28.JPG",
+    "w": 800,
+    "h": 436,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cais_da_Ribeira,_Oporto,_Portugal,_2012-05-09,_DD_28.JPG"
+   }
+  },
+  {
+   "id": "n2247277089",
+   "name": {
+    "de": "Freguesia da Vitória",
+    "tr": "Vitória",
+    "en": "Vitória"
+   },
+   "lat": 41.14328,
+   "lon": -8.61685,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 73,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1916043",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Vitoria-Igreja_e_Torre_dos_Cl%C3%A9rigos_%281%29_%28cropped%29.jpg/960px-Vitoria-Igreja_e_Torre_dos_Cl%C3%A9rigos_%281%29_%28cropped%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "António Amen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vitoria-Igreja_e_Torre_dos_Cl%C3%A9rigos_(1)_(cropped).jpg"
+   }
+  },
+  {
+   "id": "n3398944840",
+   "name": {
+    "de": "Rabelo",
+    "tr": "Barcos Rabelo",
+    "en": "Rabelo boats"
+   },
+   "lat": 41.13826,
+   "lon": -8.61238,
+   "cats": [
+    "monument"
+   ],
+   "pop": 81,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q446387",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/View_over_Rio_Douro_at_Porto.jpg/960px-View_over_Rio_Douro_at_Porto.jpg",
+    "w": 800,
+    "h": 530,
+    "by": "Thomas Istvan Seibel;",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:View_over_Rio_Douro_at_Porto.jpg"
+   }
+  },
+  {
+   "id": "w261265893",
+   "name": {
+    "de": "Nationalmuseum von Soares dos Reis",
+    "tr": "Museu Nacional Soares dos Reis",
+    "en": "National Museum Soares dos Reis"
+   },
+   "lat": 41.1483,
+   "lon": -8.62185,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 77,
+   "visit": 90,
+   "hours": "Tu 14:00-18:00; We-Su 10:00-18:00; Jan 1 off; May 1 off; Dec 1 off",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://museusoaresdosreis.gov.pt/",
+   "wikidata": "Q1141468",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Carrancas_Porto.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Jose Goncalves",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Carrancas_Porto.jpg"
+   }
+  },
+  {
+   "id": "w238893532",
+   "name": {
+    "de": "Igreja de Santa Clara",
+    "tr": "Igreja de Santa Clara",
+    "en": "Igreja de Santa Clara"
+   },
+   "lat": 41.14251,
+   "lon": -8.6092,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 79,
+   "visit": 30,
+   "hours": "Mo-Su 09:00-13:00,14:00-18:00; PH off",
+   "week": [
+    [
+     [
+      540,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      540,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://santaclaraporto.pt/",
+   "wikidata": "Q3819477",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Nave_of_Igreja_de_Santa_Clara_%28Porto%29_23.jpg/960px-Nave_of_Igreja_de_Santa_Clara_%28Porto%29_23.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Kent Wang",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nave_of_Igreja_de_Santa_Clara_(Porto)_23.jpg"
+   }
+  },
+  {
+   "id": "r3012085",
+   "name": {
+    "de": "Rathaus von Porto",
+    "tr": "Câmara Municipal do Porto",
+    "en": "Porto city hall"
+   },
+   "lat": 41.15006,
+   "lon": -8.61071,
+   "cats": [
+    "monument"
+   ],
+   "pop": 43,
+   "visit": 25,
+   "hours": "Mo-Sa 09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.cm-porto.pt/",
+   "wikidata": "Q10262921",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Facade_of_C%C3%A2mara_Municipal_do_Porto_61.jpg/960px-Facade_of_C%C3%A2mara_Municipal_do_Porto_61.jpg",
+    "w": 800,
+    "h": 871,
+    "by": "Kent Wang",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Facade_of_C%C3%A2mara_Municipal_do_Porto_61.jpg"
+   }
+  },
+  {
+   "id": "r4673533",
+   "name": {
+    "de": "Mosteiro da Serra do Pilar",
+    "tr": "Serra do Pilar Kilisesi",
+    "en": "Monastery of Serra do Pilar"
+   },
+   "lat": 41.13834,
+   "lon": -8.60781,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 83,
+   "visit": 40,
+   "hours": "Nov-Mar Tu-Su 10:00-17:30; Apr-Oct Tu-Su 10:00-18:30; PH off",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://culturanorte.gov.pt/patrimonio/mosteiro-da-serra-do-pilar/",
+   "wikidata": "Q10332614",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Igreja_da_Serra_do_Pilar_por_Rodrigo_Tetsuo_Argenton_%2802%29.jpg/960px-Igreja_da_Serra_do_Pilar_por_Rodrigo_Tetsuo_Argenton_%2802%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Igreja_da_Serra_do_Pilar_por_Rodrigo_Tetsuo_Argenton_(02).jpg"
+   }
+  },
+  {
+   "id": "r2883918",
+   "name": {
+    "de": "Cadeia da Relação",
+    "tr": "Antiga Cadeia e Tribunal da Relação do Porto",
+    "en": "Cadeia da Relação"
+   },
+   "lat": 41.14462,
+   "lon": -8.61596,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 41,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9672205",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Centro_Portugu%C3%A9s_de_Fotograf%C3%ADa%2C_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_01.JPG/960px-Centro_Portugu%C3%A9s_de_Fotograf%C3%ADa%2C_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_01.JPG",
+    "w": 800,
+    "h": 547,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Centro_Portugu%C3%A9s_de_Fotograf%C3%ADa,_Oporto,_Portugal,_2012-05-09,_DD_01.JPG"
+   }
+  },
+  {
+   "id": "n2087123283",
+   "name": {
+    "de": "Ribeira",
+    "tr": "Ribeira",
+    "en": "Ribeira"
+   },
+   "lat": 41.14075,
+   "lon": -8.61293,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 39,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q385283",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Porto_view_from_Vila_Nova_de_Gaia_%2827078365799%29.jpg/960px-Porto_view_from_Vila_Nova_de_Gaia_%2827078365799%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "prilfish from Vienna, Austria",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Porto_view_from_Vila_Nova_de_Gaia_(27078365799).jpg"
+   }
+  },
+  {
+   "id": "w151727169",
+   "name": {
+    "de": "Sinagoga Kadoorie",
+    "tr": "Sinagoga Kadoorie",
+    "en": "Kadoorie Synagogue"
+   },
+   "lat": 41.15591,
+   "lon": -8.63688,
+   "cats": [
+    "religion"
+   ],
+   "pop": 74,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1140204",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/%D7%91%D7%99%D7%AA_%D7%9B%D7%A0%D7%A1%D7%AA_%D7%9B%D7%93%D7%95%D7%A8%D7%99.jpg/960px-%D7%91%D7%99%D7%AA_%D7%9B%D7%A0%D7%A1%D7%AA_%D7%9B%D7%93%D7%95%D7%A8%D7%99.jpg",
+    "w": 800,
+    "h": 1093,
+    "by": "DMY",
+    "lic": "Attribution",
+    "page": "https://commons.wikimedia.org/wiki/File:%D7%91%D7%99%D7%AA_%D7%9B%D7%A0%D7%A1%D7%AA_%D7%9B%D7%93%D7%95%D7%A8%D7%99.jpg"
+   }
+  },
+  {
+   "id": "w167487331",
+   "name": {
+    "de": "Casa de Serralves",
+    "tr": "Casa de Serralves",
+    "en": "Serralves Villa"
+   },
+   "lat": 41.15961,
+   "lon": -8.65634,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-18:00; Sa,Su,PH 10:00-19:00; Apr-Sep: Mo-Fr 10:00-19:00; Apr-Sep: Sa,Su,PH 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.serralves.pt/en/foundation/serralves-villa/",
+   "wikidata": "Q2940773",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Art_deco_mansion_%2832608592537%29.jpg/960px-Art_deco_mansion_%2832608592537%29.jpg",
+    "w": 800,
+    "h": 532,
+    "by": "Francisco Anzola from United States",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Art_deco_mansion_(32608592537).jpg"
+   }
+  },
+  {
+   "id": "w185005666",
+   "name": {
+    "de": "Feitoria Inglesa",
+    "tr": "Feitoria Britânica",
+    "en": "Factory House"
+   },
+   "lat": 41.14159,
+   "lon": -8.61374,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 72,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1402131",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Feitoria_Inglesa_%28Porto%29.JPG",
+    "w": 800,
+    "h": 647,
+    "by": "Manuel de Sousa",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Feitoria_Inglesa_(Porto).JPG"
+   }
+  },
+  {
+   "id": "n3145554676",
+   "name": {
+    "de": "FC Porto Museum",
+    "tr": "Museu Futebol Clube do Porto",
+    "en": "FC Porto Museum"
+   },
+   "lat": 41.1611,
+   "lon": -8.58235,
+   "cats": [
+    "museum"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "Mo 14:30-19:00; Tu-Su 10:00-19:00",
+   "week": [
+    [
+     [
+      870,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.fcporto.pt/pt/museu",
+   "wikidata": "Q15411526",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Futebol_Clube_do_Porto_%28Est%C3%A1dio_do_Drag%C3%A3o%29_%2814004148312%29.jpg/960px-Futebol_Clube_do_Porto_%28Est%C3%A1dio_do_Drag%C3%A3o%29_%2814004148312%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "jad99 from Graz, Austria",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Futebol_Clube_do_Porto_(Est%C3%A1dio_do_Drag%C3%A3o)_(14004148312).jpg"
+   }
+  },
+  {
+   "id": "n12453652303",
+   "name": {
+    "de": "Café Majestic",
+    "tr": "Café Majestic",
+    "en": "Café Majestic"
+   },
+   "lat": 41.14717,
+   "lon": -8.60664,
+   "cats": [
+    "monument",
+    "cafe"
+   ],
+   "pop": 75,
+   "visit": 40,
+   "hours": "Mo-Sa 09:00-23:30",
+   "week": [
+    [
+     [
+      540,
+      1410
+     ]
+    ],
+    [
+     [
+      540,
+      1410
+     ]
+    ],
+    [
+     [
+      540,
+      1410
+     ]
+    ],
+    [
+     [
+      540,
+      1410
+     ]
+    ],
+    [
+     [
+      540,
+      1410
+     ]
+    ],
+    [
+     [
+      540,
+      1410
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "www.cafemajestic.com",
+   "wikidata": "Q3208239",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Majestic_Cafe_in_Porto_%2854046874508%29.jpg/960px-Majestic_Cafe_in_Porto_%2854046874508%29.jpg",
+    "w": 800,
+    "h": 725,
+    "by": "Frank Kovalchek from USA",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Majestic_Cafe_in_Porto_(54046874508).jpg"
+   }
+  },
+  {
+   "id": "w210571326",
+   "name": {
+    "de": "Museu do Vinho do Porto",
+    "tr": "Museu do Vinho do Porto",
+    "en": "Port Wine Museum"
+   },
+   "lat": 41.14011,
+   "lon": -8.6153,
+   "cats": [
+    "museum"
+   ],
+   "pop": 65,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:30; PH off",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.cm-porto.pt/cultura/museus-e-arquivos/museu-do-vinho-do-porto",
+   "wikidata": "Q81792536",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f2/CRAT_1_%28Porto%29.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Wikimedia Commons",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:CRAT_1_(Porto).JPG"
+   }
+  },
+  {
+   "id": "w210757796",
+   "name": {
+    "de": "Teatro Nacional São João",
+    "tr": "Teatro Nacional São João",
+    "en": "São João National Theatre"
+   },
+   "lat": 41.14456,
+   "lon": -8.60754,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 67,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.tnsj.pt",
+   "wikidata": "Q1109226",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Teatro_Nacional_Sao_Joao_in_Porto_%284%29.jpg/960px-Teatro_Nacional_Sao_Joao_in_Porto_%284%29.jpg",
+    "w": 800,
+    "h": 586,
+    "by": "Krzysztof Golik",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Teatro_Nacional_Sao_Joao_in_Porto_(4).jpg"
+   }
+  },
+  {
+   "id": "r2880744",
+   "name": {
+    "de": "Paço Episcopal do Porto",
+    "tr": "Paço Episcopal do Porto",
+    "en": "Episcopal Palace of Oporto"
+   },
+   "lat": 41.14199,
+   "lon": -8.6116,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 72,
+   "visit": 120,
+   "hours": "Mo-Su 09:00-13:00,14:00-18:00",
+   "week": [
+    [
+     [
+      540,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.diocese-porto.pt/index.php?option=com_content&view=article&id=3812:visitas-paco-episcopal&catid=76:noticias",
+   "wikidata": "Q1107442",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Exterior_of_Pa%C3%A7o_Episcopal_do_Porto_914.jpg/960px-Exterior_of_Pa%C3%A7o_Episcopal_do_Porto_914.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Kent Wang",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_Pa%C3%A7o_Episcopal_do_Porto_914.jpg"
+   }
+  },
+  {
+   "id": "n2892472764",
+   "name": {
+    "de": "Museu Municipal de Numismática",
+    "tr": "Museu Municipal de Numismática",
+    "en": "Gabinete de Numismática"
+   },
+   "lat": 41.14892,
+   "lon": -8.61534,
+   "cats": [
+    "museum"
+   ],
+   "pop": 56,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:30; PH off",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.cm-porto.pt/cultura/museus-e-arquivos/gabinete-de-numismatica_3",
+   "wikidata": "Q10287828",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Palacete_Viscondes_Balsemao_%28Porto%29.jpg/960px-Palacete_Viscondes_Balsemao_%28Porto%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Manuel de Sousa",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palacete_Viscondes_Balsemao_(Porto).jpg"
+   }
+  },
+  {
+   "id": "w210912497",
+   "name": {
+    "de": "Igreja da Misericórdia",
+    "tr": "Igreja da Misericórdia",
+    "en": "Igreja da Misericórdia do Porto"
+   },
+   "lat": 41.14356,
+   "lon": -8.6147,
+   "cats": [
+    "religion"
+   ],
+   "pop": 35,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10300284",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Igreja_Misericordia_2_%28Porto%29.JPG/960px-Igreja_Misericordia_2_%28Porto%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Manuel de Sousa",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Igreja_Misericordia_2_(Porto).JPG"
+   }
+  },
+  {
+   "id": "w261739711",
+   "name": {
+    "de": "Pousada do Porto Freixo Palace Hotel",
+    "tr": "Pousada do Porto Freixo Palace Hotel",
+    "en": "Palácio do Freixo"
+   },
+   "lat": 41.14255,
+   "lon": -8.57484,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 66,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9054487",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Pal%C3%A1cio_do_Freixo_-_Fachada_nocturna.jpg/960px-Pal%C3%A1cio_do_Freixo_-_Fachada_nocturna.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "António Amen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_do_Freixo_-_Fachada_nocturna.jpg"
+   }
+  },
+  {
+   "id": "w365610859",
+   "name": {
+    "de": "Capela das Almas",
+    "tr": "Capela das Almas",
+    "en": "Chapel of Souls"
+   },
+   "lat": 41.14983,
+   "lon": -8.60555,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 78,
+   "visit": 30,
+   "hours": "Tu 03:00-05:15",
+   "week": [
+    [],
+    [
+     [
+      180,
+      315
+     ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9695712",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Exterior_of_Capela_das_Almas_%28Porto%29_03.jpg/960px-Exterior_of_Capela_das_Almas_%28Porto%29_03.jpg",
+    "w": 800,
+    "h": 800,
+    "by": "Kent Wang",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_Capela_das_Almas_(Porto)_03.jpg"
+   }
+  },
+  {
+   "id": "n1652873556",
+   "name": {
+    "de": "Museu Aurélia e Sofia de Souza",
+    "tr": "Museu Aurélia e Sofia de Souza",
+    "en": "Museu Aurélia e Sofia de Souza"
+   },
+   "lat": 41.15943,
+   "lon": -8.62551,
+   "cats": [
+    "museum"
+   ],
+   "pop": 57,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:30; PH off",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://museudoporto.pt/estacao/casa-marta-ortigao-sampaio/",
+   "wikidata": "Q9698020",
+   "img": null
+  },
+  {
+   "id": "n4554424176",
+   "name": {
+    "de": "Museu do Holocausto do Porto",
+    "tr": "Museu do Holocausto do Porto",
+    "en": "Holocaust Museum of Oporto"
+   },
+   "lat": 41.15311,
+   "lon": -8.63786,
+   "cats": [
+    "museum"
+   ],
+   "pop": 33,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.mhporto.com/",
+   "wikidata": "Q106689700",
+   "img": null
+  },
+  {
+   "id": "w107436948",
+   "name": {
+    "de": "Teleférico de Gaia",
+    "tr": "Teleférico de Gaia",
+    "en": "Gaia Cable Car"
+   },
+   "lat": 41.13762,
+   "lon": -8.61291,
+   "cats": [
+    "monument"
+   ],
+   "pop": 70,
+   "visit": 25,
+   "hours": "Apr 26-Sep 24 10:00-20:00; Mar 24-Apr 25 10:00-19:00; Sep 25-Oct 24 10:00-19:00; Oct 25-Mar 23 10:00-18:00; Dec 25 off",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://gaiacablecar.com/",
+   "wikidata": "Q10379193",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Oporto_-_Telef%C3%A9rico_de_Gaia_-_20110425_130745.jpg/960px-Oporto_-_Telef%C3%A9rico_de_Gaia_-_20110425_130745.jpg",
+    "w": 800,
+    "h": 1066,
+    "by": "Barcex",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oporto_-_Telef%C3%A9rico_de_Gaia_-_20110425_130745.jpg"
+   }
+  },
+  {
+   "id": "w241300113",
+   "name": {
+    "de": "Chafariz das Virtudes",
+    "tr": "Virtues Çeşmesi",
+    "en": "Fountain of the Virtues"
+   },
+   "lat": 41.14465,
+   "lon": -8.61896,
+   "cats": [
+    "monument"
+   ],
+   "pop": 57,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1058768",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/00/Chafariz_Virtudes_%28Porto%29.JPG",
+    "w": 800,
+    "h": 999,
+    "by": "Manuel de Sousa",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chafariz_Virtudes_(Porto).JPG"
+   }
+  },
+  {
+   "id": "w244599647",
+   "name": {
+    "de": "Jardins do Palácio de Cristal",
+    "tr": "Jardins do Palácio de Cristal",
+    "en": "Gardens of the Palácio de Cristal"
+   },
+   "lat": 41.14703,
+   "lon": -8.62651,
+   "cats": [
+    "history",
+    "monument",
+    "park",
+    "nature"
+   ],
+   "pop": 33,
+   "visit": 60,
+   "hours": "Oct-Mar: Mo-Su 08:00-19:00; Apr-Sep: Mo-Su 08:00-21:00",
+   "week": [
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://ambiente.cm-porto.pt/parques-e-jardins/jardins-do-palacio-de-cristal",
+   "wikidata": "Q10306385",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Porto%2C_Jardins_do_Palacio_do_Cristal_%2805%29.jpg/960px-Porto%2C_Jardins_do_Palacio_do_Cristal_%2805%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "JP Bennett from Yamato, Japan",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Porto,_Jardins_do_Palacio_do_Cristal_(05).jpg"
+   }
+  },
+  {
+   "id": "w286005374",
+   "name": {
+    "de": "Igreja da Santíssima Trindade",
+    "tr": "Igreja da Santíssima Trindade",
+    "en": "Igreja da Trindade"
+   },
+   "lat": 41.15107,
+   "lon": -8.61029,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 33,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10300304",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Exterior_of_Igreja_da_Trindade_%28Porto%29_66.jpg/960px-Exterior_of_Igreja_da_Trindade_%28Porto%29_66.jpg",
+    "w": 800,
+    "h": 1000,
+    "by": "Kent Wang",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_Igreja_da_Trindade_(Porto)_66.jpg"
+   }
+  },
+  {
+   "id": "n9764806935",
+   "name": {
+    "de": "Café A Brasileira",
+    "tr": "Restaurante A Brasileira",
+    "en": "Café A Brasileira"
+   },
+   "lat": 41.14692,
+   "lon": -8.6093,
+   "cats": [
+    "restaurant",
+    "food"
+   ],
+   "pop": 30,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://abrasileiraporto.com/restaurante.php",
+   "wikidata": "Q3208231",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Cafe_Brasileira_1_%28Porto%29.jpg/960px-Cafe_Brasileira_1_%28Porto%29.jpg",
+    "w": 800,
+    "h": 639,
+    "by": "Manuel de Sousa",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cafe_Brasileira_1_(Porto).jpg"
+   }
+  },
+  {
+   "id": "w155214603",
+   "name": {
+    "de": "König-Karl-Albert-Kapelle",
+    "tr": "Capela Carlos Alberto: Igreja Luterana do Porto",
+    "en": "King Charles Albert chapel"
+   },
+   "lat": 41.14601,
+   "lon": -8.62691,
+   "cats": [
+    "religion"
+   ],
+   "pop": 30,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q127708",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/POR_Porto_Jardins_Palacio_Cristal_13.jpg/960px-POR_Porto_Jardins_Palacio_Cristal_13.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "-wuppertaler",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:POR_Porto_Jardins_Palacio_Cristal_13.jpg"
+   }
+  },
+  {
+   "id": "w167490112",
+   "name": {
+    "de": "Igreja de São Martinho de Cedofeita",
+    "tr": "Igreja de São Martinho de Cedofeita",
+    "en": "Church of São Martinho de Cedofeita"
+   },
+   "lat": 41.15578,
+   "lon": -8.62168,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 61,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3780685",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Igreja_de_cedofeita.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "pt:usuário:JoaoMiranda",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Igreja_de_cedofeita.jpg"
+   }
+  },
+  {
+   "id": "w211297740",
+   "name": {
+    "de": "Palácio de São João Novo",
+    "tr": "Palácio de São João Novo",
+    "en": "Palace of São João Novo"
+   },
+   "lat": 41.14251,
+   "lon": -8.61773,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 53,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7128888",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Pal%C3%A1cio_de_S%C3%A3o_Jo%C3%A3o_Novo_50.jpg/960px-Pal%C3%A1cio_de_S%C3%A3o_Jo%C3%A3o_Novo_50.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Kent Wang",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_de_S%C3%A3o_Jo%C3%A3o_Novo_50.jpg"
+   }
+  },
+  {
+   "id": "w216272583",
+   "name": {
+    "de": "Museu dos Transportes e Comunicações",
+    "tr": "Museu dos Transportes e Comunicações",
+    "en": "Museum of Transport and Communications"
+   },
+   "lat": 41.14262,
+   "lon": -8.62101,
+   "cats": [
+    "museum"
+   ],
+   "pop": 55,
+   "visit": 90,
+   "hours": "Tu-Fr 10:00-13:00, 14:00-18:00; Sa-Su 15:00-19:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      900,
+      1140
+     ]
+    ],
+    [
+     [
+      900,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.amtc.pt/",
+   "wikidata": "Q10333960",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Painel_%22Ribeira_Negra%22.jpg",
+    "w": 800,
+    "h": 711,
+    "by": "Rita Brito",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Painel_%22Ribeira_Negra%22.jpg"
+   }
+  },
+  {
+   "id": "w216425163",
+   "name": {
+    "de": "Chafariz da Colher",
+    "tr": "Chafariz da Colher",
+    "en": "Chafariz da Colher"
+   },
+   "lat": 41.14372,
+   "lon": -8.62161,
+   "cats": [
+    "monument",
+    "water"
+   ],
+   "pop": 51,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5066766",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Miragaia-Fonte_da_Colher-W.jpg/960px-Miragaia-Fonte_da_Colher-W.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "António Amen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Miragaia-Fonte_da_Colher-W.jpg"
+   }
+  },
+  {
+   "id": "w224769221",
+   "name": {
+    "de": "Teatro Rivoli",
+    "tr": "Teatro Municipal Rivoli",
+    "en": "Rivoli Theatre"
+   },
+   "lat": 41.14782,
+   "lon": -8.61,
+   "cats": [
+    "monument"
+   ],
+   "pop": 56,
+   "visit": 25,
+   "hours": "Tu-Sa 11:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.teatromunicipaldoporto.pt/",
+   "wikidata": "Q3826131",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Porto_Teatro_Rivoli_4.JPG/960px-Porto_Teatro_Rivoli_4.JPG",
+    "w": 800,
+    "h": 601,
+    "by": "(AntoniusJ)",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Porto_Teatro_Rivoli_4.JPG"
+   }
+  },
+  {
+   "id": "w229772731",
+   "name": {
+    "de": "Igreja do Carmo",
+    "tr": "Igreja do Carmo",
+    "en": "Igreja do Carmo"
+   },
+   "lat": 41.14747,
+   "lon": -8.61626,
+   "cats": [
+    "religion"
+   ],
+   "pop": 30,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10300891",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Igrejas_dos_Carmelitas_e_do_Carmo_48.jpg/960px-Igrejas_dos_Carmelitas_e_do_Carmo_48.jpg",
+    "w": 800,
+    "h": 640,
+    "by": "Kent Wang",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Igrejas_dos_Carmelitas_e_do_Carmo_48.jpg"
+   }
+  },
+  {
+   "id": "w255998376",
+   "name": {
+    "de": "Casa Tait",
+    "tr": "Casa Tait",
+    "en": "Casa Tait"
+   },
+   "lat": 41.14778,
+   "lon": -8.62855,
+   "cats": [
+    "museum",
+    "history",
+    "palace"
+   ],
+   "pop": 55,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5047889",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Casa_Tait_%2840956349741%29.jpg/960px-Casa_Tait_%2840956349741%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Francisco Restivo from Porto, Portugal",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Casa_Tait_(40956349741).jpg"
+   }
+  },
+  {
+   "id": "w395125611",
+   "name": {
+    "de": "Igreja de Santo António dos Congregados",
+    "tr": "Igreja de Santo António dos Congregados",
+    "en": "Igreja dos Congregados"
+   },
+   "lat": 41.14634,
+   "lon": -8.6107,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 30,
+   "visit": 30,
+   "hours": "Mo-Su 07:15-18:30",
+   "week": [
+    [
+     [
+      435,
+      1110
+     ]
+    ],
+    [
+     [
+      435,
+      1110
+     ]
+    ],
+    [
+     [
+      435,
+      1110
+     ]
+    ],
+    [
+     [
+      435,
+      1110
+     ]
+    ],
+    [
+     [
+      435,
+      1110
+     ]
+    ],
+    [
+     [
+      435,
+      1110
+     ]
+    ],
+    [
+     [
+      435,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "http://www.igrejacongregados.com",
+   "wikidata": "Q10300949",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Iglesia_de_los_Congregados%2C_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_01.JPG/960px-Iglesia_de_los_Congregados%2C_Oporto%2C_Portugal%2C_2012-05-09%2C_DD_01.JPG",
+    "w": 800,
+    "h": 1278,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Iglesia_de_los_Congregados,_Oporto,_Portugal,_2012-05-09,_DD_01.JPG"
+   }
+  },
+  {
+   "id": "w449722702",
+   "name": {
+    "de": "Museu Militar do Porto",
+    "tr": "Museu Militar do Porto",
+    "en": "Museu Militar do Porto"
+   },
+   "lat": 41.14561,
+   "lon": -8.59498,
+   "cats": [
+    "museum"
+   ],
+   "pop": 58,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.exercito.pt/pt/quem-somos/organizacao/ceme/vceme/dhcm/porto",
+   "wikidata": "Q6940603",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Museu_Militar_Porto.jpg/960px-Museu_Militar_Porto.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "JotaCartas",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museu_Militar_Porto.jpg"
+   }
+  },
+  {
+   "id": "w544594862",
+   "name": {
+    "de": "Casa-oficina António Carneiro",
+    "tr": "Casa Oficina António Carneiro",
+    "en": "Casa-oficina António Carneiro"
+   },
+   "lat": 41.1495,
+   "lon": -8.59388,
+   "cats": [
+    "museum"
+   ],
+   "pop": 50,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:30; PH off",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.cm-porto.pt/cultura/museus-e-arquivos/casa-oficina-antonio-carneiro",
+   "wikidata": "Q9698031",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Casa_Museu_Antonio_Carneiro_by_Henrique_Matos_02.jpg/960px-Casa_Museu_Antonio_Carneiro_by_Henrique_Matos_02.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Henrique Matos",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Casa_Museu_Antonio_Carneiro_by_Henrique_Matos_02.jpg"
+   }
+  },
+  {
+   "id": "w565134856",
+   "name": {
+    "de": "Torre de Pedro-Sem",
+    "tr": "Torre do Palácio dos Terenas",
+    "en": "Torre de Pedro-Sem"
+   },
+   "lat": 41.14904,
+   "lon": -8.62497,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 54,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7826991",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Torre_de_Pedro_Sem.JPG/960px-Torre_de_Pedro_Sem.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Ricardo Coelho",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Torre_de_Pedro_Sem.JPG"
+   }
+  },
+  {
+   "id": "r2880925",
+   "name": {
+    "de": "Casa do Infante",
+    "tr": "Museu Municipal Casa do Infante",
+    "en": "Casa do Infante"
+   },
+   "lat": 41.14072,
+   "lon": -8.61425,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 63,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:30; PH off",
+   "week": [
+    [],
+    [],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.cm-porto.pt/cultura/museus-e-arquivos/casa-do-infante",
+   "wikidata": "Q5047957",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/21/Casa_do_Infante_%28Porto%29.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Manuel de Sousa",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Casa_do_Infante_(Porto).JPG"
+   }
+  },
+  {
+   "id": "r3046626",
+   "name": {
+    "de": "Markthalle Bolhão",
+    "tr": "Mercado do Bolhão",
+    "en": "Bolhão Market"
+   },
+   "lat": 41.14934,
+   "lon": -8.60712,
+   "cats": [
+    "history",
+    "monument",
+    "market",
+    "food"
+   ],
+   "pop": 30,
+   "visit": 45,
+   "hours": "Mo-Sa 08:00-20:00",
+   "week": [
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      1200
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://mercadobolhao.pt/",
+   "wikidata": "Q10328805",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Bolh%C3%A3o2023.jpg/960px-Bolh%C3%A3o2023.jpg",
+    "w": 800,
+    "h": 488,
+    "by": "Petnog",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bolh%C3%A3o2023.jpg"
+   }
+  },
+  {
+   "id": "r20397223",
+   "name": {
+    "de": "Casa-Museu Fernando de Castro",
+    "tr": "Casa-Museu Fernando de Castro",
+    "en": "Casa Museu Fernando de Castro"
+   },
+   "lat": 41.16638,
+   "lon": -8.5959,
+   "cats": [
+    "museum"
+   ],
+   "pop": 56,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://museusoaresdosreis.gov.pt/museu/casa-museu-fernando-de-castro/",
+   "wikidata": "Q19903755",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Casa_Museu_Fernando_de_Castro_02.jpg/960px-Casa_Museu_Fernando_de_Castro_02.jpg",
+    "w": 800,
+    "h": 1422,
+    "by": "Joehawkins",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Casa_Museu_Fernando_de_Castro_02.jpg"
+   }
+  },
+  {
+   "id": "w13621449",
+   "name": {
+    "de": "Parque de Serralves",
+    "tr": "Parque de Serralves",
+    "en": "Serralves Park"
+   },
+   "lat": 41.15729,
+   "lon": -8.6578,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 27,
+   "visit": 60,
+   "hours": "Mo-Fr 10:00-18:00; Sa,Su,PH 10:00-19:00; Apr-Sep: Mo-Fr 10:00-19:00; Apr-Sep: Sa,Su,PH 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.serralves.pt/",
+   "wikidata": "Q10345496",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Casa_e_jardins_de_Serralves_4.jpg/960px-Casa_e_jardins_de_Serralves_4.jpg",
+    "w": 800,
+    "h": 536,
+    "by": "Cssantos",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Casa_e_jardins_de_Serralves_4.jpg"
+   }
+  },
+  {
+   "id": "w198516046",
+   "name": {
+    "de": "Casa-Museu Teixeira Lopes",
+    "tr": "Casa-Museu Teixeira Lopes",
+    "en": "Casa-Museu Teixeira Lopes"
+   },
+   "lat": 41.12876,
+   "lon": -8.61174,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": "Tu-Sa 09:00-12:30,14:00-17:30; Jan 01, May 01, Jun 24, Dec off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.cm-gaia.pt/pt/cidade/cultura/equipamentos-municipais/casa-museu-teixeira-lopes-galerias-diogo-de-macedo/",
+   "wikidata": "Q9698022",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Casa_Museu_Teixeira_Lopes_by_Henrique_Matos_02.jpg/960px-Casa_Museu_Teixeira_Lopes_by_Henrique_Matos_02.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Henrique Matos",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Casa_Museu_Teixeira_Lopes_by_Henrique_Matos_02.jpg"
+   }
+  },
+  {
+   "id": "w211015151",
+   "name": {
+    "de": "Palacete de Belomonte",
+    "tr": "Palacete de Belomonte",
+    "en": "Palacette of Belomonte"
+   },
+   "lat": 41.14251,
+   "lon": -8.61621,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 52,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q7126291",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Palacete_Belomonte_%28Porto%29.JPG/960px-Palacete_Belomonte_%28Porto%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Wikimedia Commons",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Palacete_Belomonte_(Porto).JPG"
+   }
+  },
+  {
+   "id": "w211737428",
+   "name": {
+    "de": "Capela dos Alfaiates",
+    "tr": "Capela dos Alfaiates",
+    "en": "Capela dos Alfaiates"
+   },
+   "lat": 41.14324,
+   "lon": -8.60744,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 27,
+   "visit": 40,
+   "hours": "Mo-Sa 14:00-17:00",
+   "week": [
+    [
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      840,
+      1020
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3818151",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Capela_Alfaiates_%28Porto%29.jpg/960px-Capela_Alfaiates_%28Porto%29.jpg",
+    "w": 800,
+    "h": 1121,
+    "by": "Manuel de Sousa",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Capela_Alfaiates_(Porto).jpg"
+   }
+  },
+  {
+   "id": "w332930928",
+   "name": {
+    "de": "Planetário do Porto;Centro Ciência Viva - Planetário do Porto",
+    "tr": "Planetário do Porto;Centro Ciência Viva - Planetário do Porto",
+    "en": "Planetário do Porto"
+   },
+   "lat": 41.15077,
+   "lon": -8.63847,
+   "cats": [
+    "museum"
+   ],
+   "pop": 27,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://planetario.up.pt/",
+   "wikidata": "Q10350275",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Planetarium_do_Porto.jpg/960px-Planetarium_do_Porto.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Estevoaei",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Planetarium_do_Porto.jpg"
+   }
+  },
+  {
+   "id": "w450874936",
+   "name": {
+    "de": "Jardim Botânico do Porto",
+    "tr": "Jardim Botânico do Porto",
+    "en": "Jardim Botânico do Porto"
+   },
+   "lat": 41.153,
+   "lon": -8.64324,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 56,
+   "visit": 60,
+   "hours": "Mo-Su 09:00-18:00; Apr-Oct: Mo-Su 09:00-19:00; Jan 01,Dec 25 off",
+   "week": [
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
+    [
+     [
+      540,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://mhnc.up.pt/jardim-botanico-do-porto/",
+   "wikidata": "Q10305543",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Jardim_Bot%C3%A2nico_Porto_-_tras.jpg/960px-Jardim_Bot%C3%A2nico_Porto_-_tras.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "JotaCartas",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jardim_Bot%C3%A2nico_Porto_-_tras.jpg"
+   }
+  },
+  {
+   "id": "n8636621244",
+   "name": {
+    "de": "Galeria da Biodiversidade",
+    "tr": "Galeria da Biodiversidade",
+    "en": "Galeria da Biodiversidade"
+   },
+   "lat": 41.15362,
+   "lon": -8.64246,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-13:00,14:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://mhnc.up.pt/galeria-da-biodiversidade/",
+   "wikidata": "Q65163847",
+   "img": null
+  },
+  {
+   "id": "n2087128815",
+   "name": {
+    "de": "Boavista",
+    "tr": "Boavista",
+    "en": "Boavista"
+   },
+   "lat": 41.15765,
+   "lon": -8.6375,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 23,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16501879",
+   "img": null
+  },
+  {
+   "id": "n2469033332",
+   "name": {
+    "de": "Alminhas da Ponte",
+    "tr": "Alminhas da Ponte",
+    "en": "Alminhas da Ponte"
+   },
+   "lat": 41.14071,
+   "lon": -8.61103,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 23,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q665878",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Alminhas_da_Ponte_2024.jpg/960px-Alminhas_da_Ponte_2024.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Joseolgon",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alminhas_da_Ponte_2024.jpg"
+   }
+  },
+  {
+   "id": "n4444158568",
+   "name": {
+    "de": "Carvalhido",
+    "tr": "Carvalhido",
+    "en": "Carvalhido"
+   },
+   "lat": 41.16657,
+   "lon": -8.62659,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 23,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9697962",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Pr_Exercito_Libertador_%28Porto%29.JPG/960px-Pr_Exercito_Libertador_%28Porto%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Manuel de Sousa",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Pr_Exercito_Libertador_(Porto).JPG"
+   }
+  },
+  {
+   "id": "w98836111",
+   "name": {
+    "de": "Jardim do Morro",
+    "tr": "Jardim do Morro",
+    "en": "Jardim do Morro"
+   },
+   "lat": 41.13714,
+   "lon": -8.60923,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 23,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.cm-gaia.pt/pt/cidade/ambiente/parques-de-gaia/jardim-do-morro/",
+   "wikidata": "Q10306339",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Porto_-_Jardim_do_Morro.jpg/960px-Porto_-_Jardim_do_Morro.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "No machine-readable author provided. Barao78 assumed (based on copyright claims)",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Porto_-_Jardim_do_Morro.jpg"
+   }
+  },
+  {
+   "id": "w128828528",
+   "name": {
+    "de": "Igreja da Lapa",
+    "tr": "Igreja da Lapa",
+    "en": "Igreja da Lapa"
+   },
+   "lat": 41.15717,
+   "lon": -8.61202,
+   "cats": [
+    "religion"
+   ],
+   "pop": 23,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.irmandadedalapa.pt/igreja",
+   "wikidata": "Q10300248",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Exterior_of_Igreja_da_Lapa_%28Porto%29_28.jpg/960px-Exterior_of_Igreja_da_Lapa_%28Porto%29_28.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Kent Wang",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_Igreja_da_Lapa_(Porto)_28.jpg"
+   }
+  },
+  {
+   "id": "w155072663",
+   "name": {
+    "de": "Museu Nacional da Imprensa",
+    "tr": "Museu Nacional da Imprensa",
+    "en": "Museu Nacional da Imprensa"
+   },
+   "lat": 41.14341,
+   "lon": -8.57674,
+   "cats": [
+    "museum"
+   ],
+   "pop": 23,
+   "visit": 90,
+   "hours": "off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://museudaimprensa.pt/",
+   "wikidata": "Q10333585",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Revolutionary_machinery_%281142690619%29.jpg/960px-Revolutionary_machinery_%281142690619%29.jpg",
+    "w": 800,
+    "h": 874,
+    "by": "Feliciano Guimarães from Guimarães, Portugal",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Revolutionary_machinery_(1142690619).jpg"
+   }
+  },
+  {
+   "id": "w221052190",
+   "name": {
+    "de": "Igreja de Nossa Senhora da Esperança",
+    "tr": "Igreja de Nossa Senhora da Esperança",
+    "en": "Igreja de Nossa Senhora da Esperança"
+   },
+   "lat": 41.14537,
+   "lon": -8.60242,
+   "cats": [
+    "religion"
+   ],
+   "pop": 23,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10300386",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/PORTO_2025.jpg/960px-PORTO_2025.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "August Dominus",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:PORTO_2025.jpg"
+   }
+  },
+  {
+   "id": "w252061915",
+   "name": {
+    "de": "Igreja de Lordelo do Ouro",
+    "tr": "Igreja de Lordelo do Ouro",
+    "en": "Igreja de São Martinho de Lordelo"
+   },
+   "lat": 41.1534,
+   "lon": -8.64884,
+   "cats": [
+    "religion"
+   ],
+   "pop": 23,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10300788",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Lordelo_do_Ouro-Igreja_de_S._Martinho_de_Lordelo_%282%29.jpg/960px-Lordelo_do_Ouro-Igreja_de_S._Martinho_de_Lordelo_%282%29.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "António Amen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lordelo_do_Ouro-Igreja_de_S._Martinho_de_Lordelo_(2).jpg"
+   }
+  },
+  {
+   "id": "w285895319",
+   "name": {
+    "de": "Capela do Sagrado Coração",
+    "tr": "Capela do Sagrado Coração",
+    "en": "Capela do Divino Coração de Jesus"
+   },
+   "lat": 41.15329,
+   "lon": -8.61182,
+   "cats": [
+    "history",
+    "religion"
+   ],
+   "pop": 23,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q29075095",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Capela_do_Divino_Cora%C3%A7%C3%A3o_de_Jesus_22.jpg/960px-Capela_do_Divino_Cora%C3%A7%C3%A3o_de_Jesus_22.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Kent Wang",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Capela_do_Divino_Cora%C3%A7%C3%A3o_de_Jesus_22.jpg"
+   }
+  },
+  {
+   "id": "w332479859",
+   "name": {
+    "de": "Antigo Externato Marista",
+    "tr": "Antigo Externato Marista",
+    "en": "College of the Marists"
+   },
+   "lat": 41.16004,
+   "lon": -8.63957,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 47,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5150419",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Antigo_Colegio_Maristas_%28Porto%29.JPG/960px-Antigo_Colegio_Maristas_%28Porto%29.JPG",
+    "w": 800,
+    "h": 549,
+    "by": "Manuel de Sousa",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Antigo_Colegio_Maristas_(Porto).JPG"
+   }
+  },
+  {
+   "id": "w391839915",
+   "name": {
+    "de": "Igreja do Senhor do Bonfim",
+    "tr": "Igreja do Senhor do Bonfim",
+    "en": "Igreja Matriz do Bonfim"
+   },
+   "lat": 41.15151,
+   "lon": -8.59301,
+   "cats": [
+    "religion"
+   ],
+   "pop": 23,
+   "visit": 30,
+   "hours": "Mo-Sa 08:00-12:00,14:00-19:00; Su 08:00-13:00,18:00-20:00; PH 18:00-20:00",
+   "week": [
+    [
+     [
+      480,
+      720
+     ],
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      1080,
+      1200
+     ]
+    ],
+    [
+     [
+      480,
+      720
+     ],
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      720
+     ],
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      720
+     ],
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      720
+     ],
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      780
+     ],
+     [
+      1080,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10300136",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/39/Igreja_Bonfim_by_Henrique_Matos_01.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Henrique Matos",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Igreja_Bonfim_by_Henrique_Matos_01.jpg"
+   }
+  },
+  {
+   "id": "w1079535206",
+   "name": {
+    "de": "Cais de Gaia",
+    "tr": "Cais de Gaia",
+    "en": "Gaia Wharf"
+   },
+   "lat": 41.13786,
+   "lon": -8.61545,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 23,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1025982",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Cais_de_Gaia_1.JPG/960px-Cais_de_Gaia_1.JPG",
+    "w": 800,
+    "h": 534,
+    "by": "Manuel de Sousa",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Cais_de_Gaia_1.JPG"
+   }
+  },
+  {
+   "id": "n2206214891",
+   "name": {
+    "de": "Museu de Arte Sacra e Arqueologia",
+    "tr": "Museu de Arte Sacra e Arqueologia",
+    "en": "Museu de Arte Sacra e Arqueologia"
+   },
+   "lat": 41.14223,
+   "lon": -8.61257,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Sa 10:00-13:00, 14:00-18:00; PH off; Mo 10:00-17:00; Tu-Fr 09:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.diocese-porto.pt/pt/museu-de-arte-sacra-e-arqueologia/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2300922870",
+   "name": {
+    "de": "Fontaínhas",
+    "tr": "Fontaínhas",
+    "en": "Fontainhas"
+   },
+   "lat": 41.14292,
+   "lon": -8.60163,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 19,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10283281",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Porto_DSC_0016_%2816846499577%29.jpg/960px-Porto_DSC_0016_%2816846499577%29.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "Laszlo Daroczy from Miskolc, Hungary",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Porto_DSC_0016_(16846499577).jpg"
+   }
+  },
+  {
+   "id": "n2729914235",
+   "name": {
+    "de": "Museu de História Natural e da Ciência da Universidade do Porto - Polo Central",
+    "tr": "Museu de História Natural e da Ciência da Universidade do Porto - Polo Central",
+    "en": "Museu de História Natural e da Ciência da Universidade do Porto - Polo Central"
+   },
+   "lat": 41.14617,
+   "lon": -8.61584,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-13:00,14:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://mhnc.up.pt/polo-central/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3396197687",
+   "name": {
+    "de": "Casa-Museu Engenheiro António de Almeida",
+    "tr": "Casa-Museu Engenheiro António de Almeida",
+    "en": "Casa-Museu Engenheiro António de Almeida"
+   },
+   "lat": 41.16189,
+   "lon": -8.64028,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.feaa.pt/Inicio.aspx",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4444158578",
+   "name": {
+    "de": "Antas",
+    "tr": "Antas",
+    "en": "Antas (Porto)"
+   },
+   "lat": 41.16068,
+   "lon": -8.59239,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 19,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16490914",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Antas_01.jpg/960px-Antas_01.jpg",
+    "w": 800,
+    "h": 539,
+    "by": "Nelson Alexandre Rocha",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Antas_01.jpg"
+   }
+  },
+  {
+   "id": "n4553102628",
+   "name": {
+    "de": "Museu do Centro Hospitalar do Porto",
+    "tr": "Museu do Centro Hospitalar do Porto",
+    "en": "Museu do Centro Hospitalar do Porto"
+   },
+   "lat": 41.14679,
+   "lon": -8.61818,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Mo-Fr 09:00-17:00; PH off",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://museu.chporto.pt/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4573901003",
+   "name": {
+    "de": "Bessa",
+    "tr": "Bessa",
+    "en": "Bessa"
+   },
+   "lat": 41.16457,
+   "lon": -8.64258,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 19,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9655709",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Est%C3%A1dio_do_Bessa_-_Porto_-_Portugal_%28383709780%29.jpg",
+    "w": 800,
+    "h": 1073,
+    "by": "Vitor Oliveira from Torres Vedras, PORTUGAL",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_do_Bessa_-_Porto_-_Portugal_(383709780).jpg"
+   }
+  },
+  {
+   "id": "n4703885869",
+   "name": {
+    "de": "Museu da Farmácia",
+    "tr": "Museu da Farmácia",
+    "en": "Museu da Farmácia"
+   },
+   "lat": 41.17513,
+   "lon": -8.64545,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-18:00; Sa 14:00-18:00; Dec 24 off; Dec 31 off",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      840,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.museudafarmacia.pt",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n5292435759",
+   "name": {
+    "de": "Antigo Local do Castelo de Gaia",
+    "tr": "Gaia Kalesi",
+    "en": "Castelo de Gaia"
+   },
+   "lat": 41.13964,
+   "lon": -8.62441,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 19,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9705209",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Porto_%2852686172808%29.jpg/960px-Porto_%2852686172808%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Erik Cooper from Chicago, United Stats",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Porto_(52686172808).jpg"
+   }
+  },
+  {
+   "id": "n6303892985",
+   "name": {
+    "de": "Museu Judiciário do Tribunal da Relação do Porto",
+    "tr": "Museu Judiciário do Tribunal da Relação do Porto",
+    "en": "Judiciary Museum of Oporto Appeal Court"
+   },
+   "lat": 41.14542,
+   "lon": -8.61778,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Mo-Fr 09:00-12:30,13:30-17:00",
+   "week": [
+    [
+     [
+      540,
+      750
+     ],
+     [
+      810,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      750
+     ],
+     [
+      810,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      750
+     ],
+     [
+      810,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      750
+     ],
+     [
+      810,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      750
+     ],
+     [
+      810,
+      1020
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.trp.pt/museu-judiciario",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6509362456",
+   "name": {
+    "de": "Arca de Água de Mijavelhas",
+    "tr": "Arca de Água de Mijavelhas",
+    "en": "Arca de Água de Mijavelhas"
+   },
+   "lat": 41.14862,
+   "lon": -8.59857,
+   "cats": [
+    "history"
+   ],
+   "pop": 19,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9627569",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Arca_de_%C3%81gua_de_Mijavelhas_%282%29.jpg/960px-Arca_de_%C3%81gua_de_Mijavelhas_%282%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Joseolgon",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arca_de_%C3%81gua_de_Mijavelhas_(2).jpg"
+   }
+  },
+  {
+   "id": "n6661619777",
+   "name": {
+    "de": "Museu de Anatomia Professor Nuno Grande",
+    "tr": "Museu de Anatomia Professor Nuno Grande",
+    "en": "Museu de Anatomia Professor Nuno Grande"
+   },
+   "lat": 41.14744,
+   "lon": -8.62435,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Mo-Fr 09:00-17:00",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://sigarra.up.pt/icbas/pt/uni_geral.unidade_view?pv_unidade=140",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6680293304",
+   "name": {
+    "de": "Liga dos Combatentes - Núcleo Museológico do Porto",
+    "tr": "Liga dos Combatentes - Núcleo Museológico do Porto",
+    "en": "Liga dos Combatentes - Núcleo Museológico do Porto"
+   },
+   "lat": 41.14763,
+   "lon": -8.60426,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Mo-Fr 09:00-17:00; Jan 01 off; May 01 off; Dec 25 off",
+   "week": [
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.ligacombatentes.org/museu-do-nucleo-do-porto/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n9183200419",
+   "name": {
+    "de": "Wine Museum",
+    "tr": "Wine Museum",
+    "en": "World of Wine"
+   },
+   "lat": 41.13474,
+   "lon": -8.61435,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.wow.pt/museums/the-wine-experience",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n9383752618",
+   "name": {
+    "de": "The Chocolate Experience by 20|20",
+    "tr": "The Chocolate Experience by 20|20",
+    "en": "The Chocolate Experience by 20|20"
+   },
+   "lat": 41.13624,
+   "lon": -8.61353,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.wow.pt/en/the-chocolate-experience-chocolate-and-cacao-museum",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n9429130947",
+   "name": {
+    "de": "Museu da Faculdade de Belas Artes da Universidade do Porto",
+    "tr": "Museu da Faculdade de Belas Artes da Universidade do Porto",
+    "en": "Museu da Faculdade de Belas Artes da Universidade do Porto"
+   },
+   "lat": 41.14534,
+   "lon": -8.60022,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Mo-Fr 09:30-13:00,14:00-18:00",
+   "week": [
+    [
+     [
+      570,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      780
+     ],
+     [
+      840,
+      1080
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://visitporto.travel/pt-PT/poi/5cd04b52f979e000011cf7d4/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n9560987717",
+   "name": {
+    "de": "Casa do Cinema Manoel de Oliveira",
+    "tr": "Casa do Cinema Manoel de Oliveira",
+    "en": "Casa do Cinema Manoel de Oliveira"
+   },
+   "lat": 41.15899,
+   "lon": -8.65525,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Mo-Fr 10:00-18:00; Sa,Su,PH 10:00-19:00; Apr-Sep: Mo-Fr 10:00-19:00; Apr-Sep: Sa,Su,PH 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.serralves.pt/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n11367589672",
+   "name": {
+    "de": "Museu da 1ª Demarcação",
+    "tr": "Museu da 1ª Demarcação",
+    "en": "Museu da 1ª Demarcação"
+   },
+   "lat": 41.13666,
+   "lon": -8.61854,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Tu-Fr 10:30-18:30; Sa,Su 11:00-13:00,14:00-18:30",
+   "week": [
+    [],
+    [
+     [
+      630,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      1110
+     ]
+    ],
+    [
+     [
+      660,
+      780
+     ],
+     [
+      840,
+      1110
+     ]
+    ],
+    [
+     [
+      660,
+      780
+     ],
+     [
+      840,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://museurealcompanhiavelha.pt/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n11409469424",
+   "name": {
+    "de": "Neonia",
+    "tr": "Neonia",
+    "en": "Neonia"
+   },
+   "lat": 41.14845,
+   "lon": -8.61452,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://neonia.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n11423692437",
+   "name": {
+    "de": "Museu do Sexo",
+    "tr": "Museu do Sexo",
+    "en": "Museum of Sex"
+   },
+   "lat": 41.15133,
+   "lon": -8.61835,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://sexmuseumportugal.com",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12276956390",
+   "name": {
+    "de": "Biblioteca Sonora",
+    "tr": "Biblioteca Sonora",
+    "en": "Biblioteca Sonora"
+   },
+   "lat": 41.14591,
+   "lon": -8.60159,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Mo,Sa 10:00-18:00; Tu-Fr 09:30-19:30",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      570,
+      1170
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://museudoporto.pt/estacao/biblioteca-sonora/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n12999482370",
+   "name": {
+    "de": "Feira da Vandoma",
+    "tr": "Feira da Vandoma",
+    "en": "Feira da Vandoma"
+   },
+   "lat": 41.16993,
+   "lon": -8.57714,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 19,
+   "visit": 45,
+   "hours": "Sa 08:00-13:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      480,
+      780
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "https://comercioturismo.cm-porto.pt/feiras-e-mercados/feira-da-vandoma",
+   "wikidata": "Q10280866",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Porto_DSC_0016_%2816846499577%29.jpg/960px-Porto_DSC_0016_%2816846499577%29.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "Laszlo Daroczy from Miskolc, Hungary",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Porto_DSC_0016_(16846499577).jpg"
+   }
+  },
+  {
+   "id": "n13034419925",
+   "name": {
+    "de": "Museu do Instituto Superior de Engenharia do Porto",
+    "tr": "Museu do Instituto Superior de Engenharia do Porto",
+    "en": "Museu do Instituto Superior de Engenharia do Porto"
+   },
+   "lat": 41.17894,
+   "lon": -8.60686,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Mo-Fr 09:30-12:30,14:00-17:00; PH off",
+   "week": [
+    [
+     [
+      570,
+      750
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [],
+    [
+     [
+      570,
+      750
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      750
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      570,
+      750
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www2.isep.ipp.pt/museu/index.php?page=inicio",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13354128950",
+   "name": {
+    "de": "Museu PortoCartoon",
+    "tr": "Museu PortoCartoon",
+    "en": "Museu PortoCartoon"
+   },
+   "lat": 41.14271,
+   "lon": -8.61474,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Mo-Su 09:30-18:30",
+   "week": [
+    [
+     [
+      570,
+      1110
+     ]
+    ],
+    [
+     [
+      570,
+      1110
+     ]
+    ],
+    [
+     [
+      570,
+      1110
+     ]
+    ],
+    [
+     [
+      570,
+      1110
+     ]
+    ],
+    [
+     [
+      570,
+      1110
+     ]
+    ],
+    [
+     [
+      570,
+      1110
+     ]
+    ],
+    [
+     [
+      570,
+      1110
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://portocartoon.com/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n14392359701",
+   "name": {
+    "de": "Vintage Cameras Porto - Museum & Shop",
+    "tr": "Vintage Cameras Porto - Museum & Shop",
+    "en": "Vintage Cameras Porto - Museum & Shop"
+   },
+   "lat": 41.14881,
+   "lon": -8.60839,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.vintagecamerasporto.com",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w13797641",
+   "name": {
+    "de": "Jardim de Arca d'Água",
+    "tr": "Jardim de Arca d'Água",
+    "en": "Jardim de Arca d'Água"
+   },
+   "lat": 41.17185,
+   "lon": -8.61196,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://ambiente.cm-porto.pt/parques-e-jardins/jardim-de-arca-d-agua-1",
+   "wikidata": "Q10296114",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Pr_9_Abril2_%28Porto%29.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Manuel de Sousa",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Pr_9_Abril2_(Porto).JPG"
+   }
+  },
+  {
+   "id": "w27292664",
+   "name": {
+    "de": "Igreja de Santo António das Antas",
+    "tr": "Igreja de Santo António das Antas",
+    "en": "Parish Church of Saint Anthony of Antas"
+   },
+   "lat": 41.1643,
+   "lon": -8.58996,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q106545866",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Oporto_%28Portugal%29_%2825644001904%29.jpg/960px-Oporto_%28Portugal%29_%2825644001904%29.jpg",
+    "w": 800,
+    "h": 968,
+    "by": "Jose A.",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Oporto_(Portugal)_(25644001904).jpg"
+   }
+  },
+  {
+   "id": "w35413298",
+   "name": {
+    "de": "Jardim da Praça da Corujeira",
+    "tr": "Jardim da Praça da Corujeira",
+    "en": "Jardim da Praça da Corujeira"
+   },
+   "lat": 41.15733,
+   "lon": -8.5792,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10306235",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/31/Praca_da_Corujeira_Porto.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Henrique Matos",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Praca_da_Corujeira_Porto.jpg"
+   }
+  },
+  {
+   "id": "w35540964",
+   "name": {
+    "de": "Parque do Covelo",
+    "tr": "Parque do Covelo",
+    "en": "Parque do Covelo"
+   },
+   "lat": 41.16738,
+   "lon": -8.60463,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": "07:00-20:00",
+   "week": [
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://ambiente.cm-porto.pt/parques-e-jardins/parque-do-covelo",
+   "wikidata": "Q10356386",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Parque_infantil_da_Quinta_do_Covelo.jpg/960px-Parque_infantil_da_Quinta_do_Covelo.jpg",
+    "w": 800,
+    "h": 212,
+    "by": "Nelson Rocha from Portugal",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parque_infantil_da_Quinta_do_Covelo.jpg"
+   }
+  },
+  {
+   "id": "w40651360",
+   "name": {
+    "de": "Parque da Pasteleira",
+    "tr": "Parque da Pasteleira",
+    "en": "Parque da Pasteleira"
+   },
+   "lat": 41.15173,
+   "lon": -8.65877,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": "Apr-Sep Mo-Su 07:00-23:00; Oct-Mar Mo-Su 07:00-20:00",
+   "week": [
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ],
+    [
+     [
+      420,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://ambiente.cm-porto.pt/parques-e-jardins/parque-da-pasteleira-1",
+   "wikidata": "Q10345387",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Pasteleira.jpg",
+    "w": 800,
+    "h": 601,
+    "by": "Ângela",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pasteleira.jpg"
+   }
+  },
+  {
+   "id": "w99016373",
+   "name": {
+    "de": "Jardim Soares dos Reis",
+    "tr": "Jardim Soares dos Reis",
+    "en": "Jardim Soares dos Reis"
+   },
+   "lat": 41.12302,
+   "lon": -8.61248,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10306315",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Caminho_no_Parque_da_Cidade.JPG/960px-Caminho_no_Parque_da_Cidade.JPG",
+    "w": 800,
+    "h": 531,
+    "by": "Joseolgon",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Caminho_no_Parque_da_Cidade.JPG"
+   }
+  },
+  {
+   "id": "w107430879",
+   "name": {
+    "de": "Jardim de Carrilho Videira",
+    "tr": "Jardim de Carrilho Videira",
+    "en": "Jardim do Carregal"
+   },
+   "lat": 41.14825,
+   "lon": -8.61901,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://ambiente.cm-porto.pt/parques-e-jardins/jardim-do-carregal",
+   "wikidata": "Q10306324",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Porto_%28Portugal%29_%2822428999952%29.jpg/960px-Porto_%28Portugal%29_%2822428999952%29.jpg",
+    "w": 800,
+    "h": 577,
+    "by": "Jose A.",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Porto_(Portugal)_(22428999952).jpg"
+   }
+  },
+  {
+   "id": "w128248156",
+   "name": {
+    "de": "Mercado do Bom Sucesso",
+    "tr": "Mercado do Bom Sucesso",
+    "en": "Mercado do Bom Sucesso"
+   },
+   "lat": 41.15582,
+   "lon": -8.62905,
+   "cats": [
+    "market",
+    "food"
+   ],
+   "pop": 19,
+   "visit": 45,
+   "hours": "Mo-Th,Su,PH 08:00-23:00; Fr-Sa 08:00-24:00",
+   "week": [
+    [
+     [
+      480,
+      1380
+     ]
+    ],
+    [
+     [
+      480,
+      1380
+     ]
+    ],
+    [
+     [
+      480,
+      1380
+     ]
+    ],
+    [
+     [
+      480,
+      1380
+     ]
+    ],
+    [
+     [
+      480,
+      1440
+     ]
+    ],
+    [
+     [
+      480,
+      1440
+     ]
+    ],
+    [
+     [
+      480,
+      1380
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mercadobomsucesso.pt/",
+   "wikidata": "Q10328807",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Mercado_do_Bom_Sucesso_3004.jpg/960px-Mercado_do_Bom_Sucesso_3004.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Manuelvbotelho",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mercado_do_Bom_Sucesso_3004.jpg"
+   }
+  },
+  {
+   "id": "w157276832",
+   "name": {
+    "de": "Jardim da Pena",
+    "tr": "Jardim da Pena",
+    "en": "Jardim da Pena"
+   },
+   "lat": 41.15102,
+   "lon": -8.63021,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10306244",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Jardim_da_Pena_palmeira.jpg/960px-Jardim_da_Pena_palmeira.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Maria Lemos",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jardim_da_Pena_palmeira.jpg"
+   }
+  },
+  {
+   "id": "w182519924",
+   "name": {
+    "de": "Quinta do Viso",
+    "tr": "Quinta do Viso",
+    "en": "Quinta de São Gens"
+   },
+   "lat": 41.1844,
+   "lon": -8.64506,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10356373",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/19/Quinta_S_Gens_%28Matosinhos%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wikimedia Commons",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Quinta_S_Gens_(Matosinhos).jpg"
+   }
+  },
+  {
+   "id": "w198456545",
+   "name": {
+    "de": "Igreja do Corpo Santo de Massarelos",
+    "tr": "Igreja do Corpo Santo de Massarelos",
+    "en": "Igreja do Corpo Santo de Massarelos"
+   },
+   "lat": 41.1459,
+   "lon": -8.63049,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10300037",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Igreja_de_Massareios_%2813984031026%29.jpg/960px-Igreja_de_Massareios_%2813984031026%29.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "jad99 from Graz, Austria",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Igreja_de_Massareios_(13984031026).jpg"
+   }
+  },
+  {
+   "id": "w216202560",
+   "name": {
+    "de": "Igreja de São Pedro de Miragaia",
+    "tr": "Igreja de São Pedro de Miragaia",
+    "en": "Igreja de São Pedro de Miragaia"
+   },
+   "lat": 41.14289,
+   "lon": -8.61968,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10300835",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Igreja_de_S%C3%A3o_Pedro_de_Miragaia_55.jpg/960px-Igreja_de_S%C3%A3o_Pedro_de_Miragaia_55.jpg",
+    "w": 800,
+    "h": 800,
+    "by": "Kent Wang",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Igreja_de_S%C3%A3o_Pedro_de_Miragaia_55.jpg"
+   }
+  },
+  {
+   "id": "w226082931",
+   "name": {
+    "de": "Igreja do Santíssimo Sacramento",
+    "tr": "Igreja do Santíssimo Sacramento",
+    "en": "Igreja do Santíssimo Sacramento"
+   },
+   "lat": 41.15797,
+   "lon": -8.63574,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10300937",
+   "img": null
+  },
+  {
+   "id": "w227716463",
+   "name": {
+    "de": "Igreja de Nossa Senhora da Conceição",
+    "tr": "Igreja de Nossa Senhora da Conceição",
+    "en": "Igreja de Nossa Senhora da Conceição"
+   },
+   "lat": 41.16141,
+   "lon": -8.60585,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q106545874",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Igreja_de_Nossa_Senhora_da_Concei%C3%A7%C3%A3o_%28Porto%29.jpg/960px-Igreja_de_Nossa_Senhora_da_Concei%C3%A7%C3%A3o_%28Porto%29.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Cocacolalover",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Igreja_de_Nossa_Senhora_da_Concei%C3%A7%C3%A3o_(Porto).jpg"
+   }
+  },
+  {
+   "id": "w267026306",
+   "name": {
+    "de": "Igreja Evangélica Metodista do Mirante",
+    "tr": "Igreja Evangélica Metodista do Mirante",
+    "en": "Igreja do Mirante"
+   },
+   "lat": 41.15169,
+   "lon": -8.61496,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.mirante.pt",
+   "wikidata": "Q19709783",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Igreja_Evangelica_Metodista_do_Mirante_05.JPG/960px-Igreja_Evangelica_Metodista_do_Mirante_05.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "MariaCartas",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Igreja_Evangelica_Metodista_do_Mirante_05.JPG"
+   }
+  },
+  {
+   "id": "w290575169",
+   "name": {
+    "de": "Capela da Senhora da Boa Hora",
+    "tr": "Capela de Fradelos",
+    "en": "Capela da Senhora da Boa Hora"
+   },
+   "lat": 41.15234,
+   "lon": -8.60633,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": "Mo-Fr 07:30-12:00,17:00-19:00; Sa 09:30-12:00; Su 10:00-12:00",
+   "week": [
+    [
+     [
+      450,
+      720
+     ],
+     [
+      1020,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      720
+     ],
+     [
+      1020,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      720
+     ],
+     [
+      1020,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      720
+     ],
+     [
+      1020,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      720
+     ],
+     [
+      1020,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      720
+     ]
+    ],
+    [
+     [
+      600,
+      720
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q17390199",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Exterior_of_Capela_de_Nossa_Senhora_da_Boa_Hora_de_Fradelos_14.jpg/960px-Exterior_of_Capela_de_Nossa_Senhora_da_Boa_Hora_de_Fradelos_14.jpg",
+    "w": 800,
+    "h": 1000,
+    "by": "Kent Wang",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_Capela_de_Nossa_Senhora_da_Boa_Hora_de_Fradelos_14.jpg"
+   }
+  },
+  {
+   "id": "w381422102",
+   "name": {
+    "de": "Igreja de Santa Maria de Campanhã",
+    "tr": "Igreja de Santa Maria de Campanhã",
+    "en": "Igreja de Santa Maria de Campanhã"
+   },
+   "lat": 41.15438,
+   "lon": -8.57351,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10300322",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Igreja_de_Campanha.jpg",
+    "w": 800,
+    "h": 965,
+    "by": "Henrique Matos",
+    "lic": "CC BY 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Igreja_de_Campanha.jpg"
+   }
+  },
+  {
+   "id": "w386286204",
+   "name": {
+    "de": "Capela do Senhor e Senhora da Ajuda",
+    "tr": "Capela do Senhor e Senhora da Ajuda",
+    "en": "Capela do Senhor e Senhora da Ajuda"
+   },
+   "lat": 41.14879,
+   "lon": -8.65543,
+   "cats": [
+    "religion"
+   ],
+   "pop": 19,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9696141",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Senhor_e_Senhora_da_Ajuda-02.jpg/960px-Senhor_e_Senhora_da_Ajuda-02.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "JotaCartas",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Senhor_e_Senhora_da_Ajuda-02.jpg"
+   }
+  },
+  {
+   "id": "w441811483",
+   "name": {
+    "de": "Bairro do Cerco do Porto",
+    "tr": "Bairro do Cerco do Porto",
+    "en": "Bairro do Cerco"
+   },
+   "lat": 41.15991,
+   "lon": -8.56937,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 19,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9643878",
+   "img": null
+  },
+  {
+   "id": "w468263627",
+   "name": {
+    "de": "Parque da Lavandeira",
+    "tr": "Parque da Lavandeira",
+    "en": "Parque da Lavandeira"
+   },
+   "lat": 41.1205,
+   "lon": -8.59371,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": "Apr-Sep Mo-Su 07:00-20:00; Oct-Mar Mo-Su 07:00-18:00; Oct-Mar Mo-Su 17:00-18:00 closed",
+   "week": [
+    [
+     [
+      420,
+      1020
+     ]
+    ],
+    [
+     [
+      420,
+      1020
+     ]
+    ],
+    [
+     [
+      420,
+      1020
+     ]
+    ],
+    [
+     [
+      420,
+      1020
+     ]
+    ],
+    [
+     [
+      420,
+      1020
+     ]
+    ],
+    [
+     [
+      420,
+      1020
+     ]
+    ],
+    [
+     [
+      420,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://parquebiologico.pt/parque-da-lavandeira",
+   "wikidata": "Q10345437",
+   "img": null
+  },
+  {
+   "id": "w474858417",
+   "name": {
+    "de": "Parque das Águas",
+    "tr": "Parque das Águas",
+    "en": "Parque das Águas"
+   },
+   "lat": 41.14364,
+   "lon": -8.59083,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": "Mo-Fr 10:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://portowatercity.aguasdoporto.pt/pt/parque-das-aguas/",
+   "wikidata": "Q10345494",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Lago_de_nen%C3%BAfarres.jpg/960px-Lago_de_nen%C3%BAfarres.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Ugo.sou",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Lago_de_nen%C3%BAfarres.jpg"
+   }
+  },
+  {
+   "id": "w487977825",
+   "name": {
+    "de": "Casa da cultura da Câmara Municipal de Gaia",
+    "tr": "Casa da cultura da Câmara Municipal de Gaia",
+    "en": "Casa da cultura da Câmara Municipal de Gaia"
+   },
+   "lat": 41.13314,
+   "lon": -8.60785,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://casacultura.webnode.pt/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w545037301",
+   "name": {
+    "de": "Fundação Escultor José Rodrigues",
+    "tr": "Fundação Escultor José Rodrigues",
+    "en": "Fundação Escultor José Rodrigues"
+   },
+   "lat": 41.15653,
+   "lon": -8.60595,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w577312612",
+   "name": {
+    "de": "Centro Interpretativo do Património da Afurada",
+    "tr": "Centro Interpretativo do Património da Afurada",
+    "en": "Centro Interpretativo do Património da Afurada"
+   },
+   "lat": 41.14351,
+   "lon": -8.64694,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-12:30,13:30-18:00",
+   "week": [
+    [
+     [
+      600,
+      750
+     ],
+     [
+      810,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      750
+     ],
+     [
+      810,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      750
+     ],
+     [
+      810,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      750
+     ],
+     [
+      810,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      750
+     ],
+     [
+      810,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      750
+     ],
+     [
+      810,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      750
+     ],
+     [
+      810,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://parquebiologico.pt/centro-interpretativo-do-patrimonio-da-afurada",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w621569208",
+   "name": {
+    "de": "Parque de São Roque",
+    "tr": "Parque de São Roque",
+    "en": "Parque de São Roque"
+   },
+   "lat": 41.15907,
+   "lon": -8.58829,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": "Apr-Sep Mo-Su 08:00-20:00; Oct-Mar Mo-Su 08:00-19:00",
+   "week": [
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ],
+    [
+     [
+      480,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://ambiente.cm-porto.pt/parques-e-jardins/parque-de-s-roque-2",
+   "wikidata": "Q10345497",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Hedge_maze_in_Parque_de_S%C3%A3o_Roque_da_Lameira_11.jpg/960px-Hedge_maze_in_Parque_de_S%C3%A3o_Roque_da_Lameira_11.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Kent Wang",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hedge_maze_in_Parque_de_S%C3%A3o_Roque_da_Lameira_11.jpg"
+   }
+  },
+  {
+   "id": "w670019582",
+   "name": {
+    "de": "Quinta de Baixo",
+    "tr": "Quinta de Baixo",
+    "en": "Quinta de Baixo"
+   },
+   "lat": 41.14378,
+   "lon": -8.58944,
+   "cats": [
+    "museum"
+   ],
+   "pop": 19,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w975011808",
+   "name": {
+    "de": "Bairro Cooperativa 'O Lar Familiar'",
+    "tr": "Bairro Cooperativa 'O Lar Familiar'",
+    "en": "Bairro da Cooperativa \"O Lar Familiar\""
+   },
+   "lat": 41.15987,
+   "lon": -8.65223,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 19,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9643775",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Bairro_da_Cooperativa_%22O_Lar_Familiar%22_01.jpg/960px-Bairro_da_Cooperativa_%22O_Lar_Familiar%22_01.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Ricardo Saraiva de Almeida",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bairro_da_Cooperativa_%22O_Lar_Familiar%22_01.jpg"
+   }
+  },
+  {
+   "id": "w1324946475",
+   "name": {
+    "de": "Baixa do Porto",
+    "tr": "Baixa do Porto",
+    "en": "Porto City Centre"
+   },
+   "lat": 41.15052,
+   "lon": -8.61221,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 19,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q16496268",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/OPORTO%2C_PORTUGAL_%2817122764052%29.jpg/960px-OPORTO%2C_PORTUGAL_%2817122764052%29.jpg",
+    "w": 800,
+    "h": 539,
+    "by": "Marcello Saponaro from Bergamo, Italia",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:OPORTO,_PORTUGAL_(17122764052).jpg"
+   }
+  },
+  {
+   "id": "r20418883",
+   "name": {
+    "de": "Quinta de Bonjóia",
+    "tr": "Quinta de Bonjóia",
+    "en": "Casa e Quinta de Bonjóia"
+   },
+   "lat": 41.15218,
+   "lon": -8.57781,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": "Mo-Su 07:00-19:00",
+   "week": [
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ],
+    [
+     [
+      420,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://ambiente.cm-porto.pt/parques-e-jardins/quinta-de-bonjoia",
+   "wikidata": "Q10356317",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Casa_de_Bonjoia-1.jpg/960px-Casa_de_Bonjoia-1.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "António Amen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Casa_de_Bonjoia-1.jpg"
+   }
+  },
+  {
+   "id": "r20425072",
+   "name": {
+    "de": "Parque Oriental da cidade do Porto",
+    "tr": "Parque Oriental da cidade do Porto",
+    "en": "Parque Oriental da Cidade do Porto"
+   },
+   "lat": 41.15411,
+   "lon": -8.57063,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://ambiente.cm-porto.pt/parques-e-jardins/parque-da-cidade-oriental",
+   "wikidata": "Q10345279",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Porto_%2854221233351%29.jpg/960px-Porto_%2854221233351%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Sergei Gussev",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Porto_(54221233351).jpg"
+   }
+  },
+  {
+   "id": "w548346478",
+   "name": {
+    "de": "Casa e Jardim do Campo Pequeno",
+    "tr": "Casa e Jardim do Campo Pequeno",
+    "en": "Casa e Jardim do Campo Pequeno"
+   },
+   "lat": 41.15149,
+   "lon": -8.62282,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 16,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20986719",
+   "img": null
+  },
+  {
+   "id": "w13531471",
+   "name": {
+    "de": "Jardim da Praça de Mouzinho de Albuquerque",
+    "tr": "Jardim da Praça de Mouzinho de Albuquerque",
+    "en": "Jardim da Praça de Mouzinho de Albuquerque"
+   },
+   "lat": 41.15792,
+   "lon": -8.62911,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 14,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://ambiente.cm-porto.pt/parques-e-jardins/rotunda-da-boavista-praca-mouzinho-de-albuquerque",
+   "wikidata": "Q10306255",
+   "img": null
+  },
+  {
+   "id": "w215304932",
+   "name": {
+    "de": "Campo dos Mártires da Pátria",
+    "tr": "Campo dos Mártires da Pátria",
+    "en": "Mártires da Pátria square"
+   },
+   "lat": 41.14566,
+   "lon": -8.61654,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 12,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q64934670",
+   "img": null
+  },
+  {
+   "id": "w801677401",
+   "name": {
+    "de": "Bairro dos Poetas",
+    "tr": "Bairro dos Poetas",
+    "en": "Bairro dos Poetas"
+   },
+   "lat": 41.15593,
+   "lon": -8.63939,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10292597",
+   "img": null
+  },
+  {
+   "id": "n1804497644",
+   "name": {
+    "de": "Miradouro da Escarpa",
+    "tr": "Miradouro da Escarpa",
+    "en": "Miradouro da Escarpa"
+   },
+   "lat": 41.13973,
+   "lon": -8.60215,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2319986838",
+   "name": {
+    "de": "Miradouro da Muralha Fernandina",
+    "tr": "Miradouro da Muralha Fernandina",
+    "en": "Miradouro da Muralha Fernandina"
+   },
+   "lat": 41.14125,
+   "lon": -8.60964,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": "off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2319986841",
+   "name": {
+    "de": "Ponte Luiz I",
+    "tr": "Miradouro Ponte Luiz I",
+    "en": "Ponte Luiz I"
+   },
+   "lat": 41.13965,
+   "lon": -8.60934,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2488756629",
+   "name": {
+    "de": "Miradouro da Bandeirinha da Saúde",
+    "tr": "Miradouro da Bandeirinha da Saúde",
+    "en": "Miradouro da Bandeirinha da Saúde"
+   },
+   "lat": 41.1444,
+   "lon": -8.62205,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n2702399261",
+   "name": {
+    "de": "Miradouro de Gramido",
+    "tr": "Miradouro de Gramido",
+    "en": "Miradouro de Gramido"
+   },
+   "lat": 41.13352,
+   "lon": -8.56996,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n3995965081",
+   "name": {
+    "de": "Pelourinho de Vila Nova de Gaia",
+    "tr": "Pelourinho de Vila Nova de Gaia",
+    "en": "Pelourinho de Vila Nova de Gaia"
+   },
+   "lat": 41.13747,
+   "lon": -8.61982,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q96906100",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Pelourinho_de_Vila_Nova_de_Gaia_01.jpg/960px-Pelourinho_de_Vila_Nova_de_Gaia_01.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Ricardo Saraiva de Almeida",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pelourinho_de_Vila_Nova_de_Gaia_01.jpg"
+   }
+  },
+  {
+   "id": "n4346835519",
+   "name": {
+    "de": "Miradouro de Santa Catarina",
+    "tr": "Miradouro de Santa Catarina",
+    "en": "Miradouro de Santa Catarina"
+   },
+   "lat": 41.1495,
+   "lon": -8.6516,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4444158576",
+   "name": {
+    "de": "Arrábida",
+    "tr": "Arrábida",
+    "en": "Arrábida"
+   },
+   "lat": 41.1498,
+   "lon": -8.64476,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q126598839",
+   "img": null
+  },
+  {
+   "id": "n4580290049",
+   "name": {
+    "de": "Observatório das Aves",
+    "tr": "Observatório das Aves",
+    "en": "Observatório das Aves"
+   },
+   "lat": 41.14799,
+   "lon": -8.65369,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n4972459686",
+   "name": {
+    "de": "Miradouro do Monte do Tadeu",
+    "tr": "Miradouro do Monte do Tadeu",
+    "en": "Miradouro do Monte do Tadeu"
+   },
+   "lat": 41.15706,
+   "lon": -8.60126,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n5126429928",
+   "name": {
+    "de": "Mirante",
+    "tr": "Mirante",
+    "en": "Mirante"
+   },
+   "lat": 41.158,
+   "lon": -8.58692,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n5280168728",
+   "name": {
+    "de": "Miradouro do Prado do Repouso",
+    "tr": "Miradouro do Prado do Repouso",
+    "en": "Miradouro do Prado do Repouso"
+   },
+   "lat": 41.14181,
+   "lon": -8.59349,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n5340688742",
+   "name": {
+    "de": "Fonte de Bonjóia",
+    "tr": "Fonte de Bonjóia",
+    "en": "Fonte de Bonjóia"
+   },
+   "lat": 41.15245,
+   "lon": -8.58083,
+   "cats": [
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q54565999",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/30/Fonte_de_Bonjoia.png",
+    "w": 800,
+    "h": 549,
+    "by": "Unknown photographer",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Fonte_de_Bonjoia.png"
+   }
+  },
+  {
+   "id": "n6051512598",
+   "name": {
+    "de": "Miradouro do teleférico",
+    "tr": "Miradouro do teleférico",
+    "en": "Miradouro do teleférico"
+   },
+   "lat": 41.13816,
+   "lon": -8.60909,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6274739615",
+   "name": {
+    "de": "Miradouro de Novais da Cunha",
+    "tr": "Miradouro de Novais da Cunha",
+    "en": "Miradouro de Novais da Cunha"
+   },
+   "lat": 41.14663,
+   "lon": -8.58667,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n6421350166",
+   "name": {
+    "de": "Guindais",
+    "tr": "Guindais",
+    "en": "Encosta dos Guindais"
+   },
+   "lat": 41.14164,
+   "lon": -8.60843,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q37175803",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Ribeira_do_porto_2004.jpg/960px-Ribeira_do_porto_2004.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ribeira_do_porto_2004.jpg"
+   }
+  },
+  {
+   "id": "n6633356220",
+   "name": {
+    "de": "Brasão da Fonte de São Domingos",
+    "tr": "Brasão da Fonte de São Domingos",
+    "en": "Chafariz do Largo de São Domingos"
+   },
+   "lat": 41.14502,
+   "lon": -8.59062,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q66814760",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Fonte_Largo_Sao_Domingos.png",
+    "w": 800,
+    "h": 1126,
+    "by": "Unknown photographer",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Fonte_Largo_Sao_Domingos.png"
+   }
+  },
+  {
+   "id": "n9670711662",
+   "name": {
+    "de": "Miradouro da Pedreira",
+    "tr": "Miradouro da Pedreira",
+    "en": "Miradouro da Pedreira"
+   },
+   "lat": 41.13472,
+   "lon": -8.58025,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n9813026801",
+   "name": {
+    "de": "Dick’s Bar & Bistro",
+    "tr": "Dick’s Bar & Bistro",
+    "en": "Dick’s Bar & Bistro"
+   },
+   "lat": 41.13383,
+   "lon": -8.61296,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": "10:00-01:00",
+   "week": [
+    [
+     [
+      0,
+      60
+     ],
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      600,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      600,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w169284340",
+   "name": {
+    "de": "Bouça Reihenhauskomplex",
+    "tr": "Bairro da Bouça",
+    "en": "Bouça Housing Complex"
+   },
+   "lat": 41.15656,
+   "lon": -8.61707,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q54791537",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Conjunto_Habitacional_da_Bou%C3%A7a_-_4.jpg/960px-Conjunto_Habitacional_da_Bou%C3%A7a_-_4.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "António Amen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Conjunto_Habitacional_da_Bou%C3%A7a_-_4.jpg"
+   }
+  },
+  {
+   "id": "w217775171",
+   "name": {
+    "de": "Fonte Hulsenbos",
+    "tr": "Fonte Hulsenbos",
+    "en": "Fonte Hulsenbos"
+   },
+   "lat": 41.14158,
+   "lon": -8.61846,
+   "cats": [
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q54566009",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Porto_%28Portugal%29_%2822253478910%29.jpg/960px-Porto_%28Portugal%29_%2822253478910%29.jpg",
+    "w": 800,
+    "h": 1064,
+    "by": "Jose A.",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Porto_(Portugal)_(22253478910).jpg"
+   }
+  },
+  {
+   "id": "w226424916",
+   "name": {
+    "de": "A Pérola do Bolhão",
+    "tr": "A Pérola do Bolhão",
+    "en": "Edifício da Pérola do Bolhão"
+   },
+   "lat": 41.14833,
+   "lon": -8.60671,
+   "cats": [
+    "monument"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q54475045",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Unesco_World_Heritage_Site_-_Walking_around_Beautiful_Oporto_%2823842369526%29.jpg/960px-Unesco_World_Heritage_Site_-_Walking_around_Beautiful_Oporto_%2823842369526%29.jpg",
+    "w": 800,
+    "h": 592,
+    "by": "Travelholic Path",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Unesco_World_Heritage_Site_-_Walking_around_Beautiful_Oporto_(23842369526).jpg"
+   }
+  },
+  {
+   "id": "w226933227",
+   "name": {
+    "de": "Fonte de Mouzinho da Silveira",
+    "tr": "Fonte de Mouzinho da Silveira",
+    "en": "Fonte Mouzinho da Silveira"
+   },
+   "lat": 41.14434,
+   "lon": -8.61187,
+   "cats": [
+    "history",
+    "monument",
+    "water"
+   ],
+   "pop": 5,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q54475057",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Porto_L1180086_%2825214260705%29.jpg/960px-Porto_L1180086_%2825214260705%29.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "tak.wing",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Porto_L1180086_(25214260705).jpg"
+   }
+  },
+  {
+   "id": "w244543121",
+   "name": {
+    "de": "Miradouro da Torre",
+    "tr": "Miradouro da Torre",
+    "en": "Miradouro da Torre"
+   },
+   "lat": 41.1455,
+   "lon": -8.62761,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "w386286217",
+   "name": {
+    "de": "Comissão de Coordenação da Região Norte",
+    "tr": "Comissão de Coordenação da Região Norte",
+    "en": "Comissão de Coordenação da Região Norte"
+   },
+   "lat": 41.15223,
+   "lon": -8.63183,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 5,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q130537939",
+   "img": null
+  },
+  {
+   "id": "w450442872",
+   "name": {
+    "de": "Jardim do Palácio do Freixo",
+    "tr": "Jardim do Palácio do Freixo",
+    "en": "Jardim do Palácio do Freixo"
+   },
+   "lat": 41.14311,
+   "lon": -8.57422,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.patrimoniocultural.gov.pt/pt/patrimonio/patrimonio-imovel/pesquisa-do-patrimonio/classificado-ou-em-vias-de-classificacao/geral/view/70403/",
+   "wikidata": "Q120201018",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Pousada_do_Pal%C3%A1cio_do_Freixo_-_Porto_%288%29.jpg/960px-Pousada_do_Pal%C3%A1cio_do_Freixo_-_Porto_%288%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "António Amen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pousada_do_Pal%C3%A1cio_do_Freixo_-_Porto_(8).jpg"
+   }
+  },
+  {
+   "id": "w615965975",
+   "name": {
+    "de": "Jardins da Casa do Roseiral",
+    "tr": "Jardins da Casa do Roseiral",
+    "en": "Jardim do Roseiral (Palácio de Cristal)"
+   },
+   "lat": 41.14612,
+   "lon": -8.62519,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 5,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q96380147",
+   "img": null
+  },
+  {
+   "id": "w712125734",
+   "name": {
+    "de": "Convento de Francos",
+    "tr": "Convento de Francos",
+    "en": "Convento de Francos"
+   },
+   "lat": 41.16632,
+   "lon": -8.63655,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q106401452",
+   "img": null
+  },
+  {
+   "id": "w891486720",
+   "name": {
+    "de": "Casa Primo Madeira",
+    "tr": "Casa Primo Madeira",
+    "en": "Casa Primo Madeira"
+   },
+   "lat": 41.15289,
+   "lon": -8.63885,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 5,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q66814759",
+   "img": null
+  },
+  {
+   "id": "w976326931",
+   "name": {
+    "de": "Casa da Viscondenssa de Santiago de Lobão",
+    "tr": "Casa da Viscondenssa de Santiago de Lobão",
+    "en": "Palacete da Viscondessa de Santiago de Lobão"
+   },
+   "lat": 41.1598,
+   "lon": -8.63832,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 5,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q42755293",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Casa_Viscondessa_Santiago_Lobao_%28Porto%29.JPG/960px-Casa_Viscondessa_Santiago_Lobao_%28Porto%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Manuel de Sousa",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Casa_Viscondessa_Santiago_Lobao_(Porto).JPG"
+   }
+  },
+  {
+   "id": "w1212224762",
+   "name": {
+    "de": "Solar de Lamas",
+    "tr": "Solar de Lamas",
+    "en": "Conjunto do Solar de Lamas, Quinta de Lamas, anexos agrícolas, terreiro, jardim e horta"
+   },
+   "lat": 41.17694,
+   "lon": -8.59768,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 5,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q66816384",
+   "img": null
+  },
+  {
+   "id": "w1340021640",
+   "name": {
+    "de": "Parque Residencial da Boavista",
+    "tr": "Parque Residencial da Boavista",
+    "en": "Parque Residencial da Boavista"
+   },
+   "lat": 41.16295,
+   "lon": -8.64741,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 5,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q37175985",
+   "img": null
+  }
+ ],
+ "fingerprint": "5476d9ee9104",
+ "updated": "2026-11-29"
+}
