@@ -10,7 +10,7 @@
  },
  "center": [
   41.3901,
-  2.164
+  2.1641
  ],
  "pois": [
   {
@@ -37,12 +37,7 @@
       1080
      ]
     ],
-    [
-     [
-      540,
-      1080
-     ]
-    ],
+    [],
     [
      [
       540,
@@ -284,8 +279,8 @@
     ],
     [
      [
-      570,
-      1110
+      840,
+      1020
      ]
     ],
     [
@@ -332,34 +327,6 @@
    }
   },
   {
-   "id": "w126336685",
-   "name": {
-    "de": "La Rambla",
-    "tr": "La Rambla, Barselona",
-    "en": "La Rambla"
-   },
-   "lat": 41.3791,
-   "lon": 2.17508,
-   "cats": [
-    "monument"
-   ],
-   "pop": 77,
-   "visit": 25,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q850593",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/15-10-27-Vista_des_de_l%27est%C3%A0tua_de_Colom_a_Barcelona-WMA_2791.jpg/960px-15-10-27-Vista_des_de_l%27est%C3%A0tua_de_Colom_a_Barcelona-WMA_2791.jpg",
-    "w": 800,
-    "h": 1198,
-    "by": "Ralf Roletschek",
-    "lic": "GFDL 1.2",
-    "page": "https://commons.wikimedia.org/wiki/File:15-10-27-Vista_des_de_l%27est%C3%A0tua_de_Colom_a_Barcelona-WMA_2791.jpg"
-   }
-  },
-  {
    "id": "r7422813",
    "name": {
     "de": "Hospital de la Santa Creu i Sant Pau",
@@ -389,6 +356,34 @@
    }
   },
   {
+   "id": "r22752955",
+   "name": {
+    "de": "La Rambla",
+    "tr": "La Rambla, Barselona",
+    "en": "La Rambla"
+   },
+   "lat": 41.3808,
+   "lon": 2.17379,
+   "cats": [
+    "monument"
+   ],
+   "pop": 77,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q850593",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/15-10-27-Vista_des_de_l%27est%C3%A0tua_de_Colom_a_Barcelona-WMA_2791.jpg/960px-15-10-27-Vista_des_de_l%27est%C3%A0tua_de_Colom_a_Barcelona-WMA_2791.jpg",
+    "w": 800,
+    "h": 1198,
+    "by": "Ralf Roletschek",
+    "lic": "GFDL 1.2",
+    "page": "https://commons.wikimedia.org/wiki/File:15-10-27-Vista_des_de_l%27est%C3%A0tua_de_Colom_a_Barcelona-WMA_2791.jpg"
+   }
+  },
+  {
    "id": "n14075577293",
    "name": {
     "de": "Museu Nacional d’Art de Catalunya",
@@ -406,12 +401,7 @@
    "hours": "Tu-Sa 10:00-18:00; Su 10:00-15:00; May-Sep: Tu-Sa 10:00-20:00; PH off",
    "week": [
     [],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -606,7 +596,7 @@
     "park",
     "nature"
    ],
-   "pop": 74,
+   "pop": 73,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -620,6 +610,79 @@
     "by": "jordi domènech",
     "lic": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:El_Tibidabo,_l%27observatori_Fabra_i_la_punxa_d%27una_torre_veneciana.jpg"
+   }
+  },
+  {
+   "id": "w166565579",
+   "name": {
+    "de": "Palau Güell",
+    "tr": "Güell Sarayı",
+    "en": "Palau Güell"
+   },
+   "lat": 41.37881,
+   "lon": 2.17423,
+   "cats": [
+    "history",
+    "palace",
+    "monument"
+   ],
+   "pop": 73,
+   "visit": 120,
+   "hours": "Apr-Oct: 10:00-20:00; Nov-Mar: 10:00-17:30",
+   "week": [
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://inici.palauguell.cat/",
+   "wikidata": "Q597051",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Palau_G%C3%BCell%2C_Antoni_Gaudi%2C_Barcelona_2.jpg/960px-Palau_G%C3%BCell%2C_Antoni_Gaudi%2C_Barcelona_2.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Thomas Ledl",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palau_G%C3%BCell,_Antoni_Gaudi,_Barcelona_2.jpg"
    }
   },
   {
@@ -707,7 +770,7 @@
     "history",
     "monument"
    ],
-   "pop": 73,
+   "pop": 74,
    "visit": 40,
    "hours": "Mar-Oct 10:00-20:00; Nov-Feb 10:00-18:00; Dec 25 off",
    "week": [
@@ -779,7 +842,7 @@
     "history",
     "quarter"
    ],
-   "pop": 73,
+   "pop": 72,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -864,7 +927,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 66,
+   "pop": 67,
    "visit": 25,
    "hours": null,
    "week": null,
@@ -903,7 +966,12 @@
       1170
      ]
     ],
-    [],
+    [
+     [
+      600,
+      900
+     ]
+    ],
     [
      [
       660,
@@ -961,7 +1029,7 @@
     "market",
     "food"
    ],
-   "pop": 67,
+   "pop": 66,
    "visit": 45,
    "hours": "Mo-Sa 08:00-20:30",
    "week": [
@@ -1027,7 +1095,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 68,
+   "pop": 67,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -1057,7 +1125,7 @@
     "monument",
     "water"
    ],
-   "pop": 65,
+   "pop": 64,
    "visit": 45,
    "hours": "Apr 01-May 31: Fr,Sa 21:00-22:00; Jun 01-Sep 30: We-Su 21:30-22:30; Oct 01-31: Th-Sa 21:00-22:00; Nov 01-Jan 06,Mar 01-31: Th-Sa 20:00-21:00; PH off",
    "week": [
@@ -1109,7 +1177,7 @@
     "park",
     "nature"
    ],
-   "pop": 69,
+   "pop": 68,
    "visit": 60,
    "hours": "Mo-Su,PH 10:00-22:30",
    "week": [
@@ -1308,7 +1376,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 66,
+   "pop": 65,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -1492,7 +1560,7 @@
     [
      [
       600,
-      1140
+      1200
      ]
     ],
     [
@@ -1691,8 +1759,8 @@
     ],
     [
      [
-      1080,
-      1200
+      660,
+      780
      ]
     ],
     [
@@ -1895,7 +1963,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 62,
+   "pop": 61,
    "visit": 90,
    "hours": "Oct-Mar: 10:00-18:00; Apr-Sep: 09:00-20:00; Jan 01,Jan 06,Dec 25,Dec 26: 10:00-14:00",
    "week": [
@@ -2072,12 +2140,7 @@
       1080
      ]
     ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -2219,7 +2282,7 @@
     "history",
     "palace"
    ],
-   "pop": 58,
+   "pop": 57,
    "visit": 120,
    "hours": null,
    "week": null,
@@ -2303,7 +2366,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 54,
+   "pop": 53,
    "visit": 90,
    "hours": "Mo-Su 10:00-20:00; Jul-Aug: We 10:00-23:00; Dec 24,Dec 31,Jan 05: 10:00-18:00; Dec 25,Jan 01,Jan 06: off",
    "week": [
@@ -2402,7 +2465,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 51,
+   "pop": 50,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -2430,7 +2493,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 54,
+   "pop": 53,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -2486,7 +2549,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 54,
+   "pop": 53,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -2514,7 +2577,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 53,
+   "pop": 52,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -2871,7 +2934,7 @@
     [
      [
       600,
-      1140
+      870
      ]
     ],
     [
@@ -2959,7 +3022,7 @@
     "park",
     "nature"
    ],
-   "pop": 50,
+   "pop": 49,
    "visit": 60,
    "hours": "Nov-Mar: 10:00-18:00; Apr-May,Sep-Oct: 10:00-19:00; Jun-Aug: 10:00-20:00; Dec 25,Jan 01,May 01,Jun 24 off; PH off",
    "week": [
@@ -2969,12 +3032,7 @@
       1080
      ]
     ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -3151,17 +3209,12 @@
    "cats": [
     "museum"
    ],
-   "pop": 49,
+   "pop": 50,
    "visit": 90,
    "hours": "Tu-We,Fr 10:00-18:00; Th 10:00-23:15; Sa,Su 10:00-19:00; Dec 24; Dec 31; Jan 05 10:00-15:00; PH,Mo off",
    "week": [
     [],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -3222,12 +3275,7 @@
    "hours": "Tu-Sa 11:00-18:00; Jan 05,Mar 29: Su 11:00-14:00; PH closed",
    "week": [
     [],
-    [
-     [
-      660,
-      1080
-     ]
-    ],
+    [],
     [
      [
       660,
@@ -3430,8 +3478,8 @@
     [],
     [
      [
-      570,
-      1140
+      600,
+      870
      ]
     ],
     [
@@ -3545,7 +3593,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 45,
+   "pop": 44,
    "visit": 90,
    "hours": "Mo-Fr 10:00-14:00,16:00-19:30; Sa 10:00-15:00,16:00-19:30; Su 10:00-14:00; PH off",
    "week": [
@@ -3559,16 +3607,7 @@
       1170
      ]
     ],
-    [
-     [
-      600,
-      840
-     ],
-     [
-      960,
-      1170
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -3641,7 +3680,7 @@
     "museum",
     "art"
    ],
-   "pop": 40,
+   "pop": 26,
    "visit": 90,
    "hours": "Mo-Fr 09:30-18:30",
    "week": [
@@ -3710,7 +3749,7 @@
     [
      [
       600,
-      1080
+      870
      ]
     ],
     [
@@ -3905,92 +3944,6 @@
     "by": "Didier Descouens",
     "lic": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:(Barcelona)_Torres_venecianes_-_El_Tibidabo_-_Temple_Expiatori_del_Sagrat_Cor.jpg"
-   }
-  },
-  {
-   "id": "n1962720907",
-   "name": {
-    "de": "Museu del Modernisme Català",
-    "tr": "Katalan Modernizmi Müzesi",
-    "en": "Museu del Modernisme Català"
-   },
-   "lat": 41.38885,
-   "lon": 2.1634,
-   "cats": [
-    "museum"
-   ],
-   "pop": 24,
-   "visit": 90,
-   "hours": "Mo-Fr 10:30-14:00,16:00-19:00; Sa 10:30-14:00",
-   "week": [
-    [
-     [
-      630,
-      840
-     ],
-     [
-      960,
-      1140
-     ]
-    ],
-    [
-     [
-      630,
-      840
-     ],
-     [
-      960,
-      1140
-     ]
-    ],
-    [
-     [
-      630,
-      840
-     ],
-     [
-      960,
-      1140
-     ]
-    ],
-    [
-     [
-      630,
-      840
-     ],
-     [
-      960,
-      1140
-     ]
-    ],
-    [
-     [
-      630,
-      840
-     ],
-     [
-      960,
-      1140
-     ]
-    ],
-    [
-     [
-      630,
-      840
-     ]
-    ],
-    []
-   ],
-   "desc": null,
-   "web": "https://www.mmbcn.cat/",
-   "wikidata": "Q15735772",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Museu_del_Modernisme_Catal%C3%A0_01.JPG/960px-Museu_del_Modernisme_Catal%C3%A0_01.JPG",
-    "w": 800,
-    "h": 1067,
-    "by": "Jordiferrer",
-    "lic": "CC BY-SA 3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Museu_del_Modernisme_Catal%C3%A0_01.JPG"
    }
   },
   {
@@ -4216,12 +4169,7 @@
       1050
      ]
     ],
-    [
-     [
-      660,
-      1050
-     ]
-    ],
+    [],
     [
      [
       660,
@@ -4784,8 +4732,8 @@
     "tr": "Castell de l'Oreneta Parkı",
     "en": "Oreneta Park"
    },
-   "lat": 41.39935,
-   "lon": 2.11037,
+   "lat": 41.39911,
+   "lon": 2.11078,
    "cats": [
     "park",
     "nature"
@@ -4941,12 +4889,7 @@
    "hours": "Mar-Oct Tu-Su 10:00-20:00; Nov-Feb Tu-Sa 10:00-19:00, Su 10:00-20:00; Dec 26 10:00-14:30; Jan 01,May 01,Jun 24,Dec 25 off; PH off",
    "week": [
     [],
-    [
-     [
-      600,
-      1140
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -5195,7 +5138,7 @@
     [
      [
       600,
-      1140
+      1200
      ]
     ],
     [
@@ -6272,12 +6215,7 @@
    "hours": "Tu-Su 10:00-19:00; Apr-Oct Tu-Sa 10:00-20:00; PH off",
    "week": [
     [],
-    [
-     [
-      600,
-      1140
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -6343,12 +6281,7 @@
       1260
      ]
     ],
-    [
-     [
-      540,
-      1260
-     ]
-    ],
+    [],
     [
      [
       540,
@@ -7108,6 +7041,6 @@
    }
   }
  ],
- "fingerprint": "072eeb7ff414",
- "updated": "2026-11-28"
+ "fingerprint": "79d0a4788e90",
+ "updated": "2026-12-06"
 }

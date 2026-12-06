@@ -9,8 +9,8 @@
   "en": "Copenhagen"
  },
  "center": [
-  55.68,
-  12.5722
+  55.6799,
+  12.5723
  ],
  "pois": [
   {
@@ -350,7 +350,7 @@
     "museum",
     "art"
    ],
-   "pop": 87,
+   "pop": 86,
    "visit": 90,
    "hours": "Tu-We, Fr-Su 10:00-17:00; Th 10:00-21:00",
    "week": [
@@ -446,7 +446,7 @@
     "monument",
     "water"
    ],
-   "pop": 87,
+   "pop": 85,
    "visit": 45,
    "hours": null,
    "week": null,
@@ -946,7 +946,7 @@
     "history",
     "monument"
    ],
-   "pop": 80,
+   "pop": 79,
    "visit": 40,
    "hours": "Mo-Su 06:00-22:00",
    "week": [
@@ -1046,7 +1046,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 75,
+   "pop": 74,
    "visit": 25,
    "hours": null,
    "week": null,
@@ -1294,7 +1294,7 @@
     "park",
     "nature"
    ],
-   "pop": 72,
+   "pop": 70,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -1322,7 +1322,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 69,
+   "pop": 68,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -1351,7 +1351,7 @@
     "monument",
     "religion"
    ],
-   "pop": 67,
+   "pop": 66,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -1545,7 +1545,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 62,
+   "pop": 61,
    "visit": 90,
    "hours": "Mo-We,Fr 10:00-17:00; Th 10:00-20:00; Sa-Su 11:00-17:00",
    "week": [
@@ -1616,7 +1616,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 65,
+   "pop": 64,
    "visit": 90,
    "hours": "Mo off; Tu,Th-Su 10:00-17:00; We 10:00-21:00",
    "week": [
@@ -1682,7 +1682,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 66,
+   "pop": 65,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -1711,7 +1711,7 @@
     "monument",
     "religion"
    ],
-   "pop": 63,
+   "pop": 62,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -1905,7 +1905,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 56,
+   "pop": 55,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -1990,7 +1990,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 66,
+   "pop": 65,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -2108,7 +2108,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 59,
+   "pop": 58,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -2136,7 +2136,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 57,
+   "pop": 56,
    "visit": 90,
    "hours": "Mo-We 10:00-17:00; Th 10:00-20:00; Fr-Su 10:00-17:00",
    "week": [
@@ -2236,7 +2236,7 @@
     "museum",
     "art"
    ],
-   "pop": 56,
+   "pop": 55,
    "visit": 90,
    "hours": "Mo-Tu off; We,Fr 12:00-18:00; Th 12:00-21:00; Sa-Su 10:00-18:00",
    "week": [
@@ -2328,7 +2328,7 @@
     "monument",
     "quarter"
    ],
-   "pop": 60,
+   "pop": 59,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -2357,7 +2357,7 @@
     "history",
     "monument"
    ],
-   "pop": 64,
+   "pop": 63,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -2386,7 +2386,7 @@
     "park",
     "nature"
    ],
-   "pop": 60,
+   "pop": 59,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -2419,7 +2419,12 @@
    "visit": 90,
    "hours": "Mo 11:00-18:00; Tu 11:00-18:00; We-Th 11:00-20:00; Fr-Su 11:00-18:00; Oct-Nov Mo off",
    "week": [
-    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
     [
      [
       660,
@@ -2512,7 +2517,7 @@
     "restaurant",
     "food"
    ],
-   "pop": 65,
+   "pop": 66,
    "visit": 75,
    "hours": "We 18:30-24:00; Th-Sa 12:00-15:30,18:30-24:00 \"last reservation 13:30 for lunch, 21:00 for dinner\"",
    "week": [
@@ -2553,7 +2558,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 55,
+   "pop": 54,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -2641,6 +2646,34 @@
    }
   },
   {
+   "id": "n10913657625",
+   "name": {
+    "de": "Islands Brygge",
+    "tr": "Islands Brygge",
+    "en": "Islands Brygge"
+   },
+   "lat": 55.66515,
+   "lon": 12.58045,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 59,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3351817",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Islands_Brygge_waterfront.jpg/960px-Islands_Brygge_waterfront.jpg",
+    "w": 800,
+    "h": 530,
+    "by": "cjreddaway",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Islands_Brygge_waterfront.jpg"
+   }
+  },
+  {
    "id": "w25822563",
    "name": {
     "de": "Alter Markt",
@@ -2710,7 +2743,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 53,
+   "pop": 52,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -2738,7 +2771,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 50,
+   "pop": 49,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -2767,7 +2800,7 @@
     "history",
     "monument"
    ],
-   "pop": 57,
+   "pop": 56,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -2940,7 +2973,7 @@
     "monument",
     "quarter"
    ],
-   "pop": 54,
+   "pop": 53,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -3058,7 +3091,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 50,
+   "pop": 49,
    "visit": 90,
    "hours": null,
    "week": null,
@@ -3219,7 +3252,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 52,
+   "pop": 51,
    "visit": 25,
    "hours": "24/7",
    "week": [
@@ -3290,7 +3323,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 46,
+   "pop": 45,
    "visit": 90,
    "hours": "May 17-Aug 31 Tu-Su 12:00-16:00",
    "week": [
@@ -3393,7 +3426,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 59,
+   "pop": 27,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -6173,29 +6206,8 @@
    "web": "https://nationalmuseet.dk/begivenheder/klunkehjemmet",
    "wikidata": null,
    "img": null
-  },
-  {
-   "id": "w27129475",
-   "name": {
-    "de": "Institut für Biologie",
-    "tr": "Institut for Biologi",
-    "en": "Institut for Biologi"
-   },
-   "lat": 55.6887,
-   "lon": 12.5747,
-   "cats": [
-    "museum"
-   ],
-   "pop": 15,
-   "visit": 90,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": null,
-   "img": null
   }
  ],
- "fingerprint": "844c88f8b086",
- "updated": "2026-11-29"
+ "fingerprint": "278a25a93907",
+ "updated": "2026-12-06"
 }

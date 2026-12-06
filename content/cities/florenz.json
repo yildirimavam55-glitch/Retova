@@ -103,12 +103,7 @@
       1005
      ]
     ],
-    [
-     [
-      615,
-      1005
-     ]
-    ],
+    [],
     [
      [
       615,
@@ -482,7 +477,7 @@
     "park",
     "nature"
    ],
-   "pop": 81,
+   "pop": 80,
    "visit": 60,
    "hours": "Mo-Su 08:15-18:30; Mo[1],Mo[-1] off",
    "week": [
@@ -835,12 +830,7 @@
       1080
      ]
     ],
-    [
-     [
-      570,
-      780
-     ]
-    ],
+    [],
     [
      [
       570,
@@ -964,7 +954,12 @@
       1170
      ]
     ],
-    [],
+    [
+     [
+      510,
+      1170
+     ]
+    ],
     [
      [
       510,
@@ -1060,7 +1055,12 @@
       830
      ]
     ],
-    []
+    [
+     [
+      495,
+      830
+     ]
+    ]
    ],
    "desc": null,
    "web": "https://www.polomusealetoscana.beniculturali.it/index.php?it/190/museo-di-san-marco-firenze",
@@ -1086,7 +1086,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 70,
+   "pop": 71,
    "visit": 90,
    "hours": "We-Mo 10:00-16:30",
    "week": [
@@ -1152,7 +1152,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 71,
+   "pop": 72,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -1237,7 +1237,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 65,
+   "pop": 66,
    "visit": 90,
    "hours": null,
    "week": null,
@@ -1265,7 +1265,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 66,
+   "pop": 65,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -1293,7 +1293,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 59,
+   "pop": 60,
    "visit": 90,
    "hours": "Tu-Su 08:15-18:30; Mo off; Jan 1 off; Dec 25 off",
    "week": [
@@ -1455,7 +1455,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 67,
+   "pop": 66,
    "visit": 90,
    "hours": "10:00-20:00",
    "week": [
@@ -1650,7 +1650,7 @@
    "cats": [
     "history"
    ],
-   "pop": 61,
+   "pop": 60,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -1708,7 +1708,7 @@
     "history",
     "religion"
    ],
-   "pop": 57,
+   "pop": 56,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -1920,7 +1920,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 54,
+   "pop": 55,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -2047,7 +2047,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 53,
+   "pop": 54,
    "visit": 90,
    "hours": "Mo-Su 08:30-13:30",
    "week": [
@@ -2148,7 +2148,7 @@
     "museum",
     "art"
    ],
-   "pop": 52,
+   "pop": 53,
    "visit": 90,
    "hours": null,
    "week": null,
@@ -2205,11 +2205,10 @@
    "cats": [
     "museum"
    ],
-   "pop": 53,
+   "pop": 54,
    "visit": 90,
    "hours": "Tu-Sa 08:15-14:00; Mo [1] 08:15-14:00; Mo [3] 08:15-14:00; Su [2] 08:15-14:00; Su [4] 08:15-14:00; Jun 08-Jul 16 off",
    "week": [
-    [],
     [
      [
       495,
@@ -2240,7 +2239,18 @@
       840
      ]
     ],
-    []
+    [
+     [
+      495,
+      840
+     ]
+    ],
+    [
+     [
+      495,
+      840
+     ]
+    ]
    ],
    "desc": null,
    "web": "https://www.polomusealetoscana.beniculturali.it/index.php?it/183/chiostro-dello-scalzo-firenze",
@@ -2267,7 +2277,7 @@
     "history",
     "monument"
    ],
-   "pop": 57,
+   "pop": 56,
    "visit": 40,
    "hours": "Mo-Tu, Th-Fr 10:00-17:00",
    "week": [
@@ -2408,7 +2418,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 58,
+   "pop": 57,
    "visit": 25,
    "hours": "Mo-Su 09:00-24:00",
    "week": [
@@ -2508,7 +2518,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 44,
+   "pop": 43,
    "visit": 90,
    "hours": null,
    "week": null,
@@ -2597,13 +2607,13 @@
    "visit": 60,
    "hours": "Dec-Feb 09:00-17:00; Mar,Oct 09:00-18:00; Apr 09:00-19:00; May-Sep 09:00-20:00; PH off",
    "week": [
-    [],
     [
      [
       540,
       1020
      ]
     ],
+    [],
     [
      [
       540,
@@ -2770,7 +2780,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 41,
+   "pop": 42,
    "visit": 90,
    "hours": "Tu-Su 08:15-18:30; Mo off; Jan 1 off; Dec 25 off",
    "week": [
@@ -2895,7 +2905,7 @@
     "history",
     "monument"
    ],
-   "pop": 47,
+   "pop": 46,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -2924,7 +2934,7 @@
     "history",
     "monument"
    ],
-   "pop": 53,
+   "pop": 52,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -2952,7 +2962,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 44,
+   "pop": 43,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -3010,7 +3020,7 @@
     "history",
     "religion"
    ],
-   "pop": 49,
+   "pop": 48,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -3265,7 +3275,7 @@
     "park",
     "nature"
    ],
-   "pop": 41,
+   "pop": 40,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -3690,7 +3700,7 @@
     ],
     [
      [
-      420,
+      480,
       1200
      ]
     ],
@@ -4269,12 +4279,7 @@
       840
      ]
     ],
-    [
-     [
-      495,
-      840
-     ]
-    ],
+    [],
     [
      [
       495,
@@ -4940,6 +4945,6 @@
    "img": null
   }
  ],
- "fingerprint": "df89a75a72c2",
- "updated": "2026-11-28"
+ "fingerprint": "3514067efa50",
+ "updated": "2026-12-06"
 }

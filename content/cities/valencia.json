@@ -9,8 +9,8 @@
   "en": "Valencia"
  },
  "center": [
-  39.4739,
-  -0.3746
+  39.4741,
+  -0.3748
  ],
  "pois": [
   {
@@ -39,7 +39,7 @@
     [
      [
       600,
-      1140
+      840
      ]
     ],
     [
@@ -220,7 +220,7 @@
    "cats": [
     "park"
    ],
-   "pop": 82,
+   "pop": 81,
    "visit": 45,
    "hours": "Mo-Su 10:00-21:00",
    "week": [
@@ -305,7 +305,7 @@
     [
      [
       600,
-      1080
+      900
      ]
     ],
     [
@@ -594,7 +594,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 64,
+   "pop": 63,
    "visit": 90,
    "hours": "Mo-Su 10:00-14:00, 16:00-20:00",
    "week": [
@@ -874,7 +874,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 55,
+   "pop": 54,
    "visit": 90,
    "hours": "Tu-Su,PH 10:00-19:00",
    "week": [
@@ -948,7 +948,7 @@
     [
      [
       600,
-      1140
+      840
      ]
     ],
     [
@@ -1015,10 +1015,6 @@
      [
       600,
       840
-     ],
-     [
-      900,
-      1140
      ]
     ],
     [
@@ -1335,7 +1331,7 @@
     [
      [
       600,
-      1140
+      840
      ]
     ],
     [
@@ -1393,7 +1389,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 50,
+   "pop": 49,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -1423,7 +1419,7 @@
     "park",
     "nature"
    ],
-   "pop": 54,
+   "pop": 53,
    "visit": 60,
    "hours": "Nov-Feb: 10:00-18:00; May-Aug: 10:00-21:00; Mar: 10:00-19:00; Apr: 10:00-20:00; Sep: 10:00-20:00; Oct: 10:00-19:00; Dec 25: off; Jan 01: off",
    "week": [
@@ -1729,10 +1725,6 @@
      [
       600,
       840
-     ],
-     [
-      900,
-      1140
      ]
     ],
     [
@@ -2990,7 +2982,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 41,
+   "pop": 42,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -3163,7 +3155,7 @@
     [
      [
       630,
-      1200
+      1260
      ]
     ],
     [
@@ -4061,35 +4053,6 @@
    }
   },
   {
-   "id": "w159176841",
-   "name": {
-    "de": "Valencia Center",
-    "tr": "Valencia Center",
-    "en": "Hotel Valencia Center"
-   },
-   "lat": 39.4602,
-   "lon": -0.34948,
-   "cats": [
-    "restaurant",
-    "food"
-   ],
-   "pop": 5,
-   "visit": 75,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": "https://www.hotelescenter.es/hotel-valencia-center/",
-   "wikidata": "Q111388823",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Hotel_Valencia_Center%2C_Avenida_de_Francia%2C_Valencia_02.jpg/960px-Hotel_Valencia_Center%2C_Avenida_de_Francia%2C_Valencia_02.jpg",
-    "w": 800,
-    "h": 1067,
-    "by": "19Tarrestnom65",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Hotel_Valencia_Center,_Avenida_de_Francia,_Valencia_02.jpg"
-   }
-  },
-  {
    "id": "w217845184",
    "name": {
     "de": "Ermita de la Vera",
@@ -4436,6 +4399,6 @@
    }
   }
  ],
- "fingerprint": "e3f8ed404079",
- "updated": "2026-11-28"
+ "fingerprint": "2c2b19031d63",
+ "updated": "2026-12-06"
 }

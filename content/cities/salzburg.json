@@ -106,12 +106,12 @@
     [
      [
       540,
-      1020
+      1080
      ]
     ],
     [
      [
-      540,
+      780,
       1080
      ]
     ],
@@ -182,12 +182,7 @@
       1080
      ]
     ],
-    [
-     [
-      480,
-      1080
-     ]
-    ],
+    [],
     [
      [
       480,
@@ -238,7 +233,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 85,
+   "pop": 82,
    "visit": 90,
    "hours": "Mo-Su,PH 09:00-17:30; Dec 24 09:00-13:00; Jan 01 12:00-17:30",
    "week": [
@@ -409,7 +404,7 @@
     "park",
     "nature"
    ],
-   "pop": 71,
+   "pop": 69,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -605,7 +600,7 @@
     "palace",
     "monument"
    ],
-   "pop": 75,
+   "pop": 76,
    "visit": 120,
    "hours": null,
    "week": null,
@@ -832,7 +827,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 27,
+   "pop": 28,
    "visit": 90,
    "hours": "Mo-Su 09:00-17:00",
    "week": [
@@ -905,7 +900,7 @@
     "park",
     "nature"
    ],
-   "pop": 27,
+   "pop": 28,
    "visit": 60,
    "hours": "07:00-21:00",
    "week": [
@@ -976,7 +971,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 27,
+   "pop": 28,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -1004,7 +999,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 27,
+   "pop": 28,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -1032,7 +1027,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 27,
+   "pop": 28,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -1249,7 +1244,7 @@
     "history",
     "palace"
    ],
-   "pop": 49,
+   "pop": 48,
    "visit": 120,
    "hours": null,
    "week": null,
@@ -2112,12 +2107,7 @@
    "hours": "Tu,Th 10:00-16:00; Sep,Dec SH,PH off",
    "week": [
     [],
-    [
-     [
-      600,
-      960
-     ]
-    ],
+    [],
     [],
     [
      [
@@ -2240,8 +2230,8 @@
     "tr": "Schloss Elsenheim",
     "en": "Schloss Elsenheim"
    },
-   "lat": 47.80008,
-   "lon": 13.06004,
+   "lat": 47.80009,
+   "lon": 13.06003,
    "cats": [
     "history",
     "palace"
@@ -3057,6 +3047,6 @@
    }
   }
  ],
- "fingerprint": "a6b3aba921e8",
- "updated": "2026-11-28"
+ "fingerprint": "eff46bfc7b4e",
+ "updated": "2026-12-06"
 }

@@ -30,7 +30,12 @@
    "visit": 120,
    "hours": "Mo-Su 10:00-17:00; Nov off",
    "week": [
-    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
     [
      [
       600,
@@ -92,7 +97,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 93,
+   "pop": 92,
    "visit": 90,
    "hours": "May-Sep: Mo-Su 10:00-17:00; Oct-Apr: Tu-Su 10:00-17:00",
    "week": [
@@ -158,7 +163,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 88,
+   "pop": 87,
    "visit": 90,
    "hours": "Mo-Su 09:00-17:00",
    "week": [
@@ -330,7 +335,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 68,
+   "pop": 67,
    "visit": 90,
    "hours": "Tu-Su 10:00-18:00",
    "week": [
@@ -397,7 +402,7 @@
     "history",
     "monument"
    ],
-   "pop": 69,
+   "pop": 68,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -425,7 +430,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 38,
+   "pop": 39,
    "visit": 30,
    "hours": "07:00-20:00",
    "week": [
@@ -567,7 +572,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 66,
+   "pop": 65,
    "visit": 90,
    "hours": "Mo-Fr 10:00-16:00; May-Oct Sa 10:00-16:00; PH off",
    "week": [
@@ -577,12 +582,7 @@
       960
      ]
     ],
-    [
-     [
-      600,
-      960
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -656,7 +656,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 60,
+   "pop": 59,
    "visit": 90,
    "hours": "Tu-Su 09:00-17:00",
    "week": [
@@ -723,7 +723,7 @@
     "history",
     "monument"
    ],
-   "pop": 67,
+   "pop": 66,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -780,7 +780,7 @@
     "park",
     "nature"
    ],
-   "pop": 52,
+   "pop": 51,
    "visit": 60,
    "hours": "Nov-Mar: Mo-Fr 07:30-17:00; Nov-Mar: Sa,Su,PH 08:00-17:00; Apr-Oct: Mo-Fr 07:30-19:00; Apr-Oct: Sa,Su,PH 08:00-19:00; Jan 1, Dec 24: off",
    "week": [
@@ -792,7 +792,7 @@
     ],
     [
      [
-      450,
+      480,
       1020
      ]
     ],
@@ -1847,12 +1847,7 @@
    "hours": "Tu-Sa 11:00-18:00; Th 11:00-21:00; Jul-Sep: Tu-Fr 11:00-18:00; Sa 11:00-17:00; PH off",
    "week": [
     [],
-    [
-     [
-      660,
-      1080
-     ]
-    ],
+    [],
     [
      [
       660,
@@ -2602,12 +2597,7 @@
       1380
      ]
     ],
-    [
-     [
-      480,
-      1380
-     ]
-    ],
+    [],
     [
      [
       480,
@@ -3013,6 +3003,6 @@
    }
   }
  ],
- "fingerprint": "b0e2a04b4379",
- "updated": "2026-11-28"
+ "fingerprint": "0e5f87bd0fac",
+ "updated": "2026-12-06"
 }

@@ -99,7 +99,7 @@
     "palace",
     "monument"
    ],
-   "pop": 99,
+   "pop": 100,
    "visit": 120,
    "hours": "Mo-Su 10:00-17:30",
    "week": [
@@ -170,7 +170,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 99,
+   "pop": 100,
    "visit": 25,
    "hours": null,
    "week": null,
@@ -297,7 +297,7 @@
     "history",
     "monument"
    ],
-   "pop": 96,
+   "pop": 97,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -327,7 +327,7 @@
     "palace",
     "monument"
    ],
-   "pop": 97,
+   "pop": 98,
    "visit": 120,
    "hours": null,
    "week": null,
@@ -426,7 +426,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 95,
+   "pop": 96,
    "visit": 25,
    "hours": null,
    "week": null,
@@ -454,7 +454,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 91,
+   "pop": 92,
    "visit": 25,
    "hours": "Mo-Th 09:30-20:00; Sa 09:30-17:00; Su 11:00-17:00; Fr 09:30-18:00",
    "week": [
@@ -650,7 +650,7 @@
    "cats": [
     "art"
    ],
-   "pop": 90,
+   "pop": 91,
    "visit": 75,
    "hours": "Sa-Th 10:00-18:00; Fr 10:00-21:00",
    "week": [
@@ -721,7 +721,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 92,
+   "pop": 93,
    "visit": 90,
    "hours": "Mo-Fr 09:30-17:30; Sa-Su 09:00-18:00",
    "week": [
@@ -781,6 +781,34 @@
    }
   },
   {
+   "id": "r1879842",
+   "name": {
+    "de": "10 Downing Street",
+    "tr": "Downing Sokağı 10 Numara",
+    "en": "10 Downing Street"
+   },
+   "lat": 51.5035,
+   "lon": -0.12755,
+   "cats": [
+    "monument"
+   ],
+   "pop": 93,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.gov.uk/government/organisations/prime-ministers-office-10-downing-street",
+   "wikidata": "Q169101",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/10_Downing_Street._MOD_45155532_%28cropped%29.jpg/960px-10_Downing_Street._MOD_45155532_%28cropped%29.jpg",
+    "w": 800,
+    "h": 999,
+    "by": "Sergeant Tom Robinson RLC",
+    "lic": "OGL v1.0",
+    "page": "https://commons.wikimedia.org/wiki/File:10_Downing_Street._MOD_45155532_(cropped).jpg"
+   }
+  },
+  {
    "id": "n7646215719",
    "name": {
     "de": "Westminster",
@@ -809,34 +837,6 @@
    }
   },
   {
-   "id": "r1879842",
-   "name": {
-    "de": "10 Downing Street",
-    "tr": "Downing Sokağı 10 Numara",
-    "en": "10 Downing Street"
-   },
-   "lat": 51.5035,
-   "lon": -0.12755,
-   "cats": [
-    "monument"
-   ],
-   "pop": 92,
-   "visit": 25,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": "https://www.gov.uk/government/organisations/prime-ministers-office-10-downing-street",
-   "wikidata": "Q169101",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/10_Downing_Street._MOD_45155532_%28cropped%29.jpg/960px-10_Downing_Street._MOD_45155532_%28cropped%29.jpg",
-    "w": 800,
-    "h": 999,
-    "by": "Sergeant Tom Robinson RLC",
-    "lic": "OGL v1.0",
-    "page": "https://commons.wikimedia.org/wiki/File:10_Downing_Street._MOD_45155532_(cropped).jpg"
-   }
-  },
-  {
    "id": "w290150371",
    "name": {
     "de": "British Academy of Film and Television Arts",
@@ -849,7 +849,7 @@
     "restaurant",
     "food"
    ],
-   "pop": 90,
+   "pop": 89,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -952,7 +952,7 @@
     "park",
     "nature"
    ],
-   "pop": 89,
+   "pop": 90,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -980,7 +980,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 92,
+   "pop": 93,
    "visit": 25,
    "hours": null,
    "week": null,
@@ -1008,7 +1008,7 @@
    "cats": [
     "art"
    ],
-   "pop": 88,
+   "pop": 89,
    "visit": 75,
    "hours": "Su-Th 10:00-18:00; Fr-Sa 10:00-21:00",
    "week": [
@@ -1079,7 +1079,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 88,
+   "pop": 89,
    "visit": 90,
    "hours": "10:00-17:30",
    "week": [
@@ -1150,7 +1150,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 85,
+   "pop": 86,
    "visit": 25,
    "hours": null,
    "week": null,
@@ -1251,7 +1251,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 88,
+   "pop": 89,
    "visit": 25,
    "hours": null,
    "week": null,
@@ -1309,7 +1309,7 @@
     "palace",
     "monument"
    ],
-   "pop": 88,
+   "pop": 89,
    "visit": 120,
    "hours": null,
    "week": null,
@@ -1408,7 +1408,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 81,
+   "pop": 82,
    "visit": 25,
    "hours": null,
    "week": null,
@@ -1436,7 +1436,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 88,
+   "pop": 89,
    "visit": 25,
    "hours": "Mo-Sa 10:00-21:00; Su 11:30-18:00",
    "week": [
@@ -1536,7 +1536,7 @@
     "monument",
     "religion"
    ],
-   "pop": 84,
+   "pop": 85,
    "visit": 30,
    "hours": "Mo-Fr 09:30-17:00; Sa-Su 09:00-18:00",
    "week": [
@@ -1607,7 +1607,7 @@
    "cats": [
     "history"
    ],
-   "pop": 87,
+   "pop": 88,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -1765,7 +1765,7 @@
     "park",
     "nature"
    ],
-   "pop": 82,
+   "pop": 83,
    "visit": 60,
    "hours": "05:00-dusk",
    "week": [
@@ -1965,7 +1965,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 79,
+   "pop": 80,
    "visit": 25,
    "hours": null,
    "week": null,
@@ -1994,7 +1994,7 @@
     "monument",
     "religion"
    ],
-   "pop": 80,
+   "pop": 81,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -2054,7 +2054,7 @@
     "park",
     "nature"
    ],
-   "pop": 80,
+   "pop": 81,
    "visit": 60,
    "hours": "sunrise-sunset",
    "week": [
@@ -2125,7 +2125,7 @@
    "cats": [
     "art"
    ],
-   "pop": 80,
+   "pop": 81,
    "visit": 75,
    "hours": "Mo-Su 10:00-18:00",
    "week": [
@@ -2383,7 +2383,7 @@
     "history",
     "monument"
    ],
-   "pop": 78,
+   "pop": 77,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -2483,7 +2483,7 @@
     "history",
     "religion"
    ],
-   "pop": 78,
+   "pop": 79,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -2582,7 +2582,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 69,
+   "pop": 70,
    "visit": 90,
    "hours": "Tu-Sa 13:00-17:00",
    "week": [
@@ -3022,7 +3022,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 74,
+   "pop": 75,
    "visit": 90,
    "hours": "Tu-Sa 10:00-16:30",
    "week": [
@@ -3111,7 +3111,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 81,
+   "pop": 80,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -3195,7 +3195,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 73,
+   "pop": 74,
    "visit": 25,
    "hours": "Mo-Tu 10:00-18:00; We-Su 10:00-23:00",
    "week": [
@@ -3267,7 +3267,7 @@
     "history",
     "monument"
    ],
-   "pop": 73,
+   "pop": 74,
    "visit": 40,
    "hours": "Apr-Oct We-Su 10:00-17:00; Nov-Mar We-Su 10:00-16:00",
    "week": [
@@ -3356,7 +3356,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 72,
+   "pop": 73,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -3511,7 +3511,7 @@
    "cats": [
     "art"
    ],
-   "pop": 71,
+   "pop": 72,
    "visit": 75,
    "hours": "Mo-Su 10:00-18:00",
    "week": [
@@ -3650,7 +3650,7 @@
     "park",
     "nature"
    ],
-   "pop": 70,
+   "pop": 71,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -3679,7 +3679,7 @@
     "park",
     "nature"
    ],
-   "pop": 38,
+   "pop": 39,
    "visit": 60,
    "hours": "Mo-Su 07:30-(dusk-00:30)",
    "week": [
@@ -3752,7 +3752,7 @@
     "park",
     "nature"
    ],
-   "pop": 38,
+   "pop": 39,
    "visit": 60,
    "hours": "Mo-Su 09:30-16:00",
    "week": [
@@ -3824,7 +3824,7 @@
     "market",
     "food"
    ],
-   "pop": 38,
+   "pop": 39,
    "visit": 45,
    "hours": "Mo-Su 10:00-18:00",
    "week": [
@@ -3896,7 +3896,7 @@
     "history",
     "monument"
    ],
-   "pop": 38,
+   "pop": 39,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -3924,7 +3924,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 38,
+   "pop": 39,
    "visit": 90,
    "hours": "Mo-Th 10:00-17:00; Fr-Su 10:00-18:00; Sep 16-Dec 31 Sa 10:00-20:45; Dec 24-27 off",
    "week": [
@@ -4108,7 +4108,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 37,
+   "pop": 38,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -4136,7 +4136,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 37,
+   "pop": 38,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -4165,7 +4165,7 @@
     "park",
     "nature"
    ],
-   "pop": 37,
+   "pop": 38,
    "visit": 60,
    "hours": "24/7",
    "week": [
@@ -4236,7 +4236,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 37,
+   "pop": 38,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -4629,7 +4629,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 35,
+   "pop": 36,
    "visit": 90,
    "hours": "We-Su 10:00-17:00",
    "week": [
@@ -4690,7 +4690,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 35,
+   "pop": 36,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -4718,7 +4718,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 35,
+   "pop": 36,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -4746,7 +4746,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 35,
+   "pop": 36,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -4774,7 +4774,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 35,
+   "pop": 36,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -4802,7 +4802,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 35,
+   "pop": 36,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -5699,7 +5699,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 32,
+   "pop": 33,
    "visit": 90,
    "hours": "Tu-Su 10:00-17:00; \"Last Th of month close at 20:00\"",
    "week": [
@@ -5736,7 +5736,7 @@
     "park",
     "nature"
    ],
-   "pop": 32,
+   "pop": 33,
    "visit": 60,
    "hours": "07:30-sunset",
    "week": [
@@ -5807,7 +5807,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 32,
+   "pop": 33,
    "visit": 90,
    "hours": "Mo-Su 10:00-17:45; Dec 24-26 off",
    "week": [
@@ -5880,7 +5880,7 @@
     "monument",
     "religion"
    ],
-   "pop": 32,
+   "pop": 33,
    "visit": 40,
    "hours": "Mo-Su 10:00-16:00",
    "week": [
@@ -5952,7 +5952,7 @@
     "history",
     "religion"
    ],
-   "pop": 32,
+   "pop": 33,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -5980,7 +5980,7 @@
    "cats": [
     "art"
    ],
-   "pop": 32,
+   "pop": 33,
    "visit": 75,
    "hours": "Tu-We,Fr-Su 11:00-18:00; Th 11:00-21:00",
    "week": [
@@ -6046,7 +6046,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 32,
+   "pop": 33,
    "visit": 25,
    "hours": null,
    "week": null,
@@ -6075,7 +6075,7 @@
     "park",
     "nature"
    ],
-   "pop": 32,
+   "pop": 33,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -6105,7 +6105,7 @@
     "park",
     "nature"
    ],
-   "pop": 32,
+   "pop": 33,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -6134,7 +6134,7 @@
     "park",
     "nature"
    ],
-   "pop": 31,
+   "pop": 32,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -6163,7 +6163,7 @@
     "park",
     "nature"
    ],
-   "pop": 31,
+   "pop": 32,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -6192,7 +6192,7 @@
     "park",
     "nature"
    ],
-   "pop": 31,
+   "pop": 32,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -6220,7 +6220,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 31,
+   "pop": 32,
    "visit": 90,
    "hours": null,
    "week": null,
@@ -6248,7 +6248,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 31,
+   "pop": 32,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -6276,7 +6276,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 31,
+   "pop": 32,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -6304,7 +6304,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 31,
+   "pop": 32,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -6333,7 +6333,7 @@
     "monument",
     "religion"
    ],
-   "pop": 31,
+   "pop": 32,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -6361,7 +6361,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 31,
+   "pop": 32,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -6389,7 +6389,7 @@
    "cats": [
     "history"
    ],
-   "pop": 31,
+   "pop": 32,
    "visit": 40,
    "hours": "Tu-Sa 10:00-18:00; Su 12:00-17:00; Mo off; Th[1] 10:00-20:00; Dec 25-26 off; Jan 01 off",
    "week": [
@@ -6409,7 +6409,7 @@
     [
      [
       600,
-      1200
+      1080
      ]
     ],
     [
@@ -6455,7 +6455,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 31,
+   "pop": 32,
    "visit": 90,
    "hours": "Mo off; Tu-Su,PH 10:00-17:00",
    "week": [
@@ -6492,7 +6492,7 @@
     "history",
     "monument"
    ],
-   "pop": 31,
+   "pop": 32,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -6520,7 +6520,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 31,
+   "pop": 32,
    "visit": 25,
    "hours": null,
    "week": null,
@@ -6549,7 +6549,7 @@
     "park",
     "nature"
    ],
-   "pop": 31,
+   "pop": 32,
    "visit": 60,
    "hours": "Mo-Su 07:00-dusk",
    "week": [
@@ -6620,7 +6620,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 30,
+   "pop": 31,
    "visit": 90,
    "hours": "Tu-We,Fr-Su 10:00-18:00; Th 10:00-20:00",
    "week": [
@@ -6686,7 +6686,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 30,
+   "pop": 31,
    "visit": 90,
    "hours": "Tu-Su 11:00-16:45",
    "week": [
@@ -6752,7 +6752,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 30,
+   "pop": 31,
    "visit": 25,
    "hours": null,
    "week": null,
@@ -6773,7 +6773,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 30,
+   "pop": 31,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -6801,7 +6801,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 30,
+   "pop": 31,
    "visit": 90,
    "hours": null,
    "week": null,
@@ -6829,7 +6829,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 30,
+   "pop": 31,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -6857,7 +6857,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 30,
+   "pop": 31,
    "visit": 25,
    "hours": null,
    "week": null,
@@ -6885,7 +6885,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 30,
+   "pop": 31,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -6914,7 +6914,7 @@
     "history",
     "monument"
    ],
-   "pop": 29,
+   "pop": 30,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -6942,7 +6942,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 29,
+   "pop": 30,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -6970,7 +6970,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 29,
+   "pop": 30,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -6998,7 +6998,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 29,
+   "pop": 30,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -7008,6 +7008,6 @@
    "img": null
   }
  ],
- "fingerprint": "2c2699e7899a",
- "updated": "2026-11-28"
+ "fingerprint": "514c7778b630",
+ "updated": "2026-12-06"
 }

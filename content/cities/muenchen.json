@@ -258,7 +258,7 @@
     "park",
     "nature"
    ],
-   "pop": 81,
+   "pop": 80,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -538,7 +538,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 75,
+   "pop": 74,
    "visit": 90,
    "hours": "Mo-Sa 07:30-24:00; Su,PH 09:00-24:00",
    "week": [
@@ -665,45 +665,9 @@
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Exterior_of_Theatinerkirche%2C_Munich.jpg/960px-Exterior_of_Theatinerkirche%2C_Munich.jpg",
     "w": 800,
     "h": 921,
-    "by": "Wilfredor",
+    "by": "Wilfredo Rodríguez (Wilfredor)",
     "lic": "CC0",
     "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_Theatinerkirche,_Munich.jpg"
-   }
-  },
-  {
-   "id": "n50840808",
-   "name": {
-    "de": "Bavaria",
-    "tr": "Bavaria",
-    "en": "Bavaria"
-   },
-   "lat": 48.13069,
-   "lon": 11.54594,
-   "cats": [
-    "view"
-   ],
-   "pop": 71,
-   "visit": 25,
-   "hours": "Apr 01-Oct 15: Mo-Su,PH 09:00-18:00; 09:00-20:00 \"während Oktoberfest\"",
-   "week": [
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    []
-   ],
-   "desc": null,
-   "web": "https://www.schloesser.bayern.de/deutsch/schloss/objekte/mu_ruhm.htm",
-   "wikidata": "Q707669",
-   "img": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Bavaria_statue_in_Munich.JPG",
-    "w": 800,
-    "h": 1067,
-    "by": "Stylianos Karavias (Hoverfish on en.wikipedia)",
-    "lic": "CC BY-SA 3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Bavaria_statue_in_Munich.JPG"
    }
   },
   {
@@ -718,7 +682,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 68,
+   "pop": 67,
    "visit": 90,
    "hours": "Tu-Su 10:00-17:00; Th 10:00-20:00",
    "week": [
@@ -770,6 +734,35 @@
     "by": "Fentriss",
     "lic": "CC0",
     "page": "https://commons.wikimedia.org/wiki/File:Mueprinzregstrbnatmus20012018c85.jpg"
+   }
+  },
+  {
+   "id": "w96753009",
+   "name": {
+    "de": "Bavaria",
+    "tr": "Bavaria",
+    "en": "Bavaria"
+   },
+   "lat": 48.13068,
+   "lon": 11.54594,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 71,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.schloesser.bayern.de/deutsch/schloss/objekte/mu_ruhm.htm",
+   "wikidata": "Q707669",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Bavaria_statue_in_Munich.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Stylianos Karavias (Hoverfish on en.wikipedia)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bavaria_statue_in_Munich.JPG"
    }
   },
   {
@@ -841,78 +834,6 @@
     "by": "Avda",
     "lic": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Haus_der_Kunst_-_Munich_-_2013.jpg"
-   }
-  },
-  {
-   "id": "w47515468",
-   "name": {
-    "de": "Sankt Johann Nepomuk",
-    "tr": "Sankt Johann Nepomuk",
-    "en": "Sankt Johann Nepomuk / Asam Church"
-   },
-   "lat": 48.13521,
-   "lon": 11.56952,
-   "cats": [
-    "monument",
-    "religion"
-   ],
-   "pop": 75,
-   "visit": 30,
-   "hours": "Mo-Th, Sa, Su 09:00-19:00; Fr 13:00-19:00",
-   "week": [
-    [
-     [
-      540,
-      1140
-     ]
-    ],
-    [
-     [
-      540,
-      1140
-     ]
-    ],
-    [
-     [
-      540,
-      1140
-     ]
-    ],
-    [
-     [
-      540,
-      1140
-     ]
-    ],
-    [
-     [
-      780,
-      1140
-     ]
-    ],
-    [
-     [
-      540,
-      1140
-     ]
-    ],
-    [
-     [
-      540,
-      1140
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": null,
-   "wikidata": "Q152973",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/St._Nepomuk_retusche.jpg/960px-St._Nepomuk_retusche.jpg",
-    "w": 800,
-    "h": 642,
-    "by": "Wikiolo, derivative work Lämpel",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:St._Nepomuk_retusche.jpg"
    }
   },
   {
@@ -1011,6 +932,78 @@
    }
   },
   {
+   "id": "w47515468",
+   "name": {
+    "de": "Sankt Johann Nepomuk",
+    "tr": "Sankt Johann Nepomuk",
+    "en": "Sankt Johann Nepomuk / Asam Church"
+   },
+   "lat": 48.13521,
+   "lon": 11.56952,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 75,
+   "visit": 30,
+   "hours": "Mo-Th, Sa, Su 09:00-19:00; Fr 13:00-19:00",
+   "week": [
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      780,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q152973",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/St._Nepomuk_retusche.jpg/960px-St._Nepomuk_retusche.jpg",
+    "w": 800,
+    "h": 642,
+    "by": "Wikiolo, derivative work Lämpel",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:St._Nepomuk_retusche.jpg"
+   }
+  },
+  {
    "id": "w228534603",
    "name": {
     "de": "Sankt Peterskirche",
@@ -1023,7 +1016,7 @@
     "monument",
     "religion"
    ],
-   "pop": 71,
+   "pop": 70,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -1052,7 +1045,7 @@
     "park",
     "nature"
    ],
-   "pop": 70,
+   "pop": 69,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -1081,7 +1074,7 @@
     "history",
     "monument"
    ],
-   "pop": 68,
+   "pop": 69,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -1170,6 +1163,72 @@
    }
   },
   {
+   "id": "n14447369248",
+   "name": {
+    "de": "Staatliche Antikensammlungen",
+    "tr": "Staatliche Antikensammlungen",
+    "en": "Staatliche Antikensammlungen"
+   },
+   "lat": 48.14523,
+   "lon": 11.56492,
+   "cats": [
+    "museum"
+   ],
+   "pop": 67,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:00, We 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.antike-am-koenigsplatz.mwn.de/",
+   "wikidata": "Q707981",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Staatliche_Antikensammlungen_M%C3%BCnchen.jpg/960px-Staatliche_Antikensammlungen_M%C3%BCnchen.jpg",
+    "w": 800,
+    "h": 345,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Staatliche_Antikensammlungen_M%C3%BCnchen.jpg"
+   }
+  },
+  {
    "id": "w150797532",
    "name": {
     "de": "Hofgarten",
@@ -1183,7 +1242,7 @@
     "park",
     "nature"
    ],
-   "pop": 65,
+   "pop": 64,
    "visit": 60,
    "hours": "24/7",
    "week": [
@@ -1326,7 +1385,7 @@
     "market",
     "food"
    ],
-   "pop": 66,
+   "pop": 65,
    "visit": 45,
    "hours": "Mo-Sa 08:00-18:00",
    "week": [
@@ -1420,7 +1479,7 @@
    "cats": [
     "art"
    ],
-   "pop": 62,
+   "pop": 61,
    "visit": 75,
    "hours": "Tu,We,Fr-Su 10:00-18:00; Th 10:00-20:00",
    "week": [
@@ -1486,7 +1545,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 37,
+   "pop": 53,
    "visit": 25,
    "hours": "Su-Fr 09:00-21:30",
    "week": [
@@ -1575,8 +1634,8 @@
     "tr": "Olympiaturm",
     "en": "Olympic Tower"
    },
-   "lat": 48.17441,
-   "lon": 11.55374,
+   "lat": 48.17442,
+   "lon": 11.55376,
    "cats": [
     "monument"
    ],
@@ -1919,7 +1978,7 @@
     "park",
     "nature"
    ],
-   "pop": 56,
+   "pop": 55,
    "visit": 60,
    "hours": "Oct 29-Mar 30 09:00-16:30 \"letzter Einlass um 16 Uhr, Südeingang schließt um 16:15 Uhr\", Mar 31-Oct 28 09:00-17:30 \"letzter Einlass um 17:00 Uhr, Südeingang schließt um 17:45 Uhr\"; Dec 24, Dec 31: off",
    "week": [
@@ -2082,7 +2141,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 58,
+   "pop": 57,
    "visit": 90,
    "hours": "Tu 10:00-20:00; We-Su 10:00-18:00",
    "week": [
@@ -2177,7 +2236,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 55,
+   "pop": 54,
    "visit": 90,
    "hours": "Tu-Su 10:00-18:00",
    "week": [
@@ -2243,7 +2302,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 60,
+   "pop": 59,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -2271,7 +2330,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 57,
+   "pop": 56,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -2299,7 +2358,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 55,
+   "pop": 54,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -2527,7 +2586,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 50,
+   "pop": 49,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -2570,6 +2629,72 @@
     "by": "Rufus46",
     "lic": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Alter_Botanischer_Garten_Muenchen_Kunstpavillon-1.jpg"
+   }
+  },
+  {
+   "id": "r4192267",
+   "name": {
+    "de": "Archäologische Staatssammlung",
+    "tr": "Archäologische Staatssammlung",
+    "en": "Bavarian State Archaeological Collection"
+   },
+   "lat": 48.14412,
+   "lon": 11.59127,
+   "cats": [
+    "museum"
+   ],
+   "pop": 51,
+   "visit": 90,
+   "hours": "Tu,We,Fr,Sa 10:00-17:00; Th,Su 10:00-19:00; Mo off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.archaeologie.bayern/",
+   "wikidata": "Q636743",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/2024-04-15_Arch%C3%A4ologische_Staatssammlung_nach_Wiederer%C3%B6ffnung_06.jpg/960px-2024-04-15_Arch%C3%A4ologische_Staatssammlung_nach_Wiederer%C3%B6ffnung_06.jpg",
+    "w": 800,
+    "h": 457,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2024-04-15_Arch%C3%A4ologische_Staatssammlung_nach_Wiederer%C3%B6ffnung_06.jpg"
    }
   },
   {
@@ -2751,7 +2876,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 53,
+   "pop": 52,
    "visit": 90,
    "hours": "Tu-Su 09:30-17:30",
    "week": [
@@ -2817,7 +2942,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 48,
+   "pop": 47,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -2874,7 +2999,7 @@
     "history",
     "religion"
    ],
-   "pop": 47,
+   "pop": 46,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -3068,7 +3193,7 @@
     "monument",
     "religion"
    ],
-   "pop": 47,
+   "pop": 46,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -3097,7 +3222,7 @@
     "park",
     "nature"
    ],
-   "pop": 49,
+   "pop": 48,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -3111,72 +3236,6 @@
     "by": "Carsten Steger",
     "lic": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Westpark_in_Munich_(view_from_the_west).jpg"
-   }
-  },
-  {
-   "id": "r4192267",
-   "name": {
-    "de": "Archäologische Staatssammlung",
-    "tr": "Archäologische Staatssammlung",
-    "en": "Bavarian State Archaeological Collection"
-   },
-   "lat": 48.14412,
-   "lon": 11.59127,
-   "cats": [
-    "museum"
-   ],
-   "pop": 49,
-   "visit": 90,
-   "hours": "Tu,We,Fr,Sa 10:00-17:00; Th,Su 10:00-19:00; Mo off",
-   "week": [
-    [],
-    [
-     [
-      600,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      1140
-     ]
-    ],
-    [
-     [
-      600,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      1140
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://www.archaeologie.bayern/",
-   "wikidata": "Q636743",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/2024-04-15_Arch%C3%A4ologische_Staatssammlung_nach_Wiederer%C3%B6ffnung_06.jpg/960px-2024-04-15_Arch%C3%A4ologische_Staatssammlung_nach_Wiederer%C3%B6ffnung_06.jpg",
-    "w": 800,
-    "h": 457,
-    "by": "Burkhard Mücke",
-    "lic": "CC BY 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:2024-04-15_Arch%C3%A4ologische_Staatssammlung_nach_Wiederer%C3%B6ffnung_06.jpg"
    }
   },
   {
@@ -3262,7 +3321,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 47,
+   "pop": 46,
    "visit": 90,
    "hours": "2026 Mar 14, Mar 15, Mar 29, Apr 12, Apr 26, May 10, May 24, Jun 13, Jun 14, Jun 28, Jul 12, Jul 26 11:00-17:00",
    "week": [
@@ -3449,7 +3508,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 44,
+   "pop": 45,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -3507,7 +3566,7 @@
     "restaurant",
     "food"
    ],
-   "pop": 53,
+   "pop": 26,
    "visit": 75,
    "hours": "Mo-Su 10:00-00:00",
    "week": [
@@ -4615,6 +4674,35 @@
    }
   },
   {
+   "id": "n953031130",
+   "name": {
+    "de": "Pfanni Museum",
+    "tr": "Pfanni Museum",
+    "en": "Pfanni Museum"
+   },
+   "lat": 48.12561,
+   "lon": 11.60584,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": "closed",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://ottoeckart.de/kartoffelmuseum/",
+   "wikidata": "Q832438",
+   "img": null
+  },
+  {
    "id": "n13957343283",
    "name": {
     "de": "Tollwood-Festival",
@@ -4830,6 +4918,72 @@
     "by": "Rufus46",
     "lic": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Kirchenstr._24_Haidhausen-Museum_Muenchen-1.jpg"
+   }
+  },
+  {
+   "id": "w120079050",
+   "name": {
+    "de": "Sudetendeutsches Museum",
+    "tr": "Sudetendeutsches Museum",
+    "en": "Sudetendeutsches Museum"
+   },
+   "lat": 48.13022,
+   "lon": 11.58882,
+   "cats": [
+    "museum"
+   ],
+   "pop": 20,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.sudetendeutsches-museum.de/",
+   "wikidata": "Q107622221",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/2024-12-17_Sudetendeutsches_Museum_22.jpg/960px-2024-12-17_Sudetendeutsches_Museum_22.jpg",
+    "w": 800,
+    "h": 552,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:2024-12-17_Sudetendeutsches_Museum_22.jpg"
    }
   },
   {
@@ -5147,35 +5301,6 @@
     "lic": "CC BY-SA 2.5",
     "page": "https://commons.wikimedia.org/wiki/File:Luitpoldhuegel_Muenchen.jpg"
    }
-  },
-  {
-   "id": "n953031130",
-   "name": {
-    "de": "Pfanni Museum",
-    "tr": "Pfanni Museum",
-    "en": "Pfanni Museum"
-   },
-   "lat": 48.12561,
-   "lon": 11.60584,
-   "cats": [
-    "museum"
-   ],
-   "pop": 17,
-   "visit": 90,
-   "hours": "closed",
-   "week": [
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    []
-   ],
-   "desc": null,
-   "web": "https://ottoeckart.de/kartoffelmuseum/",
-   "wikidata": "Q832438",
-   "img": null
   },
   {
    "id": "n1700472110",
@@ -5579,72 +5704,6 @@
    }
   },
   {
-   "id": "w120079050",
-   "name": {
-    "de": "Sudetendeutsches Museum",
-    "tr": "Sudetendeutsches Museum",
-    "en": "Sudetendeutsches Museum"
-   },
-   "lat": 48.13022,
-   "lon": 11.58882,
-   "cats": [
-    "museum"
-   ],
-   "pop": 17,
-   "visit": 90,
-   "hours": "Tu-Su 10:00-18:00",
-   "week": [
-    [],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://www.sudetendeutsches-museum.de/",
-   "wikidata": "Q107622221",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/2024-12-17_Sudetendeutsches_Museum_22.jpg/960px-2024-12-17_Sudetendeutsches_Museum_22.jpg",
-    "w": 800,
-    "h": 552,
-    "by": "Burkhard Mücke",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:2024-12-17_Sudetendeutsches_Museum_22.jpg"
-   }
-  },
-  {
    "id": "w491736235",
    "name": {
     "de": "Südpark",
@@ -5751,73 +5810,6 @@
     "by": "Burkhard Mücke",
     "lic": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:2023-08-22_Alte_Utting_01.jpg"
-   }
-  },
-  {
-   "id": "r2405755",
-   "name": {
-    "de": "Staatliche Antikensammlung",
-    "tr": "Staatliche Antikensammlung",
-    "en": "Staatliche Antikensammlung"
-   },
-   "lat": 48.14515,
-   "lon": 11.56491,
-   "cats": [
-    "museum",
-    "history"
-   ],
-   "pop": 17,
-   "visit": 90,
-   "hours": "Tu-Su 10:00-17:00, We 10:00-20:00",
-   "week": [
-    [],
-    [
-     [
-      600,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      1200
-     ]
-    ],
-    [
-     [
-      600,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      1020
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://www.antike-am-koenigsplatz.mwn.de/",
-   "wikidata": "Q136215198",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Staatliche_Antikensammlungen_M%C3%BCnchen.jpg/960px-Staatliche_Antikensammlungen_M%C3%BCnchen.jpg",
-    "w": 800,
-    "h": 345,
-    "by": "Burkhard Mücke",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Staatliche_Antikensammlungen_M%C3%BCnchen.jpg"
    }
   },
   {
@@ -6907,6 +6899,6 @@
    }
   }
  ],
- "fingerprint": "64c1a4def6db",
- "updated": "2026-11-28"
+ "fingerprint": "ad6ea899bb5e",
+ "updated": "2026-12-06"
 }

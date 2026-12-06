@@ -55,7 +55,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 88,
+   "pop": 89,
    "visit": 90,
    "hours": "Tu,We,Fr-Su 10:00-18:00; Th 10:00-21:00; Mo off",
    "week": [
@@ -121,7 +121,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 85,
+   "pop": 86,
    "visit": 25,
    "hours": "Mo-Su 10:00-17:00",
    "week": [
@@ -265,7 +265,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 86,
+   "pop": 80,
    "visit": 90,
    "hours": "Mo-Tu 09:00-17:00; We 09:00-20:00; Th-Fr 09:00-17:00; Sa,Su,PH 09:00-18:00",
    "week": [
@@ -573,7 +573,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 69,
+   "pop": 70,
    "visit": 90,
    "hours": "Tu,Th-Su 11:00-18:00; We 11:00-19:00",
    "week": [
@@ -668,7 +668,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 63,
+   "pop": 62,
    "visit": 90,
    "hours": "Tu,Th-Su 11:00-18:00; We 11:00-20:00",
    "week": [
@@ -1072,13 +1072,13 @@
    ],
    "pop": 59,
    "visit": 90,
-   "hours": "Tu,Th-Su,PH 10:00-18:00; We 10:00-20:00",
+   "hours": "Tu,Th-Su,PH 10:00-17:00; We 10:00-20:00",
    "week": [
     [],
     [
      [
       600,
-      1080
+      1020
      ]
     ],
     [
@@ -1090,25 +1090,25 @@
     [
      [
       600,
-      1080
+      1020
      ]
     ],
     [
      [
       600,
-      1080
+      1020
      ]
     ],
     [
      [
       600,
-      1080
+      1020
      ]
     ],
     [
      [
       600,
-      1080
+      1020
      ]
     ]
    ],
@@ -1128,8 +1128,8 @@
    "id": "w265793228",
    "name": {
     "de": "Jüdisches Museum Frankfurt",
-    "tr": "Jüdisches Museum",
-    "en": "Jewish Museum"
+    "tr": "Jüdisches Museum Frankfurt",
+    "en": "Jewish Museum Frankfurt"
    },
    "lat": 50.10722,
    "lon": 8.67424,
@@ -1230,7 +1230,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 57,
+   "pop": 58,
    "visit": 90,
    "hours": "Mo-Fr 09:00-17:00, Sa-Su 12:00-18:00",
    "week": [
@@ -1548,7 +1548,7 @@
     "park",
     "nature"
    ],
-   "pop": 56,
+   "pop": 55,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -1728,7 +1728,7 @@
     "park",
     "nature"
    ],
-   "pop": 51,
+   "pop": 50,
    "visit": 60,
    "hours": "Mar-Oct: Mo-Sa 09:00-18:00; Mar-Oct: Su,PH 09:00-13:00",
    "week": [
@@ -1958,7 +1958,7 @@
     "park",
     "nature"
    ],
-   "pop": 51,
+   "pop": 50,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -1986,7 +1986,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 26,
+   "pop": 27,
    "visit": 90,
    "hours": "Tu-Su 11:00-18:00; We 11:00-20:00",
    "week": [
@@ -2081,7 +2081,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 26,
+   "pop": 27,
    "visit": 90,
    "hours": "Su-Fr,PH 09:00-17:00",
    "week": [
@@ -2259,7 +2259,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 46,
+   "pop": 47,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -2351,12 +2351,7 @@
     [],
     [],
     [],
-    [
-     [
-      900,
-      1020
-     ]
-    ]
+    []
    ],
    "desc": null,
    "web": null,
@@ -2446,7 +2441,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 20,
+   "pop": 21,
    "visit": 90,
    "hours": "Su 11:00-18:00",
    "week": [
@@ -2480,7 +2475,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 20,
+   "pop": 21,
    "visit": 90,
    "hours": null,
    "week": null,
@@ -2502,7 +2497,7 @@
     "park",
     "nature"
    ],
-   "pop": 20,
+   "pop": 21,
    "visit": 60,
    "hours": "Mo-Fr 07:00-dusk; Sa,Su,PH 10:00-dusk",
    "week": [
@@ -2574,7 +2569,7 @@
     "park",
     "nature"
    ],
-   "pop": 20,
+   "pop": 21,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -2603,7 +2598,7 @@
     "park",
     "nature"
    ],
-   "pop": 20,
+   "pop": 21,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -2632,7 +2627,7 @@
     "park",
     "nature"
    ],
-   "pop": 20,
+   "pop": 21,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -2661,7 +2656,7 @@
     "history",
     "palace"
    ],
-   "pop": 44,
+   "pop": 43,
    "visit": 120,
    "hours": null,
    "week": null,
@@ -2689,7 +2684,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 20,
+   "pop": 21,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -2717,7 +2712,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 36,
+   "pop": 37,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -2745,7 +2740,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 40,
+   "pop": 39,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -2801,7 +2796,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 38,
+   "pop": 37,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -2857,7 +2852,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 20,
+   "pop": 21,
    "visit": 25,
    "hours": null,
    "week": null,
@@ -4913,6 +4908,6 @@
    "img": null
   }
  ],
- "fingerprint": "5a51243c6720",
- "updated": "2026-11-28"
+ "fingerprint": "9b92b4224c3e",
+ "updated": "2026-12-06"
 }

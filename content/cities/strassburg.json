@@ -231,7 +231,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 65,
+   "pop": 64,
    "visit": 90,
    "hours": "Mo-Fr 10:00-13:00,14:00-18:00; Sa,Su 10:00-18:00",
    "week": [
@@ -323,7 +323,7 @@
     "monument",
     "quarter"
    ],
-   "pop": 76,
+   "pop": 75,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -426,7 +426,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 69,
+   "pop": 68,
    "visit": 30,
    "hours": "Mo-Sa 10:00-17:00; Su 13:30-17:00",
    "week": [
@@ -637,7 +637,7 @@
     "restaurant",
     "food"
    ],
-   "pop": 66,
+   "pop": 68,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -838,7 +838,7 @@
     "religion",
     "water"
    ],
-   "pop": 59,
+   "pop": 58,
    "visit": 45,
    "hours": "Mo-Fr 08:30-19:30; Sa 09:00-20:00; Su 09:00-13:00",
    "week": [
@@ -1045,7 +1045,7 @@
     "museum",
     "art"
    ],
-   "pop": 53,
+   "pop": 51,
    "visit": 90,
    "hours": "\"Sur rendez-vous uniquement\"",
    "week": [
@@ -1095,6 +1095,35 @@
     "by": "Photo Claude TRUONG-NGOC",
     "lic": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint-%C3%89tienne_de_Strasbourg_ao%C3%BBt_2018.jpg"
+   }
+  },
+  {
+   "id": "w40217747",
+   "name": {
+    "de": "Große Schleuse;Das Vauban-Wehr",
+    "tr": "Barrage Vauban",
+    "en": "Vauban Dam"
+   },
+   "lat": 48.5796,
+   "lon": 7.738,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 61,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2885001",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Strasbourg_Barrage_Vauban_apr%C3%A8s_restauration_2012-01.jpg/960px-Strasbourg_Barrage_Vauban_apr%C3%A8s_restauration_2012-01.jpg",
+    "w": 800,
+    "h": 471,
+    "by": "Claude TRUONG-NGOC",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Strasbourg_Barrage_Vauban_apr%C3%A8s_restauration_2012-01.jpg"
    }
   },
   {
@@ -1208,35 +1237,6 @@
    }
   },
   {
-   "id": "w40217747",
-   "name": {
-    "de": "Große Schleuse;Das Vauban-Wehr",
-    "tr": "Barrage Vauban",
-    "en": "Vauban Dam"
-   },
-   "lat": 48.5796,
-   "lon": 7.738,
-   "cats": [
-    "history",
-    "monument"
-   ],
-   "pop": 59,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q2885001",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Strasbourg_Barrage_Vauban_apr%C3%A8s_restauration_2012-01.jpg/960px-Strasbourg_Barrage_Vauban_apr%C3%A8s_restauration_2012-01.jpg",
-    "w": 800,
-    "h": 471,
-    "by": "Claude TRUONG-NGOC",
-    "lic": "CC BY-SA 3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Strasbourg_Barrage_Vauban_apr%C3%A8s_restauration_2012-01.jpg"
-   }
-  },
-  {
    "id": "w41277612",
    "name": {
     "de": "Garnisonskirche St. Mauritius",
@@ -1335,7 +1335,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 44,
+   "pop": 43,
    "visit": 90,
    "hours": null,
    "week": null,
@@ -2445,6 +2445,6 @@
    }
   }
  ],
- "fingerprint": "98afa5069e29",
- "updated": "2026-11-28"
+ "fingerprint": "227252e94bd1",
+ "updated": "2026-12-06"
 }

@@ -440,8 +440,8 @@
     ],
     [
      [
-      540,
-      1080
+      690,
+      1140
      ]
     ],
     [
@@ -583,7 +583,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 91,
+   "pop": 92,
    "visit": 25,
    "hours": "10:00-18:00",
    "week": [
@@ -723,7 +723,7 @@
     "nature",
     "quarter"
    ],
-   "pop": 82,
+   "pop": 81,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -913,7 +913,7 @@
     "museum",
     "art"
    ],
-   "pop": 78,
+   "pop": 77,
    "visit": 90,
    "hours": null,
    "week": null,
@@ -942,10 +942,48 @@
     "museum",
     "art"
    ],
-   "pop": 80,
+   "pop": 79,
    "visit": 90,
-   "hours": "We-Mo 10:00-18:00; PH 10:00-18:00; Tu,Dec 24 off",
-   "week": null,
+   "hours": "We-Mo 10:00-18:00; PH 10:00-18:00; Tu off, Dec 24 off",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
    "desc": null,
    "web": "https://www.leopoldmuseum.org",
    "wikidata": "Q59435",
@@ -1068,7 +1106,7 @@
     ],
     [
      [
-      480,
+      600,
       1260
      ]
     ],
@@ -1156,7 +1194,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 66,
+   "pop": 65,
    "visit": 90,
    "hours": "Tu-Su 10:00-18:00; 2026 Nov 01-2027 Jan 04 Th 10:00-21:00",
    "week": [
@@ -1279,7 +1317,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 70,
+   "pop": 69,
    "visit": 25,
    "hours": null,
    "week": null,
@@ -1307,7 +1345,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 72,
+   "pop": 71,
    "visit": 90,
    "hours": "We-Mo,PH 10:00-18:00",
    "week": [
@@ -1317,7 +1355,12 @@
       1080
      ]
     ],
-    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
     [
      [
       600,
@@ -1376,7 +1419,7 @@
    ],
    "pop": 70,
    "visit": 90,
-   "hours": "Tu-Su, PH 10:00-18:00; Dec 24 10:00-14:00; Dec 31 10:00-16:00; 2026 Jan 01 12:00-18:00",
+   "hours": "Tu-Su, PH 10:00-18:00; Dec 24 10:00-14:00; Dec 31 10:00-16:00",
    "week": [
     [],
     [
@@ -1578,7 +1621,12 @@
       1050
      ]
     ],
-    [],
+    [
+     [
+      540,
+      1050
+     ]
+    ],
     [
      [
       540,
@@ -1667,7 +1715,7 @@
     "palace",
     "monument"
    ],
-   "pop": 69,
+   "pop": 70,
    "visit": 120,
    "hours": null,
    "week": null,
@@ -1836,7 +1884,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 68,
+   "pop": 67,
    "visit": 90,
    "hours": "PH,Th-Mo 10:00-18:00; Tu 10:00-21:00",
    "week": [
@@ -1904,7 +1952,7 @@
     "park",
     "nature"
    ],
-   "pop": 69,
+   "pop": 68,
    "visit": 60,
    "hours": "Nov-Feb 07:00-17:30; Mar 07:00-19:00; Apr,Aug-Sep 06:30-20:00; May-Jul 06:30-21:00; Oct 06:30-19:00",
    "week": [
@@ -2142,7 +2190,7 @@
     "park",
     "nature"
    ],
-   "pop": 68,
+   "pop": 67,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -2301,7 +2349,7 @@
     "history",
     "palace"
    ],
-   "pop": 67,
+   "pop": 66,
    "visit": 120,
    "hours": "Mo-Su 10:00-18:00",
    "week": [
@@ -2443,7 +2491,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 61,
+   "pop": 60,
    "visit": 90,
    "hours": "Mo-Su 10:00-22:00; Dec 24 10:00-18:00",
    "week": [
@@ -2667,7 +2715,7 @@
     "history",
     "palace"
    ],
-   "pop": 61,
+   "pop": 62,
    "visit": 120,
    "hours": null,
    "week": null,
@@ -2781,7 +2829,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 58,
+   "pop": 57,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -2810,7 +2858,7 @@
     "park",
     "nature"
    ],
-   "pop": 56,
+   "pop": 55,
    "visit": 60,
    "hours": "Apr-Sep 10:00-18:00; Feb,Mar,Oct 10:00-17:00; Nov-Jan 10:00-16:00; Dec 24-Jan Su[1] off",
    "week": [
@@ -2882,7 +2930,7 @@
     "history",
     "palace"
    ],
-   "pop": 67,
+   "pop": 66,
    "visit": 120,
    "hours": null,
    "week": null,
@@ -2912,7 +2960,7 @@
     "palace",
     "monument"
    ],
-   "pop": 58,
+   "pop": 59,
    "visit": 120,
    "hours": null,
    "week": null,
@@ -3931,96 +3979,6 @@
    }
   },
   {
-   "id": "n1970749517",
-   "name": {
-    "de": "Schubert Geburtshaus",
-    "tr": "Schubert Geburtshaus",
-    "en": "Franz Schubert's birthplace"
-   },
-   "lat": 48.22748,
-   "lon": 16.35524,
-   "cats": [
-    "museum"
-   ],
-   "pop": 29,
-   "visit": 90,
-   "hours": "Tu-Su 10:00-13:00,14:00-17:00",
-   "week": [
-    [],
-    [
-     [
-      600,
-      780
-     ],
-     [
-      840,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      780
-     ],
-     [
-      840,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      780
-     ],
-     [
-      840,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      780
-     ],
-     [
-      840,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      780
-     ],
-     [
-      840,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      780
-     ],
-     [
-      840,
-      1020
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://www.wienmuseum.at/schubert_geburtshaus",
-   "wikidata": "Q28653671",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Alsergrund_%28Wien%29_-_Schuberthaus_%282%29.JPG/960px-Alsergrund_%28Wien%29_-_Schuberthaus_%282%29.JPG",
-    "w": 800,
-    "h": 533,
-    "by": "C.Stadler/Bwag",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Alsergrund_(Wien)_-_Schuberthaus_(2).JPG"
-   }
-  },
-  {
    "id": "n2828459965",
    "name": {
     "de": "Himmelpfortgrund",
@@ -4203,6 +4161,42 @@
     "by": "Gugerell",
     "lic": "CC0",
     "page": "https://commons.wikimedia.org/wiki/File:Wien_09_Servitenkirche_02.jpg"
+   }
+  },
+  {
+   "id": "w171149009",
+   "name": {
+    "de": "Schubert Geburtshaus",
+    "tr": "Schubert Geburtshaus",
+    "en": "Franz Schubert's birthplace"
+   },
+   "lat": 48.22751,
+   "lon": 16.35537,
+   "cats": [
+    "museum"
+   ],
+   "pop": 29,
+   "visit": 90,
+   "hours": "off",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.wienmuseum.at/schubert_geburtshaus",
+   "wikidata": "Q28653671",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Alsergrund_%28Wien%29_-_Schuberthaus_%282%29.JPG/960px-Alsergrund_%28Wien%29_-_Schuberthaus_%282%29.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "C.Stadler/Bwag",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alsergrund_(Wien)_-_Schuberthaus_(2).JPG"
    }
   },
   {
@@ -4869,7 +4863,12 @@
    "hours": "We-Su,PH 10:00-17:00",
    "week": [
     [],
-    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
     [
      [
       600,
@@ -6053,12 +6052,7 @@
    "hours": "Tu 10:00-12:00; Th 18:00-20:00; PH, SH off",
    "week": [
     [],
-    [
-     [
-      600,
-      720
-     ]
-    ],
+    [],
     [],
     [
      [
@@ -6096,7 +6090,7 @@
    ],
    "pop": 22,
    "visit": 90,
-   "hours": "\"Vorübergehen geschlossen; Temporarily Closed\"",
+   "hours": "off",
    "week": [
     [],
     [],
@@ -6636,6 +6630,6 @@
    }
   }
  ],
- "fingerprint": "67958e3d484d",
- "updated": "2026-11-28"
+ "fingerprint": "0566acd2abd5",
+ "updated": "2026-12-06"
 }

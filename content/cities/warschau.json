@@ -173,7 +173,7 @@
     "history",
     "quarter"
    ],
-   "pop": 78,
+   "pop": 77,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -297,7 +297,7 @@
     "history",
     "monument"
    ],
-   "pop": 72,
+   "pop": 71,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -394,7 +394,7 @@
     "park",
     "nature"
    ],
-   "pop": 74,
+   "pop": 73,
    "visit": 60,
    "hours": "sunrise-sunset",
    "week": [
@@ -494,7 +494,7 @@
     "history",
     "palace"
    ],
-   "pop": 71,
+   "pop": 72,
    "visit": 120,
    "hours": "Mo-Fr 09:00-15:00",
    "week": [
@@ -612,7 +612,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 68,
+   "pop": 67,
    "visit": 90,
    "hours": null,
    "week": null,
@@ -640,7 +640,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 70,
+   "pop": 69,
    "visit": 90,
    "hours": "Mo,We-Fr 08:00-18:00; Tu off; Sa-Su 10:00-18:00",
    "week": [
@@ -794,7 +794,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 66,
+   "pop": 65,
    "visit": 90,
    "hours": "We-Su 10:00-16:00",
    "week": [
@@ -857,7 +857,7 @@
     "park",
     "nature"
    ],
-   "pop": 64,
+   "pop": 63,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -943,7 +943,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 64,
+   "pop": 63,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -971,14 +971,14 @@
    "cats": [
     "park"
    ],
-   "pop": 65,
+   "pop": 66,
    "visit": 45,
    "hours": "Feb,Mar,Oct,Nov 09:00-17:00; Apr 09:00-18:00; May-Sep Mo-Fr 09:00-18:00; May-Sep Sa,Su 09:00-19:00; Jan,Dec Mo-Fr 09:00-15:30; Jan,Dec Sa-Su 09:00-16:00",
    "week": [
     [
      [
       540,
-      1020
+      930
      ]
     ],
     [
@@ -1167,7 +1167,7 @@
     "history",
     "religion"
    ],
-   "pop": 62,
+   "pop": 61,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -1225,7 +1225,7 @@
     "history",
     "monument"
    ],
-   "pop": 64,
+   "pop": 63,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -1339,7 +1339,7 @@
    "cats": [
     "art"
    ],
-   "pop": 61,
+   "pop": 60,
    "visit": 75,
    "hours": "Tu-Th, Sa 11:00-19:00; Fr 11:00-20:00; Su 11:00-18:00",
    "week": [
@@ -1405,7 +1405,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 57,
+   "pop": 56,
    "visit": 90,
    "hours": null,
    "week": null,
@@ -1494,7 +1494,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 54,
+   "pop": 53,
    "visit": 90,
    "hours": "We-Su 12:00-17:00; Nov 11: 11:00-16:00; Nov 10: 12:00-16:00",
    "week": [
@@ -1612,7 +1612,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 33,
+   "pop": 44,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -1641,7 +1641,7 @@
     "history",
     "religion"
    ],
-   "pop": 58,
+   "pop": 57,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -1931,7 +1931,7 @@
    "cats": [
     "art"
    ],
-   "pop": 56,
+   "pop": 55,
    "visit": 75,
    "hours": "Tu-Su 12:00-20:00",
    "week": [
@@ -2116,7 +2116,7 @@
     "history",
     "palace"
    ],
-   "pop": 54,
+   "pop": 53,
    "visit": 120,
    "hours": null,
    "week": null,
@@ -2144,7 +2144,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 31,
+   "pop": 41,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -2201,7 +2201,7 @@
     "history",
     "palace"
    ],
-   "pop": 51,
+   "pop": 50,
    "visit": 120,
    "hours": null,
    "week": null,
@@ -2361,7 +2361,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 52,
+   "pop": 51,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -2420,8 +2420,16 @@
    ],
    "pop": 27,
    "visit": 90,
-   "hours": null,
-   "week": null,
+   "hours": "closed",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
    "desc": null,
    "web": "https://www.lazienki-krolewskie.pl/pl/muzeum-lowiectwa-i-jezdziectwa",
    "wikidata": "Q1513142",
@@ -2446,7 +2454,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 45,
+   "pop": 44,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -2475,7 +2483,7 @@
     "museum",
     "art"
    ],
-   "pop": 46,
+   "pop": 44,
    "visit": 90,
    "hours": "Tu-Su 10:00-18:00",
    "week": [
@@ -2542,7 +2550,7 @@
     "history",
     "religion"
    ],
-   "pop": 27,
+   "pop": 33,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -2570,7 +2578,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 43,
+   "pop": 44,
    "visit": 90,
    "hours": "Tu 09:00-17:00; We 09:00-20:00; Th-Fr 09:00-17:00; Sa-Su 10:00-17:00",
    "week": [
@@ -2636,7 +2644,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 44,
+   "pop": 43,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -2723,7 +2731,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 42,
+   "pop": 41,
    "visit": 90,
    "hours": "Mo-Fr 09:00-17:00",
    "week": [
@@ -2841,7 +2849,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 48,
+   "pop": 47,
    "visit": 25,
    "hours": null,
    "week": null,
@@ -2998,7 +3006,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 47,
+   "pop": 46,
    "visit": 90,
    "hours": "Tu-Su 10:00-18:00",
    "week": [
@@ -3057,7 +3065,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 50,
+   "pop": 49,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -3085,7 +3093,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 40,
+   "pop": 39,
    "visit": 90,
    "hours": "Mo-Fr 11:00-19:00",
    "week": [
@@ -3146,7 +3154,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 44,
+   "pop": 43,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -3175,7 +3183,7 @@
     "history",
     "palace"
    ],
-   "pop": 42,
+   "pop": 43,
    "visit": 120,
    "hours": null,
    "week": null,
@@ -3204,7 +3212,7 @@
     "history",
     "palace"
    ],
-   "pop": 51,
+   "pop": 50,
    "visit": 120,
    "hours": null,
    "week": null,
@@ -3233,7 +3241,7 @@
     "history",
     "palace"
    ],
-   "pop": 42,
+   "pop": 41,
    "visit": 120,
    "hours": null,
    "week": null,
@@ -6095,6 +6103,6 @@
    }
   }
  ],
- "fingerprint": "39144bc498ff",
- "updated": "2026-11-28"
+ "fingerprint": "4a1018a7641b",
+ "updated": "2026-12-06"
 }

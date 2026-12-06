@@ -134,7 +134,7 @@
     "museum",
     "art"
    ],
-   "pop": 70,
+   "pop": 69,
    "visit": 90,
    "hours": "Tu-Su 10:00-18:00; Mo off",
    "week": [
@@ -292,11 +292,16 @@
    "cats": [
     "museum"
    ],
-   "pop": 62,
+   "pop": 61,
    "visit": 90,
    "hours": "Mo-Su 10:00-18:00; Jan-Mar Mo off; Nov Mo off",
    "week": [
-    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
     [
      [
       600,
@@ -584,7 +589,7 @@
     "history",
     "religion"
    ],
-   "pop": 58,
+   "pop": 57,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -679,7 +684,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 53,
+   "pop": 54,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -874,7 +879,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 59,
+   "pop": 60,
    "visit": 90,
    "hours": "Mo, We-Su, PH 12:00-17:00; Tu off; Aug 15-Sep 14, Dec 24-25, Dec 31-Jan 01 off",
    "week": [
@@ -929,6 +934,34 @@
    }
   },
   {
+   "id": "w248656007",
+   "name": {
+    "de": "St. Severin",
+    "tr": "St. Severin",
+    "en": "Basilica of St. Severin"
+   },
+   "lat": 50.92352,
+   "lon": 6.95976,
+   "cats": [
+    "religion"
+   ],
+   "pop": 53,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q457659",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Severeinskirche_aus_Severinstorburg_2009.jpg/960px-Severeinskirche_aus_Severinstorburg_2009.jpg",
+    "w": 800,
+    "h": 718,
+    "by": "Elke Wetzig (Elya)",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Severeinskirche_aus_Severinstorburg_2009.jpg"
+   }
+  },
+  {
    "id": "w4936527",
    "name": {
     "de": "Kölner Zoo",
@@ -940,7 +973,7 @@
    "cats": [
     "park"
    ],
-   "pop": 56,
+   "pop": 55,
    "visit": 45,
    "hours": "Mar-Oct: 09:00-18:00; Nov,Dec,Jan,Feb: 09:00-17:00",
    "week": [
@@ -1069,34 +1102,6 @@
     "by": "Johan Bakker",
     "lic": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Kirche_St._Maria_in_Lyskirchen_3.jpg"
-   }
-  },
-  {
-   "id": "w248656007",
-   "name": {
-    "de": "St. Severin",
-    "tr": "St. Severin",
-    "en": "Basilica of St. Severin"
-   },
-   "lat": 50.92352,
-   "lon": 6.95976,
-   "cats": [
-    "religion"
-   ],
-   "pop": 51,
-   "visit": 30,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q457659",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Severeinskirche_aus_Severinstorburg_2009.jpg/960px-Severeinskirche_aus_Severinstorburg_2009.jpg",
-    "w": 800,
-    "h": 718,
-    "by": "Elke Wetzig (Elya)",
-    "lic": "CC BY-SA 3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Severeinskirche_aus_Severinstorburg_2009.jpg"
    }
   },
   {
@@ -1268,7 +1273,12 @@
       1080
      ]
     ],
-    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
     [
      [
       600,
@@ -1312,7 +1322,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 48,
+   "pop": 47,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -1340,7 +1350,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 48,
+   "pop": 47,
    "visit": 90,
    "hours": "Mo off; Tu-Fr 10:00-18:00; Sa,Su,PH 11:00-18:00; Dec 24-26,31,Jan 01 off; \"Während der Karnevalstage ist das Museum geschlossen\"",
    "week": [
@@ -1377,7 +1387,7 @@
     "restaurant",
     "food"
    ],
-   "pop": 53,
+   "pop": 52,
    "visit": 75,
    "hours": "Mo-Th 11:00-23:00; Fr 11:00-24:00; Sa 10:00-24:00; PH 10:00-23:00",
    "week": [
@@ -1480,7 +1490,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 42,
+   "pop": 41,
    "visit": 90,
    "hours": null,
    "week": null,
@@ -1508,7 +1518,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 46,
+   "pop": 45,
    "visit": 90,
    "hours": "Mo off; Tu-We 10:00-18:00; Th 10:00-20:00; Fr-Su,PH 10:00-18:00",
    "week": [
@@ -1674,7 +1684,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 46,
+   "pop": 47,
    "visit": 25,
    "hours": null,
    "week": null,
@@ -1899,7 +1909,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 38,
+   "pop": 39,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -2357,7 +2367,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 45,
+   "pop": 44,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -2828,7 +2838,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 39,
+   "pop": 38,
    "visit": 25,
    "hours": null,
    "week": null,
@@ -3205,7 +3215,12 @@
     [],
     [],
     [],
-    []
+    [
+     [
+      600,
+      960
+     ]
+    ]
    ],
    "desc": null,
    "web": null,
@@ -3948,12 +3963,7 @@
     [],
     [],
     [],
-    [
-     [
-      840,
-      1020
-     ]
-    ],
+    [],
     [],
     [],
     []
@@ -4518,6 +4528,6 @@
    }
   }
  ],
- "fingerprint": "eb1734aafd0b",
- "updated": "2026-11-28"
+ "fingerprint": "ed9be82a9d95",
+ "updated": "2026-12-06"
 }

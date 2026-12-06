@@ -163,7 +163,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 93,
+   "pop": 92,
    "visit": 90,
    "hours": "Oct-Mar: 10:00-18:00; Apr-Sep: 10:00-20:00",
    "week": [
@@ -234,7 +234,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 88,
+   "pop": 87,
    "visit": 30,
    "hours": "Mo-Su 10:00-20:30; Jul-Aug Mo-Su 10:00-21:00",
    "week": [
@@ -414,7 +414,7 @@
     [
      [
       570,
-      1200
+      900
      ]
     ],
     [
@@ -473,7 +473,7 @@
     "park",
     "nature"
    ],
-   "pop": 78,
+   "pop": 80,
    "visit": 60,
    "hours": "Oct-Mar: 06:00-22:00; Apr-Sep: 06:00-24:00",
    "week": [
@@ -573,7 +573,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 84,
+   "pop": 83,
    "visit": 90,
    "hours": "PH,Tu-Su 10:00-19:00; Mo off; Jan 01,06,May 01,Dec 24,25,31: off",
    "week": [
@@ -668,7 +668,7 @@
     "history",
     "palace"
    ],
-   "pop": 80,
+   "pop": 81,
    "visit": 120,
    "hours": null,
    "week": null,
@@ -786,7 +786,7 @@
     "tr": "Puerta de Alcalá",
     "en": "Puerta de Alcala"
    },
-   "lat": 40.41999,
+   "lat": 40.41998,
    "lon": -3.68872,
    "cats": [
     "history",
@@ -928,7 +928,7 @@
     [],
     [
      [
-      570,
+      600,
       900
      ]
     ],
@@ -987,7 +987,7 @@
    "cats": [
     "park"
    ],
-   "pop": 68,
+   "pop": 67,
    "visit": 45,
    "hours": null,
    "week": null,
@@ -1115,7 +1115,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 63,
+   "pop": 62,
    "visit": 90,
    "hours": "Tu-Su 10:00-20:00; Mo off; Jan 01,06,May 01,Dec 24,25,31: off",
    "week": [
@@ -1181,7 +1181,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 63,
+   "pop": 62,
    "visit": 90,
    "hours": "Tu-Sa 09:30-20:00; Su 09:30-15:00",
    "week": [
@@ -1326,12 +1326,7 @@
    "hours": "Tu-Su 09:30-15:00; PH off",
    "week": [
     [],
-    [
-     [
-      570,
-      900
-     ]
-    ],
+    [],
     [
      [
       570,
@@ -1388,7 +1383,7 @@
     "history",
     "monument"
    ],
-   "pop": 66,
+   "pop": 65,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -1402,6 +1397,35 @@
     "by": "Edescas",
     "lic": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Puerta_de_Toledo.jpg"
+   }
+  },
+  {
+   "id": "r4545711",
+   "name": {
+    "de": "Palacio del Congreso de los Diputados",
+    "tr": "Palacio del Congreso de los Diputados",
+    "en": "Palacio de las Cortes"
+   },
+   "lat": 40.41641,
+   "lon": -3.69658,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 71,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9054619",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Congreso_de_los_Diputados_%28Espa%C3%B1a%29_17.jpg/960px-Congreso_de_los_Diputados_%28Espa%C3%B1a%29_17.jpg",
+    "w": 800,
+    "h": 406,
+    "by": "Luis García (Zaqarbal)",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados_(Espa%C3%B1a)_17.jpg"
    }
   },
   {
@@ -1425,11 +1449,7 @@
     [
      [
       600,
-      840
-     ],
-     [
-      960,
-      1110
+      900
      ]
     ],
     [
@@ -1511,7 +1531,7 @@
     [
      [
       600,
-      1020
+      1200
      ]
     ],
     [
@@ -1642,17 +1662,12 @@
    "cats": [
     "museum"
    ],
-   "pop": 64,
+   "pop": 63,
    "visit": 90,
    "hours": "Tu-Su 10:00-19:00; Mo,PH off; Jan 01,06,Dec 24,25,31: off",
    "week": [
     [],
-    [
-     [
-      600,
-      1140
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -1697,32 +1712,73 @@
    }
   },
   {
-   "id": "r4545711",
+   "id": "r4544509",
    "name": {
-    "de": "Palacio del Congreso de los Diputados",
-    "tr": "Palacio del Congreso de los Diputados",
-    "en": "Palacio de las Cortes"
+    "de": "Museo Cerralbo",
+    "tr": "Cerralbo Müzesi",
+    "en": "Cerralbo Museum"
    },
-   "lat": 40.41641,
-   "lon": -3.69658,
+   "lat": 40.42371,
+   "lon": -3.71441,
    "cats": [
-    "history",
-    "palace"
+    "museum"
    ],
-   "pop": 69,
-   "visit": 120,
-   "hours": null,
-   "week": null,
+   "pop": 65,
+   "visit": 90,
+   "hours": "Th 09:30-15:00, 17:00-20:00; Tu-We, Fr-Sa 09:30-15:00; Su 10:00-15:00",
+   "week": [
+    [],
+    [
+     [
+      570,
+      900
+     ]
+    ],
+    [
+     [
+      570,
+      900
+     ]
+    ],
+    [
+     [
+      570,
+      900
+     ],
+     [
+      1020,
+      1200
+     ]
+    ],
+    [
+     [
+      570,
+      900
+     ]
+    ],
+    [
+     [
+      570,
+      900
+     ]
+    ],
+    [
+     [
+      600,
+      900
+     ]
+    ]
+   ],
    "desc": null,
    "web": null,
-   "wikidata": "Q9054619",
+   "wikidata": "Q976019",
    "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Congreso_de_los_Diputados_%28Espa%C3%B1a%29_17.jpg/960px-Congreso_de_los_Diputados_%28Espa%C3%B1a%29_17.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Palacio_del_Marqu%C3%A9s_de_Cerralbo_%28Madrid%29_01.jpg/960px-Palacio_del_Marqu%C3%A9s_de_Cerralbo_%28Madrid%29_01.jpg",
     "w": 800,
-    "h": 406,
+    "h": 552,
     "by": "Luis García (Zaqarbal)",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados_(Espa%C3%B1a)_17.jpg"
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palacio_del_Marqu%C3%A9s_de_Cerralbo_(Madrid)_01.jpg"
    }
   },
   {
@@ -1841,76 +1897,6 @@
    }
   },
   {
-   "id": "r4544509",
-   "name": {
-    "de": "Museo Cerralbo",
-    "tr": "Cerralbo Müzesi",
-    "en": "Cerralbo Museum"
-   },
-   "lat": 40.42371,
-   "lon": -3.71441,
-   "cats": [
-    "museum"
-   ],
-   "pop": 65,
-   "visit": 90,
-   "hours": "Th 09:30-15:00, 17:00-20:00; Tu-We, Fr-Sa 09:30-15:00; Su 10:00-15:00",
-   "week": [
-    [],
-    [
-     [
-      570,
-      900
-     ]
-    ],
-    [
-     [
-      570,
-      900
-     ]
-    ],
-    [
-     [
-      570,
-      900
-     ],
-     [
-      1020,
-      1200
-     ]
-    ],
-    [
-     [
-      570,
-      900
-     ]
-    ],
-    [
-     [
-      570,
-      900
-     ]
-    ],
-    [
-     [
-      600,
-      900
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": null,
-   "wikidata": "Q976019",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Palacio_del_Marqu%C3%A9s_de_Cerralbo_%28Madrid%29_01.jpg/960px-Palacio_del_Marqu%C3%A9s_de_Cerralbo_%28Madrid%29_01.jpg",
-    "w": 800,
-    "h": 552,
-    "by": "Luis García (Zaqarbal)",
-    "lic": "CC BY-SA 3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Palacio_del_Marqu%C3%A9s_de_Cerralbo_(Madrid)_01.jpg"
-   }
-  },
-  {
    "id": "r1609614",
    "name": {
     "de": "Palacio de Santa Cruz",
@@ -1951,15 +1937,15 @@
    "cats": [
     "museum"
    ],
-   "pop": 59,
+   "pop": 58,
    "visit": 90,
    "hours": "Tu-Sa 09:30-19:00; PH,Su 10:00-15:00; Jul,Aug: Tu 09:30-22:30; Mo off; Jan 01,06,May 01,Nov 09,24,25,Dec 31: off",
    "week": [
     [],
     [
      [
-      570,
-      1140
+      600,
+      900
      ]
     ],
     [
@@ -2027,12 +2013,7 @@
       1080
      ]
     ],
-    [
-     [
-      540,
-      900
-     ]
-    ],
+    [],
     [
      [
       900,
@@ -2078,7 +2059,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 61,
+   "pop": 60,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -2107,7 +2088,7 @@
     "museum",
     "art"
    ],
-   "pop": 63,
+   "pop": 64,
    "visit": 90,
    "hours": "Mo-Su 10:00-20:00",
    "week": [
@@ -2208,7 +2189,7 @@
     "history",
     "monument"
    ],
-   "pop": 58,
+   "pop": 57,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -2236,15 +2217,15 @@
    "cats": [
     "museum"
    ],
-   "pop": 35,
+   "pop": 48,
    "visit": 90,
    "hours": "May 02-Oct 31: Tu-Sa 09:30-20:30; May 02-Oct 31: Su,PH 10:00-15:00; Nov 01-Apr 30: Tu-Sa 09:30-18:00; Nov 01-Apr 30: Su,PH 10:00-15:00; Mo off; Jan 01,06,May 01,15,Dec 24,25,31: off",
    "week": [
     [],
     [
      [
-      570,
-      1080
+      600,
+      900
      ]
     ],
     [
@@ -2302,7 +2283,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 59,
+   "pop": 58,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -2330,7 +2311,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 59,
+   "pop": 58,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -2446,7 +2427,7 @@
     "history",
     "palace"
    ],
-   "pop": 62,
+   "pop": 63,
    "visit": 120,
    "hours": null,
    "week": null,
@@ -2558,7 +2539,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 61,
+   "pop": 60,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -2686,7 +2667,7 @@
     "market",
     "food"
    ],
-   "pop": 63,
+   "pop": 62,
    "visit": 45,
    "hours": "Su 09:00-15:00",
    "week": [
@@ -2727,7 +2708,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 57,
+   "pop": 56,
    "visit": 90,
    "hours": "Oct 01-May 31: Mo-Th 09:30-15:00; Oct 01-May 31: PH,Fr,Sa,Su 09:30-18:00; Jun 01-Sep 30: Tu-Su 10:00-15:00; Aug 16-31,Jan 01,06,May 01,Dec 25 off",
    "week": [
@@ -2740,7 +2721,7 @@
     [
      [
       570,
-      900
+      1080
      ]
     ],
     [
@@ -2854,7 +2835,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 54,
+   "pop": 53,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -2938,7 +2919,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 54,
+   "pop": 53,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -3022,7 +3003,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 57,
+   "pop": 54,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -3051,7 +3032,7 @@
     "park",
     "nature"
    ],
-   "pop": 55,
+   "pop": 54,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -3110,7 +3091,7 @@
     "park",
     "nature"
    ],
-   "pop": 57,
+   "pop": 56,
    "visit": 60,
    "hours": "Apr-Sep: 09:00-20:00; Oct-Mar: 09:00-18:00",
    "week": [
@@ -3310,7 +3291,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 59,
+   "pop": 58,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -3480,12 +3461,8 @@
     [],
     [
      [
-      600,
+      630,
       840
-     ],
-     [
-      1050,
-      1260
      ]
     ],
     [
@@ -3559,7 +3536,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 49,
+   "pop": 48,
    "visit": 90,
    "hours": "Mo-Fr 10:00-14:30, 16:30-20:30; Sa-Su,PH 10:00-20:30",
    "week": [
@@ -3576,10 +3553,6 @@
     [
      [
       600,
-      870
-     ],
-     [
-      990,
       1230
      ]
     ],
@@ -3758,7 +3731,7 @@
     [
      [
       600,
-      1050
+      840
      ]
     ],
     [
@@ -4515,12 +4488,7 @@
    "hours": "Tu-Su 10:00-22:00; PH off",
    "week": [
     [],
-    [
-     [
-      600,
-      1320
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -5020,12 +4988,7 @@
       840
      ]
     ],
-    [
-     [
-      600,
-      840
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -5200,12 +5163,7 @@
    "hours": "Tu 10:30-13:00; Th 10:30-13:00; Sa 10:30-13:00; PH off",
    "week": [
     [],
-    [
-     [
-      630,
-      780
-     ]
-    ],
+    [],
     [],
     [
      [
@@ -6295,8 +6253,8 @@
     [],
     [
      [
-      660,
-      1200
+      600,
+      840
      ]
     ],
     [
@@ -6495,6 +6453,6 @@
    }
   }
  ],
- "fingerprint": "46961ddc2e1f",
- "updated": "2026-11-28"
+ "fingerprint": "6d42c3c94500",
+ "updated": "2026-12-06"
 }

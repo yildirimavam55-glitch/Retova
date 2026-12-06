@@ -1,6 +1,6 @@
 {
   "_hinweis": "Wird vom Daten-Job (tools/sync-pois.mjs) überschrieben. ready=false → Stadt erscheint als 'bald verfügbar'.",
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "cities": [
     {
       "slug": "istanbul",
@@ -13,7 +13,7 @@
         "en": "Istanbul"
       },
       "withHours": 48,
-      "withImg": 142,
+      "withImg": 143,
       "img": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Hagia_Sophia_Mars_2013.jpg/1920px-Hagia_Sophia_Mars_2013.jpg",
         "w": 1920,
@@ -178,7 +178,7 @@
         "en": "Vienna"
       },
       "count": 160,
-      "withHours": 58,
+      "withHours": 59,
       "withImg": 155,
       "img": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Wien_katedra_sw_Szczepana_widok_z_wiezy_6.jpg/1920px-Wien_katedra_sw_Szczepana_widok_z_wiezy_6.jpg",
@@ -202,7 +202,7 @@
       },
       "count": 160,
       "withHours": 54,
-      "withImg": 151,
+      "withImg": 152,
       "img": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Pet%C5%99%C3%ADn_Tower_View_IMG_3020.JPG/1920px-Pet%C5%99%C3%ADn_Tower_View_IMG_3020.JPG",
         "w": 1920,
@@ -276,7 +276,7 @@
       },
       "featured": false,
       "count": 160,
-      "withHours": 72,
+      "withHours": 71,
       "withImg": 146,
       "img": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Stadtbild_M%C3%BCnchen.jpg/1920px-Stadtbild_M%C3%BCnchen.jpg",
@@ -635,9 +635,9 @@
         "en": "Valencia"
       },
       "featured": false,
-      "count": 111,
+      "count": 110,
       "withHours": 32,
-      "withImg": 91,
+      "withImg": 90,
       "img": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Vue_sur_la_ville_depuis_la_Tour_du_Miguelete_%288277318710%29.jpg/1920px-Vue_sur_la_ville_depuis_la_Tour_du_Miguelete_%288277318710%29.jpg",
         "w": 1920,
@@ -1082,8 +1082,8 @@
         "file": "Budapest, Hungary (explored) (14995308504).jpg"
       },
       "count": 160,
-      "withHours": 83,
-      "withImg": 143
+      "withHours": 82,
+      "withImg": 144
     },
     {
       "slug": "krakau",
@@ -1128,7 +1128,7 @@
         "file": "Castle Square (22346p).jpg"
       },
       "count": 160,
-      "withHours": 48,
+      "withHours": 49,
       "withImg": 141
     },
     {
@@ -1197,7 +1197,7 @@
         "file": "2021-07-28 Ljubljana-0881.jpg"
       },
       "count": 74,
-      "withHours": 21,
+      "withHours": 23,
       "withImg": 39
     },
     {
@@ -1288,7 +1288,7 @@
         "page": "https://commons.wikimedia.org/wiki/File:Belgrade._National_Assembly_of_Serbia_building.jpg",
         "file": "Belgrade. National Assembly of Serbia building.jpg"
       },
-      "count": 129,
+      "count": 128,
       "withHours": 33,
       "withImg": 105
     },
@@ -1357,9 +1357,9 @@
         "page": "https://commons.wikimedia.org/wiki/File:Bucharest-Skyline-01.jpg",
         "file": "Bucharest-Skyline-01.jpg"
       },
-      "count": 145,
+      "count": 146,
       "withHours": 57,
-      "withImg": 90
+      "withImg": 91
     },
     {
       "slug": "athen",
@@ -1456,7 +1456,7 @@
       },
       "count": 160,
       "withHours": 53,
-      "withImg": 123
+      "withImg": 124
     },
     {
       "slug": "stockholm",

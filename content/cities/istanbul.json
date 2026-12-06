@@ -10,7 +10,7 @@
  },
  "center": [
   41.0274,
-  28.9853
+  28.9856
  ],
  "pois": [
   {
@@ -677,7 +677,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 76,
+   "pop": 75,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -763,7 +763,7 @@
     "history",
     "monument"
    ],
-   "pop": 81,
+   "pop": 80,
    "visit": 40,
    "hours": "Mo-Su 09:00-19:00",
    "week": [
@@ -891,7 +891,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 73,
+   "pop": 72,
    "visit": 90,
    "hours": "09:00-21:00",
    "week": [
@@ -962,7 +962,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 73,
+   "pop": 72,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -992,7 +992,7 @@
     "history",
     "palace"
    ],
-   "pop": 73,
+   "pop": 72,
    "visit": 120,
    "hours": "Th-Tu 09:00-17:00",
    "week": [
@@ -1124,7 +1124,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 72,
+   "pop": 71,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -1152,7 +1152,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 73,
+   "pop": 72,
    "visit": 25,
    "hours": null,
    "week": null,
@@ -1180,7 +1180,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 70,
+   "pop": 69,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -1238,7 +1238,7 @@
     "market",
     "food"
    ],
-   "pop": 71,
+   "pop": 70,
    "visit": 45,
    "hours": "Mo-Sa 08:00-19:00; Su 09:30-19:00",
    "week": [
@@ -1339,7 +1339,7 @@
     "monument",
     "religion"
    ],
-   "pop": 70,
+   "pop": 69,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -1368,7 +1368,7 @@
     "history",
     "palace"
    ],
-   "pop": 68,
+   "pop": 67,
    "visit": 120,
    "hours": null,
    "week": null,
@@ -1452,7 +1452,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 66,
+   "pop": 65,
    "visit": 90,
    "hours": "Mo-Su 09:00-18:30",
    "week": [
@@ -1667,7 +1667,7 @@
     "monument",
     "religion"
    ],
-   "pop": 68,
+   "pop": 67,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -1818,7 +1818,7 @@
     "history",
     "monument"
    ],
-   "pop": 70,
+   "pop": 69,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -2065,7 +2065,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 63,
+   "pop": 62,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -2343,7 +2343,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 66,
+   "pop": 65,
    "visit": 90,
    "hours": null,
    "week": null,
@@ -2372,7 +2372,7 @@
     "park",
     "nature"
    ],
-   "pop": 64,
+   "pop": 63,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -2400,7 +2400,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 62,
+   "pop": 61,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -2528,7 +2528,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 62,
+   "pop": 61,
    "visit": 90,
    "hours": "Tu-Su 09:00-17:00",
    "week": [
@@ -2679,7 +2679,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 63,
+   "pop": 62,
    "visit": 90,
    "hours": "Mo-Su 09:00-18:00",
    "week": [
@@ -3103,7 +3103,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 59,
+   "pop": 58,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -3223,7 +3223,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 51,
+   "pop": 50,
    "visit": 90,
    "hours": null,
    "week": null,
@@ -3251,7 +3251,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 57,
+   "pop": 56,
    "visit": 90,
    "hours": null,
    "week": null,
@@ -4141,6 +4141,27 @@
    }
   },
   {
+   "id": "w709297499",
+   "name": {
+    "de": "Khalkedon Kilisesi",
+    "tr": "Khalkedon Kilisesi",
+    "en": "Khalkedon Kilisesi"
+   },
+   "lat": 40.99875,
+   "lon": 29.02459,
+   "cats": [
+    "history"
+   ],
+   "pop": 29,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q337381",
+   "img": null
+  },
+  {
    "id": "n5081442512",
    "name": {
     "de": "Rezan Has Museum",
@@ -5010,6 +5031,34 @@
     "by": "Wikimedia Commons",
     "lic": "Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:USS_Thornback;0841801.jpg"
+   }
+  },
+  {
+   "id": "n4566767689",
+   "name": {
+    "de": "Madame Tussauds",
+    "tr": "Madame Tussauds İstanbul",
+    "en": "Madame Tussauds"
+   },
+   "lat": 41.03466,
+   "lon": 28.97974,
+   "cats": [
+    "museum"
+   ],
+   "pop": 22,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.madametussauds.com/istanbul/",
+   "wikidata": "Q110538685",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Madame_Tussauds_Istanbul.jpg/960px-Madame_Tussauds_Istanbul.jpg",
+    "w": 800,
+    "h": 781,
+    "by": "Vano111ru",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Madame_Tussauds_Istanbul.jpg"
    }
   },
   {
@@ -6286,50 +6335,8 @@
    "web": null,
    "wikidata": null,
    "img": null
-  },
-  {
-   "id": "n5108837438",
-   "name": {
-    "de": "Tasciri Spettacolo",
-    "tr": "Tasciri Spettacolo",
-    "en": "Tasciri Spettacolo"
-   },
-   "lat": 41.01404,
-   "lon": 28.97561,
-   "cats": [
-    "museum"
-   ],
-   "pop": 13,
-   "visit": 90,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": null,
-   "img": null
-  },
-  {
-   "id": "n5244801844",
-   "name": {
-    "de": "İstanbul Cumhuriyet Eğitim Müzesi",
-    "tr": "İstanbul Cumhuriyet Eğitim Müzesi",
-    "en": "İstanbul Cumhuriyet Eğitim Müzesi"
-   },
-   "lat": 41.00496,
-   "lon": 28.97393,
-   "cats": [
-    "museum"
-   ],
-   "pop": 13,
-   "visit": 90,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": null,
-   "img": null
   }
  ],
- "fingerprint": "742c601f436d",
- "updated": "2026-11-28"
+ "fingerprint": "31ca900b297b",
+ "updated": "2026-12-06"
 }
