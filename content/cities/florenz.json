@@ -103,7 +103,12 @@
       1005
      ]
     ],
-    [],
+    [
+     [
+      615,
+      1005
+     ]
+    ],
     [
      [
       615,
@@ -481,7 +486,12 @@
    "visit": 60,
    "hours": "Mo-Su 08:15-18:30; Mo[1],Mo[-1] off",
    "week": [
-    [],
+    [
+     [
+      495,
+      1110
+     ]
+    ],
     [
      [
       495,
@@ -611,10 +621,48 @@
    ],
    "pop": 77,
    "visit": 90,
-   "hours": null,
-   "week": null,
+   "hours": "Tu-We 10:00-20:00; Th 10:00-23:00; Fr-Su 10:00-20:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1380
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
    "desc": null,
-   "web": null,
+   "web": "https://www.palazzostrozzi.org/",
    "wikidata": "Q521619",
    "img": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Palais_Strozzi_-_Florence_%28IT52%29_-_2022-08-31_-_1.jpg/960px-Palais_Strozzi_-_Florence_%28IT52%29_-_2022-08-31_-_1.jpg",
@@ -830,7 +878,12 @@
       1080
      ]
     ],
-    [],
+    [
+     [
+      570,
+      780
+     ]
+    ],
     [
      [
       570,
@@ -1055,12 +1108,7 @@
       830
      ]
     ],
-    [
-     [
-      495,
-      830
-     ]
-    ]
+    []
    ],
    "desc": null,
    "web": "https://www.polomusealetoscana.beniculturali.it/index.php?it/190/museo-di-san-marco-firenze",
@@ -1391,45 +1439,45 @@
    ],
    "pop": 56,
    "visit": 90,
-   "hours": "Mo-Sa 09:00-13:00",
+   "hours": "Mo-Tu,Th-Su 10:00-14:00; We,PH off",
    "week": [
     [
      [
-      540,
-      780
+      600,
+      840
      ]
     ],
     [
      [
-      540,
-      780
+      600,
+      840
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      840
      ]
     ],
     [
      [
-      540,
-      780
+      600,
+      840
      ]
     ],
     [
      [
-      540,
-      780
+      600,
+      840
      ]
     ],
     [
      [
-      540,
-      780
+      600,
+      840
      ]
-    ],
-    [
-     [
-      540,
-      780
-     ]
-    ],
-    []
+    ]
    ],
    "desc": null,
    "web": null,
@@ -1978,7 +2026,7 @@
    ],
    "pop": 30,
    "visit": 90,
-   "hours": "Mo-Su 10:00-18:00",
+   "hours": "Mo-Su 10:00-18:00; Dec 24-25 off",
    "week": [
     [
      [
@@ -2024,7 +2072,7 @@
     ]
    ],
    "desc": null,
-   "web": null,
+   "web": "https://www.museocasadidante.it/",
    "wikidata": "Q3661285",
    "img": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Casa_di_Dante_%28firenze%29.JPG/960px-Casa_di_Dante_%28firenze%29.JPG",
@@ -2209,6 +2257,7 @@
    "visit": 90,
    "hours": "Tu-Sa 08:15-14:00; Mo [1] 08:15-14:00; Mo [3] 08:15-14:00; Su [2] 08:15-14:00; Su [4] 08:15-14:00; Jun 08-Jul 16 off",
    "week": [
+    [],
     [
      [
       495,
@@ -2239,18 +2288,7 @@
       840
      ]
     ],
-    [
-     [
-      495,
-      840
-     ]
-    ],
-    [
-     [
-      495,
-      840
-     ]
-    ]
+    []
    ],
    "desc": null,
    "web": "https://www.polomusealetoscana.beniculturali.it/index.php?it/183/chiostro-dello-scalzo-firenze",
@@ -2613,7 +2651,12 @@
       1020
      ]
     ],
-    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
     [
      [
       540,
@@ -2833,6 +2876,27 @@
     "lic": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Pitti_Nebenfl%C3%BCgel.jpg"
    }
+  },
+  {
+   "id": "n13809445979",
+   "name": {
+    "de": "Museo de' Medici",
+    "tr": "Museo de' Medici",
+    "en": "Museo de' Medici"
+   },
+   "lat": 43.7754,
+   "lon": 11.26012,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://museodemedici.org/",
+   "wikidata": "Q116030518",
+   "img": null
   },
   {
    "id": "w72905107",
@@ -3191,10 +3255,33 @@
    ],
    "pop": 45,
    "visit": 90,
-   "hours": null,
-   "week": null,
+   "hours": "Mo,Sa,Su 10:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
    "desc": null,
-   "web": null,
+   "web": "https://museomarinomarini.it/",
    "wikidata": "Q913040",
    "img": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Chiesa_di_San_Pancrazio%2C_facciata_2.JPG/960px-Chiesa_di_San_Pancrazio%2C_facciata_2.JPG",
@@ -3626,25 +3713,70 @@
    "img": null
   },
   {
-   "id": "n13809445979",
+   "id": "n7319882301",
    "name": {
-    "de": "Museo de' Medici",
-    "tr": "Museo de' Medici",
-    "en": "Museo de' Medici"
+    "de": "Galleria Nazionale d'Arte Antica di Palazzo Corsini",
+    "tr": "Palazzo Corsini Galerisi",
+    "en": "Galleria Nazionale d'Arte Antica di Palazzo Corsini"
    },
-   "lat": 43.7754,
-   "lon": 11.26012,
+   "lat": 43.77072,
+   "lon": 11.24921,
    "cats": [
     "museum"
    ],
    "pop": 18,
    "visit": 90,
-   "hours": null,
-   "week": null,
+   "hours": "Tu-Su 10:00-19:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
    "desc": null,
-   "web": "http://museodemedici.org/",
-   "wikidata": "Q116030518",
-   "img": null
+   "web": "http://www.palazzocorsini.it/",
+   "wikidata": "Q3757768",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Palazzo_Corsini_GNAA_AvL.JPG/960px-Palazzo_Corsini_GNAA_AvL.JPG",
+    "w": 800,
+    "h": 533,
+    "by": "AlexanderVanLoon",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_Corsini_GNAA_AvL.JPG"
+   }
   },
   {
    "id": "w24942836",
@@ -3700,7 +3832,7 @@
     ],
     [
      [
-      480,
+      420,
       1200
      ]
     ],
@@ -4279,7 +4411,12 @@
       840
      ]
     ],
-    [],
+    [
+     [
+      495,
+      840
+     ]
+    ],
     [
      [
       495,
@@ -4422,27 +4559,6 @@
     "lic": "CC BY 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Giardini_dell%27instituto_d%27arte,_02,0.jpg"
    }
-  },
-  {
-   "id": "n7319882301",
-   "name": {
-    "de": "Galleria Corsini",
-    "tr": "Galleria Corsini",
-    "en": "Galleria Corsini"
-   },
-   "lat": 43.77072,
-   "lon": 11.24921,
-   "cats": [
-    "museum"
-   ],
-   "pop": 14,
-   "visit": 90,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": null,
-   "img": null
   },
   {
    "id": "n7319882302",
@@ -4945,6 +5061,6 @@
    "img": null
   }
  ],
- "fingerprint": "3514067efa50",
- "updated": "2026-12-06"
+ "fingerprint": "00ce177c4ee4",
+ "updated": "2026-12-13"
 }

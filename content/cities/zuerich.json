@@ -54,7 +54,7 @@
     "museum",
     "art"
    ],
-   "pop": 99,
+   "pop": 98,
    "visit": 90,
    "hours": "Tu-Su 10:00-18:00; Th 10:00-20:00; PH 10:00-18:00",
    "week": [
@@ -253,7 +253,7 @@
     "park",
     "nature"
    ],
-   "pop": 93,
+   "pop": 92,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -267,6 +267,34 @@
     "by": "Parpan05",
     "lic": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:%C3%9Cetliberg.jpg"
+   }
+  },
+  {
+   "id": "w89967877",
+   "name": {
+    "de": "Fraumünster",
+    "tr": "Fraumünster",
+    "en": "Fraumünster"
+   },
+   "lat": 47.36971,
+   "lon": 8.5412,
+   "cats": [
+    "religion"
+   ],
+   "pop": 92,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://reformiert-zuerich.ch/kirchgemeinde/kirchen/fraumuenster/",
+   "wikidata": "Q690944",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Fraumuenster.jpg",
+    "w": 800,
+    "h": 1066,
+    "by": "sidonius 12:59, 4 June 2006 (UTC)",
+    "lic": "CC BY-SA 2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Fraumuenster.jpg"
    }
   },
   {
@@ -337,34 +365,6 @@
    }
   },
   {
-   "id": "w89967877",
-   "name": {
-    "de": "Fraumünster",
-    "tr": "Fraumünster",
-    "en": "Fraumünster"
-   },
-   "lat": 47.36971,
-   "lon": 8.5412,
-   "cats": [
-    "religion"
-   ],
-   "pop": 92,
-   "visit": 30,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": "https://reformiert-zuerich.ch/kirchgemeinde/kirchen/fraumuenster/",
-   "wikidata": "Q690944",
-   "img": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Fraumuenster.jpg",
-    "w": 800,
-    "h": 1066,
-    "by": "sidonius 12:59, 4 June 2006 (UTC)",
-    "lic": "CC BY-SA 2.5",
-    "page": "https://commons.wikimedia.org/wiki/File:Fraumuenster.jpg"
-   }
-  },
-  {
    "id": "n691127675",
    "name": {
     "de": "Zürichberg",
@@ -405,7 +405,7 @@
    "cats": [
     "park"
    ],
-   "pop": 81,
+   "pop": 80,
    "visit": 45,
    "hours": "Mar-Oct: Mo-Su,PH 09:00-18:00; Nov-Feb: Mo-Su,PH 09:00-17:00",
    "week": [
@@ -642,7 +642,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 80,
+   "pop": 79,
    "visit": 90,
    "hours": "Mo off; Tu-Su 10:00-18:00",
    "week": [
@@ -746,7 +746,7 @@
     "park",
     "nature"
    ],
-   "pop": 70,
+   "pop": 69,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -774,7 +774,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 74,
+   "pop": 73,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -803,7 +803,7 @@
     "museum",
     "art"
    ],
-   "pop": 70,
+   "pop": 69,
    "visit": 90,
    "hours": "Mo off; Tu-We 11:00-18:00; Th 11:00-20:00; Fr-Su 11:00-18:00",
    "week": [
@@ -900,7 +900,7 @@
     "park",
     "nature"
    ],
-   "pop": 67,
+   "pop": 66,
    "visit": 60,
    "hours": "11:00-17:00; May-Oct 11:00-19:00",
    "week": [
@@ -972,7 +972,7 @@
     "park",
     "nature"
    ],
-   "pop": 59,
+   "pop": 58,
    "visit": 60,
    "hours": "Mo-Fr 08:00-18:00; Sa-Su 08:00-17:00; Mar-Sep: Mo-Fr 07:00-19:00; Mar-Sep: Sa-Su 08:00-18:00",
    "week": [
@@ -1044,7 +1044,7 @@
     "restaurant",
     "food"
    ],
-   "pop": 60,
+   "pop": 59,
    "visit": 75,
    "hours": "Mo-Su 11:30-23:30",
    "week": [
@@ -1115,7 +1115,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 56,
+   "pop": 55,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -1181,12 +1181,12 @@
     "en": "Platzspitz park"
    },
    "lat": 47.38085,
-   "lon": 8.54002,
+   "lon": 8.54,
    "cats": [
     "park",
     "nature"
    ],
-   "pop": 70,
+   "pop": 69,
    "visit": 60,
    "hours": "24/7",
    "week": [
@@ -2018,7 +2018,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 54,
+   "pop": 53,
    "visit": 90,
    "hours": "Mo-Fr 14:00-18:00",
    "week": [
@@ -2470,7 +2470,7 @@
     "restaurant",
     "food"
    ],
-   "pop": 54,
+   "pop": 53,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -2672,7 +2672,7 @@
     "restaurant",
     "food"
    ],
-   "pop": 52,
+   "pop": 51,
    "visit": 75,
    "hours": "Tu-Sa 18:00-22:00; Su 17:30-22:00; Mo off",
    "week": [
@@ -2979,7 +2979,7 @@
     "restaurant",
     "food"
    ],
-   "pop": 44,
+   "pop": 43,
    "visit": 75,
    "hours": "Mo-Sa 11:30-14:00, 18:00-22:00; Nov-Dec Su 11:30-14:00",
    "week": [
@@ -3195,7 +3195,7 @@
    "cats": [
     "art"
    ],
-   "pop": 49,
+   "pop": 48,
    "visit": 75,
    "hours": "Mo-Fr 10:00-18:30; Sa 10:00-16:00",
    "week": [
@@ -5492,6 +5492,6 @@
    }
   }
  ],
- "fingerprint": "4f13899c9572",
- "updated": "2026-12-06"
+ "fingerprint": "7fe4601a23a4",
+ "updated": "2026-12-13"
 }

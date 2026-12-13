@@ -9,8 +9,8 @@
   "en": "Izmir"
  },
  "center": [
-  38.421,
-  27.1345
+  38.4212,
+  27.1346
  ],
  "pois": [
   {
@@ -1040,34 +1040,6 @@
    }
   },
   {
-   "id": "n8417669849",
-   "name": {
-    "de": "Basmane",
-    "tr": "Basmane",
-    "en": "Basmane"
-   },
-   "lat": 38.42214,
-   "lon": 27.1435,
-   "cats": [
-    "quarter"
-   ],
-   "pop": 21,
-   "visit": 75,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q6028301",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/TR_Izmir_asv2020-02_img01_Basmane_Station.jpg/960px-TR_Izmir_asv2020-02_img01_Basmane_Station.jpg",
-    "w": 800,
-    "h": 450,
-    "by": "A.Savin",
-    "lic": "FAL",
-    "page": "https://commons.wikimedia.org/wiki/File:TR_Izmir_asv2020-02_img01_Basmane_Station.jpg"
-   }
-  },
-  {
    "id": "n11760328979",
    "name": {
     "de": "Kurtuluşumuzun 100. Yılı Anı Evi",
@@ -1126,6 +1098,27 @@
    },
    "lat": 38.41506,
    "lon": 27.12931,
+   "cats": [
+    "museum"
+   ],
+   "pop": 21,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n13112626659",
+   "name": {
+    "de": "Gazeteciler Cemiyeti Basin Muzesi",
+    "tr": "Gazeteciler Cemiyeti Basin Muzesi",
+    "en": "Gazeteciler Cemiyeti Basin Muzesi"
+   },
+   "lat": 38.42168,
+   "lon": 27.14379,
    "cats": [
     "museum"
    ],
@@ -1701,27 +1694,6 @@
    }
   },
   {
-   "id": "n8460098110",
-   "name": {
-    "de": "Üçyol",
-    "tr": "Üçyol",
-    "en": "Üçyol"
-   },
-   "lat": 38.40624,
-   "lon": 27.12237,
-   "cats": [
-    "quarter"
-   ],
-   "pop": 5,
-   "visit": 75,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q55103871",
-   "img": null
-  },
-  {
    "id": "n10311961457",
    "name": {
     "de": "Sanat Galerisi",
@@ -2073,6 +2045,6 @@
    }
   }
  ],
- "fingerprint": "fe83f3118600",
- "updated": "2026-12-06"
+ "fingerprint": "bdb34d3b0faf",
+ "updated": "2026-12-13"
 }

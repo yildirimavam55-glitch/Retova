@@ -9,8 +9,8 @@
   "en": "Lisbon"
  },
  "center": [
-  38.7142,
-  -9.1572
+  38.7147,
+  -9.1568
  ],
  "pois": [
   {
@@ -158,7 +158,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 91,
+   "pop": 90,
    "visit": 25,
    "hours": null,
    "week": null,
@@ -215,7 +215,7 @@
     "history",
     "monument"
    ],
-   "pop": 90,
+   "pop": 89,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -678,7 +678,12 @@
    "hours": "Tu-Su 10:00-18:00; PH off",
    "week": [
     [],
-    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
     [
      [
       600,
@@ -831,7 +836,7 @@
     "art",
     "history"
    ],
-   "pop": 71,
+   "pop": 70,
    "visit": 90,
    "hours": "closed",
    "week": [
@@ -883,6 +888,35 @@
     "by": "Deensel",
     "lic": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Igreja_e_Mosteiro_de_S%C3%A3o_Vicente_de_Fora.jpg"
+   }
+  },
+  {
+   "id": "r6053715",
+   "name": {
+    "de": "Palácio Nacional da Ajuda",
+    "tr": "Ajuda Sarayı",
+    "en": "Palace of Ajuda"
+   },
+   "lat": 38.70763,
+   "lon": -9.19825,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 76,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1478288",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Main_fa%C3%A7ade_of_Pal%C3%A1cio_Nacional_da_Ajuda_043.jpg/960px-Main_fa%C3%A7ade_of_Pal%C3%A1cio_Nacional_da_Ajuda_043.jpg",
+    "w": 800,
+    "h": 450,
+    "by": "Kent Wang",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Main_fa%C3%A7ade_of_Pal%C3%A1cio_Nacional_da_Ajuda_043.jpg"
    }
   },
   {
@@ -1043,35 +1077,6 @@
    }
   },
   {
-   "id": "r6053715",
-   "name": {
-    "de": "Palácio Nacional da Ajuda",
-    "tr": "Ajuda Sarayı",
-    "en": "Palace of Ajuda"
-   },
-   "lat": 38.70764,
-   "lon": -9.1982,
-   "cats": [
-    "history",
-    "palace"
-   ],
-   "pop": 76,
-   "visit": 120,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q1478288",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Main_fa%C3%A7ade_of_Pal%C3%A1cio_Nacional_da_Ajuda_043.jpg/960px-Main_fa%C3%A7ade_of_Pal%C3%A1cio_Nacional_da_Ajuda_043.jpg",
-    "w": 800,
-    "h": 450,
-    "by": "Kent Wang",
-    "lic": "CC BY 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Main_fa%C3%A7ade_of_Pal%C3%A1cio_Nacional_da_Ajuda_043.jpg"
-   }
-  },
-  {
    "id": "n4360243210",
    "name": {
     "de": "Freguesia de São Vicente de Fora",
@@ -1083,7 +1088,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 65,
+   "pop": 64,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -1111,7 +1116,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 69,
+   "pop": 68,
    "visit": 90,
    "hours": "May 01-Sep 30 10:00-18:00; Oct 01-Apr 30 10:00-17:00; easter off; Jan 01,May 01,Dec 25 off",
    "week": [
@@ -1324,7 +1329,7 @@
     "park",
     "nature"
    ],
-   "pop": 71,
+   "pop": 70,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -1352,7 +1357,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 71,
+   "pop": 70,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -1546,7 +1551,7 @@
    "cats": [
     "park"
    ],
-   "pop": 64,
+   "pop": 63,
    "visit": 45,
    "hours": "10:00-20:00",
    "week": [
@@ -1617,7 +1622,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 63,
+   "pop": 64,
    "visit": 90,
    "hours": "Tu-Su 10:00-18:00; Jan 01,May 01,Dec 25; easter off",
    "week": [
@@ -1843,58 +1848,59 @@
    "name": {
     "de": "Palácio dos Marqueses de Fronteira",
     "tr": "Marqueses de Fronteira Sarayı",
-    "en": "Palace of the Marquises of Fronteira"
+    "en": "Fronteira Palace"
    },
    "lat": 38.73909,
    "lon": -9.17995,
    "cats": [
-    "park",
-    "nature"
+    "history",
+    "palace",
+    "monument"
    ],
    "pop": 64,
-   "visit": 60,
-   "hours": "Mo-Fr 10:00-16:30; Sa 10:00-12:30",
+   "visit": 120,
+   "hours": "Mo-Sa 11:00-12:00",
    "week": [
     [
      [
-      600,
-      990
+      660,
+      720
      ]
     ],
     [
      [
-      600,
-      990
+      660,
+      720
      ]
     ],
     [
      [
-      600,
-      990
+      660,
+      720
      ]
     ],
     [
      [
-      600,
-      990
+      660,
+      720
      ]
     ],
     [
      [
-      600,
-      990
+      660,
+      720
      ]
     ],
     [
      [
-      600,
-      750
+      660,
+      720
      ]
     ],
     []
    ],
    "desc": null,
-   "web": null,
+   "web": "https://www.fronteira-alorna.pt/",
    "wikidata": "Q1161724",
    "img": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Garden_of_Pal%C3%A1cio_dos_Marqueses_de_Fronteira_59.jpg/960px-Garden_of_Pal%C3%A1cio_dos_Marqueses_de_Fronteira_59.jpg",
@@ -2042,7 +2048,7 @@
     "park",
     "nature"
    ],
-   "pop": 60,
+   "pop": 59,
    "visit": 60,
    "hours": "Mo-Su 10:00-19:00",
    "week": [
@@ -2379,12 +2385,17 @@
    "cats": [
     "museum"
    ],
-   "pop": 55,
+   "pop": 54,
    "visit": 90,
    "hours": "Tu-Su 10:00-18:00; PH off",
    "week": [
     [],
-    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
     [
      [
       600,
@@ -2469,7 +2480,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 30,
+   "pop": 31,
    "visit": 90,
    "hours": "Oct-May: Tu-Su 10:00-18:00; Jun-Sep: Tu-Su 10:00-19:00; Jan 01,May 01,Dec 25 off",
    "week": [
@@ -2536,7 +2547,7 @@
     "park",
     "nature"
    ],
-   "pop": 30,
+   "pop": 31,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -2636,7 +2647,7 @@
    "hours": null,
    "week": null,
    "desc": null,
-   "web": "https://informacoeseservicos.lisboa.pt/contactos/diretorio-da-cidade/igreja-da-memoria",
+   "web": null,
    "wikidata": "Q10300252",
    "img": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Exterior_of_Igreja_da_Mem%C3%B3ria_56.jpg/960px-Exterior_of_Igreja_da_Mem%C3%B3ria_56.jpg",
@@ -2669,7 +2680,12 @@
       1080
      ]
     ],
-    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
     [
      [
       600,
@@ -2802,7 +2818,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 48,
+   "pop": 49,
    "visit": 90,
    "hours": "Mo-Fr 10:00-19:00; Sa 14:00-19:00",
    "week": [
@@ -2936,7 +2952,7 @@
     "history",
     "palace"
    ],
-   "pop": 55,
+   "pop": 54,
    "visit": 120,
    "hours": null,
    "week": null,
@@ -2964,7 +2980,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 55,
+   "pop": 54,
    "visit": 90,
    "hours": null,
    "week": null,
@@ -2987,10 +3003,11 @@
     "tr": "Cordoaria Nacional",
     "en": "Cordoaria Nacional"
    },
-   "lat": 38.69765,
+   "lat": 38.69768,
    "lon": -9.19023,
    "cats": [
-    "museum"
+    "museum",
+    "history"
    ],
    "pop": 50,
    "visit": 90,
@@ -3090,7 +3107,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 47,
+   "pop": 49,
    "visit": 90,
    "hours": null,
    "week": null,
@@ -3722,7 +3739,7 @@
     "monument",
     "quarter"
    ],
-   "pop": 51,
+   "pop": 50,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -3780,7 +3797,7 @@
     "park",
     "nature"
    ],
-   "pop": 52,
+   "pop": 51,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -3809,7 +3826,7 @@
     "park",
     "nature"
    ],
-   "pop": 53,
+   "pop": 52,
    "visit": 60,
    "hours": "Apr-Sep Mo-Su 09:00-20:00; Oct-Mar Mo-Su 10:00-17:00; PH; Jan 01,Dec 25 off",
    "week": [
@@ -3821,8 +3838,8 @@
     ],
     [
      [
-      0,
-      1440
+      600,
+      1020
      ]
     ],
     [
@@ -4006,7 +4023,12 @@
       1080
      ]
     ],
-    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
     [
      [
       600,
@@ -4529,7 +4551,12 @@
    "hours": "Tu-Fr 10:00-18:00; Sa 14:00-18:00; PH off",
    "week": [
     [],
-    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
     [
      [
       600,
@@ -5177,10 +5204,6 @@
     [
      [
       600,
-      780
-     ],
-     [
-      840,
       1080
      ]
     ],
@@ -5363,7 +5386,12 @@
       1020
      ]
     ],
-    [],
+    [
+     [
+      570,
+      1020
+     ]
+    ],
     [
      [
       570,
@@ -5723,12 +5751,12 @@
    "web": "https://www.museudooriente.pt",
    "wikidata": "Q6941112",
    "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Museu_do_Oriente.jpg/960px-Museu_do_Oriente.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Exterior_of_Museu_do_Oriente_99.jpg/960px-Exterior_of_Museu_do_Oriente_99.jpg",
     "w": 800,
     "h": 533,
-    "by": "Joaomartinho63",
-    "lic": "CC BY-SA 3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Museu_do_Oriente.jpg"
+    "by": "Kent Wang",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_Museu_do_Oriente_99.jpg"
    }
   },
   {
@@ -5870,6 +5898,35 @@
     "by": "GualdimG",
     "lic": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Jardim_9_de_Abril_Lisboa_4.jpg"
+   }
+  },
+  {
+   "id": "w290225001",
+   "name": {
+    "de": "Palácio Vilalva",
+    "tr": "José Maria Eugénio Sarayı",
+    "en": "Palácio José Maria Eugénio"
+   },
+   "lat": 38.734,
+   "lon": -9.15233,
+   "cats": [
+    "history",
+    "palace"
+   ],
+   "pop": 19,
+   "visit": 120,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q73761906",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Pal%C3%A1cio_Vilalva_03.jpg/960px-Pal%C3%A1cio_Vilalva_03.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Kent Wang",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_Vilalva_03.jpg"
    }
   },
   {
@@ -6035,6 +6092,35 @@
     "by": "Vampiregrave",
     "lic": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_Sabugosa_2.jpg"
+   }
+  },
+  {
+   "id": "w798315376",
+   "name": {
+    "de": "Senhorio dos Lagares d'El-Rei",
+    "tr": "Senhorio dos Lagares d'El-Rei",
+    "en": "Solar da Quinta dos Lagares d'El-Rei"
+   },
+   "lat": 38.74757,
+   "lon": -9.13483,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 19,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10370071",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Quinta_dos_Lagares_d%27El-Rei_7902.jpg/960px-Quinta_dos_Lagares_d%27El-Rei_7902.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "João Carvalho",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Quinta_dos_Lagares_d%27El-Rei_7902.jpg"
    }
   },
   {
@@ -6216,35 +6302,6 @@
    }
   },
   {
-   "id": "n578460077",
-   "name": {
-    "de": "Primeira Travessia Aérea do Atlântico Sul",
-    "tr": "Primeira Travessia Aérea do Atlântico Sul",
-    "en": "Monument to the First Aerial Crossing of the South Atlantic"
-   },
-   "lat": 38.69221,
-   "lon": -9.21394,
-   "cats": [
-    "history",
-    "monument"
-   ],
-   "pop": 15,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": "http://www.cm-lisboa.pt/equipamentos/equipamento/info/gago-coutinho-e-sacadura-cabral",
-   "wikidata": "Q130240436",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/R%C3%A9plica_del_avi%C3%B3n_del_primer_vuelo_transatl%C3%A1ntico_portugu%C3%A9s%2C_parque_de_Belem%2C_Lisboa%2C_Portugal%2C_2012-05-12%2C_DD_01.JPG/960px-R%C3%A9plica_del_avi%C3%B3n_del_primer_vuelo_transatl%C3%A1ntico_portugu%C3%A9s%2C_parque_de_Belem%2C_Lisboa%2C_Portugal%2C_2012-05-12%2C_DD_01.JPG",
-    "w": 800,
-    "h": 581,
-    "by": "Diego Delso",
-    "lic": "CC BY-SA 3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:R%C3%A9plica_del_avi%C3%B3n_del_primer_vuelo_transatl%C3%A1ntico_portugu%C3%A9s,_parque_de_Belem,_Lisboa,_Portugal,_2012-05-12,_DD_01.JPG"
-   }
-  },
-  {
    "id": "n2620372118",
    "name": {
     "de": "Café Gelo",
@@ -6310,7 +6367,12 @@
    "hours": "Tu-Su 10:00-18:00; PH off",
    "week": [
     [],
-    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
     [
      [
       600,
@@ -6747,67 +6809,8 @@
    "web": "https://casadegoa.org",
    "wikidata": null,
    "img": null
-  },
-  {
-   "id": "n11047643391",
-   "name": {
-    "de": "Museu Nacional de Arte Contemporânea (MNAC)",
-    "tr": "Museu Nacional de Arte Contemporânea (MNAC)",
-    "en": "Museu Nacional de Arte Contemporânea (MNAC)"
-   },
-   "lat": 38.70965,
-   "lon": -9.1411,
-   "cats": [
-    "museum"
-   ],
-   "pop": 15,
-   "visit": 90,
-   "hours": "Tu-Su 10:00-18:00",
-   "week": [
-    [],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://museuartecontemporanea.gov.pt/en/",
-   "wikidata": null,
-   "img": null
   }
  ],
- "fingerprint": "115aac42ea7e",
- "updated": "2026-11-28"
+ "fingerprint": "60416d7e6e46",
+ "updated": "2026-12-13"
 }

@@ -10,7 +10,7 @@
  },
  "center": [
   48.8596,
-  2.3352
+  2.3353
  ],
  "pois": [
   {
@@ -769,7 +769,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 84,
+   "pop": 83,
    "visit": 25,
    "hours": null,
    "week": null,
@@ -798,7 +798,7 @@
     "monument",
     "religion"
    ],
-   "pop": 81,
+   "pop": 80,
    "visit": 30,
    "hours": "Jan-Mar 09:00-17:00; Apr-Sep 09:00-19:00; Oct-Dec 09:00-17:00",
    "week": [
@@ -1037,7 +1037,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 75,
+   "pop": 74,
    "visit": 25,
    "hours": null,
    "week": null,
@@ -2224,7 +2224,7 @@
     "history",
     "monument"
    ],
-   "pop": 72,
+   "pop": 71,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -4624,6 +4624,72 @@
    }
   },
   {
+   "id": "w84511129",
+   "name": {
+    "de": "Maison de Balzac",
+    "tr": "Maison de Balzac",
+    "en": "Maison de Balzac"
+   },
+   "lat": 48.85521,
+   "lon": 2.28088,
+   "cats": [
+    "museum"
+   ],
+   "pop": 35,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.maisondebalzac.paris.fr",
+   "wikidata": "Q547789",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Maison_de_Balzac%2C_Paris_16e_5.jpg/960px-Maison_de_Balzac%2C_Paris_16e_5.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Thank you to indicate this credit line next to the image in case of reuse: Credi",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Maison_de_Balzac,_Paris_16e_5.jpg"
+   }
+  },
+  {
    "id": "r3985957",
    "name": {
     "de": "Coulée verte René-Dumont",
@@ -4706,72 +4772,6 @@
     "by": "Pline",
     "lic": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Cathedrale-A-Nevski-Paris.jpg"
-   }
-  },
-  {
-   "id": "w84511129",
-   "name": {
-    "de": "Maison de Balzac",
-    "tr": "Maison de Balzac",
-    "en": "Maison de Balzac"
-   },
-   "lat": 48.85521,
-   "lon": 2.28088,
-   "cats": [
-    "museum"
-   ],
-   "pop": 34,
-   "visit": 90,
-   "hours": "Tu-Su 10:00-18:00",
-   "week": [
-    [],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://www.maisondebalzac.paris.fr",
-   "wikidata": "Q547789",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Maison_de_Balzac%2C_Paris_16e_5.jpg/960px-Maison_de_Balzac%2C_Paris_16e_5.jpg",
-    "w": 800,
-    "h": 533,
-    "by": "Thank you to indicate this credit line next to the image in case of reuse: Credi",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Maison_de_Balzac,_Paris_16e_5.jpg"
    }
   },
   {
@@ -5032,6 +5032,78 @@
     "by": "GraphyArchy",
     "lic": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:GraphyArchy_-_Wiki00006.jpg"
+   }
+  },
+  {
+   "id": "w151567211",
+   "name": {
+    "de": "Parc André-Citroën",
+    "tr": "André Citroën Parkı",
+    "en": "André Citroën Park"
+   },
+   "lat": 48.84131,
+   "lon": 2.27464,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 34,
+   "visit": 60,
+   "hours": "May-Aug Mo-Fr 08:00-21:30; May-Aug Sa,Su 09:00-21:30; Sep Mo-Fr 08:00-20:30; Sep Sa,Su 09:00-20:30; Oct Mo-Fr 08:00-19:30; Oct Sa 09:00-19:30; Oct Su 09:15-19:30; Nov-Apr Mo-Fr 08:00-17:45; Nov-Apr Sa,Su 09:00-17:45",
+   "week": [
+    [
+     [
+      480,
+      1065
+     ]
+    ],
+    [
+     [
+      480,
+      1065
+     ]
+    ],
+    [
+     [
+      480,
+      1065
+     ]
+    ],
+    [
+     [
+      480,
+      1065
+     ]
+    ],
+    [
+     [
+      480,
+      1065
+     ]
+    ],
+    [
+     [
+      540,
+      1065
+     ]
+    ],
+    [
+     [
+      540,
+      1065
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.paris.fr/lieux/parc-andre-citroen-1791",
+   "wikidata": "Q2051953",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Ballon_de_Paris_%40_Parc_Andr%C3%A9_Citro%C3%ABn_%40_Paris_%2833145680103%29.jpg/960px-Ballon_de_Paris_%40_Parc_Andr%C3%A9_Citro%C3%ABn_%40_Paris_%2833145680103%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Guilhem Vellut from Paris, France",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ballon_de_Paris_@_Parc_Andr%C3%A9_Citro%C3%ABn_@_Paris_(33145680103).jpg"
    }
   },
   {
@@ -5446,78 +5518,6 @@
     "by": "Zairon",
     "lic": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Paris_Saint-Vincent-de-Paul_Fassade_3.jpg"
-   }
-  },
-  {
-   "id": "w151567211",
-   "name": {
-    "de": "Parc André-Citroën",
-    "tr": "André Citroën Parkı",
-    "en": "André Citroën Park"
-   },
-   "lat": 48.84131,
-   "lon": 2.27464,
-   "cats": [
-    "park",
-    "nature"
-   ],
-   "pop": 33,
-   "visit": 60,
-   "hours": "May-Aug Mo-Fr 08:00-21:30; May-Aug Sa,Su 09:00-21:30; Sep Mo-Fr 08:00-20:30; Sep Sa,Su 09:00-20:30; Oct Mo-Fr 08:00-19:30; Oct Sa 09:00-19:30; Oct Su 09:15-19:30; Nov-Apr Mo-Fr 08:00-17:45; Nov-Apr Sa,Su 09:00-17:45",
-   "week": [
-    [
-     [
-      480,
-      1065
-     ]
-    ],
-    [
-     [
-      480,
-      1065
-     ]
-    ],
-    [
-     [
-      480,
-      1065
-     ]
-    ],
-    [
-     [
-      480,
-      1065
-     ]
-    ],
-    [
-     [
-      480,
-      1065
-     ]
-    ],
-    [
-     [
-      540,
-      1065
-     ]
-    ],
-    [
-     [
-      540,
-      1065
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://www.paris.fr/lieux/parc-andre-citroen-1791",
-   "wikidata": "Q2051953",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Ballon_de_Paris_%40_Parc_Andr%C3%A9_Citro%C3%ABn_%40_Paris_%2833145680103%29.jpg/960px-Ballon_de_Paris_%40_Parc_Andr%C3%A9_Citro%C3%ABn_%40_Paris_%2833145680103%29.jpg",
-    "w": 800,
-    "h": 533,
-    "by": "Guilhem Vellut from Paris, France",
-    "lic": "CC BY 2.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Ballon_de_Paris_@_Parc_Andr%C3%A9_Citro%C3%ABn_@_Paris_(33145680103).jpg"
    }
   },
   {
@@ -6801,34 +6801,6 @@
    }
   },
   {
-   "id": "r3371164",
-   "name": {
-    "de": "Hôtel de Soubise",
-    "tr": "Soubise Konağı",
-    "en": "Hôtel de Soubise"
-   },
-   "lat": 48.86035,
-   "lon": 2.3576,
-   "cats": [
-    "monument"
-   ],
-   "pop": 32,
-   "visit": 25,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q917337",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/H%C3%B4tel_de_Soubise%2C_Paris_9_June_2017.jpg/960px-H%C3%B4tel_de_Soubise%2C_Paris_9_June_2017.jpg",
-    "w": 800,
-    "h": 533,
-    "by": "Guilhem Vellut from Paris, France",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_de_Soubise,_Paris_9_June_2017.jpg"
-   }
-  },
-  {
    "id": "n5454361238",
    "name": {
     "de": "Montagne Sainte-Geneviève",
@@ -7005,6 +6977,67 @@
     "by": "Peter Haas",
     "lic": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:St_Jean_de_Montmartre.jpg"
+   }
+  },
+  {
+   "id": "n323911913",
+   "name": {
+    "de": "Maison Européenne de la Photographie",
+    "tr": "Paris Fotoğrafçılık Evi",
+    "en": "Maison européenne de la photographie"
+   },
+   "lat": 48.85512,
+   "lon": 2.35896,
+   "cats": [
+    "museum"
+   ],
+   "pop": 31,
+   "visit": 90,
+   "hours": "We-Su 11:00-20:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ],
+    [
+     [
+      660,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.mep-fr.org/",
+   "wikidata": "Q3100297",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/P1170441_Paris_IV_rue_de_Fourcy_MEP_rwk.jpg/960px-P1170441_Paris_IV_rue_de_Fourcy_MEP_rwk.jpg",
+    "w": 800,
+    "h": 614,
+    "by": "Mbzt",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:P1170441_Paris_IV_rue_de_Fourcy_MEP_rwk.jpg"
    }
   },
   {
@@ -7187,67 +7220,6 @@
     "by": "ZeusUpsistos",
     "lic": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Chapelle_expiatoire_-_Ao%C3%BBt_2024.jpg"
-   }
-  },
-  {
-   "id": "n323911913",
-   "name": {
-    "de": "Maison Européenne de la Photographie",
-    "tr": "Paris Fotoğrafçılık Evi",
-    "en": "Maison européenne de la photographie"
-   },
-   "lat": 48.85512,
-   "lon": 2.35896,
-   "cats": [
-    "museum"
-   ],
-   "pop": 30,
-   "visit": 90,
-   "hours": "We-Su 11:00-20:00",
-   "week": [
-    [],
-    [],
-    [
-     [
-      660,
-      1200
-     ]
-    ],
-    [
-     [
-      660,
-      1200
-     ]
-    ],
-    [
-     [
-      660,
-      1200
-     ]
-    ],
-    [
-     [
-      660,
-      1200
-     ]
-    ],
-    [
-     [
-      660,
-      1200
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://www.mep-fr.org/",
-   "wikidata": "Q3100297",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/P1170441_Paris_IV_rue_de_Fourcy_MEP_rwk.jpg/960px-P1170441_Paris_IV_rue_de_Fourcy_MEP_rwk.jpg",
-    "w": 800,
-    "h": 614,
-    "by": "Mbzt",
-    "lic": "CC BY-SA 3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:P1170441_Paris_IV_rue_de_Fourcy_MEP_rwk.jpg"
    }
   },
   {
@@ -7944,8 +7916,59 @@
     "lic": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Paris_1er_arrondissement_-_Quartiers.svg"
    }
+  },
+  {
+   "id": "n252211317",
+   "name": {
+    "de": "Musée Édith Piaf",
+    "tr": "Musée Edith Piaf",
+    "en": "Musée Édith Piaf"
+   },
+   "lat": 48.86624,
+   "lon": 2.38174,
+   "cats": [
+    "museum"
+   ],
+   "pop": 28,
+   "visit": 90,
+   "hours": "Mo-We 13:00-18:00; Th 10:00-12:00 \"mandatory reservation by phone\"",
+   "week": [
+    [
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      780,
+      1080
+     ]
+    ],
+    [
+     [
+      780,
+      1080
+     ]
+    ],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://www.parisinfo.com/musee-monument-paris/71402/Musee-Edith-Piaf",
+   "wikidata": "Q3055415",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Mus%C3%A9e_%C3%89dith_Piaf.jpg/960px-Mus%C3%A9e_%C3%89dith_Piaf.jpg",
+    "w": 800,
+    "h": 725,
+    "by": "Amadalvarez",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_%C3%89dith_Piaf.jpg"
+   }
   }
  ],
- "fingerprint": "a1e2689bb4ff",
- "updated": "2026-12-06"
+ "fingerprint": "4ca725c73844",
+ "updated": "2026-12-13"
 }

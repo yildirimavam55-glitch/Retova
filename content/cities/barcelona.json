@@ -9,7 +9,7 @@
   "en": "Barcelona"
  },
  "center": [
-  41.3901,
+  41.39,
   2.1641
  ],
  "pois": [
@@ -37,7 +37,12 @@
       1080
      ]
     ],
-    [],
+    [
+     [
+      540,
+      1080
+     ]
+    ],
     [
      [
       540,
@@ -279,8 +284,8 @@
     ],
     [
      [
-      840,
-      1020
+      570,
+      1110
      ]
     ],
     [
@@ -384,6 +389,35 @@
    }
   },
   {
+   "id": "r1732345",
+   "name": {
+    "de": "Katalonienplatz",
+    "tr": "Catalunya Meydanı",
+    "en": "Catalonia Square"
+   },
+   "lat": 41.38687,
+   "lon": 2.16994,
+   "cats": [
+    "monument",
+    "quarter"
+   ],
+   "pop": 71,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q822881",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/14-08-06-barcelona-RalfR-304.jpg/960px-14-08-06-barcelona-RalfR-304.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "Ralf Roletschek",
+    "lic": "GFDL 1.2",
+    "page": "https://commons.wikimedia.org/wiki/File:14-08-06-barcelona-RalfR-304.jpg"
+   }
+  },
+  {
    "id": "n14075577293",
    "name": {
     "de": "Museu Nacional d’Art de Catalunya",
@@ -401,7 +435,12 @@
    "hours": "Tu-Sa 10:00-18:00; Su 10:00-15:00; May-Sep: Tu-Sa 10:00-20:00; PH off",
    "week": [
     [],
-    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
     [
      [
       600,
@@ -818,7 +857,7 @@
     ]
    ],
    "desc": null,
-   "web": "https://miesbcn.com/ca/el-pavello/",
+   "web": "https://miesbcn.com/el-pavello/",
    "wikidata": "Q807915",
    "img": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/The_Barcelona_Pavilion%2C_Barcelona%2C_2010.jpg/960px-The_Barcelona_Pavilion%2C_Barcelona%2C_2010.jpg",
@@ -966,12 +1005,7 @@
       1170
      ]
     ],
-    [
-     [
-      600,
-      900
-     ]
-    ],
+    [],
     [
      [
       660,
@@ -1081,34 +1115,6 @@
     "by": "Thingstodoinbarcelona",
     "lic": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Front_of_Mercat_de_Boqueria.jpg"
-   }
-  },
-  {
-   "id": "n1433947858",
-   "name": {
-    "de": "El Raval",
-    "tr": "El Raval",
-    "en": "El Raval"
-   },
-   "lat": 41.37985,
-   "lon": 2.16868,
-   "cats": [
-    "quarter"
-   ],
-   "pop": 67,
-   "visit": 75,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": "https://ajuntament.barcelona.cat/ciutatvella/ca/el-districte-i-els-seus-barris/el-raval",
-   "wikidata": "Q1758503",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/105_Museu_d%27Hist%C3%B2ria_de_Catalunya%2C_vista_a%C3%A8ria_del_Raval.JPG/960px-105_Museu_d%27Hist%C3%B2ria_de_Catalunya%2C_vista_a%C3%A8ria_del_Raval.JPG",
-    "w": 800,
-    "h": 600,
-    "by": "Enfo",
-    "lic": "CC BY-SA 3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:105_Museu_d%27Hist%C3%B2ria_de_Catalunya,_vista_a%C3%A8ria_del_Raval.JPG"
    }
   },
   {
@@ -1234,6 +1240,34 @@
     "by": "SACE (Servicios Aéreos Comerciales Españoles); Rodríguez Escalona, Carlos",
     "lic": "CC BY 1.0",
     "page": "https://commons.wikimedia.org/wiki/File:Vista_a%C3%A8ria_Ciutadella_1960.jpg"
+   }
+  },
+  {
+   "id": "n1433947858",
+   "name": {
+    "de": "El Raval",
+    "tr": "El Raval",
+    "en": "El Raval"
+   },
+   "lat": 41.37985,
+   "lon": 2.16868,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 67,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://ajuntament.barcelona.cat/ciutatvella/ca/el-districte-i-els-seus-barris/el-raval",
+   "wikidata": "Q1758503",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/105_Museu_d%27Hist%C3%B2ria_de_Catalunya%2C_vista_a%C3%A8ria_del_Raval.JPG/960px-105_Museu_d%27Hist%C3%B2ria_de_Catalunya%2C_vista_a%C3%A8ria_del_Raval.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Enfo",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:105_Museu_d%27Hist%C3%B2ria_de_Catalunya,_vista_a%C3%A8ria_del_Raval.JPG"
    }
   },
   {
@@ -1560,7 +1594,7 @@
     [
      [
       600,
-      1200
+      1140
      ]
     ],
     [
@@ -1759,8 +1793,8 @@
     ],
     [
      [
-      660,
-      780
+      1080,
+      1200
      ]
     ],
     [
@@ -2140,7 +2174,12 @@
       1080
      ]
     ],
-    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
     [
      [
       600,
@@ -2688,34 +2727,6 @@
    }
   },
   {
-   "id": "n3170159038",
-   "name": {
-    "de": "la Dreta de l'Eixample",
-    "tr": "Dreta de l'Eixample",
-    "en": "Dreta de l'Eixample"
-   },
-   "lat": 41.39684,
-   "lon": 2.16875,
-   "cats": [
-    "quarter"
-   ],
-   "pop": 52,
-   "visit": 75,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": "https://ajuntament.barcelona.cat/eixample/ca/el-districte-i-els-seus-barris/la-dreta-de-leixample",
-   "wikidata": "Q1904302",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Passeig_de_Gr%C3%A0cia_des-de_la_terrassa_de_l%27Hotel_Condes_de_Barcelona.jpg/960px-Passeig_de_Gr%C3%A0cia_des-de_la_terrassa_de_l%27Hotel_Condes_de_Barcelona.jpg",
-    "w": 800,
-    "h": 600,
-    "by": "PepPepet",
-    "lic": "CC BY-SA 3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Passeig_de_Gr%C3%A0cia_des-de_la_terrassa_de_l%27Hotel_Condes_de_Barcelona.jpg"
-   }
-  },
-  {
    "id": "n13705862675",
    "name": {
     "de": "Les Corts",
@@ -2934,7 +2945,7 @@
     [
      [
       600,
-      870
+      1140
      ]
     ],
     [
@@ -3032,7 +3043,12 @@
       1080
      ]
     ],
-    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
     [
      [
       600,
@@ -3214,7 +3230,12 @@
    "hours": "Tu-We,Fr 10:00-18:00; Th 10:00-23:15; Sa,Su 10:00-19:00; Dec 24; Dec 31; Jan 05 10:00-15:00; PH,Mo off",
    "week": [
     [],
-    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
     [
      [
       600,
@@ -3275,7 +3296,12 @@
    "hours": "Tu-Sa 11:00-18:00; Jan 05,Mar 29: Su 11:00-14:00; PH closed",
    "week": [
     [],
-    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
     [
      [
       660,
@@ -3478,8 +3504,8 @@
     [],
     [
      [
-      600,
-      870
+      570,
+      1140
      ]
     ],
     [
@@ -3607,7 +3633,16 @@
       1170
      ]
     ],
-    [],
+    [
+     [
+      600,
+      840
+     ],
+     [
+      960,
+      1170
+     ]
+    ],
     [
      [
       600,
@@ -3749,7 +3784,7 @@
     [
      [
       600,
-      870
+      1080
      ]
     ],
     [
@@ -4169,7 +4204,12 @@
       1050
      ]
     ],
-    [],
+    [
+     [
+      660,
+      1050
+     ]
+    ],
     [
      [
       660,
@@ -4889,7 +4929,12 @@
    "hours": "Mar-Oct Tu-Su 10:00-20:00; Nov-Feb Tu-Sa 10:00-19:00, Su 10:00-20:00; Dec 26 10:00-14:30; Jan 01,May 01,Jun 24,Dec 25 off; PH off",
    "week": [
     [],
-    [],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
     [
      [
       600,
@@ -5138,7 +5183,7 @@
     [
      [
       600,
-      1200
+      1140
      ]
     ],
     [
@@ -5671,35 +5716,6 @@
    }
   },
   {
-   "id": "w128230182",
-   "name": {
-    "de": "Monument a Francesc Macià",
-    "tr": "Monument a Francesc Macià",
-    "en": "Monument to Francesc Macià"
-   },
-   "lat": 41.38625,
-   "lon": 2.1701,
-   "cats": [
-    "history",
-    "monument"
-   ],
-   "pop": 19,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q13405928",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Subirachs_-_Maci%C3%A0.jpg/960px-Subirachs_-_Maci%C3%A0.jpg",
-    "w": 800,
-    "h": 1067,
-    "by": "Canaan",
-    "lic": "CC BY-SA 3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Subirachs_-_Maci%C3%A0.jpg"
-   }
-  },
-  {
    "id": "w132535603",
    "name": {
     "de": "Mercat de la Llibertat",
@@ -6215,7 +6231,12 @@
    "hours": "Tu-Su 10:00-19:00; Apr-Oct Tu-Sa 10:00-20:00; PH off",
    "week": [
     [],
-    [],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
     [
      [
       600,
@@ -6281,7 +6302,12 @@
       1260
      ]
     ],
-    [],
+    [
+     [
+      540,
+      1260
+     ]
+    ],
     [
      [
       540,
@@ -7039,8 +7065,36 @@
     "lic": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Via_Veneto_(1).jpg"
    }
+  },
+  {
+   "id": "n10177835817",
+   "name": {
+    "de": "Casa Pia Batlló",
+    "tr": "Casa Pia Batlló",
+    "en": "Casa Pia Batlló"
+   },
+   "lat": 41.38854,
+   "lon": 2.16651,
+   "cats": [
+    "monument"
+   ],
+   "pop": 16,
+   "visit": 25,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q19256203",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Casa_Pia_Batll%C3%B3_%28rambla_Catalunya%29.JPG/960px-Casa_Pia_Batll%C3%B3_%28rambla_Catalunya%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Jordiferrer",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Casa_Pia_Batll%C3%B3_(rambla_Catalunya).JPG"
+   }
   }
  ],
- "fingerprint": "79d0a4788e90",
- "updated": "2026-12-06"
+ "fingerprint": "320c36615080",
+ "updated": "2026-12-13"
 }

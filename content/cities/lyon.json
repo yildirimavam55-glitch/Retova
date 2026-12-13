@@ -1671,8 +1671,8 @@
     "tr": "Institut d'art contemporain",
     "en": "Institute of Contemporary Art"
    },
-   "lat": 45.76254,
-   "lon": 4.87276,
+   "lat": 45.76257,
+   "lon": 4.87277,
    "cats": [
     "museum"
    ],
@@ -1763,7 +1763,7 @@
    "hours": null,
    "week": null,
    "desc": null,
-   "web": null,
+   "web": "https://www.univ-lyon1.fr/universite/patrimoine-scientifique/musee-histoire-medecine-et-pharmacie",
    "wikidata": "Q15402843",
    "img": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Mus%C3%A9e_d%27histoire_de_la_m%C3%A9decine_et_de_la_pharmacie_de_Lyon.JPG/960px-Mus%C3%A9e_d%27histoire_de_la_m%C3%A9decine_et_de_la_pharmacie_de_Lyon.JPG",
@@ -1861,14 +1861,48 @@
    "lat": 45.79792,
    "lon": 4.82938,
    "cats": [
-    "museum"
+    "museum",
+    "art"
    ],
    "pop": 27,
    "visit": 90,
-   "hours": null,
-   "week": null,
+   "hours": "We-Su 11:00-18:00",
+   "week": [
+    [],
+    [],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ],
+    [
+     [
+      660,
+      1080
+     ]
+    ]
+   ],
    "desc": null,
-   "web": null,
+   "web": "https://museejeancouty.fr/",
    "wikidata": "Q28973562",
    "img": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Lyon_9e_-_Cour_du_mus%C3%A9e_Jean_Couty.jpg/960px-Lyon_9e_-_Cour_du_mus%C3%A9e_Jean_Couty.jpg",
@@ -6337,6 +6371,6 @@
    "img": null
   }
  ],
- "fingerprint": "798981e0edbb",
- "updated": "2026-12-06"
+ "fingerprint": "0dd2ad928e01",
+ "updated": "2026-12-13"
 }

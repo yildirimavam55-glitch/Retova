@@ -9,8 +9,8 @@
   "en": "Brussels"
  },
  "center": [
-  50.8446,
-  4.356
+  50.8448,
+  4.3564
  ],
  "pois": [
   {
@@ -185,7 +185,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 79,
+   "pop": 80,
    "visit": 25,
    "hours": null,
    "week": null,
@@ -264,72 +264,6 @@
    }
   },
   {
-   "id": "w893622441",
-   "name": {
-    "de": "Horta-Museum",
-    "tr": "Musée Horta - Hortamuseum",
-    "en": "Horta Museum"
-   },
-   "lat": 50.8241,
-   "lon": 4.35537,
-   "cats": [
-    "museum"
-   ],
-   "pop": 74,
-   "visit": 90,
-   "hours": "Tu-Fr 14:00-17:30; Sa-Su 11:00-17:30",
-   "week": [
-    [],
-    [
-     [
-      840,
-      1050
-     ]
-    ],
-    [
-     [
-      840,
-      1050
-     ]
-    ],
-    [
-     [
-      840,
-      1050
-     ]
-    ],
-    [
-     [
-      840,
-      1050
-     ]
-    ],
-    [
-     [
-      660,
-      1050
-     ]
-    ],
-    [
-     [
-      660,
-      1050
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://www.hortamuseum.be",
-   "wikidata": "Q1995367",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Hortamuseum.tif/lossy-page1-960px-Hortamuseum.tif.jpg",
-    "w": 800,
-    "h": 989,
-    "by": "Paul Louis",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Hortamuseum.tif"
-   }
-  },
-  {
    "id": "n11532100448",
    "name": {
     "de": "Haus der Europäischen Geschichte",
@@ -401,6 +335,72 @@
    }
   },
   {
+   "id": "w893622441",
+   "name": {
+    "de": "Horta-Museum",
+    "tr": "Musée Horta - Hortamuseum",
+    "en": "Horta Museum"
+   },
+   "lat": 50.8241,
+   "lon": 4.35537,
+   "cats": [
+    "museum"
+   ],
+   "pop": 74,
+   "visit": 90,
+   "hours": "Tu-Fr 14:00-17:30; Sa-Su 11:00-17:30",
+   "week": [
+    [],
+    [
+     [
+      840,
+      1050
+     ]
+    ],
+    [
+     [
+      840,
+      1050
+     ]
+    ],
+    [
+     [
+      840,
+      1050
+     ]
+    ],
+    [
+     [
+      840,
+      1050
+     ]
+    ],
+    [
+     [
+      660,
+      1050
+     ]
+    ],
+    [
+     [
+      660,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.hortamuseum.be",
+   "wikidata": "Q1995367",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Hortamuseum.tif/lossy-page1-960px-Hortamuseum.tif.jpg",
+    "w": 800,
+    "h": 989,
+    "by": "Paul Louis",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hortamuseum.tif"
+   }
+  },
+  {
    "id": "r555230",
    "name": {
     "de": "Jubelpark",
@@ -441,7 +441,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 70,
+   "pop": 69,
    "visit": 90,
    "hours": "Tu-Su 10:00-18:00",
    "week": [
@@ -937,77 +937,6 @@
    }
   },
   {
-   "id": "n9385524853",
-   "name": {
-    "de": "Halle Tormuseum",
-    "tr": "Musée de la Porte de Hal - Hallepoort Museum",
-    "en": "Halle Gate Museum"
-   },
-   "lat": 50.8331,
-   "lon": 4.34492,
-   "cats": [
-    "museum"
-   ],
-   "pop": 66,
-   "visit": 90,
-   "hours": "Mo-Fr 09:30-17:00; Sa,Su 10:00-17:00; PH off",
-   "week": [
-    [
-     [
-      570,
-      1020
-     ]
-    ],
-    [
-     [
-      570,
-      1020
-     ]
-    ],
-    [
-     [
-      570,
-      1020
-     ]
-    ],
-    [
-     [
-      570,
-      1020
-     ]
-    ],
-    [
-     [
-      570,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      1020
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://www.hallegatemuseum.be",
-   "wikidata": "Q2988142",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Bruxelles_Porte_de_Hal_5.jpg/960px-Bruxelles_Porte_de_Hal_5.jpg",
-    "w": 800,
-    "h": 1125,
-    "by": "Zairon",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Bruxelles_Porte_de_Hal_5.jpg"
-   }
-  },
-  {
    "id": "n475214141",
    "name": {
     "de": "Kongreßsäule",
@@ -1020,7 +949,7 @@
     "history",
     "monument"
    ],
-   "pop": 63,
+   "pop": 64,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -1048,7 +977,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 65,
+   "pop": 64,
    "visit": 90,
    "hours": "Tu-Su 10:00-17:00",
    "week": [
@@ -1268,6 +1197,35 @@
    }
   },
   {
+   "id": "w13854193",
+   "name": {
+    "de": "Hallesches Tor",
+    "tr": "Porte de Hal - Hallepoort",
+    "en": "Halle Gate"
+   },
+   "lat": 50.83302,
+   "lon": 4.34491,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 63,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q109937087",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Halle_Gate.JPG/960px-Halle_Gate.JPG",
+    "w": 800,
+    "h": 1166,
+    "by": "Luu",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Halle_Gate.JPG"
+   }
+  },
+  {
    "id": "w31465238",
    "name": {
     "de": "Josaphatpark",
@@ -1281,7 +1239,7 @@
     "park",
     "nature"
    ],
-   "pop": 57,
+   "pop": 56,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -1375,7 +1333,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 62,
+   "pop": 61,
    "visit": 25,
    "hours": null,
    "week": null,
@@ -1459,7 +1417,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 58,
+   "pop": 57,
    "visit": 90,
    "hours": "Mo off; Tu-Fr 09:00-17:00; Sa-Su 10:00-18:00; Jul-Aug Tu-Fr 10:00-18:00; Jan 01 off; Dec 24 09:00-16:00; Dec 25 off; Dec 31 09:00-16:00",
    "week": [
@@ -1527,7 +1485,7 @@
     "park",
     "nature"
    ],
-   "pop": 60,
+   "pop": 59,
    "visit": 60,
    "hours": "24/7",
    "week": [
@@ -1584,6 +1542,35 @@
     "by": "Michaelkmd at Dutch Wikipedia (Original text: Michaelkmd)",
     "lic": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Warandepark--Brussel-centrum.jpg"
+   }
+  },
+  {
+   "id": "w14592122",
+   "name": {
+    "de": "Leopoldpark",
+    "tr": "Parc Léopold - Leopoldpark",
+    "en": "Leopold Park"
+   },
+   "lat": 50.83828,
+   "lon": 4.3783,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 58,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2423861",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Leopold_Park_-_Brussels%2C_Belgium_-_DSC08324.jpg/960px-Leopold_Park_-_Brussels%2C_Belgium_-_DSC08324.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Daderot",
+    "lic": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Leopold_Park_-_Brussels,_Belgium_-_DSC08324.jpg"
    }
   },
   {
@@ -1664,7 +1651,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 61,
+   "pop": 60,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -1763,7 +1750,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 52,
+   "pop": 51,
    "visit": 90,
    "hours": "Mo-Th 12:00-17:00; Fr 10:00-13:00",
    "week": [
@@ -1824,7 +1811,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 57,
+   "pop": 58,
    "visit": 90,
    "hours": "We-Su 10:00-18:00",
    "week": [
@@ -1874,35 +1861,6 @@
    }
   },
   {
-   "id": "w14592122",
-   "name": {
-    "de": "Leopoldpark",
-    "tr": "Parc Léopold - Leopoldpark",
-    "en": "Leopold Park"
-   },
-   "lat": 50.83828,
-   "lon": 4.3783,
-   "cats": [
-    "park",
-    "nature"
-   ],
-   "pop": 57,
-   "visit": 60,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q2423861",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Leopold_Park_-_Brussels%2C_Belgium_-_DSC08324.jpg/960px-Leopold_Park_-_Brussels%2C_Belgium_-_DSC08324.jpg",
-    "w": 800,
-    "h": 533,
-    "by": "Daderot",
-    "lic": "CC0",
-    "page": "https://commons.wikimedia.org/wiki/File:Leopold_Park_-_Brussels,_Belgium_-_DSC08324.jpg"
-   }
-  },
-  {
    "id": "w103220472",
    "name": {
     "de": "Cauchie Haus",
@@ -1914,7 +1872,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 56,
+   "pop": 57,
    "visit": 90,
    "hours": "\"On Mondays and by appointment\"",
    "week": [
@@ -2268,7 +2226,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 47,
+   "pop": 48,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -2325,7 +2283,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 48,
+   "pop": 47,
    "visit": 90,
    "hours": "We,Sa 14:00-18:00",
    "week": [
@@ -2529,7 +2487,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 50,
+   "pop": 49,
    "visit": 90,
    "hours": "Mo-Fr 09:00-17:00",
    "week": [
@@ -2649,7 +2607,7 @@
     "history",
     "palace"
    ],
-   "pop": 53,
+   "pop": 52,
    "visit": 120,
    "hours": null,
    "week": null,
@@ -2739,7 +2697,7 @@
     "museum",
     "art"
    ],
-   "pop": 49,
+   "pop": 48,
    "visit": 90,
    "hours": "\"closed for renovation\"",
    "week": [
@@ -3013,7 +2971,7 @@
     "history",
     "palace"
    ],
-   "pop": 44,
+   "pop": 46,
    "visit": 120,
    "hours": null,
    "week": null,
@@ -3042,7 +3000,7 @@
     "history",
     "monument"
    ],
-   "pop": 47,
+   "pop": 50,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -3607,7 +3565,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 46,
+   "pop": 45,
    "visit": 90,
    "hours": "Tu-Su 10:00-17:00; Jan 01,May 01,Nov 01,Nov 11,Dec 25 off; Dec 24 10:00-16:00; Dec 31 10:00-16:00",
    "week": [
@@ -3762,8 +3720,51 @@
    ],
    "pop": 24,
    "visit": 60,
-   "hours": null,
-   "week": null,
+   "hours": "Oct 01-Mar 31 08:00-17:30; Apr 01-Apr 30 08:00-18:30; Mai 01-Aug 31 08:00-20:30; Sep 01-Sep 30 08:00-19:30; ",
+   "week": [
+    [
+     [
+      480,
+      1050
+     ]
+    ],
+    [
+     [
+      480,
+      1050
+     ]
+    ],
+    [
+     [
+      480,
+      1050
+     ]
+    ],
+    [
+     [
+      480,
+      1050
+     ]
+    ],
+    [
+     [
+      480,
+      1050
+     ]
+    ],
+    [
+     [
+      480,
+      1050
+     ]
+    ],
+    [
+     [
+      480,
+      1050
+     ]
+    ]
+   ],
    "desc": null,
    "web": null,
    "wikidata": "Q3363922",
@@ -3802,6 +3803,35 @@
     "by": "VitVit",
     "lic": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Brusel_kaple_M%C3%A1%C5%99%C3%AD_Magdaleny_1.jpg"
+   }
+  },
+  {
+   "id": "w30087322",
+   "name": {
+    "de": "Jardin de la Vallée du Maelbeek - Maalbeekdaltuin",
+    "tr": "Jardin de la Vallée du Maelbeek - Maalbeekdaltuin",
+    "en": "Maelbeek Valley Garden"
+   },
+   "lat": 50.84397,
+   "lon": 4.37862,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 24,
+   "visit": 60,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3162528",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Jardin_du_Maelbeek_7-9_B.jpg/960px-Jardin_du_Maelbeek_7-9_B.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "JLogan",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jardin_du_Maelbeek_7-9_B.jpg"
    }
   },
   {
@@ -4089,7 +4119,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 21,
+   "pop": 22,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -4117,7 +4147,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 21,
+   "pop": 22,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -4145,7 +4175,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 21,
+   "pop": 22,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -4174,7 +4204,7 @@
     "park",
     "nature"
    ],
-   "pop": 21,
+   "pop": 22,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -4202,7 +4232,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 21,
+   "pop": 22,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -4230,7 +4260,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 21,
+   "pop": 22,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -4259,7 +4289,7 @@
     "park",
     "nature"
    ],
-   "pop": 21,
+   "pop": 22,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -4276,35 +4306,6 @@
    }
   },
   {
-   "id": "w30087322",
-   "name": {
-    "de": "Jardin de la Vallée du Maelbeek - Maalbeekdaltuin",
-    "tr": "Jardin de la Vallée du Maelbeek - Maalbeekdaltuin",
-    "en": "Maelbeek Valley Garden"
-   },
-   "lat": 50.84397,
-   "lon": 4.37862,
-   "cats": [
-    "park",
-    "nature"
-   ],
-   "pop": 21,
-   "visit": 60,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q3162528",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Jardin_du_Maelbeek_7-9_B.jpg/960px-Jardin_du_Maelbeek_7-9_B.jpg",
-    "w": 800,
-    "h": 600,
-    "by": "JLogan",
-    "lic": "CC BY-SA 3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Jardin_du_Maelbeek_7-9_B.jpg"
-   }
-  },
-  {
    "id": "w30163180",
    "name": {
     "de": "Église Saint-Jean-Baptiste - Sint-Jan-Baptistkerk",
@@ -4316,7 +4317,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 21,
+   "pop": 22,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -4344,7 +4345,7 @@
    "cats": [
     "religion"
    ],
-   "pop": 21,
+   "pop": 22,
    "visit": 30,
    "hours": null,
    "week": null,
@@ -4372,7 +4373,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 21,
+   "pop": 22,
    "visit": 25,
    "hours": null,
    "week": null,
@@ -4401,7 +4402,7 @@
     "history",
     "palace"
    ],
-   "pop": 21,
+   "pop": 22,
    "visit": 120,
    "hours": null,
    "week": null,
@@ -4430,7 +4431,7 @@
     "park",
     "nature"
    ],
-   "pop": 21,
+   "pop": 22,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -4459,7 +4460,7 @@
     "history",
     "monument"
    ],
-   "pop": 21,
+   "pop": 22,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -4487,7 +4488,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 21,
+   "pop": 22,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -4515,7 +4516,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 21,
+   "pop": 22,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -4544,7 +4545,7 @@
     "park",
     "nature"
    ],
-   "pop": 21,
+   "pop": 22,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -4572,7 +4573,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 18,
+   "pop": 19,
    "visit": 90,
    "hours": null,
    "week": null,
@@ -4593,7 +4594,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 18,
+   "pop": 19,
    "visit": 90,
    "hours": null,
    "week": null,
@@ -4622,7 +4623,7 @@
     "restaurant",
     "food"
    ],
-   "pop": 18,
+   "pop": 19,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -4643,7 +4644,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 18,
+   "pop": 19,
    "visit": 90,
    "hours": null,
    "week": null,
@@ -4664,7 +4665,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 18,
+   "pop": 19,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -4692,7 +4693,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 18,
+   "pop": 19,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -4720,7 +4721,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 18,
+   "pop": 19,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -4748,7 +4749,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 18,
+   "pop": 19,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -4776,7 +4777,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 18,
+   "pop": 19,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -4804,7 +4805,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 18,
+   "pop": 19,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -4833,7 +4834,7 @@
     "restaurant",
     "food"
    ],
-   "pop": 18,
+   "pop": 19,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -4854,7 +4855,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 18,
+   "pop": 19,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -4877,7 +4878,7 @@
     "nature",
     "water"
    ],
-   "pop": 18,
+   "pop": 19,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -4906,7 +4907,7 @@
     "park",
     "nature"
    ],
-   "pop": 18,
+   "pop": 19,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -4935,7 +4936,7 @@
     "park",
     "nature"
    ],
-   "pop": 18,
+   "pop": 19,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -4964,7 +4965,7 @@
     "park",
     "nature"
    ],
-   "pop": 18,
+   "pop": 19,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -4993,7 +4994,7 @@
     "park",
     "nature"
    ],
-   "pop": 18,
+   "pop": 19,
    "visit": 60,
    "hours": "Oct-Mar: Mo-Su 09:45-16:30; Apr: Mo-Su 08:15-18:15; May-Aug: Mo-Su 08:15-20:15; Sep: Mo-Su 08:15-19:15",
    "week": [
@@ -5065,7 +5066,7 @@
     "park",
     "nature"
    ],
-   "pop": 18,
+   "pop": 19,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -5094,7 +5095,7 @@
     "park",
     "nature"
    ],
-   "pop": 18,
+   "pop": 19,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -5123,7 +5124,7 @@
     "park",
     "nature"
    ],
-   "pop": 18,
+   "pop": 19,
    "visit": 60,
    "hours": "Sep 01 - Sep 30 : 08:00-19:00; Oct 01 - Mar 31 : 08:00-17:00; Apr 01 - Apr 30 : 08:00-18:00; May 01 - Aug 31 : 08:00-20:00",
    "week": [
@@ -5195,7 +5196,7 @@
     "park",
     "nature"
    ],
-   "pop": 18,
+   "pop": 19,
    "visit": 60,
    "hours": "08:00-17:00",
    "week": [
@@ -5267,10 +5268,53 @@
     "park",
     "nature"
    ],
-   "pop": 18,
+   "pop": 19,
    "visit": 60,
-   "hours": null,
-   "week": null,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
    "desc": null,
    "web": null,
    "wikidata": "Q20127595",
@@ -5296,7 +5340,7 @@
     "history",
     "palace"
    ],
-   "pop": 18,
+   "pop": 19,
    "visit": 120,
    "hours": null,
    "week": null,
@@ -5313,6 +5357,35 @@
    }
   },
   {
+   "id": "w240028115",
+   "name": {
+    "de": "Gare de la Chaussée de Louvain - Station Leuvensesteenweg",
+    "tr": "Gare de la Chaussée de Louvain - Station Leuvensesteenweg",
+    "en": "Chaussée de Louvain railway station"
+   },
+   "lat": 50.85069,
+   "lon": 4.38071,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 19,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2485008",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Sint-Joost-ten-Node_-_Station_Leuvensesteenweg.jpg/960px-Sint-Joost-ten-Node_-_Station_Leuvensesteenweg.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Sonuwe",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sint-Joost-ten-Node_-_Station_Leuvensesteenweg.jpg"
+   }
+  },
+  {
    "id": "w257573031",
    "name": {
     "de": "Museum van de Orthodoxe Kerk",
@@ -5324,7 +5397,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 18,
+   "pop": 19,
    "visit": 90,
    "hours": null,
    "week": null,
@@ -5346,7 +5419,7 @@
     "history",
     "monument"
    ],
-   "pop": 18,
+   "pop": 19,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -5374,7 +5447,7 @@
    "cats": [
     "history"
    ],
-   "pop": 18,
+   "pop": 19,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -5402,7 +5475,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 18,
+   "pop": 19,
    "visit": 25,
    "hours": null,
    "week": null,
@@ -5431,7 +5504,7 @@
     "park",
     "nature"
    ],
-   "pop": 18,
+   "pop": 19,
    "visit": 60,
    "hours": "Mo-Su 08:00-20:00",
    "week": [
@@ -6196,29 +6269,8 @@
    "web": "https://museumofinfiniterealities.com/",
    "wikidata": null,
    "img": null
-  },
-  {
-   "id": "n12345799555",
-   "name": {
-    "de": "Home Frit' Home",
-    "tr": "Home Frit' Home",
-    "en": "Home Frit' Home"
-   },
-   "lat": 50.82164,
-   "lon": 4.32717,
-   "cats": [
-    "museum"
-   ],
-   "pop": 15,
-   "visit": 90,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": "https://www.homefrithome.com",
-   "wikidata": null,
-   "img": null
   }
  ],
- "fingerprint": "d295995ff30f",
- "updated": "2026-11-28"
+ "fingerprint": "987389f8407c",
+ "updated": "2026-12-13"
 }

@@ -285,35 +285,6 @@
    }
   },
   {
-   "id": "w238615551",
-   "name": {
-    "de": "Sigismundssäule",
-    "tr": "Kolumna Zygmunta",
-    "en": "Sigismund's Column"
-   },
-   "lat": 52.24725,
-   "lon": 21.01338,
-   "cats": [
-    "history",
-    "monument"
-   ],
-   "pop": 71,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q958585",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Kolumna_Zygmunta_III_Wazy_2020.jpg/960px-Kolumna_Zygmunta_III_Wazy_2020.jpg",
-    "w": 800,
-    "h": 1225,
-    "by": "Adrian Grycuk",
-    "lic": "CC BY-SA 3.0 pl",
-    "page": "https://commons.wikimedia.org/wiki/File:Kolumna_Zygmunta_III_Wazy_2020.jpg"
-   }
-  },
-  {
    "id": "w1325609735",
    "name": {
     "de": "Palast auf der Insel",
@@ -327,7 +298,7 @@
     "history",
     "palace"
    ],
-   "pop": 71,
+   "pop": 72,
    "visit": 120,
    "hours": "Mo off; Tu-We 09:00-16:00; Th-Sa 10:00-18:00; Su 10:00-16:00",
    "week": [
@@ -379,6 +350,35 @@
     "by": "Fred Romero from Paris, France",
     "lic": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Warszawa_-_Pa%C5%82ac_%C5%81azienkowski_(13).jpg"
+   }
+  },
+  {
+   "id": "w238615551",
+   "name": {
+    "de": "Sigismundssäule",
+    "tr": "Kolumna Zygmunta",
+    "en": "Sigismund's Column"
+   },
+   "lat": 52.24725,
+   "lon": 21.01338,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 71,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q958585",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Kolumna_Zygmunta_III_Wazy_2020.jpg/960px-Kolumna_Zygmunta_III_Wazy_2020.jpg",
+    "w": 800,
+    "h": 1225,
+    "by": "Adrian Grycuk",
+    "lic": "CC BY-SA 3.0 pl",
+    "page": "https://commons.wikimedia.org/wiki/File:Kolumna_Zygmunta_III_Wazy_2020.jpg"
    }
   },
   {
@@ -6103,6 +6103,6 @@
    }
   }
  ],
- "fingerprint": "4a1018a7641b",
- "updated": "2026-12-06"
+ "fingerprint": "0606cc7f9f2d",
+ "updated": "2026-12-13"
 }

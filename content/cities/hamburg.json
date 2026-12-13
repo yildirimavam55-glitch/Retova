@@ -3609,8 +3609,31 @@
    ],
    "pop": 21,
    "visit": 30,
-   "hours": null,
-   "week": null,
+   "hours": "Mo-We 09:00-12:00",
+   "week": [
+    [
+     [
+      540,
+      720
+     ]
+    ],
+    [
+     [
+      540,
+      720
+     ]
+    ],
+    [
+     [
+      540,
+      720
+     ]
+    ],
+    [],
+    [],
+    [],
+    []
+   ],
    "desc": null,
    "web": "https://mennoniten-hamburg.de",
    "wikidata": "Q1419819",
@@ -6696,6 +6719,6 @@
    "img": null
   }
  ],
- "fingerprint": "43d992f76d18",
- "updated": "2026-12-06"
+ "fingerprint": "8beb5802ed67",
+ "updated": "2026-12-13"
 }

@@ -10,7 +10,7 @@
  },
  "center": [
   51.9202,
-  4.4811
+  4.481
  ],
  "pois": [
   {
@@ -1776,34 +1776,6 @@
    }
   },
   {
-   "id": "n2816669212",
-   "name": {
-    "de": "Radio Museum",
-    "tr": "Radio Museum",
-    "en": "Rotterdams Radio Museum"
-   },
-   "lat": 51.9422,
-   "lon": 4.47966,
-   "cats": [
-    "museum"
-   ],
-   "pop": 25,
-   "visit": 90,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": "https://www.rotterdamsradiomuseum.nl/",
-   "wikidata": "Q1840874",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Rotterdams_Radio_Museum_%281%29.JPG/960px-Rotterdams_Radio_Museum_%281%29.JPG",
-    "w": 800,
-    "h": 517,
-    "by": "Vera de Kok",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Rotterdams_Radio_Museum_(1).JPG"
-   }
-  },
-  {
    "id": "n2816673702",
    "name": {
     "de": "Rotterdams Openbaar Vervoer Museum",
@@ -1970,6 +1942,34 @@
     "by": "Willem and Johannes Blaeu",
     "lic": "Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Blaeu_1652_-_Rotterdam.jpg"
+   }
+  },
+  {
+   "id": "n14465092943",
+   "name": {
+    "de": "Radio Museum",
+    "tr": "Radio Museum",
+    "en": "Rotterdams Radio Museum"
+   },
+   "lat": 51.9424,
+   "lon": 4.47873,
+   "cats": [
+    "museum"
+   ],
+   "pop": 25,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.rotterdamsradiomuseum.nl/",
+   "wikidata": "Q1840874",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Rotterdams_Radio_Museum_%281%29.JPG/960px-Rotterdams_Radio_Museum_%281%29.JPG",
+    "w": 800,
+    "h": 517,
+    "by": "Vera de Kok",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rotterdams_Radio_Museum_(1).JPG"
    }
   },
   {
@@ -2354,8 +2354,53 @@
    ],
    "pop": 44,
    "visit": 75,
-   "hours": null,
-   "week": null,
+   "hours": "Mo,Th,Fr 12:00-15:00,18:30-21:00; Sa 18:30-21:00; Su 12:30-15:00; 2026 Dec 27-2027 Jan 06 off; 2027 Jan 07,May 07 18:30-21:00; 2027 Apr 27-2027 May 06,Aug 05-19,Oct 19-27 off; 2027 Dec 27-2028 Jan 06 off; 2028 Jan 07 18:30-21:00",
+   "week": [
+    [
+     [
+      720,
+      900
+     ],
+     [
+      1110,
+      1260
+     ]
+    ],
+    [],
+    [],
+    [
+     [
+      720,
+      900
+     ],
+     [
+      1110,
+      1260
+     ]
+    ],
+    [
+     [
+      720,
+      900
+     ],
+     [
+      1110,
+      1260
+     ]
+    ],
+    [
+     [
+      1110,
+      1260
+     ]
+    ],
+    [
+     [
+      750,
+      900
+     ]
+    ]
+   ],
    "desc": null,
    "web": "https://www.parkheuvel.nl",
    "wikidata": "Q1814421",
@@ -2608,8 +2653,75 @@
    ],
    "pop": 42,
    "visit": 75,
-   "hours": null,
-   "week": null,
+   "hours": "Mo,Tu,Th,Fr 12:00-17:00,18:30-01:00; Sa 18:30-01:00",
+   "week": [
+    [
+     [
+      720,
+      1020
+     ],
+     [
+      1110,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      720,
+      1020
+     ],
+     [
+      1110,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ]
+    ],
+    [
+     [
+      720,
+      1020
+     ],
+     [
+      1110,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ],
+     [
+      720,
+      1020
+     ],
+     [
+      1110,
+      1440
+     ]
+    ],
+    [
+     [
+      1110,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      60
+     ]
+    ]
+   ],
    "desc": null,
    "web": "https://www.restaurantfred.nl",
    "wikidata": "Q15221086",
@@ -4314,6 +4426,6 @@
    "img": null
   }
  ],
- "fingerprint": "f218b49bdb38",
- "updated": "2026-12-06"
+ "fingerprint": "4d9d1206348b",
+ "updated": "2026-12-13"
 }

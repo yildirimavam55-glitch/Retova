@@ -1033,6 +1033,34 @@
    }
   },
   {
+   "id": "w248688357",
+   "name": {
+    "de": "Sant’Anna dei Lombardi",
+    "tr": "Chiesa di Sant'Anna dei Lombardi",
+    "en": "Sant'Anna dei Lombardi"
+   },
+   "lat": 40.8447,
+   "lon": 14.25071,
+   "cats": [
+    "religion"
+   ],
+   "pop": 71,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1256559",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/AnnaL.jpg/960px-AnnaL.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Baku",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:AnnaL.jpg"
+   }
+  },
+  {
    "id": "r12409454",
    "name": {
     "de": "Santa Maria del Carmine Maggiore",
@@ -1155,34 +1183,6 @@
    }
   },
   {
-   "id": "w248688357",
-   "name": {
-    "de": "Sant’Anna dei Lombardi",
-    "tr": "Chiesa di Sant'Anna dei Lombardi",
-    "en": "Sant'Anna dei Lombardi"
-   },
-   "lat": 40.8447,
-   "lon": 14.25071,
-   "cats": [
-    "religion"
-   ],
-   "pop": 70,
-   "visit": 30,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q1256559",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/AnnaL.jpg/960px-AnnaL.jpg",
-    "w": 800,
-    "h": 600,
-    "by": "Baku",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:AnnaL.jpg"
-   }
-  },
-  {
    "id": "r62884",
    "name": {
     "de": "Real Albergo dei Poveri",
@@ -1233,7 +1233,12 @@
       1380
      ]
     ],
-    [],
+    [
+     [
+      480,
+      1380
+     ]
+    ],
     [
      [
       480,
@@ -4084,6 +4089,6 @@
    "img": null
   }
  ],
- "fingerprint": "6dba5413c7c2",
- "updated": "2026-12-06"
+ "fingerprint": "04bce5403f10",
+ "updated": "2026-12-13"
 }

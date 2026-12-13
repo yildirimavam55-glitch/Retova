@@ -607,13 +607,13 @@
     [
      [
       600,
-      1050
+      1080
      ]
     ],
     [
      [
       600,
-      1050
+      1080
      ]
     ],
     [
@@ -631,7 +631,7 @@
     [
      [
       600,
-      1050
+      1080
      ]
     ]
    ],
@@ -4330,6 +4330,79 @@
    }
   },
   {
+   "id": "r19469326",
+   "name": {
+    "de": "Waldsteingarten",
+    "tr": "Valdštejnská zahrada",
+    "en": "Waldstein Garden"
+   },
+   "lat": 50.09017,
+   "lon": 14.40757,
+   "cats": [
+    "history",
+    "park",
+    "nature"
+   ],
+   "pop": 24,
+   "visit": 60,
+   "hours": "Mo-Fr 07:30-19:00; Sa-Su 09:00-19:00",
+   "week": [
+    [
+     [
+      450,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      1140
+     ]
+    ],
+    [
+     [
+      450,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ],
+    [
+     [
+      540,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10719191",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Mal%C3%A1_Strana_Vald%C5%A1tejnsk%C3%BD_pal%C3%A1c_ze_zahrady_7.jpg/960px-Mal%C3%A1_Strana_Vald%C5%A1tejnsk%C3%BD_pal%C3%A1c_ze_zahrady_7.jpg",
+    "w": 800,
+    "h": 489,
+    "by": "VitVit",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mal%C3%A1_Strana_Vald%C5%A1tejnsk%C3%BD_pal%C3%A1c_ze_zahrady_7.jpg"
+   }
+  },
+  {
    "id": "n21634086",
    "name": {
     "de": "Florenz",
@@ -5028,79 +5101,6 @@
     "by": "Daniel Baránek",
     "lic": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Praha,_Mal%C3%A1_Strana,_Semin%C3%A1%C5%99sk%C3%A1_zahrada,_v%C3%BDhled_01.jpg"
-   }
-  },
-  {
-   "id": "r19469326",
-   "name": {
-    "de": "Waldsteingarten",
-    "tr": "Valdštejnská zahrada",
-    "en": "Waldstein Garden"
-   },
-   "lat": 50.09017,
-   "lon": 14.40757,
-   "cats": [
-    "history",
-    "park",
-    "nature"
-   ],
-   "pop": 22,
-   "visit": 60,
-   "hours": "Mo-Fr 07:30-19:00; Sa-Su 09:00-19:00",
-   "week": [
-    [
-     [
-      450,
-      1140
-     ]
-    ],
-    [
-     [
-      450,
-      1140
-     ]
-    ],
-    [
-     [
-      450,
-      1140
-     ]
-    ],
-    [
-     [
-      450,
-      1140
-     ]
-    ],
-    [
-     [
-      450,
-      1140
-     ]
-    ],
-    [
-     [
-      540,
-      1140
-     ]
-    ],
-    [
-     [
-      540,
-      1140
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": null,
-   "wikidata": "Q10719191",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Mal%C3%A1_Strana_Vald%C5%A1tejnsk%C3%BD_pal%C3%A1c_ze_zahrady_7.jpg/960px-Mal%C3%A1_Strana_Vald%C5%A1tejnsk%C3%BD_pal%C3%A1c_ze_zahrady_7.jpg",
-    "w": 800,
-    "h": 489,
-    "by": "VitVit",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Mal%C3%A1_Strana_Vald%C5%A1tejnsk%C3%BD_pal%C3%A1c_ze_zahrady_7.jpg"
    }
   },
   {
@@ -6619,6 +6619,6 @@
    "img": null
   }
  ],
- "fingerprint": "86322b0efce0",
- "updated": "2026-12-06"
+ "fingerprint": "e70ecc7d6c5d",
+ "updated": "2026-12-13"
 }

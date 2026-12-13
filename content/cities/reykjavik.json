@@ -9,8 +9,8 @@
   "en": "Reykjavík"
  },
  "center": [
-  64.1446,
-  -21.9348
+  64.1447,
+  -21.9347
  ],
  "pois": [
   {
@@ -1734,6 +1734,70 @@
    }
   },
   {
+   "id": "n13677260415",
+   "name": {
+    "de": "Volcano Express",
+    "tr": "Volcano Express",
+    "en": "Volcano Express"
+   },
+   "lat": 64.15028,
+   "lon": -21.93331,
+   "cats": [
+    "monument"
+   ],
+   "pop": 36,
+   "visit": 25,
+   "hours": "Mo-Su 10:00-20:00",
+   "week": [
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ],
+    [
+     [
+      600,
+      1200
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.volcanoexpress.is/",
+   "wikidata": "Q137922085",
+   "img": null
+  },
+  {
    "id": "w90883885",
    "name": {
     "de": "Neskirkja",
@@ -1783,6 +1847,6 @@
    }
   }
  ],
- "fingerprint": "ca9523dec1ba",
- "updated": "2026-12-06"
+ "fingerprint": "7d93a20c70fa",
+ "updated": "2026-12-13"
 }

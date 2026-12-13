@@ -172,6 +172,10 @@
     ],
     [
      [
+      540,
+      740
+     ],
+     [
       900,
       1070
      ]
@@ -3856,8 +3860,36 @@
    ],
    "pop": 25,
    "visit": 90,
-   "hours": "Th-Su 14:00-19:00, Mo-We, Dec 25, May 01 off",
-   "week": null,
+   "hours": "Th-Su 14:00-19:00, Mo-We off, Dec 25, May 01 off",
+   "week": [
+    [],
+    [],
+    [],
+    [
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      840,
+      1140
+     ]
+    ],
+    [
+     [
+      840,
+      1140
+     ]
+    ]
+   ],
    "desc": null,
    "web": "https://palazzocitterio.org/",
    "wikidata": "Q112138733",
@@ -4175,8 +4207,8 @@
     ],
     [
      [
-      570,
-      1200
+      600,
+      1080
      ]
     ],
     [
@@ -5181,12 +5213,12 @@
    "web": null,
    "wikidata": "Q3895365",
    "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Milano_parco_Ravizza_1.jpg/960px-Milano_parco_Ravizza_1.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Milano_-_parco_Ravizza_-_01.jpg/960px-Milano_-_parco_Ravizza_-_01.jpg",
     "w": 800,
-    "h": 533,
-    "by": "Yorick39",
-    "lic": "CC BY-SA 3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Milano_parco_Ravizza_1.jpg"
+    "h": 450,
+    "by": "Андрей Бобровский",
+    "lic": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_-_parco_Ravizza_-_01.jpg"
    }
   },
   {
@@ -5253,12 +5285,12 @@
    "web": "https://www.comune.milano.it/aree-tematiche/verde/verde-pubblico/parchi-cittadini/giardino-perego",
    "wikidata": "Q3763867",
    "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Mailand%2C_Giardini_Perego.jpg/960px-Mailand%2C_Giardini_Perego.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Milano_-_giardino_Perego_-_ingresso.jpg/960px-Milano_-_giardino_Perego_-_ingresso.jpg",
     "w": 800,
     "h": 449,
     "by": "Lantus (talk)",
     "lic": "CC BY-SA 3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Mailand,_Giardini_Perego.jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:Milano_-_giardino_Perego_-_ingresso.jpg"
    }
   },
   {
@@ -6332,6 +6364,6 @@
    }
   }
  ],
- "fingerprint": "583521a226f1",
- "updated": "2026-12-06"
+ "fingerprint": "ba7661f4a534",
+ "updated": "2026-12-13"
 }

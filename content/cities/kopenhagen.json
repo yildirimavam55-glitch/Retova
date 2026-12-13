@@ -9,8 +9,8 @@
   "en": "Copenhagen"
  },
  "center": [
-  55.6799,
-  12.5723
+  55.68,
+  12.5722
  ],
  "pois": [
   {
@@ -2646,34 +2646,6 @@
    }
   },
   {
-   "id": "n10913657625",
-   "name": {
-    "de": "Islands Brygge",
-    "tr": "Islands Brygge",
-    "en": "Islands Brygge"
-   },
-   "lat": 55.66515,
-   "lon": 12.58045,
-   "cats": [
-    "quarter"
-   ],
-   "pop": 59,
-   "visit": 75,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q3351817",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Islands_Brygge_waterfront.jpg/960px-Islands_Brygge_waterfront.jpg",
-    "w": 800,
-    "h": 530,
-    "by": "cjreddaway",
-    "lic": "CC BY 2.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Islands_Brygge_waterfront.jpg"
-   }
-  },
-  {
    "id": "w25822563",
    "name": {
     "de": "Alter Markt",
@@ -3426,7 +3398,7 @@
    "cats": [
     "quarter"
    ],
-   "pop": 27,
+   "pop": 58,
    "visit": 75,
    "hours": null,
    "week": null,
@@ -5481,12 +5453,7 @@
     [],
     [],
     [],
-    [
-     [
-      660,
-      900
-     ]
-    ],
+    [],
     [],
     []
    ],
@@ -6206,8 +6173,29 @@
    "web": "https://nationalmuseet.dk/begivenheder/klunkehjemmet",
    "wikidata": null,
    "img": null
+  },
+  {
+   "id": "w27129475",
+   "name": {
+    "de": "Institut für Biologie",
+    "tr": "Institut for Biologi",
+    "en": "Institut for Biologi"
+   },
+   "lat": 55.6887,
+   "lon": 12.5747,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
   }
  ],
- "fingerprint": "278a25a93907",
- "updated": "2026-12-06"
+ "fingerprint": "8868702a0ea4",
+ "updated": "2026-12-13"
 }

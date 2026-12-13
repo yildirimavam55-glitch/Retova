@@ -1,6 +1,6 @@
 {
   "_hinweis": "Wird vom Daten-Job (tools/sync-pois.mjs) überschrieben. ready=false → Stadt erscheint als 'bald verfügbar'.",
-  "updated": "2026-12-06",
+  "updated": "2026-12-13",
   "cities": [
     {
       "slug": "istanbul",
@@ -86,7 +86,7 @@
         "en": "Paris"
       },
       "count": 160,
-      "withHours": 83,
+      "withHours": 84,
       "withImg": 157,
       "img": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/1920px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg",
@@ -155,8 +155,8 @@
         "en": "Amsterdam"
       },
       "count": 160,
-      "withHours": 72,
-      "withImg": 137,
+      "withHours": 73,
+      "withImg": 136,
       "img": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Amsterdam_airphoto.jpg/1920px-Amsterdam_airphoto.jpg",
         "w": 1920,
@@ -224,8 +224,8 @@
         "en": "Lisbon"
       },
       "count": 160,
-      "withHours": 58,
-      "withImg": 142,
+      "withHours": 57,
+      "withImg": 143,
       "img": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Belem_Tower_-_April_2019_%282%29.jpg/1920px-Belem_Tower_-_April_2019_%282%29.jpg",
         "w": 1920,
@@ -253,7 +253,7 @@
       },
       "featured": false,
       "count": 160,
-      "withHours": 75,
+      "withHours": 76,
       "withImg": 108,
       "img": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Hamburg_view_St._Nikolai.jpg/1920px-Hamburg_view_St._Nikolai.jpg",
@@ -395,9 +395,9 @@
         "en": "Izmir"
       },
       "featured": false,
-      "count": 71,
+      "count": 70,
       "withHours": 5,
-      "withImg": 50,
+      "withImg": 49,
       "img": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Izmir_%2815383066346%29.jpg/1920px-Izmir_%2815383066346%29.jpg",
         "w": 1920,
@@ -447,7 +447,7 @@
       },
       "featured": false,
       "count": 160,
-      "withHours": 47,
+      "withHours": 48,
       "withImg": 144,
       "img": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Milano%2C_Duomo_with_Milan_Cathedral_and_Galleria_Vittorio_Emanuele_II%2C_2016.jpg/1920px-Milano%2C_Duomo_with_Milan_Cathedral_and_Galleria_Vittorio_Emanuele_II%2C_2016.jpg",
@@ -493,8 +493,8 @@
       },
       "featured": false,
       "count": 129,
-      "withHours": 37,
-      "withImg": 105,
+      "withHours": 40,
+      "withImg": 106,
       "img": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Panoramica_Firenze.jpg/1920px-Panoramica_Firenze.jpg",
         "w": 1920,
@@ -760,7 +760,7 @@
         "file": "01. Panorama de Lyon pris depuis le toit de la Basilique de Fourvière.jpg"
       },
       "count": 149,
-      "withHours": 56,
+      "withHours": 57,
       "withImg": 120
     },
     {
@@ -898,8 +898,8 @@
         "file": "Brussels view from Mont des Arts, Brussels, Belgium (cropped).jpg"
       },
       "count": 160,
-      "withHours": 54,
-      "withImg": 133
+      "withHours": 55,
+      "withImg": 134
     },
     {
       "slug": "bruegge",
@@ -944,7 +944,7 @@
         "file": "Rotterdam1.JPG"
       },
       "count": 115,
-      "withHours": 32,
+      "withHours": 34,
       "withImg": 94
     },
     {
@@ -1105,7 +1105,7 @@
         "file": "Zamek Królewski na Wawelu (1).jpg"
       },
       "count": 155,
-      "withHours": 52,
+      "withHours": 53,
       "withImg": 116
     },
     {
@@ -1433,7 +1433,7 @@
       },
       "count": 160,
       "withHours": 68,
-      "withImg": 104
+      "withImg": 105
     },
     {
       "slug": "kopenhagen",
@@ -1456,7 +1456,7 @@
       },
       "count": 160,
       "withHours": 53,
-      "withImg": 124
+      "withImg": 123
     },
     {
       "slug": "stockholm",
@@ -1546,8 +1546,8 @@
         "page": "https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk_5545_(cropped).JPG",
         "file": "Reykjavík 5545 (cropped).JPG"
       },
-      "count": 42,
-      "withHours": 18,
+      "count": 43,
+      "withHours": 19,
       "withImg": 24
     },
     {
@@ -1569,7 +1569,7 @@
         "page": "https://commons.wikimedia.org/wiki/File:Tallinna_vanalinn_2015.jpg",
         "file": "Tallinna vanalinn 2015.jpg"
       },
-      "count": 95,
+      "count": 96,
       "withHours": 41,
       "withImg": 57
     },

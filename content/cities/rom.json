@@ -239,7 +239,7 @@
     "monument",
     "religion"
    ],
-   "pop": 93,
+   "pop": 92,
    "visit": 30,
    "hours": "Mo-Sa 08:30-19:15; Su 09:00-17:45",
    "week": [
@@ -410,7 +410,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 88,
+   "pop": 87,
    "visit": 25,
    "hours": null,
    "week": null,
@@ -540,7 +540,7 @@
     "monument",
     "religion"
    ],
-   "pop": 84,
+   "pop": 85,
    "visit": 30,
    "hours": "Mo-Su 07:00-18:30",
    "week": [
@@ -814,7 +814,7 @@
     "park",
     "nature"
    ],
-   "pop": 78,
+   "pop": 77,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -945,7 +945,7 @@
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Arch_of_Constantine_%28Rome%29_-_South_side%2C_from_Via_triumphalis.jpg/960px-Arch_of_Constantine_%28Rome%29_-_South_side%2C_from_Via_triumphalis.jpg",
     "w": 800,
     "h": 675,
-    "by": "NikonZ7II (Paris Orlando)",
+    "by": "NikonZ7II",
     "lic": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Arch_of_Constantine_(Rome)_-_South_side,_from_Via_triumphalis.jpg"
    }
@@ -1028,7 +1028,7 @@
    "cats": [
     "museum"
    ],
-   "pop": 78,
+   "pop": 77,
    "visit": 90,
    "hours": "Mo-Su 09:30-19:30; Dec 24,31 09:30-14:00; Jan 01 off; May 01 off; Dec 25 off",
    "week": [
@@ -1129,7 +1129,7 @@
     "park",
     "nature"
    ],
-   "pop": 73,
+   "pop": 72,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -1259,7 +1259,7 @@
     "history",
     "monument"
    ],
-   "pop": 80,
+   "pop": 81,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -1553,7 +1553,7 @@
    "cats": [
     "monument"
    ],
-   "pop": 81,
+   "pop": 79,
    "visit": 25,
    "hours": null,
    "week": null,
@@ -1639,7 +1639,7 @@
     "history",
     "monument"
    ],
-   "pop": 72,
+   "pop": 73,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -1783,7 +1783,7 @@
     "monument",
     "religion"
    ],
-   "pop": 71,
+   "pop": 70,
    "visit": 30,
    "hours": "07:00-12:00,16:00-19:00",
    "week": [
@@ -1911,7 +1911,7 @@
     "park",
     "nature"
    ],
-   "pop": 73,
+   "pop": 74,
    "visit": 60,
    "hours": null,
    "week": null,
@@ -2708,6 +2708,34 @@
    }
   },
   {
+   "id": "r2529081",
+   "name": {
+    "de": "Trastevere",
+    "tr": "Trastevere",
+    "en": "Trastevere"
+   },
+   "lat": 41.8912,
+   "lon": 12.46874,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 73,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q914255",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Santa_Maria_in_Trastevere_fountain.jpg/960px-Santa_Maria_in_Trastevere_fountain.jpg",
+    "w": 800,
+    "h": 429,
+    "by": "Jensens",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Santa_Maria_in_Trastevere_fountain.jpg"
+   }
+  },
+  {
    "id": "r2985896",
    "name": {
     "de": "Villa Borghese",
@@ -2908,34 +2936,6 @@
    }
   },
   {
-   "id": "r2529081",
-   "name": {
-    "de": "Trastevere",
-    "tr": "Trastevere",
-    "en": "Trastevere"
-   },
-   "lat": 41.8912,
-   "lon": 12.46874,
-   "cats": [
-    "quarter"
-   ],
-   "pop": 72,
-   "visit": 75,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q914255",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Santa_Maria_in_Trastevere_fountain.jpg/960px-Santa_Maria_in_Trastevere_fountain.jpg",
-    "w": 800,
-    "h": 429,
-    "by": "Jensens",
-    "lic": "Public domain",
-    "page": "https://commons.wikimedia.org/wiki/File:Santa_Maria_in_Trastevere_fountain.jpg"
-   }
-  },
-  {
    "id": "r8437973",
    "name": {
     "de": "Basilika Santa Sabina",
@@ -3005,7 +3005,7 @@
     "monument",
     "religion"
    ],
-   "pop": 72,
+   "pop": 73,
    "visit": 30,
    "hours": "Mo-Su 07:30-20:30",
    "week": [
@@ -3205,7 +3205,7 @@
     "history",
     "monument"
    ],
-   "pop": 68,
+   "pop": 69,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -3523,7 +3523,7 @@
     "monument",
     "religion"
    ],
-   "pop": 69,
+   "pop": 70,
    "visit": 30,
    "hours": "Mo-Sa 10:00-12:30,16:30-18:00; Su,PH 11:30-12:30",
    "week": [
@@ -3746,7 +3746,7 @@
     "history",
     "monument"
    ],
-   "pop": 68,
+   "pop": 69,
    "visit": 40,
    "hours": null,
    "week": null,
@@ -4467,7 +4467,7 @@
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Sant%27Agostino%2C_Rome.jpg/960px-Sant%27Agostino%2C_Rome.jpg",
     "w": 800,
     "h": 750,
-    "by": "Wilfredor",
+    "by": "Wilfredo Rodríguez (Wilfredor)",
     "lic": "CC0",
     "page": "https://commons.wikimedia.org/wiki/File:Sant%27Agostino,_Rome.jpg"
    }
@@ -4842,7 +4842,7 @@
    ],
    "pop": 36,
    "visit": 40,
-   "hours": "Sa 10:00-14:00; 2022 Mar: Su[-1] 16:00-20:00",
+   "hours": "Sa 10:00-14:00",
    "week": [
     [],
     [],
@@ -6331,6 +6331,34 @@
    }
   },
   {
+   "id": "w1192503680",
+   "name": {
+    "de": "Theater Neros",
+    "tr": "Teatro di Nerone",
+    "en": "Theatre of Nero"
+   },
+   "lat": 41.90172,
+   "lon": 12.46101,
+   "cats": [
+    "history"
+   ],
+   "pop": 32,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q120926285",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Palazzo_dei_penitenzieri%2C_cortile_02.JPG/960px-Palazzo_dei_penitenzieri%2C_cortile_02.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "sailko",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_dei_penitenzieri,_cortile_02.JPG"
+   }
+  },
+  {
    "id": "n656532697",
    "name": {
     "de": "Galleria Spada",
@@ -6423,34 +6451,6 @@
     "by": "Ricardalovesmonuments",
     "lic": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Roma,_Villa_Torlonia.jpg"
-   }
-  },
-  {
-   "id": "w1192503680",
-   "name": {
-    "de": "Theater Neros",
-    "tr": "Teatro di Nerone",
-    "en": "Theatre of Nero"
-   },
-   "lat": 41.90172,
-   "lon": 12.46101,
-   "cats": [
-    "history"
-   ],
-   "pop": 32,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q120926285",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Palazzo_dei_penitenzieri%2C_cortile_02.JPG/960px-Palazzo_dei_penitenzieri%2C_cortile_02.JPG",
-    "w": 800,
-    "h": 600,
-    "by": "sailko",
-    "lic": "CC BY-SA 3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Palazzo_dei_penitenzieri,_cortile_02.JPG"
    }
   },
   {
@@ -6688,6 +6688,34 @@
    }
   },
   {
+   "id": "n2408805739",
+   "name": {
+    "de": "Museo storico della Liberazione",
+    "tr": "Museo Storico della Liberazione",
+    "en": "Museum of the Liberation of Rome"
+   },
+   "lat": 41.88872,
+   "lon": 12.50635,
+   "cats": [
+    "museum"
+   ],
+   "pop": 29,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "http://www.viatasso.eu/",
+   "wikidata": "Q3868477",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Museo_di_Via_Tasso_-_first_floor_hall.jpg/960px-Museo_di_Via_Tasso_-_first_floor_hall.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Anthony M. from Rome, Italy",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Museo_di_Via_Tasso_-_first_floor_hall.jpg"
+   }
+  },
+  {
    "id": "r1836975",
    "name": {
     "de": "Elagabalium",
@@ -6741,34 +6769,6 @@
     "by": "The original uploader was Folajimi at English Wikipedia.",
     "lic": "CC BY-SA 2.5",
     "page": "https://commons.wikimedia.org/wiki/File:CatacombeSAflm.jpg"
-   }
-  },
-  {
-   "id": "n2408805739",
-   "name": {
-    "de": "Museo storico della Liberazione",
-    "tr": "Museo Storico della Liberazione",
-    "en": "Museum of the Liberation of Rome"
-   },
-   "lat": 41.88872,
-   "lon": 12.50635,
-   "cats": [
-    "museum"
-   ],
-   "pop": 28,
-   "visit": 90,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": "http://www.viatasso.eu/",
-   "wikidata": "Q3868477",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Museo_di_Via_Tasso_-_first_floor_hall.jpg/960px-Museo_di_Via_Tasso_-_first_floor_hall.jpg",
-    "w": 800,
-    "h": 600,
-    "by": "Anthony M. from Rome, Italy",
-    "lic": "CC BY 2.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Museo_di_Via_Tasso_-_first_floor_hall.jpg"
    }
   },
   {
@@ -7106,6 +7106,6 @@
    }
   }
  ],
- "fingerprint": "aca37d5567a0",
- "updated": "2026-11-29"
+ "fingerprint": "3dcac474c00b",
+ "updated": "2026-12-13"
 }

@@ -1204,6 +1204,78 @@
    }
   },
   {
+   "id": "w14360895",
+   "name": {
+    "de": "Parcul Tineretului",
+    "tr": "Parcul Tineretului",
+    "en": "Tineretului Park"
+   },
+   "lat": 44.40629,
+   "lon": 26.10934,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 58,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2340319",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Parcul_Tineretului.jpg/960px-Parcul_Tineretului.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Mihai Petre",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Parcul_Tineretului.jpg"
+   }
+  },
+  {
    "id": "w79120485",
    "name": {
     "de": "Kathedrale des Heiligen Basilius des Großen",
@@ -1460,78 +1532,6 @@
     "by": "Neoclassicism Enthusiast",
     "lic": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:21A_Strada_Muzeul_Zambaccian,_Bucharest_(01).jpg"
-   }
-  },
-  {
-   "id": "w14360895",
-   "name": {
-    "de": "Parcul Tineretului",
-    "tr": "Parcul Tineretului",
-    "en": "Tineretului Park"
-   },
-   "lat": 44.40629,
-   "lon": 26.10934,
-   "cats": [
-    "park",
-    "nature"
-   ],
-   "pop": 57,
-   "visit": 60,
-   "hours": "24/7",
-   "week": [
-    [
-     [
-      0,
-      1440
-     ]
-    ],
-    [
-     [
-      0,
-      1440
-     ]
-    ],
-    [
-     [
-      0,
-      1440
-     ]
-    ],
-    [
-     [
-      0,
-      1440
-     ]
-    ],
-    [
-     [
-      0,
-      1440
-     ]
-    ],
-    [
-     [
-      0,
-      1440
-     ]
-    ],
-    [
-     [
-      0,
-      1440
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": null,
-   "wikidata": "Q2340319",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Parcul_Tineretului.jpg/960px-Parcul_Tineretului.jpg",
-    "w": 800,
-    "h": 533,
-    "by": "Mihai Petre",
-    "lic": "CC BY-SA 3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Parcul_Tineretului.jpg"
    }
   },
   {
@@ -5655,6 +5655,6 @@
    "img": null
   }
  ],
- "fingerprint": "7d526cc808e5",
- "updated": "2026-12-06"
+ "fingerprint": "de12065faa37",
+ "updated": "2026-12-13"
 }
