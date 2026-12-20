@@ -882,6 +882,77 @@
    }
   },
   {
+   "id": "w106469186",
+   "name": {
+    "de": "Saga Museum",
+    "tr": "Saga Museum",
+    "en": "Saga Museum"
+   },
+   "lat": 64.15256,
+   "lon": -21.95128,
+   "cats": [
+    "museum"
+   ],
+   "pop": 26,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-18:00",
+   "week": [
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://sagamuseum.is/",
+   "wikidata": "Q16335762",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/The_Saga_Museum.jpg/960px-The_Saga_Museum.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Grásíða",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Saga_Museum.jpg"
+   }
+  },
+  {
    "id": "w289048109",
    "name": {
     "de": "Hvalasýningin",
@@ -921,12 +992,7 @@
       1020
      ]
     ],
-    [
-     [
-      600,
-      1020
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -1093,77 +1159,6 @@
     "by": "Jan Ainali",
     "lic": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Hlj%C3%B3msk%C3%A1lagar%C3%B0urinn_20170807_115530.jpg"
-   }
-  },
-  {
-   "id": "w106469186",
-   "name": {
-    "de": "Saga Museum",
-    "tr": "Saga Museum",
-    "en": "Saga Museum"
-   },
-   "lat": 64.15256,
-   "lon": -21.95128,
-   "cats": [
-    "museum"
-   ],
-   "pop": 24,
-   "visit": 90,
-   "hours": "Mo-Su 10:00-18:00",
-   "week": [
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://sagamuseum.is/",
-   "wikidata": "Q16335762",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/The_Saga_Museum.jpg/960px-The_Saga_Museum.jpg",
-    "w": 800,
-    "h": 600,
-    "by": "Grásíða",
-    "lic": "CC BY-SA 3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:The_Saga_Museum.jpg"
    }
   },
   {
@@ -1847,6 +1842,6 @@
    }
   }
  ],
- "fingerprint": "7d93a20c70fa",
- "updated": "2026-12-13"
+ "fingerprint": "1d400c289a03",
+ "updated": "2026-12-20"
 }

@@ -9,8 +9,8 @@
   "en": "Barcelona"
  },
  "center": [
-  41.39,
-  2.1641
+  41.3901,
+  2.1639
  ],
  "pois": [
   {
@@ -55,16 +55,11 @@
       1080
      ]
     ],
+    [],
     [
      [
       540,
-      1080
-     ]
-    ],
-    [
-     [
-      540,
-      1080
+      840
      ]
     ],
     [
@@ -302,8 +297,8 @@
     ],
     [
      [
-      570,
-      1110
+      840,
+      1020
      ]
     ],
     [
@@ -453,12 +448,7 @@
       1080
      ]
     ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -525,12 +515,7 @@
       1200
      ]
     ],
-    [
-     [
-      600,
-      1200
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -837,12 +822,7 @@
       1080
      ]
     ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -959,7 +939,7 @@
    "name": {
     "de": "Gran Teatre del Liceu",
     "tr": "Gran Teatre del Liceu",
-    "en": "Gran Teatre del Liceu"
+    "en": "Liceu"
    },
    "lat": 41.38013,
    "lon": 2.17341,
@@ -1020,8 +1000,8 @@
     ],
     [
      [
-      660,
-      1170
+      600,
+      900
      ]
     ],
     [
@@ -1144,12 +1124,7 @@
       1260
      ]
     ],
-    [
-     [
-      1200,
-      1260
-     ]
-    ],
+    [],
     [
      [
       1200,
@@ -1243,6 +1218,77 @@
    }
   },
   {
+   "id": "r271464",
+   "name": {
+    "de": "Zoo Barcelona",
+    "tr": "Parc Zoològic de Barcelona",
+    "en": "Barcelona Zoo"
+   },
+   "lat": 41.38802,
+   "lon": 2.18937,
+   "cats": [
+    "park"
+   ],
+   "pop": 63,
+   "visit": 45,
+   "hours": "Mo-Su,PH 10:00-19:00",
+   "week": [
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.zoobarcelona.cat/",
+   "wikidata": "Q220013",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Zoo_de_Barcelona.JPG/960px-Zoo_de_Barcelona.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "No machine-readable author provided. 1997 assumed (based on copyright claims).",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zoo_de_Barcelona.JPG"
+   }
+  },
+  {
    "id": "n1433947858",
    "name": {
     "de": "El Raval",
@@ -1325,77 +1371,6 @@
     "by": "Arnaugir",
     "lic": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Observatori_Fabra_-_Vista_des_del_Tibidabo_-_1.jpg"
-   }
-  },
-  {
-   "id": "r271464",
-   "name": {
-    "de": "Zoo Barcelona",
-    "tr": "Parc Zoològic de Barcelona",
-    "en": "Barcelona Zoo"
-   },
-   "lat": 41.38802,
-   "lon": 2.18937,
-   "cats": [
-    "park"
-   ],
-   "pop": 62,
-   "visit": 45,
-   "hours": "Mo-Su,PH 10:00-19:00",
-   "week": [
-    [
-     [
-      600,
-      1140
-     ]
-    ],
-    [
-     [
-      600,
-      1140
-     ]
-    ],
-    [
-     [
-      600,
-      1140
-     ]
-    ],
-    [
-     [
-      600,
-      1140
-     ]
-    ],
-    [
-     [
-      600,
-      1140
-     ]
-    ],
-    [
-     [
-      600,
-      1140
-     ]
-    ],
-    [
-     [
-      600,
-      1140
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://www.zoobarcelona.cat/",
-   "wikidata": "Q220013",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Zoo_de_Barcelona.JPG/960px-Zoo_de_Barcelona.JPG",
-    "w": 800,
-    "h": 600,
-    "by": "No machine-readable author provided. 1997 assumed (based on copyright claims).",
-    "lic": "CC BY-SA 3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Zoo_de_Barcelona.JPG"
    }
   },
   {
@@ -1541,7 +1516,7 @@
     [
      [
       600,
-      1440
+      840
      ]
     ],
     [
@@ -1612,7 +1587,7 @@
     [
      [
       600,
-      1140
+      1200
      ]
     ],
     [
@@ -1811,12 +1786,8 @@
     ],
     [
      [
-      570,
-      660
-     ],
-     [
-      1080,
-      1200
+      660,
+      780
      ]
     ],
     [
@@ -1885,21 +1856,11 @@
     [
      [
       600,
-      1200
+      900
      ]
     ],
-    [
-     [
-      600,
-      1200
-     ]
-    ],
-    [
-     [
-      600,
-      1200
-     ]
-    ],
+    [],
+    [],
     [
      [
       600,
@@ -1954,18 +1915,8 @@
       900
      ]
     ],
-    [
-     [
-      600,
-      900
-     ]
-    ],
-    [
-     [
-      600,
-      900
-     ]
-    ],
+    [],
+    [],
     [
      [
       600,
@@ -2028,13 +1979,13 @@
     [
      [
       600,
-      1080
+      840
      ]
     ],
     [
      [
       600,
-      1080
+      840
      ]
     ],
     [
@@ -2088,15 +2039,10 @@
     [
      [
       600,
-      1200
+      1080
      ]
     ],
-    [
-     [
-      600,
-      1200
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -2192,12 +2138,7 @@
       1080
      ]
     ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -2430,15 +2371,10 @@
     [
      [
       600,
-      1200
+      1080
      ]
     ],
-    [
-     [
-      600,
-      1200
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -2667,18 +2603,8 @@
       1140
      ]
     ],
-    [
-     [
-      600,
-      1140
-     ]
-    ],
-    [
-     [
-      600,
-      1140
-     ]
-    ],
+    [],
+    [],
     [
      [
       600,
@@ -2960,18 +2886,8 @@
       1140
      ]
     ],
-    [
-     [
-      600,
-      1140
-     ]
-    ],
-    [
-     [
-      600,
-      1140
-     ]
-    ],
+    [],
+    [],
     [
      [
       600,
@@ -3061,12 +2977,7 @@
       1080
      ]
     ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -3189,12 +3100,7 @@
       1140
      ]
     ],
-    [
-     [
-      540,
-      1140
-     ]
-    ],
+    [],
     [
      [
       540,
@@ -3244,16 +3150,11 @@
     ],
     [
      [
-      600,
-      1395
+      0,
+      1440
      ]
     ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -3314,12 +3215,7 @@
       1080
      ]
     ],
-    [
-     [
-      660,
-      1080
-     ]
-    ],
+    [],
     [
      [
       660,
@@ -3516,22 +3412,12 @@
     ],
     [
      [
-      570,
-      1140
+      600,
+      900
      ]
     ],
-    [
-     [
-      570,
-      1140
-     ]
-    ],
-    [
-     [
-      570,
-      1140
-     ]
-    ],
+    [],
+    [],
     [
      [
       600,
@@ -3663,16 +3549,7 @@
       1170
      ]
     ],
-    [
-     [
-      600,
-      840
-     ],
-     [
-      960,
-      1170
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -3799,18 +3676,8 @@
       1080
      ]
     ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
+    [],
+    [],
     [
      [
       600,
@@ -4222,12 +4089,7 @@
       1050
      ]
     ],
-    [
-     [
-      660,
-      1050
-     ]
-    ],
+    [],
     [
      [
       660,
@@ -4654,18 +4516,8 @@
       1200
      ]
     ],
-    [
-     [
-      540,
-      1200
-     ]
-    ],
-    [
-     [
-      540,
-      1200
-     ]
-    ],
+    [],
+    [],
     []
    ],
    "desc": null,
@@ -4795,67 +4647,6 @@
    }
   },
   {
-   "id": "r9160905",
-   "name": {
-    "de": "Can Serra",
-    "tr": "Casa Serra",
-    "en": "Casa Serra"
-   },
-   "lat": 41.39569,
-   "lon": 2.15775,
-   "cats": [
-    "monument"
-   ],
-   "pop": 23,
-   "visit": 25,
-   "hours": "Mo-Fr 09:00-13:00",
-   "week": [
-    [
-     [
-      540,
-      780
-     ]
-    ],
-    [
-     [
-      540,
-      780
-     ]
-    ],
-    [
-     [
-      540,
-      780
-     ]
-    ],
-    [
-     [
-      540,
-      780
-     ]
-    ],
-    [
-     [
-      540,
-      780
-     ]
-    ],
-    [],
-    []
-   ],
-   "desc": null,
-   "web": "https://www.diba.cat/web/recintes/can-serra",
-   "wikidata": "Q3661167",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/WLM14ES_-_Casa_modernista_Can_Serra_i_actualment_seu_de_la_Diputaci%C3%B3_de_Barcelona%2C_Eixample_-_MARIA_ROSA_FERRE_%281%29.jpg/960px-WLM14ES_-_Casa_modernista_Can_Serra_i_actualment_seu_de_la_Diputaci%C3%B3_de_Barcelona%2C_Eixample_-_MARIA_ROSA_FERRE_%281%29.jpg",
-    "w": 800,
-    "h": 519,
-    "by": "MARIA ROSA FERRE ✿ from Vilafranca del penedes, Catalunya",
-    "lic": "CC BY-SA 2.0",
-    "page": "https://commons.wikimedia.org/wiki/File:WLM14ES_-_Casa_modernista_Can_Serra_i_actualment_seu_de_la_Diputaci%C3%B3_de_Barcelona,_Eixample_-_MARIA_ROSA_FERRE_(1).jpg"
-   }
-  },
-  {
    "id": "n4724170213",
    "name": {
     "de": "Museu de Carrosses Fúnebres",
@@ -4947,16 +4738,11 @@
       1140
      ]
     ],
+    [],
     [
      [
       600,
-      1140
-     ]
-    ],
-    [
-     [
-      600,
-      1140
+      870
      ]
     ],
     [
@@ -5111,48 +4897,48 @@
    ],
    "pop": 21,
    "visit": 45,
-   "hours": "Mo 08:00-15:00; Tu-Fr 08:00-20:00; Sa 08:00-15:00",
+   "hours": "Mo,Sa 08:30-15:00; Tu-Fr 08:30-20:00",
    "week": [
     [
      [
-      480,
+      510,
       900
      ]
     ],
     [
      [
-      480,
+      510,
       1200
      ]
     ],
     [
      [
-      480,
+      510,
       1200
      ]
     ],
     [
      [
-      480,
+      510,
       1200
      ]
     ],
     [
      [
-      480,
+      510,
       1200
      ]
     ],
     [
      [
-      480,
+      510,
       900
      ]
     ],
     []
    ],
    "desc": null,
-   "web": "http://santsmercat.com/",
+   "web": null,
    "wikidata": "Q18004764",
    "img": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Mercat_de_Sants_%28Barcelona%29.jpg/960px-Mercat_de_Sants_%28Barcelona%29.jpg",
@@ -5201,7 +4987,7 @@
     [
      [
       600,
-      1140
+      1200
      ]
     ],
     [
@@ -6249,12 +6035,7 @@
       1140
      ]
     ],
-    [
-     [
-      600,
-      1140
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -6320,12 +6101,7 @@
       1260
      ]
     ],
-    [
-     [
-      540,
-      1260
-     ]
-    ],
+    [],
     [
      [
       540,
@@ -7067,34 +6843,62 @@
    }
   },
   {
-   "id": "n10177835817",
+   "id": "w10074885",
    "name": {
-    "de": "Casa Pia Batlló",
-    "tr": "Casa Pia Batlló",
-    "en": "Casa Pia Batlló"
+    "de": "Església de Sant Joan",
+    "tr": "Església de Sant Joan",
+    "en": "Sant Joan de Gràcia"
    },
-   "lat": 41.38854,
-   "lon": 2.16651,
+   "lat": 41.40524,
+   "lon": 2.15691,
    "cats": [
-    "monument"
+    "religion"
    ],
    "pop": 16,
-   "visit": 25,
+   "visit": 30,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q19256203",
+   "wikidata": "Q11947121",
    "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Casa_Pia_Batll%C3%B3_%28rambla_Catalunya%29.JPG/960px-Casa_Pia_Batll%C3%B3_%28rambla_Catalunya%29.JPG",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Sant_Joan_de_Gr%C3%A0cia%2C_Barcelona_11.jpg/960px-Sant_Joan_de_Gr%C3%A0cia%2C_Barcelona_11.jpg",
+    "w": 800,
+    "h": 1067,
+    "by": "Kent Wang",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sant_Joan_de_Gr%C3%A0cia,_Barcelona_11.jpg"
+   }
+  },
+  {
+   "id": "w52514068",
+   "name": {
+    "de": "Sant Gregori Taumaturg",
+    "tr": "Sant Gregori Taumaturg",
+    "en": "Church of Sant Gregori Taumaturg"
+   },
+   "lat": 41.3945,
+   "lon": 2.13805,
+   "cats": [
+    "religion"
+   ],
+   "pop": 16,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q20679729",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Barcelona_Templum_Sancti_Gregorii_Thaumaturgi3.JPG/960px-Barcelona_Templum_Sancti_Gregorii_Thaumaturgi3.JPG",
     "w": 800,
     "h": 600,
-    "by": "Jordiferrer",
+    "by": "Ludvig14",
     "lic": "CC BY-SA 3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Casa_Pia_Batll%C3%B3_(rambla_Catalunya).JPG"
+    "page": "https://commons.wikimedia.org/wiki/File:Barcelona_Templum_Sancti_Gregorii_Thaumaturgi3.JPG"
    }
   }
  ],
- "fingerprint": "320c36615080",
- "updated": "2026-12-13"
+ "fingerprint": "3d83e890cce7",
+ "updated": "2026-12-20"
 }

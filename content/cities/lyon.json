@@ -2451,7 +2451,7 @@
      ],
      [
       840,
-      1140
+      1080
      ]
     ],
     [
@@ -4564,8 +4564,8 @@
   {
    "id": "w268251012",
    "name": {
-    "de": "Temple de Cybèle",
-    "tr": "Temple de Cybèle",
+    "de": "Prétendu Sanctuaire de Cybèle",
+    "tr": "Prétendu Sanctuaire de Cybèle",
     "en": "Sanctuary of Cybèle"
    },
    "lat": 45.7596,
@@ -6084,77 +6084,6 @@
    "img": null
   },
   {
-   "id": "n4745591810",
-   "name": {
-    "de": "L’Anticafé, Lyon",
-    "tr": "Anticafé",
-    "en": "L’Anticafé, Lyon"
-   },
-   "lat": 45.76618,
-   "lon": 4.83525,
-   "cats": [
-    "cafe"
-   ],
-   "pop": 5,
-   "visit": 40,
-   "hours": "Mo-Fr 09:00-22:30, Sa-Su 10:00-21:30",
-   "week": [
-    [
-     [
-      540,
-      1350
-     ]
-    ],
-    [
-     [
-      540,
-      1350
-     ]
-    ],
-    [
-     [
-      540,
-      1350
-     ]
-    ],
-    [
-     [
-      540,
-      1350
-     ]
-    ],
-    [
-     [
-      540,
-      1350
-     ]
-    ],
-    [
-     [
-      600,
-      1290
-     ]
-    ],
-    [
-     [
-      600,
-      1290
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://www.anticafe.eu/lyon",
-   "wikidata": "Q52158829",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/L%E2%80%99Anticaf%C3%A9%2C_Lyon.jpg/960px-L%E2%80%99Anticaf%C3%A9%2C_Lyon.jpg",
-    "w": 800,
-    "h": 450,
-    "by": "Peter Glyn",
-    "lic": "CC BY-SA 3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:L%E2%80%99Anticaf%C3%A9,_Lyon.jpg"
-   }
-  },
-  {
    "id": "n4917722125",
    "name": {
     "de": "Belvédère de Cuire",
@@ -6371,6 +6300,6 @@
    "img": null
   }
  ],
- "fingerprint": "0dd2ad928e01",
- "updated": "2026-12-13"
+ "fingerprint": "ddc7d6691ac8",
+ "updated": "2026-12-20"
 }

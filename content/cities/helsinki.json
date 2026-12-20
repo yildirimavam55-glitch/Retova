@@ -552,6 +552,43 @@
    }
   },
   {
+   "id": "w123034962",
+   "name": {
+    "de": "Vesikko",
+    "tr": "Vesikko",
+    "en": "Vesikko"
+   },
+   "lat": 60.14256,
+   "lon": 24.9896,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 78,
+   "visit": 90,
+   "hours": "May-Sep Mo-Su 11:00-18:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "https://sotamuseo.fi/sukellusvene-vesikko",
+   "wikidata": "Q1312530",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Vesikkoa.jpg/960px-Vesikkoa.jpg",
+    "w": 800,
+    "h": 243,
+    "by": "Unknown authorUnknown author",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Vesikkoa.jpg"
+   }
+  },
+  {
    "id": "n1373284808",
    "name": {
     "de": "Kriegsmuseum",
@@ -577,43 +614,6 @@
     "by": "Kuusim",
     "lic": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Sotamuseon_Maneesi.jpg"
-   }
-  },
-  {
-   "id": "w123034962",
-   "name": {
-    "de": "Vesikko",
-    "tr": "Vesikko",
-    "en": "Vesikko"
-   },
-   "lat": 60.14256,
-   "lon": 24.9896,
-   "cats": [
-    "museum",
-    "history"
-   ],
-   "pop": 77,
-   "visit": 90,
-   "hours": "May-Sep Mo-Su 11:00-18:00",
-   "week": [
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    []
-   ],
-   "desc": null,
-   "web": "https://sotamuseo.fi/sukellusvene-vesikko",
-   "wikidata": "Q1312530",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Vesikkoa.jpg/960px-Vesikkoa.jpg",
-    "w": 800,
-    "h": 243,
-    "by": "Unknown authorUnknown author",
-    "lic": "Public domain",
-    "page": "https://commons.wikimedia.org/wiki/File:Vesikkoa.jpg"
    }
   },
   {
@@ -1980,20 +1980,8 @@
     [],
     [
      [
-      780,
-      1080
-     ]
-    ],
-    [
-     [
-      780,
-      1080
-     ]
-    ],
-    [
-     [
-      780,
-      1080
+      660,
+      1020
      ]
     ],
     [
@@ -2007,7 +1995,9 @@
       660,
       1020
      ]
-    ]
+    ],
+    [],
+    []
    ],
    "desc": null,
    "web": "https://ruiskumestarintalo.fi",
@@ -2719,18 +2709,8 @@
       1080
      ]
     ],
-    [
-     [
-      660,
-      1080
-     ]
-    ],
-    [
-     [
-      660,
-      1080
-     ]
-    ],
+    [],
+    [],
     [
      [
       660,
@@ -4258,18 +4238,8 @@
       1440
      ]
     ],
-    [
-     [
-      630,
-      1440
-     ]
-    ],
-    [
-     [
-      720,
-      1440
-     ]
-    ],
+    [],
+    [],
     [
      [
       720,
@@ -4395,18 +4365,8 @@
       1140
      ]
     ],
-    [
-     [
-      600,
-      1140
-     ]
-    ],
-    [
-     [
-      600,
-      1140
-     ]
-    ],
+    [],
+    [],
     [
      [
       600,
@@ -5857,6 +5817,6 @@
    "img": null
   }
  ],
- "fingerprint": "2120767403ee",
- "updated": "2026-12-13"
+ "fingerprint": "3401a08f460e",
+ "updated": "2026-12-20"
 }

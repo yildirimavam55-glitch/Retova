@@ -941,12 +941,7 @@
       1230
      ]
     ],
-    [
-     [
-      600,
-      1230
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -1191,10 +1186,6 @@
     [
      [
       600,
-      840
-     ],
-     [
-      960,
       1080
      ]
     ],
@@ -1352,7 +1343,7 @@
     [
      [
       600,
-      1140
+      900
      ]
     ],
     [
@@ -1490,6 +1481,59 @@
    }
   },
   {
+   "id": "n10031167703",
+   "name": {
+    "de": "Museo Memoria de Andalucía",
+    "tr": "Museo Memoria de Andalucía",
+    "en": "Museo Memoria de Andalucía"
+   },
+   "lat": 37.16207,
+   "lon": -3.60746,
+   "cats": [
+    "museum"
+   ],
+   "pop": 15,
+   "visit": 90,
+   "hours": "Tu,We 09:30-14:00; Fr 09:30-14:00,17:00-19:00; Sa 10:30-14:00; Aug,Dec 24,31 off",
+   "week": [
+    [],
+    [
+     [
+      570,
+      840
+     ]
+    ],
+    [
+     [
+      570,
+      840
+     ]
+    ],
+    [],
+    [
+     [
+      570,
+      840
+     ],
+     [
+      1020,
+      1140
+     ]
+    ],
+    [
+     [
+      630,
+      840
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q107456480",
+   "img": null
+  },
+  {
    "id": "n533647928",
    "name": {
     "de": "Casa Museo Manuel de Falla",
@@ -1547,13 +1591,13 @@
     [
      [
       600,
-      990
+      810
      ]
     ],
     [
      [
       600,
-      990
+      810
      ]
     ],
     [
@@ -1723,66 +1767,6 @@
    "img": null
   },
   {
-   "id": "n10031167703",
-   "name": {
-    "de": "Museo Memoria de Andalucía",
-    "tr": "Museo Memoria de Andalucía",
-    "en": "Museo CajaGranada. Memoria de Andalucía"
-   },
-   "lat": 37.16207,
-   "lon": -3.60746,
-   "cats": [
-    "museum"
-   ],
-   "pop": 14,
-   "visit": 90,
-   "hours": "Tu,We 09:30-14:00; Fr 09:30-14:00,17:00-19:00; Sa 10:30-14:00; Aug,Dec 24,31 off",
-   "week": [
-    [],
-    [
-     [
-      570,
-      840
-     ]
-    ],
-    [
-     [
-      570,
-      840
-     ]
-    ],
-    [],
-    [
-     [
-      570,
-      840
-     ],
-     [
-      1020,
-      1140
-     ]
-    ],
-    [
-     [
-      630,
-      840
-     ]
-    ],
-    []
-   ],
-   "desc": null,
-   "web": null,
-   "wikidata": "Q107456480",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Centro_Cultural_CajaGranada_Museo_Memoria_de_Andaluc%C3%ADa.jpg/960px-Centro_Cultural_CajaGranada_Museo_Memoria_de_Andaluc%C3%ADa.jpg",
-    "w": 800,
-    "h": 1338,
-    "by": "Emejiaortiz",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Centro_Cultural_CajaGranada_Museo_Memoria_de_Andaluc%C3%ADa.jpg"
-   }
-  },
-  {
    "id": "n10215851512",
    "name": {
     "de": "Pajaritos",
@@ -1871,12 +1855,7 @@
       1200
      ]
     ],
-    [
-     [
-      540,
-      1200
-     ]
-    ],
+    [],
     [],
     []
    ],
@@ -3283,6 +3262,6 @@
    }
   }
  ],
- "fingerprint": "1a6fb7d3598b",
- "updated": "2026-12-13"
+ "fingerprint": "3e0df2c9c7c5",
+ "updated": "2026-12-20"
 }

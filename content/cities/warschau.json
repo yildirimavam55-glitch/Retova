@@ -454,34 +454,6 @@
    }
   },
   {
-   "id": "n3009742100",
-   "name": {
-    "de": "Praga",
-    "tr": "Praga",
-    "en": "Praga"
-   },
-   "lat": 52.25528,
-   "lon": 21.04667,
-   "cats": [
-    "quarter"
-   ],
-   "pop": 70,
-   "visit": 75,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q1637419",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Warsaw_07-13_img20_View_from_StAnne_Church_tower.jpg/960px-Warsaw_07-13_img20_View_from_StAnne_Church_tower.jpg",
-    "w": 800,
-    "h": 527,
-    "by": "A.Savin",
-    "lic": "CC BY-SA 3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Warsaw_07-13_img20_View_from_StAnne_Church_tower.jpg"
-   }
-  },
-  {
    "id": "w855256739",
    "name": {
     "de": "Präsidentenpalast",
@@ -544,31 +516,31 @@
    }
   },
   {
-   "id": "n7439953494",
+   "id": "n3009742100",
    "name": {
-    "de": "Żoliborz",
-    "tr": "Żoliborz",
-    "en": "Żoliborz"
+    "de": "Praga",
+    "tr": "Praga",
+    "en": "Praga"
    },
-   "lat": 52.27155,
-   "lon": 20.98939,
+   "lat": 52.25528,
+   "lon": 21.04667,
    "cats": [
     "quarter"
    ],
-   "pop": 65,
+   "pop": 70,
    "visit": 75,
    "hours": null,
    "week": null,
    "desc": null,
    "web": null,
-   "wikidata": "Q127098",
+   "wikidata": "Q1637419",
    "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Plac_Wilsona_Warsaw_2022_aerial.jpg/960px-Plac_Wilsona_Warsaw_2022_aerial.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Warsaw_07-13_img20_View_from_StAnne_Church_tower.jpg/960px-Warsaw_07-13_img20_View_from_StAnne_Church_tower.jpg",
     "w": 800,
-    "h": 600,
-    "by": "Emptywords",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Plac_Wilsona_Warsaw_2022_aerial.jpg"
+    "h": 527,
+    "by": "A.Savin",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Warsaw_07-13_img20_View_from_StAnne_Church_tower.jpg"
    }
   },
   {
@@ -598,6 +570,34 @@
     "by": "Marek and Ewa Wojciechowscy",
     "lic": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:5_Warszawa_083.jpg"
+   }
+  },
+  {
+   "id": "n7439953494",
+   "name": {
+    "de": "Żoliborz",
+    "tr": "Żoliborz",
+    "en": "Żoliborz"
+   },
+   "lat": 52.27155,
+   "lon": 20.98939,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 65,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q127098",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Plac_Wilsona_Warsaw_2022_aerial.jpg/960px-Plac_Wilsona_Warsaw_2022_aerial.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Emptywords",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Plac_Wilsona_Warsaw_2022_aerial.jpg"
    }
   },
   {
@@ -6103,6 +6103,6 @@
    }
   }
  ],
- "fingerprint": "0606cc7f9f2d",
- "updated": "2026-12-13"
+ "fingerprint": "2a807d4290d5",
+ "updated": "2026-12-20"
 }

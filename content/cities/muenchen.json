@@ -75,18 +75,8 @@
       1020
      ]
     ],
-    [
-     [
-      540,
-      1020
-     ]
-    ],
-    [
-     [
-      540,
-      1020
-     ]
-    ],
+    [],
+    [],
     [
      [
       540,
@@ -568,13 +558,13 @@
     ],
     [
      [
-      450,
+      540,
       1440
      ]
     ],
     [
      [
-      450,
+      540,
       1440
      ]
     ],
@@ -1468,6 +1458,35 @@
    }
   },
   {
+   "id": "r6035286",
+   "name": {
+    "de": "Isartor",
+    "tr": "Isartor",
+    "en": "Isartor"
+   },
+   "lat": 48.13511,
+   "lon": 11.58183,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 65,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q260660",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Isartor_M%C3%BCnchen%2C_ohne_Autos.jpg/960px-Isartor_M%C3%BCnchen%2C_ohne_Autos.jpg",
+    "w": 800,
+    "h": 515,
+    "by": "Burkhard Mücke",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Isartor_M%C3%BCnchen,_ohne_Autos.jpg"
+   }
+  },
+  {
    "id": "n11099726845",
    "name": {
     "de": "Museum Brandhorst",
@@ -1727,35 +1746,6 @@
     "by": "Burkhard Mücke",
     "lic": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Lenbachhaus,_2023.jpg"
-   }
-  },
-  {
-   "id": "r6035286",
-   "name": {
-    "de": "Isartor",
-    "tr": "Isartor",
-    "en": "Isartor"
-   },
-   "lat": 48.13511,
-   "lon": 11.58183,
-   "cats": [
-    "history",
-    "monument"
-   ],
-   "pop": 64,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q260660",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Isartor_M%C3%BCnchen%2C_ohne_Autos.jpg/960px-Isartor_M%C3%BCnchen%2C_ohne_Autos.jpg",
-    "w": 800,
-    "h": 515,
-    "by": "Burkhard Mücke",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Isartor_M%C3%BCnchen,_ohne_Autos.jpg"
    }
   },
   {
@@ -3794,8 +3784,8 @@
     ],
     [
      [
-      540,
-      1020
+      600,
+      1080
      ]
     ],
     [
@@ -4647,18 +4637,8 @@
       990
      ]
     ],
-    [
-     [
-      630,
-      990
-     ]
-    ],
-    [
-     [
-      690,
-      960
-     ]
-    ],
+    [],
+    [],
     []
    ],
    "desc": null,
@@ -5536,8 +5516,8 @@
     ],
     [
      [
-      600,
-      1020
+      540,
+      1080
      ]
     ],
     [
@@ -5941,14 +5921,14 @@
     ],
     [
      [
-      660,
-      1380
+      600,
+      1320
      ]
     ],
     [
      [
-      660,
-      1380
+      600,
+      1320
      ]
     ],
     [
@@ -6100,18 +6080,8 @@
       1140
      ]
     ],
-    [
-     [
-      720,
-      1140
-     ]
-    ],
-    [
-     [
-      720,
-      1140
-     ]
-    ],
+    [],
+    [],
     [
      [
       720,
@@ -6145,12 +6115,7 @@
     [],
     [],
     [],
-    [
-     [
-      600,
-      1020
-     ]
-    ],
+    [],
     []
    ],
    "desc": null,
@@ -6899,6 +6864,6 @@
    }
   }
  ],
- "fingerprint": "ad6ea899bb5e",
- "updated": "2026-12-06"
+ "fingerprint": "f0f181553f8f",
+ "updated": "2026-12-20"
 }

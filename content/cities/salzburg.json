@@ -52,7 +52,7 @@
     [
      [
       570,
-      1020
+      840
      ]
     ],
     [
@@ -129,13 +129,13 @@
     ],
     [
      [
-      540,
+      780,
       1080
      ]
     ],
     [
      [
-      540,
+      780,
       1080
      ]
     ],
@@ -200,18 +200,8 @@
       1080
      ]
     ],
-    [
-     [
-      480,
-      1080
-     ]
-    ],
-    [
-     [
-      480,
-      1080
-     ]
-    ],
+    [],
+    [],
     []
    ],
    "desc": null,
@@ -263,7 +253,7 @@
     [
      [
       540,
-      1050
+      780
      ]
     ],
     [
@@ -1143,12 +1133,7 @@
       1020
      ]
     ],
-    [
-     [
-      600,
-      1020
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -1423,8 +1408,16 @@
    ],
    "pop": 21,
    "visit": 90,
-   "hours": "nur nach Anmeldung für Schulgruppen und zu besonderen Anlässen geöffnet, siehe Website",
-   "week": null,
+   "hours": "\"nur nach Anmeldung für Schulgruppen und zu besonderen Anlässen geöffnet, siehe Website\"",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
    "desc": null,
    "web": "https://www.5schaetze.at/de/wasserspiegel.html",
    "wikidata": "Q85621153",
@@ -1667,15 +1660,10 @@
     [
      [
       600,
-      1080
+      780
      ]
     ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -2119,12 +2107,7 @@
      ]
     ],
     [],
-    [
-     [
-      600,
-      960
-     ]
-    ],
+    [],
     [],
     [],
     []
@@ -3057,6 +3040,6 @@
    }
   }
  ],
- "fingerprint": "785750963d6e",
- "updated": "2026-12-13"
+ "fingerprint": "44057ed2a202",
+ "updated": "2026-12-20"
 }

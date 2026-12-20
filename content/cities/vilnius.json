@@ -1339,24 +1339,9 @@
       1080
      ]
     ],
-    [
-     [
-      540,
-      1080
-     ]
-    ],
-    [
-     [
-      540,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
+    [],
+    [],
+    [],
     []
    ],
    "desc": null,
@@ -1763,6 +1748,58 @@
     "by": "BigHead",
     "lic": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:NDG_by_Augustas_Didzgalvis.jpg"
+   }
+  },
+  {
+   "id": "w25963398",
+   "name": {
+    "de": "Kunstmuseum von Vytautas Kasiulis",
+    "tr": "Vytauto Kasiulio dailės muziejus",
+    "en": "Vytautas Kasiulis Museum of Art"
+   },
+   "lat": 54.69017,
+   "lon": 25.27829,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 31,
+   "visit": 90,
+   "hours": "Tu-We,Fr 10:00-18:00; Th 11:00-20:00; Sa-Su 10:00-17:00; PH off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.lndm.lt/vkdm/",
+   "wikidata": "Q16714941",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Palac_Towarzystwa_Przyjaciol_Nauk_in_Vilnius.JPG/960px-Palac_Towarzystwa_Przyjaciol_Nauk_in_Vilnius.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Alma Pater",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Palac_Towarzystwa_Przyjaciol_Nauk_in_Vilnius.JPG"
    }
   },
   {
@@ -2238,73 +2275,6 @@
     "by": "Augustas Didžgalvis",
     "lic": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:SMC_by_Augustas_Didzgalvis.jpg"
-   }
-  },
-  {
-   "id": "w25963398",
-   "name": {
-    "de": "Kunstmuseum von Vytautas Kasiulis",
-    "tr": "Vytauto Kasiulio dailės muziejus",
-    "en": "Vytautas Kasiulis Museum of Art"
-   },
-   "lat": 54.69017,
-   "lon": 25.27829,
-   "cats": [
-    "museum",
-    "art"
-   ],
-   "pop": 28,
-   "visit": 90,
-   "hours": "Tu-We,Fr 10:00-18:00; Th 11:00-20:00; Sa-Su 10:00-17:00; PH off",
-   "week": [
-    [],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      660,
-      1200
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      1020
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://www.lndm.lt/vkdm/",
-   "wikidata": "Q16714941",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Palac_Towarzystwa_Przyjaciol_Nauk_in_Vilnius.JPG/960px-Palac_Towarzystwa_Przyjaciol_Nauk_in_Vilnius.JPG",
-    "w": 800,
-    "h": 600,
-    "by": "Alma Pater",
-    "lic": "CC BY-SA 3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Palac_Towarzystwa_Przyjaciol_Nauk_in_Vilnius.JPG"
    }
   },
   {
@@ -4412,6 +4382,6 @@
    }
   }
  ],
- "fingerprint": "5a3f0da84384",
- "updated": "2026-12-06"
+ "fingerprint": "cb0a83f1477f",
+ "updated": "2026-12-20"
 }

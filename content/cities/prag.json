@@ -595,13 +595,13 @@
     [
      [
       600,
-      1050
+      1080
      ]
     ],
     [
      [
       600,
-      1050
+      1080
      ]
     ],
     [
@@ -1838,12 +1838,7 @@
       1200
      ]
     ],
-    [
-     [
-      540,
-      1200
-     ]
-    ],
+    [],
     [
      [
       540,
@@ -3004,8 +2999,18 @@
     [],
     [],
     [],
-    [],
-    [],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
+    [
+     [
+      540,
+      1020
+     ]
+    ],
     [
      [
       540,
@@ -4018,6 +4023,70 @@
    }
   },
   {
+   "id": "n3300474761",
+   "name": {
+    "de": "Miniaturenmuseum Prag",
+    "tr": "Muzeum miniatur",
+    "en": "Museum of Miniatures"
+   },
+   "lat": 50.08727,
+   "lon": 14.38934,
+   "cats": [
+    "museum"
+   ],
+   "pop": 24,
+   "visit": 90,
+   "hours": "Mo-Su 10:00-17:00",
+   "week": [
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.muzeumminiatur.cz/",
+   "wikidata": "Q85787150",
+   "img": null
+  },
+  {
    "id": "w30475391",
    "name": {
     "de": "Ateliér Josefa Sudka",
@@ -4429,70 +4498,6 @@
     "lic": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Ke_%C5%A0tvanici,_stanice_metra_Florenc.jpg"
    }
-  },
-  {
-   "id": "n3300474761",
-   "name": {
-    "de": "Muzeum miniatur",
-    "tr": "Muzeum miniatur",
-    "en": "Museum of Miniatures"
-   },
-   "lat": 50.08727,
-   "lon": 14.38934,
-   "cats": [
-    "museum"
-   ],
-   "pop": 22,
-   "visit": 90,
-   "hours": "Mo-Su 10:00-17:00",
-   "week": [
-    [
-     [
-      600,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      1020
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://www.muzeumminiatur.cz/",
-   "wikidata": "Q85787150",
-   "img": null
   },
   {
    "id": "n4039234202",
@@ -6619,6 +6624,6 @@
    "img": null
   }
  ],
- "fingerprint": "e70ecc7d6c5d",
- "updated": "2026-12-13"
+ "fingerprint": "3f2722e5485c",
+ "updated": "2026-12-20"
 }

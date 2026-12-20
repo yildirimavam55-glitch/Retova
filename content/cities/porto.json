@@ -9,7 +9,7 @@
   "en": "Porto"
  },
  "center": [
-  41.1491,
+  41.1492,
   -8.6146
  ],
  "pois": [
@@ -140,16 +140,7 @@
       1050
      ]
     ],
-    [
-     [
-      540,
-      750
-     ],
-     [
-      840,
-      1050
-     ]
-    ],
+    [],
     [
      [
       540,
@@ -256,77 +247,6 @@
    }
   },
   {
-   "id": "n12514092225",
-   "name": {
-    "de": "Livraria Lello",
-    "tr": "Livraria Lello & Irmão",
-    "en": "Lello & Irmao Bookstore"
-   },
-   "lat": 41.14683,
-   "lon": -8.61485,
-   "cats": [
-    "monument"
-   ],
-   "pop": 98,
-   "visit": 25,
-   "hours": "Mo-Su 09:30-19:00",
-   "week": [
-    [
-     [
-      570,
-      1140
-     ]
-    ],
-    [
-     [
-      570,
-      1140
-     ]
-    ],
-    [
-     [
-      570,
-      1140
-     ]
-    ],
-    [
-     [
-      570,
-      1140
-     ]
-    ],
-    [
-     [
-      570,
-      1140
-     ]
-    ],
-    [
-     [
-      570,
-      1140
-     ]
-    ],
-    [
-     [
-      570,
-      1140
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://www.livrarialello.pt/",
-   "wikidata": "Q3408689",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Livraria_Lello%2C_Porto.jpg/960px-Livraria_Lello%2C_Porto.jpg",
-    "w": 800,
-    "h": 1200,
-    "by": "Bene Riobó",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Livraria_Lello,_Porto.jpg"
-   }
-  },
-  {
    "id": "w1159533444",
    "name": {
     "de": "Bahnhof Porto São Bento",
@@ -339,7 +259,7 @@
     "history",
     "monument"
    ],
-   "pop": 97,
+   "pop": 98,
    "visit": 40,
    "hours": "Mo-Fr 00:00-00:45,04:15-24:00; Sa,Su 00:00-00:45,05:20-24:00",
    "week": [
@@ -424,6 +344,77 @@
     "by": "Kent Wang",
     "lic": "CC BY 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_S%C3%A3o_Bento_train_station_01.jpg"
+   }
+  },
+  {
+   "id": "n12514092225",
+   "name": {
+    "de": "Livraria Lello",
+    "tr": "Livraria Lello & Irmão",
+    "en": "Lello & Irmao Bookstore"
+   },
+   "lat": 41.14683,
+   "lon": -8.61485,
+   "cats": [
+    "monument"
+   ],
+   "pop": 98,
+   "visit": 25,
+   "hours": "Mo-Su 09:30-19:00",
+   "week": [
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ],
+    [
+     [
+      570,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.livrarialello.pt/",
+   "wikidata": "Q3408689",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Livraria_Lello%2C_Porto.jpg/960px-Livraria_Lello%2C_Porto.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "Bene Riobó",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Livraria_Lello,_Porto.jpg"
    }
   },
   {
@@ -558,12 +549,12 @@
    "web": null,
    "wikidata": "Q446387",
    "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/View_over_Rio_Douro_at_Porto.jpg/960px-View_over_Rio_Douro_at_Porto.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Traditional_Rabelos_in_Cais_de_Gaia_53.jpg/960px-Traditional_Rabelos_in_Cais_de_Gaia_53.jpg",
     "w": 800,
-    "h": 530,
-    "by": "Thomas Istvan Seibel;",
-    "lic": "CC BY-SA 3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:View_over_Rio_Douro_at_Porto.jpg"
+    "h": 600,
+    "by": "Kent Wang",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Traditional_Rabelos_in_Cais_de_Gaia_53.jpg"
    }
   },
   {
@@ -690,16 +681,7 @@
       1080
      ]
     ],
-    [
-     [
-      540,
-      780
-     ],
-     [
-      840,
-      1080
-     ]
-    ],
+    [],
     [
      [
       540,
@@ -806,8 +788,8 @@
     "tr": "Serra do Pilar Kilisesi",
     "en": "Monastery of Serra do Pilar"
    },
-   "lat": 41.13834,
-   "lon": -8.60781,
+   "lat": 41.13844,
+   "lon": -8.6071,
    "cats": [
     "history",
     "monument"
@@ -835,12 +817,7 @@
       1050
      ]
     ],
-    [
-     [
-      600,
-      1050
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -855,7 +832,7 @@
     ]
    ],
    "desc": null,
-   "web": "https://culturanorte.gov.pt/patrimonio/mosteiro-da-serra-do-pilar/",
+   "web": "https://bilheteira.patrimoniocultural.gov.pt/pt/monument/9",
    "wikidata": "Q10332614",
    "img": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Igreja_da_Serra_do_Pilar_por_Rodrigo_Tetsuo_Argenton_%2802%29.jpg/960px-Igreja_da_Serra_do_Pilar_por_Rodrigo_Tetsuo_Argenton_%2802%29.jpg",
@@ -915,12 +892,79 @@
    "web": null,
    "wikidata": "Q385283",
    "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Porto_view_from_Vila_Nova_de_Gaia_%2827078365799%29.jpg/960px-Porto_view_from_Vila_Nova_de_Gaia_%2827078365799%29.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Views_of_Ribeira_from_Luiz_I_bridge_%28lower_deck%29_64.jpg/960px-Views_of_Ribeira_from_Luiz_I_bridge_%28lower_deck%29_64.jpg",
     "w": 800,
     "h": 533,
-    "by": "prilfish from Vienna, Austria",
+    "by": "Kent Wang",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Views_of_Ribeira_from_Luiz_I_bridge_(lower_deck)_64.jpg"
+   }
+  },
+  {
+   "id": "n12453652303",
+   "name": {
+    "de": "Café Majestic",
+    "tr": "Café Majestic",
+    "en": "Café Majestic"
+   },
+   "lat": 41.14717,
+   "lon": -8.60664,
+   "cats": [
+    "monument",
+    "cafe"
+   ],
+   "pop": 76,
+   "visit": 40,
+   "hours": "Mo-Sa 09:00-23:30",
+   "week": [
+    [
+     [
+      540,
+      1410
+     ]
+    ],
+    [
+     [
+      540,
+      1410
+     ]
+    ],
+    [
+     [
+      540,
+      1410
+     ]
+    ],
+    [
+     [
+      540,
+      1410
+     ]
+    ],
+    [
+     [
+      540,
+      1410
+     ]
+    ],
+    [
+     [
+      540,
+      1410
+     ]
+    ],
+    []
+   ],
+   "desc": null,
+   "web": "www.cafemajestic.com",
+   "wikidata": "Q3208239",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Majestic_Cafe_in_Porto_%2854046874508%29.jpg/960px-Majestic_Cafe_in_Porto_%2854046874508%29.jpg",
+    "w": 800,
+    "h": 725,
+    "by": "Frank Kovalchek from USA",
     "lic": "CC BY 2.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Porto_view_from_Vila_Nova_de_Gaia_(27078365799).jpg"
+    "page": "https://commons.wikimedia.org/wiki/File:Majestic_Cafe_in_Porto_(54046874508).jpg"
    }
   },
   {
@@ -995,7 +1039,7 @@
     [
      [
       600,
-      1080
+      1140
      ]
     ],
     [
@@ -1053,239 +1097,6 @@
    }
   },
   {
-   "id": "n3145554676",
-   "name": {
-    "de": "FC Porto Museum",
-    "tr": "Museu Futebol Clube do Porto",
-    "en": "FC Porto Museum"
-   },
-   "lat": 41.1611,
-   "lon": -8.58235,
-   "cats": [
-    "museum"
-   ],
-   "pop": 62,
-   "visit": 90,
-   "hours": "Mo 14:30-19:00; Tu-Su 10:00-19:00",
-   "week": [
-    [
-     [
-      870,
-      1140
-     ]
-    ],
-    [
-     [
-      600,
-      1140
-     ]
-    ],
-    [
-     [
-      600,
-      1140
-     ]
-    ],
-    [
-     [
-      600,
-      1140
-     ]
-    ],
-    [
-     [
-      600,
-      1140
-     ]
-    ],
-    [
-     [
-      600,
-      1140
-     ]
-    ],
-    [
-     [
-      600,
-      1140
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://www.fcporto.pt/pt/museu",
-   "wikidata": "Q15411526",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Futebol_Clube_do_Porto_%28Est%C3%A1dio_do_Drag%C3%A3o%29_%2814004148312%29.jpg/960px-Futebol_Clube_do_Porto_%28Est%C3%A1dio_do_Drag%C3%A3o%29_%2814004148312%29.jpg",
-    "w": 800,
-    "h": 600,
-    "by": "jad99 from Graz, Austria",
-    "lic": "CC BY-SA 2.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Futebol_Clube_do_Porto_(Est%C3%A1dio_do_Drag%C3%A3o)_(14004148312).jpg"
-   }
-  },
-  {
-   "id": "n12453652303",
-   "name": {
-    "de": "Café Majestic",
-    "tr": "Café Majestic",
-    "en": "Café Majestic"
-   },
-   "lat": 41.14717,
-   "lon": -8.60664,
-   "cats": [
-    "monument",
-    "cafe"
-   ],
-   "pop": 75,
-   "visit": 40,
-   "hours": "Mo-Sa 09:00-23:30",
-   "week": [
-    [
-     [
-      540,
-      1410
-     ]
-    ],
-    [
-     [
-      540,
-      1410
-     ]
-    ],
-    [
-     [
-      540,
-      1410
-     ]
-    ],
-    [
-     [
-      540,
-      1410
-     ]
-    ],
-    [
-     [
-      540,
-      1410
-     ]
-    ],
-    [
-     [
-      540,
-      1410
-     ]
-    ],
-    []
-   ],
-   "desc": null,
-   "web": "www.cafemajestic.com",
-   "wikidata": "Q3208239",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Majestic_Cafe_in_Porto_%2854046874508%29.jpg/960px-Majestic_Cafe_in_Porto_%2854046874508%29.jpg",
-    "w": 800,
-    "h": 725,
-    "by": "Frank Kovalchek from USA",
-    "lic": "CC BY 2.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Majestic_Cafe_in_Porto_(54046874508).jpg"
-   }
-  },
-  {
-   "id": "w210571326",
-   "name": {
-    "de": "Museu do Vinho do Porto",
-    "tr": "Museu do Vinho do Porto",
-    "en": "Port Wine Museum"
-   },
-   "lat": 41.14011,
-   "lon": -8.6153,
-   "cats": [
-    "museum"
-   ],
-   "pop": 63,
-   "visit": 90,
-   "hours": "Tu-Su 10:00-17:30; PH off",
-   "week": [
-    [],
-    [
-     [
-      600,
-      1050
-     ]
-    ],
-    [
-     [
-      600,
-      1050
-     ]
-    ],
-    [
-     [
-      600,
-      1050
-     ]
-    ],
-    [
-     [
-      600,
-      1050
-     ]
-    ],
-    [
-     [
-      600,
-      1050
-     ]
-    ],
-    [
-     [
-      600,
-      1050
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://www.cm-porto.pt/cultura/museus-e-arquivos/museu-do-vinho-do-porto",
-   "wikidata": "Q81792536",
-   "img": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f2/CRAT_1_%28Porto%29.JPG",
-    "w": 800,
-    "h": 1067,
-    "by": "Wikimedia Commons",
-    "lic": "Public domain",
-    "page": "https://commons.wikimedia.org/wiki/File:CRAT_1_(Porto).JPG"
-   }
-  },
-  {
-   "id": "w210757796",
-   "name": {
-    "de": "Teatro Nacional São João",
-    "tr": "Teatro Nacional São João",
-    "en": "São João National Theatre"
-   },
-   "lat": 41.14456,
-   "lon": -8.60754,
-   "cats": [
-    "history",
-    "monument"
-   ],
-   "pop": 67,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": "https://www.tnsj.pt",
-   "wikidata": "Q1109226",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Exterior_of_Teatro_Nacional_S%C3%A3o_Jo%C3%A3o_54.jpg/960px-Exterior_of_Teatro_Nacional_S%C3%A3o_Jo%C3%A3o_54.jpg",
-    "w": 800,
-    "h": 640,
-    "by": "Kent Wang",
-    "lic": "CC BY 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_Teatro_Nacional_S%C3%A3o_Jo%C3%A3o_54.jpg"
-   }
-  },
-  {
    "id": "r2880744",
    "name": {
     "de": "Paço Episcopal do Porto",
@@ -1299,7 +1110,7 @@
     "palace",
     "monument"
    ],
-   "pop": 74,
+   "pop": 76,
    "visit": 120,
    "hours": "Mo-Su 09:00-13:00,14:00-18:00",
    "week": [
@@ -1387,6 +1198,167 @@
    }
   },
   {
+   "id": "n3145554676",
+   "name": {
+    "de": "FC Porto Museum",
+    "tr": "Museu Futebol Clube do Porto",
+    "en": "FC Porto Museum"
+   },
+   "lat": 41.1611,
+   "lon": -8.58235,
+   "cats": [
+    "museum"
+   ],
+   "pop": 62,
+   "visit": 90,
+   "hours": "Mo 14:30-19:00; Tu-Su 10:00-19:00",
+   "week": [
+    [
+     [
+      870,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ],
+    [
+     [
+      600,
+      1140
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.fcporto.pt/pt/museu",
+   "wikidata": "Q15411526",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Futebol_Clube_do_Porto_%28Est%C3%A1dio_do_Drag%C3%A3o%29_%2814004148312%29.jpg/960px-Futebol_Clube_do_Porto_%28Est%C3%A1dio_do_Drag%C3%A3o%29_%2814004148312%29.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "jad99 from Graz, Austria",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Futebol_Clube_do_Porto_(Est%C3%A1dio_do_Drag%C3%A3o)_(14004148312).jpg"
+   }
+  },
+  {
+   "id": "w210571326",
+   "name": {
+    "de": "Museu do Vinho do Porto",
+    "tr": "Museu do Vinho do Porto",
+    "en": "Port Wine Museum"
+   },
+   "lat": 41.14011,
+   "lon": -8.6153,
+   "cats": [
+    "museum"
+   ],
+   "pop": 63,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-17:30; PH off",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [],
+    [
+     [
+      600,
+      1050
+     ]
+    ],
+    [
+     [
+      600,
+      1050
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.cm-porto.pt/cultura/museus-e-arquivos/museu-do-vinho-do-porto",
+   "wikidata": "Q81792536",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f2/CRAT_1_%28Porto%29.JPG",
+    "w": 800,
+    "h": 1067,
+    "by": "Wikimedia Commons",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:CRAT_1_(Porto).JPG"
+   }
+  },
+  {
+   "id": "w210757796",
+   "name": {
+    "de": "Teatro Nacional São João",
+    "tr": "Teatro Nacional São João",
+    "en": "São João National Theatre"
+   },
+   "lat": 41.14456,
+   "lon": -8.60754,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 67,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.tnsj.pt",
+   "wikidata": "Q1109226",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Exterior_of_Teatro_Nacional_S%C3%A3o_Jo%C3%A3o_54.jpg/960px-Exterior_of_Teatro_Nacional_S%C3%A3o_Jo%C3%A3o_54.jpg",
+    "w": 800,
+    "h": 640,
+    "by": "Kent Wang",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_Teatro_Nacional_S%C3%A3o_Jo%C3%A3o_54.jpg"
+   }
+  },
+  {
    "id": "n2892472764",
    "name": {
     "de": "Museu Municipal de Numismática",
@@ -1421,12 +1393,7 @@
       1050
      ]
     ],
-    [
-     [
-      600,
-      1050
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -1586,12 +1553,7 @@
       1050
      ]
     ],
-    [
-     [
-      600,
-      1050
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -1671,12 +1633,7 @@
       1080
      ]
     ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -1700,6 +1657,35 @@
     "by": "Barcex",
     "lic": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Oporto_-_Telef%C3%A9rico_de_Gaia_-_20110425_130745.jpg"
+   }
+  },
+  {
+   "id": "w216425163",
+   "name": {
+    "de": "Chafariz da Colher",
+    "tr": "Chafariz da Colher",
+    "en": "Chafariz da Colher"
+   },
+   "lat": 41.14372,
+   "lon": -8.62161,
+   "cats": [
+    "monument",
+    "water"
+   ],
+   "pop": 53,
+   "visit": 45,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q5066766",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Miragaia-Fonte_da_Colher-W.jpg/960px-Miragaia-Fonte_da_Colher-W.jpg",
+    "w": 800,
+    "h": 1200,
+    "by": "António Amen",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Miragaia-Fonte_da_Colher-W.jpg"
    }
   },
   {
@@ -2031,35 +2017,6 @@
    }
   },
   {
-   "id": "w216425163",
-   "name": {
-    "de": "Chafariz da Colher",
-    "tr": "Chafariz da Colher",
-    "en": "Chafariz da Colher"
-   },
-   "lat": 41.14372,
-   "lon": -8.62161,
-   "cats": [
-    "monument",
-    "water"
-   ],
-   "pop": 51,
-   "visit": 45,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q5066766",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Miragaia-Fonte_da_Colher-W.jpg/960px-Miragaia-Fonte_da_Colher-W.jpg",
-    "w": 800,
-    "h": 1200,
-    "by": "António Amen",
-    "lic": "CC BY-SA 3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Miragaia-Fonte_da_Colher-W.jpg"
-   }
-  },
-  {
    "id": "w224769221",
    "name": {
     "de": "Teatro Rivoli",
@@ -2130,10 +2087,12 @@
    "lat": 41.14747,
    "lon": -8.61626,
    "cats": [
+    "history",
+    "monument",
     "religion"
    ],
    "pop": 31,
-   "visit": 30,
+   "visit": 40,
    "hours": null,
    "week": null,
    "desc": null,
@@ -2279,6 +2238,35 @@
    }
   },
   {
+   "id": "w487977825",
+   "name": {
+    "de": "Casa Barbot",
+    "tr": "Casa Barbot",
+    "en": "Casa e jardins da família Barbot"
+   },
+   "lat": 41.13314,
+   "lon": -8.60785,
+   "cats": [
+    "museum",
+    "history"
+   ],
+   "pop": 31,
+   "visit": 90,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://casacultura.webnode.pt/",
+   "wikidata": "Q9698045",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Exterior_of_Casa_Barbot_12.jpg/960px-Exterior_of_Casa_Barbot_12.jpg",
+    "w": 800,
+    "h": 640,
+    "by": "Kent Wang",
+    "lic": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_Casa_Barbot_12.jpg"
+   }
+  },
+  {
    "id": "w544594862",
    "name": {
     "de": "Casa-oficina António Carneiro",
@@ -2313,12 +2301,7 @@
       1050
      ]
     ],
-    [
-     [
-      600,
-      1050
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -2409,12 +2392,7 @@
       1050
      ]
     ],
-    [
-     [
-      600,
-      1050
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -2581,7 +2559,7 @@
     [
      [
       600,
-      1080
+      1140
      ]
     ],
     [
@@ -2811,12 +2789,7 @@
       1080
      ]
     ],
-    [
-     [
-      540,
-      1080
-     ]
-    ],
+    [],
     [
      [
       540,
@@ -3117,15 +3090,78 @@
    ],
    "pop": 24,
    "visit": 90,
-   "hours": "off",
+   "hours": "Mo-Su 10:30-12:30,14:30-18:30",
    "week": [
-    [],
-    [],
-    [],
-    [],
-    [],
-    [],
-    []
+    [
+     [
+      630,
+      750
+     ],
+     [
+      870,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      750
+     ],
+     [
+      870,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      750
+     ],
+     [
+      870,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      750
+     ],
+     [
+      870,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      750
+     ],
+     [
+      870,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      750
+     ],
+     [
+      870,
+      1110
+     ]
+    ],
+    [
+     [
+      630,
+      750
+     ],
+     [
+      870,
+      1110
+     ]
+    ]
    ],
    "desc": null,
    "web": "http://museudaimprensa.pt/",
@@ -3311,12 +3347,8 @@
     ],
     [
      [
-      480,
-      720
-     ],
-     [
-      840,
-      1140
+      1080,
+      1200
      ]
     ],
     [
@@ -3643,12 +3675,7 @@
       1020
      ]
     ],
-    [
-     [
-      540,
-      1020
-     ]
-    ],
+    [],
     [],
     []
    ],
@@ -3719,12 +3746,7 @@
       1080
      ]
     ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -3743,35 +3765,6 @@
    "web": "https://www.museudafarmacia.pt",
    "wikidata": null,
    "img": null
-  },
-  {
-   "id": "n5292435759",
-   "name": {
-    "de": "Antigo Local do Castelo de Gaia",
-    "tr": "Gaia Kalesi",
-    "en": "Castelo de Gaia"
-   },
-   "lat": 41.13964,
-   "lon": -8.62441,
-   "cats": [
-    "history",
-    "palace"
-   ],
-   "pop": 19,
-   "visit": 120,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q9705209",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Porto_%2852686172808%29.jpg/960px-Porto_%2852686172808%29.jpg",
-    "w": 800,
-    "h": 533,
-    "by": "Erik Cooper from Chicago, United Stats",
-    "lic": "CC BY 2.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Porto_(52686172808).jpg"
-   }
   },
   {
    "id": "n6303892985",
@@ -3969,12 +3962,7 @@
       1020
      ]
     ],
-    [
-     [
-      540,
-      1020
-     ]
-    ],
+    [],
     [],
     []
    ],
@@ -4228,7 +4216,7 @@
     [
      [
       600,
-      1080
+      1140
      ]
     ],
     [
@@ -4558,16 +4546,7 @@
       1020
      ]
     ],
-    [
-     [
-      570,
-      750
-     ],
-     [
-      840,
-      1020
-     ]
-    ],
+    [],
     [],
     []
    ],
@@ -4637,70 +4616,6 @@
    ],
    "desc": null,
    "web": "https://portocartoon.com/",
-   "wikidata": null,
-   "img": null
-  },
-  {
-   "id": "n14392359701",
-   "name": {
-    "de": "Vintage Cameras Porto - Museum & Shop",
-    "tr": "Vintage Cameras Porto - Museum & Shop",
-    "en": "Vintage Cameras Porto - Museum & Shop"
-   },
-   "lat": 41.14881,
-   "lon": -8.60839,
-   "cats": [
-    "museum"
-   ],
-   "pop": 19,
-   "visit": 90,
-   "hours": "Mo-Su 10:00-20:00",
-   "week": [
-    [
-     [
-      600,
-      1200
-     ]
-    ],
-    [
-     [
-      600,
-      1200
-     ]
-    ],
-    [
-     [
-      600,
-      1200
-     ]
-    ],
-    [
-     [
-      600,
-      1200
-     ]
-    ],
-    [
-     [
-      600,
-      1200
-     ]
-    ],
-    [
-     [
-      600,
-      1200
-     ]
-    ],
-    [
-     [
-      600,
-      1200
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://www.vintagecamerasporto.com",
    "wikidata": null,
    "img": null
   },
@@ -5644,27 +5559,6 @@
    }
   },
   {
-   "id": "w487977825",
-   "name": {
-    "de": "Casa da cultura da Câmara Municipal de Gaia",
-    "tr": "Casa da cultura da Câmara Municipal de Gaia",
-    "en": "Casa da cultura da Câmara Municipal de Gaia"
-   },
-   "lat": 41.13314,
-   "lon": -8.60785,
-   "cats": [
-    "museum"
-   ],
-   "pop": 19,
-   "visit": 90,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": "https://casacultura.webnode.pt/",
-   "wikidata": null,
-   "img": null
-  },
-  {
    "id": "w545037301",
    "name": {
     "de": "Fundação Escultor José Rodrigues",
@@ -5924,6 +5818,34 @@
     "by": "Marcello Saponaro from Bergamo, Italia",
     "lic": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:OPORTO,_PORTUGAL_(17122764052).jpg"
+   }
+  },
+  {
+   "id": "w1423791872",
+   "name": {
+    "de": "Área do Castelo de Gaia",
+    "tr": "Gaia Kalesi",
+    "en": "Castelo de Gaia"
+   },
+   "lat": 41.1404,
+   "lon": -8.62369,
+   "cats": [
+    "history"
+   ],
+   "pop": 19,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9705209",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Porto_%2852686172808%29.jpg/960px-Porto_%2852686172808%29.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Erik Cooper from Chicago, United Stats",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Porto_(52686172808).jpg"
    }
   },
   {
@@ -6223,6 +6145,78 @@
    "img": null
   },
   {
+   "id": "w1594593106",
+   "name": {
+    "de": "Jardim Teófilo Braga",
+    "tr": "Jardim Teófilo Braga",
+    "en": "Teófilo Braga garden"
+   },
+   "lat": 41.15443,
+   "lon": -8.61267,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 12,
+   "visit": 60,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q10306317",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Pr_Republica_%28Porto%29.JPG/960px-Pr_Republica_%28Porto%29.JPG",
+    "w": 800,
+    "h": 600,
+    "by": "Wikimedia Commons",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Pr_Republica_(Porto).JPG"
+   }
+  },
+  {
    "id": "w801677401",
    "name": {
     "de": "Bairro dos Poetas",
@@ -6241,6 +6235,70 @@
    "desc": null,
    "web": null,
    "wikidata": "Q10292597",
+   "img": null
+  },
+  {
+   "id": "n1670330650",
+   "name": {
+    "de": "Miradouro do Largo de Aviz",
+    "tr": "Miradouro do Largo de Aviz",
+    "en": "Miradouro do Largo de Aviz"
+   },
+   "lat": 41.13831,
+   "lon": -8.60866,
+   "cats": [
+    "view"
+   ],
+   "pop": 5,
+   "visit": 25,
+   "hours": "24/7",
+   "week": [
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
    "img": null
   },
   {
@@ -6538,70 +6596,6 @@
     "lic": "Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Fonte_de_Bonjoia.png"
    }
-  },
-  {
-   "id": "n6051512598",
-   "name": {
-    "de": "Miradouro do teleférico",
-    "tr": "Miradouro do teleférico",
-    "en": "Miradouro do teleférico"
-   },
-   "lat": 41.13816,
-   "lon": -8.60909,
-   "cats": [
-    "view"
-   ],
-   "pop": 5,
-   "visit": 25,
-   "hours": "24/7",
-   "week": [
-    [
-     [
-      0,
-      1440
-     ]
-    ],
-    [
-     [
-      0,
-      1440
-     ]
-    ],
-    [
-     [
-      0,
-      1440
-     ]
-    ],
-    [
-     [
-      0,
-      1440
-     ]
-    ],
-    [
-     [
-      0,
-      1440
-     ]
-    ],
-    [
-     [
-      0,
-      1440
-     ]
-    ],
-    [
-     [
-      0,
-      1440
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": null,
-   "wikidata": null,
-   "img": null
   },
   {
    "id": "n6274739615",
@@ -7119,6 +7113,6 @@
    "img": null
   }
  ],
- "fingerprint": "2ba142c8c043",
- "updated": "2026-12-13"
+ "fingerprint": "3998345636d4",
+ "updated": "2026-12-20"
 }

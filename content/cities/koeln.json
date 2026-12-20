@@ -896,18 +896,8 @@
       1020
      ]
     ],
-    [
-     [
-      720,
-      1020
-     ]
-    ],
-    [
-     [
-      720,
-      1020
-     ]
-    ],
+    [],
+    [],
     [
      [
       720,
@@ -1075,13 +1065,13 @@
     ],
     [
      [
-      540,
+      600,
       1080
      ]
     ],
     [
      [
-      540,
+      600,
       1080
      ]
     ],
@@ -1273,18 +1263,8 @@
       1080
      ]
     ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
+    [],
+    [],
     [
      [
       600,
@@ -1417,14 +1397,14 @@
     ],
     [
      [
-      660,
-      1440
+      600,
+      1380
      ]
     ],
     [
      [
       600,
-      1440
+      1380
      ]
     ],
     []
@@ -1644,13 +1624,13 @@
     [
      [
       660,
-      1140
+      1050
      ]
     ],
     [
      [
       660,
-      1020
+      1050
      ]
     ],
     [
@@ -2439,7 +2419,12 @@
     [],
     [],
     [],
-    []
+    [
+     [
+      840,
+      1020
+     ]
+    ]
    ],
    "desc": null,
    "web": "https://geologie.uni-koeln.de/geomuseum",
@@ -4209,6 +4194,35 @@
    }
   },
   {
+   "id": "w42139396",
+   "name": {
+    "de": "Reiterstandbild Friedrich Wilhelm III.",
+    "tr": "Reiterdenkmal Friedrich Wilhelm III.",
+    "en": "equestrian statue of Frederick William III"
+   },
+   "lat": 50.93626,
+   "lon": 6.96069,
+   "cats": [
+    "history",
+    "monument"
+   ],
+   "pop": 9,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q15599673",
+   "img": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Fried._WilhelmIII.jpg",
+    "w": 800,
+    "h": 795,
+    "by": "Photo.Lithogr. v. Wilh.Schülz, Grossh. S. Hofbuchbinderei u. Albumfabrik Eisenac",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Fried._WilhelmIII.jpg"
+   }
+  },
+  {
    "id": "n1214863295",
    "name": {
     "de": "Südbrücke",
@@ -4358,7 +4372,7 @@
     [
      [
       660,
-      1200
+      900
      ]
     ],
     [
@@ -4411,35 +4425,6 @@
     "by": "HOWI - Horsch, Willy",
     "lic": "CC BY 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Festungsring-K%C3%B6ln_Fort_IV_Volksgarten.JPG"
-   }
-  },
-  {
-   "id": "w42139396",
-   "name": {
-    "de": "Reiterstandbild Friedrich Wilhelm III.",
-    "tr": "Reiterdenkmal Friedrich Wilhelm III.",
-    "en": "equestrian statue of Frederick William III"
-   },
-   "lat": 50.93626,
-   "lon": 6.96069,
-   "cats": [
-    "history",
-    "monument"
-   ],
-   "pop": 5,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q15599673",
-   "img": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Fried._WilhelmIII.jpg",
-    "w": 800,
-    "h": 795,
-    "by": "Photo.Lithogr. v. Wilh.Schülz, Grossh. S. Hofbuchbinderei u. Albumfabrik Eisenac",
-    "lic": "Public domain",
-    "page": "https://commons.wikimedia.org/wiki/File:Fried._WilhelmIII.jpg"
    }
   },
   {
@@ -4523,6 +4508,6 @@
    }
   }
  ],
- "fingerprint": "d28e2ed07742",
- "updated": "2026-12-13"
+ "fingerprint": "1bbbedd0c930",
+ "updated": "2026-12-20"
 }

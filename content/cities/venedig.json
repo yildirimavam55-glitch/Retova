@@ -10,7 +10,7 @@
  },
  "center": [
   45.436,
-  12.3361
+  12.336
  ],
  "pois": [
   {
@@ -406,12 +406,7 @@
       1140
      ]
     ],
-    [
-     [
-      540,
-      1140
-     ]
-    ],
+    [],
     [
      [
       540,
@@ -1019,12 +1014,7 @@
       1080
      ]
     ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -2146,34 +2136,6 @@
    }
   },
   {
-   "id": "w138803921",
-   "name": {
-    "de": "Santa Maria Assunta",
-    "tr": "I Gesuiti, Venedik",
-    "en": "I Gesuiti"
-   },
-   "lat": 45.44333,
-   "lon": 12.33914,
-   "cats": [
-    "religion"
-   ],
-   "pop": 66,
-   "visit": 30,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q46592",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Chiesa_dei_Gesuiti_Cannaregio_Venezia_facciata.jpg/960px-Chiesa_dei_Gesuiti_Cannaregio_Venezia_facciata.jpg",
-    "w": 800,
-    "h": 970,
-    "by": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please",
-    "lic": "CC BY-SA 3.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Chiesa_dei_Gesuiti_Cannaregio_Venezia_facciata.jpg"
-   }
-  },
-  {
    "id": "w138804284",
    "name": {
     "de": "San Giovanni Crisostomo",
@@ -2227,6 +2189,34 @@
     "by": "Didier Descouens",
     "lic": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Nicola_da_Tolentino_(Venice).jpg"
+   }
+  },
+  {
+   "id": "w138843481",
+   "name": {
+    "de": "San Giacomo dall’Orio",
+    "tr": "Chiesa di San Giacomo dall'Orio",
+    "en": "San Giacomo dell'Orio"
+   },
+   "lat": 45.44012,
+   "lon": 12.32743,
+   "cats": [
+    "religion"
+   ],
+   "pop": 64,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1150698",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Chiesa_di_San_Giacomo_dell%27Orio.jpg/960px-Chiesa_di_San_Giacomo_dell%27Orio.jpg",
+    "w": 800,
+    "h": 531,
+    "by": "JUMPINVENICE.com",
+    "lic": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Giacomo_dell%27Orio.jpg"
    }
   },
   {
@@ -2357,18 +2347,8 @@
       1020
      ]
     ],
-    [
-     [
-      660,
-      1020
-     ]
-    ],
-    [
-     [
-      660,
-      1020
-     ]
-    ],
+    [],
+    [],
     [
      [
       660,
@@ -2545,12 +2525,7 @@
       1110
      ]
     ],
-    [
-     [
-      600,
-      1110
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -2798,6 +2773,69 @@
    }
   },
   {
+   "id": "w316454133",
+   "name": {
+    "de": "Oratorio dei Crociferi",
+    "tr": "Oratorio dei Crociferi",
+    "en": "Oratorio dei Crociferi"
+   },
+   "lat": 45.44312,
+   "lon": 12.3383,
+   "cats": [
+    "museum"
+   ],
+   "pop": 48,
+   "visit": 90,
+   "hours": "Fr-Su 10:00-13:00, 14:00-17:00",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ],
+    [
+     [
+      600,
+      780
+     ],
+     [
+      840,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": "Q3884410",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Campo_dei_gesuiti_-_Oratorio_dei_Crociferi%2C_Venice.jpg/960px-Campo_dei_gesuiti_-_Oratorio_dei_Crociferi%2C_Venice.jpg",
+    "w": 800,
+    "h": 520,
+    "by": "Didier Descouens",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Campo_dei_gesuiti_-_Oratorio_dei_Crociferi,_Venice.jpg"
+   }
+  },
+  {
    "id": "w791153565",
    "name": {
     "de": "Giardino Eden",
@@ -2888,12 +2926,7 @@
       1020
      ]
     ],
-    [
-     [
-      540,
-      1020
-     ]
-    ],
+    [],
     [
      [
       540,
@@ -3659,6 +3692,6 @@
    }
   }
  ],
- "fingerprint": "d7b19023d501",
- "updated": "2026-12-06"
+ "fingerprint": "02c07c496ad7",
+ "updated": "2026-12-20"
 }

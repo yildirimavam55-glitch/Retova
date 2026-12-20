@@ -121,12 +121,7 @@
       1080
      ]
     ],
-    [
-     [
-      540,
-      1260
-     ]
-    ],
+    [],
     [
      [
       540,
@@ -360,12 +355,7 @@
       1350
      ]
     ],
-    [
-     [
-      600,
-      1350
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -795,11 +785,12 @@
    "lat": 48.8554,
    "lon": 2.34501,
    "cats": [
+    "history",
     "monument",
     "religion"
    ],
    "pop": 80,
-   "visit": 30,
+   "visit": 40,
    "hours": "Jan-Mar 09:00-17:00; Apr-Sep 09:00-19:00; Oct-Dec 09:00-17:00",
    "week": [
     [
@@ -2471,15 +2462,10 @@
     [
      [
       600,
-      1080
+      1005
      ]
     ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -2680,15 +2666,10 @@
     [
      [
       720,
-      1440
+      1080
      ]
     ],
-    [
-     [
-      720,
-      1440
-     ]
-    ],
+    [],
     [
      [
       720,
@@ -3124,12 +3105,7 @@
       1020
      ]
     ],
-    [
-     [
-      600,
-      1020
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -3222,7 +3198,7 @@
     [
      [
       600,
-      1080
+      1140
      ]
     ],
     [
@@ -3738,15 +3714,10 @@
     [
      [
       600,
-      1140
+      1080
      ]
     ],
-    [
-     [
-      600,
-      1290
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -4809,12 +4780,7 @@
       1050
      ]
     ],
-    [
-     [
-      570,
-      1050
-     ]
-    ],
+    [],
     [
      [
       570,
@@ -5032,6 +4998,72 @@
     "by": "GraphyArchy",
     "lic": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:GraphyArchy_-_Wiki00006.jpg"
+   }
+  },
+  {
+   "id": "w57781649",
+   "name": {
+    "de": "Musée Cognacq-Jay",
+    "tr": "Musée Cognacq-Jay",
+    "en": "Musée Cognacq-Jay"
+   },
+   "lat": 48.85812,
+   "lon": 2.36166,
+   "cats": [
+    "museum"
+   ],
+   "pop": 34,
+   "visit": 90,
+   "hours": "Tu-Su 10:00-18:00",
+   "week": [
+    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
+    [
+     [
+      600,
+      1080
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://www.museecognacqjay.paris.fr/",
+   "wikidata": "Q1572452",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Jardin_Lazare-Rachline%2C_Paris_9_June_2017_001.jpg/960px-Jardin_Lazare-Rachline%2C_Paris_9_June_2017_001.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Guilhem Vellut from Paris, France",
+    "lic": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jardin_Lazare-Rachline,_Paris_9_June_2017_001.jpg"
    }
   },
   {
@@ -5424,72 +5456,6 @@
     "by": "Chabe01",
     "lic": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:%C3%89glise_Saint_Roch_-_Paris_I_(FR75)_-_2022-05-27_-_1.jpg"
-   }
-  },
-  {
-   "id": "w57781649",
-   "name": {
-    "de": "Musée Cognacq-Jay",
-    "tr": "Musée Cognacq-Jay",
-    "en": "Musée Cognacq-Jay"
-   },
-   "lat": 48.85812,
-   "lon": 2.36166,
-   "cats": [
-    "museum"
-   ],
-   "pop": 33,
-   "visit": 90,
-   "hours": "Tu-Su 10:00-18:00",
-   "week": [
-    [],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://www.museecognacqjay.paris.fr/",
-   "wikidata": "Q1572452",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Jardin_Lazare-Rachline%2C_Paris_9_June_2017_001.jpg/960px-Jardin_Lazare-Rachline%2C_Paris_9_June_2017_001.jpg",
-    "w": 800,
-    "h": 533,
-    "by": "Guilhem Vellut from Paris, France",
-    "lic": "CC BY 2.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Jardin_Lazare-Rachline,_Paris_9_June_2017_001.jpg"
    }
   },
   {
@@ -6150,12 +6116,7 @@
       1080
      ]
     ],
-    [
-     [
-      570,
-      1080
-     ]
-    ],
+    [],
     [
      [
       570,
@@ -6864,12 +6825,7 @@
       960
      ]
     ],
-    [
-     [
-      600,
-      960
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -7663,12 +7619,7 @@
       1080
      ]
     ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -7969,6 +7920,6 @@
    }
   }
  ],
- "fingerprint": "4ca725c73844",
- "updated": "2026-12-13"
+ "fingerprint": "d378dff38e90",
+ "updated": "2026-12-20"
 }

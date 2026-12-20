@@ -384,12 +384,7 @@
       1080
      ]
     ],
-    [
-     [
-      540,
-      1080
-     ]
-    ],
+    [],
     [
      [
       540,
@@ -458,14 +453,14 @@
     ],
     [
      [
-      540,
-      1080
+      690,
+      1140
      ]
     ],
     [
      [
-      540,
-      1080
+      690,
+      1140
      ]
     ],
     [
@@ -768,18 +763,8 @@
       1020
      ]
     ],
-    [
-     [
-      540,
-      1020
-     ]
-    ],
-    [
-     [
-      540,
-      1020
-     ]
-    ],
+    [],
+    [],
     [
      [
       540,
@@ -960,12 +945,7 @@
       1080
      ]
     ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -1125,13 +1105,13 @@
     ],
     [
      [
-      480,
+      600,
       1260
      ]
     ],
     [
      [
-      480,
+      600,
       1260
      ]
     ],
@@ -1433,7 +1413,7 @@
     [
      [
       600,
-      1080
+      840
      ]
     ],
     [
@@ -1681,7 +1661,7 @@
    "hours": null,
    "week": null,
    "desc": null,
-   "web": "https://www.wien.gv.at/freizeit/einkaufen/maerkte/lebensmittel/naschmarkt/index.html",
+   "web": null,
    "wikidata": "Q417645",
    "img": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Wien_-_Naschmarkt.JPG/960px-Wien_-_Naschmarkt.JPG",
@@ -1768,7 +1748,7 @@
    "hours": null,
    "week": null,
    "desc": null,
-   "web": null,
+   "web": "https://www.erzdioezese-wien.at/inst/14428893",
    "wikidata": "Q701837",
    "img": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Wien_-_Kirche_Maria_am_Gestade.JPG/960px-Wien_-_Kirche_Maria_am_Gestade.JPG",
@@ -2109,12 +2089,7 @@
       1260
      ]
     ],
-    [
-     [
-      540,
-      1080
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -2507,7 +2482,7 @@
     [
      [
       600,
-      1320
+      1080
      ]
     ],
     [
@@ -2656,12 +2631,7 @@
       1080
      ]
     ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -2797,7 +2767,7 @@
    "hours": null,
    "week": null,
    "desc": null,
-   "web": null,
+   "web": "https://www.erzdioezese-wien.at/pages/pfarren/9015",
    "wikidata": "Q1445930",
    "img": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Wien_-_Mexikokirche_%282%29.JPG/960px-Wien_-_Mexikokirche_%282%29.JPG",
@@ -2834,78 +2804,6 @@
     "by": "C.Stadler/Bwag",
     "lic": "CC BY-SA 3.0 at",
     "page": "https://commons.wikimedia.org/wiki/File:Wien_-_Malteserkirche.JPG"
-   }
-  },
-  {
-   "id": "w149732361",
-   "name": {
-    "de": "Botanischer Garten der Universität Wien",
-    "tr": "Botanischer Garten der Universität Wien",
-    "en": "Botanical Garden of the University of Vienna"
-   },
-   "lat": 48.19228,
-   "lon": 16.38354,
-   "cats": [
-    "park",
-    "nature"
-   ],
-   "pop": 55,
-   "visit": 60,
-   "hours": "Apr-Sep 10:00-18:00; Feb,Mar,Oct 10:00-17:00; Nov-Jan 10:00-16:00; Dec 24-Jan Su[1] off",
-   "week": [
-    [
-     [
-      600,
-      960
-     ]
-    ],
-    [
-     [
-      600,
-      960
-     ]
-    ],
-    [
-     [
-      600,
-      960
-     ]
-    ],
-    [
-     [
-      600,
-      960
-     ]
-    ],
-    [
-     [
-      600,
-      960
-     ]
-    ],
-    [
-     [
-      600,
-      960
-     ]
-    ],
-    [
-     [
-      600,
-      960
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "http://www.botanik.univie.ac.at/hbv/",
-   "wikidata": "Q677602",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Botanischer_Garten_Wien_I.jpg/960px-Botanischer_Garten_Wien_I.jpg",
-    "w": 800,
-    "h": 600,
-    "by": "User:Feldkurat Katz",
-    "lic": "Public domain",
-    "page": "https://commons.wikimedia.org/wiki/File:Botanischer_Garten_Wien_I.jpg"
    }
   },
   {
@@ -2965,6 +2863,58 @@
     "by": "Thomas Ledl",
     "lic": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Palais_Harrach.jpg"
+   }
+  },
+  {
+   "id": "r23122830",
+   "name": {
+    "de": "Botanischer Garten der Universität Wien",
+    "tr": "Botanischer Garten der Universität Wien",
+    "en": "Botanical Garden of the University of Vienna"
+   },
+   "lat": 48.19165,
+   "lon": 16.38354,
+   "cats": [
+    "park",
+    "nature"
+   ],
+   "pop": 55,
+   "visit": 60,
+   "hours": "Apr-Sep 10:00-18:00; Feb,Mar,Oct 10:00-17:00; Nov-Jan 10:00-16:00; Dec 24-Jan Su[1] off",
+   "week": [
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [
+     [
+      600,
+      960
+     ]
+    ],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": "http://www.botanik.univie.ac.at/hbv/",
+   "wikidata": "Q677602",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Botanischer_Garten_Wien_I.jpg/960px-Botanischer_Garten_Wien_I.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "User:Feldkurat Katz",
+    "lic": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Botanischer_Garten_Wien_I.jpg"
    }
   },
   {
@@ -4433,16 +4383,7 @@
       1020
      ]
     ],
-    [
-     [
-      600,
-      780
-     ],
-     [
-      840,
-      1020
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -4780,7 +4721,7 @@
    ],
    "pop": 25,
    "visit": 40,
-   "hours": "Mo-Sa 07:00-22:00; Su 10:00-20:00",
+   "hours": "Mo-Sa 07:00-22:00; Su 10:00-20:00; Jan 01,Dec 25-26 off; Dec 24 07:00-14:00",
    "week": [
     [
      [
@@ -4803,21 +4744,11 @@
     [
      [
       420,
-      1320
+      840
      ]
     ],
-    [
-     [
-      420,
-      1320
-     ]
-    ],
-    [
-     [
-      420,
-      1320
-     ]
-    ],
+    [],
+    [],
     [
      [
       600,
@@ -4826,7 +4757,7 @@
     ]
    ],
    "desc": null,
-   "web": "https://www.cafesperl.at",
+   "web": "https://www.cafesperl.at/",
    "wikidata": "Q877553",
    "img": {
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Caf%C3%A9_Sperl_Wien.jpg/960px-Caf%C3%A9_Sperl_Wien.jpg",
@@ -5593,16 +5524,7 @@
       1440
      ]
     ],
-    [
-     [
-      0,
-      120
-     ],
-     [
-      540,
-      1440
-     ]
-    ],
+    [],
     [
      [
       0,
@@ -5831,12 +5753,7 @@
     [],
     [],
     [],
-    [
-     [
-      930,
-      1050
-     ]
-    ],
+    [],
     [],
     []
    ],
@@ -6045,12 +5962,7 @@
      ]
     ],
     [],
-    [
-     [
-      1080,
-      1200
-     ]
-    ],
+    [],
     [],
     [],
     []
@@ -6439,20 +6351,10 @@
     ],
     [],
     [],
-    [
-     [
-      1020,
-      1140
-     ]
-    ],
     [],
     [],
-    [
-     [
-      600,
-      720
-     ]
-    ]
+    [],
+    []
    ],
    "desc": null,
    "web": "https://bezirksmuseum.at/museum/waehring/",
@@ -6485,20 +6387,10 @@
     [],
     [],
     [],
-    [
-     [
-      1020,
-      1140
-     ]
-    ],
     [],
     [],
-    [
-     [
-      600,
-      720
-     ]
-    ]
+    [],
+    []
    ],
    "desc": null,
    "web": "https://www.bezirksmuseum.at/museum/brigittenau/",
@@ -6621,6 +6513,6 @@
    }
   }
  ],
- "fingerprint": "f40ae12c83c5",
- "updated": "2026-12-13"
+ "fingerprint": "34ed913d0da0",
+ "updated": "2026-12-20"
 }

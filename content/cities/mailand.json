@@ -202,19 +202,11 @@
     ],
     [
      [
-      540,
-      740
-     ],
-     [
       900,
       1070
      ]
     ],
     [
-     [
-      540,
-      740
-     ],
      [
       900,
       1070
@@ -357,35 +349,6 @@
    }
   },
   {
-   "id": "n2400614071",
-   "name": {
-    "de": "Museo Poldi Pezzoli",
-    "tr": "Museo Poldi Pezzoli",
-    "en": "Museo Poldi Pezzoli"
-   },
-   "lat": 45.46847,
-   "lon": 9.19178,
-   "cats": [
-    "museum",
-    "art"
-   ],
-   "pop": 69,
-   "visit": 90,
-   "hours": "We-Mo 10:00-18:00; Tu, easter, Jan 01, Apr 25, May 01, Aug 15, Nov 01, Dec 25 off",
-   "week": null,
-   "desc": null,
-   "web": "https://www.museopoldipezzoli.it/",
-   "wikidata": "Q1190657",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Il_palazzo_che_ospita_il_Museo_Poldi-Pezzoli_in_via_Manzoni%2C_Milano.jpg/960px-Il_palazzo_che_ospita_il_Museo_Poldi-Pezzoli_in_via_Manzoni%2C_Milano.jpg",
-    "w": 800,
-    "h": 533,
-    "by": "Paolobon140",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Il_palazzo_che_ospita_il_Museo_Poldi-Pezzoli_in_via_Manzoni,_Milano.jpg"
-   }
-  },
-  {
    "id": "r37717",
    "name": {
     "de": "Sant’Ambrogio",
@@ -479,6 +442,35 @@
     "by": "Ludvig14",
     "lic": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Milan_Sant%27Ambrogio_016_4923.jpg"
+   }
+  },
+  {
+   "id": "n2400614071",
+   "name": {
+    "de": "Museo Poldi Pezzoli",
+    "tr": "Museo Poldi Pezzoli",
+    "en": "Museo Poldi Pezzoli"
+   },
+   "lat": 45.46847,
+   "lon": 9.19178,
+   "cats": [
+    "museum",
+    "art"
+   ],
+   "pop": 69,
+   "visit": 90,
+   "hours": "We-Mo 10:00-18:00; Tu, easter, Jan 01, Apr 25, May 01, Aug 15, Nov 01, Dec 25 off",
+   "week": null,
+   "desc": null,
+   "web": "https://www.museopoldipezzoli.it/",
+   "wikidata": "Q1190657",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Il_palazzo_che_ospita_il_Museo_Poldi-Pezzoli_in_via_Manzoni%2C_Milano.jpg/960px-Il_palazzo_che_ospita_il_Museo_Poldi-Pezzoli_in_via_Manzoni%2C_Milano.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Paolobon140",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Il_palazzo_che_ospita_il_Museo_Poldi-Pezzoli_in_via_Manzoni,_Milano.jpg"
    }
   },
   {
@@ -606,12 +598,7 @@
       1050
      ]
     ],
-    [
-     [
-      600,
-      1050
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -672,12 +659,7 @@
       1050
      ]
     ],
-    [
-     [
-      600,
-      1050
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -1136,12 +1118,7 @@
       1050
      ]
     ],
-    [
-     [
-      600,
-      1050
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -1202,12 +1179,7 @@
       1050
      ]
     ],
-    [
-     [
-      600,
-      1050
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -1626,12 +1598,7 @@
       1080
      ]
     ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -2434,18 +2401,8 @@
       1080
      ]
     ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
-    [
-     [
-      600,
-      1080
-     ]
-    ],
+    [],
+    [],
     [
      [
       600,
@@ -2833,7 +2790,12 @@
       960
      ]
     ],
-    [],
+    [
+     [
+      600,
+      1080
+     ]
+    ],
     [
      [
       600,
@@ -2922,12 +2884,7 @@
       1050
      ]
     ],
-    [
-     [
-      600,
-      1050
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -3172,12 +3129,7 @@
       1050
      ]
     ],
-    [
-     [
-      600,
-      1050
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -3871,12 +3823,7 @@
       1140
      ]
     ],
-    [
-     [
-      840,
-      1140
-     ]
-    ],
+    [],
     [
      [
       840,
@@ -4225,8 +4172,8 @@
     ],
     [
      [
-      600,
-      1080
+      570,
+      1200
      ]
     ],
     [
@@ -4764,12 +4711,7 @@
       1050
      ]
     ],
-    [
-     [
-      600,
-      1050
-     ]
-    ],
+    [],
     [
      [
       600,
@@ -6364,6 +6306,6 @@
    }
   }
  ],
- "fingerprint": "ba7661f4a534",
- "updated": "2026-12-13"
+ "fingerprint": "2d850f456490",
+ "updated": "2026-12-20"
 }

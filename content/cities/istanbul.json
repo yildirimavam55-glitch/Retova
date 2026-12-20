@@ -9,8 +9,8 @@
   "en": "Istanbul"
  },
  "center": [
-  41.0274,
-  28.9856
+  41.0272,
+  28.9849
  ],
  "pois": [
   {
@@ -751,6 +751,34 @@
    }
   },
   {
+   "id": "r7574356",
+   "name": {
+    "de": "Neue Moschee",
+    "tr": "Yeni Cami",
+    "en": "New Mosque"
+   },
+   "lat": 41.01695,
+   "lon": 28.97208,
+   "cats": [
+    "religion"
+   ],
+   "pop": 72,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": "https://www.geziyerler.com/yeni-camii",
+   "wikidata": "Q911720",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Mezquita_Nueva%2C_Estambul%2C_Turqu%C3%ADa%2C_2024-09-29%2C_DD_39-41_HDR.jpg/960px-Mezquita_Nueva%2C_Estambul%2C_Turqu%C3%ADa%2C_2024-09-29%2C_DD_39-41_HDR.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Diego Delso",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mezquita_Nueva,_Estambul,_Turqu%C3%ADa,_2024-09-29,_DD_39-41_HDR.jpg"
+   }
+  },
+  {
    "id": "n11006008339",
    "name": {
     "de": "Cisterna Basilica",
@@ -849,34 +877,6 @@
     "by": "Muscol",
     "lic": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:FatihMosque.jpg"
-   }
-  },
-  {
-   "id": "r7574356",
-   "name": {
-    "de": "Neue Moschee",
-    "tr": "Yeni Cami",
-    "en": "New Mosque"
-   },
-   "lat": 41.01695,
-   "lon": 28.97208,
-   "cats": [
-    "religion"
-   ],
-   "pop": 72,
-   "visit": 30,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": "https://www.geziyerler.com/yeni-camii",
-   "wikidata": "Q911720",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Mezquita_Nueva%2C_Estambul%2C_Turqu%C3%ADa%2C_2024-09-29%2C_DD_39-41_HDR.jpg/960px-Mezquita_Nueva%2C_Estambul%2C_Turqu%C3%ADa%2C_2024-09-29%2C_DD_39-41_HDR.jpg",
-    "w": 800,
-    "h": 533,
-    "by": "Diego Delso",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Mezquita_Nueva,_Estambul,_Turqu%C3%ADa,_2024-09-29,_DD_39-41_HDR.jpg"
    }
   },
   {
@@ -1298,6 +1298,35 @@
    }
   },
   {
+   "id": "w175518494",
+   "name": {
+    "de": "Rüstem Pascha Moschee",
+    "tr": "Rüstem Paşa Camii",
+    "en": "Rüstem Pasha Mosque"
+   },
+   "lat": 41.01768,
+   "lon": 28.96872,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 70,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1137511",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/R%C3%BCstem_Pasha_Mosque_in_2024_5321.jpg/960px-R%C3%BCstem_Pasha_Mosque_in_2024_5321.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Dosseman",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:R%C3%BCstem_Pasha_Mosque_in_2024_5321.jpg"
+   }
+  },
+  {
    "id": "w498861861",
    "name": {
     "de": "Ciragan-Palast",
@@ -1324,35 +1353,6 @@
     "by": "A.Savin",
     "lic": "FAL",
     "page": "https://commons.wikimedia.org/wiki/File:Istanbul_asv2020-02_img59_%C3%87%C4%B1ra%C4%9Fan_Palace.jpg"
-   }
-  },
-  {
-   "id": "w175518494",
-   "name": {
-    "de": "Rüstem Pascha Moschee",
-    "tr": "Rüstem Paşa Camii",
-    "en": "Rüstem Pasha Mosque"
-   },
-   "lat": 41.01768,
-   "lon": 28.96872,
-   "cats": [
-    "monument",
-    "religion"
-   ],
-   "pop": 69,
-   "visit": 30,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q1137511",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/R%C3%BCstem_Pasha_Mosque_in_2024_5321.jpg/960px-R%C3%BCstem_Pasha_Mosque_in_2024_5321.jpg",
-    "w": 800,
-    "h": 533,
-    "by": "Dosseman",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:R%C3%BCstem_Pasha_Mosque_in_2024_5321.jpg"
    }
   },
   {
@@ -1626,6 +1626,36 @@
    }
   },
   {
+   "id": "r18161438",
+   "name": {
+    "de": "Nuruosmaniye-Moschee",
+    "tr": "Nuruosmaniye Camii",
+    "en": "Nuruosmaniye Mosque"
+   },
+   "lat": 41.01034,
+   "lon": 28.97041,
+   "cats": [
+    "history",
+    "monument",
+    "religion"
+   ],
+   "pop": 68,
+   "visit": 40,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q1430090",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Nuruosmaniye_Camii.jpg/960px-Nuruosmaniye_Camii.jpg",
+    "w": 800,
+    "h": 533,
+    "by": "Dmitry A. Mottl",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nuruosmaniye_Camii.jpg"
+   }
+  },
+  {
    "id": "w526875901",
    "name": {
     "de": "Georgskathedrale",
@@ -1651,36 +1681,6 @@
     "by": "Klearchos Kapoutsis from Santorini, Greece",
     "lic": "CC BY 2.0",
     "page": "https://commons.wikimedia.org/wiki/File:Church_of_St._George,_Istanbul_(August_2010).jpg"
-   }
-  },
-  {
-   "id": "r18161438",
-   "name": {
-    "de": "Nuruosmaniye-Moschee",
-    "tr": "Nuruosmaniye Camii",
-    "en": "Nuruosmaniye Mosque"
-   },
-   "lat": 41.01034,
-   "lon": 28.97041,
-   "cats": [
-    "history",
-    "monument",
-    "religion"
-   ],
-   "pop": 67,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q1430090",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Nuruosmaniye_Camii.jpg/960px-Nuruosmaniye_Camii.jpg",
-    "w": 800,
-    "h": 533,
-    "by": "Dmitry A. Mottl",
-    "lic": "CC BY-SA 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:Nuruosmaniye_Camii.jpg"
    }
   },
   {
@@ -2276,6 +2276,34 @@
    }
   },
   {
+   "id": "w316903985",
+   "name": {
+    "de": "Aksaray Valide Sultan Camii",
+    "tr": "Pertevniyal Valide Sultan Camii",
+    "en": "Pertevniyal Valide Sultan Mosque"
+   },
+   "lat": 41.01003,
+   "lon": 28.95289,
+   "cats": [
+    "religion"
+   ],
+   "pop": 62,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2719785",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Istanbul_asv2021-11_img28_Aksaray_PVS_Mosque.jpg/960px-Istanbul_asv2021-11_img28_Aksaray_PVS_Mosque.jpg",
+    "w": 800,
+    "h": 667,
+    "by": "A.Savin",
+    "lic": "FAL",
+    "page": "https://commons.wikimedia.org/wiki/File:Istanbul_asv2021-11_img28_Aksaray_PVS_Mosque.jpg"
+   }
+  },
+  {
    "id": "w329095050",
    "name": {
     "de": "Fenârî-Îsâ-Moschee",
@@ -2329,6 +2357,35 @@
     "by": "A. Fabbretti",
     "lic": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:EskiImaretCamii20070531_03.jpg"
+   }
+  },
+  {
+   "id": "r7328115",
+   "name": {
+    "de": "Yavuz Sultan Selim Câmi",
+    "tr": "Yavuz Sultan Selim Camii",
+    "en": "Yavuz Sultan Selim Mosque"
+   },
+   "lat": 41.02661,
+   "lon": 28.9513,
+   "cats": [
+    "monument",
+    "religion"
+   ],
+   "pop": 65,
+   "visit": 30,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q2565329",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Yavuz_Selim_Mosque_DSCF6829.jpg/960px-Yavuz_Selim_Mosque_DSCF6829.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "R Prazeres",
+    "lic": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Yavuz_Selim_Mosque_DSCF6829.jpg"
    }
   },
   {
@@ -2386,63 +2443,6 @@
     "by": "VikiPicture",
     "lic": "CC BY-SA 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:%C4%B0stanbul_-_Taksim_Gezi_Park%C4%B1_-_Mart_2013_-_r7.JPG"
-   }
-  },
-  {
-   "id": "w437709811",
-   "name": {
-    "de": "Hamidiye-Moschee",
-    "tr": "Yıldız Camii",
-    "en": "Yıldız Hamidiye Mosque"
-   },
-   "lat": 41.04941,
-   "lon": 29.00998,
-   "cats": [
-    "religion"
-   ],
-   "pop": 61,
-   "visit": 30,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q1573438",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Istanbul_asv2021-10_img15_Y%C4%B1ld%C4%B1z_Hamidiye_Mosque.jpg/960px-Istanbul_asv2021-10_img15_Y%C4%B1ld%C4%B1z_Hamidiye_Mosque.jpg",
-    "w": 800,
-    "h": 800,
-    "by": "A.Savin",
-    "lic": "FAL",
-    "page": "https://commons.wikimedia.org/wiki/File:Istanbul_asv2021-10_img15_Y%C4%B1ld%C4%B1z_Hamidiye_Mosque.jpg"
-   }
-  },
-  {
-   "id": "r7321116",
-   "name": {
-    "de": "Yeni-Valide-Moschee",
-    "tr": "Yeni Valide Camii",
-    "en": "Yeni Üsküdar Mosque"
-   },
-   "lat": 41.02478,
-   "lon": 29.01504,
-   "cats": [
-    "history",
-    "religion"
-   ],
-   "pop": 61,
-   "visit": 40,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": null,
-   "wikidata": "Q2334567",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Istanbul_asv2021-11_img09_Yeni_Valide_Mosque.jpg/960px-Istanbul_asv2021-11_img09_Yeni_Valide_Mosque.jpg",
-    "w": 800,
-    "h": 667,
-    "by": "A.Savin",
-    "lic": "FAL",
-    "page": "https://commons.wikimedia.org/wiki/File:Istanbul_asv2021-11_img09_Yeni_Valide_Mosque.jpg"
    }
   },
   {
@@ -6337,6 +6337,6 @@
    "img": null
   }
  ],
- "fingerprint": "d80d03679583",
- "updated": "2026-12-13"
+ "fingerprint": "41c8ff83aaa5",
+ "updated": "2026-12-20"
 }

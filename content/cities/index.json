@@ -1,6 +1,6 @@
 {
   "_hinweis": "Wird vom Daten-Job (tools/sync-pois.mjs) überschrieben. ready=false → Stadt erscheint als 'bald verfügbar'.",
-  "updated": "2026-12-13",
+  "updated": "2026-12-20",
   "cities": [
     {
       "slug": "istanbul",
@@ -109,7 +109,7 @@
         "en": "Barcelona"
       },
       "count": 160,
-      "withHours": 61,
+      "withHours": 60,
       "withImg": 156,
       "img": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Aerial_view_of_La_Sagrada_Familia%2C_Barcelona%2C_Spain_%2851227006134%29.jpg/1920px-Aerial_view_of_La_Sagrada_Familia%2C_Barcelona%2C_Spain_%2851227006134%29.jpg",
@@ -224,7 +224,7 @@
         "en": "Lisbon"
       },
       "count": 160,
-      "withHours": 57,
+      "withHours": 56,
       "withImg": 143,
       "img": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Belem_Tower_-_April_2019_%282%29.jpg/1920px-Belem_Tower_-_April_2019_%282%29.jpg",
@@ -469,9 +469,9 @@
         "en": "Venice"
       },
       "featured": false,
-      "count": 88,
-      "withHours": 32,
-      "withImg": 78,
+      "count": 89,
+      "withHours": 33,
+      "withImg": 79,
       "img": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Venizi_-_lanscape_from_San_Giorgio_Maggiore.jpg/1920px-Venizi_-_lanscape_from_San_Giorgio_Maggiore.jpg",
         "w": 1920,
@@ -683,7 +683,7 @@
       "featured": false,
       "count": 100,
       "withHours": 16,
-      "withImg": 65,
+      "withImg": 64,
       "img": {
         "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/%22Der_Blick_von_der_Alhambra_auf_Granada_ist_einfach_atemberaubend%22._01.jpg/1920px-%22Der_Blick_von_der_Alhambra_auf_Granada_ist_einfach_atemberaubend%22._01.jpg",
         "w": 1920,
@@ -759,9 +759,9 @@
         "page": "https://commons.wikimedia.org/wiki/File:01._Panorama_de_Lyon_pris_depuis_le_toit_de_la_Basilique_de_Fourvi%C3%A8re.jpg",
         "file": "01. Panorama de Lyon pris depuis le toit de la Basilique de Fourvière.jpg"
       },
-      "count": 149,
-      "withHours": 57,
-      "withImg": 120
+      "count": 148,
+      "withHours": 56,
+      "withImg": 119
     },
     {
       "slug": "marseille",
@@ -943,9 +943,9 @@
         "page": "https://commons.wikimedia.org/wiki/File:Rotterdam1.JPG",
         "file": "Rotterdam1.JPG"
       },
-      "count": 115,
+      "count": 114,
       "withHours": 34,
-      "withImg": 94
+      "withImg": 93
     },
     {
       "slug": "zuerich",
@@ -989,9 +989,9 @@
         "page": "https://commons.wikimedia.org/wiki/File:Geneva_from_Mount_Sal%C3%A8ve.jpg",
         "file": "Geneva from Mount Salève.jpg"
       },
-      "count": 61,
+      "count": 60,
       "withHours": 18,
-      "withImg": 38
+      "withImg": 37
     },
     {
       "slug": "luzern",
@@ -1036,7 +1036,7 @@
         "file": "Salzburg Altstadt vom Mönchsberg.jpg"
       },
       "count": 76,
-      "withHours": 26,
+      "withHours": 27,
       "withImg": 57
     },
     {
@@ -1104,9 +1104,9 @@
         "page": "https://commons.wikimedia.org/wiki/File:Zamek_Kr%C3%B3lewski_na_Wawelu_(1).jpg",
         "file": "Zamek Królewski na Wawelu (1).jpg"
       },
-      "count": 155,
-      "withHours": 53,
-      "withImg": 116
+      "count": 157,
+      "withHours": 54,
+      "withImg": 117
     },
     {
       "slug": "warschau",
@@ -1382,7 +1382,7 @@
       },
       "count": 135,
       "withHours": 43,
-      "withImg": 82
+      "withImg": 83
     },
     {
       "slug": "thessaloniki",
@@ -1433,7 +1433,7 @@
       },
       "count": 160,
       "withHours": 68,
-      "withImg": 105
+      "withImg": 107
     },
     {
       "slug": "kopenhagen",

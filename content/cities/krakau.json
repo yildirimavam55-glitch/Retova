@@ -9,7 +9,7 @@
   "en": "Kraków"
  },
  "center": [
-  50.0616,
+  50.0615,
   19.9394
  ],
  "pois": [
@@ -3465,24 +3465,9 @@
       1020
      ]
     ],
-    [
-     [
-      540,
-      1020
-     ]
-    ],
-    [
-     [
-      540,
-      1140
-     ]
-    ],
-    [
-     [
-      540,
-      1140
-     ]
-    ],
+    [],
+    [],
+    [],
     [
      [
       540,
@@ -4077,6 +4062,34 @@
    }
   },
   {
+   "id": "r2083658",
+   "name": {
+    "de": "Osiedle Azory",
+    "tr": "Azory",
+    "en": "Azory"
+   },
+   "lat": 50.08605,
+   "lon": 19.91212,
+   "cats": [
+    "quarter"
+   ],
+   "pop": 21,
+   "visit": 75,
+   "hours": null,
+   "week": null,
+   "desc": null,
+   "web": null,
+   "wikidata": "Q9163224",
+   "img": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Krakow-Azory_blok.jpg/960px-Krakow-Azory_blok.jpg",
+    "w": 800,
+    "h": 600,
+    "by": "Apetit at Polish Wikipedia",
+    "lic": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Krakow-Azory_blok.jpg"
+   }
+  },
+  {
    "id": "n1516798709",
    "name": {
     "de": "Erzdiözese-Museum",
@@ -4383,24 +4396,9 @@
       1140
      ]
     ],
-    [
-     [
-      600,
-      1140
-     ]
-    ],
-    [
-     [
-      600,
-      1140
-     ]
-    ],
-    [
-     [
-      600,
-      1200
-     ]
-    ],
+    [],
+    [],
+    [],
     [
      [
       600,
@@ -5705,6 +5703,35 @@
    }
   },
   {
+   "id": "w1592943419",
+   "name": {
+    "de": "Muzeum KL Płaszów",
+    "tr": "Muzeum KL Płaszów",
+    "en": "Muzeum KL Płaszów"
+   },
+   "lat": 50.03006,
+   "lon": 19.95665,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "closed",
+   "week": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "desc": null,
+   "web": null,
+   "wikidata": null,
+   "img": null
+  },
+  {
    "id": "r4029850",
    "name": {
     "de": "Relikty bastionu V \"Lubicz\"",
@@ -6018,7 +6045,7 @@
    "name": {
     "de": "Zabytkowy Dworzec Główny",
     "tr": "Zabytkowy Dworzec Główny",
-    "en": "Zabytkowy Dworzec Główny"
+    "en": "Old station building of Kraków Główny"
    },
    "lat": 50.06551,
    "lon": 19.94714,
@@ -6070,6 +6097,6 @@
    }
   }
  ],
- "fingerprint": "3af3a9f367a1",
- "updated": "2026-12-13"
+ "fingerprint": "c5ca311db239",
+ "updated": "2026-12-20"
 }

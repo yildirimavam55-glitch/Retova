@@ -9,8 +9,8 @@
   "en": "Rotterdam"
  },
  "center": [
-  51.9202,
-  4.481
+  51.9203,
+  4.4812
  ],
  "pois": [
   {
@@ -353,7 +353,7 @@
     [
      [
       540,
-      1020
+      960
      ]
     ],
     [
@@ -2394,12 +2394,7 @@
       1260
      ]
     ],
-    [
-     [
-      750,
-      900
-     ]
-    ]
+    []
    ],
    "desc": null,
    "web": "https://www.parkheuvel.nl",
@@ -3052,65 +3047,6 @@
    "img": null
   },
   {
-   "id": "n1456898028",
-   "name": {
-    "de": "Museum Rotterdam 1940-1945 NU",
-    "tr": "Museum Rotterdam 1940-1945 NU",
-    "en": "Museum Rotterdam 1940-1945 NU"
-   },
-   "lat": 51.90892,
-   "lon": 4.45813,
-   "cats": [
-    "museum"
-   ],
-   "pop": 17,
-   "visit": 90,
-   "hours": "Tu-Sa 10:00-17:00; Su 11:00-17:00",
-   "week": [
-    [],
-    [
-     [
-      600,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      1020
-     ]
-    ],
-    [
-     [
-      600,
-      1020
-     ]
-    ],
-    [
-     [
-      660,
-      1020
-     ]
-    ]
-   ],
-   "desc": null,
-   "web": "https://museumrotterdam.nl/tentoonstellingen/museum-rotterdam-40-45-nu",
-   "wikidata": null,
-   "img": null
-  },
-  {
    "id": "n2789043941",
    "name": {
     "de": "R.K. Kerk van St. Petrus'Banden",
@@ -3381,6 +3317,65 @@
    ],
    "desc": null,
    "web": "https://www.speelfabriek.net/",
+   "wikidata": null,
+   "img": null
+  },
+  {
+   "id": "n14502522632",
+   "name": {
+    "de": "Museum Rotterdam",
+    "tr": "Museum Rotterdam",
+    "en": "Museum Rotterdam"
+   },
+   "lat": 51.91971,
+   "lon": 4.48456,
+   "cats": [
+    "museum"
+   ],
+   "pop": 17,
+   "visit": 90,
+   "hours": "Tu-Su 11:00-17:00",
+   "week": [
+    [],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ],
+    [
+     [
+      660,
+      1020
+     ]
+    ]
+   ],
+   "desc": null,
+   "web": "https://museumrotterdam.nl/",
    "wikidata": null,
    "img": null
   },
@@ -3896,34 +3891,6 @@
    }
   },
   {
-   "id": "w1280685457",
-   "name": {
-    "de": "RiF010",
-    "tr": "RiF010",
-    "en": "RiF010"
-   },
-   "lat": 51.92018,
-   "lon": 4.48467,
-   "cats": [
-    "monument"
-   ],
-   "pop": 17,
-   "visit": 25,
-   "hours": null,
-   "week": null,
-   "desc": null,
-   "web": "https://rif010.nl/",
-   "wikidata": "Q129254905",
-   "img": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/RiF010_surf_pool_in_Rotterdam.jpg/960px-RiF010_surf_pool_in_Rotterdam.jpg",
-    "w": 800,
-    "h": 450,
-    "by": "Mitsjol",
-    "lic": "CC BY 4.0",
-    "page": "https://commons.wikimedia.org/wiki/File:RiF010_surf_pool_in_Rotterdam.jpg"
-   }
-  },
-  {
    "id": "n2140126846",
    "name": {
     "de": "O.L.V. Altijddurende Bijstand",
@@ -4426,6 +4393,6 @@
    "img": null
   }
  ],
- "fingerprint": "4d9d1206348b",
- "updated": "2026-12-13"
+ "fingerprint": "e198ebe7cb7f",
+ "updated": "2026-12-20"
 }
